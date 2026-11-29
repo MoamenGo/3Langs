@@ -53,9 +53,25 @@ def clean(topic: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[()]", " ", topic)).strip()
 
 
-def wanted() -> tuple[dict[str, tuple], set[str]]:
-    """Every search key the app can ask for, and every channel handle."""
-    searches: dict[str, tuple] = {}
+LANG_AR = {"de": "الألمانية", "es": "الإسبانية", "nl": "الهولندية"}
+# What we actually search for each button: better words than the app's
+# old search link, which is only the key.
+LEARN = {
+    "de": "Deutsch lernen Grammatik",
+    "es": "aprender español gramática",
+    "nl": "Nederlands leren grammatica",
+}
+
+
+def short(topic: str) -> str:
+    """The topic up to its first ':' ';' or '.', e.g. 'Accusative'."""
+    return re.split(r"[:;.]", topic)[0].strip()
+
+
+def wanted() -> tuple[dict[str, dict], set[str]]:
+    """Every search key the app can ask for, with the queries to try for it
+    (best first), and every channel handle."""
+    searches: dict[str, dict] = {}
     for path in sorted(glob.glob(os.path.join(APP, "assets/content/*/*.json"))):
         lang = os.path.basename(os.path.dirname(path))
         if lang not in LANG_EN:
@@ -64,13 +80,31 @@ def wanted() -> tuple[dict[str, tuple], set[str]]:
         for point in pack.get("grammar") or []:
             title = point["title"]
             topic = title.get("en") or next(iter(title.values()))
-            c = clean(topic)
-            for flavour in FLAVOURS + [NATIVE[lang]]:
-                q = f"{c} {LANG_EN[lang]} {flavour}".strip()
-                searches[f"yt|{q}"] = ("yt", q, None)
+            ar = title.get("ar") or ""
+            c, s = clean(topic), clean(short(topic))
+            en = LANG_EN[lang]
+            explained = f"{c} {en} grammar explained"
+            tries = {
+                "grammar شرح بالعربي": [
+                    f"شرح {ar} اللغة {LANG_AR[lang]}",
+                    f"{s} {en} شرح بالعربي",
+                    f"تعلم اللغة {LANG_AR[lang]} {ar}",
+                ],
+                "grammar explained": [explained, f"{s} {en} grammar"],
+                NATIVE[lang]: [f"{c} {LEARN[lang]}", f"{s} {LEARN[lang]}"],
+            }
+            for flavour, qs in tries.items():
+                key = f"yt|{c} {en} {flavour}".strip()
+                searches[key] = {"kind": "yt", "queries": qs, "backup": None}
             if lang == "de":
                 for handle in CHANNEL_NAMES:
-                    searches[f"{handle}|{c}"] = ("channel", c, handle)
+                    searches[f"{handle}|{c}"] = {
+                        "kind": "channel",
+                        "handle": handle,
+                        "queries": list(dict.fromkeys([c, s])),
+                        # Nothing on that channel: play the general pick.
+                        "backup": f"yt|{c} {en} grammar explained",
+                    }
     handles = set(CHANNEL_NAMES)
     for path in glob.glob(os.path.join(APP, "lib/**/*.dart"), recursive=True):
         text = open(path, encoding="utf-8").read()
@@ -108,20 +142,26 @@ def pick(entries: list[dict], channel: str | None = None) -> list[dict]:
     return out
 
 
-def search(spec: tuple) -> list[dict]:
-    kind, q, handle = spec
-    if kind == "yt":
-        return pick(ytdlp(f"ytsearch{KEEP + 4}:{q}", KEEP + 4))
+def search(spec: dict) -> list[dict]:
     from urllib.parse import quote_plus
-    found = pick(
-        ytdlp(f"https://www.youtube.com/{handle}/search?query={quote_plus(q)}", KEEP + 4),
-        handle,
-    )
-    if not found:  # fall back to a general search, keeping that channel only
-        found = pick(
-            ytdlp(f"ytsearch15:{CHANNEL_NAMES[handle]} {q}", 15), handle
-        )
-    return found
+
+    for q in spec["queries"]:
+        if not q.strip():
+            continue
+        if spec["kind"] == "yt":
+            found = pick(ytdlp(f"ytsearch{KEEP + 4}:{q}", KEEP + 4))
+        else:
+            handle = spec["handle"]
+            found = pick(
+                ytdlp(
+                    f"https://www.youtube.com/{handle}/search?query={quote_plus(q)}",
+                    KEEP + 4,
+                ),
+                handle,
+            ) or pick(ytdlp(f"ytsearch15:{CHANNEL_NAMES[handle]} {q}", 15), handle)
+        if found:
+            return found
+    return []
 
 
 def uploads(handle: str) -> str | None:
@@ -168,6 +208,9 @@ def main() -> None:
             if u := uploads(h):
                 channels[h] = u
 
+    for k, spec in searches.items():
+        if not results.get(k) and spec["backup"]:
+            results[k] = results.get(spec["backup"]) or []
     data = {
         "searches": {k: results[k] for k in sorted(searches) if results.get(k)},
         "channels": dict(sorted(channels.items())),
