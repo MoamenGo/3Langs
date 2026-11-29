@@ -35,7 +35,7 @@ class DrillQuestion {
 /// ett hus, die Haus for das Haus.
 List<String> wrongArticles(VocabItem w) {
   final a = w.article;
-  if (a == null) return const [];
+  if (a == null) return [];
   const sets = {
     'der': ['die', 'das'],
     'die': ['der', 'das'],
