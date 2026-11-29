@@ -20,11 +20,16 @@ bool isYoutube(Uri url) {
       host == 'youtube-nocookie.com';
 }
 
-Uri _embed({String? video, String? list}) => Uri.https(
-  'www.youtube-nocookie.com',
-  '/embed/${video ?? 'videoseries'}',
-  {'list': ?list, 'rel': '0', 'modestbranding': '1', 'playsinline': '1'},
-);
+Uri _embed({String? video, String? list}) =>
+    Uri.https('www.youtube-nocookie.com', '/embed/${video ?? 'videoseries'}', {
+      'list': ?list,
+      'rel': '0',
+      'playsinline': '1',
+      // Who embeds the player: without it YouTube shows error 152 or 153.
+      'enablejsapi': '1',
+      'origin': embedOrigin(),
+      'widget_referrer': embedOrigin(),
+    });
 
 /// The embed URL for a YouTube video, playlist or channel link, or null
 /// when it can't be embedded as it is (searches).
@@ -78,6 +83,29 @@ class VideoScreen extends StatefulWidget {
 class _VideoScreenState extends State<VideoScreen> {
   late final Future<(Uri?, List<VideoPick>)> _found = _find();
   int _at = 0;
+  final _failed = <int>{};
+
+  /// The video at [_at] won't play here: move on to the next one.
+  void _skip(int at, int count) {
+    if (!mounted || at != _at || !_failed.add(at)) return;
+    final next = [
+      for (var i = 0; i < count; i++)
+        if (!_failed.contains(i)) i,
+    ];
+    setState(() => _at = next.isEmpty ? -1 : next.first);
+    if (next.isNotEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: BidiText(
+            context.tr(
+              'That video can\'t play in the app, so here is the next one.',
+              'الفيديو ده مش متاح جوه التطبيق، فشغلتلك اللي بعده.',
+            ),
+          ),
+        ),
+      );
+    }
+  }
 
   Future<(Uri?, List<VideoPick>)> _find() async {
     final picks = await VideoPicks.load();
@@ -108,8 +136,8 @@ class _VideoScreenState extends State<VideoScreen> {
             return const Center(child: CircularProgressIndicator());
           }
           final (direct, picks) = snap.data!;
-          final embed =
-              direct ?? (picks.isEmpty ? null : _embed(video: picks[_at].id));
+          final has = _at >= 0 && _at < picks.length;
+          final embed = direct ?? (has ? _embed(video: picks[_at].id) : null);
           return ListView(
             key: const Key('video-screen'),
             padding: EdgeInsets.symmetric(
@@ -141,13 +169,19 @@ class _VideoScreenState extends State<VideoScreen> {
                                 ),
                               ),
                             )
-                          : EmbedFrame(key: ValueKey(embed), src: embed),
+                          : EmbedFrame(
+                              key: ValueKey(embed),
+                              src: embed,
+                              onError: direct != null
+                                  ? null
+                                  : (_) => _skip(_at, picks.length),
+                            ),
                     ),
                   ),
                 ),
               ),
               const SizedBox(height: 16),
-              if (picks.isNotEmpty) ...[
+              if (has) ...[
                 boxed(
                   BidiText(
                     picks[_at].title,
@@ -174,7 +208,7 @@ class _VideoScreenState extends State<VideoScreen> {
                   ),
                   const SizedBox(height: 8),
                   for (var i = 0; i < picks.length; i++)
-                    if (i != _at)
+                    if (i != _at && !_failed.contains(i))
                       boxed(
                         _PickTile(
                           key: Key('video-pick-$i'),

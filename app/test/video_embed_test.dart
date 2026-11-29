@@ -72,4 +72,13 @@ void main() {
       }
     }
   });
+
+  test('the player says who embeds it, and it is not youtube.com', () {
+    final u = youtubeEmbedUrl(Uri.parse('https://youtu.be/abc123XYZ_0'))!;
+    final origin = Uri.parse(u.queryParameters['origin']!);
+    expect(origin.scheme, 'https');
+    expect(origin.host, isNot(contains('youtube')));
+    expect(u.queryParameters['widget_referrer'], u.queryParameters['origin']);
+    expect(u.queryParameters['enablejsapi'], '1');
+  });
 }
