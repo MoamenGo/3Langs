@@ -8,7 +8,7 @@
 import 'dart:convert';
 
 /// A language the learner can put on the deck: the five built in ones
-/// (German, English, Dutch, Spanish, French, plus Arabic) or a custom one.
+/// (German, English, Dutch, Swedish, French, plus Arabic) or a custom one.
 class LanguageDef {
   const LanguageDef({
     required this.code,
@@ -92,7 +92,7 @@ class LanguageDef {
     'de': 'DEU',
     'en': 'ENG',
     'nl': 'NLD',
-    'es': 'SPA',
+    'sv': 'SWE',
     'fr': 'FRA',
     'ar': 'ARA',
     'it': 'ITA',
@@ -101,7 +101,6 @@ class LanguageDef {
     'ru': 'RUS',
     'ja': 'JPN',
     'zh': 'ZHO',
-    'sv': 'SWE',
     'pl': 'POL',
   };
 }

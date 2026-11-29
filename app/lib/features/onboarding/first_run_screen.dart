@@ -226,9 +226,9 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
                     'ما اللغات التي تريد تعلمها؟',
                   ),
                   context.tr(
-                    'Pick one or more. German, Dutch and Spanish come with '
+                    'Pick one or more. German, Dutch and Swedish come with '
                         'the full A0 to C1 course.',
-                    'اختر لغة أو أكثر. الألمانية والهولندية والإسبانية لها '
+                    'اختر لغة أو أكثر. الألمانية والهولندية والسويدية لها '
                         'منهج كامل من A0 إلى C1.',
                   ),
                 ),

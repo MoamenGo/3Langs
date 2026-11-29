@@ -1,5 +1,5 @@
 // The contrast drill: "Which is the Dutch word for house?" with the German,
-// Dutch and Spanish words (and a wrong-article version) as options. Built
+// Dutch and Swedish words (and a wrong-article version) as options. Built
 // from your own mix-ups first, then from the contrast dictionary, so it
 // trains exactly the pairs that trip you up.
 
@@ -31,8 +31,8 @@ class DrillQuestion {
   final L10nText? note;
 }
 
-/// Wrong-article versions of a noun: de huis for het huis, la problema for
-/// el problema, die Haus for das Haus.
+/// Wrong-article versions of a noun: de huis for het huis, en hus for
+/// ett hus, die Haus for das Haus.
 List<String> wrongArticles(VocabItem w) {
   final a = w.article;
   if (a == null) return const [];
@@ -42,8 +42,8 @@ List<String> wrongArticles(VocabItem w) {
     'das': ['der', 'die'],
     'de': ['het'],
     'het': ['de'],
-    'el': ['la'],
-    'la': ['el'],
+    'en': ['ett'],
+    'ett': ['en'],
   };
   return [for (final x in sets[a] ?? const <String>[]) '$x ${w.lemma}'];
 }

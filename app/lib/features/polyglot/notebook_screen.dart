@@ -515,8 +515,8 @@ class _StrategyCard extends ConsumerWidget {
           const SizedBox(height: 8),
           Text(
             context.tr(
-              'Changing the plan rebuilds this week’s schedule; your own tasks stay. Close pairs (German/Dutch, Spanish/French) are kept in different blocks to limit mix-ups.',
-              'تغيير الخطة يعيد بناء جدول الأسبوع وتبقى مهامك الخاصة. اللغات المتقاربة (الألمانية/الهولندية، الإسبانية/الفرنسية) توضع في فترات مختلفة لتقليل الخلط.',
+              'Changing the plan rebuilds this week’s schedule; your own tasks stay. Close pairs (German/Dutch, German/Swedish) are kept in different blocks to limit mix-ups.',
+              'تغيير الخطة يعيد بناء جدول الأسبوع وتبقى مهامك الخاصة. اللغات المتقاربة (الألمانية/الهولندية، الألمانية/السويدية) توضع في فترات مختلفة لتقليل الخلط.',
             ),
             style: t.bodySmall,
           ),

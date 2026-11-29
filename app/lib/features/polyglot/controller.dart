@@ -31,17 +31,17 @@ PolyglotState seedState([DateTime? now]) {
     notes: [
       NoteEntry(
         id: 'n.seed.v2',
-        title: 'Verb second (V2) in German and Dutch',
+        title: 'Verb second (V2) in German, Dutch and Swedish',
         body:
             'When a sentence starts with time or place, the verb stays in '
-            'slot 2 and the subject moves after it. Spanish and French do '
+            'slot 2 and the subject moves after it. English and French do '
             'not do this.',
         created: monday,
         conceptId: 'k.v2-market',
         perLang: const {
           'de': 'Heute gehe ich zum Markt.',
           'nl': 'Vandaag ga ik naar de markt.',
-          'es': 'Hoy voy al mercado.',
+          'sv': 'I dag går jag till torget.',
           'fr': 'Aujourd’hui, je vais au marché.',
         },
         tags: const ['word order', 'grammar'],
@@ -52,13 +52,13 @@ PolyglotState seedState([DateTime? now]) {
         title: 'False friends to watch',
         body:
             'Brief (DE/NL) = letter, not "short". Une station (FR) = metro '
-            'stop; a train station is une gare. Embarazada (ES) = pregnant.',
+            'stop; a train station is une gare. Rolig (SV) = fun, not ruhig.',
         created: monday,
         perLang: const {
           'de': 'der Brief – the letter',
           'nl': 'de brief – the letter',
           'fr': 'la gare – the train station',
-          'es': 'embarazada – pregnant',
+          'sv': 'rolig – fun (German ruhig = calm)',
         },
         tags: const ['false friends', 'vocabulary'],
         skill: Skill.vocabulary,
@@ -96,6 +96,7 @@ class PolyglotController extends Notifier<PolyglotState> {
   /// Adds built-in items a newer app version ships (new languages,
   /// concepts or resources) without touching the learner's own data.
   PolyglotState _upgrade(PolyglotState s) {
+    s = _swedishForSpanish(s);
     final haveLang = {for (final l in s.languages) l.code};
     final haveConcept = {for (final c in s.concepts) c.id};
     final haveRes = {for (final r in s.resources) r.id};
@@ -126,6 +127,68 @@ class PolyglotController extends Notifier<PolyglotState> {
                   d,
             ],
       active: s.active.isEmpty ? seedActive : s.active,
+    );
+  }
+
+  /// Swedish replaced Spanish as a built-in language: the Spanish lines,
+  /// words and resources that came with the app make way for Swedish ones.
+  /// The learner's own notes, tasks and custom languages are kept.
+  PolyglotState _swedishForSpanish(PolyglotState s) {
+    const old = 'es', sv = 'sv';
+    final builtIn = s.languages.any((l) => l.code == old && !l.custom);
+    if (!builtIn) return s;
+    final seedById = {for (final c in seedConcepts) c.id: c};
+    final seedGroups = {for (final d in buildSeedDictionary()) d.group};
+    final seedSv = buildSeedDictionary().where((d) => d.lang == sv);
+    const spanishResources = {
+      'r.spe',
+      'r.dreaming-spanish',
+      'r.easy-spanish',
+      'r.rtve',
+      'r.coffee-break-es',
+      'r.rae',
+    };
+    final active = [
+      for (final c in s.active)
+        if (c == old) sv else c,
+    ];
+    return s.copyWith(
+      languages: [
+        for (final l in s.languages)
+          if (!(l.code == old && !l.custom)) l,
+      ],
+      active: [
+        for (final (i, c) in active.indexed)
+          if (active.indexOf(c) == i) c,
+      ],
+      concepts: [
+        for (final c in s.concepts)
+          if (seedById[c.id] case final seed?)
+            c.lines.entries
+                .where((e) => e.key != old && !seed.lines.containsKey(e.key))
+                .fold(seed, (acc, e) => acc.withLine(e.key, e.value))
+          else
+            c,
+      ],
+      dictionary: [
+        for (final d in s.dictionary)
+          if (!(d.lang == old && seedGroups.contains(d.group))) d,
+        for (final d in seedSv)
+          if (!s.dictionary.any((e) => e.id == d.id)) d,
+      ],
+      resources: [
+        for (final r in s.resources)
+          if (!spanishResources.contains(r.id)) r,
+      ],
+      tasks: [
+        for (final t in s.tasks)
+          if (t.lang == old) t.copyWith(lang: sv) else t,
+      ],
+      plan: s.plan.focus == old ? s.plan.copyWith(focus: sv) : s.plan,
+      mastery: {
+        for (final e in s.mastery.entries)
+          if (!e.key.endsWith('|$old')) e.key: e.value,
+      },
     );
   }
 

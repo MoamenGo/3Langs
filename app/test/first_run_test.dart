@@ -50,7 +50,7 @@ void main() {
     // A new install starts with nothing picked.
     final finish = find.byKey(const Key('finish-first-run'));
     expect(tester.widget<ButtonStyleButton>(finish).enabled, isFalse);
-    for (final code in ['de', 'fr', 'es']) {
+    for (final code in ['de', 'fr', 'sv']) {
       await tester.tap(find.byKey(Key('pick-$code')));
       await tester.pump();
     }
@@ -66,10 +66,10 @@ void main() {
     }
 
     final s = container.read(polyglotProvider);
-    expect(s.active, ['de', 'fr', 'es']);
+    expect(s.active, ['de', 'fr', 'sv']);
     expect(s.lang('de')!.level, 'A2');
     expect(s.plan.strategy, PlanStrategy.equal);
-    expect({for (final t in s.tasks) t.lang}, containsAll(['de', 'fr', 'es']));
+    expect({for (final t in s.tasks) t.lang}, containsAll(['de', 'fr', 'sv']));
     expect(s.tasks.where((t) => t.lang == 'nl'), isEmpty);
 
     final tracks = await tester.runAsync(
@@ -77,7 +77,7 @@ void main() {
     );
     expect(tracks![Lang.de]!.status, TrackStatus.active);
     expect(tracks[Lang.de]!.currentLevel, 'A2');
-    expect(tracks[Lang.es]!.status, TrackStatus.active);
+    expect(tracks[Lang.sv]!.status, TrackStatus.active);
     expect(tracks[Lang.nl]!.status, TrackStatus.paused);
     expect(FirstRun.done, isTrue);
     final onboarded = await tester.runAsync(

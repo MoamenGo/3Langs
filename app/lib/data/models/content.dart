@@ -77,7 +77,7 @@ class Unit {
   final L10nText theme;
 
   /// The unit of the shared three-language syllabus this unit realises,
-  /// for example `u.a1.03` for "Home" in German, Dutch and Spanish.
+  /// for example `u.a1.03` for "Home" in German, Dutch and Swedish.
   final String? sharedUnitId;
   final List<L10nText> goals;
   final List<String> grammarIds;
@@ -162,7 +162,7 @@ class VocabItem {
   final String source;
   final String license;
 
-  /// Shared meaning id (`c.a1.house`): the German, Dutch and Spanish word
+  /// Shared meaning id (`c.a1.house`): the German, Dutch and Swedish word
   /// for the same meaning carry the same one.
   final String? conceptId;
 

@@ -1,7 +1,7 @@
 """C1: units 1-11 (unit 12 is the review and mock exam).
 
-words:     concept | pos | English | Arabic | German | Dutch | Spanish
-sentences: English | Arabic | German | Dutch | Spanish
+words:     concept | pos | English | Arabic | German | Dutch | Swedish
+sentences: English | Arabic | German | Dutch | Swedish
 """
 
 CAN_DO = [
@@ -22,22 +22,22 @@ UNITS = [
     {
         "key": "u01", "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
         "words": """
-thesis | n | thesis | رسالة علمية | die Abschlussarbeit, Abschlussarbeiten | de scriptie, scripties | la tesis, tesis
-analysis | n | analysis | تحليل | die Analyse, Analysen | de analyse, analyses | el análisis, análisis
-lecture | n | lecture | محاضرة | die Vorlesung, Vorlesungen | het college, colleges | la clase magistral, clases magistrales
-hypothesis | n | hypothesis | فرضية | die Hypothese, Hypothesen | de hypothese, hypothesen | la hipótesis, hipótesis
-investigate | v | to investigate | يبحث في | untersuchen | onderzoeken | investigar
-quote_v | v | to quote | يقتبس | zitieren | citeren | citar
-summary | n | summary | ملخص | die Zusammenfassung, Zusammenfassungen | de samenvatting, samenvattingen | el resumen, resúmenes
-footnote | n | footnote | هامش | die Fußnote, Fußnoten | de voetnoot, voetnoten | la nota al pie, notas al pie
-relevant | adj | relevant | مرتبط بالموضوع | relevant | relevant | pertinente
-empirical | adj | empirical | تجريبي | empirisch | empirisch | empírico
-findings | n | findings | نتايج البحث | der Befund, Befunde | de bevinding, bevindingen | el hallazgo, hallazgos
+thesis | n | thesis | رسالة علمية | die Abschlussarbeit, Abschlussarbeiten | de scriptie, scripties | en uppsats, uppsatser
+analysis | n | analysis | تحليل | die Analyse, Analysen | de analyse, analyses | en analys, analyser
+lecture | n | lecture | محاضرة | die Vorlesung, Vorlesungen | het college, colleges | en föreläsning, föreläsningar
+hypothesis | n | hypothesis | فرضية | die Hypothese, Hypothesen | de hypothese, hypothesen | en hypotes, hypoteser
+investigate | v | to investigate | يبحث في | untersuchen | onderzoeken | undersöka
+quote_v | v | to quote | يقتبس | zitieren | citeren | citera
+summary | n | summary | ملخص | die Zusammenfassung, Zusammenfassungen | de samenvatting, samenvattingen | en sammanfattning, sammanfattningar
+footnote | n | footnote | هامش | die Fußnote, Fußnoten | de voetnoot, voetnoten | en fotnot, fotnoter
+relevant | adj | relevant | مرتبط بالموضوع | relevant | relevant | relevant
+empirical | adj | empirical | تجريبي | empirisch | empirisch | empirisk
+findings | n | findings | نتايج البحث | der Befund, Befunde | de bevinding, bevindingen | ett fynd, fynd
 """,
         "sentences": """
-The analysis of the data confirms the hypothesis. | تحليل البيانات بيأكد الفرضية. | Die Analyse der Daten bestätigt die Hypothese. | De analyse van de gegevens bevestigt de hypothese. | El análisis de los datos confirma la hipótesis.
-In my thesis I investigate the use of dialects. | في رسالتي ببحث في استخدام اللهجات. | In meiner Abschlussarbeit untersuche ich den Gebrauch von Dialekten. | In mijn scriptie onderzoek ik het gebruik van dialecten. | En mi tesis investigo el uso de los dialectos.
-The summary presents the main findings. | الملخص بيعرض أهم نتايج البحث. | Die Zusammenfassung stellt die wichtigsten Befunde dar. | De samenvatting presenteert de belangrijkste bevindingen. | El resumen presenta los principales hallazgos.
+The analysis of the data confirms the hypothesis. | تحليل البيانات بيأكد الفرضية. | Die Analyse der Daten bestätigt die Hypothese. | De analyse van de gegevens bevestigt de hypothese. | Analysen av data bekräftar hypotesen.
+In my thesis I investigate the use of dialects. | في رسالتي ببحث في استخدام اللهجات. | In meiner Abschlussarbeit untersuche ich den Gebrauch von Dialekten. | In mijn scriptie onderzoek ik het gebruik van dialecten. | I min uppsats undersöker jag användningen av dialekter.
+The summary presents the main findings. | الملخص بيعرض أهم نتايج البحث. | Die Zusammenfassung stellt die wichtigsten Befunde dar. | De samenvatting presenteert de belangrijkste bevindingen. | Sammanfattningen presenterar de viktigaste fynden.
 """,
         "grammar": {
             "de": G(("Academic nominal style", "الأسلوب الاسمي الأكاديمي"),
@@ -50,32 +50,32 @@ The summary presents the main findings. | الملخص بيعرض أهم نتا�
                      "الهولندي الأكاديمي برضه بيفضّل الأسماء، مربوطة بـ van وحروف جر تانية:\n- Men analyseert de gegevens. ← de analyse van de gegevens\n- Nadat de studie was gepubliceerd ← Na de publicatie van de studie\n- Omdat de prijzen stijgen ← Door de stijging van de prijzen\n\nوأدلة الكتابة الهولندية بتحذّر من الأسماء الكتير: في الكتابة البسيطة، الفعل أحسن."),
                     [("Na de ___ van de studie (publiceren)", "publicatie", "publiceren"), ("de analyse ___ de gegevens", "van", "van"),
                      ("Door de ___ van de prijzen (stijgen)", "stijging", "stijgen"), ("onderzoeken → het ___", "onderzoek", "onderzoeken")]),
-            "es": G(("Academic nominal style", "الأسلوب الاسمي الأكاديمي"),
-                    ("Academic Spanish turns clauses into noun phrases with de:\n- Se analizan los datos. → el análisis de los datos\n- Después de que se publicara el estudio → Tras la publicación del estudio\n- Porque suben los precios → Debido a la subida de los precios\n\nAlso typical: impersonal se (se observa que ...), the passive with ser, and long noun chains with de.",
-                     "الإسباني الأكاديمي بيحوّل الجمل لعبارات اسمية بـ de:\n- Se analizan los datos. ← el análisis de los datos\n- Después de que se publicara el estudio ← Tras la publicación del estudio\n- Porque suben los precios ← Debido a la subida de los precios\n\nومن المعتاد كمان: se غير الشخصية (se observa que ...)، والمبني للمجهول بـ ser، وسلاسل أسماء طويلة بـ de."),
-                    [("Tras la ___ del estudio (publicar)", "publicación", "publicar"), ("el análisis ___ los datos", "de", "de"),
-                     ("Debido a la ___ de los precios (subir)", "subida", "subir"), ("Se ___ que los resultados varían. (observar)", "observa", "observar")]),
+            "sv": {"title": ("Academic nominal style", "الأسلوب الأكاديمي الاسمي"),
+ "text": ("Academic Swedish packs information into nouns and compounds: användningen av dialekter, dataanalysen, forskningsresultaten.\n\nThe -s passive and man are common, the writer rarely says jag: Hypotesen bekräftas av analysen. Man kan konstatera att ...\n\nTypical verbs: undersöka (investigate), konstatera (state), påvisa (demonstrate), redogöra för (give an account of).",
+          "السويدي الأكاديمي بيحط المعلومات في أسماء وكلمات مركبة: användningen av dialekter، dataanalysen، forskningsresultaten.\n\nالمجهول بـ ‎-s وman شائعين، والكاتب نادرًا ما بيقول jag: Hypotesen bekräftas av analysen. Man kan konstatera att ...\n\nأفعال مشهورة: undersöka (يبحث)، konstatera (يقرر)، påvisa (يثبت)، redogöra för (يعرض)."),
+ "exercises": [("Hypotesen ___ av analysen. (bekräfta, passive)", "bekräftas", "bekräfta"), ("I min uppsats ___ jag dialekter. (investigate)", "undersöker", "undersöka"),
+               ("Sammanfattningen presenterar de viktigaste ___.", "fynden", "fynd"), ("___ kan konstatera att ... (one)", "Man", "man")]},
         },
     },
     {
         "key": "u02", "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
         "words": """
-moral | adj | moral | أخلاقي | moralisch | moreel | moral
-freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | la libertad, libertades
-conscience | n | conscience | ضمير | das Gewissen | het geweten | la conciencia
-dignity | n | dignity | كرامة | die Würde | de waardigheid | la dignidad
-dilemma | n | dilemma | معضلة | das Dilemma, Dilemmas | het dilemma, dilemma's | el dilema, dilemas
-justify | v | to justify | يبرر | rechtfertigen | rechtvaardigen | justificar
-virtue | n | virtue | فضيلة | die Tugend, Tugenden | de deugd, deugden | la virtud, virtudes
-consequence | n | consequence | عاقبة | die Folge, Folgen | het gevolg, gevolgen | la consecuencia, consecuencias
-philosopher | n | philosopher | فيلسوف | der Philosoph, Philosophen | de filosoof, filosofen | el filósofo, filósofos
-ought_to | v | to ought to | المفروض | sollte | zou moeten | debería
-selfish | adj | selfish | أناني | egoistisch | egoïstisch | egoísta
+moral | adj | moral | أخلاقي | moralisch | moreel | moralisk
+freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | en frihet, friheter
+conscience | n | conscience | ضمير | das Gewissen | het geweten | ett samvete
+dignity | n | dignity | كرامة | die Würde | de waardigheid | en värdighet
+dilemma | n | dilemma | معضلة | das Dilemma, Dilemmas | het dilemma, dilemma's | ett dilemma, dilemman
+justify | v | to justify | يبرر | rechtfertigen | rechtvaardigen | rättfärdiga
+virtue | n | virtue | فضيلة | die Tugend, Tugenden | de deugd, deugden | en dygd, dygder
+consequence | n | consequence | عاقبة | die Folge, Folgen | het gevolg, gevolgen | en konsekvens, konsekvenser
+philosopher | n | philosopher | فيلسوف | der Philosoph, Philosophen | de filosoof, filosofen | en filosof, filosofer
+ought_to | v | to ought to | المفروض | sollte | zou moeten | borde egentligen
+selfish | adj | selfish | أناني | egoistisch | egoïstisch | självisk
 """,
         "sentences": """
-Whoever has a conscience cannot justify that. | اللي عنده ضمير ما يقدرش يبرر ده. | Wer ein Gewissen hat, kann das nicht rechtfertigen. | Wie een geweten heeft, kan dat niet rechtvaardigen. | Quien tiene conciencia no puede justificar eso.
-Freedom without responsibility has consequences. | الحرية من غير مسؤولية ليها عواقب. | Freiheit ohne Verantwortung hat Folgen. | Vrijheid zonder verantwoordelijkheid heeft gevolgen. | La libertad sin responsabilidad tiene consecuencias.
-The philosopher describes a moral dilemma. | الفيلسوف بيوصف معضلة أخلاقية. | Der Philosoph beschreibt ein moralisches Dilemma. | De filosoof beschrijft een moreel dilemma. | El filósofo describe un dilema moral.
+Whoever has a conscience cannot justify that. | اللي عنده ضمير ما يقدرش يبرر ده. | Wer ein Gewissen hat, kann das nicht rechtfertigen. | Wie een geweten heeft, kan dat niet rechtvaardigen. | Den som har ett samvete kan inte rättfärdiga det.
+Freedom without responsibility has consequences. | الحرية من غير مسؤولية ليها عواقب. | Freiheit ohne Verantwortung hat Folgen. | Vrijheid zonder verantwoordelijkheid heeft gevolgen. | Frihet utan ansvar får konsekvenser.
+The philosopher describes a moral dilemma. | الفيلسوف بيوصف معضلة أخلاقية. | Der Philosoph beschreibt ein moralisches Dilemma. | De filosoof beschrijft een moreel dilemma. | Filosofen beskriver ett moraliskt dilemma.
 """,
         "grammar": {
             "de": G(("Complex subordinate clauses", "الجمل الفرعية المركبة"),
@@ -88,32 +88,32 @@ The philosopher describes a moral dilemma. | الفيلسوف بيوصف معض�
                      "تراكيب مفيدة للجمل الهولندية المركبة:\n- wie ..., (die) ...: Wie een geweten heeft, kan dat niet rechtvaardigen.\n- wat بعد alles وniets وiets: Alles wat hij zegt, ...\n- hoe ... hoe/des te: Hoe langer ik nadenk, hoe onzekerder ik word.\n- zonder dat / in plaats van te / alsof: Hij doet alsof hij niets weet.\n\nمجموعة الأفعال في الآخر ممكن تيجي بأي ترتيب: ..., dat hij het had moeten weten."),
                     [("___ een geweten heeft, kan dat niet rechtvaardigen.", "Wie", "wie"), ("Alles ___ hij zegt, klopt.", "wat", "wat"),
                      ("Hoe langer ik nadenk, ___ onzekerder ik word.", "hoe", "hoe"), ("Hij doet ___ hij niets weet. (as if)", "alsof", "alsof")]),
-            "es": G(("Complex subordinate clauses", "الجمل الفرعية المركبة"),
-                    ("Patterns for complex Spanish sentences:\n- quien / el que: Quien tiene conciencia no puede justificarlo.\n- lo que: Todo lo que dice es verdad.\n- cuanto más ..., más ...: Cuanto más lo pienso, más dudas tengo.\n- sin que / como si + subjunctive: Lo hizo sin que nadie lo supiera. Actúa como si no supiera nada.\n\nSubjunctive after verbs of wishing, doubt and emotion is essential at C1.",
-                     "تراكيب للجمل الإسبانية المركبة:\n- quien / el que: Quien tiene conciencia no puede justificarlo.\n- lo que: Todo lo que dice es verdad.\n- cuanto más ...، más ...: Cuanto más lo pienso, más dudas tengo.\n- sin que / como si + subjuntivo: Lo hizo sin que nadie lo supiera. Actúa como si no supiera nada.\n\nوالـ subjuntivo بعد أفعال الأمنية والشك والمشاعر أساسي في C1."),
-                    [("___ tiene conciencia no puede justificarlo.", "Quien", "quien"), ("Todo lo ___ dice es verdad.", "que", "que"),
-                     ("Cuanto ___ lo pienso, más dudas tengo.", "más", "más"), ("Actúa como si no ___ nada. (saber)", "supiera", "saber")]),
+            "sv": {"title": ("Complex subordinate clauses", "الجمل التابعة المعقدة"),
+ "text": ("den som / det som = whoever, whatever: Den som har ett samvete kan inte rättfärdiga det.\n\nvilket refers back to a whole clause: Han kom inte, vilket förvånade alla.\n\nIn every subordinate clause, adverbs like inte, aldrig, alltid come before the finite verb: ... som aldrig har ljugit. When several clauses are stacked, each keeps this order.",
+          "den som / det som = اللي (أي حد/أي حاجة): Den som har ett samvete kan inte rättfärdiga det (اللي عنده ضمير ميقدرش يبرر ده).\n\nvilket بترجع على الجملة كلها: Han kom inte, vilket förvånade alla (مجاش، وده فاجئ الكل).\n\nفي كل جملة تابعة، ظروف زي inte وaldrig وalltid بتيجي قبل الفعل: ... som aldrig har ljugit."),
+ "exercises": [("___ som har ett samvete kan inte rättfärdiga det.", "Den", "den som"), ("Han kom inte, ___ förvånade alla.", "vilket", "vilket"),
+               ("... som ___ har ljugit. (never)", "aldrig", "aldrig"), ("Frihet utan ansvar får ___.", "konsekvenser", "konsekvens")]},
         },
     },
     {
         "key": "u03", "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
         "words": """
-negotiation | n | negotiation | مفاوضة | die Verhandlung, Verhandlungen | de onderhandeling, onderhandelingen | la negociación, negociaciones
-client | n | client | عميل | der Kunde, Kunden | de klant, klanten | el cliente, clientes
-offer_n | n | offer, quote | عرض سعر | das Angebot, Angebote | de offerte, offertes | la oferta, ofertas
-deadline | n | deadline | ميعاد التسليم | die Frist, Fristen | de deadline, deadlines | el plazo, plazos
-delivery | n | delivery | توصيل | die Lieferung, Lieferungen | de levering, leveringen | la entrega, entregas
-invoice | n | invoice | فاتورة | die Rechnung, Rechnungen | de factuur, facturen | la factura, facturas
-compromise | n | compromise | حل وسط | der Kompromiss, Kompromisse | het compromis, compromissen | el compromiso, compromisos
-condition | n | condition (of contract) | شرط | die Bedingung, Bedingungen | de voorwaarde, voorwaarden | la condición, condiciones
-take_into_account | phr | to take into account | ياخد في الاعتبار | berücksichtigen | rekening houden met | tener en cuenta
-make_decision | phr | to make a decision | ياخد قرار | eine Entscheidung treffen | een beslissing nemen | tomar una decisión
-take_measures | phr | to take measures | ياخد إجراءات | Maßnahmen ergreifen | maatregelen nemen | tomar medidas
+negotiation | n | negotiation | مفاوضة | die Verhandlung, Verhandlungen | de onderhandeling, onderhandelingen | en förhandling, förhandlingar
+client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en klient, klienter
+offer_n | n | offer, quote | عرض سعر | das Angebot, Angebote | de offerte, offertes | en offert, offerter
+deadline | n | deadline | ميعاد التسليم | die Frist, Fristen | de deadline, deadlines | en tidsfrist, tidsfrister
+delivery | n | delivery | توصيل | die Lieferung, Lieferungen | de levering, leveringen | en leverans, leveranser
+invoice | n | invoice | فاتورة | die Rechnung, Rechnungen | de factuur, facturen | en faktura, fakturor
+compromise | n | compromise | حل وسط | der Kompromiss, Kompromisse | het compromis, compromissen | en kompromiss, kompromisser
+condition | n | condition (of contract) | شرط | die Bedingung, Bedingungen | de voorwaarde, voorwaarden | ett villkor, villkor
+take_into_account | phr | to take into account | ياخد في الاعتبار | berücksichtigen | rekening houden met | ta hänsyn till
+make_decision | phr | to make a decision | ياخد قرار | eine Entscheidung treffen | een beslissing nemen | fatta ett beslut
+take_measures | phr | to take measures | ياخد إجراءات | Maßnahmen ergreifen | maatregelen nemen | vidta åtgärder
 """,
         "sentences": """
-We have to make a decision before the deadline. | لازم ناخد قرار قبل ميعاد التسليم. | Wir müssen vor Ablauf der Frist eine Entscheidung treffen. | We moeten voor de deadline een beslissing nemen. | Tenemos que tomar una decisión antes del plazo.
-We will take your wishes into account. | هناخد طلباتك في الاعتبار. | Wir werden Ihre Wünsche berücksichtigen. | We zullen rekening houden met uw wensen. | Tendremos en cuenta sus deseos.
-After long negotiations we found a compromise. | بعد مفاوضات طويلة لقينا حل وسط. | Nach langen Verhandlungen haben wir einen Kompromiss gefunden. | Na lange onderhandelingen hebben we een compromis gevonden. | Tras largas negociaciones encontramos un compromiso.
+We have to make a decision before the deadline. | لازم ناخد قرار قبل ميعاد التسليم. | Wir müssen vor Ablauf der Frist eine Entscheidung treffen. | We moeten voor de deadline een beslissing nemen. | Vi måste fatta ett beslut innan tidsfristen går ut.
+We will take your wishes into account. | هناخد طلباتك في الاعتبار. | Wir werden Ihre Wünsche berücksichtigen. | We zullen rekening houden met uw wensen. | Vi kommer att ta hänsyn till era önskemål.
+After long negotiations we found a compromise. | بعد مفاوضات طويلة لقينا حل وسط. | Nach langen Verhandlungen haben wir einen Kompromiss gefunden. | Na lange onderhandelingen hebben we een compromis gevonden. | Efter långa förhandlingar hittade vi en kompromiss.
 """,
         "grammar": {
             "de": G(("Functional verb structures (Funktionsverbgefüge)", "التراكيب الفعلية الاسمية"),
@@ -126,32 +126,32 @@ After long negotiations we found a compromise. | بعد مفاوضات طويل�
                      "الهولندي الرسمي فيه تراكيب كتير ثابتة من اسم + فعل:\n- beslissen ← een beslissing nemen\n- vragen ← een vraag stellen\n- rekening houden met (ياخد في الاعتبار)\n- maatregelen nemen / treffen\n- invloed uitoefenen op\n- in aanmerking komen voor (يستحق / مؤهل لـ)\n\nلاحظ إن الهولندي بيستخدم nemen والألماني treffen: een beslissing nemen."),
                     [("een beslissing ___", "nemen", "nemen"), ("een vraag ___", "stellen", "stellen"),
                      ("rekening ___ met", "houden", "houden"), ("invloed ___ op", "uitoefenen", "uitoefenen")]),
-            "es": G(("Verb + noun collocations", "تراكيب فعل واسم"),
-                    ("Formal Spanish likes verb + noun collocations:\n- decidir → tomar una decisión\n- preguntar → hacer una pregunta\n- considerar → tener en cuenta\n- actuar → tomar medidas\n- influir → ejercer influencia sobre\n- aplicar → poner en práctica\n\nSpanish uses tomar where German uses treffen and Dutch nemen.",
-                     "الإسباني الرسمي بيحب تراكيب الفعل + الاسم:\n- decidir ← tomar una decisión\n- preguntar ← hacer una pregunta\n- considerar ← tener en cuenta\n- actuar ← tomar medidas\n- influir ← ejercer influencia sobre\n- aplicar ← poner en práctica\n\nالإسباني بيستخدم tomar مكان treffen في الألماني وnemen في الهولندي."),
-                    [("___ una decisión", "tomar", "tomar"), ("___ una pregunta", "hacer", "hacer"),
-                     ("tener en ___", "cuenta", "cuenta"), ("poner en ___", "práctica", "práctica")]),
+            "sv": {"title": ("Verb + noun collocations", "تركيبات فعل + اسم"),
+ "text": ("Formal Swedish uses fixed verb + noun pairs instead of a single verb: fatta ett beslut (make a decision), vidta åtgärder (take measures), ta hänsyn till (take into account), ställa krav (make demands), dra slutsatser (draw conclusions), komma överens (agree).\n\nThe verb is fixed: you fattar a decision, you never gör it.",
+          "السويدي الرسمي بيستخدم أزواج ثابتة فعل + اسم بدل فعل واحد: fatta ett beslut (ياخد قرار)، vidta åtgärder (ياخد إجراءات)، ta hänsyn till (يراعي)، ställa krav (يحط شروط)، dra slutsatser (يستنتج)، komma överens (يتفقوا).\n\nالفعل ثابت: بتقول fatta ett beslut ومتقولش göra ett beslut."),
+ "exercises": [("Vi måste ___ ett beslut. (make)", "fatta", "fatta ett beslut"), ("Vi kommer att ta ___ till era önskemål.", "hänsyn", "ta hänsyn till"),
+               ("Regeringen ___ åtgärder. (take)", "vidtar", "vidta"), ("Efter långa förhandlingar hittade vi en ___.", "kompromiss", "kompromiss")]},
         },
     },
     {
         "key": "u04", "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
         "words": """
-parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | el parlamento, parlamentos
-policy | n | policy | سياسة | die Politik | het beleid | la política, políticas
-union | n | union | اتحاد | die Union, Unionen | de unie, unies | la unión, uniones
-member_state | n | member state | دولة عضو | der Mitgliedstaat, Mitgliedstaaten | de lidstaat, lidstaten | el Estado miembro, Estados miembros
-legislation | n | legislation | تشريع | die Gesetzgebung | de wetgeving | la legislación
-spokesperson | n | spokesperson | متحدث رسمي | der Sprecher, Sprecher | de woordvoerder, woordvoerders | el portavoz, portavoces
-opposition | n | opposition | معارضة | die Opposition, Oppositionen | de oppositie, opposities | la oposición, oposiciones
-majority | n | majority | أغلبية | die Mehrheit, Mehrheiten | de meerderheid, meerderheden | la mayoría, mayorías
-coalition | n | coalition | ائتلاف | die Koalition, Koalitionen | de coalitie, coalities | la coalición, coaliciones
-reject | v | to reject | يرفض | ablehnen | verwerpen | rechazar
-treaty | n | treaty | معاهدة | der Vertrag, Verträge | het verdrag, verdragen | el tratado, tratados
+parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | ett parlament, parlament
+policy | n | policy | سياسة | die Politik | het beleid | en policy, policyer
+union | n | union | اتحاد | die Union, Unionen | de unie, unies | en union, unioner
+member_state | n | member state | دولة عضو | der Mitgliedstaat, Mitgliedstaaten | de lidstaat, lidstaten | en medlemsstat, medlemsstater
+legislation | n | legislation | تشريع | die Gesetzgebung | de wetgeving | en lagstiftning
+spokesperson | n | spokesperson | متحدث رسمي | der Sprecher, Sprecher | de woordvoerder, woordvoerders | en talesperson, talespersoner
+opposition | n | opposition | معارضة | die Opposition, Oppositionen | de oppositie, opposities | en opposition, oppositioner
+majority | n | majority | أغلبية | die Mehrheit, Mehrheiten | de meerderheid, meerderheden | en majoritet, majoriteter
+coalition | n | coalition | ائتلاف | die Koalition, Koalitionen | de coalitie, coalities | en koalition, koalitioner
+reject | v | to reject | يرفض | ablehnen | verwerpen | förkasta
+treaty | n | treaty | معاهدة | der Vertrag, Verträge | het verdrag, verdragen | ett fördrag, fördrag
 """,
         "sentences": """
-The spokesperson said the majority had rejected the law. | المتحدث الرسمي قال إن الأغلبية رفضت القانون. | Der Sprecher sagte, die Mehrheit habe das Gesetz abgelehnt. | De woordvoerder zei dat de meerderheid de wet had verworpen. | El portavoz dijo que la mayoría había rechazado la ley.
-Every member state must sign the treaty. | كل دولة عضو لازم تمضي على المعاهدة. | Jeder Mitgliedstaat muss den Vertrag unterzeichnen. | Elke lidstaat moet het verdrag ondertekenen. | Cada Estado miembro debe firmar el tratado.
-The coalition needs the opposition. | الائتلاف محتاج المعارضة. | Die Koalition braucht die Opposition. | De coalitie heeft de oppositie nodig. | La coalición necesita a la oposición.
+The spokesperson said the majority had rejected the law. | المتحدث الرسمي قال إن الأغلبية رفضت القانون. | Der Sprecher sagte, die Mehrheit habe das Gesetz abgelehnt. | De woordvoerder zei dat de meerderheid de wet had verworpen. | Talespersonen sa att majoriteten hade förkastat lagen.
+Every member state must sign the treaty. | كل دولة عضو لازم تمضي على المعاهدة. | Jeder Mitgliedstaat muss den Vertrag unterzeichnen. | Elke lidstaat moet het verdrag ondertekenen. | Varje medlemsstat måste underteckna fördraget.
+The coalition needs the opposition. | الائتلاف محتاج المعارضة. | Die Koalition braucht die Opposition. | De coalitie heeft de oppositie nodig. | Koalitionen behöver oppositionen.
 """,
         "grammar": {
             "de": G(("Konjunktiv I in reporting", "Konjunktiv I في نقل الأخبار"),
@@ -164,32 +164,32 @@ The coalition needs the opposition. | الائتلاف محتاج المعارض
                      "الأخبار الهولندية بتستخدم جمل dat، وzou للادعاءات اللي مش متأكدة، وأفعال نقل كتير:\n- Volgens de woordvoerder heeft de meerderheid de wet verworpen.\n- De minister zou op de hoogte zijn geweest. (= بيقولوا إنه كان عارف)\n- أفعال: benadrukken (يأكّد)، toegeven (يعترف)، ontkennen (ينكر)، stellen (يقرر)، verklaren\n\nوzou + مصدر هي طريقة الهولندي عشان يبعد نفسه، قريبة من Konjunktiv I الألماني."),
                     [("De minister ___ op de hoogte zijn geweest. (reportedly)", "zou", "zullen"), ("___ de woordvoerder is dat niet waar. (according to)", "Volgens", "volgens"),
                      ("Hij ___ dat hij fouten had gemaakt. (admitted, toegeven)", "gaf", "toegeven"), ("Ze ___ alles. (denied, ontkennen)", "ontkende", "ontkennen")]),
-            "es": G(("Reporting in the news", "نقل الكلام في الأخبار"),
-                    ("Spanish news uses reported speech with tense shift and the conditional for unconfirmed information (condicional de rumor):\n- El portavoz afirmó que la mayoría había rechazado la ley.\n- Según fuentes oficiales, el ministro habría conocido los hechos. (= reportedly)\n- Reporting verbs: subrayar, admitir, negar (+ subjunctive when negated: negó que fuera cierto), declarar, señalar.",
-                     "الأخبار الإسبانية بتستخدم الكلام المنقول مع رجوع الأزمنة، والـ condicional للمعلومات اللي مش متأكدة (condicional de rumor):\n- El portavoz afirmó que la mayoría había rechazado la ley.\n- Según fuentes oficiales, el ministro habría conocido los hechos. (= بيقولوا)\n- أفعال النقل: subrayar، admitir، negar (+ subjuntivo مع النفي: negó que fuera cierto)، declarar، señalar."),
-                    [("Afirmó que la mayoría ___ rechazado la ley.", "había", "haber"), ("El ministro ___ conocido los hechos. (reportedly)", "habría", "haber"),
-                     ("Negó que ___ cierto. (ser)", "fuera", "ser"), ("___ fuentes oficiales, ... (according to)", "Según", "según")]),
+            "sv": {"title": ("Reporting in the news", "النقل في الأخبار"),
+ "text": ("News Swedish keeps distance with:\n\nenligt + source: Enligt talespersonen har majoriteten förkastat lagen.\nska ha + supine = reportedly: Ministern ska ha sagt att ...\nuppges / sägs + infinitive: Fem personer uppges vara skadade.\n\nReported statements use att and backshift: Hon sa att majoriteten hade förkastat lagen.",
+          "الأخبار السويدي بتحافظ على المسافة بـ:\n\nenligt + المصدر: Enligt talespersonen har majoriteten förkastat lagen.\nska ha + supinum = بيقال إن: Ministern ska ha sagt att ... (الوزير بيقال إنه قال ...).\nuppges / sägs + مصدر: Fem personer uppges vara skadade (بيقال إن خمسة اتصابوا).\n\nوالكلام المنقول بـ att ورجوع الزمن: Hon sa att majoriteten hade förkastat lagen."),
+ "exercises": [("___ talespersonen har lagen förkastats. (according to)", "Enligt", "enligt"), ("Ministern ska ___ sagt det.", "ha", "ska ha"),
+               ("Fem personer ___ vara skadade. (are reported)", "uppges", "uppges"), ("Varje medlemsstat måste ___ fördraget. (sign)", "underteckna", "underteckna")]},
         },
     },
     {
         "key": "u05", "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
         "words": """
-evidence | n | evidence | دليل | der Nachweis, Nachweise | het bewijs, bewijzen | la evidencia, evidencias
-method | n | method | منهج | die Methode, Methoden | de methode, methodes | el método, métodos
-sample | n | sample (study) | عينة | die Stichprobe, Stichproben | de steekproef, steekproeven | la muestra, muestras
-correlation | n | correlation | ارتباط | der Zusammenhang, Zusammenhänge | het verband, verbanden | la correlación, correlaciones
-significant | adj | significant | ملحوظ | erheblich | aanzienlijk | significativo
-presumably | adv | presumably | على الأرجح | vermutlich | vermoedelijk | presumiblemente
-apparently | adv | apparently | على ما يبدو | anscheinend | blijkbaar | al parecer
-tend_to | v | to tend to | يميل إلى | dazu neigen | geneigd zijn | tender a
-suggest_indicate | v | to suggest, indicate | يشير إلى | darauf hindeuten | erop wijzen | indicar
-assumption | n | assumption | افتراض | die Annahme, Annahmen | de aanname, aannames | la suposición, suposiciones
-limitation | n | limitation | قصور | die Einschränkung, Einschränkungen | de beperking, beperkingen | la limitación, limitaciones
+evidence | n | evidence | دليل | der Nachweis, Nachweise | het bewijs, bewijzen | ett belägg, belägg
+method | n | method | منهج | die Methode, Methoden | de methode, methodes | en metod, metoder
+sample | n | sample (study) | عينة | die Stichprobe, Stichproben | de steekproef, steekproeven | ett urval, urval
+correlation | n | correlation | ارتباط | der Zusammenhang, Zusammenhänge | het verband, verbanden | ett samband, samband
+significant | adj | significant | ملحوظ | erheblich | aanzienlijk | betydande
+presumably | adv | presumably | على الأرجح | vermutlich | vermoedelijk | antagligen
+apparently | adv | apparently | على ما يبدو | anscheinend | blijkbaar | tydligen
+tend_to | v | to tend to | يميل إلى | dazu neigen | geneigd zijn | tendera att
+suggest_indicate | v | to suggest, indicate | يشير إلى | darauf hindeuten | erop wijzen | tyda på
+assumption | n | assumption | افتراض | die Annahme, Annahmen | de aanname, aannames | ett antagande, antaganden
+limitation | n | limitation | قصور | die Einschränkung, Einschränkungen | de beperking, beperkingen | en begränsning, begränsningar
 """,
         "sentences": """
-The results suggest a correlation. | النتايج بتشير إلى ارتباط. | Die Ergebnisse deuten auf einen Zusammenhang hin. | De resultaten wijzen op een verband. | Los resultados indican una correlación.
-The sample was apparently too small. | العينة على ما يبدو كانت صغيرة أوي. | Die Stichprobe war anscheinend zu klein. | De steekproef was blijkbaar te klein. | Al parecer, la muestra era demasiado pequeña.
-This is presumably not the only cause. | ده على الأرجح مش السبب الوحيد. | Das ist vermutlich nicht die einzige Ursache. | Dat is vermoedelijk niet de enige oorzaak. | Presumiblemente no es la única causa.
+The results suggest a correlation. | النتايج بتشير إلى ارتباط. | Die Ergebnisse deuten auf einen Zusammenhang hin. | De resultaten wijzen op een verband. | Resultaten tyder på ett samband.
+The sample was apparently too small. | العينة على ما يبدو كانت صغيرة أوي. | Die Stichprobe war anscheinend zu klein. | De steekproef was blijkbaar te klein. | Urvalet var tydligen för litet.
+This is presumably not the only cause. | ده على الأرجح مش السبب الوحيد. | Das ist vermutlich nicht die einzige Ursache. | Dat is vermoedelijk niet de enige oorzaak. | Detta är antagligen inte den enda orsaken.
 """,
         "grammar": {
             "de": G(("Hedging and stance", "التحفظ والموقف"),
@@ -202,32 +202,32 @@ This is presumably not the only cause. | ده على الأرجح مش السب�
                      "أدوات التحفظ في الهولندي:\n- ظروف: vermoedelijk، waarschijnlijk، blijkbaar، kennelijk، mogelijk\n- أفعال: lijken te، schijnen te، erop wijzen dat، doen vermoeden\n- zou/zouden: Dat zou kunnen betekenen dat ...\n- عبارات غير شخصية: Het is aannemelijk dat ... Het valt niet uit te sluiten dat ..."),
                     [("Dat ___ kunnen betekenen dat ...", "zou", "zullen"), ("De resultaten wijzen ___ een verband.", "op", "op"),
                      ("Het valt niet uit te ___ dat ...", "sluiten", "sluiten"), ("Hij ___ moe te zijn. (lijken)", "lijkt", "lijken")]),
-            "es": G(("Hedging and stance", "التحفظ والموقف"),
-                    ("Spanish hedging tools:\n- adverbs: presumiblemente, probablemente, al parecer, aparentemente, posiblemente\n- verbs: parecer, indicar, sugerir, apuntar a\n- the conditional: Esto podría significar que ...\n- impersonal + subjunctive: Es posible que ... / No se puede descartar que haya ...\n- Es probable que + subjunctive; but Es evidente que + indicative.",
-                     "أدوات التحفظ في الإسباني:\n- ظروف: presumiblemente، probablemente، al parecer، aparentemente، posiblemente\n- أفعال: parecer، indicar، sugerir، apuntar a\n- الـ condicional: Esto podría significar que ...\n- عبارات غير شخصية + subjuntivo: Es posible que ... / No se puede descartar que haya ...\n- Es probable que + subjuntivo؛ بس Es evidente que + indicativo."),
-                    [("Esto ___ significar que ... (poder, cond.)", "podría", "poder"), ("Es posible que ___ otra causa. (haber, subj.)", "haya", "haber"),
-                     ("Los datos ___ a una correlación. (apuntar)", "apuntan", "apuntar"), ("Es evidente que ___ un problema. (haber, ind.)", "hay", "haber")]),
+            "sv": {"title": ("Hedging and stance", "التحفظ وإبداء الموقف"),
+ "text": ("Careful writing avoids too strong claims: antagligen (presumably), tydligen (apparently), troligen (probably), torde (formal: is likely to), verkar / tycks (seems).\n\nResultaten tyder på ett samband (suggest). Det verkar som om urvalet var för litet.\n\nStance: Jag menar att ..., Enligt min mening ..., Det är rimligt att anta att ...",
+          "الكتابة الحذرة بتتجنب الكلام القاطع: antagligen (على الأرجح)، tydligen (على ما يبدو)، troligen (غالبًا)، torde (رسمي: يُرجّح)، verkar / tycks (يبان).\n\nResultaten tyder på ett samband (النتايج بتشير لعلاقة). Det verkar som om urvalet var för litet.\n\nإبداء الرأي: Jag menar att ...، Enligt min mening ...، Det är rimligt att anta att ..."),
+ "exercises": [("Resultaten ___ på ett samband. (suggest)", "tyder", "tyda på"), ("Urvalet var ___ för litet. (apparently)", "tydligen", "tydligen"),
+               ("Det ___ som om urvalet var för litet. (seems)", "verkar", "verka"), ("Detta är ___ inte den enda orsaken. (presumably)", "antagligen", "antagligen")]},
         },
     },
     {
         "key": "u06", "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
         "words": """
-scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | la escena, escenas
-plot | n | plot | حبكة | die Handlung, Handlungen | de plot, plots | la trama, tramas
-narrator | n | narrator | راوي | der Erzähler, Erzähler | de verteller, vertellers | el narrador, narradores
-protagonist | n | protagonist | بطل القصة | der Protagonist, Protagonisten | de hoofdpersoon, hoofdpersonen | el protagonista, protagonistas
-metaphor | n | metaphor | استعارة | die Metapher, Metaphern | de metafoor, metaforen | la metáfora, metáforas
-irony | n | irony | سخرية | die Ironie | de ironie | la ironía
-tension | n | tension, suspense | توتر / تشويق | die Spannung, Spannungen | de spanning, spanningen | la tensión, tensiones
-subtle | adj | subtle | خفي | subtil | subtiel | sutil
-depict | v | to depict | يصوّر | darstellen | uitbeelden | retratar
-director | n | film director | مخرج | der Regisseur, Regisseure | de regisseur, regisseurs | el director de cine, directores de cine
-moving | adj | moving | مؤثر | ergreifend | ontroerend | conmovedor
+scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | en scen, scener
+plot | n | plot | حبكة | die Handlung, Handlungen | de plot, plots | en handling, handlingar
+narrator | n | narrator | راوي | der Erzähler, Erzähler | de verteller, vertellers | en berättare, berättare
+protagonist | n | protagonist | بطل القصة | der Protagonist, Protagonisten | de hoofdpersoon, hoofdpersonen | en huvudperson, huvudpersoner
+metaphor | n | metaphor | استعارة | die Metapher, Metaphern | de metafoor, metaforen | en metafor, metaforer
+irony | n | irony | سخرية | die Ironie | de ironie | en ironi
+tension | n | tension, suspense | توتر / تشويق | die Spannung, Spannungen | de spanning, spanningen | en spänning, spänningar
+subtle | adj | subtle | خفي | subtil | subtiel | subtil
+depict | v | to depict | يصوّر | darstellen | uitbeelden | skildra
+director | n | film director | مخرج | der Regisseur, Regisseure | de regisseur, regisseurs | en regissör, regissörer
+moving | adj | moving | مؤثر | ergreifend | ontroerend | gripande
 """,
         "sentences": """
-The director depicts the war with subtle irony. | المخرج بيصوّر الحرب بسخرية خفية. | Der Regisseur stellt den Krieg mit subtiler Ironie dar. | De regisseur beeldt de oorlog uit met subtiele ironie. | El director retrata la guerra con una ironía sutil.
-The tension rises from scene to scene. | التشويق بيزيد من مشهد لمشهد. | Die Spannung steigt von Szene zu Szene. | De spanning stijgt van scène tot scène. | La tensión aumenta de escena en escena.
-The narrator is not the protagonist. | الراوي مش بطل القصة. | Der Erzähler ist nicht der Protagonist. | De verteller is niet de hoofdpersoon. | El narrador no es el protagonista.
+The director depicts the war with subtle irony. | المخرج بيصوّر الحرب بسخرية خفية. | Der Regisseur stellt den Krieg mit subtiler Ironie dar. | De regisseur beeldt de oorlog uit met subtiele ironie. | Regissören skildrar kriget med subtil ironi.
+The tension rises from scene to scene. | التشويق بيزيد من مشهد لمشهد. | Die Spannung steigt von Szene zu Szene. | De spanning stijgt van scène tot scène. | Spänningen stiger från scen till scen.
+The narrator is not the protagonist. | الراوي مش بطل القصة. | Der Erzähler ist nicht der Protagonist. | De verteller is niet de hoofdpersoon. | Berättaren är inte huvudpersonen.
 """,
         "grammar": {
             "de": G(("Stylistic devices", "الأدوات البلاغية"),
@@ -240,32 +240,32 @@ The narrator is not the protagonist. | الراوي مش بطل القصة. | De
                      "أسماء الأدوات بالهولندي:\n- de metafoor: Het leven is een reis.\n- de vergelijking (تشبيه): sterk als een beer\n- de herhaling / anafoor\n- de ironie، de retorische vraag\n- قلب الترتيب للتأكيد: Die film heb ik niet begrepen.\n\nعبارات مفيدة: De schrijver gebruikt ... om ... te ...؛ Daardoor wordt ... benadrukt."),
                     [("sterk ___ een beer (simile)", "als", "als"), ("De schrijver gebruikt ironie ___ kritiek te geven.", "om", "om"),
                      ("Daardoor ___ de spanning benadrukt.", "wordt", "worden"), ("Het leven is een reis: een ___", "metafoor", "metafoor")]),
-            "es": G(("Stylistic devices", "الأدوات البلاغية"),
-                    ("Naming devices in Spanish:\n- la metáfora: La vida es un viaje.\n- el símil / la comparación: fuerte como un oso\n- la anáfora, la repetición\n- la ironía, la pregunta retórica\n- fronting with a pronoun for emphasis: Esa película no la entendí.\n\nUseful phrases: El autor utiliza ... para ...; De este modo se subraya ...",
-                     "أسماء الأدوات بالإسباني:\n- la metáfora: La vida es un viaje.\n- el símil / la comparación (تشبيه): fuerte como un oso\n- la anáfora، la repetición\n- la ironía، la pregunta retórica\n- تقديم المفعول مع ضمير للتأكيد: Esa película no la entendí.\n\nعبارات مفيدة: El autor utiliza ... para ...؛ De este modo se subraya ..."),
-                    [("fuerte ___ un oso (simile)", "como", "como"), ("Esa película no ___ entendí. (pronoun)", "la", "la"),
-                     ("El autor utiliza la ironía ___ criticar.", "para", "para"), ("De este modo se ___ la tensión. (subrayar)", "subraya", "subrayar")]),
+            "sv": {"title": ("Stylistic devices", "الأدوات الأسلوبية"),
+ "text": ("Swedish writers move words to the front for emphasis; the verb still comes second: Med subtil ironi skildrar regissören kriget.\n\nCommon devices: metafor (metaphor), liknelse (simile: som en ...), ironi, upprepning (repetition), kontrast.\n\nNarratives switch to the present for drama (historiskt presens): Plötsligt öppnas dörren.",
+          "الكتّاب السويديين بيقدّموا كلمات للأول للتأكيد، والفعل برضه تاني: Med subtil ironi skildrar regissören kriget.\n\nأدوات مشهورة: metafor (استعارة)، liknelse (تشبيه: som en ...)، ironi، upprepning (تكرار)، kontrast.\n\nالحكي ساعات بيتحول للمضارع عشان الدراما: Plötsligt öppnas dörren (فجأة الباب بيتفتح)."),
+ "exercises": [("Med subtil ironi ___ regissören kriget. (skildra)", "skildrar", "skildra"), ("Spänningen ___ från scen till scen. (stiga)", "stiger", "stiga"),
+               ("Berättaren är inte ___. (the protagonist)", "huvudpersonen", "huvudperson"), ("Han var stark ___ en björn. (like)", "som", "som")]},
         },
     },
     {
         "key": "u07", "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
         "words": """
-identity | n | identity | هوية | die Identität, Identitäten | de identiteit, identiteiten | la identidad, identidades
-belonging | n | belonging | انتماء | die Zugehörigkeit | het erbij horen | la pertenencia
-homeland | n | homeland | وطن | die Heimat | het vaderland | la patria, patrias
-integration | n | integration | اندماج | die Integration | de integratie | la integración
-emigrate | v | to emigrate | يهاجر | auswandern | emigreren | emigrar
-residence_permit | n | residence permit | إقامة | die Aufenthaltserlaubnis | de verblijfsvergunning, verblijfsvergunningen | el permiso de residencia, permisos de residencia
-diversity | n | diversity | تنوع | die Vielfalt | de diversiteit | la diversidad
-homesickness | n | homesickness | حنين للوطن | das Heimweh | het heimwee | la nostalgia
-roots | n | roots | جذور | die Wurzel, Wurzeln | de wortel, wortels | la raíz, raíces
-whereas | conj | whereas | في حين إن | während | terwijl | mientras que
-insofar_as | conj | insofar as | بقدر ما | insofern | voor zover | en la medida en que
+identity | n | identity | هوية | die Identität, Identitäten | de identiteit, identiteiten | en identitet, identiteter
+belonging | n | belonging | انتماء | die Zugehörigkeit | het erbij horen | en tillhörighet
+homeland | n | homeland | وطن | die Heimat | het vaderland | ett hemland, hemländer
+integration | n | integration | اندماج | die Integration | de integratie | en integration
+emigrate | v | to emigrate | يهاجر | auswandern | emigreren | utvandra
+residence_permit | n | residence permit | إقامة | die Aufenthaltserlaubnis | de verblijfsvergunning, verblijfsvergunningen | ett uppehållstillstånd, uppehållstillstånd
+diversity | n | diversity | تنوع | die Vielfalt | de diversiteit | en mångfald
+homesickness | n | homesickness | حنين للوطن | das Heimweh | het heimwee | en hemlängtan
+roots | n | roots | جذور | die Wurzel, Wurzeln | de wortel, wortels | en rot, rötter
+whereas | conj | whereas | في حين إن | während | terwijl | medan
+insofar_as | conj | insofar as | بقدر ما | insofern | voor zover | i den mån
 """,
         "sentences": """
-My roots are in Egypt, whereas my children feel Dutch. | جذوري في مصر، في حين إن ولادي حاسين إنهم هولنديين. | Meine Wurzeln liegen in Ägypten, während meine Kinder sich als Niederländer fühlen. | Mijn wortels liggen in Egypte, terwijl mijn kinderen zich Nederlands voelen. | Mis raíces están en Egipto, mientras que mis hijos se sienten neerlandeses.
-Homesickness is part of my identity. | الحنين للوطن جزء من هويتي. | Heimweh ist Teil meiner Identität. | Heimwee hoort bij mijn identiteit. | La nostalgia forma parte de mi identidad.
-Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfalt bereichert eine Gesellschaft. | Diversiteit verrijkt een samenleving. | La diversidad enriquece una sociedad.
+My roots are in Egypt, whereas my children feel Dutch. | جذوري في مصر، في حين إن ولادي حاسين إنهم هولنديين. | Meine Wurzeln liegen in Ägypten, während meine Kinder sich als Niederländer fühlen. | Mijn wortels liggen in Egypte, terwijl mijn kinderen zich Nederlands voelen. | Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.
+Homesickness is part of my identity. | الحنين للوطن جزء من هويتي. | Heimweh ist Teil meiner Identität. | Heimwee hoort bij mijn identiteit. | Hemlängtan är en del av min identitet.
+Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfalt bereichert eine Gesellschaft. | Diversiteit verrijkt een samenleving. | Mångfald berikar ett samhälle.
 """,
         "grammar": {
             "de": G(("Advanced connectors", "أدوات ربط متقدمة"),
@@ -278,32 +278,32 @@ Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfa
                      "أدوات ربط هولندية دقيقة:\n- terwijl / daarentegen: مقارنة: Ik blijf, terwijl hij emigreert.\n- voor zover: بقدر ما\n- mits / op voorwaarde dat: بشرط إن\n- doordat / door te: عن طريق، بسبب: Je leert door te spreken.\n- laat staan: ناهيك عن\n- althans، overigens، immers\n\nterwijl وmits وdoordat بياخدوا ترتيب الجملة الفرعية."),
                     [("Je leert door ___ spreken.", "te", "te"), ("Ik blijf, ___ hij emigreert. (whereas)", "terwijl", "terwijl"),
                      ("Ik kom, ___ het niet regent. (provided that)", "mits", "mits"), ("Hij spreekt geen Engels, laat ___ Nederlands.", "staan", "staan")]),
-            "es": G(("Advanced connectors", "أدوات ربط متقدمة"),
-                    ("Precise Spanish connectors:\n- mientras que / en cambio: contrast: Yo me quedo, mientras que él emigra.\n- en la medida en que: insofar as\n- siempre que / con tal de que + subjunctive: provided that\n- gerund for 'by': Se aprende hablando.\n- ni mucho menos / y mucho menos: let alone\n- de ahí que + subjunctive: hence\n- si bien: although (formal, + indicative)",
-                     "أدوات ربط إسبانية دقيقة:\n- mientras que / en cambio: مقارنة: Yo me quedo, mientras que él emigra.\n- en la medida en que: بقدر ما\n- siempre que / con tal de que + subjuntivo: بشرط إن\n- الـ gerundio بمعنى 'عن طريق': Se aprende hablando.\n- ni mucho menos / y mucho menos: ناهيك عن\n- de ahí que + subjuntivo: عشان كده\n- si bien: رغم إن (رسمي، + indicativo)"),
-                    [("Se aprende ___. (hablar, by)", "hablando", "hablar"), ("Yo me quedo, mientras ___ él emigra.", "que", "que"),
-                     ("Vengo siempre que no ___. (llover, subj.)", "llueva", "llover"), ("De ahí que ___ nostalgia. (tener, subj., él)", "tenga", "tener")]),
+            "sv": {"title": ("Advanced connectors", "أدوات ربط متقدمة"),
+ "text": ("medan = while, whereas: Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.\n\ni den mån = insofar as: i den mån det är möjligt.\n\nsåvida inte = unless; emellertid = however (formal); varvid = whereupon; därmed = thereby.\n\nmedan, i den mån and såvida start subordinate clauses; emellertid and därmed are adverbs.",
+          "medan = بينما: Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.\n\ni den mån = بقدر ما: i den mån det är möjligt.\n\nsåvida inte = إلا إذا؛ emellertid = ومع ذلك (رسمي)؛ varvid = وعندها؛ därmed = وبكده.\n\nmedan وi den mån وsåvida بيبدأوا جمل تابعة، وemellertid وdärmed ظروف."),
+ "exercises": [("Mina rötter finns i Egypten, ___ mina barn känner sig svenska. (whereas)", "medan", "medan"), ("i den ___ det är möjligt", "mån", "i den mån"),
+               ("Mångfald ___ ett samhälle. (berika)", "berikar", "berika"), ("Vi kommer, ___ det inte regnar. (unless)", "såvida", "såvida inte")]},
         },
     },
     {
         "key": "u08", "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
         "words": """
-joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | el chiste, chistes
-idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | la expresión idiomática, expresiones idiomáticas
-pun | n | pun | تلاعب بالألفاظ | das Wortspiel, Wortspiele | de woordspeling, woordspelingen | el juego de palabras, juegos de palabras
-sarcastic | adj | sarcastic | ساخر | sarkastisch | sarcastisch | sarcástico
-exaggerate | v | to exaggerate | يبالغ | übertreiben | overdrijven | exagerar
-tease | v | to tease | يغلّس على / يهزر مع | necken | plagen | tomar el pelo
-laugh_at | v | to laugh at | يضحك على | auslachen | uitlachen | reírse de
-punchline | n | punchline | قفلة النكتة | die Pointe, Pointen | de clou, clous | el remate, remates
-not_my_cup_of_tea | phr | not my cup of tea | مش بتاعي | nicht mein Ding | niet mijn ding | no es lo mío
-piece_of_cake | phr | a piece of cake | سهلة جدًا | ein Kinderspiel | een eitje | pan comido
-pull_someones_leg | phr | to pull someone's leg | يشتغل حد | jemanden auf den Arm nehmen | iemand voor de gek houden | tomarle el pelo a alguien
+joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
+idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | ett idiomatiskt uttryck
+pun | n | pun | تلاعب بالألفاظ | das Wortspiel, Wortspiele | de woordspeling, woordspelingen | en ordlek, ordlekar
+sarcastic | adj | sarcastic | ساخر | sarkastisch | sarcastisch | sarkastisk
+exaggerate | v | to exaggerate | يبالغ | übertreiben | overdrijven | överdriva
+tease | v | to tease | يغلّس على / يهزر مع | necken | plagen | retas
+laugh_at | v | to laugh at | يضحك على | auslachen | uitlachen | skratta åt
+punchline | n | punchline | قفلة النكتة | die Pointe, Pointen | de clou, clous | en poäng, poänger
+not_my_cup_of_tea | phr | not my cup of tea | مش بتاعي | nicht mein Ding | niet mijn ding | inte min grej
+piece_of_cake | phr | a piece of cake | سهلة جدًا | ein Kinderspiel | een eitje | en barnlek
+pull_someones_leg | phr | to pull someone's leg | يشتغل حد | jemanden auf den Arm nehmen | iemand voor de gek houden | driva med någon
 """,
         "sentences": """
-Are you pulling my leg? | إنت بتشتغلني؟ | Willst du mich auf den Arm nehmen? | Hou je me voor de gek? | ¿Me estás tomando el pelo?
-The exam was a piece of cake. | الامتحان كان سهل جدًا. | Die Prüfung war ein Kinderspiel. | Het examen was een eitje. | El examen fue pan comido.
-Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht mein Ding. | Opera is niet mijn ding. | La ópera no es lo mío.
+Are you pulling my leg? | إنت بتشتغلني؟ | Willst du mich auf den Arm nehmen? | Hou je me voor de gek? | Driver du med mig?
+The exam was a piece of cake. | الامتحان كان سهل جدًا. | Die Prüfung war ein Kinderspiel. | Het examen was een eitje. | Tentan var en barnlek.
+Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht mein Ding. | Opera is niet mijn ding. | Opera är inte min grej.
 """,
         "grammar": {
             "de": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
@@ -316,32 +316,32 @@ Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht
                      "تعبيرات هولندية تحفظها كقطعة واحدة:\n- Nu komt de aap uit de mouw. (دلوقتي الحقيقة بانت)\n- Dat is een eitje. (سهلة جدًا)\n- iemand voor de gek houden (يشتغل حد)\n- de kat uit de boom kijken (يستنى ويشوف)\n- duimen voor iemand (يتمنى له الحظ)\n- Ik snap er geen bal van. (عامية: مش فاهم أي حاجة)"),
                     [("Nu komt de aap uit de ___.", "mouw", "mouw"), ("Dat is een ___. (easy)", "eitje", "eitje"),
                      ("Hou je me voor de ___?", "gek", "gek"), ("de kat uit de ___ kijken", "boom", "boom")]),
-            "es": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
-                    ("Spanish idioms to learn as chunks:\n- ser pan comido (piece of cake)\n- tomar el pelo a alguien (pull someone's leg)\n- no tener pelos en la lengua (to speak one's mind)\n- estar en las nubes (to daydream)\n- costar un ojo de la cara (cost an arm and a leg)\n- meter la pata (to put your foot in it)\n\nThe verb conjugates: Siempre meto la pata.",
-                     "تعبيرات إسبانية تحفظها كقطعة واحدة:\n- ser pan comido (سهلة جدًا)\n- tomar el pelo a alguien (يشتغل حد)\n- no tener pelos en la lengua (بيقول اللي في دماغه)\n- estar en las nubes (سرحان)\n- costar un ojo de la cara (غالي جدًا)\n- meter la pata (يهبب الدنيا)\n\nوالفعل بيتصرّف: Siempre meto la pata."),
-                    [("El examen fue ___ comido.", "pan", "pan"), ("¿Me estás tomando el ___?", "pelo", "pelo"),
-                     ("Siempre ___ la pata. (yo, meter)", "meto", "meter"), ("Cuesta un ojo de la ___.", "cara", "cara")]),
+            "sv": {"title": ("Idiomatic expressions", "التعبيرات الاصطلاحية"),
+ "text": ("Swedish idioms you will hear: driva med någon (pull someone's leg), en barnlek (a piece of cake), inte min grej (not my thing), det är ingen ko på isen (no need to worry, literally: there's no cow on the ice), ana ugglor i mossen (smell a rat, literally: sense owls in the bog), lagom (just the right amount).\n\nUse them in informal speech; avoid them in formal writing.",
+          "تعبيرات سويدي هتسمعها: driva med någon (يهزر مع حد/يشتغله)، en barnlek (سهلة جدًا)، inte min grej (مش بتاعتي)، det är ingen ko på isen (مفيش داعي للقلق، حرفيًا: مفيش بقرة على التلج)، ana ugglor i mossen (يحس إن فيه حاجة غلط، حرفيًا: يحس بوم في المستنقع)، lagom (بالظبط على قد المطلوب).\n\nاستخدمها في الكلام العادي واتجنبها في الكتابة الرسمية."),
+ "exercises": [("Driver du ___ mig?", "med", "driva med"), ("Tentan var en ___. (piece of cake)", "barnlek", "barnlek"),
+               ("Opera är inte min ___.", "grej", "grej"), ("Det är ingen ko på ___.", "isen", "is")]},
         },
     },
     {
         "key": "u09", "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
         "words": """
-artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | la inteligencia artificial
-robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | el robot, robots
-algorithm | n | algorithm | خوارزمية | der Algorithmus, Algorithmen | het algoritme, algoritmes | el algoritmo, algoritmos
-risk | n | risk | خطر | das Risiko, Risiken | het risico, risico's | el riesgo, riesgos
-surveillance | n | surveillance | مراقبة | die Überwachung | het toezicht | la vigilancia
-automate | v | to automate | يميكن | automatisieren | automatiseren | automatizar
-replace | v | to replace | يستبدل | ersetzen | vervangen | sustituir
-transparent | adj | transparent | شفاف | transparent | transparant | transparente
-bias | n | bias | تحيز | die Voreingenommenheit | de vooringenomenheid | el sesgo, sesgos
-regulate | v | to regulate | ينظّم بقانون | regulieren | reguleren | regular
-accountable | adj | accountable | مسؤول (يتحاسب) | rechenschaftspflichtig | verantwoordelijk | responsable
+artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | en artificiell intelligens
+robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | en robot, robotar
+algorithm | n | algorithm | خوارزمية | der Algorithmus, Algorithmen | het algoritme, algoritmes | en algoritm, algoritmer
+risk | n | risk | خطر | das Risiko, Risiken | het risico, risico's | en risk, risker
+surveillance | n | surveillance | مراقبة | die Überwachung | het toezicht | en övervakning
+automate | v | to automate | يميكن | automatisieren | automatiseren | automatisera
+replace | v | to replace | يستبدل | ersetzen | vervangen | ersätta
+transparent | adj | transparent | شفاف | transparent | transparant | transparent
+bias | n | bias | تحيز | die Voreingenommenheit | de vooringenomenheid | en partiskhet
+regulate | v | to regulate | ينظّم بقانون | regulieren | reguleren | reglera
+accountable | adj | accountable | مسؤول (يتحاسب) | rechenschaftspflichtig | verantwoordelijk | ansvarig
 """,
         "sentences": """
-The decisions made by the algorithm must be transparent. | القرارات اللي بتاخدها الخوارزمية لازم تبقى شفافة. | Die vom Algorithmus getroffenen Entscheidungen müssen transparent sein. | De door het algoritme genomen beslissingen moeten transparant zijn. | Las decisiones tomadas por el algoritmo deben ser transparentes.
-Many jobs are being replaced by robots. | شغلانات كتير بتتبدل بروبوتات. | Viele Arbeitsplätze werden durch Roboter ersetzt. | Veel banen worden door robots vervangen. | Muchos empleos están siendo sustituidos por robots.
-Artificial intelligence has to be regulated. | الذكاء الاصطناعي لازم يتنظّم بقانون. | Künstliche Intelligenz muss reguliert werden. | Kunstmatige intelligentie moet gereguleerd worden. | La inteligencia artificial tiene que ser regulada.
+The decisions made by the algorithm must be transparent. | القرارات اللي بتاخدها الخوارزمية لازم تبقى شفافة. | Die vom Algorithmus getroffenen Entscheidungen müssen transparent sein. | De door het algoritme genomen beslissingen moeten transparant zijn. | Besluten som fattas av algoritmen måste vara transparenta.
+Many jobs are being replaced by robots. | شغلانات كتير بتتبدل بروبوتات. | Viele Arbeitsplätze werden durch Roboter ersetzt. | Veel banen worden door robots vervangen. | Många jobb ersätts av robotar.
+Artificial intelligence has to be regulated. | الذكاء الاصطناعي لازم يتنظّم بقانون. | Künstliche Intelligenz muss reguliert werden. | Kunstmatige intelligentie moet gereguleerd worden. | Artificiell intelligens måste regleras.
 """,
         "grammar": {
             "de": G(("Advanced passive and participle constructions", "المبني للمجهول والـ Partizip المتقدم"),
@@ -354,32 +354,32 @@ Artificial intelligence has to be regulated. | الذكاء الاصطناعي �
                      "صيغ مبني للمجهول هولندية متقدمة:\n- مع أفعال الوجه: moet gereguleerd worden؛ had gecontroleerd moeten worden\n- worden (فعل) وzijn (نتيجة): De gegevens worden opgeslagen. / zijn opgeslagen.\n- الفاعل بـ door: door robots vervangen\n- صفات بالـ participle مع فاعل: de door het algoritme genomen beslissingen\n- te + مصدر: de te controleren gegevens (= اللي لازم تتراجع)"),
                     [("KI moet gereguleerd ___.", "worden", "worden"), ("de door het algoritme ___ beslissingen (nemen)", "genomen", "nemen"),
                      ("Banen worden ___ robots vervangen.", "door", "door"), ("de ___ controleren gegevens (must be checked)", "te", "te")]),
-            "es": G(("Advanced passive constructions", "المبني للمجهول المتقدم"),
-                    ("Advanced Spanish passive forms:\n- ser + participle with modals: tiene que ser regulada; debería haber sido revisado\n- estar siendo + participle: están siendo sustituidos\n- estar + participle for a resulting state: Los datos están guardados.\n- agent with por: tomadas por el algoritmo\n- participle clauses: Una vez tomada la decisión, ... (absolute participle)",
-                     "صيغ مبني للمجهول إسبانية متقدمة:\n- ser + اسم مفعول مع أفعال الوجه: tiene que ser regulada؛ debería haber sido revisado\n- estar siendo + اسم مفعول: están siendo sustituidos\n- estar + اسم مفعول للحالة: Los datos están guardados.\n- الفاعل بـ por: tomadas por el algoritmo\n- جمل اسم المفعول: Una vez tomada la decisión, ... (participio absoluto)"),
-                    [("La IA tiene que ser ___. (regular)", "regulada", "regular"), ("Muchos empleos están ___ sustituidos.", "siendo", "ser"),
-                     ("decisiones tomadas ___ el algoritmo", "por", "por"), ("Una vez ___ la decisión, ... (tomar)", "tomada", "tomar")]),
+            "sv": {"title": ("Advanced passive and participle constructions", "المجهول المتقدم وتركيبات اسم المفعول"),
+ "text": ("Passive forms side by side: ersätts (is replaced), ersattes (was replaced), har ersatts (has been replaced), måste regleras (must be regulated), håller på att ersättas (is being replaced).\n\nA participle can replace a som-clause: besluten som fattas av algoritmen = de av algoritmen fattade besluten (very formal).\n\nbli + participle for a result: Många jobb har blivit ersatta av robotar.",
+          "أشكال المجهول جنب بعض: ersätts (بيتبدل)، ersattes (اتبدل)، har ersatts (اتبدل)، måste regleras (لازم يتنظم)، håller på att ersättas (في طريقه إنه يتبدل).\n\nاسم المفعول ممكن ييجي بدل جملة som: besluten som fattas av algoritmen = de av algoritmen fattade besluten (رسمي جدًا).\n\nbli + اسم المفعول للنتيجة: Många jobb har blivit ersatta av robotar."),
+ "exercises": [("Många jobb ___ av robotar. (ersätta, present passive)", "ersätts", "ersätta"), ("AI måste ___. (reglera, passive)", "regleras", "reglera"),
+               ("Jobben har ___ av robotar. (ersätta, perfect passive)", "ersatts", "ersätta"), ("Besluten måste vara ___. (transparent)", "transparenta", "transparent")]},
         },
     },
     {
         "key": "u10", "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
         "words": """
-austria | n | Austria | النمسا | Österreich | Oostenrijk | Austria
-switzerland | n | Switzerland | سويسرا | die Schweiz | Zwitserland | Suiza
-flanders | n | Flanders | فلاندرز | Flandern | Vlaanderen | Flandes
-latin_america | n | Latin America | أمريكا اللاتينية | Lateinamerika | Latijns-Amerika | América Latina
-accent | n | accent | لكنة | der Akzent, Akzente | het accent, accenten | el acento, acentos
-variety | n | variety (of a language) | نوع / صيغة | die Varietät, Varietäten | de variant, varianten | la variedad, variedades
-standard_language | n | standard language | اللغة الفصحى | die Standardsprache | de standaardtaal | la lengua estándar
-pronunciation | n | pronunciation | نطق | die Aussprache | de uitspraak | la pronunciación
-region | n | region | منطقة | die Region, Regionen | de regio, regio's | la región, regiones
+austria | n | Austria | النمسا | Österreich | Oostenrijk | Österrike
+switzerland | n | Switzerland | سويسرا | die Schweiz | Zwitserland | Schweiz
+flanders | n | Flanders | فلاندرز | Flandern | Vlaanderen | Flandern
+finland | n | Finland | فنلندا | Finnland | Finland | Finland
+accent | n | accent | لكنة | der Akzent, Akzente | het accent, accenten | en brytning, brytningar
+variety | n | variety (of a language) | نوع / صيغة | die Varietät, Varietäten | de variant, varianten | en varietet, varieteter
+standard_language | n | standard language | اللغة الفصحى | die Standardsprache | de standaardtaal | ett standardspråk
+pronunciation | n | pronunciation | نطق | die Aussprache | de uitspraak | ett uttal
+region | n | region | منطقة | die Region, Regionen | de regio, regio's | en region, regioner
 regional | adj | regional | إقليمي | regional | regionaal | regional
-local | adj | local | محلي | einheimisch | plaatselijk | local
+local | adj | local | محلي | einheimisch | plaatselijk | lokal
 """,
         "sentences": """
-In Austria people say Jänner instead of Januar. | في النمسا بيقولوا Jänner بدل Januar. | In Österreich sagt man Jänner statt Januar. | In Oostenrijk zegt men Jänner in plaats van Januar. | En Austria se dice Jänner en lugar de Januar.
-In Flanders the pronunciation is softer. | في فلاندرز النطق أنعم. | In Flandern ist die Aussprache weicher. | In Vlaanderen is de uitspraak zachter. | En Flandes la pronunciación es más suave.
-In Latin America people say ustedes instead of vosotros. | في أمريكا اللاتينية بيقولوا ustedes بدل vosotros. | In Lateinamerika sagt man ustedes statt vosotros. | In Latijns-Amerika zegt men ustedes in plaats van vosotros. | En América Latina se dice ustedes en lugar de vosotros.
+In Austria people say Jänner instead of Januar. | في النمسا بيقولوا Jänner بدل Januar. | In Österreich sagt man Jänner statt Januar. | In Oostenrijk zegt men Jänner in plaats van Januar. | I Österrike säger man Jänner i stället för Januar.
+In Flanders the pronunciation is softer. | في فلاندرز النطق أنعم. | In Flandern ist die Aussprache weicher. | In Vlaanderen is de uitspraak zachter. | I Flandern är uttalet mjukare.
+In Finland people speak Swedish with a different melody. | في فنلندا بيتكلموا سويدي بلحن مختلف. | In Finnland spricht man Schwedisch mit einer anderen Melodie. | In Finland spreekt men Zweeds met een andere melodie. | I Finland pratar man svenska med en annan melodi.
 """,
         "grammar": {
             "de": G(("Regional variation", "الاختلاف الإقليمي"),
@@ -392,32 +392,32 @@ In Latin America people say ustedes instead of vosotros. | في أمريكا ا�
                      "الهولندي ليه فصحتين أساسيتين: هولندي هولندا وهولندي بلجيكا (الفلمنكي):\n- الفلمنكي بيستخدم gij/ge في الكلام والتصغير ‎-ke: manneke.\n- كلمات: NL pinnen / BE bankkaart gebruiken، NL leuk / BE plezant (لطيف)، NL bellen / BE telefoneren، BE goesting (= zin، رغبة).\n- النطق الفلمنكي فيه g ناعمة؛ والهولندي في الشمال فيه g خشنة."),
                     [("Flemish 'you' in speech: ___", "gij", "jij"), ("Flemish: leuk → ___", "plezant", "leuk"),
                      ("Flemish diminutive: man → mann___", "eke", "-tje"), ("Flemish: zin → ___", "goesting", "zin")]),
-            "es": G(("Spain and Latin America", "إسبانيا وأمريكا اللاتينية"),
-                    ("Spanish varies across more than 20 countries:\n- Latin America uses ustedes for all plural 'you'; vosotros is only used in Spain.\n- voseo: vos instead of tú in Argentina, Uruguay and Central America: vos tenés, vos sos.\n- seseo: z/ce/ci pronounced like s in Latin America and parts of Spain.\n- vocabulary: coche / carro / auto, ordenador / computadora, móvil / celular, coger (Spain) / tomar.",
-                     "الإسباني بيختلف في أكتر من ٢٠ بلد:\n- أمريكا اللاتينية بتستخدم ustedes لكل 'إنتو'؛ وvosotros في إسبانيا بس.\n- الـ voseo: vos بدل tú في الأرجنتين وأوروجواي وأمريكا الوسطى: vos tenés، vos sos.\n- الـ seseo: z/ce/ci بتتنطق s في أمريكا اللاتينية وأجزاء من إسبانيا.\n- كلمات: coche / carro / auto، ordenador / computadora، móvil / celular، coger (إسبانيا) / tomar."),
-                    [("Latin America: vosotros → ___", "ustedes", "vosotros"), ("Argentina: tú eres → vos ___", "sos", "ser"),
-                     ("Latin America: ordenador → ___", "computadora", "ordenador"), ("Latin America: móvil → ___", "celular", "móvil")]),
+            "sv": {"title": ("Sweden, Finland and the dialects", "السويد وفنلندا واللهجات"),
+ "text": ("Standard Swedish (rikssvenska) is based on the Stockholm area. In the south, Skåne has a uvular r (like French) and diphthongs: ja sounds like 'jau'. In Finland about 5% speak Swedish (finlandssvenska) with an even melody, fewer sj-sounds and some words from Finnish, like kiva (nice).\n\nThe sj-sound (sjö, skjorta) varies a lot by region. Norwegians and Danes can often understand Swedish; Norwegian is closest.",
+          "السويدي الفصيح (rikssvenska) معتمد على منطقة ستوكهولم. في الجنوب، سكونه (Skåne) فيها r من الحلق (زي الفرنساوي) وحروف مزدوجة: ja بتتنطق «ياو». في فنلندا حوالي 5% بيتكلموا سويدي (finlandssvenska) بلحن مستوي وأصوات sj أقل، وبيستخدموا كلمات من الفنلندي زي kiva (حلو).\n\nصوت sj (sjö، skjorta) بيختلف كتير من منطقة لمنطقة. النرويجيين والدنماركيين غالبًا بيفهموا السويدي، والنرويجي هو الأقرب."),
+ "exercises": [("I Finland pratar man svenska med en annan ___.", "melodi", "melodi"), ("I Skåne låter r som på ___. (French)", "franska", "franska"),
+               ("Standardsvenska heter också ___.", "rikssvenska", "rikssvenska"), ("I Flandern är uttalet ___. (softer)", "mjukare", "mjuk")]},
         },
     },
     {
         "key": "u11", "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
         "words": """
-presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | la presentación, presentaciones
-audience | n | audience | جمهور | das Publikum | het publiek | el público
-conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | la conclusión, conclusiones
-slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | la diapositiva, diapositivas
-emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | destacar
-illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | ilustrar
-refute | v | to refute | يفنّد | widerlegen | weerleggen | refutar
-moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | además
-first_of_all | phr | first of all | أولًا | zunächst | allereerst | en primer lugar
-to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | en resumen
-as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | como ya se ha mencionado
+presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
+audience | n | audience | جمهور | das Publikum | het publiek | en publik
+conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | en slutsats, slutsatser
+slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | en bild, bilder
+emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | betona
+illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | illustrera
+refute | v | to refute | يفنّد | widerlegen | weerleggen | motbevisa
+moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | dessutom
+first_of_all | phr | first of all | أولًا | zunächst | allereerst | först och främst
+to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | sammanfattningsvis
+as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | som tidigare nämnts
 """,
         "sentences": """
-First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | En primer lugar quiero dar las gracias al público.
-This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Esta diapositiva ilustra el problema.
-To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | En resumen, quiero destacar tres puntos.
+First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | Först och främst vill jag tacka publiken.
+This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Den här bilden illustrerar problemet.
+To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | Sammanfattningsvis vill jag betona tre punkter.
 """,
         "grammar": {
             "de": G(("Discourse markers", "علامات الخطاب"),
@@ -430,11 +430,11 @@ To sum up, I would like to emphasise three points. | باختصار، حابب �
                      "علامات لعرض تقديمي بالهولندي:\n- البداية: Allereerst wil ik ... / In deze presentatie ga ik ...\n- الانتقال: Dan kom ik nu bij het volgende punt.\n- الرجوع لحاجة: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- التأكيد: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- مثال: Neem bijvoorbeeld ...\n- الختام: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht."),
                     [("Dan ___ ik nu bij het volgende punt.", "kom", "komen"), ("Zoals ___, ... (as mentioned)", "gezegd", "zeggen"),
                      ("___ bijvoorbeeld ... (take)", "Neem", "nemen"), ("Bedankt voor uw ___.", "aandacht", "aandacht")]),
-            "es": G(("Discourse markers", "علامات الخطاب"),
-                    ("Signposts for a Spanish presentation:\n- opening: En primer lugar, ... / A continuación voy a ...\n- moving on: Paso ahora al siguiente punto. / Pasemos a ...\n- referring back: Como ya se ha mencionado, ...\n- emphasising: Cabe destacar que ... / Lo fundamental es ...\n- example: Pongamos por caso ... / Por ejemplo, ...\n- closing: En resumen, ... / Para concluir, ... / Muchas gracias por su atención.",
-                     "علامات لعرض تقديمي بالإسباني:\n- البداية: En primer lugar, ... / A continuación voy a ...\n- الانتقال: Paso ahora al siguiente punto. / Pasemos a ...\n- الرجوع لحاجة: Como ya se ha mencionado, ...\n- التأكيد: Cabe destacar que ... / Lo fundamental es ...\n- مثال: Pongamos por caso ... / Por ejemplo, ...\n- الختام: En resumen, ... / Para concluir, ... / Muchas gracias por su atención."),
-                    [("___ ahora al siguiente punto. (pasar, yo)", "Paso", "pasar"), ("Cabe ___ que ... (destacar)", "destacar", "destacar"),
-                     ("Como ya se ha ___, ...", "mencionado", "mencionar"), ("Muchas gracias por su ___.", "atención", "atención")]),
+            "sv": {"title": ("Discourse markers in presentations", "علامات الكلام في العروض"),
+ "text": ("Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
+          "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."),
+ "exercises": [("Först och ___ vill jag tacka publiken.", "främst", "först och främst"), ("Sammanfattningsvis ___ jag betona tre punkter. (vilja)", "vill", "vilja"),
+               ("Med ___ ord: det fungerar.", "andra", "med andra ord"), ("Den här bilden ___ problemet. (illustrate)", "illustrerar", "illustrera")]},
         },
     },
 ]

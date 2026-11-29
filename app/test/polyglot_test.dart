@@ -29,10 +29,10 @@ void main() {
     test('five languages are active and every concept has all six', () {
       final s = seedState(DateTime(2026, 11, 25));
       expect(s.active.length, greaterThanOrEqualTo(4));
-      expect(s.active, containsAll(['de', 'en', 'nl', 'es', 'fr']));
+      expect(s.active, containsAll(['de', 'en', 'nl', 'sv', 'fr']));
       expect(s.concepts.length, greaterThanOrEqualTo(14));
       for (final c in s.concepts) {
-        for (final l in ['de', 'en', 'nl', 'es', 'fr', 'ar']) {
+        for (final l in ['de', 'en', 'nl', 'sv', 'fr', 'ar']) {
           expect(c.lines[l]?.text, isNotEmpty, reason: '${c.id} $l');
           expect(c.lines[l]?.ipa, startsWith('['), reason: '${c.id} $l');
         }
@@ -52,7 +52,7 @@ void main() {
       final house = s.dictionary.where((d) => d.group == 'c.house');
       expect({
         for (final d in house) d.lang,
-      }, containsAll(['de', 'nl', 'es', 'fr', 'en', 'ar']));
+      }, containsAll(['de', 'nl', 'sv', 'fr', 'en', 'ar']));
     });
 
     test('resources cover every active language and every format', () {
@@ -78,7 +78,7 @@ void main() {
   });
 
   group('planner', () {
-    final langs = ['de', 'en', 'nl', 'es', 'fr'];
+    final langs = ['de', 'en', 'nl', 'sv', 'fr'];
 
     test('weights sum to 1 for every strategy', () {
       for (final st in PlanStrategy.values) {
@@ -95,10 +95,10 @@ void main() {
       );
       expect(core['de']!, greaterThan(core['fr']!));
       final sprint = planWeights(
-        const PlanConfig(strategy: PlanStrategy.focusSprint, focus: 'es'),
+        const PlanConfig(strategy: PlanStrategy.focusSprint, focus: 'sv'),
         langs,
       );
-      expect(sprint['es'], 0.5);
+      expect(sprint['sv'], 0.5);
     });
 
     test('a week covers the skills and a daily review', () {
@@ -167,7 +167,7 @@ void main() {
       expect(ctl.saveLine(concept, 'de'), isTrue);
       expect(ctl.saveLine(concept, 'de'), isFalse);
       ctl.addWordGroup(
-        terms: {'de': 'Apfel', 'nl': 'appel', 'es': ''},
+        terms: {'de': 'Apfel', 'nl': 'appel', 'sv': ''},
         pos: 'noun',
         meaningEn: 'apple',
       );
@@ -296,7 +296,7 @@ void main() {
         locale: const Locale('en'),
       );
       // Five language cards side by side.
-      for (final l in ['de', 'en', 'nl', 'es', 'fr']) {
+      for (final l in ['de', 'en', 'nl', 'sv', 'fr']) {
         expect(find.byKey(Key('line-$l')), findsOneWidget, reason: l);
       }
       await tester.tap(find.byKey(const Key('mode-writing')));
@@ -326,10 +326,10 @@ void main() {
         isTrue,
       );
 
-      await tester.tap(find.byKey(const Key('mastery-es')));
+      await tester.tap(find.byKey(const Key('mastery-sv')));
       await tester.pump();
       expect(
-        container.read(polyglotProvider.notifier).mastery(concept.id, 'es'),
+        container.read(polyglotProvider.notifier).mastery(concept.id, 'sv'),
         Stage.learning,
       );
     });

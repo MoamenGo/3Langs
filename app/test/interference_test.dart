@@ -25,9 +25,9 @@ VocabItem w(String lang, String lemma, String? article) => VocabItem(
 void main() {
   final de = w('de', 'Haus', 'das');
   final nl = w('nl', 'huis', 'het');
-  final es = w('es', 'casa', 'la');
+  final sv = w('sv', 'hus', 'ett');
   final concepts = {
-    'c.a1.house': {Lang.de: de, Lang.nl: nl, Lang.es: es},
+    'c.a1.house': {Lang.de: de, Lang.nl: nl, Lang.sv: sv},
   };
   final detector = InterferenceDetector(concepts: concepts);
 

@@ -475,11 +475,11 @@
    },
    "items": [
     "de.a2.vocab.treffen",
+    "de.a2.vocab.lieben",
     "de.a2.vocab.helfen",
     "de.a2.vocab.moegen",
     "de.a2.vocab.party",
-    "de.a2.vocab.beziehung",
-    "de.a2.vocab.nachbar"
+    "de.a2.vocab.beziehung"
    ]
   },
   {
@@ -492,6 +492,7 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
+    "de.a2.vocab.nachbar",
     "de.a2.vocab.freundin",
     "de.a2.vocab.zusammen",
     "de.a2.vocab.sich_streiten",
@@ -538,6 +539,7 @@
    },
    "items": [
     "de.a2.vocab.treffen",
+    "de.a2.vocab.lieben",
     "de.a2.vocab.helfen",
     "de.a2.vocab.moegen",
     "de.a2.vocab.party",
@@ -668,6 +670,7 @@
    "items": [
     "de.a2.vocab.bild",
     "de.a2.vocab.stellen",
+    "de.a2.vocab.legen",
     "de.a2.vocab.haengen",
     "de.a2.vocab.vermieter",
     "de.a2.vocab.gegend"
@@ -719,6 +722,7 @@
     "de.a2.vocab.regal",
     "de.a2.vocab.bild",
     "de.a2.vocab.stellen",
+    "de.a2.vocab.legen",
     "de.a2.vocab.haengen",
     "de.a2.vocab.vermieter",
     "de.a2.vocab.gegend"
@@ -1339,33 +1343,33 @@
     "de.a2.vocab.geboren_werden",
     "de.a2.vocab.umziehen",
     "de.a2.vocab.zurueckkommen",
-    "de.a2.vocab.helfen",
-    "de.a2.vocab.nachbar",
-    "de.a2.vocab.sich_erinnern",
-    "de.a2.vocab.kleid",
-    "de.a2.vocab.anprobieren",
-    "de.a2.vocab.schwarz",
-    "de.a2.vocab.moebel",
-    "de.a2.vocab.bild",
-    "de.a2.vocab.gegend",
-    "de.a2.vocab.termin",
-    "de.a2.vocab.verdienen",
-    "de.a2.vocab.interessant",
-    "de.a2.vocab.schicken",
-    "de.a2.vocab.zeitung",
-    "de.a2.vocab.sport",
-    "de.a2.vocab.sich_fuehlen",
-    "de.a2.vocab.ernaehrung",
-    "de.a2.vocab.buchen",
-    "de.a2.vocab.wetter",
-    "de.a2.vocab.im_ausland",
-    "de.a2.vocab.haehnchen",
-    "de.a2.vocab.schmecken",
-    "de.a2.vocab.etwas",
-    "de.a2.vocab.amt",
-    "de.a2.vocab.warten",
-    "de.a2.vocab.geburtstag",
-    "de.a2.vocab.hochzeit"
+    "de.a2.vocab.lieben",
+    "de.a2.vocab.beziehung",
+    "de.a2.vocab.sich_streiten",
+    "de.a2.vocab.hose",
+    "de.a2.vocab.tragen",
+    "de.a2.vocab.blau",
+    "de.a2.vocab.mieten",
+    "de.a2.vocab.regal",
+    "de.a2.vocab.haengen",
+    "de.a2.vocab.firma",
+    "de.a2.vocab.computer",
+    "de.a2.vocab.dass",
+    "de.a2.vocab.internet",
+    "de.a2.vocab.bildschirm",
+    "de.a2.vocab.besser",
+    "de.a2.vocab.fitnessstudio",
+    "de.a2.vocab.waschen",
+    "de.a2.vocab.stress",
+    "de.a2.vocab.meer",
+    "de.a2.vocab.regen",
+    "de.a2.vocab.sehenswuerdigkeit",
+    "de.a2.vocab.scharf",
+    "de.a2.vocab.restaurant",
+    "de.a2.vocab.ausfuellen",
+    "de.a2.vocab.adresse",
+    "de.a2.vocab.geoeffnet",
+    "de.a2.vocab.geschenk"
    ]
   },
   {
@@ -1585,6 +1589,23 @@
     "en": "to meet"
    },
    "conceptId": "c.a2.meet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.lieben",
+   "lemma": "lieben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحب",
+    "en": "to love"
+   },
+   "conceptId": "c.a2.love_v",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -2122,6 +2143,23 @@
     "en": "to put (upright)"
    },
    "conceptId": "c.a2.put_stand",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.legen",
+   "lemma": "legen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحط (نايم)",
+    "en": "to put (lying)"
+   },
+   "conceptId": "c.a2.put_lay",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

@@ -449,10 +449,10 @@
    },
    "items": [
     "nl.b2.vocab.loopbaan",
+    "nl.b2.vocab.directie",
     "nl.b2.vocab.promotie",
     "nl.b2.vocab.verantwoordelijkheid",
-    "nl.b2.vocab.onderhandelen",
-    "nl.b2.vocab.beslissing"
+    "nl.b2.vocab.onderhandelen"
    ]
   },
   {
@@ -465,6 +465,7 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
+    "nl.b2.vocab.beslissing",
     "nl.b2.vocab.ontwikkeling",
     "nl.b2.vocab.bereiken",
     "nl.b2.vocab.personeel",
@@ -509,6 +510,7 @@
    },
    "items": [
     "nl.b2.vocab.loopbaan",
+    "nl.b2.vocab.directie",
     "nl.b2.vocab.promotie",
     "nl.b2.vocab.verantwoordelijkheid",
     "nl.b2.vocab.onderhandelen",
@@ -1189,6 +1191,7 @@
    "items": [
     "nl.b2.vocab.schuldig",
     "nl.b2.vocab.plicht",
+    "nl.b2.vocab.wegens",
     "nl.b2.vocab.ondanks"
    ]
   },
@@ -1235,6 +1238,7 @@
     "nl.b2.vocab.boete",
     "nl.b2.vocab.schuldig",
     "nl.b2.vocab.plicht",
+    "nl.b2.vocab.wegens",
     "nl.b2.vocab.ondanks"
    ]
   },
@@ -1490,35 +1494,35 @@
    },
    "items": [
     "nl.b2.vocab.loopbaan",
-    "nl.b2.vocab.onderhandelen",
-    "nl.b2.vocab.bereiken",
-    "nl.b2.vocab.economie",
-    "nl.b2.vocab.groei",
-    "nl.b2.vocab.concurrentie",
-    "nl.b2.vocab.experiment",
-    "nl.b2.vocab.onderzoeker",
-    "nl.b2.vocab.ontdekking",
-    "nl.b2.vocab.nep",
-    "nl.b2.vocab.invloed",
-    "nl.b2.vocab.waarde",
-    "nl.b2.vocab.vooroordeel",
-    "nl.b2.vocab.rechtvaardigheid",
-    "nl.b2.vocab.klimaverandering",
-    "nl.b2.vocab.verminderen",
-    "nl.b2.vocab.voorspellen",
-    "nl.b2.vocab.gedrag",
-    "nl.b2.vocab.depressief",
-    "nl.b2.vocab.therapie",
-    "nl.b2.vocab.eeuw",
-    "nl.b2.vocab.rijk",
-    "nl.b2.vocab.veroveren",
-    "nl.b2.vocab.roman",
-    "nl.b2.vocab.personage",
-    "nl.b2.vocab.fantasierijk",
-    "nl.b2.vocab.rechtbank",
-    "nl.b2.vocab.boete",
-    "nl.b2.vocab.ondanks",
-    "nl.b2.vocab.netwerk"
+    "nl.b2.vocab.verantwoordelijkheid",
+    "nl.b2.vocab.ontwikkeling",
+    "nl.b2.vocab.zelfstandig",
+    "nl.b2.vocab.handel",
+    "nl.b2.vocab.importeren",
+    "nl.b2.vocab.crisis",
+    "nl.b2.vocab.resultaat",
+    "nl.b2.vocab.meten",
+    "nl.b2.vocab.laboratorium",
+    "nl.b2.vocab.betrouwbaar",
+    "nl.b2.vocab.uitspraak",
+    "nl.b2.vocab.respect",
+    "nl.b2.vocab.religie",
+    "nl.b2.vocab.duurzaam",
+    "nl.b2.vocab.uitstoot",
+    "nl.b2.vocab.grondstof",
+    "nl.b2.vocab.verstand",
+    "nl.b2.vocab.zelfvertrouwen",
+    "nl.b2.vocab.ontspannen",
+    "nl.b2.vocab.geschiedenis",
+    "nl.b2.vocab.vrede",
+    "nl.b2.vocab.revolutie",
+    "nl.b2.vocab.grens",
+    "nl.b2.vocab.auteur",
+    "nl.b2.vocab.beschrijven",
+    "nl.b2.vocab.meesterwerk",
+    "nl.b2.vocab.klacht",
+    "nl.b2.vocab.plicht",
+    "nl.b2.vocab.privacy"
    ]
   },
   {
@@ -1550,6 +1554,23 @@
    "sentenceIds": [
     "nl.b2.sent.u01_03"
    ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.vocab.directie",
+   "lemma": "directie",
+   "article": "de",
+   "plural": "directies",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إدارة",
+    "en": "management"
+   },
+   "conceptId": "c.b2.management",
+   "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -3030,6 +3051,25 @@
    "conceptId": "c.b2.obligation",
    "sentenceIds": [
     "nl.b2.sent.u10_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.vocab.wegens",
+   "lemma": "wegens",
+   "article": null,
+   "plural": null,
+   "pos": "preposition",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بسبب",
+    "en": "due to"
+   },
+   "conceptId": "c.b2.due_to",
+   "sentenceIds": [
+    "nl.b2.sent.u10_02"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

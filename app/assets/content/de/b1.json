@@ -1350,6 +1350,7 @@
    },
    "items": [
     "de.b1.vocab.vertrauen",
+    "de.b1.vocab.warten_auf",
     "de.b1.vocab.denken_an",
     "de.b1.vocab.angst_haben_vor",
     "de.b1.vocab.traeumen_von"
@@ -1398,6 +1399,7 @@
     "de.b1.vocab.wuetend",
     "de.b1.vocab.eifersuechtig",
     "de.b1.vocab.vertrauen",
+    "de.b1.vocab.warten_auf",
     "de.b1.vocab.denken_an",
     "de.b1.vocab.angst_haben_vor",
     "de.b1.vocab.traeumen_von"
@@ -1498,8 +1500,9 @@
    "items": [
     "de.b1.vocab.mannschaft",
     "de.b1.vocab.spiel",
-    "de.b1.vocab.training",
-    "de.b1.vocab.wettbewerb"
+    "de.b1.vocab.gewinnen",
+    "de.b1.vocab.verlieren",
+    "de.b1.vocab.training"
    ]
   },
   {
@@ -1512,6 +1515,7 @@
     "ar": "الرياضة والترفيه: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.wettbewerb",
     "de.b1.vocab.hobby",
     "de.b1.vocab.sowohl_als_auch",
     "de.b1.vocab.weder_noch",
@@ -1557,6 +1561,8 @@
    "items": [
     "de.b1.vocab.mannschaft",
     "de.b1.vocab.spiel",
+    "de.b1.vocab.gewinnen",
+    "de.b1.vocab.verlieren",
     "de.b1.vocab.training",
     "de.b1.vocab.wettbewerb",
     "de.b1.vocab.hobby",
@@ -1657,10 +1663,10 @@
    },
    "items": [
     "de.b1.vocab.anfrage",
+    "de.b1.vocab.informieren",
     "de.b1.vocab.anhaengen",
     "de.b1.vocab.antwort",
-    "de.b1.vocab.mit_freundlichen_gruessen",
-    "de.b1.vocab.sehr_geehrte_damen_und_herren"
+    "de.b1.vocab.mit_freundlichen_gruessen"
    ]
   },
   {
@@ -1673,6 +1679,7 @@
     "ar": "الرسائل والإيميلات الرسمية: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.sehr_geehrte_damen_und_herren",
     "de.b1.vocab.bestaetigen",
     "de.b1.vocab.absagen",
     "de.b1.vocab.anmeldung",
@@ -1717,6 +1724,7 @@
    },
    "items": [
     "de.b1.vocab.anfrage",
+    "de.b1.vocab.informieren",
     "de.b1.vocab.anhaengen",
     "de.b1.vocab.antwort",
     "de.b1.vocab.mit_freundlichen_gruessen",
@@ -1763,10 +1771,10 @@
     "de.b1.vocab.gesellschaft",
     "de.b1.vocab.je_desto",
     "de.b1.vocab.wuetend",
-    "de.b1.vocab.angst_haben_vor",
-    "de.b1.vocab.erfindung",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.mannschaft"
+    "de.b1.vocab.denken_an",
+    "de.b1.vocab.forschung",
+    "de.b1.vocab.daten",
+    "de.b1.vocab.entwickelt"
    ]
   },
   {
@@ -3602,6 +3610,23 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "de.b1.vocab.warten_auf",
+   "lemma": "warten auf",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستنى (حد)",
+    "en": "to wait for"
+   },
+   "conceptId": "c.b1.wait_for",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "de.b1.vocab.denken_an",
    "lemma": "denken an",
    "article": null,
@@ -3862,6 +3887,40 @@
     "en": "match, game"
    },
    "conceptId": "c.b1.match",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.vocab.gewinnen",
+   "lemma": "gewinnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكسب",
+    "en": "to win"
+   },
+   "conceptId": "c.b1.win",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.vocab.verlieren",
+   "lemma": "verlieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخسر",
+    "en": "to lose"
+   },
+   "conceptId": "c.b1.lose",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -4140,6 +4199,23 @@
     "en": "request"
    },
    "conceptId": "c.b1.request",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.vocab.informieren",
+   "lemma": "informieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبلّغ",
+    "en": "to inform"
+   },
+   "conceptId": "c.b1.inform",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -4721,10 +4797,10 @@
   },
   {
    "id": "de.b1.sent.u14_01",
-   "text": "Nächstes Jahr werde ich nach Spanien ziehen.",
+   "text": "Nächstes Jahr werde ich nach Schweden ziehen.",
    "translations": {
-    "ar": "السنة الجاية هعزّل إسبانيا.",
-    "en": "Next year I will move to Spain."
+    "ar": "السنة الجاية هعزّل السويد.",
+    "en": "Next year I will move to Sweden."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5392,8 +5468,8 @@
     "ar": "المستقبل بـ werden"
    },
    "explanation": {
-    "en": "Future = werden + infinitive at the end: Nächstes Jahr werde ich nach Spanien ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nIn everyday speech the present with a time word is usual: Nächstes Jahr ziehe ich nach Spanien. werden + infinitive also expresses a guess: Er wird wohl krank sein.",
-    "ar": "المستقبل = werden + مصدر في الآخر: Nächstes Jahr werde ich nach Spanien ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nفي الكلام اليومي المضارع مع كلمة وقت هو المعتاد: Nächstes Jahr ziehe ich nach Spanien. وwerden + مصدر بتعبر كمان عن توقع: Er wird wohl krank sein (غالبًا عيان)."
+    "en": "Future = werden + infinitive at the end: Nächstes Jahr werde ich nach Schweden ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nIn everyday speech the present with a time word is usual: Nächstes Jahr ziehe ich nach Schweden. werden + infinitive also expresses a guess: Er wird wohl krank sein.",
+    "ar": "المستقبل = werden + مصدر في الآخر: Nächstes Jahr werde ich nach Schweden ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nفي الكلام اليومي المضارع مع كلمة وقت هو المعتاد: Nächstes Jahr ziehe ich nach Schweden. وwerden + مصدر بتعبر كمان عن توقع: Er wird wohl krank sein (غالبًا عيان)."
    },
    "exampleSentenceIds": [
     "de.b1.sent.u14_01",
@@ -5402,7 +5478,7 @@
    "exercises": [
     {
      "type": "fill_blank",
-     "prompt": "Nächstes Jahr ___ ich nach Spanien ziehen.",
+     "prompt": "Nächstes Jahr ___ ich nach Schweden ziehen.",
      "answer": "werde",
      "base": "werden"
     },

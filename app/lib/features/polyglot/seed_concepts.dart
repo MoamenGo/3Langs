@@ -1,5 +1,5 @@
 // Built-in languages and the sample parallel deck: 15 concepts covering the
-// seven learning methods, each written in German, English, Dutch, Spanish,
+// seven learning methods, each written in German, English, Dutch, Swedish,
 // French and Arabic with IPA and a word-for-word gloss.
 //
 // IPA is broad (phonemic-leaning) transcription for learners, not a
@@ -39,14 +39,14 @@ const seedLanguages = [
     colorValue: 0xFFD2601A,
   ),
   LanguageDef(
-    code: 'es',
-    name: 'Spanish',
-    nameAr: 'الإسبانية',
-    nativeName: 'Español',
-    flag: '🇪🇸',
-    tts: 'es-ES',
-    level: 'A1',
-    colorValue: 0xFFB3261E,
+    code: 'sv',
+    name: 'Swedish',
+    nameAr: 'السويدية',
+    nativeName: 'Svenska',
+    flag: '🇸🇪',
+    tts: 'sv-SE',
+    level: 'A0',
+    colorValue: 0xFF006AA7,
   ),
   LanguageDef(
     code: 'fr',
@@ -72,7 +72,7 @@ const seedLanguages = [
 ];
 
 /// Languages on the deck the first time (four or more).
-const seedActive = ['de', 'en', 'nl', 'es', 'fr'];
+const seedActive = ['de', 'en', 'nl', 'sv', 'fr'];
 
 ConceptLine _l(
   String text,
@@ -92,13 +92,13 @@ final seedConcepts = <Concept>[
     meaningEn: 'The house is big.',
     meaningAr: 'البيت كبير.',
     noteEn:
-        'German Haus, Dutch huis and English house are one Germanic word. '
-        'Spanish casa and French maison come from Latin. Watch gender: '
-        'das Haus (neuter), het huis (neuter), la casa / la maison (feminine).',
+        'German Haus, Dutch huis, Swedish hus and English house are one '
+        'Germanic word. French maison comes from Latin. Watch gender: das Haus, '
+        'het huis and ett hus are all neuter; la maison is feminine.',
     noteAr:
-        'Haus الألمانية و huis الهولندية و house الإنجليزية كلمة جرمانية واحدة. '
-        'أما casa الإسبانية و maison الفرنسية فمن اللاتينية. انتبه للجنس: '
-        'das Haus محايد، het huis محايد، la casa و la maison مؤنث.',
+        'Haus الألمانية و huis الهولندية و hus السويدية و house الإنجليزية كلمة جرمانية واحدة. '
+        'أما maison الفرنسية فمن اللاتينية. انتبه للجنس: '
+        'das Haus و het huis و ett hus كلها محايدة، و la maison مؤنث.',
     wordGroups: ['c.house', 'c.big'],
     lines: {
       'de': _l(
@@ -108,10 +108,10 @@ final seedConcepts = <Concept>[
       ),
       'en': _l('The house is big.', '[ðə haʊs ɪz bɪɡ]', 'the house is big'),
       'nl': _l('Het huis is groot.', '[ɦət ɦœys ɪs ɣroːt]', 'the house is big'),
-      'es': _l(
-        'La casa es grande.',
-        '[la ˈkasa es ˈɡɾande]',
-        'the house is big',
+      'sv': _l(
+        'Huset är stort.',
+        '[ˈhʉːsɛt ɛːr stuːʈ]',
+        'house-the is big',
       ),
       'fr': _l(
         'La maison est grande.',
@@ -131,11 +131,12 @@ final seedConcepts = <Concept>[
     meaningAr: 'يجب أن أتخذ قرارًا.',
     noteEn:
         'The verb is not "make" everywhere: German "trifft" (hits) a '
-        'decision, Dutch, Spanish and French "take" one, Arabic "adopts" one. '
+        'decision, Swedish "fattar" (grasps) one, Dutch and French "take" one, '
+        'Arabic "adopts" one. '
         'Learn verb + noun as one chunk.',
     noteAr:
         'الفعل ليس "يصنع" في كل اللغات: الألمانية "تصيب" القرار (treffen)، '
-        'والهولندية والإسبانية والفرنسية "تأخذه"، والعربية "تتخذه". '
+        'والسويدية "تمسكه" (fatta)، والهولندية والفرنسية "تأخذه"، والعربية "تتخذه". '
         'احفظ الفعل مع الاسم كقطعة واحدة.',
     wordGroups: ['c.decision'],
     lines: {
@@ -154,10 +155,10 @@ final seedConcepts = <Concept>[
         '[ɪk mut ən bəˈslɪsɪŋ ˈneːmə]',
         'I must a decision take',
       ),
-      'es': _l(
-        'Tengo que tomar una decisión.',
-        '[ˈteŋɡo ke toˈmaɾ ˈuna deθiˈsjon]',
-        'I-have that take a decision',
+      'sv': _l(
+        'Jag måste fatta ett beslut.',
+        '[jɑːɡ ˈmɔstɛ ˈfatːa ɛt bɛˈslʉːt]',
+        'I must grasp a decision',
       ),
       'fr': _l(
         'Je dois prendre une décision.',
@@ -180,19 +181,23 @@ final seedConcepts = <Concept>[
     meaningEn: 'Time is pressing.',
     meaningAr: 'الوقت يداهمنا.',
     noteEn:
-        'German Zeit and Dutch tijd share a root with English tide. Spanish '
-        'tiempo and French temps (from Latin tempus) also mean "weather". '
+        'German Zeit, Dutch tijd and Swedish tid share a root with English '
+        'tide. French temps (from Latin tempus) also means "weather". '
         'Arabic waqt is a point or span of time.',
     noteAr:
         'Zeit الألمانية و tijd الهولندية من جذر tide الإنجليزية. '
-        'tiempo الإسبانية و temps الفرنسية (من اللاتينية tempus) تعنيان أيضًا "الطقس". '
+        'و tid السويدية كمان. و temps الفرنسية (من اللاتينية tempus) تعني أيضًا "الطقس". '
         'و"الوقت" العربي نقطة أو مدة زمنية.',
     wordGroups: ['c.time'],
     lines: {
       'de': _l('Die Zeit drängt.', '[diː tsaɪ̯t dʁɛŋt]', 'the time presses'),
       'en': _l('Time is pressing.', '[taɪm ɪz ˈpɹesɪŋ]', 'time is pressing'),
       'nl': _l('De tijd dringt.', '[də tɛit drɪŋt]', 'the time presses'),
-      'es': _l('El tiempo apremia.', '[el ˈtjempo aˈpɾemja]', 'the time urges'),
+      'sv': _l(
+        'Tiden rinner iväg.',
+        '[ˈtiːdɛn ˈrɪnːɛr ɪˈvɛːɡ]',
+        'the-time runs away',
+      ),
       'fr': _l('Le temps presse.', '[lə tɑ̃ pʁɛs]', 'the time presses'),
       'ar': _l(
         'الوقتُ يداهمُنا.',
@@ -211,14 +216,13 @@ final seedConcepts = <Concept>[
     meaningEn: 'Today I am going to the market.',
     meaningAr: 'اليوم أذهب إلى السوق.',
     noteEn:
-        'German and Dutch keep the verb in position 2: when "today" comes '
-        'first, the subject moves after the verb (gehe ich / ga ik). English, '
-        'Spanish and French keep subject before verb. Spanish drops the '
-        'pronoun: voy already means "I go".',
+        'German, Dutch and Swedish keep the verb in position 2: when "today" '
+        'comes first, the subject moves after the verb (gehe ich / ga ik / går '
+        'jag). English and French keep subject before verb.',
     noteAr:
-        'في الألمانية والهولندية يبقى الفعل في المركز الثاني: إذا بدأت الجملة بـ"اليوم" '
-        'ينتقل الفاعل بعد الفعل (gehe ich / ga ik). الإنجليزية والإسبانية والفرنسية '
-        'تبقي الفاعل قبل الفعل. والإسبانية تحذف الضمير: voy تعني "أذهب".',
+        'في الألمانية والهولندية والسويدية يبقى الفعل في المركز الثاني: إذا بدأت الجملة بـ"اليوم" '
+        'ينتقل الفاعل بعد الفعل (gehe ich / ga ik / går jag). الإنجليزية والفرنسية '
+        'تبقيان الفاعل قبل الفعل.',
     wordGroups: ['c.market'],
     lines: {
       'de': _l(
@@ -236,10 +240,10 @@ final seedConcepts = <Concept>[
         '[vɑnˈdaːx ɣaː ɪk naːr də mɑrkt]',
         'today go I to the market',
       ),
-      'es': _l(
-        'Hoy voy al mercado.',
-        '[oj boj al meɾˈkaðo]',
-        'today (I)-go to-the market',
+      'sv': _l(
+        'I dag går jag till torget.',
+        '[ɪ ˈdɑːɡ ɡoːr jɑːɡ tɪl ˈtɔrjɛt]',
+        'today go I to the-market',
       ),
       'fr': _l(
         'Aujourd’hui, je vais au marché.',
@@ -264,12 +268,13 @@ final seedConcepts = <Concept>[
     noteEn:
         'All four European languages build it with "have" + participle, but '
         'German and Dutch send the participle to the end (habe ... gegessen, '
-        'heb ... gegeten). Spanish and French keep it together (he comido, '
-        'ai mangé). Arabic uses the past tense with qad.',
+        'heb ... gegeten). Swedish and French keep it together (har ätit, '
+        'ai mangé); Swedish uses a special form, the supine (ätit). Arabic '
+        'uses the past tense with qad.',
     noteAr:
         'اللغات الأوروبية الأربع تبنيه بـ"have" + اسم المفعول، لكن الألمانية والهولندية '
-        'ترسلان اسم المفعول إلى آخر الجملة (habe ... gegessen). الإسبانية والفرنسية '
-        'تبقيانه ملاصقًا (he comido, ai mangé). والعربية تستعمل الماضي مع "قد".',
+        'ترسلان اسم المفعول إلى آخر الجملة (habe ... gegessen). السويدية والفرنسية '
+        'تبقيانه ملاصقًا (har ätit, ai mangé). والعربية تستعمل الماضي مع "قد".',
     wordGroups: ['c.eat'],
     lines: {
       'de': _l(
@@ -287,7 +292,11 @@ final seedConcepts = <Concept>[
         '[ɪk ɦɛp ɑl ɣəˈɣeːtə]',
         'I have already eaten',
       ),
-      'es': _l('Ya he comido.', '[ʝa e koˈmiðo]', 'already (I)-have eaten'),
+      'sv': _l(
+        'Jag har redan ätit.',
+        '[jɑːɡ hɑːr ˈreːdan ˈɛːtɪt]',
+        'I have already eaten',
+      ),
       'fr': _l('J’ai déjà mangé.', '[ʒe de.ʒa mɑ̃.ʒe]', 'I-have already eaten'),
       'ar': _l(
         'لقد أكلتُ بالفعلِ.',
@@ -306,12 +315,12 @@ final seedConcepts = <Concept>[
     meaningAr: 'لو كان عندي وقت، لسافرت.',
     noteEn:
         'German uses Konjunktiv II (hätte) + würde; Dutch uses the past + zou. '
-        'Spanish needs the imperfect subjunctive (tuviera) + conditional '
-        '(viajaría); French uses imperfect (avais) + conditional (voyagerais). '
+        'Swedish uses the past (hade) + skulle; French uses imperfect (avais) '
+        '+ conditional (voyagerais). '
         'In German and Dutch the verb of the if-clause goes to the end.',
     noteAr:
         'الألمانية تستعمل Konjunktiv II (hätte) + würde، والهولندية الماضي + zou. '
-        'الإسبانية تحتاج المضارع التام الشرطي (tuviera) + الشرطي (viajaría)، '
+        'والسويدية الماضي (hade) + skulle، '
         'والفرنسية الماضي الناقص (avais) + الشرطي (voyagerais). '
         'وفي الألمانية والهولندية يذهب فعل جملة الشرط إلى آخرها.',
     wordGroups: ['c.time'],
@@ -331,10 +340,10 @@ final seedConcepts = <Concept>[
         '[ɑls ɪk tɛit ɦɑt zɑu ɪk ˈrɛizə]',
         'if I time had, would I travel',
       ),
-      'es': _l(
-        'Si tuviera tiempo, viajaría.',
-        '[si tuˈβjeɾa ˈtjempo bjaxaˈɾia]',
-        'if (I)-had time, (I)-would-travel',
+      'sv': _l(
+        'Om jag hade tid, skulle jag resa.',
+        '[ɔm jɑːɡ ˈhadːɛ tiːd ˈskɵlːɛ jɑːɡ ˈreːsa]',
+        'if I had time, would I travel',
       ),
       'fr': _l(
         'Si j’avais le temps, je voyagerais.',
@@ -359,11 +368,11 @@ final seedConcepts = <Concept>[
     meaningAr: 'أبحث عن محطة القطار.',
     noteEn:
         'Listen for the throat sounds: German ich [ç], Dutch g [ɣ/x], '
-        'Spanish j and c/z [x, θ], French r [ʁ]. Arabic has close cousins: '
+        'Swedish sj [ɧ] (as in station), French r [ʁ]. Arabic has close cousins: '
         'خ [x], غ [ɣ]. Play each line slowly, then shadow it.',
     noteAr:
         'استمع إلى الأصوات الحلقية: ich الألمانية [ç]، و g الهولندية [ɣ/x]، '
-        'و j و c/z الإسبانية [x، θ]، و r الفرنسية [ʁ]. للعربية أقارب قريبة: '
+        'و sj السويدية [ɧ] (زي station)، و r الفرنسية [ʁ]. للعربية أقارب قريبة: '
         'خ [x] و غ [ɣ]. شغّل كل سطر ببطء ثم كرره.',
     wordGroups: ['c.station'],
     lines: {
@@ -382,10 +391,10 @@ final seedConcepts = <Concept>[
         '[ɪk zuk ət staːˈʃɔn]',
         'I seek the station',
       ),
-      'es': _l(
-        'Busco la estación de tren.',
-        '[ˈbusko la estaˈθjon de tɾen]',
-        '(I)-seek the station of train',
+      'sv': _l(
+        'Jag letar efter tågstationen.',
+        '[jɑːɡ ˈleːtar ˈɛftɛr ˈtoːɡstaˌɧuːnɛn]',
+        'I search after the-train-station',
       ),
       'fr': _l('Je cherche la gare.', '[ʒə ʃɛʁʃ la ɡaʁ]', 'I seek the station'),
       'ar': _l(
@@ -405,18 +414,22 @@ final seedConcepts = <Concept>[
     meaningAr: 'خمسة وثلاثون',
     noteEn:
         'German, Dutch and Arabic say the units first: "five-and-thirty". '
-        'English, Spanish and French say the tens first. Train your ear: '
+        'English, Swedish and French say the tens first. Train your ear: '
         'write the digits while you listen.',
     noteAr:
         'الألمانية والهولندية والعربية تقول الآحاد أولًا: "خمسة وثلاثون". '
-        'أما الإنجليزية والإسبانية والفرنسية فتبدأ بالعشرات. درّب أذنك: '
+        'أما الإنجليزية والسويدية والفرنسية فتبدأ بالعشرات. درّب أذنك: '
         'اكتب الأرقام وأنت تستمع.',
     wordGroups: ['c.35'],
     lines: {
       'de': _l('fünfunddreißig', '[ˈfʏnf.ʊnt.ˌdʁaɪ̯.sɪç]', 'five-and-thirty'),
       'en': _l('thirty-five', '[ˌθɜːti ˈfaɪv]', 'thirty-five'),
       'nl': _l('vijfendertig', '[ˈvɛi.vən.ˌdɛr.təx]', 'five-and-thirty'),
-      'es': _l('treinta y cinco', '[ˈtɾejnta i ˈθiŋko]', 'thirty and five'),
+      'sv': _l(
+        'trettiofem',
+        '[ˈtrɛtːiˌfɛmː]',
+        'thirty-five',
+      ),
       'fr': _l('trente-cinq', '[tʁɑ̃t sɛ̃k]', 'thirty-five'),
       'ar': _l(
         'خمسةٌ وثلاثون',
@@ -437,10 +450,10 @@ final seedConcepts = <Concept>[
     noteEn:
         'Shadow it: play, pause, repeat aloud three times, then say it '
         'without the audio. Notice the polite forms: Sie (DE), u (NL), '
-        'usted via podría (ES), vous (FR).',
+        'vous (FR). Swedish says du to everyone and is polite with kan du ... tack.',
     noteAr:
         'حاكِ العبارة: شغّل، أوقف، وكرر بصوت عالٍ ثلاث مرات، ثم قلها بدون الصوت. '
-        'لاحظ صيغ الاحترام: Sie (ألماني)، u (هولندي)، usted عبر podría (إسباني)، vous (فرنسي).',
+        'لاحظ صيغ الاحترام: Sie (ألماني)، u (هولندي)، vous (فرنسي). والسويدي بيقول du للكل ويبقى مؤدب بـ kan du ... tack.',
     wordGroups: ['c.speak', 'c.slow'],
     lines: {
       'de': _l(
@@ -458,10 +471,10 @@ final seedConcepts = <Concept>[
         '[kʏnt y ɑlstyˈblift ˈlɑŋzaːmər ˈpraːtə]',
         'can you please slower talk',
       ),
-      'es': _l(
-        '¿Podría hablar más despacio, por favor?',
-        '[poˈðɾia aˈβlaɾ mas desˈpaθjo poɾ faˈβoɾ]',
-        'could-(you) speak more slowly, for favour',
+      'sv': _l(
+        'Kan du prata lite långsammare, tack?',
+        '[kan dʉː ˈprɑːta ˈliːtɛ ˈlɔŋsamarɛ tak]',
+        'can you speak a-little slower, thanks',
       ),
       'fr': _l(
         'Pourriez-vous parler plus lentement, s’il vous plaît ?',
@@ -484,11 +497,11 @@ final seedConcepts = <Concept>[
     meaningEn: 'I come from Egypt and I live in Cairo.',
     meaningAr: 'أنا من مصر وأسكن في القاهرة.',
     noteEn:
-        'Same pattern, different prepositions: aus / uit / de / d’ for '
-        '"from", in / en / au for "in". French uses au with Caire because the '
+        'Same pattern, different prepositions: aus / uit / från / d’ for '
+        '"from", in / i / au for "in". French uses au with Caire because the '
         'city name has the article (le Caire).',
     noteAr:
-        'النمط نفسه بحروف جر مختلفة: aus / uit / de / d’ بمعنى "من"، و in / en / au بمعنى "في". '
+        'النمط نفسه بحروف جر مختلفة: aus / uit / från / d’ بمعنى "من"، و in / i / au بمعنى "في". '
         'الفرنسية تقول au Caire لأن اسم المدينة فيه أداة التعريف (le Caire).',
     lines: {
       'de': _l(
@@ -506,10 +519,10 @@ final seedConcepts = <Concept>[
         '[ɪk kɔm œyt eːˈɣɪptə ɛn ɪk ʋoːn ɪn kaːˈiroː]',
         'I come out-of Egypt and I live in Cairo',
       ),
-      'es': _l(
-        'Soy de Egipto y vivo en El Cairo.',
-        '[soj de eˈxipto i ˈbiβo en el ˈkajɾo]',
-        '(I)-am from Egypt and (I)-live in the Cairo',
+      'sv': _l(
+        'Jag kommer från Egypten och bor i Kairo.',
+        '[jɑːɡ ˈkɔmːɛr froːn ɛˈjʏptɛn ɔ buːr ɪ ˈkajrʊ]',
+        'I come from Egypt and live in Cairo',
       ),
       'fr': _l(
         'Je viens d’Égypte et j’habite au Caire.',
@@ -534,11 +547,11 @@ final seedConcepts = <Concept>[
     meaningAr: 'يفتح المتجر في التاسعة ويغلق في السادسة.',
     noteEn:
         'Dutch splits the verbs: gaat ... open, gaat ... dicht (separable '
-        'phrases). Spanish and French tell the hour with a feminine article '
-        '(a las nueve, à neuf heures). Read once for the gist, once for detail.',
+        'phrases). Swedish tells the hour with klockan (klockan nio, "clock '
+        'nine"), French with heures. Read once for the gist, once for detail.',
     noteAr:
         'الهولندية تفصل الأفعال: gaat ... open و gaat ... dicht. '
-        'والإسبانية والفرنسية تذكران الساعة بأداة مؤنثة (a las nueve, à neuf heures). '
+        'والسويدية تقول klockan nio ("الساعة تسعة")، والفرنسية à neuf heures. '
         'اقرأ مرة للفكرة العامة ومرة للتفاصيل.',
     wordGroups: ['c.shop'],
     lines: {
@@ -557,10 +570,10 @@ final seedConcepts = <Concept>[
         '[də ˈʋɪŋkəl ɣaːt ɔm ˈneːɣə yr ˈoːpə ɛn ɔm zɛs yr dɪxt]',
         'the shop goes at nine hour open and at six hour shut',
       ),
-      'es': _l(
-        'La tienda abre a las nueve y cierra a las seis.',
-        '[la ˈtjenda ˈaβɾe a las ˈnweβe i ˈθjera a las sejs]',
-        'the shop opens at the nine and closes at the six',
+      'sv': _l(
+        'Affären öppnar klockan nio och stänger klockan sex.',
+        '[aˈfæːrɛn ˈœpnar ˈklɔkːan ˈniːʊ ɔ ˈstɛŋɛr ˈklɔkːan sɛks]',
+        'the-shop opens clock nine and closes clock six',
       ),
       'fr': _l(
         'Le magasin ouvre à neuf heures et ferme à six heures.',
@@ -585,11 +598,11 @@ final seedConcepts = <Concept>[
     meaningAr: 'عزيزتي آنا، شكرًا جزيلًا على رسالتك.',
     noteEn:
         'Recall drill: hide the line and write it from memory. "Dear" agrees '
-        'with the reader: Liebe Anna / Lieber Paul, Querida / Querido, '
-        'Chère / Cher. Dutch "Lieve" is warm; "Beste" is neutral.',
+        'with the reader: Liebe Anna / Lieber Paul, Chère / Cher. Swedish '
+        'Kära is the same for everyone. Dutch "Lieve" is warm; "Beste" is neutral.',
     noteAr:
         'تمرين استرجاع: أخفِ السطر واكتبه من الذاكرة. "عزيزي" تتبع المخاطَب: '
-        'Liebe Anna / Lieber Paul، Querida / Querido، Chère / Cher. '
+        'Liebe Anna / Lieber Paul، Chère / Cher. و Kära السويدية واحدة للكل. '
         'و"Lieve" الهولندية دافئة، و"Beste" محايدة.',
     wordGroups: ['c.letter', 'c.thanks'],
     lines: {
@@ -608,10 +621,10 @@ final seedConcepts = <Concept>[
         '[ˈlivə ˈɑnaː ˈɦɑrtələk dɑŋk voːr jə brif]',
         'dear Anna, heartily thanks for your letter',
       ),
-      'es': _l(
-        'Querida Ana, muchas gracias por tu carta.',
-        '[keˈɾiða ˈana ˈmutʃas ˈɡɾaθjas poɾ tu ˈkaɾta]',
-        'dear Ana, many thanks for your letter',
+      'sv': _l(
+        'Kära Anna, tack så mycket för ditt brev.',
+        '[ˈɕæːra ˈanːa tak sɔ ˈmʏkːɛ fœr dɪt breːv]',
+        'dear Anna, thanks so much for your letter',
       ),
       'fr': _l(
         'Chère Anna, merci beaucoup pour ta lettre.',
@@ -635,19 +648,23 @@ final seedConcepts = <Concept>[
     meaningAr: 'صباح الخير!',
     noteEn:
         'Spelling traps for recall: German capitalises nouns (Morgen), Dutch '
-        'writes goedemorgen as one word, Spanish opens with ¡ and uses the '
-        'plural (buenos días), French puts a space before ! and says '
+        'writes goedemorgen as one word, Swedish writes god morgon as two '
+        'small words (and hej all day), French puts a space before ! and says '
         'bonjour all day.',
     noteAr:
         'فخاخ إملائية: الألمانية تكتب الأسماء بحرف كبير (Morgen)، والهولندية تكتب '
-        'goedemorgen كلمة واحدة، والإسبانية تبدأ بـ ¡ وتستعمل الجمع (buenos días)، '
+        'goedemorgen كلمة واحدة، والسويدية تكتب god morgon كلمتين صغيرين (و hej طول اليوم)، '
         'والفرنسية تضع مسافة قبل ! وتقول bonjour طوال النهار.',
     wordGroups: ['c.morning'],
     lines: {
       'de': _l('Guten Morgen!', '[ˈɡuːtn̩ ˈmɔʁɡn̩]', 'good morning'),
       'en': _l('Good morning!', '[ɡʊd ˈmɔːnɪŋ]', 'good morning'),
       'nl': _l('Goedemorgen!', '[ˌɣudəˈmɔrɣə]', 'good-morning'),
-      'es': _l('¡Buenos días!', '[ˈbwenos ˈði.as]', 'good days'),
+      'sv': _l(
+        'God morgon!',
+        '[ɡuː ˈmɔrɔn]',
+        'good morning',
+      ),
       'fr': _l('Bonjour !', '[bɔ̃.ʒuʁ]', 'good-day'),
       'ar': _l('صباحُ الخير!', '[ṣa.baː.ħu l.xajr]', 'morning-of the-good'),
     },
@@ -663,12 +680,13 @@ final seedConcepts = <Concept>[
     meaningAr: 'كيف حال حضرتك؟',
     noteEn:
         'Use the formal "you" with strangers, officials and older people: '
-        'Sie (DE), u (NL), usted (ES), vous (FR). English has no formal '
-        'pronoun; tone and "sir/madam" do the job. Egyptian Arabic uses '
+        'Sie (DE), u (NL), vous (FR). Swedish says du even to strangers; ni '
+        'for one person sounds old-fashioned. English has no formal pronoun; '
+        'tone and "sir/madam" do the job. Egyptian Arabic uses '
         'حضرتك (ḥaḍretak).',
     noteAr:
         'استعمل صيغة الاحترام مع الغرباء والموظفين والأكبر سنًا: Sie (ألماني)، '
-        'u (هولندي)، usted (إسباني)، vous (فرنسي). الإنجليزية ليس فيها ضمير احترام، '
+        'u (هولندي)، vous (فرنسي). والسويدية تقول du حتى للغريب، و ni لشخص واحد تبدو قديمة. الإنجليزية ليس فيها ضمير احترام، '
         'وتقوم النبرة و sir/madam بالمهمة. وفي العامية المصرية: حضرتك.',
     lines: {
       'de': _l(
@@ -682,10 +700,10 @@ final seedConcepts = <Concept>[
         '[ɦu ɣaːt ət mɛt y]',
         'how goes it with you(formal)',
       ),
-      'es': _l(
-        '¿Cómo está usted?',
-        '[ˈkomo esˈta usˈteð]',
-        'how is you(formal)',
+      'sv': _l(
+        'Hur mår du?',
+        '[hʉːr moːr dʉː]',
+        'how feel you',
       ),
       'fr': _l(
         'Comment allez-vous ?',
@@ -718,7 +736,11 @@ final seedConcepts = <Concept>[
       'de': _l('Guten Appetit!', '[ˈɡuːtn̩ apeˈtiːt]', 'good appetite'),
       'en': _l('Enjoy your meal!', '[ɪnˈdʒɔɪ jɔː miːl]', 'enjoy your meal'),
       'nl': _l('Eet smakelijk!', '[eːt ˈsmaːkələk]', 'eat tastily'),
-      'es': _l('¡Buen provecho!', '[bwem pɾoˈβetʃo]', 'good benefit'),
+      'sv': _l(
+        'Smaklig måltid!',
+        '[ˈsmɑːklɪɡ ˈmoːltiːd]',
+        'tasty meal',
+      ),
       'fr': _l('Bon appétit !', '[bɔ.n‿a.pe.ti]', 'good appetite'),
       'ar': _l(
         'بالهناءِ والشفاء!',

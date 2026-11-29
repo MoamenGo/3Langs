@@ -475,11 +475,11 @@
    },
    "items": [
     "nl.a2.vocab.ontmoeten",
+    "nl.a2.vocab.houden_van",
     "nl.a2.vocab.helpen",
     "nl.a2.vocab.aardig_vinden",
     "nl.a2.vocab.feest",
-    "nl.a2.vocab.relatie",
-    "nl.a2.vocab.buurman"
+    "nl.a2.vocab.relatie"
    ]
   },
   {
@@ -492,6 +492,7 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.buurman",
     "nl.a2.vocab.vriendin",
     "nl.a2.vocab.samen",
     "nl.a2.vocab.ruzie_maken",
@@ -538,6 +539,7 @@
    },
    "items": [
     "nl.a2.vocab.ontmoeten",
+    "nl.a2.vocab.houden_van",
     "nl.a2.vocab.helpen",
     "nl.a2.vocab.aardig_vinden",
     "nl.a2.vocab.feest",
@@ -668,6 +670,7 @@
    "items": [
     "nl.a2.vocab.schilderij",
     "nl.a2.vocab.zetten",
+    "nl.a2.vocab.leggen",
     "nl.a2.vocab.hangen",
     "nl.a2.vocab.verhuurder",
     "nl.a2.vocab.buurt"
@@ -719,6 +722,7 @@
     "nl.a2.vocab.plank",
     "nl.a2.vocab.schilderij",
     "nl.a2.vocab.zetten",
+    "nl.a2.vocab.leggen",
     "nl.a2.vocab.hangen",
     "nl.a2.vocab.verhuurder",
     "nl.a2.vocab.buurt"
@@ -1339,33 +1343,33 @@
     "nl.a2.vocab.geboren_worden",
     "nl.a2.vocab.verhuizen",
     "nl.a2.vocab.terugkomen",
-    "nl.a2.vocab.helpen",
-    "nl.a2.vocab.buurman",
-    "nl.a2.vocab.zich_herinneren",
-    "nl.a2.vocab.jurk",
-    "nl.a2.vocab.passen",
-    "nl.a2.vocab.zwart",
-    "nl.a2.vocab.meubels",
-    "nl.a2.vocab.schilderij",
-    "nl.a2.vocab.buurt",
-    "nl.a2.vocab.afspraak",
-    "nl.a2.vocab.verdienen",
-    "nl.a2.vocab.interessant",
-    "nl.a2.vocab.sturen",
-    "nl.a2.vocab.krant",
-    "nl.a2.vocab.sport",
-    "nl.a2.vocab.zich_voelen",
-    "nl.a2.vocab.voeding",
-    "nl.a2.vocab.boeken",
-    "nl.a2.vocab.weer",
-    "nl.a2.vocab.in_het_buitenland",
-    "nl.a2.vocab.kip",
-    "nl.a2.vocab.smaken",
-    "nl.a2.vocab.iets",
-    "nl.a2.vocab.gemeentehuis",
-    "nl.a2.vocab.wachten",
-    "nl.a2.vocab.verjaardag",
-    "nl.a2.vocab.bruiloft"
+    "nl.a2.vocab.houden_van",
+    "nl.a2.vocab.relatie",
+    "nl.a2.vocab.ruzie_maken",
+    "nl.a2.vocab.broek",
+    "nl.a2.vocab.dragen",
+    "nl.a2.vocab.blauw",
+    "nl.a2.vocab.huren",
+    "nl.a2.vocab.plank",
+    "nl.a2.vocab.hangen",
+    "nl.a2.vocab.bedrijf",
+    "nl.a2.vocab.computer",
+    "nl.a2.vocab.dat",
+    "nl.a2.vocab.internet",
+    "nl.a2.vocab.scherm",
+    "nl.a2.vocab.beter",
+    "nl.a2.vocab.sportschool",
+    "nl.a2.vocab.wassen",
+    "nl.a2.vocab.stress",
+    "nl.a2.vocab.zee",
+    "nl.a2.vocab.regen",
+    "nl.a2.vocab.bezienswaardigheid",
+    "nl.a2.vocab.pittig",
+    "nl.a2.vocab.restaurant",
+    "nl.a2.vocab.invullen",
+    "nl.a2.vocab.adres",
+    "nl.a2.vocab.open",
+    "nl.a2.vocab.cadeau"
    ]
   },
   {
@@ -1585,6 +1589,23 @@
     "en": "to meet"
    },
    "conceptId": "c.a2.meet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.vocab.houden_van",
+   "lemma": "houden van",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحب",
+    "en": "to love"
+   },
+   "conceptId": "c.a2.love_v",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -2122,6 +2143,23 @@
     "en": "to put (upright)"
    },
    "conceptId": "c.a2.put_stand",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.vocab.leggen",
+   "lemma": "leggen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحط (نايم)",
+    "en": "to put (lying)"
+   },
+   "conceptId": "c.a2.put_lay",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

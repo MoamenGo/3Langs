@@ -19,7 +19,7 @@ SCHEMA_VERSION = 1
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 EXPLAIN_LANGS = ["ar", "en"]  # explanation languages (schema v2)
 # Tatoeba uses ISO 639-3 codes.
-TATOEBA_LANGS = {"de": "deu", "en": "eng", "nl": "nld", "es": "spa"}
+TATOEBA_LANGS = {"de": "deu", "en": "eng", "nl": "nld", "sv": "swe"}
 
 
 def slug(text: str) -> str:

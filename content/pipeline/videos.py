@@ -37,11 +37,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 APP = os.path.join(ROOT, "app")
 OUT = os.path.join(APP, "assets", "content", "videos.json")
 
-LANG_EN = {"de": "German", "es": "Spanish", "nl": "Dutch"}
+LANG_EN = {"de": "German", "sv": "Swedish", "nl": "Dutch"}
 NATIVE = {
     "de": "Deutsch erklärt",
     "nl": "Nederlands uitleg",
-    "es": "español explicación",
+    "sv": "svenska förklaring",
 }
 # The three flavours of YouTubeCard.searchUrl in grammar_view.dart.
 FLAVOURS = ["grammar شرح بالعربي", "grammar explained"]
@@ -53,12 +53,12 @@ def clean(topic: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[()]", " ", topic)).strip()
 
 
-LANG_AR = {"de": "الألمانية", "es": "الإسبانية", "nl": "الهولندية"}
+LANG_AR = {"de": "الألمانية", "sv": "السويدية", "nl": "الهولندية"}
 # What we actually search for each button: better words than the app's
 # old search link, which is only the key.
 LEARN = {
     "de": "Deutsch lernen Grammatik",
-    "es": "aprender español gramática",
+    "sv": "lära sig svenska grammatik",
     "nl": "Nederlands leren grammatica",
 }
 
