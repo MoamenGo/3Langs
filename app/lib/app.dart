@@ -8,6 +8,7 @@ import 'core/router.dart';
 import 'core/responsive.dart';
 import 'core/theme.dart';
 import 'services/update/app_update.dart';
+import 'services/update/content_update.dart';
 import 'l10n/app_localizations.dart';
 
 class ThreeLangApp extends ConsumerStatefulWidget {
@@ -22,6 +23,22 @@ class _ThreeLangAppState extends ConsumerState<ThreeLangApp> {
   void initState() {
     super.initState();
     ref.read(syncServiceProvider).start();
+    // New lessons, words and videos from the repo arrive by themselves.
+    Future.delayed(const Duration(seconds: 3), () async {
+      if (!mounted) return;
+      final r = await updateContent(ref);
+      if (r.status != ContentUpdateStatus.updated || !mounted) return;
+      final ui = ref.read(currentSettingsProvider)?.uiLanguage ?? 'ar';
+      _messenger.currentState?.showSnackBar(
+        SnackBar(
+          content: Text(
+            ui == 'ar'
+                ? 'وصل محتوى جديد واتحدّث جوه التطبيق'
+                : 'New lessons arrived and were updated in the app',
+          ),
+        ),
+      );
+    });
     // Android: say once per start when a newer build is published.
     if (!kIsWeb && currentBuild > 0) {
       fetchLatestBuild().then((latest) {

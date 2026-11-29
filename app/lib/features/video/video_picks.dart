@@ -7,7 +7,7 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 import 'package:http/http.dart' as http;
 
 class VideoPick {
@@ -43,10 +43,17 @@ class VideoPicks {
 
   static Future<VideoPicks>? _loading;
 
+  /// Where the picks are read from: the APK, or newer picks downloaded from
+  /// the repo (set in main()).
+  static AssetBundle source = rootBundle;
+
+  /// Reads the picks again on next use, after a content update.
+  static void reload() => _loading = null;
+
   /// The bundled picks, loaded once.
   static Future<VideoPicks> load() => _loading ??= () async {
     try {
-      final raw = await rootBundle.loadString('assets/content/videos.json');
+      final raw = await source.loadString('assets/content/videos.json');
       return VideoPicks.fromJson(jsonDecode(raw) as Map<String, dynamic>);
     } catch (_) {
       return VideoPicks();

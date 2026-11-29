@@ -1,0 +1,62 @@
+name: Content update
+
+# Publishes lessons, words, sentences, the contrast dictionary and the video
+# picks to the `content-live` branch. Installed apps download only the files
+# that changed, inside the app: no new APK, no reinstall.
+# Code or look changes still go out as a new APK (android.yml).
+
+on:
+  push:
+    branches: [main, claude/project-thread-1sfuxr]
+    paths:
+      - 'app/assets/content/**'
+      - 'content/pipeline/content_manifest.py'
+      - 'app/lib/services/update/content_update.dart'
+      - '.github/workflows/content.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-live
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r content/pipeline/requirements.txt
+
+      - name: Check every language pack
+        run: |
+          for f in app/assets/content/*/*.json; do
+            python content/pipeline/validate.py "$f"
+          done
+
+      - name: Build the published folder
+        run: |
+          out="$RUNNER_TEMP/content-live"
+          mkdir -p "$out"
+          cp -r app/assets/content/. "$out/"
+          python content/pipeline/content_manifest.py "$out" \
+            "${{ github.run_number }}-${GITHUB_SHA::7}"
+          echo "OUT=$out" >> "$GITHUB_ENV"
+
+      - name: Publish to the content-live branch
+        run: |
+          cd "$OUT"
+          cat > README.md <<'MD'
+          Published by the "Content update" workflow. Do not edit by hand:
+          change app/assets/content/ on the main line instead.
+          MD
+          git init -q -b content-live
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Content ${{ github.run_number }} from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" content-live

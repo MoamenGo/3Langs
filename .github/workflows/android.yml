@@ -3,7 +3,9 @@ name: Android APK
 on:
   push:
     branches: [main, claude/project-thread-5c37ht, claude/project-thread-1sfuxr]
-    paths: ['app/**', '.github/workflows/android.yml']
+    # Lesson-only changes reach phones through content.yml, inside the app,
+    # so they do not need a new APK.
+    paths: ['app/**', '!app/assets/content/**', '.github/workflows/android.yml']
   workflow_dispatch:
 
 permissions:

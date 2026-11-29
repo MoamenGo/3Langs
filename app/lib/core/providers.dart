@@ -1,7 +1,7 @@
 // Dependency wiring with Riverpod. Screens read these providers instead of
 // creating repositories themselves, which keeps them easy to test.
 
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart' show ThemeMode;
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -21,6 +21,9 @@ import '../data/repositories/writing_repository.dart';
 import '../data/sync/sync_service.dart';
 import '../domain/interference/interference_detector.dart';
 import '../services/language_tool_service.dart';
+import '../services/update/content_check.dart';
+import '../services/update/content_update.dart';
+import '../features/video/video_picks.dart';
 import '../services/tts_service.dart';
 import '../srs/fsrs.dart';
 import 'env.dart';
@@ -36,9 +39,31 @@ final supabaseProvider = Provider<SupabaseClient?>(
   (ref) => Env.hasSupabase ? Supabase.instance.client : null,
 );
 
-final contentRepositoryProvider = Provider(
-  (ref) => ContentRepository(rootBundle),
+/// Lesson files downloaded from the repo (see content_update.dart). Opened
+/// in main(); empty in tests, so everything comes from the APK.
+final contentOverlayProvider = Provider<ContentOverlay>(
+  (ref) => ContentOverlay.empty(),
 );
+
+/// Goes up by one each time new content is saved, so content screens reload.
+final contentRevisionProvider = NotifierProvider<ContentRevision, int>(
+  ContentRevision.new,
+);
+
+class ContentRevision extends Notifier<int> {
+  @override
+  int build() => 0;
+  void bump() => state++;
+}
+
+final contentBundleProvider = Provider<AssetBundle>(
+  (ref) => OverlayAssetBundle(ref.watch(contentOverlayProvider), rootBundle),
+);
+
+final contentRepositoryProvider = Provider((ref) {
+  ref.watch(contentRevisionProvider);
+  return ContentRepository(ref.watch(contentBundleProvider));
+});
 
 final settingsRepositoryProvider = Provider(
   (ref) => SettingsRepository(ref.watch(localDbProvider)),
@@ -366,3 +391,23 @@ final themeModeProvider = StreamProvider<ThemeMode>(
       .watchMeta('theme_mode')
       .map(AppTheme.parseMode),
 );
+
+// ---- Live content updates -------------------------------------------------
+
+final contentUpdaterProvider = Provider(
+  (ref) => ContentUpdater(
+    ref.watch(contentOverlayProvider),
+    validate: checkContentFile,
+  ),
+);
+
+/// Downloads new lessons from the repo if there are any, then makes every
+/// content screen reload. No reinstall.
+Future<ContentUpdateResult> updateContent(WidgetRef ref) async {
+  final result = await ref.read(contentUpdaterProvider).check();
+  if (result.status == ContentUpdateStatus.updated) {
+    VideoPicks.reload();
+    ref.read(contentRevisionProvider.notifier).bump();
+  }
+  return result;
+}

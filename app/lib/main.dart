@@ -12,6 +12,8 @@ import 'data/repositories/settings_repository.dart';
 import 'features/onboarding/first_run_screen.dart';
 import 'features/polyglot/controller.dart';
 import 'features/polyglot/storage.dart';
+import 'features/video/video_picks.dart';
+import 'services/update/content_update.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -41,6 +43,9 @@ Future<void> main() async {
   );
 
   final polyglot = await PolyglotStore.open(db);
+  // Lessons and words downloaded from the repo since this APK was built.
+  final overlay = await ContentOverlay.open(db);
+  VideoPicks.source = OverlayAssetBundle(overlay);
   FirstRun.done = await db.getMeta<bool>(FirstRun.metaKey) == true;
 
   runApp(
@@ -49,6 +54,7 @@ Future<void> main() async {
         localDbProvider.overrideWithValue(db),
         startupStateProvider.overrideWithValue(startup),
         polyglotStoreProvider.overrideWithValue(polyglot),
+        contentOverlayProvider.overrideWithValue(overlay),
       ],
       child: const ThreeLangApp(),
     ),
