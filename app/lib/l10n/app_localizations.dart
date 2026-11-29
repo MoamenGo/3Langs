@@ -1109,7 +1109,7 @@ abstract class AppLocalizations {
   /// No description provided for @videosHint.
   ///
   /// In en, this message translates to:
-  /// **'Opens YouTube with lessons on this exact topic.'**
+  /// **'Plays a video on this exact topic inside the app.'**
   String get videosHint;
 
   /// No description provided for @videoInArabic.
