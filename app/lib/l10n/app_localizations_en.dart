@@ -631,7 +631,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get videosTitle => 'Videos on this topic';
 
   @override
-  String get videosHint => 'Opens YouTube with lessons on this exact topic.';
+  String get videosHint => 'Plays a video on this exact topic inside the app.';
 
   @override
   String get videoInArabic => 'Explained in Arabic';

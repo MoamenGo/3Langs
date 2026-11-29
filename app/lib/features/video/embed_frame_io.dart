@@ -17,6 +17,14 @@ class _EmbedFrameState extends State<EmbedFrame> {
     ..setBackgroundColor(const Color(0xFF000000))
     ..loadHtmlString(_page(widget.src), baseUrl: 'https://www.youtube.com');
 
+  @override
+  void didUpdateWidget(EmbedFrame old) {
+    super.didUpdateWidget(old);
+    if (old.src != widget.src) {
+      _c.loadHtmlString(_page(widget.src), baseUrl: 'https://www.youtube.com');
+    }
+  }
+
   static String _page(Uri src) =>
       '''<!DOCTYPE html><html><head>
 <meta name="viewport" content="width=device-width, initial-scale=1">

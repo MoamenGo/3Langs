@@ -1,0 +1,45 @@
+name: videos
+
+# Finds the exact YouTube videos behind the app's video buttons and saves
+# them in app/assets/content/videos.json (see content/pipeline/videos.py).
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Search everything again
+        type: boolean
+        default: false
+  push:
+    paths:
+      - content/pipeline/videos.py
+      - app/assets/content/*/*.json
+      - .github/workflows/videos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -U yt-dlp
+      - name: Find the videos
+        run: python content/pipeline/videos.py ${{ inputs.refresh && '--refresh' || '' }}
+      - name: Save them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add app/assets/content/videos.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Update the video picks"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

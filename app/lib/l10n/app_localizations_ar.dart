@@ -640,7 +640,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get videosTitle => 'فيديوهات عن الموضوع ده';
 
   @override
-  String get videosHint => 'بيفتح يوتيوب على دروس عن نفس الموضوع بالظبط.';
+  String get videosHint => 'بيشغّل جوه التطبيق فيديو عن نفس الموضوع بالظبط.';
 
   @override
   String get videoInArabic => 'شرح بالعربي';

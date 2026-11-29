@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../german_roadmap/german_channels.dart';
 import '../german_roadmap/german_roadmap.dart' show openPog;
+import '../video/video_screen.dart' show openVideo;
 
 import '../../core/lang/lang.dart';
 import '../../core/providers.dart';
@@ -662,8 +662,7 @@ class YouTubeCard extends ConsumerWidget {
                 ActionChip(
                   avatar: Icon(icon, size: 18),
                   label: BidiText(label),
-                  onPressed: () =>
-                      launchUrl(url, mode: LaunchMode.externalApplication),
+                  onPressed: () => openVideo(context, url, title: label),
                 ),
             ],
           ),

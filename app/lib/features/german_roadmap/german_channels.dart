@@ -1,8 +1,7 @@
 // Easy German and CyberGerman on YouTube, placed where they help: a
 // playlist for the learner's level on the course and roadmap pages, and
-// channel searches for the topic on each German grammar page. We only link;
-// playlists play inside the app in an embedded player; searches open in
-// the in-app browser.
+// the best channel video for the topic on each German grammar page. They
+// all play inside the app in an embedded player.
 
 import 'package:material_ui/material_ui.dart';
 
