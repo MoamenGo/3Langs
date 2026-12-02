@@ -169,10 +169,7 @@ final appRouter = GoRouter(
     GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
     GoRoute(path: '/settings/about', builder: (_, _) => const AboutScreen()),
     GoRoute(path: '/sign-in', builder: (_, _) => const SignInScreen()),
-    GoRoute(
-      path: '/admin/usage',
-      builder: (_, _) => const UsageStatsScreen(),
-    ),
+    GoRoute(path: '/admin/usage', builder: (_, _) => const UsageStatsScreen()),
   ],
   errorBuilder: (_, s) => Scaffold(body: Center(child: Text('${s.error}'))),
 );

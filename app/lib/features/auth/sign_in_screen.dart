@@ -74,10 +74,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
       );
     }
     if (code == 'weak_password') {
-      return context.tr(
-        'Pick a stronger password.',
-        'اختار كلمة سر أقوى.',
-      );
+      return context.tr('Pick a stronger password.', 'اختار كلمة سر أقوى.');
     }
     if (code == 'over_email_send_rate_limit' || e.statusCode == '429') {
       return context.tr(
@@ -127,7 +124,11 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
         'Signed in. Your progress is saved to your account.',
         'تم تسجيل الدخول. تقدمك بيتحفظ على حسابك.',
       );
-      context.pop();
+      if (context.canPop()) {
+        context.pop();
+      } else {
+        context.go('/');
+      }
       messenger.showSnackBar(SnackBar(content: BidiText(done)));
     } on AuthException catch (e) {
       setState(() => _error = _explain(e));
@@ -204,10 +205,10 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
               BidiText(
                 context.tr(
                   'Optional. An account keeps your progress safe and syncs it '
-                  'between your phone and the browser. Without one, everything '
-                  'stays on this device.',
+                      'between your phone and the browser. Without one, everything '
+                      'stays on this device.',
                   'اختياري. الحساب بيحفظ تقدمك وبيزامنه بين الموبايل والمتصفح. '
-                  'من غيره كل حاجة بتفضل على الجهاز ده بس.',
+                      'من غيره كل حاجة بتفضل على الجهاز ده بس.',
                 ),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: scheme.onSurfaceVariant),

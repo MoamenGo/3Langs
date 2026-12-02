@@ -52,6 +52,7 @@ class UsageTracker {
     );
     _timer = Timer.periodic(const Duration(minutes: 1), (_) => tick());
     if (_enabled) await _resume(countOpen: true);
+    unawaited(flush()); // also sends time left over from last time
   }
 
   /// Turns tracking on or off; turning it off drops time not yet sent.
@@ -123,7 +124,8 @@ class UsageTracker {
   }
 
   /// Sends pending time to the server. Safe to call often.
-  Future<void> flush() => _sending ??= _send().whenComplete(() => _sending = null);
+  Future<void> flush() =>
+      _sending ??= _send().whenComplete(() => _sending = null);
 
   Future<void> _send() async {
     if (client == null || !_enabled) return;
@@ -207,5 +209,6 @@ class UsageTracker {
 }
 
 /// Shown on the stats page and sent with usage: "1.4.0 (build 23)".
-String get appVersion =>
-    Env.buildNumber > 0 ? '${Env.appVersion} (${Env.buildNumber})' : Env.appVersion;
+String get appVersion => Env.buildNumber > 0
+    ? '${Env.appVersion} (${Env.buildNumber})'
+    : Env.appVersion;

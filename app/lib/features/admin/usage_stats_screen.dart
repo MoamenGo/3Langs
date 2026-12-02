@@ -97,19 +97,31 @@ class _StatsBody extends StatelessWidget {
         BidiText(
           context.tr(
             'Every device that opens the app counts, signed in or not. '
-            'Minutes = time the app was open on screen.',
+                'Minutes = time the app was open on screen.',
             'كل جهاز بيفتح التطبيق بيتحسب، عامل حساب أو لأ. '
-            'الدقايق = الوقت اللي التطبيق كان مفتوح فيه قدام المستخدم.',
+                'الدقايق = الوقت اللي التطبيق كان مفتوح فيه قدام المستخدم.',
           ),
           style: TextStyle(color: context.mx.muted),
         ),
         head('People', 'المستخدمين'),
         _TileGrid(
           tiles: [
-            _Kpi(context.tr('Active today', 'نشطين النهارده'), '${s.n('active_today')}'),
-            _Kpi(context.tr('Active, last 7 days', 'نشطين آخر 7 أيام'), '${s.n('active_7d')}'),
-            _Kpi(context.tr('Active, last 30 days', 'نشطين آخر 30 يوم'), '${s.n('active_30d')}'),
-            _Kpi(context.tr('Devices ever', 'كل الأجهزة'), '${s.n('devices_total')}'),
+            _Kpi(
+              context.tr('Active today', 'نشطين النهارده'),
+              '${s.n('active_today')}',
+            ),
+            _Kpi(
+              context.tr('Active, last 7 days', 'نشطين آخر 7 أيام'),
+              '${s.n('active_7d')}',
+            ),
+            _Kpi(
+              context.tr('Active, last 30 days', 'نشطين آخر 30 يوم'),
+              '${s.n('active_30d')}',
+            ),
+            _Kpi(
+              context.tr('Devices ever', 'كل الأجهزة'),
+              '${s.n('devices_total')}',
+            ),
             _Kpi(
               context.tr('Accounts', 'الحسابات'),
               '${s.n('accounts_total')}',
@@ -127,13 +139,28 @@ class _StatsBody extends StatelessWidget {
         head('Time in the app', 'الوقت جوه التطبيق'),
         _TileGrid(
           tiles: [
-            _Kpi(context.tr('Today', 'النهارده'), _minutes(context, s.n('minutes_today'))),
-            _Kpi(context.tr('Last 7 days', 'آخر 7 أيام'), _minutes(context, s.n('minutes_7d'))),
-            _Kpi(context.tr('Last 30 days', 'آخر 30 يوم'), _minutes(context, s.n('minutes_30d'))),
-            _Kpi(context.tr('All time', 'من الأول'), _minutes(context, s.n('minutes_total'))),
+            _Kpi(
+              context.tr('Today', 'النهارده'),
+              _minutes(context, s.n('minutes_today')),
+            ),
+            _Kpi(
+              context.tr('Last 7 days', 'آخر 7 أيام'),
+              _minutes(context, s.n('minutes_7d')),
+            ),
+            _Kpi(
+              context.tr('Last 30 days', 'آخر 30 يوم'),
+              _minutes(context, s.n('minutes_30d')),
+            ),
+            _Kpi(
+              context.tr('All time', 'من الأول'),
+              _minutes(context, s.n('minutes_total')),
+            ),
           ],
         ),
-        head('Active devices per day (30 days)', 'الأجهزة النشطة كل يوم (30 يوم)'),
+        head(
+          'Active devices per day (30 days)',
+          'الأجهزة النشطة كل يوم (30 يوم)',
+        ),
         _Bars(
           values: [for (final d in daily) (d['devices'] as num?)?.toInt() ?? 0],
           labels: [for (final d in daily) '${d['day']}'.substring(8, 10)],
@@ -149,11 +176,15 @@ class _StatsBody extends StatelessWidget {
         _Shares(
           rows: [
             for (final p in s.list('platforms'))
-              (_platformName(context, '${p['platform']}'), (p['devices'] as num).toInt()),
+              (
+                _platformName(context, '${p['platform']}'),
+                (p['devices'] as num).toInt(),
+              ),
           ],
         ),
         head('App versions in use', 'النسخ المستخدمة'),
         _Shares(
+          ltr: true,
           rows: [
             for (final v in s.list('versions'))
               ('${v['version']}', (v['devices'] as num).toInt()),
@@ -163,7 +194,8 @@ class _StatsBody extends StatelessWidget {
         if (accounts.isEmpty)
           BidiText(context.tr('No accounts yet.', 'لسه مفيش حسابات.'))
         else
-          for (final a in accounts) _AccountRow(a, minutes: (m) => _minutes(context, m)),
+          for (final a in accounts)
+            _AccountRow(a, minutes: (m) => _minutes(context, m)),
         const SizedBox(height: 24),
       ],
     );
@@ -237,7 +269,11 @@ class _TileGrid extends StatelessWidget {
 
 /// A plain bar chart: one bar per day, the highest value labelled.
 class _Bars extends StatelessWidget {
-  const _Bars({required this.values, required this.labels, required this.color});
+  const _Bars({
+    required this.values,
+    required this.labels,
+    required this.color,
+  });
   final List<int> values;
   final List<String> labels;
   final Color color;
@@ -292,10 +328,17 @@ class _Bars extends StatelessWidget {
               children: [
                 for (var i = 0; i < labels.length; i++)
                   Expanded(
-                    child: Text(
-                      i % 5 == 4 || i == labels.length - 1 ? labels[i] : '',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(color: mx.muted, fontSize: 10),
+                    child: SizedBox(
+                      height: 14,
+                      child: OverflowBox(
+                        maxWidth: 40,
+                        child: Text(
+                          i % 5 == 4 || i == labels.length - 1 ? labels[i] : '',
+                          textAlign: TextAlign.center,
+                          softWrap: false,
+                          style: TextStyle(color: mx.muted, fontSize: 10),
+                        ),
+                      ),
                     ),
                   ),
               ],
@@ -308,8 +351,11 @@ class _Bars extends StatelessWidget {
 }
 
 class _Shares extends StatelessWidget {
-  const _Shares({required this.rows});
+  const _Shares({required this.rows, this.ltr = false});
   final List<(String, int)> rows;
+
+  /// Labels like "1.4.0 (23)" that must read left to right.
+  final bool ltr;
 
   @override
   Widget build(BuildContext context) {
@@ -328,7 +374,18 @@ class _Shares extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: 5),
               child: Row(
                 children: [
-                  SizedBox(width: 120, child: BidiText(r.$1, maxLines: 1)),
+                  SizedBox(
+                    width: 120,
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: BidiText(
+                        r.$1,
+                        maxLines: 1,
+                        textDirection: ltr ? TextDirection.ltr : null,
+                        textAlign: TextAlign.start,
+                      ),
+                    ),
+                  ),
                   Expanded(
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(4),

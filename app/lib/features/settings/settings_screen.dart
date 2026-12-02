@@ -246,9 +246,7 @@ class _AccountSection extends ConsumerWidget {
           ListTile(
             key: const Key('usage-stats'),
             leading: const Icon(Icons.bar_chart_rounded),
-            title: BidiText(
-              context.tr('Usage stats', 'إحصائيات الاستخدام'),
-            ),
+            title: BidiText(context.tr('Usage stats', 'إحصائيات الاستخدام')),
             subtitle: BidiText(
               context.tr(
                 'Users, active days and minutes (admins only)',
