@@ -16,6 +16,7 @@ import '../../core/theme.dart';
 import 'controller.dart';
 import 'data_io.dart';
 import 'models.dart';
+import '../../core/popups.dart';
 
 extension TrX on BuildContext {
   /// Interface language of this screen (`ar` or `en`).
@@ -551,7 +552,7 @@ class PolyMenu extends ConsumerWidget {
   const PolyMenu({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) => PopupMenuButton<String>(
+  Widget build(BuildContext context, WidgetRef ref) => PopMenuButton<String>(
     tooltip: context.tr('More', 'المزيد'),
     icon: const Icon(Icons.more_vert),
     onSelected: (v) {
@@ -569,51 +570,37 @@ class PolyMenu extends ConsumerWidget {
       }
     },
     itemBuilder: (context) => [
-      _item(
-        context,
-        'export',
-        Icons.file_download_outlined,
-        context.tr('Export data (JSON)', 'تصدير البيانات (JSON)'),
+      PopAction(
+        value: 'export',
+        icon: Icons.file_download_outlined,
+        label: context.tr('Export data (JSON)', 'تصدير البيانات (JSON)'),
       ),
-      _item(
-        context,
-        'import',
-        Icons.file_upload_outlined,
-        context.tr('Import data (JSON)', 'استيراد البيانات (JSON)'),
+      PopAction(
+        value: 'import',
+        icon: Icons.file_upload_outlined,
+        label: context.tr('Import data (JSON)', 'استيراد البيانات (JSON)'),
       ),
-      _item(
-        context,
-        'reset',
-        Icons.restart_alt,
-        context.tr('Reset to sample data', 'العودة إلى البيانات النموذجية'),
+      PopAction(
+        value: 'reset',
+        icon: Icons.restart_alt,
+        label: context.tr(
+          'Reset to sample data',
+          'العودة إلى البيانات النموذجية',
+        ),
       ),
-      const PopupMenuDivider(),
-      _item(
-        context,
-        'resources',
-        Icons.library_books_outlined,
-        context.tr('Free resources hub', 'مصادر التعلم المجانية'),
+      const PopDivider(),
+      PopAction(
+        value: 'resources',
+        icon: Icons.library_books_outlined,
+        label: context.tr('Free resources hub', 'مصادر التعلم المجانية'),
       ),
-      _item(
-        context,
-        'settings',
-        Icons.settings_outlined,
-        context.tr('Settings', 'الإعدادات'),
+      PopAction(
+        value: 'settings',
+        icon: Icons.settings_outlined,
+        label: context.tr('Settings', 'الإعدادات'),
       ),
     ],
   );
-
-  PopupMenuItem<String> _item(BuildContext c, String v, IconData i, String t) =>
-      PopupMenuItem(
-        value: v,
-        child: Row(
-          children: [
-            Icon(i, size: 20, color: c.mx.muted),
-            const SizedBox(width: 12),
-            Text(t),
-          ],
-        ),
-      );
 }
 
 /// Page body with the design's outer margins and a readable max width.
