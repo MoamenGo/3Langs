@@ -1,52 +1,82 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/bidi.dart';
+import '../../core/providers.dart';
 import '../../core/theme.dart';
+import '../../services/update/content_update.dart';
 import '../../services/update/app_update.dart';
 import '../polyglot/ui.dart' show TrX;
 import '../../core/popups.dart';
 
-/// "Check for updates": installs the newest build over the app (Android)
-/// or loads the newest version of the site (web), keeping all data.
-class UpdateTile extends StatefulWidget {
+/// "Check for updates": first brings lessons, words and videos up to date
+/// from the repo inside the app (no reinstall). Then, on Android, looks for a
+/// new APK, which is only needed when the app's code or look changed.
+class UpdateTile extends ConsumerStatefulWidget {
   const UpdateTile({super.key});
 
   @override
-  State<UpdateTile> createState() => _UpdateTileState();
+  ConsumerState<UpdateTile> createState() => _UpdateTileState();
 }
 
-class _UpdateTileState extends State<UpdateTile> {
+class _UpdateTileState extends ConsumerState<UpdateTile> {
   bool _busy = false;
 
   Future<void> _check() async {
+    setState(() => _busy = true);
+    final content = await updateContent(ref);
+    if (!mounted) return;
+    final contentMsg = switch (content.status) {
+      ContentUpdateStatus.updated => context.tr(
+        'New lessons downloaded and updated in the app '
+            '(${content.changed} files). No reinstall needed.',
+        'نزل محتوى جديد واتحدّث جوه التطبيق (${content.changed} ملف). '
+            'من غير ما تثبّت حاجة.',
+      ),
+      ContentUpdateStatus.upToDate => context.tr(
+        'Lessons are up to date.',
+        'الدروس محدّثة.',
+      ),
+      ContentUpdateStatus.needsAppUpdate => context.tr(
+        'New lessons need a newer app version.',
+        'في دروس جديدة محتاجة نسخة أحدث من التطبيق.',
+      ),
+      ContentUpdateStatus.failed => null,
+    };
+
     if (kIsWeb) {
-      setState(() => _busy = true);
-      await installUpdate(null);
+      // The site itself: load its newest version (lessons are already saved).
+      if (contentMsg != null) _snack(contentMsg);
+      if (content.status != ContentUpdateStatus.updated) {
+        await installUpdate(null);
+      }
+      if (mounted) setState(() => _busy = false);
       return;
     }
-    setState(() => _busy = true);
+
     final latest = await fetchLatestBuild();
     if (!mounted) return;
     setState(() => _busy = false);
     if (latest == null) {
       _snack(
-        context.tr(
-          'Could not check now. Try again when online.',
-          'مقدرناش نتحقق دلوقتي. جرّب تاني وانت متصل بالإنترنت.',
-        ),
+        contentMsg ??
+            context.tr(
+              'Could not check now. Try again when online.',
+              'مقدرناش نتحقق دلوقتي. جرّب تاني وانت متصل بالإنترنت.',
+            ),
       );
       return;
     }
     if (!latest.isNewer) {
-      _snack(
-        context.tr(
-          'You have the latest version (build $currentBuild).',
-          'عندك أحدث نسخة (بناء $currentBuild).',
-        ),
+      final appMsg = context.tr(
+        'The app is the latest version (build $currentBuild).',
+        'التطبيق أحدث نسخة (بناء $currentBuild).',
       );
+      _snack(contentMsg == null ? appMsg : '$contentMsg\n$appMsg');
       return;
     }
+    if (contentMsg != null) _snack(contentMsg);
     await showUpdateDialog(context, latest);
   }
 
@@ -57,6 +87,17 @@ class _UpdateTileState extends State<UpdateTile> {
   @override
   Widget build(BuildContext context) {
     final mx = context.mx;
+    ref.watch(contentRevisionProvider);
+    final version = ref.watch(contentOverlayProvider).version;
+    final contentLine = version == null
+        ? context.tr(
+            'Lessons: as shipped with the app.',
+            'الدروس: زي ما نزلت مع التطبيق.',
+          )
+        : context.tr(
+            'Lessons: updated in the app (version $version).',
+            'الدروس: اتحدّثت جوه التطبيق (نسخة $version).',
+          );
     return ListTile(
       key: const Key('check-updates'),
       leading: Icon(Icons.system_update_outlined, color: mx.primary),
@@ -68,14 +109,19 @@ class _UpdateTileState extends State<UpdateTile> {
       subtitle: BidiText(
         kIsWeb
             ? context.tr(
-                'Reloads the newest version. Your data stays.',
-                'بيحمّل أحدث نسخة. بياناتك بتفضل زي ما هي.',
+                'New lessons update inside the app. Your data stays.\n'
+                    '$contentLine',
+                'الدروس الجديدة بتتحدث جوه التطبيق. بياناتك بتفضل.\n'
+                    '$contentLine',
               )
             : context.tr(
-                'Installs over this app; no uninstall, your data stays. '
-                    'This version: build $currentBuild.',
-                'بيتثبت فوق التطبيق من غير حذف، وبياناتك بتفضل. '
-                    'النسخة الحالية: بناء $currentBuild.',
+                'New lessons update inside the app by themselves. Only a '
+                    'change to the app itself needs installing (over the '
+                    'app, data kept). App: build $currentBuild.\n'
+                    '$contentLine',
+                'الدروس والكلمات الجديدة بتتحدث جوه التطبيق لوحدها. التثبيت '
+                    'بس لو التطبيق نفسه اتغيّر (فوق التطبيق وبياناتك بتفضل). '
+                    'التطبيق: بناء $currentBuild.\n$contentLine',
               ),
       ),
       trailing: _busy
