@@ -1,0 +1,4243 @@
+{
+ "schemaVersion": 2,
+ "lang": "sv",
+ "contentVersion": "2026.11.24-phase5",
+ "level": {
+  "id": "C1",
+  "title": {
+   "ar": "C1 متقدم",
+   "en": "C1 Advanced"
+  },
+  "targetHours": 250,
+  "canDo": [
+   {
+    "en": "Understand long, demanding texts and recognise implicit meaning",
+    "ar": "تفهم نصوص طويلة وصعبة وتلقط المعنى اللي بين السطور"
+   },
+   {
+    "en": "Express yourself fluently without obviously searching for words",
+    "ar": "تعبّر عن نفسك بطلاقة من غير ما تبان بتدوّر على الكلام"
+   },
+   {
+    "en": "Use language flexibly for social, academic and professional purposes",
+    "ar": "تستخدم اللغة بمرونة في الحياة الاجتماعية والدراسة والشغل"
+   }
+  ]
+ },
+ "units": [
+  {
+   "id": "sv.c1.u01",
+   "level": "C1",
+   "order": 1,
+   "theme": {
+    "ar": "اللغة الأكاديمية",
+    "en": "Academic language"
+   },
+   "goals": [
+    {
+     "en": "Talk about academic language in Swedish",
+     "ar": "تتكلم عن اللغة الأكاديمية بالسويدي"
+    },
+    {
+     "en": "Academic nominal style",
+     "ar": "الأسلوب الأكاديمي الاسمي"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u01"
+   ],
+   "lessonIds": [
+    "sv.c1.u01.l01",
+    "sv.c1.u01.l02",
+    "sv.c1.u01.l03",
+    "sv.c1.u01.l04",
+    "sv.c1.u01.l05"
+   ],
+   "sharedUnitId": "u.c1.01"
+  },
+  {
+   "id": "sv.c1.u02",
+   "level": "C1",
+   "order": 2,
+   "theme": {
+    "ar": "الفلسفة والأخلاق",
+    "en": "Philosophy and ethics"
+   },
+   "goals": [
+    {
+     "en": "Talk about philosophy and ethics in Swedish",
+     "ar": "تتكلم عن الفلسفة والأخلاق بالسويدي"
+    },
+    {
+     "en": "Complex subordinate clauses",
+     "ar": "الجمل التابعة المعقدة"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u02"
+   ],
+   "lessonIds": [
+    "sv.c1.u02.l01",
+    "sv.c1.u02.l02",
+    "sv.c1.u02.l03",
+    "sv.c1.u02.l04",
+    "sv.c1.u02.l05"
+   ],
+   "sharedUnitId": "u.c1.02"
+  },
+  {
+   "id": "sv.c1.u03",
+   "level": "C1",
+   "order": 3,
+   "theme": {
+    "ar": "لغة البيزنس",
+    "en": "Business language"
+   },
+   "goals": [
+    {
+     "en": "Talk about business language in Swedish",
+     "ar": "تتكلم عن لغة البيزنس بالسويدي"
+    },
+    {
+     "en": "Verb + noun collocations",
+     "ar": "تركيبات فعل + اسم"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u03"
+   ],
+   "lessonIds": [
+    "sv.c1.u03.l01",
+    "sv.c1.u03.l02",
+    "sv.c1.u03.l03",
+    "sv.c1.u03.l04",
+    "sv.c1.u03.l05"
+   ],
+   "sharedUnitId": "u.c1.03"
+  },
+  {
+   "id": "sv.c1.u04",
+   "level": "C1",
+   "order": 4,
+   "theme": {
+    "ar": "السياسة والاتحاد الأوروبي",
+    "en": "Politics and the EU"
+   },
+   "goals": [
+    {
+     "en": "Talk about politics and the eu in Swedish",
+     "ar": "تتكلم عن السياسة والاتحاد الأوروبي بالسويدي"
+    },
+    {
+     "en": "Reporting in the news",
+     "ar": "النقل في الأخبار"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u04"
+   ],
+   "lessonIds": [
+    "sv.c1.u04.l01",
+    "sv.c1.u04.l02",
+    "sv.c1.u04.l03",
+    "sv.c1.u04.l04",
+    "sv.c1.u04.l05"
+   ],
+   "sharedUnitId": "u.c1.04"
+  },
+  {
+   "id": "sv.c1.u05",
+   "level": "C1",
+   "order": 5,
+   "theme": {
+    "ar": "تبسيط العلوم",
+    "en": "Science communication"
+   },
+   "goals": [
+    {
+     "en": "Talk about science communication in Swedish",
+     "ar": "تتكلم عن تبسيط العلوم بالسويدي"
+    },
+    {
+     "en": "Hedging and stance",
+     "ar": "التحفظ وإبداء الموقف"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u05"
+   ],
+   "lessonIds": [
+    "sv.c1.u05.l01",
+    "sv.c1.u05.l02",
+    "sv.c1.u05.l03",
+    "sv.c1.u05.l04",
+    "sv.c1.u05.l05"
+   ],
+   "sharedUnitId": "u.c1.05"
+  },
+  {
+   "id": "sv.c1.u06",
+   "level": "C1",
+   "order": 6,
+   "theme": {
+    "ar": "الأدب والسينما",
+    "en": "Literature and film"
+   },
+   "goals": [
+    {
+     "en": "Talk about literature and film in Swedish",
+     "ar": "تتكلم عن الأدب والسينما بالسويدي"
+    },
+    {
+     "en": "Stylistic devices",
+     "ar": "الأدوات الأسلوبية"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u06"
+   ],
+   "lessonIds": [
+    "sv.c1.u06.l01",
+    "sv.c1.u06.l02",
+    "sv.c1.u06.l03",
+    "sv.c1.u06.l04",
+    "sv.c1.u06.l05"
+   ],
+   "sharedUnitId": "u.c1.06"
+  },
+  {
+   "id": "sv.c1.u07",
+   "level": "C1",
+   "order": 7,
+   "theme": {
+    "ar": "الهجرة والهوية",
+    "en": "Migration and identity"
+   },
+   "goals": [
+    {
+     "en": "Talk about migration and identity in Swedish",
+     "ar": "تتكلم عن الهجرة والهوية بالسويدي"
+    },
+    {
+     "en": "Advanced connectors",
+     "ar": "أدوات ربط متقدمة"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u07"
+   ],
+   "lessonIds": [
+    "sv.c1.u07.l01",
+    "sv.c1.u07.l02",
+    "sv.c1.u07.l03",
+    "sv.c1.u07.l04",
+    "sv.c1.u07.l05"
+   ],
+   "sharedUnitId": "u.c1.07"
+  },
+  {
+   "id": "sv.c1.u08",
+   "level": "C1",
+   "order": 8,
+   "theme": {
+    "ar": "الفكاهة والتعبيرات",
+    "en": "Humour and idioms"
+   },
+   "goals": [
+    {
+     "en": "Talk about humour and idioms in Swedish",
+     "ar": "تتكلم عن الفكاهة والتعبيرات بالسويدي"
+    },
+    {
+     "en": "Idiomatic expressions",
+     "ar": "التعبيرات الاصطلاحية"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u08"
+   ],
+   "lessonIds": [
+    "sv.c1.u08.l01",
+    "sv.c1.u08.l02",
+    "sv.c1.u08.l03",
+    "sv.c1.u08.l04",
+    "sv.c1.u08.l05"
+   ],
+   "sharedUnitId": "u.c1.08"
+  },
+  {
+   "id": "sv.c1.u09",
+   "level": "C1",
+   "order": 9,
+   "theme": {
+    "ar": "التكنولوجيا والأخلاق",
+    "en": "Technology and ethics"
+   },
+   "goals": [
+    {
+     "en": "Talk about technology and ethics in Swedish",
+     "ar": "تتكلم عن التكنولوجيا والأخلاق بالسويدي"
+    },
+    {
+     "en": "Advanced passive and participle constructions",
+     "ar": "المجهول المتقدم وتركيبات اسم المفعول"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u09"
+   ],
+   "lessonIds": [
+    "sv.c1.u09.l01",
+    "sv.c1.u09.l02",
+    "sv.c1.u09.l03",
+    "sv.c1.u09.l04",
+    "sv.c1.u09.l05"
+   ],
+   "sharedUnitId": "u.c1.09"
+  },
+  {
+   "id": "sv.c1.u10",
+   "level": "C1",
+   "order": 10,
+   "theme": {
+    "ar": "اللهجات المحلية",
+    "en": "Regional varieties"
+   },
+   "goals": [
+    {
+     "en": "Talk about regional varieties in Swedish",
+     "ar": "تتكلم عن اللهجات المحلية بالسويدي"
+    },
+    {
+     "en": "Sweden, Finland and the dialects",
+     "ar": "السويد وفنلندا واللهجات"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u10"
+   ],
+   "lessonIds": [
+    "sv.c1.u10.l01",
+    "sv.c1.u10.l02",
+    "sv.c1.u10.l03",
+    "sv.c1.u10.l04",
+    "sv.c1.u10.l05"
+   ],
+   "sharedUnitId": "u.c1.10"
+  },
+  {
+   "id": "sv.c1.u11",
+   "level": "C1",
+   "order": 11,
+   "theme": {
+    "ar": "العرض والمناظرة",
+    "en": "Presenting and debating"
+   },
+   "goals": [
+    {
+     "en": "Talk about presenting and debating in Swedish",
+     "ar": "تتكلم عن العرض والمناظرة بالسويدي"
+    },
+    {
+     "en": "Discourse markers in presentations",
+     "ar": "علامات الكلام في العروض"
+    }
+   ],
+   "grammarIds": [
+    "sv.c1.gram.u11"
+   ],
+   "lessonIds": [
+    "sv.c1.u11.l01",
+    "sv.c1.u11.l02",
+    "sv.c1.u11.l03",
+    "sv.c1.u11.l04",
+    "sv.c1.u11.l05"
+   ],
+   "sharedUnitId": "u.c1.11"
+  },
+  {
+   "id": "sv.c1.u12",
+   "level": "C1",
+   "order": 12,
+   "theme": {
+    "ar": "مراجعة C1 واختبار تجريبي",
+    "en": "C1 review and mock exam"
+   },
+   "goals": [
+    {
+     "en": "Show you have reached C1",
+     "ar": "توري إنك وصلت لمستوى C1"
+    }
+   ],
+   "grammarIds": [],
+   "lessonIds": [
+    "sv.c1.u12.l01",
+    "sv.c1.u12.l02"
+   ],
+   "sharedUnitId": "u.c1.12"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sv.c1.u01.l01",
+   "unitId": "sv.c1.u01",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Academic language: words 1",
+    "ar": "اللغة الأكاديمية: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.uppsats",
+    "sv.c1.vocab.analys",
+    "sv.c1.vocab.foerelaesning",
+    "sv.c1.vocab.hypotes",
+    "sv.c1.vocab.undersoeka",
+    "sv.c1.vocab.citera"
+   ]
+  },
+  {
+   "id": "sv.c1.u01.l02",
+   "unitId": "sv.c1.u01",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Academic language: words 2",
+    "ar": "اللغة الأكاديمية: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.sammanfattning",
+    "sv.c1.vocab.fotnot",
+    "sv.c1.vocab.relevant",
+    "sv.c1.vocab.empirisk",
+    "sv.c1.vocab.fynd"
+   ]
+  },
+  {
+   "id": "sv.c1.u01.l03",
+   "unitId": "sv.c1.u01",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Academic nominal style",
+    "ar": "الأسلوب الأكاديمي الاسمي"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u01"
+  },
+  {
+   "id": "sv.c1.u01.l04",
+   "unitId": "sv.c1.u01",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: academic language",
+    "ar": "استماع: اللغة الأكاديمية"
+   },
+   "items": [
+    "sv.c1.sent.u01_01",
+    "sv.c1.sent.u01_02",
+    "sv.c1.sent.u01_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u01.l05",
+   "unitId": "sv.c1.u01",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 1 review",
+    "ar": "مراجعة الوحدة 1"
+   },
+   "items": [
+    "sv.c1.vocab.uppsats",
+    "sv.c1.vocab.analys",
+    "sv.c1.vocab.foerelaesning",
+    "sv.c1.vocab.hypotes",
+    "sv.c1.vocab.undersoeka",
+    "sv.c1.vocab.citera",
+    "sv.c1.vocab.sammanfattning",
+    "sv.c1.vocab.fotnot",
+    "sv.c1.vocab.relevant",
+    "sv.c1.vocab.empirisk",
+    "sv.c1.vocab.fynd"
+   ]
+  },
+  {
+   "id": "sv.c1.u02.l01",
+   "unitId": "sv.c1.u02",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Philosophy and ethics: words 1",
+    "ar": "الفلسفة والأخلاق: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.moralisk",
+    "sv.c1.vocab.frihet",
+    "sv.c1.vocab.samvete",
+    "sv.c1.vocab.vaerdighet",
+    "sv.c1.vocab.dilemma",
+    "sv.c1.vocab.raettfaerdiga"
+   ]
+  },
+  {
+   "id": "sv.c1.u02.l02",
+   "unitId": "sv.c1.u02",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Philosophy and ethics: words 2",
+    "ar": "الفلسفة والأخلاق: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.dygd",
+    "sv.c1.vocab.konsekvens",
+    "sv.c1.vocab.filosof",
+    "sv.c1.vocab.borde_egentligen",
+    "sv.c1.vocab.sjaelvisk"
+   ]
+  },
+  {
+   "id": "sv.c1.u02.l03",
+   "unitId": "sv.c1.u02",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Complex subordinate clauses",
+    "ar": "الجمل التابعة المعقدة"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u02"
+  },
+  {
+   "id": "sv.c1.u02.l04",
+   "unitId": "sv.c1.u02",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: philosophy and ethics",
+    "ar": "استماع: الفلسفة والأخلاق"
+   },
+   "items": [
+    "sv.c1.sent.u02_01",
+    "sv.c1.sent.u02_02",
+    "sv.c1.sent.u02_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u02.l05",
+   "unitId": "sv.c1.u02",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 2 review",
+    "ar": "مراجعة الوحدة 2"
+   },
+   "items": [
+    "sv.c1.vocab.moralisk",
+    "sv.c1.vocab.frihet",
+    "sv.c1.vocab.samvete",
+    "sv.c1.vocab.vaerdighet",
+    "sv.c1.vocab.dilemma",
+    "sv.c1.vocab.raettfaerdiga",
+    "sv.c1.vocab.dygd",
+    "sv.c1.vocab.konsekvens",
+    "sv.c1.vocab.filosof",
+    "sv.c1.vocab.borde_egentligen",
+    "sv.c1.vocab.sjaelvisk"
+   ]
+  },
+  {
+   "id": "sv.c1.u03.l01",
+   "unitId": "sv.c1.u03",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Business language: words 1",
+    "ar": "لغة البيزنس: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.foerhandling",
+    "sv.c1.vocab.tidsfrist",
+    "sv.c1.vocab.leverans",
+    "sv.c1.vocab.kompromiss"
+   ]
+  },
+  {
+   "id": "sv.c1.u03.l02",
+   "unitId": "sv.c1.u03",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Business language: words 2",
+    "ar": "لغة البيزنس: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.villkor",
+    "sv.c1.vocab.ta_haensyn_till",
+    "sv.c1.vocab.fatta_ett_beslut",
+    "sv.c1.vocab.vidta_atgaerder"
+   ]
+  },
+  {
+   "id": "sv.c1.u03.l03",
+   "unitId": "sv.c1.u03",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Verb + noun collocations",
+    "ar": "تركيبات فعل + اسم"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u03"
+  },
+  {
+   "id": "sv.c1.u03.l04",
+   "unitId": "sv.c1.u03",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: business language",
+    "ar": "استماع: لغة البيزنس"
+   },
+   "items": [
+    "sv.c1.sent.u03_01",
+    "sv.c1.sent.u03_02",
+    "sv.c1.sent.u03_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u03.l05",
+   "unitId": "sv.c1.u03",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 3 review",
+    "ar": "مراجعة الوحدة 3"
+   },
+   "items": [
+    "sv.c1.vocab.foerhandling",
+    "sv.c1.vocab.tidsfrist",
+    "sv.c1.vocab.leverans",
+    "sv.c1.vocab.kompromiss",
+    "sv.c1.vocab.villkor",
+    "sv.c1.vocab.ta_haensyn_till",
+    "sv.c1.vocab.fatta_ett_beslut",
+    "sv.c1.vocab.vidta_atgaerder"
+   ]
+  },
+  {
+   "id": "sv.c1.u04.l01",
+   "unitId": "sv.c1.u04",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Politics and the EU: words 1",
+    "ar": "السياسة والاتحاد الأوروبي: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.parlament",
+    "sv.c1.vocab.union",
+    "sv.c1.vocab.medlemsstat",
+    "sv.c1.vocab.lagstiftning",
+    "sv.c1.vocab.talesperson"
+   ]
+  },
+  {
+   "id": "sv.c1.u04.l02",
+   "unitId": "sv.c1.u04",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Politics and the EU: words 2",
+    "ar": "السياسة والاتحاد الأوروبي: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.opposition",
+    "sv.c1.vocab.majoritet",
+    "sv.c1.vocab.koalition",
+    "sv.c1.vocab.foerkasta"
+   ]
+  },
+  {
+   "id": "sv.c1.u04.l03",
+   "unitId": "sv.c1.u04",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Reporting in the news",
+    "ar": "النقل في الأخبار"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u04"
+  },
+  {
+   "id": "sv.c1.u04.l04",
+   "unitId": "sv.c1.u04",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: politics and the eu",
+    "ar": "استماع: السياسة والاتحاد الأوروبي"
+   },
+   "items": [
+    "sv.c1.sent.u04_01",
+    "sv.c1.sent.u04_02",
+    "sv.c1.sent.u04_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u04.l05",
+   "unitId": "sv.c1.u04",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 4 review",
+    "ar": "مراجعة الوحدة 4"
+   },
+   "items": [
+    "sv.c1.vocab.parlament",
+    "sv.c1.vocab.union",
+    "sv.c1.vocab.medlemsstat",
+    "sv.c1.vocab.lagstiftning",
+    "sv.c1.vocab.talesperson",
+    "sv.c1.vocab.opposition",
+    "sv.c1.vocab.majoritet",
+    "sv.c1.vocab.koalition",
+    "sv.c1.vocab.foerkasta"
+   ]
+  },
+  {
+   "id": "sv.c1.u05.l01",
+   "unitId": "sv.c1.u05",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Science communication: words 1",
+    "ar": "تبسيط العلوم: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.belaegg",
+    "sv.c1.vocab.metod",
+    "sv.c1.vocab.urval",
+    "sv.c1.vocab.samband",
+    "sv.c1.vocab.betydande",
+    "sv.c1.vocab.antagligen"
+   ]
+  },
+  {
+   "id": "sv.c1.u05.l02",
+   "unitId": "sv.c1.u05",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Science communication: words 2",
+    "ar": "تبسيط العلوم: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.tydligen",
+    "sv.c1.vocab.tendera_att",
+    "sv.c1.vocab.tyda_pa",
+    "sv.c1.vocab.antagande",
+    "sv.c1.vocab.begraensning"
+   ]
+  },
+  {
+   "id": "sv.c1.u05.l03",
+   "unitId": "sv.c1.u05",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Hedging and stance",
+    "ar": "التحفظ وإبداء الموقف"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u05"
+  },
+  {
+   "id": "sv.c1.u05.l04",
+   "unitId": "sv.c1.u05",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: science communication",
+    "ar": "استماع: تبسيط العلوم"
+   },
+   "items": [
+    "sv.c1.sent.u05_01",
+    "sv.c1.sent.u05_02",
+    "sv.c1.sent.u05_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u05.l05",
+   "unitId": "sv.c1.u05",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 5 review",
+    "ar": "مراجعة الوحدة 5"
+   },
+   "items": [
+    "sv.c1.vocab.belaegg",
+    "sv.c1.vocab.metod",
+    "sv.c1.vocab.urval",
+    "sv.c1.vocab.samband",
+    "sv.c1.vocab.betydande",
+    "sv.c1.vocab.antagligen",
+    "sv.c1.vocab.tydligen",
+    "sv.c1.vocab.tendera_att",
+    "sv.c1.vocab.tyda_pa",
+    "sv.c1.vocab.antagande",
+    "sv.c1.vocab.begraensning"
+   ]
+  },
+  {
+   "id": "sv.c1.u06.l01",
+   "unitId": "sv.c1.u06",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Literature and film: words 1",
+    "ar": "الأدب والسينما: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.scen",
+    "sv.c1.vocab.handling",
+    "sv.c1.vocab.beraettare",
+    "sv.c1.vocab.huvudperson",
+    "sv.c1.vocab.metafor",
+    "sv.c1.vocab.ironi"
+   ]
+  },
+  {
+   "id": "sv.c1.u06.l02",
+   "unitId": "sv.c1.u06",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Literature and film: words 2",
+    "ar": "الأدب والسينما: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.spaenning",
+    "sv.c1.vocab.subtil",
+    "sv.c1.vocab.skildra",
+    "sv.c1.vocab.regissoer",
+    "sv.c1.vocab.gripande"
+   ]
+  },
+  {
+   "id": "sv.c1.u06.l03",
+   "unitId": "sv.c1.u06",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Stylistic devices",
+    "ar": "الأدوات الأسلوبية"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u06"
+  },
+  {
+   "id": "sv.c1.u06.l04",
+   "unitId": "sv.c1.u06",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: literature and film",
+    "ar": "استماع: الأدب والسينما"
+   },
+   "items": [
+    "sv.c1.sent.u06_01",
+    "sv.c1.sent.u06_02",
+    "sv.c1.sent.u06_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u06.l05",
+   "unitId": "sv.c1.u06",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 6 review",
+    "ar": "مراجعة الوحدة 6"
+   },
+   "items": [
+    "sv.c1.vocab.scen",
+    "sv.c1.vocab.handling",
+    "sv.c1.vocab.beraettare",
+    "sv.c1.vocab.huvudperson",
+    "sv.c1.vocab.metafor",
+    "sv.c1.vocab.ironi",
+    "sv.c1.vocab.spaenning",
+    "sv.c1.vocab.subtil",
+    "sv.c1.vocab.skildra",
+    "sv.c1.vocab.regissoer",
+    "sv.c1.vocab.gripande"
+   ]
+  },
+  {
+   "id": "sv.c1.u07.l01",
+   "unitId": "sv.c1.u07",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Migration and identity: words 1",
+    "ar": "الهجرة والهوية: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.identitet",
+    "sv.c1.vocab.tillhoerighet",
+    "sv.c1.vocab.hemland"
+   ]
+  },
+  {
+   "id": "sv.c1.u07.l02",
+   "unitId": "sv.c1.u07",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Migration and identity: words 2",
+    "ar": "الهجرة والهوية: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.mangfald",
+    "sv.c1.vocab.rot",
+    "sv.c1.vocab.i_den_man"
+   ]
+  },
+  {
+   "id": "sv.c1.u07.l03",
+   "unitId": "sv.c1.u07",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Advanced connectors",
+    "ar": "أدوات ربط متقدمة"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u07"
+  },
+  {
+   "id": "sv.c1.u07.l04",
+   "unitId": "sv.c1.u07",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: migration and identity",
+    "ar": "استماع: الهجرة والهوية"
+   },
+   "items": [
+    "sv.c1.sent.u07_01",
+    "sv.c1.sent.u07_02",
+    "sv.c1.sent.u07_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u07.l05",
+   "unitId": "sv.c1.u07",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 7 review",
+    "ar": "مراجعة الوحدة 7"
+   },
+   "items": [
+    "sv.c1.vocab.identitet",
+    "sv.c1.vocab.tillhoerighet",
+    "sv.c1.vocab.hemland",
+    "sv.c1.vocab.mangfald",
+    "sv.c1.vocab.rot",
+    "sv.c1.vocab.i_den_man"
+   ]
+  },
+  {
+   "id": "sv.c1.u08.l01",
+   "unitId": "sv.c1.u08",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Humour and idioms: words 1",
+    "ar": "الفكاهة والتعبيرات: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.skaemt",
+    "sv.c1.vocab.idiomatiskt_uttryck",
+    "sv.c1.vocab.ordlek",
+    "sv.c1.vocab.sarkastisk",
+    "sv.c1.vocab.oeverdriva",
+    "sv.c1.vocab.retas"
+   ]
+  },
+  {
+   "id": "sv.c1.u08.l02",
+   "unitId": "sv.c1.u08",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Humour and idioms: words 2",
+    "ar": "الفكاهة والتعبيرات: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.skratta_at",
+    "sv.c1.vocab.poaeng",
+    "sv.c1.vocab.inte_min_grej",
+    "sv.c1.vocab.barnlek",
+    "sv.c1.vocab.driva_med_nagon"
+   ]
+  },
+  {
+   "id": "sv.c1.u08.l03",
+   "unitId": "sv.c1.u08",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Idiomatic expressions",
+    "ar": "التعبيرات الاصطلاحية"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u08"
+  },
+  {
+   "id": "sv.c1.u08.l04",
+   "unitId": "sv.c1.u08",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: humour and idioms",
+    "ar": "استماع: الفكاهة والتعبيرات"
+   },
+   "items": [
+    "sv.c1.sent.u08_01",
+    "sv.c1.sent.u08_02",
+    "sv.c1.sent.u08_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u08.l05",
+   "unitId": "sv.c1.u08",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 8 review",
+    "ar": "مراجعة الوحدة 8"
+   },
+   "items": [
+    "sv.c1.vocab.skaemt",
+    "sv.c1.vocab.idiomatiskt_uttryck",
+    "sv.c1.vocab.ordlek",
+    "sv.c1.vocab.sarkastisk",
+    "sv.c1.vocab.oeverdriva",
+    "sv.c1.vocab.retas",
+    "sv.c1.vocab.skratta_at",
+    "sv.c1.vocab.poaeng",
+    "sv.c1.vocab.inte_min_grej",
+    "sv.c1.vocab.barnlek",
+    "sv.c1.vocab.driva_med_nagon"
+   ]
+  },
+  {
+   "id": "sv.c1.u09.l01",
+   "unitId": "sv.c1.u09",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Technology and ethics: words 1",
+    "ar": "التكنولوجيا والأخلاق: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.artificiell_intelligens",
+    "sv.c1.vocab.algoritm",
+    "sv.c1.vocab.risk",
+    "sv.c1.vocab.oevervakning",
+    "sv.c1.vocab.automatisera"
+   ]
+  },
+  {
+   "id": "sv.c1.u09.l02",
+   "unitId": "sv.c1.u09",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Technology and ethics: words 2",
+    "ar": "التكنولوجيا والأخلاق: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.ersaetta",
+    "sv.c1.vocab.transparent",
+    "sv.c1.vocab.partiskhet",
+    "sv.c1.vocab.reglera",
+    "sv.c1.vocab.ansvarig"
+   ]
+  },
+  {
+   "id": "sv.c1.u09.l03",
+   "unitId": "sv.c1.u09",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Advanced passive and participle constructions",
+    "ar": "المجهول المتقدم وتركيبات اسم المفعول"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u09"
+  },
+  {
+   "id": "sv.c1.u09.l04",
+   "unitId": "sv.c1.u09",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: technology and ethics",
+    "ar": "استماع: التكنولوجيا والأخلاق"
+   },
+   "items": [
+    "sv.c1.sent.u09_01",
+    "sv.c1.sent.u09_02",
+    "sv.c1.sent.u09_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u09.l05",
+   "unitId": "sv.c1.u09",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 9 review",
+    "ar": "مراجعة الوحدة 9"
+   },
+   "items": [
+    "sv.c1.vocab.artificiell_intelligens",
+    "sv.c1.vocab.algoritm",
+    "sv.c1.vocab.risk",
+    "sv.c1.vocab.oevervakning",
+    "sv.c1.vocab.automatisera",
+    "sv.c1.vocab.ersaetta",
+    "sv.c1.vocab.transparent",
+    "sv.c1.vocab.partiskhet",
+    "sv.c1.vocab.reglera",
+    "sv.c1.vocab.ansvarig"
+   ]
+  },
+  {
+   "id": "sv.c1.u10.l01",
+   "unitId": "sv.c1.u10",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Regional varieties: words 1",
+    "ar": "اللهجات المحلية: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.oesterrike",
+    "sv.c1.vocab.schweiz",
+    "sv.c1.vocab.flandern",
+    "sv.c1.vocab.finland",
+    "sv.c1.vocab.brytning"
+   ]
+  },
+  {
+   "id": "sv.c1.u10.l02",
+   "unitId": "sv.c1.u10",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Regional varieties: words 2",
+    "ar": "اللهجات المحلية: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.varietet",
+    "sv.c1.vocab.standardsprak",
+    "sv.c1.vocab.region",
+    "sv.c1.vocab.regional",
+    "sv.c1.vocab.lokal"
+   ]
+  },
+  {
+   "id": "sv.c1.u10.l03",
+   "unitId": "sv.c1.u10",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Sweden, Finland and the dialects",
+    "ar": "السويد وفنلندا واللهجات"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u10"
+  },
+  {
+   "id": "sv.c1.u10.l04",
+   "unitId": "sv.c1.u10",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: regional varieties",
+    "ar": "استماع: اللهجات المحلية"
+   },
+   "items": [
+    "sv.c1.sent.u10_01",
+    "sv.c1.sent.u10_02",
+    "sv.c1.sent.u10_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u10.l05",
+   "unitId": "sv.c1.u10",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 10 review",
+    "ar": "مراجعة الوحدة 10"
+   },
+   "items": [
+    "sv.c1.vocab.oesterrike",
+    "sv.c1.vocab.schweiz",
+    "sv.c1.vocab.flandern",
+    "sv.c1.vocab.finland",
+    "sv.c1.vocab.brytning",
+    "sv.c1.vocab.varietet",
+    "sv.c1.vocab.standardsprak",
+    "sv.c1.vocab.region",
+    "sv.c1.vocab.regional",
+    "sv.c1.vocab.lokal"
+   ]
+  },
+  {
+   "id": "sv.c1.u11.l01",
+   "unitId": "sv.c1.u11",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Presenting and debating: words 1",
+    "ar": "العرض والمناظرة: كلمات 1"
+   },
+   "items": [
+    "sv.c1.vocab.presentation",
+    "sv.c1.vocab.slutsats",
+    "sv.c1.vocab.bild",
+    "sv.c1.vocab.betona",
+    "sv.c1.vocab.illustrera"
+   ]
+  },
+  {
+   "id": "sv.c1.u11.l02",
+   "unitId": "sv.c1.u11",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Presenting and debating: words 2",
+    "ar": "العرض والمناظرة: كلمات 2"
+   },
+   "items": [
+    "sv.c1.vocab.motbevisa",
+    "sv.c1.vocab.dessutom",
+    "sv.c1.vocab.foerst_och_fraemst",
+    "sv.c1.vocab.sammanfattningsvis",
+    "sv.c1.vocab.som_tidigare_naemnts"
+   ]
+  },
+  {
+   "id": "sv.c1.u11.l03",
+   "unitId": "sv.c1.u11",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Discourse markers in presentations",
+    "ar": "علامات الكلام في العروض"
+   },
+   "items": [],
+   "grammarId": "sv.c1.gram.u11"
+  },
+  {
+   "id": "sv.c1.u11.l04",
+   "unitId": "sv.c1.u11",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: presenting and debating",
+    "ar": "استماع: العرض والمناظرة"
+   },
+   "items": [
+    "sv.c1.sent.u11_01",
+    "sv.c1.sent.u11_02",
+    "sv.c1.sent.u11_03"
+   ]
+  },
+  {
+   "id": "sv.c1.u11.l05",
+   "unitId": "sv.c1.u11",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 11 review",
+    "ar": "مراجعة الوحدة 11"
+   },
+   "items": [
+    "sv.c1.vocab.presentation",
+    "sv.c1.vocab.slutsats",
+    "sv.c1.vocab.bild",
+    "sv.c1.vocab.betona",
+    "sv.c1.vocab.illustrera",
+    "sv.c1.vocab.motbevisa",
+    "sv.c1.vocab.dessutom",
+    "sv.c1.vocab.foerst_och_fraemst",
+    "sv.c1.vocab.sammanfattningsvis",
+    "sv.c1.vocab.som_tidigare_naemnts"
+   ]
+  },
+  {
+   "id": "sv.c1.u12.l01",
+   "unitId": "sv.c1.u12",
+   "order": 1,
+   "type": "review",
+   "title": {
+    "en": "C1 words review",
+    "ar": "مراجعة كلمات C1"
+   },
+   "items": [
+    "sv.c1.vocab.uppsats",
+    "sv.c1.vocab.hypotes",
+    "sv.c1.vocab.sammanfattning",
+    "sv.c1.vocab.empirisk",
+    "sv.c1.vocab.frihet",
+    "sv.c1.vocab.dilemma",
+    "sv.c1.vocab.konsekvens",
+    "sv.c1.vocab.sjaelvisk",
+    "sv.c1.vocab.leverans",
+    "sv.c1.vocab.ta_haensyn_till",
+    "sv.c1.vocab.parlament",
+    "sv.c1.vocab.lagstiftning",
+    "sv.c1.vocab.majoritet",
+    "sv.c1.vocab.belaegg",
+    "sv.c1.vocab.samband",
+    "sv.c1.vocab.tydligen",
+    "sv.c1.vocab.antagande",
+    "sv.c1.vocab.handling",
+    "sv.c1.vocab.metafor",
+    "sv.c1.vocab.subtil",
+    "sv.c1.vocab.gripande",
+    "sv.c1.vocab.hemland",
+    "sv.c1.vocab.i_den_man",
+    "sv.c1.vocab.ordlek",
+    "sv.c1.vocab.retas",
+    "sv.c1.vocab.inte_min_grej",
+    "sv.c1.vocab.artificiell_intelligens",
+    "sv.c1.vocab.oevervakning",
+    "sv.c1.vocab.transparent",
+    "sv.c1.vocab.ansvarig"
+   ]
+  },
+  {
+   "id": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "order": 2,
+   "type": "exam",
+   "title": {
+    "en": "C1 exam",
+    "ar": "امتحان C1"
+   },
+   "items": []
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sv.c1.vocab.uppsats",
+   "lemma": "uppsats",
+   "article": "en",
+   "plural": "uppsatser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسالة علمية",
+    "en": "thesis"
+   },
+   "conceptId": "c.c1.thesis",
+   "sentenceIds": [
+    "sv.c1.sent.u01_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.analys",
+   "lemma": "analys",
+   "article": "en",
+   "plural": "analyser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحليل",
+    "en": "analysis"
+   },
+   "conceptId": "c.c1.analysis",
+   "sentenceIds": [
+    "sv.c1.sent.u01_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.foerelaesning",
+   "lemma": "föreläsning",
+   "article": "en",
+   "plural": "föreläsningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محاضرة",
+    "en": "lecture"
+   },
+   "conceptId": "c.c1.lecture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.hypotes",
+   "lemma": "hypotes",
+   "article": "en",
+   "plural": "hypoteser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرضية",
+    "en": "hypothesis"
+   },
+   "conceptId": "c.c1.hypothesis",
+   "sentenceIds": [
+    "sv.c1.sent.u01_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.undersoeka",
+   "lemma": "undersöka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبحث في",
+    "en": "to investigate"
+   },
+   "conceptId": "c.c1.investigate",
+   "sentenceIds": [
+    "sv.c1.sent.u01_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.citera",
+   "lemma": "citera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقتبس",
+    "en": "to quote"
+   },
+   "conceptId": "c.c1.quote_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.sammanfattning",
+   "lemma": "sammanfattning",
+   "article": "en",
+   "plural": "sammanfattningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملخص",
+    "en": "summary"
+   },
+   "conceptId": "c.c1.summary",
+   "sentenceIds": [
+    "sv.c1.sent.u01_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.fotnot",
+   "lemma": "fotnot",
+   "article": "en",
+   "plural": "fotnoter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هامش",
+    "en": "footnote"
+   },
+   "conceptId": "c.c1.footnote",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.relevant",
+   "lemma": "relevant",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتبط بالموضوع",
+    "en": "relevant"
+   },
+   "conceptId": "c.c1.relevant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.empirisk",
+   "lemma": "empirisk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تجريبي",
+    "en": "empirical"
+   },
+   "conceptId": "c.c1.empirical",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.fynd",
+   "lemma": "fynd",
+   "article": "ett",
+   "plural": "fynd",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نتايج البحث",
+    "en": "findings"
+   },
+   "conceptId": "c.c1.findings",
+   "sentenceIds": [
+    "sv.c1.sent.u01_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.moralisk",
+   "lemma": "moralisk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخلاقي",
+    "en": "moral"
+   },
+   "conceptId": "c.c1.moral",
+   "sentenceIds": [
+    "sv.c1.sent.u02_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.frihet",
+   "lemma": "frihet",
+   "article": "en",
+   "plural": "friheter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حرية",
+    "en": "freedom"
+   },
+   "conceptId": "c.c1.freedom",
+   "sentenceIds": [
+    "sv.c1.sent.u02_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.samvete",
+   "lemma": "samvete",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضمير",
+    "en": "conscience"
+   },
+   "conceptId": "c.c1.conscience",
+   "sentenceIds": [
+    "sv.c1.sent.u02_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.vaerdighet",
+   "lemma": "värdighet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كرامة",
+    "en": "dignity"
+   },
+   "conceptId": "c.c1.dignity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.dilemma",
+   "lemma": "dilemma",
+   "article": "ett",
+   "plural": "dilemman",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "معضلة",
+    "en": "dilemma"
+   },
+   "conceptId": "c.c1.dilemma",
+   "sentenceIds": [
+    "sv.c1.sent.u02_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.raettfaerdiga",
+   "lemma": "rättfärdiga",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبرر",
+    "en": "to justify"
+   },
+   "conceptId": "c.c1.justify",
+   "sentenceIds": [
+    "sv.c1.sent.u02_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.dygd",
+   "lemma": "dygd",
+   "article": "en",
+   "plural": "dygder",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فضيلة",
+    "en": "virtue"
+   },
+   "conceptId": "c.c1.virtue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.konsekvens",
+   "lemma": "konsekvens",
+   "article": "en",
+   "plural": "konsekvenser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاقبة",
+    "en": "consequence"
+   },
+   "conceptId": "c.c1.consequence",
+   "sentenceIds": [
+    "sv.c1.sent.u02_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.filosof",
+   "lemma": "filosof",
+   "article": "en",
+   "plural": "filosofer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيلسوف",
+    "en": "philosopher"
+   },
+   "conceptId": "c.c1.philosopher",
+   "sentenceIds": [
+    "sv.c1.sent.u02_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.borde_egentligen",
+   "lemma": "borde egentligen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "المفروض",
+    "en": "to ought to"
+   },
+   "conceptId": "c.c1.ought_to",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.sjaelvisk",
+   "lemma": "självisk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أناني",
+    "en": "selfish"
+   },
+   "conceptId": "c.c1.selfish",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.foerhandling",
+   "lemma": "förhandling",
+   "article": "en",
+   "plural": "förhandlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفاوضة",
+    "en": "negotiation"
+   },
+   "conceptId": "c.c1.negotiation",
+   "sentenceIds": [
+    "sv.c1.sent.u03_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.tidsfrist",
+   "lemma": "tidsfrist",
+   "article": "en",
+   "plural": "tidsfrister",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميعاد التسليم",
+    "en": "deadline"
+   },
+   "conceptId": "c.c1.deadline",
+   "sentenceIds": [
+    "sv.c1.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.leverans",
+   "lemma": "leverans",
+   "article": "en",
+   "plural": "leveranser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توصيل",
+    "en": "delivery"
+   },
+   "conceptId": "c.c1.delivery",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.kompromiss",
+   "lemma": "kompromiss",
+   "article": "en",
+   "plural": "kompromisser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حل وسط",
+    "en": "compromise"
+   },
+   "conceptId": "c.c1.compromise",
+   "sentenceIds": [
+    "sv.c1.sent.u03_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.villkor",
+   "lemma": "villkor",
+   "article": "ett",
+   "plural": "villkor",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرط",
+    "en": "condition (of contract)"
+   },
+   "conceptId": "c.c1.condition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.ta_haensyn_till",
+   "lemma": "ta hänsyn till",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ياخد في الاعتبار",
+    "en": "to take into account"
+   },
+   "conceptId": "c.c1.take_into_account",
+   "sentenceIds": [
+    "sv.c1.sent.u03_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.fatta_ett_beslut",
+   "lemma": "fatta ett beslut",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ياخد قرار",
+    "en": "to make a decision"
+   },
+   "conceptId": "c.c1.make_decision",
+   "sentenceIds": [
+    "sv.c1.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.vidta_atgaerder",
+   "lemma": "vidta åtgärder",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ياخد إجراءات",
+    "en": "to take measures"
+   },
+   "conceptId": "c.c1.take_measures",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.parlament",
+   "lemma": "parlament",
+   "article": "ett",
+   "plural": "parlament",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "برلمان",
+    "en": "parliament"
+   },
+   "conceptId": "c.c1.parliament",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.union",
+   "lemma": "union",
+   "article": "en",
+   "plural": "unioner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اتحاد",
+    "en": "union"
+   },
+   "conceptId": "c.c1.union",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.medlemsstat",
+   "lemma": "medlemsstat",
+   "article": "en",
+   "plural": "medlemsstater",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دولة عضو",
+    "en": "member state"
+   },
+   "conceptId": "c.c1.member_state",
+   "sentenceIds": [
+    "sv.c1.sent.u04_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.lagstiftning",
+   "lemma": "lagstiftning",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تشريع",
+    "en": "legislation"
+   },
+   "conceptId": "c.c1.legislation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.talesperson",
+   "lemma": "talesperson",
+   "article": "en",
+   "plural": "talespersoner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متحدث رسمي",
+    "en": "spokesperson"
+   },
+   "conceptId": "c.c1.spokesperson",
+   "sentenceIds": [
+    "sv.c1.sent.u04_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.opposition",
+   "lemma": "opposition",
+   "article": "en",
+   "plural": "oppositioner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "معارضة",
+    "en": "opposition"
+   },
+   "conceptId": "c.c1.opposition",
+   "sentenceIds": [
+    "sv.c1.sent.u04_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.majoritet",
+   "lemma": "majoritet",
+   "article": "en",
+   "plural": "majoriteter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أغلبية",
+    "en": "majority"
+   },
+   "conceptId": "c.c1.majority",
+   "sentenceIds": [
+    "sv.c1.sent.u04_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.koalition",
+   "lemma": "koalition",
+   "article": "en",
+   "plural": "koalitioner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ائتلاف",
+    "en": "coalition"
+   },
+   "conceptId": "c.c1.coalition",
+   "sentenceIds": [
+    "sv.c1.sent.u04_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.foerkasta",
+   "lemma": "förkasta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرفض",
+    "en": "to reject"
+   },
+   "conceptId": "c.c1.reject",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.belaegg",
+   "lemma": "belägg",
+   "article": "ett",
+   "plural": "belägg",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دليل",
+    "en": "evidence"
+   },
+   "conceptId": "c.c1.evidence",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.metod",
+   "lemma": "metod",
+   "article": "en",
+   "plural": "metoder",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منهج",
+    "en": "method"
+   },
+   "conceptId": "c.c1.method",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.urval",
+   "lemma": "urval",
+   "article": "ett",
+   "plural": "urval",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عينة",
+    "en": "sample (study)"
+   },
+   "conceptId": "c.c1.sample",
+   "sentenceIds": [
+    "sv.c1.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.samband",
+   "lemma": "samband",
+   "article": "ett",
+   "plural": "samband",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ارتباط",
+    "en": "correlation"
+   },
+   "conceptId": "c.c1.correlation",
+   "sentenceIds": [
+    "sv.c1.sent.u05_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.betydande",
+   "lemma": "betydande",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملحوظ",
+    "en": "significant"
+   },
+   "conceptId": "c.c1.significant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.antagligen",
+   "lemma": "antagligen",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "على الأرجح",
+    "en": "presumably"
+   },
+   "conceptId": "c.c1.presumably",
+   "sentenceIds": [
+    "sv.c1.sent.u05_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.tydligen",
+   "lemma": "tydligen",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "على ما يبدو",
+    "en": "apparently"
+   },
+   "conceptId": "c.c1.apparently",
+   "sentenceIds": [
+    "sv.c1.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.tendera_att",
+   "lemma": "tendera att",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يميل إلى",
+    "en": "to tend to"
+   },
+   "conceptId": "c.c1.tend_to",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.tyda_pa",
+   "lemma": "tyda på",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشير إلى",
+    "en": "to suggest, indicate"
+   },
+   "conceptId": "c.c1.suggest_indicate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.antagande",
+   "lemma": "antagande",
+   "article": "ett",
+   "plural": "antaganden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "افتراض",
+    "en": "assumption"
+   },
+   "conceptId": "c.c1.assumption",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.begraensning",
+   "lemma": "begränsning",
+   "article": "en",
+   "plural": "begränsningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قصور",
+    "en": "limitation"
+   },
+   "conceptId": "c.c1.limitation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.scen",
+   "lemma": "scen",
+   "article": "en",
+   "plural": "scener",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشهد",
+    "en": "scene"
+   },
+   "conceptId": "c.c1.scene",
+   "sentenceIds": [
+    "sv.c1.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.handling",
+   "lemma": "handling",
+   "article": "en",
+   "plural": "handlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبكة",
+    "en": "plot"
+   },
+   "conceptId": "c.c1.plot",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.beraettare",
+   "lemma": "berättare",
+   "article": "en",
+   "plural": "berättare",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "راوي",
+    "en": "narrator"
+   },
+   "conceptId": "c.c1.narrator",
+   "sentenceIds": [
+    "sv.c1.sent.u06_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.huvudperson",
+   "lemma": "huvudperson",
+   "article": "en",
+   "plural": "huvudpersoner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطل القصة",
+    "en": "protagonist"
+   },
+   "conceptId": "c.c1.protagonist",
+   "sentenceIds": [
+    "sv.c1.sent.u06_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.metafor",
+   "lemma": "metafor",
+   "article": "en",
+   "plural": "metaforer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استعارة",
+    "en": "metaphor"
+   },
+   "conceptId": "c.c1.metaphor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.ironi",
+   "lemma": "ironi",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سخرية",
+    "en": "irony"
+   },
+   "conceptId": "c.c1.irony",
+   "sentenceIds": [
+    "sv.c1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.spaenning",
+   "lemma": "spänning",
+   "article": "en",
+   "plural": "spänningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توتر / تشويق",
+    "en": "tension, suspense"
+   },
+   "conceptId": "c.c1.tension",
+   "sentenceIds": [
+    "sv.c1.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.subtil",
+   "lemma": "subtil",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خفي",
+    "en": "subtle"
+   },
+   "conceptId": "c.c1.subtle",
+   "sentenceIds": [
+    "sv.c1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.skildra",
+   "lemma": "skildra",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصوّر",
+    "en": "to depict"
+   },
+   "conceptId": "c.c1.depict",
+   "sentenceIds": [
+    "sv.c1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.regissoer",
+   "lemma": "regissör",
+   "article": "en",
+   "plural": "regissörer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخرج",
+    "en": "film director"
+   },
+   "conceptId": "c.c1.director",
+   "sentenceIds": [
+    "sv.c1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.gripande",
+   "lemma": "gripande",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤثر",
+    "en": "moving"
+   },
+   "conceptId": "c.c1.moving",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.identitet",
+   "lemma": "identitet",
+   "article": "en",
+   "plural": "identiteter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هوية",
+    "en": "identity"
+   },
+   "conceptId": "c.c1.identity",
+   "sentenceIds": [
+    "sv.c1.sent.u07_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.tillhoerighet",
+   "lemma": "tillhörighet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتماء",
+    "en": "belonging"
+   },
+   "conceptId": "c.c1.belonging",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.hemland",
+   "lemma": "hemland",
+   "article": "ett",
+   "plural": "hemländer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وطن",
+    "en": "homeland"
+   },
+   "conceptId": "c.c1.homeland",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.mangfald",
+   "lemma": "mångfald",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تنوع",
+    "en": "diversity"
+   },
+   "conceptId": "c.c1.diversity",
+   "sentenceIds": [
+    "sv.c1.sent.u07_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.rot",
+   "lemma": "rot",
+   "article": "en",
+   "plural": "rötter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جذور",
+    "en": "roots"
+   },
+   "conceptId": "c.c1.roots",
+   "sentenceIds": [
+    "sv.c1.sent.u07_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.i_den_man",
+   "lemma": "i den mån",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بقدر ما",
+    "en": "insofar as"
+   },
+   "conceptId": "c.c1.insofar_as",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.skaemt",
+   "lemma": "skämt",
+   "article": "ett",
+   "plural": "skämt",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نكتة",
+    "en": "joke"
+   },
+   "conceptId": "c.c1.joke",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.idiomatiskt_uttryck",
+   "lemma": "idiomatiskt uttryck",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعبير اصطلاحي",
+    "en": "idiom"
+   },
+   "conceptId": "c.c1.idiom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.ordlek",
+   "lemma": "ordlek",
+   "article": "en",
+   "plural": "ordlekar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تلاعب بالألفاظ",
+    "en": "pun"
+   },
+   "conceptId": "c.c1.pun",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.sarkastisk",
+   "lemma": "sarkastisk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساخر",
+    "en": "sarcastic"
+   },
+   "conceptId": "c.c1.sarcastic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.oeverdriva",
+   "lemma": "överdriva",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبالغ",
+    "en": "to exaggerate"
+   },
+   "conceptId": "c.c1.exaggerate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.retas",
+   "lemma": "retas",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يغلّس على / يهزر مع",
+    "en": "to tease"
+   },
+   "conceptId": "c.c1.tease",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.skratta_at",
+   "lemma": "skratta åt",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يضحك على",
+    "en": "to laugh at"
+   },
+   "conceptId": "c.c1.laugh_at",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.poaeng",
+   "lemma": "poäng",
+   "article": "en",
+   "plural": "poänger",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قفلة النكتة",
+    "en": "punchline"
+   },
+   "conceptId": "c.c1.punchline",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.inte_min_grej",
+   "lemma": "inte min grej",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش بتاعي",
+    "en": "not my cup of tea"
+   },
+   "conceptId": "c.c1.not_my_cup_of_tea",
+   "sentenceIds": [
+    "sv.c1.sent.u08_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.barnlek",
+   "lemma": "barnlek",
+   "article": "en",
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سهلة جدًا",
+    "en": "a piece of cake"
+   },
+   "conceptId": "c.c1.piece_of_cake",
+   "sentenceIds": [
+    "sv.c1.sent.u08_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.driva_med_nagon",
+   "lemma": "driva med någon",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشتغل حد",
+    "en": "to pull someone's leg"
+   },
+   "conceptId": "c.c1.pull_someones_leg",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.artificiell_intelligens",
+   "lemma": "artificiell intelligens",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ذكاء اصطناعي",
+    "en": "artificial intelligence"
+   },
+   "conceptId": "c.c1.artificial_intelligence",
+   "sentenceIds": [
+    "sv.c1.sent.u09_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.algoritm",
+   "lemma": "algoritm",
+   "article": "en",
+   "plural": "algoritmer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خوارزمية",
+    "en": "algorithm"
+   },
+   "conceptId": "c.c1.algorithm",
+   "sentenceIds": [
+    "sv.c1.sent.u09_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.risk",
+   "lemma": "risk",
+   "article": "en",
+   "plural": "risker",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطر",
+    "en": "risk"
+   },
+   "conceptId": "c.c1.risk",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.oevervakning",
+   "lemma": "övervakning",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراقبة",
+    "en": "surveillance"
+   },
+   "conceptId": "c.c1.surveillance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.automatisera",
+   "lemma": "automatisera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يميكن",
+    "en": "to automate"
+   },
+   "conceptId": "c.c1.automate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.ersaetta",
+   "lemma": "ersätta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستبدل",
+    "en": "to replace"
+   },
+   "conceptId": "c.c1.replace",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.transparent",
+   "lemma": "transparent",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شفاف",
+    "en": "transparent"
+   },
+   "conceptId": "c.c1.transparent",
+   "sentenceIds": [
+    "sv.c1.sent.u09_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.partiskhet",
+   "lemma": "partiskhet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحيز",
+    "en": "bias"
+   },
+   "conceptId": "c.c1.bias",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.reglera",
+   "lemma": "reglera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينظّم بقانون",
+    "en": "to regulate"
+   },
+   "conceptId": "c.c1.regulate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.ansvarig",
+   "lemma": "ansvarig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسؤول (يتحاسب)",
+    "en": "accountable"
+   },
+   "conceptId": "c.c1.accountable",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.oesterrike",
+   "lemma": "Österrike",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "conceptId": "c.c1.austria",
+   "sentenceIds": [
+    "sv.c1.sent.u10_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.schweiz",
+   "lemma": "Schweiz",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "conceptId": "c.c1.switzerland",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.flandern",
+   "lemma": "Flandern",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فلاندرز",
+    "en": "Flanders"
+   },
+   "conceptId": "c.c1.flanders",
+   "sentenceIds": [
+    "sv.c1.sent.u10_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.finland",
+   "lemma": "Finland",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فنلندا",
+    "en": "Finland"
+   },
+   "conceptId": "c.c1.finland",
+   "sentenceIds": [
+    "sv.c1.sent.u10_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.brytning",
+   "lemma": "brytning",
+   "article": "en",
+   "plural": "brytningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "لكنة",
+    "en": "accent"
+   },
+   "conceptId": "c.c1.accent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.varietet",
+   "lemma": "varietet",
+   "article": "en",
+   "plural": "varieteter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نوع / صيغة",
+    "en": "variety (of a language)"
+   },
+   "conceptId": "c.c1.variety",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.standardsprak",
+   "lemma": "standardspråk",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اللغة الفصحى",
+    "en": "standard language"
+   },
+   "conceptId": "c.c1.standard_language",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.region",
+   "lemma": "region",
+   "article": "en",
+   "plural": "regioner",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منطقة",
+    "en": "region"
+   },
+   "conceptId": "c.c1.region",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.regional",
+   "lemma": "regional",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إقليمي",
+    "en": "regional"
+   },
+   "conceptId": "c.c1.regional",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.lokal",
+   "lemma": "lokal",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محلي",
+    "en": "local"
+   },
+   "conceptId": "c.c1.local",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.presentation",
+   "lemma": "presentation",
+   "article": "en",
+   "plural": "presentationer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عرض تقديمي",
+    "en": "presentation"
+   },
+   "conceptId": "c.c1.presentation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.slutsats",
+   "lemma": "slutsats",
+   "article": "en",
+   "plural": "slutsatser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خاتمة",
+    "en": "conclusion"
+   },
+   "conceptId": "c.c1.conclusion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.bild",
+   "lemma": "bild",
+   "article": "en",
+   "plural": "bilder",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريحة",
+    "en": "slide (presentation)"
+   },
+   "conceptId": "c.c1.slide",
+   "sentenceIds": [
+    "sv.c1.sent.u11_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.betona",
+   "lemma": "betona",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يأكّد على",
+    "en": "to emphasise"
+   },
+   "conceptId": "c.c1.emphasise",
+   "sentenceIds": [
+    "sv.c1.sent.u11_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.illustrera",
+   "lemma": "illustrera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوضّح",
+    "en": "to illustrate"
+   },
+   "conceptId": "c.c1.illustrate",
+   "sentenceIds": [
+    "sv.c1.sent.u11_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.motbevisa",
+   "lemma": "motbevisa",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفنّد",
+    "en": "to refute"
+   },
+   "conceptId": "c.c1.refute",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.dessutom",
+   "lemma": "dessutom",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاوة على ذلك",
+    "en": "moreover"
+   },
+   "conceptId": "c.c1.moreover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.foerst_och_fraemst",
+   "lemma": "först och främst",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أولًا",
+    "en": "first of all"
+   },
+   "conceptId": "c.c1.first_of_all",
+   "sentenceIds": [
+    "sv.c1.sent.u11_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.sammanfattningsvis",
+   "lemma": "sammanfattningsvis",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "باختصار",
+    "en": "to sum up"
+   },
+   "conceptId": "c.c1.to_sum_up",
+   "sentenceIds": [
+    "sv.c1.sent.u11_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.vocab.som_tidigare_naemnts",
+   "lemma": "som tidigare nämnts",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زي ما قلت",
+    "en": "as mentioned"
+   },
+   "conceptId": "c.c1.as_mentioned",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "sv.c1.sent.u01_01",
+   "text": "Analysen av data bekräftar hypotesen.",
+   "translations": {
+    "ar": "تحليل البيانات بيأكد الفرضية.",
+    "en": "The analysis of the data confirms the hypothesis."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u01_02",
+   "text": "I min uppsats undersöker jag användningen av dialekter.",
+   "translations": {
+    "ar": "في رسالتي ببحث في استخدام اللهجات.",
+    "en": "In my thesis I investigate the use of dialects."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u01_03",
+   "text": "Sammanfattningen presenterar de viktigaste fynden.",
+   "translations": {
+    "ar": "الملخص بيعرض أهم نتايج البحث.",
+    "en": "The summary presents the main findings."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u02_01",
+   "text": "Den som har ett samvete kan inte rättfärdiga det.",
+   "translations": {
+    "ar": "اللي عنده ضمير ما يقدرش يبرر ده.",
+    "en": "Whoever has a conscience cannot justify that."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u02_02",
+   "text": "Frihet utan ansvar får konsekvenser.",
+   "translations": {
+    "ar": "الحرية من غير مسؤولية ليها عواقب.",
+    "en": "Freedom without responsibility has consequences."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u02_03",
+   "text": "Filosofen beskriver ett moraliskt dilemma.",
+   "translations": {
+    "ar": "الفيلسوف بيوصف معضلة أخلاقية.",
+    "en": "The philosopher describes a moral dilemma."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u03_01",
+   "text": "Vi måste fatta ett beslut innan tidsfristen går ut.",
+   "translations": {
+    "ar": "لازم ناخد قرار قبل ميعاد التسليم.",
+    "en": "We have to make a decision before the deadline."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u03_02",
+   "text": "Vi kommer att ta hänsyn till era önskemål.",
+   "translations": {
+    "ar": "هناخد طلباتك في الاعتبار.",
+    "en": "We will take your wishes into account."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u03_03",
+   "text": "Efter långa förhandlingar hittade vi en kompromiss.",
+   "translations": {
+    "ar": "بعد مفاوضات طويلة لقينا حل وسط.",
+    "en": "After long negotiations we found a compromise."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u04_01",
+   "text": "Talespersonen sa att majoriteten hade förkastat lagen.",
+   "translations": {
+    "ar": "المتحدث الرسمي قال إن الأغلبية رفضت القانون.",
+    "en": "The spokesperson said the majority had rejected the law."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u04_02",
+   "text": "Varje medlemsstat måste underteckna fördraget.",
+   "translations": {
+    "ar": "كل دولة عضو لازم تمضي على المعاهدة.",
+    "en": "Every member state must sign the treaty."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u04_03",
+   "text": "Koalitionen behöver oppositionen.",
+   "translations": {
+    "ar": "الائتلاف محتاج المعارضة.",
+    "en": "The coalition needs the opposition."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u05_01",
+   "text": "Resultaten tyder på ett samband.",
+   "translations": {
+    "ar": "النتايج بتشير إلى ارتباط.",
+    "en": "The results suggest a correlation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u05_02",
+   "text": "Urvalet var tydligen för litet.",
+   "translations": {
+    "ar": "العينة على ما يبدو كانت صغيرة أوي.",
+    "en": "The sample was apparently too small."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u05_03",
+   "text": "Detta är antagligen inte den enda orsaken.",
+   "translations": {
+    "ar": "ده على الأرجح مش السبب الوحيد.",
+    "en": "This is presumably not the only cause."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u06_01",
+   "text": "Regissören skildrar kriget med subtil ironi.",
+   "translations": {
+    "ar": "المخرج بيصوّر الحرب بسخرية خفية.",
+    "en": "The director depicts the war with subtle irony."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u06_02",
+   "text": "Spänningen stiger från scen till scen.",
+   "translations": {
+    "ar": "التشويق بيزيد من مشهد لمشهد.",
+    "en": "The tension rises from scene to scene."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u06_03",
+   "text": "Berättaren är inte huvudpersonen.",
+   "translations": {
+    "ar": "الراوي مش بطل القصة.",
+    "en": "The narrator is not the protagonist."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u07_01",
+   "text": "Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.",
+   "translations": {
+    "ar": "جذوري في مصر، في حين إن ولادي حاسين إنهم هولنديين.",
+    "en": "My roots are in Egypt, whereas my children feel Dutch."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u07_02",
+   "text": "Hemlängtan är en del av min identitet.",
+   "translations": {
+    "ar": "الحنين للوطن جزء من هويتي.",
+    "en": "Homesickness is part of my identity."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u07_03",
+   "text": "Mångfald berikar ett samhälle.",
+   "translations": {
+    "ar": "التنوع بيغني المجتمع.",
+    "en": "Diversity enriches a society."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u08_01",
+   "text": "Driver du med mig?",
+   "translations": {
+    "ar": "إنت بتشتغلني؟",
+    "en": "Are you pulling my leg?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u08_02",
+   "text": "Tentan var en barnlek.",
+   "translations": {
+    "ar": "الامتحان كان سهل جدًا.",
+    "en": "The exam was a piece of cake."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u08_03",
+   "text": "Opera är inte min grej.",
+   "translations": {
+    "ar": "الأوبرا مش بتاعتي.",
+    "en": "Opera is not my cup of tea."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u09_01",
+   "text": "Besluten som fattas av algoritmen måste vara transparenta.",
+   "translations": {
+    "ar": "القرارات اللي بتاخدها الخوارزمية لازم تبقى شفافة.",
+    "en": "The decisions made by the algorithm must be transparent."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u09_02",
+   "text": "Många jobb ersätts av robotar.",
+   "translations": {
+    "ar": "شغلانات كتير بتتبدل بروبوتات.",
+    "en": "Many jobs are being replaced by robots."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u09_03",
+   "text": "Artificiell intelligens måste regleras.",
+   "translations": {
+    "ar": "الذكاء الاصطناعي لازم يتنظّم بقانون.",
+    "en": "Artificial intelligence has to be regulated."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u10_01",
+   "text": "I Österrike säger man Jänner i stället för Januar.",
+   "translations": {
+    "ar": "في النمسا بيقولوا Jänner بدل Januar.",
+    "en": "In Austria people say Jänner instead of Januar."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u10_02",
+   "text": "I Flandern är uttalet mjukare.",
+   "translations": {
+    "ar": "في فلاندرز النطق أنعم.",
+    "en": "In Flanders the pronunciation is softer."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u10_03",
+   "text": "I Finland pratar man svenska med en annan melodi.",
+   "translations": {
+    "ar": "في فنلندا بيتكلموا سويدي بلحن مختلف.",
+    "en": "In Finland people speak Swedish with a different melody."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u11_01",
+   "text": "Först och främst vill jag tacka publiken.",
+   "translations": {
+    "ar": "أولًا حابب أشكر الجمهور.",
+    "en": "First of all I would like to thank the audience."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u11_02",
+   "text": "Den här bilden illustrerar problemet.",
+   "translations": {
+    "ar": "الشريحة دي بتوضّح المشكلة.",
+    "en": "This slide illustrates the problem."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.c1.sent.u11_03",
+   "text": "Sammanfattningsvis vill jag betona tre punkter.",
+   "translations": {
+    "ar": "باختصار، حابب أأكّد على تلات نقط.",
+    "en": "To sum up, I would like to emphasise three points."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  }
+ ],
+ "grammar": [
+  {
+   "id": "sv.c1.gram.u01",
+   "level": "C1",
+   "title": {
+    "en": "Academic nominal style",
+    "ar": "الأسلوب الأكاديمي الاسمي"
+   },
+   "explanation": {
+    "en": "Academic Swedish packs information into nouns and compounds: användningen av dialekter, dataanalysen, forskningsresultaten.\n\nThe -s passive and man are common, the writer rarely says jag: Hypotesen bekräftas av analysen. Man kan konstatera att ...\n\nTypical verbs: undersöka (investigate), konstatera (state), påvisa (demonstrate), redogöra för (give an account of).",
+    "ar": "السويدي الأكاديمي بيحط المعلومات في أسماء وكلمات مركبة: användningen av dialekter، dataanalysen، forskningsresultaten.\n\nالمجهول بـ ‎-s وman شائعين، والكاتب نادرًا ما بيقول jag: Hypotesen bekräftas av analysen. Man kan konstatera att ...\n\nأفعال مشهورة: undersöka (يبحث)، konstatera (يقرر)، påvisa (يثبت)، redogöra för (يعرض)."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u01_01",
+    "sv.c1.sent.u01_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Hypotesen ___ av analysen. (bekräfta, passive)",
+     "answer": "bekräftas",
+     "base": "bekräfta"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "I min uppsats ___ jag dialekter. (investigate)",
+     "answer": "undersöker",
+     "base": "undersöka"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Sammanfattningen presenterar de viktigaste ___.",
+     "answer": "fynden",
+     "base": "fynd"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ kan konstatera att ... (one)",
+     "answer": "Man",
+     "base": "man"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u02",
+   "level": "C1",
+   "title": {
+    "en": "Complex subordinate clauses",
+    "ar": "الجمل التابعة المعقدة"
+   },
+   "explanation": {
+    "en": "den som / det som = whoever, whatever: Den som har ett samvete kan inte rättfärdiga det.\n\nvilket refers back to a whole clause: Han kom inte, vilket förvånade alla.\n\nIn every subordinate clause, adverbs like inte, aldrig, alltid come before the finite verb: ... som aldrig har ljugit. When several clauses are stacked, each keeps this order.",
+    "ar": "den som / det som = اللي (أي حد/أي حاجة): Den som har ett samvete kan inte rättfärdiga det (اللي عنده ضمير ميقدرش يبرر ده).\n\nvilket بترجع على الجملة كلها: Han kom inte, vilket förvånade alla (مجاش، وده فاجئ الكل).\n\nفي كل جملة تابعة، ظروف زي inte وaldrig وalltid بتيجي قبل الفعل: ... som aldrig har ljugit."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u02_01",
+    "sv.c1.sent.u02_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "___ som har ett samvete kan inte rättfärdiga det.",
+     "answer": "Den",
+     "base": "den som"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Han kom inte, ___ förvånade alla.",
+     "answer": "vilket",
+     "base": "vilket"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "... som ___ har ljugit. (never)",
+     "answer": "aldrig",
+     "base": "aldrig"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Frihet utan ansvar får ___.",
+     "answer": "konsekvenser",
+     "base": "konsekvens"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u03",
+   "level": "C1",
+   "title": {
+    "en": "Verb + noun collocations",
+    "ar": "تركيبات فعل + اسم"
+   },
+   "explanation": {
+    "en": "Formal Swedish uses fixed verb + noun pairs instead of a single verb: fatta ett beslut (make a decision), vidta åtgärder (take measures), ta hänsyn till (take into account), ställa krav (make demands), dra slutsatser (draw conclusions), komma överens (agree).\n\nThe verb is fixed: you fattar a decision, you never gör it.",
+    "ar": "السويدي الرسمي بيستخدم أزواج ثابتة فعل + اسم بدل فعل واحد: fatta ett beslut (ياخد قرار)، vidta åtgärder (ياخد إجراءات)، ta hänsyn till (يراعي)، ställa krav (يحط شروط)، dra slutsatser (يستنتج)، komma överens (يتفقوا).\n\nالفعل ثابت: بتقول fatta ett beslut ومتقولش göra ett beslut."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u03_01",
+    "sv.c1.sent.u03_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Vi måste ___ ett beslut. (make)",
+     "answer": "fatta",
+     "base": "fatta ett beslut"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Vi kommer att ta ___ till era önskemål.",
+     "answer": "hänsyn",
+     "base": "ta hänsyn till"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Regeringen ___ åtgärder. (take)",
+     "answer": "vidtar",
+     "base": "vidta"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Efter långa förhandlingar hittade vi en ___.",
+     "answer": "kompromiss",
+     "base": "kompromiss"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u04",
+   "level": "C1",
+   "title": {
+    "en": "Reporting in the news",
+    "ar": "النقل في الأخبار"
+   },
+   "explanation": {
+    "en": "News Swedish keeps distance with:\n\nenligt + source: Enligt talespersonen har majoriteten förkastat lagen.\nska ha + supine = reportedly: Ministern ska ha sagt att ...\nuppges / sägs + infinitive: Fem personer uppges vara skadade.\n\nReported statements use att and backshift: Hon sa att majoriteten hade förkastat lagen.",
+    "ar": "الأخبار السويدي بتحافظ على المسافة بـ:\n\nenligt + المصدر: Enligt talespersonen har majoriteten förkastat lagen.\nska ha + supinum = بيقال إن: Ministern ska ha sagt att ... (الوزير بيقال إنه قال ...).\nuppges / sägs + مصدر: Fem personer uppges vara skadade (بيقال إن خمسة اتصابوا).\n\nوالكلام المنقول بـ att ورجوع الزمن: Hon sa att majoriteten hade förkastat lagen."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u04_01",
+    "sv.c1.sent.u04_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "___ talespersonen har lagen förkastats. (according to)",
+     "answer": "Enligt",
+     "base": "enligt"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Ministern ska ___ sagt det.",
+     "answer": "ha",
+     "base": "ska ha"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Fem personer ___ vara skadade. (are reported)",
+     "answer": "uppges",
+     "base": "uppges"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Varje medlemsstat måste ___ fördraget. (sign)",
+     "answer": "underteckna",
+     "base": "underteckna"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u05",
+   "level": "C1",
+   "title": {
+    "en": "Hedging and stance",
+    "ar": "التحفظ وإبداء الموقف"
+   },
+   "explanation": {
+    "en": "Careful writing avoids too strong claims: antagligen (presumably), tydligen (apparently), troligen (probably), torde (formal: is likely to), verkar / tycks (seems).\n\nResultaten tyder på ett samband (suggest). Det verkar som om urvalet var för litet.\n\nStance: Jag menar att ..., Enligt min mening ..., Det är rimligt att anta att ...",
+    "ar": "الكتابة الحذرة بتتجنب الكلام القاطع: antagligen (على الأرجح)، tydligen (على ما يبدو)، troligen (غالبًا)، torde (رسمي: يُرجّح)، verkar / tycks (يبان).\n\nResultaten tyder på ett samband (النتايج بتشير لعلاقة). Det verkar som om urvalet var för litet.\n\nإبداء الرأي: Jag menar att ...، Enligt min mening ...، Det är rimligt att anta att ..."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u05_01",
+    "sv.c1.sent.u05_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Resultaten ___ på ett samband. (suggest)",
+     "answer": "tyder",
+     "base": "tyda på"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Urvalet var ___ för litet. (apparently)",
+     "answer": "tydligen",
+     "base": "tydligen"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Det ___ som om urvalet var för litet. (seems)",
+     "answer": "verkar",
+     "base": "verka"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Detta är ___ inte den enda orsaken. (presumably)",
+     "answer": "antagligen",
+     "base": "antagligen"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u06",
+   "level": "C1",
+   "title": {
+    "en": "Stylistic devices",
+    "ar": "الأدوات الأسلوبية"
+   },
+   "explanation": {
+    "en": "Swedish writers move words to the front for emphasis; the verb still comes second: Med subtil ironi skildrar regissören kriget.\n\nCommon devices: metafor (metaphor), liknelse (simile: som en ...), ironi, upprepning (repetition), kontrast.\n\nNarratives switch to the present for drama (historiskt presens): Plötsligt öppnas dörren.",
+    "ar": "الكتّاب السويديين بيقدّموا كلمات للأول للتأكيد، والفعل برضه تاني: Med subtil ironi skildrar regissören kriget.\n\nأدوات مشهورة: metafor (استعارة)، liknelse (تشبيه: som en ...)، ironi، upprepning (تكرار)، kontrast.\n\nالحكي ساعات بيتحول للمضارع عشان الدراما: Plötsligt öppnas dörren (فجأة الباب بيتفتح)."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u06_01",
+    "sv.c1.sent.u06_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Med subtil ironi ___ regissören kriget. (skildra)",
+     "answer": "skildrar",
+     "base": "skildra"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Spänningen ___ från scen till scen. (stiga)",
+     "answer": "stiger",
+     "base": "stiga"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Berättaren är inte ___. (the protagonist)",
+     "answer": "huvudpersonen",
+     "base": "huvudperson"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Han var stark ___ en björn. (like)",
+     "answer": "som",
+     "base": "som"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u07",
+   "level": "C1",
+   "title": {
+    "en": "Advanced connectors",
+    "ar": "أدوات ربط متقدمة"
+   },
+   "explanation": {
+    "en": "medan = while, whereas: Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.\n\ni den mån = insofar as: i den mån det är möjligt.\n\nsåvida inte = unless; emellertid = however (formal); varvid = whereupon; därmed = thereby.\n\nmedan, i den mån and såvida start subordinate clauses; emellertid and därmed are adverbs.",
+    "ar": "medan = بينما: Mina rötter finns i Egypten, medan mina barn känner sig som nederländare.\n\ni den mån = بقدر ما: i den mån det är möjligt.\n\nsåvida inte = إلا إذا؛ emellertid = ومع ذلك (رسمي)؛ varvid = وعندها؛ därmed = وبكده.\n\nmedan وi den mån وsåvida بيبدأوا جمل تابعة، وemellertid وdärmed ظروف."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u07_01",
+    "sv.c1.sent.u07_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Mina rötter finns i Egypten, ___ mina barn känner sig svenska. (whereas)",
+     "answer": "medan",
+     "base": "medan"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "i den ___ det är möjligt",
+     "answer": "mån",
+     "base": "i den mån"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Mångfald ___ ett samhälle. (berika)",
+     "answer": "berikar",
+     "base": "berika"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Vi kommer, ___ det inte regnar. (unless)",
+     "answer": "såvida",
+     "base": "såvida inte"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u08",
+   "level": "C1",
+   "title": {
+    "en": "Idiomatic expressions",
+    "ar": "التعبيرات الاصطلاحية"
+   },
+   "explanation": {
+    "en": "Swedish idioms you will hear: driva med någon (pull someone's leg), en barnlek (a piece of cake), inte min grej (not my thing), det är ingen ko på isen (no need to worry, literally: there's no cow on the ice), ana ugglor i mossen (smell a rat, literally: sense owls in the bog), lagom (just the right amount).\n\nUse them in informal speech; avoid them in formal writing.",
+    "ar": "تعبيرات سويدي هتسمعها: driva med någon (يهزر مع حد/يشتغله)، en barnlek (سهلة جدًا)، inte min grej (مش بتاعتي)، det är ingen ko på isen (مفيش داعي للقلق، حرفيًا: مفيش بقرة على التلج)، ana ugglor i mossen (يحس إن فيه حاجة غلط، حرفيًا: يحس بوم في المستنقع)، lagom (بالظبط على قد المطلوب).\n\nاستخدمها في الكلام العادي واتجنبها في الكتابة الرسمية."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u08_01",
+    "sv.c1.sent.u08_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Driver du ___ mig?",
+     "answer": "med",
+     "base": "driva med"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Tentan var en ___. (piece of cake)",
+     "answer": "barnlek",
+     "base": "barnlek"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Opera är inte min ___.",
+     "answer": "grej",
+     "base": "grej"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Det är ingen ko på ___.",
+     "answer": "isen",
+     "base": "is"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u09",
+   "level": "C1",
+   "title": {
+    "en": "Advanced passive and participle constructions",
+    "ar": "المجهول المتقدم وتركيبات اسم المفعول"
+   },
+   "explanation": {
+    "en": "Passive forms side by side: ersätts (is replaced), ersattes (was replaced), har ersatts (has been replaced), måste regleras (must be regulated), håller på att ersättas (is being replaced).\n\nA participle can replace a som-clause: besluten som fattas av algoritmen = de av algoritmen fattade besluten (very formal).\n\nbli + participle for a result: Många jobb har blivit ersatta av robotar.",
+    "ar": "أشكال المجهول جنب بعض: ersätts (بيتبدل)، ersattes (اتبدل)، har ersatts (اتبدل)، måste regleras (لازم يتنظم)، håller på att ersättas (في طريقه إنه يتبدل).\n\nاسم المفعول ممكن ييجي بدل جملة som: besluten som fattas av algoritmen = de av algoritmen fattade besluten (رسمي جدًا).\n\nbli + اسم المفعول للنتيجة: Många jobb har blivit ersatta av robotar."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u09_01",
+    "sv.c1.sent.u09_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Många jobb ___ av robotar. (ersätta, present passive)",
+     "answer": "ersätts",
+     "base": "ersätta"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "AI måste ___. (reglera, passive)",
+     "answer": "regleras",
+     "base": "reglera"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jobben har ___ av robotar. (ersätta, perfect passive)",
+     "answer": "ersatts",
+     "base": "ersätta"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Besluten måste vara ___. (transparent)",
+     "answer": "transparenta",
+     "base": "transparent"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u10",
+   "level": "C1",
+   "title": {
+    "en": "Sweden, Finland and the dialects",
+    "ar": "السويد وفنلندا واللهجات"
+   },
+   "explanation": {
+    "en": "Standard Swedish (rikssvenska) is based on the Stockholm area. In the south, Skåne has a uvular r (like French) and diphthongs: ja sounds like 'jau'. In Finland about 5% speak Swedish (finlandssvenska) with an even melody, fewer sj-sounds and some words from Finnish, like kiva (nice).\n\nThe sj-sound (sjö, skjorta) varies a lot by region. Norwegians and Danes can often understand Swedish; Norwegian is closest.",
+    "ar": "السويدي الفصيح (rikssvenska) معتمد على منطقة ستوكهولم. في الجنوب، سكونه (Skåne) فيها r من الحلق (زي الفرنساوي) وحروف مزدوجة: ja بتتنطق «ياو». في فنلندا حوالي 5% بيتكلموا سويدي (finlandssvenska) بلحن مستوي وأصوات sj أقل، وبيستخدموا كلمات من الفنلندي زي kiva (حلو).\n\nصوت sj (sjö، skjorta) بيختلف كتير من منطقة لمنطقة. النرويجيين والدنماركيين غالبًا بيفهموا السويدي، والنرويجي هو الأقرب."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u10_01",
+    "sv.c1.sent.u10_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "I Finland pratar man svenska med en annan ___.",
+     "answer": "melodi",
+     "base": "melodi"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "I Skåne låter r som på ___. (French)",
+     "answer": "franska",
+     "base": "franska"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Standardsvenska heter också ___.",
+     "answer": "rikssvenska",
+     "base": "rikssvenska"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "I Flandern är uttalet ___. (softer)",
+     "answer": "mjukare",
+     "base": "mjuk"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.gram.u11",
+   "level": "C1",
+   "title": {
+    "en": "Discourse markers in presentations",
+    "ar": "علامات الكلام في العروض"
+   },
+   "explanation": {
+    "en": "Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
+    "ar": "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."
+   },
+   "exampleSentenceIds": [
+    "sv.c1.sent.u11_01",
+    "sv.c1.sent.u11_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Först och ___ vill jag tacka publiken.",
+     "answer": "främst",
+     "base": "först och främst"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Sammanfattningsvis ___ jag betona tre punkter. (vilja)",
+     "answer": "vill",
+     "base": "vilja"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Med ___ ord: det fungerar.",
+     "answer": "andra",
+     "base": "med andra ord"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Den här bilden ___ problemet. (illustrate)",
+     "answer": "illustrerar",
+     "base": "illustrera"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "texts": [],
+ "writingPrompts": [
+  {
+   "id": "sv.c1.write.u01",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about academic language in Swedish: a short abstract of a study you find interesting.",
+    "ar": "اكتب بالسويدي عن اللغة الأكاديمية: ملخص قصير لدراسة شايفها مهمة."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u02",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about philosophy and ethics in Swedish: whether freedom or security matters more.",
+    "ar": "اكتب بالسويدي عن الفلسفة والأخلاق: الحرية ولا الأمان أهم."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u03",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about business language in Swedish: a reply to a client who complains about a late delivery.",
+    "ar": "اكتب بالسويدي عن لغة البيزنس: رد على عميل بيشتكي من تأخير الطلب."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u04",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about politics and the eu in Swedish: a news report about a decision of the European Parliament.",
+    "ar": "اكتب بالسويدي عن السياسة والاتحاد الأوروبي: خبر عن قرار للبرلمان الأوروبي."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u05",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about science communication in Swedish: a popular science article on a health study.",
+    "ar": "اكتب بالسويدي عن تبسيط العلوم: مقال علمي مبسّط عن دراسة صحية."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u06",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about literature and film in Swedish: a review of a film that uses an unusual style.",
+    "ar": "اكتب بالسويدي عن الأدب والسينما: نقد لفيلم بأسلوب غير معتاد."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u07",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about migration and identity in Swedish: what home means to someone who lives between two countries.",
+    "ar": "اكتب بالسويدي عن الهجرة والهوية: يعني إيه وطن لحد عايش بين بلدين."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u08",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about humour and idioms in Swedish: a funny misunderstanding you had in a foreign language.",
+    "ar": "اكتب بالسويدي عن الفكاهة والتعبيرات: سوء فهم مضحك حصل لك في لغة أجنبية."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u09",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about technology and ethics in Swedish: should AI decide who gets a loan or a job.",
+    "ar": "اكتب بالسويدي عن التكنولوجيا والأخلاق: هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u10",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about regional varieties in Swedish: differences you noticed between regions of one country.",
+    "ar": "اكتب بالسويدي عن اللهجات المحلية: فروق لاحظتها بين مناطق في نفس البلد."
+   },
+   "minWords": 180
+  },
+  {
+   "id": "sv.c1.write.u11",
+   "level": "C1",
+   "prompt": {
+    "en": "Write about presenting and debating in Swedish: the conclusion of a presentation on your favourite topic.",
+    "ar": "اكتب بالسويدي عن العرض والمناظرة: ختام عرض تقديمي عن موضوعك المفضل."
+   },
+   "minWords": 180
+  }
+ ],
+ "credits": [
+  {
+   "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

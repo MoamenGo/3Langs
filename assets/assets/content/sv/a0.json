@@ -1,0 +1,2815 @@
+{
+ "schemaVersion": 2,
+ "lang": "sv",
+ "contentVersion": "2026.11.23-phase2",
+ "level": {
+  "id": "A0",
+  "title": {
+   "ar": "A0 البداية",
+   "en": "A0 First steps"
+  },
+  "targetHours": 30,
+  "canDo": [
+   {
+    "ar": "تقرا وتنطق حروف اللغة وأصواتها",
+    "en": "Read and pronounce the letters and sounds"
+   },
+   {
+    "ar": "تستخدم عبارات النجاة لما متفهمش",
+    "en": "Use survival phrases when you don't understand"
+   },
+   {
+    "ar": "تقول الأيام والأرقام والساعة",
+    "en": "Say days, numbers and the time"
+   },
+   {
+    "ar": "تسأل أسئلة بسيطة: مين، فين، إمتى، ليه",
+    "en": "Ask simple questions: who, where, when, why"
+   }
+  ]
+ },
+ "units": [
+  {
+   "id": "sv.a0.u01",
+   "level": "A0",
+   "order": 1,
+   "theme": {
+    "ar": "الأصوات والحروف",
+    "en": "Sounds and letters"
+   },
+   "goals": [
+    {
+     "ar": "تعرف الأصوات اللي مش موجودة في العربي",
+     "en": "Know the sounds that differ from Arabic and English"
+    },
+    {
+     "ar": "تقرا كلمات دولية بالنطق الصح",
+     "en": "Read international words with the right sounds"
+    }
+   ],
+   "grammarIds": [
+    "sv.a0.gram.sounds"
+   ],
+   "lessonIds": [
+    "sv.a0.u01.l01",
+    "sv.a0.u01.l02",
+    "sv.a0.u01.l03",
+    "sv.a0.u01.l04"
+   ],
+   "sharedUnitId": "u.a0.01"
+  },
+  {
+   "id": "sv.a0.u02",
+   "level": "A0",
+   "order": 2,
+   "theme": {
+    "ar": "عبارات النجاة",
+    "en": "Survival phrases"
+   },
+   "goals": [
+    {
+     "ar": "تقول إنك مش فاهم وتطلب حد يعيد",
+     "en": "Say you don't understand and ask for a repeat"
+    },
+    {
+     "ar": "تسأل عن الحمّام والسعر",
+     "en": "Ask for the toilet and the price"
+    }
+   ],
+   "grammarIds": [],
+   "lessonIds": [
+    "sv.a0.u02.l01",
+    "sv.a0.u02.l02",
+    "sv.a0.u02.l03"
+   ],
+   "sharedUnitId": "u.a0.02"
+  },
+  {
+   "id": "sv.a0.u03",
+   "level": "A0",
+   "order": 3,
+   "theme": {
+    "ar": "الأرقام والأيام والوقت",
+    "en": "Numbers, days and time"
+   },
+   "goals": [
+    {
+     "ar": "تقول أيام الأسبوع",
+     "en": "Say the days of the week"
+    },
+    {
+     "ar": "تقول النهارده وبكرة وامبارح والساعة",
+     "en": "Say today, tomorrow, yesterday and the time"
+    }
+   ],
+   "grammarIds": [],
+   "lessonIds": [
+    "sv.a0.u03.l01",
+    "sv.a0.u03.l02",
+    "sv.a0.u03.l03",
+    "sv.a0.u03.l04"
+   ],
+   "sharedUnitId": "u.a0.03"
+  },
+  {
+   "id": "sv.a0.u04",
+   "level": "A0",
+   "order": 4,
+   "theme": {
+    "ar": "أول أسئلة",
+    "en": "First questions"
+   },
+   "goals": [
+    {
+     "ar": "تسأل بكلمات السؤال",
+     "en": "Ask with question words"
+    },
+    {
+     "ar": "تقول بتتكلم وبتتعلم لغات إيه",
+     "en": "Say which languages you speak and learn"
+    }
+   ],
+   "grammarIds": [
+    "sv.a0.gram.questions"
+   ],
+   "lessonIds": [
+    "sv.a0.u04.l01",
+    "sv.a0.u04.l02",
+    "sv.a0.u04.l03",
+    "sv.a0.u04.l04",
+    "sv.a0.u04.l05"
+   ],
+   "sharedUnitId": "u.a0.04"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sv.a0.u01.l01",
+   "unitId": "sv.a0.u01",
+   "order": 1,
+   "type": "grammar",
+   "title": {
+    "ar": "أصوات اللغة",
+    "en": "The sounds"
+   },
+   "items": [],
+   "grammarId": "sv.a0.gram.sounds"
+  },
+  {
+   "id": "sv.a0.u01.l02",
+   "unitId": "sv.a0.u01",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "ar": "كلمات دولية",
+    "en": "International words"
+   },
+   "items": [
+    "sv.a0.vocab.taxi",
+    "sv.a0.vocab.hotell",
+    "sv.a0.vocab.buss",
+    "sv.a0.vocab.telefon",
+    "sv.a0.vocab.musik",
+    "sv.a0.vocab.problem",
+    "sv.a0.vocab.banan",
+    "sv.a0.vocab.tomat",
+    "sv.a0.vocab.skola",
+    "sv.a0.vocab.bil",
+    "sv.a0.vocab.choklad",
+    "sv.a0.vocab.pizza"
+   ]
+  },
+  {
+   "id": "sv.a0.u01.l03",
+   "unitId": "sv.a0.u01",
+   "order": 3,
+   "type": "listening",
+   "title": {
+    "ar": "استماع: كلمات وأصوات",
+    "en": "Listen: words and sounds"
+   },
+   "items": [
+    "sv.a0.sent.a01",
+    "sv.a0.sent.a02",
+    "sv.a0.sent.a03",
+    "sv.a0.sent.a04",
+    "sv.a0.sent.a05",
+    "sv.a0.sent.a06",
+    "sv.a0.sent.a07",
+    "sv.a0.sent.a08"
+   ]
+  },
+  {
+   "id": "sv.a0.u01.l04",
+   "unitId": "sv.a0.u01",
+   "order": 4,
+   "type": "review",
+   "title": {
+    "ar": "مراجعة الوحدة 1",
+    "en": "Unit 1 review"
+   },
+   "items": [
+    "sv.a0.vocab.taxi",
+    "sv.a0.vocab.hotell",
+    "sv.a0.vocab.buss",
+    "sv.a0.vocab.telefon",
+    "sv.a0.vocab.musik",
+    "sv.a0.vocab.problem",
+    "sv.a0.vocab.banan",
+    "sv.a0.vocab.tomat",
+    "sv.a0.vocab.skola",
+    "sv.a0.vocab.bil",
+    "sv.a0.vocab.choklad",
+    "sv.a0.vocab.pizza"
+   ]
+  },
+  {
+   "id": "sv.a0.u02.l01",
+   "unitId": "sv.a0.u02",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "ar": "مش فاهم! عبارات النجاة",
+    "en": "I don't understand! Survival phrases"
+   },
+   "items": [
+    "sv.a0.vocab.jag_foerstar_inte",
+    "sv.a0.vocab.pratar_du_engelska",
+    "sv.a0.vocab.lite",
+    "sv.a0.vocab.langsamt",
+    "sv.a0.vocab.en_gang_till",
+    "sv.a0.vocab.foerlat",
+    "sv.a0.vocab.toalett",
+    "sv.a0.vocab.hjaelp",
+    "sv.a0.vocab.vad_kostar_det",
+    "sv.a0.vocab.jag_vet_inte",
+    "sv.a0.vocab.haer",
+    "sv.a0.vocab.daer"
+   ]
+  },
+  {
+   "id": "sv.a0.u02.l02",
+   "unitId": "sv.a0.u02",
+   "order": 2,
+   "type": "listening",
+   "title": {
+    "ar": "استماع: لما تتوه",
+    "en": "Listen: when you're lost"
+   },
+   "items": [
+    "sv.a0.sent.a10",
+    "sv.a0.sent.a11",
+    "sv.a0.sent.a12",
+    "sv.a0.sent.a13",
+    "sv.a0.sent.a14",
+    "sv.a0.sent.a15",
+    "sv.a0.sent.a17",
+    "sv.a0.sent.a18"
+   ]
+  },
+  {
+   "id": "sv.a0.u02.l03",
+   "unitId": "sv.a0.u02",
+   "order": 3,
+   "type": "review",
+   "title": {
+    "ar": "مراجعة الوحدة 2",
+    "en": "Unit 2 review"
+   },
+   "items": [
+    "sv.a0.vocab.jag_foerstar_inte",
+    "sv.a0.vocab.pratar_du_engelska",
+    "sv.a0.vocab.lite",
+    "sv.a0.vocab.langsamt",
+    "sv.a0.vocab.en_gang_till",
+    "sv.a0.vocab.foerlat",
+    "sv.a0.vocab.toalett",
+    "sv.a0.vocab.hjaelp",
+    "sv.a0.vocab.vad_kostar_det",
+    "sv.a0.vocab.jag_vet_inte",
+    "sv.a0.vocab.haer",
+    "sv.a0.vocab.daer"
+   ]
+  },
+  {
+   "id": "sv.a0.u03.l01",
+   "unitId": "sv.a0.u03",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "ar": "أرقام ووقت",
+    "en": "Numbers and time"
+   },
+   "items": [
+    "sv.a0.vocab.noll",
+    "sv.a0.vocab.elva",
+    "sv.a0.vocab.tolv",
+    "sv.a0.vocab.hundra",
+    "sv.a0.vocab.i_dag",
+    "sv.a0.vocab.i_morgon",
+    "sv.a0.vocab.i_gar",
+    "sv.a0.vocab.dag",
+    "sv.a0.vocab.vecka",
+    "sv.a0.vocab.klocka"
+   ]
+  },
+  {
+   "id": "sv.a0.u03.l02",
+   "unitId": "sv.a0.u03",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "ar": "أيام الأسبوع",
+    "en": "Days of the week"
+   },
+   "items": [
+    "sv.a0.vocab.mandag",
+    "sv.a0.vocab.tisdag",
+    "sv.a0.vocab.onsdag",
+    "sv.a0.vocab.torsdag",
+    "sv.a0.vocab.fredag",
+    "sv.a0.vocab.loerdag",
+    "sv.a0.vocab.soendag"
+   ]
+  },
+  {
+   "id": "sv.a0.u03.l03",
+   "unitId": "sv.a0.u03",
+   "order": 3,
+   "type": "listening",
+   "title": {
+    "ar": "استماع: النهارده إيه؟",
+    "en": "Listen: what day is it?"
+   },
+   "items": [
+    "sv.a0.sent.a21",
+    "sv.a0.sent.a22",
+    "sv.a0.sent.a23",
+    "sv.a0.sent.a24",
+    "sv.a0.sent.a25",
+    "sv.a0.sent.a27",
+    "sv.a0.sent.a28",
+    "sv.a0.sent.a29"
+   ]
+  },
+  {
+   "id": "sv.a0.u03.l04",
+   "unitId": "sv.a0.u03",
+   "order": 4,
+   "type": "review",
+   "title": {
+    "ar": "مراجعة الوحدة 3",
+    "en": "Unit 3 review"
+   },
+   "items": [
+    "sv.a0.vocab.noll",
+    "sv.a0.vocab.elva",
+    "sv.a0.vocab.tolv",
+    "sv.a0.vocab.hundra",
+    "sv.a0.vocab.i_dag",
+    "sv.a0.vocab.i_morgon",
+    "sv.a0.vocab.i_gar",
+    "sv.a0.vocab.dag",
+    "sv.a0.vocab.vecka",
+    "sv.a0.vocab.klocka",
+    "sv.a0.vocab.mandag",
+    "sv.a0.vocab.tisdag",
+    "sv.a0.vocab.onsdag",
+    "sv.a0.vocab.torsdag",
+    "sv.a0.vocab.fredag",
+    "sv.a0.vocab.loerdag",
+    "sv.a0.vocab.soendag"
+   ]
+  },
+  {
+   "id": "sv.a0.u04.l01",
+   "unitId": "sv.a0.u04",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "ar": "مين؟ فين؟ إمتى؟",
+    "en": "Who? Where? When?"
+   },
+   "items": [
+    "sv.a0.vocab.vad",
+    "sv.a0.vocab.vem",
+    "sv.a0.vocab.var",
+    "sv.a0.vocab.naer",
+    "sv.a0.vocab.varfoer",
+    "sv.a0.vocab.och",
+    "sv.a0.vocab.eller",
+    "sv.a0.vocab.men",
+    "sv.a0.vocab.ocksa",
+    "sv.a0.vocab.prata",
+    "sv.a0.vocab.laera_sig",
+    "sv.a0.vocab.sprak"
+   ]
+  },
+  {
+   "id": "sv.a0.u04.l02",
+   "unitId": "sv.a0.u04",
+   "order": 2,
+   "type": "grammar",
+   "title": {
+    "ar": "إزاي تسأل سؤال",
+    "en": "How to ask a question"
+   },
+   "items": [],
+   "grammarId": "sv.a0.gram.questions"
+  },
+  {
+   "id": "sv.a0.u04.l03",
+   "unitId": "sv.a0.u04",
+   "order": 3,
+   "type": "listening",
+   "title": {
+    "ar": "استماع: أول أسئلة",
+    "en": "Listen: first questions"
+   },
+   "items": [
+    "sv.a0.sent.a31",
+    "sv.a0.sent.a32",
+    "sv.a0.sent.a33",
+    "sv.a0.sent.a34",
+    "sv.a0.sent.a35",
+    "sv.a0.sent.a36",
+    "sv.a0.sent.a37",
+    "sv.a0.sent.a39"
+   ]
+  },
+  {
+   "id": "sv.a0.u04.l04",
+   "unitId": "sv.a0.u04",
+   "order": 4,
+   "type": "reading",
+   "title": {
+    "ar": "قراءة: في الفندق",
+    "en": "Read: at the hotel"
+   },
+   "items": [],
+   "textId": "sv.a0.text.hotel"
+  },
+  {
+   "id": "sv.a0.u04.l05",
+   "unitId": "sv.a0.u04",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "ar": "مراجعة الوحدة 4",
+    "en": "Unit 4 review"
+   },
+   "items": [
+    "sv.a0.vocab.vad",
+    "sv.a0.vocab.vem",
+    "sv.a0.vocab.var",
+    "sv.a0.vocab.naer",
+    "sv.a0.vocab.varfoer",
+    "sv.a0.vocab.och",
+    "sv.a0.vocab.eller",
+    "sv.a0.vocab.men",
+    "sv.a0.vocab.ocksa",
+    "sv.a0.vocab.prata",
+    "sv.a0.vocab.laera_sig",
+    "sv.a0.vocab.sprak"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sv.a0.vocab.taxi",
+   "lemma": "taxi",
+   "article": "en",
+   "plural": "taxibilar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "تاكسي",
+    "en": "taxi"
+   },
+   "conceptId": "c.a0.taxi",
+   "sentenceIds": [
+    "sv.a0.sent.a01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.hotell",
+   "lemma": "hotell",
+   "article": "ett",
+   "plural": "hotell",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "فندق",
+    "en": "hotel"
+   },
+   "conceptId": "c.a0.hotel",
+   "sentenceIds": [
+    "sv.a0.sent.a02",
+    "sv.a0.sent.a33"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.buss",
+   "lemma": "buss",
+   "article": "en",
+   "plural": "bussar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "أتوبيس",
+    "en": "bus"
+   },
+   "conceptId": "c.a0.bus",
+   "sentenceIds": [
+    "sv.a0.sent.a04",
+    "sv.a0.sent.a34"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.telefon",
+   "lemma": "telefon",
+   "article": "en",
+   "plural": "telefoner",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "تليفون",
+    "en": "telephone"
+   },
+   "conceptId": "c.a0.telephone",
+   "sentenceIds": [
+    "sv.a0.sent.a41"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.musik",
+   "lemma": "musik",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "موسيقى",
+    "en": "music"
+   },
+   "conceptId": "c.a0.music",
+   "sentenceIds": [
+    "sv.a0.sent.a03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.problem",
+   "lemma": "problem",
+   "article": "ett",
+   "plural": "problem",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشكلة",
+    "en": "problem"
+   },
+   "conceptId": "c.a0.problem",
+   "sentenceIds": [
+    "sv.a0.sent.a05",
+    "sv.a0.sent.a30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.banan",
+   "lemma": "banan",
+   "article": "en",
+   "plural": "bananer",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "موزة",
+    "en": "banana"
+   },
+   "conceptId": "c.a0.banana",
+   "sentenceIds": [
+    "sv.a0.sent.a06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.tomat",
+   "lemma": "tomat",
+   "article": "en",
+   "plural": "tomater",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "طماطم",
+    "en": "tomato"
+   },
+   "conceptId": "c.a0.tomato",
+   "sentenceIds": [
+    "sv.a0.sent.a42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.skola",
+   "lemma": "skola",
+   "article": "en",
+   "plural": "skolor",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرسة",
+    "en": "school"
+   },
+   "conceptId": "c.a0.school",
+   "sentenceIds": [
+    "sv.a0.sent.a07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.bil",
+   "lemma": "bil",
+   "article": "en",
+   "plural": "bilar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "عربية",
+    "en": "car"
+   },
+   "conceptId": "c.a0.car",
+   "sentenceIds": [
+    "sv.a0.sent.a08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.choklad",
+   "lemma": "choklad",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "شوكولاتة",
+    "en": "chocolate"
+   },
+   "conceptId": "c.a0.chocolate",
+   "sentenceIds": [
+    "sv.a0.sent.a09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.pizza",
+   "lemma": "pizza",
+   "article": "en",
+   "plural": "pizzor",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيتزا",
+    "en": "pizza"
+   },
+   "conceptId": "c.a0.pizza",
+   "sentenceIds": [
+    "sv.a0.sent.a06",
+    "sv.a0.sent.a42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.jag_foerstar_inte",
+   "lemma": "jag förstår inte",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش فاهم",
+    "en": "I don't understand"
+   },
+   "conceptId": "c.a0.dont_understand",
+   "sentenceIds": [
+    "sv.a0.sent.a10",
+    "sv.a0.sent.a20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.pratar_du_engelska",
+   "lemma": "pratar du engelska?",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بتتكلم إنجليزي؟",
+    "en": "do you speak English?"
+   },
+   "conceptId": "c.a0.speak_english",
+   "sentenceIds": [
+    "sv.a0.sent.a11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.lite",
+   "lemma": "lite",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "شوية",
+    "en": "a little"
+   },
+   "conceptId": "c.a0.a_little",
+   "sentenceIds": [
+    "sv.a0.sent.a12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.langsamt",
+   "lemma": "långsamt",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بالراحة، ببطء",
+    "en": "slowly"
+   },
+   "conceptId": "c.a0.slowly",
+   "sentenceIds": [
+    "sv.a0.sent.a13",
+    "sv.a0.sent.a37",
+    "sv.a0.sent.a40"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.en_gang_till",
+   "lemma": "en gång till",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرة كمان",
+    "en": "once more, again"
+   },
+   "conceptId": "c.a0.once_more",
+   "sentenceIds": [
+    "sv.a0.sent.a14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.foerlat",
+   "lemma": "förlåt?",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "نعم؟ (قلت إيه؟)",
+    "en": "pardon? (what did you say?)"
+   },
+   "conceptId": "c.a0.pardon",
+   "sentenceIds": [
+    "sv.a0.sent.a10",
+    "sv.a0.sent.a20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.toalett",
+   "lemma": "toalett",
+   "article": "en",
+   "plural": "toaletter",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "حمّام، تواليت",
+    "en": "toilet"
+   },
+   "conceptId": "c.a0.toilet",
+   "sentenceIds": [
+    "sv.a0.sent.a15",
+    "sv.a0.sent.a16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.hjaelp",
+   "lemma": "hjälp",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساعدة",
+    "en": "help"
+   },
+   "conceptId": "c.a0.help",
+   "sentenceIds": [
+    "sv.a0.sent.a19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.vad_kostar_det",
+   "lemma": "vad kostar det?",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بكام؟",
+    "en": "how much is it?"
+   },
+   "conceptId": "c.a0.how_much_cost",
+   "sentenceIds": [
+    "sv.a0.sent.a17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.jag_vet_inte",
+   "lemma": "jag vet inte",
+   "article": null,
+   "plural": null,
+   "pos": "phrase",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش عارف",
+    "en": "I don't know"
+   },
+   "conceptId": "c.a0.dont_know",
+   "sentenceIds": [
+    "sv.a0.sent.a18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.haer",
+   "lemma": "här",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "هنا",
+    "en": "here"
+   },
+   "conceptId": "c.a0.here",
+   "sentenceIds": [
+    "sv.a0.sent.a01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.daer",
+   "lemma": "där",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "هناك",
+    "en": "there"
+   },
+   "conceptId": "c.a0.there",
+   "sentenceIds": [
+    "sv.a0.sent.a16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.noll",
+   "lemma": "noll",
+   "article": null,
+   "plural": null,
+   "pos": "numeral",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "صفر",
+    "en": "zero"
+   },
+   "conceptId": "c.a0.zero",
+   "sentenceIds": [
+    "sv.a0.sent.a30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.elva",
+   "lemma": "elva",
+   "article": null,
+   "plural": null,
+   "pos": "numeral",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "حداشر",
+    "en": "eleven"
+   },
+   "conceptId": "c.a0.eleven",
+   "sentenceIds": [
+    "sv.a0.sent.a29"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.tolv",
+   "lemma": "tolv",
+   "article": null,
+   "plural": null,
+   "pos": "numeral",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "اتناشر",
+    "en": "twelve"
+   },
+   "conceptId": "c.a0.twelve",
+   "sentenceIds": [
+    "sv.a0.sent.a25",
+    "sv.a0.sent.a29",
+    "sv.a0.sent.a43"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.hundra",
+   "lemma": "hundra",
+   "article": null,
+   "plural": null,
+   "pos": "numeral",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مية",
+    "en": "a hundred"
+   },
+   "conceptId": "c.a0.hundred",
+   "sentenceIds": [
+    "sv.a0.sent.a29"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.i_dag",
+   "lemma": "i dag",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "النهارده",
+    "en": "today"
+   },
+   "conceptId": "c.a0.today",
+   "sentenceIds": [
+    "sv.a0.sent.a21",
+    "sv.a0.sent.a30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.i_morgon",
+   "lemma": "i morgon",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بكرة",
+    "en": "tomorrow"
+   },
+   "conceptId": "c.a0.tomorrow",
+   "sentenceIds": [
+    "sv.a0.sent.a22"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.i_gar",
+   "lemma": "i går",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "امبارح",
+    "en": "yesterday"
+   },
+   "conceptId": "c.a0.yesterday",
+   "sentenceIds": [
+    "sv.a0.sent.a23"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.dag",
+   "lemma": "dag",
+   "article": "en",
+   "plural": "dagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم",
+    "en": "day"
+   },
+   "conceptId": "c.a0.day",
+   "sentenceIds": [
+    "sv.a0.sent.a21",
+    "sv.a0.sent.a24",
+    "sv.a0.sent.a30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.vecka",
+   "lemma": "vecka",
+   "article": "en",
+   "plural": "veckor",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "أسبوع",
+    "en": "week"
+   },
+   "conceptId": "c.a0.week",
+   "sentenceIds": [
+    "sv.a0.sent.a24"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.klocka",
+   "lemma": "klocka",
+   "article": "en",
+   "plural": "klockor",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الساعة (في الوقت)",
+    "en": "o'clock; hour"
+   },
+   "conceptId": "c.a0.oclock",
+   "sentenceIds": [
+    "sv.a0.sent.a25",
+    "sv.a0.sent.a43"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.mandag",
+   "lemma": "måndag",
+   "article": "en",
+   "plural": "måndagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الاتنين",
+    "en": "Monday"
+   },
+   "conceptId": "c.a0.monday",
+   "sentenceIds": [
+    "sv.a0.sent.a21"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.tisdag",
+   "lemma": "tisdag",
+   "article": "en",
+   "plural": "tisdagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "التلات",
+    "en": "Tuesday"
+   },
+   "conceptId": "c.a0.tuesday",
+   "sentenceIds": [
+    "sv.a0.sent.a22"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.onsdag",
+   "lemma": "onsdag",
+   "article": "en",
+   "plural": "onsdagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الأربع",
+    "en": "Wednesday"
+   },
+   "conceptId": "c.a0.wednesday",
+   "sentenceIds": [
+    "sv.a0.sent.a28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.torsdag",
+   "lemma": "torsdag",
+   "article": "en",
+   "plural": "torsdagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الخميس",
+    "en": "Thursday"
+   },
+   "conceptId": "c.a0.thursday",
+   "sentenceIds": [
+    "sv.a0.sent.a28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.fredag",
+   "lemma": "fredag",
+   "article": "en",
+   "plural": "fredagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجمعة",
+    "en": "Friday"
+   },
+   "conceptId": "c.a0.friday",
+   "sentenceIds": [
+    "sv.a0.sent.a27"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.loerdag",
+   "lemma": "lördag",
+   "article": "en",
+   "plural": "lördagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "السبت",
+    "en": "Saturday"
+   },
+   "conceptId": "c.a0.saturday",
+   "sentenceIds": [
+    "sv.a0.sent.a26"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.soendag",
+   "lemma": "söndag",
+   "article": "en",
+   "plural": "söndagar",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "الحد",
+    "en": "Sunday"
+   },
+   "conceptId": "c.a0.sunday",
+   "sentenceIds": [
+    "sv.a0.sent.a23",
+    "sv.a0.sent.a26"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.vad",
+   "lemma": "vad",
+   "article": null,
+   "plural": null,
+   "pos": "pronoun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيه",
+    "en": "what"
+   },
+   "conceptId": "c.a0.what",
+   "sentenceIds": [
+    "sv.a0.sent.a17",
+    "sv.a0.sent.a43",
+    "sv.a0.sent.a31"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.vem",
+   "lemma": "vem",
+   "article": null,
+   "plural": null,
+   "pos": "pronoun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "مين",
+    "en": "who"
+   },
+   "conceptId": "c.a0.who",
+   "sentenceIds": [
+    "sv.a0.sent.a32"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.var",
+   "lemma": "var",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "فين",
+    "en": "where"
+   },
+   "conceptId": "c.a0.where",
+   "sentenceIds": [
+    "sv.a0.sent.a08",
+    "sv.a0.sent.a41",
+    "sv.a0.sent.a15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.naer",
+   "lemma": "när",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "إمتى",
+    "en": "when"
+   },
+   "conceptId": "c.a0.when",
+   "sentenceIds": [
+    "sv.a0.sent.a34"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.varfoer",
+   "lemma": "varför",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "ليه",
+    "en": "why"
+   },
+   "conceptId": "c.a0.why",
+   "sentenceIds": [
+    "sv.a0.sent.a35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.och",
+   "lemma": "och",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "و",
+    "en": "and"
+   },
+   "conceptId": "c.a0.and",
+   "sentenceIds": [
+    "sv.a0.sent.a06",
+    "sv.a0.sent.a26",
+    "sv.a0.sent.a28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.eller",
+   "lemma": "eller",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "أو، ولا",
+    "en": "or"
+   },
+   "conceptId": "c.a0.or",
+   "sentenceIds": [
+    "sv.a0.sent.a40"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.men",
+   "lemma": "men",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "بس، لكن",
+    "en": "but"
+   },
+   "conceptId": "c.a0.but",
+   "sentenceIds": [
+    "sv.a0.sent.a37",
+    "sv.a0.sent.a40"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.ocksa",
+   "lemma": "också",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "كمان، برضه",
+    "en": "also, too"
+   },
+   "conceptId": "c.a0.also",
+   "sentenceIds": [
+    "sv.a0.sent.a39"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.prata",
+   "lemma": "prata",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتكلم",
+    "en": "to speak"
+   },
+   "conceptId": "c.a0.speak",
+   "sentenceIds": [
+    "sv.a0.sent.a11",
+    "sv.a0.sent.a36",
+    "sv.a0.sent.a39"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.laera_sig",
+   "lemma": "lära sig",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتعلم",
+    "en": "to learn"
+   },
+   "conceptId": "c.a0.learn",
+   "sentenceIds": [
+    "sv.a0.sent.a37"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.vocab.sprak",
+   "lemma": "språk",
+   "article": "ett",
+   "plural": "språk",
+   "pos": "noun",
+   "level": "A0",
+   "freqRank": null,
+   "translations": {
+    "ar": "لغة",
+    "en": "language"
+   },
+   "conceptId": "c.a0.language",
+   "sentenceIds": [
+    "sv.a0.sent.a38"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "sv.a0.sent.a01",
+   "text": "Taxin är här.",
+   "translations": {
+    "ar": "التاكسي هنا.",
+    "en": "The taxi is here."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a02",
+   "text": "Hotellet är stort.",
+   "translations": {
+    "ar": "الفندق كبير.",
+    "en": "The hotel is big."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a03",
+   "text": "Jag gillar musik.",
+   "translations": {
+    "ar": "أنا بحب الموسيقى.",
+    "en": "I like music."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a04",
+   "text": "Bussen kommer.",
+   "translations": {
+    "ar": "الأتوبيس جاي.",
+    "en": "The bus is coming."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a05",
+   "text": "Inga problem!",
+   "translations": {
+    "ar": "مفيش مشكلة!",
+    "en": "No problem!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a06",
+   "text": "En pizza och en banan, tack.",
+   "translations": {
+    "ar": "بيتزا وموزة، من فضلك.",
+    "en": "A pizza and a banana, please."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a07",
+   "text": "Skolan är ny.",
+   "translations": {
+    "ar": "المدرسة جديدة.",
+    "en": "The school is new."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a08",
+   "text": "Var är bilen?",
+   "translations": {
+    "ar": "العربية فين؟",
+    "en": "Where is the car?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a09",
+   "text": "Jag gillar choklad.",
+   "translations": {
+    "ar": "أنا بحب الشوكولاتة.",
+    "en": "I like chocolate."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a41",
+   "text": "Var är telefonen?",
+   "translations": {
+    "ar": "التليفون فين؟",
+    "en": "Where is the telephone?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a42",
+   "text": "En pizza med tomat.",
+   "translations": {
+    "ar": "بيتزا بالطماطم.",
+    "en": "A pizza with tomato."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a10",
+   "text": "Förlåt, jag förstår inte.",
+   "translations": {
+    "ar": "آسف، مش فاهم.",
+    "en": "Sorry, I don't understand."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a11",
+   "text": "Pratar du engelska?",
+   "translations": {
+    "ar": "حضرتك بتتكلم إنجليزي؟",
+    "en": "Do you speak English?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a12",
+   "text": "Lite.",
+   "translations": {
+    "ar": "شوية.",
+    "en": "A little."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a13",
+   "text": "Långsamt, tack!",
+   "translations": {
+    "ar": "بالراحة، من فضلك!",
+    "en": "Slowly, please!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a14",
+   "text": "En gång till, tack.",
+   "translations": {
+    "ar": "مرة كمان، من فضلك.",
+    "en": "Once more, please."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a15",
+   "text": "Var är toaletten?",
+   "translations": {
+    "ar": "الحمّام فين؟",
+    "en": "Where is the toilet?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a16",
+   "text": "Toaletten är där.",
+   "translations": {
+    "ar": "الحمّام هناك.",
+    "en": "The toilet is there."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a17",
+   "text": "Vad kostar det? – Fem euro.",
+   "translations": {
+    "ar": "بكام ده؟ – خمسة يورو.",
+    "en": "How much is it? – Five euros."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a18",
+   "text": "Jag vet inte.",
+   "translations": {
+    "ar": "مش عارف.",
+    "en": "I don't know."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a19",
+   "text": "Jag behöver hjälp.",
+   "translations": {
+    "ar": "محتاج مساعدة.",
+    "en": "I need help."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a20",
+   "text": "Förlåt? Jag förstår inte.",
+   "translations": {
+    "ar": "نعم؟ مش فاهم.",
+    "en": "Pardon? I don't understand."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a21",
+   "text": "I dag är det måndag.",
+   "translations": {
+    "ar": "النهارده الاتنين.",
+    "en": "Today is Monday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a22",
+   "text": "I morgon är det tisdag.",
+   "translations": {
+    "ar": "بكرة التلات.",
+    "en": "Tomorrow is Tuesday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a23",
+   "text": "I går var det söndag.",
+   "translations": {
+    "ar": "امبارح كان الحد.",
+    "en": "Yesterday was Sunday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a24",
+   "text": "Veckan har sju dagar.",
+   "translations": {
+    "ar": "الأسبوع فيه سبع أيام.",
+    "en": "The week has seven days."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a25",
+   "text": "Klockan är tolv.",
+   "translations": {
+    "ar": "الساعة اتناشر.",
+    "en": "It's twelve o'clock."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a26",
+   "text": "På lördag och söndag arbetar jag inte.",
+   "translations": {
+    "ar": "مش بشتغل يوم السبت والحد.",
+    "en": "I don't work on Saturday and Sunday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a27",
+   "text": "Vi ses på fredag!",
+   "translations": {
+    "ar": "أشوفك يوم الجمعة!",
+    "en": "See you on Friday!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a28",
+   "text": "Kursen är på onsdag och torsdag.",
+   "translations": {
+    "ar": "الدرس يوم الأربع والخميس.",
+    "en": "The class is on Wednesday and Thursday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a29",
+   "text": "Elva, tolv … hundra!",
+   "translations": {
+    "ar": "حداشر، اتناشر … مية!",
+    "en": "Eleven, twelve … a hundred!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a30",
+   "text": "Noll problem i dag!",
+   "translations": {
+    "ar": "مفيش ولا مشكلة النهارده!",
+    "en": "Zero problems today!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a43",
+   "text": "Vad är klockan? – Klockan är tolv.",
+   "translations": {
+    "ar": "الساعة كام؟ – اتناشر.",
+    "en": "What time is it? – Twelve o'clock."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a31",
+   "text": "Vad är det?",
+   "translations": {
+    "ar": "إيه ده؟",
+    "en": "What is that?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a32",
+   "text": "Vem är det?",
+   "translations": {
+    "ar": "مين ده؟",
+    "en": "Who is that?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a33",
+   "text": "Var ligger hotellet?",
+   "translations": {
+    "ar": "الفندق فين؟",
+    "en": "Where is the hotel?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a34",
+   "text": "När kommer bussen?",
+   "translations": {
+    "ar": "الأتوبيس جاي إمتى؟",
+    "en": "When is the bus coming?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a35",
+   "text": "Varför lär du dig svenska?",
+   "translations": {
+    "ar": "ليه بتتعلم سويدي؟",
+    "en": "Why are you learning Swedish?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a36",
+   "text": "Jag pratar arabiska och engelska.",
+   "translations": {
+    "ar": "أنا بتكلم عربي وإنجليزي.",
+    "en": "I speak Arabic and English."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a37",
+   "text": "Jag lär mig svenska, men långsamt.",
+   "translations": {
+    "ar": "أنا بتعلم سويدي، بس بالراحة.",
+    "en": "I'm learning Swedish, but slowly."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a38",
+   "text": "Svenska är ett vackert språk.",
+   "translations": {
+    "ar": "السويدي لغة جميلة.",
+    "en": "Swedish is a beautiful language."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a39",
+   "text": "Pratar du också svenska?",
+   "translations": {
+    "ar": "إنت كمان بتتكلم سويدي؟",
+    "en": "Do you speak Swedish too?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a0.sent.a40",
+   "text": "Te eller kaffe? – Kaffe, men långsamt!",
+   "translations": {
+    "ar": "شاي ولا قهوة؟ – قهوة، بس بالراحة!",
+    "en": "Tea or coffee? – Coffee, but slowly!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  }
+ ],
+ "grammar": [
+  {
+   "id": "sv.a0.gram.sounds",
+   "level": "A0",
+   "title": {
+    "ar": "أصوات السويدي",
+    "en": "Swedish sounds"
+   },
+   "explanation": {
+    "en": "Swedish has nine vowels: a, e, i, o, u, y, å, ä, ö. Each can be long or short: a vowel is long before one consonant and short before two: glas (glass, long a) but glass (ice cream, short a).\n\nå sounds like 'aw' in 'saw' (två). o is often like 'oo' (bo, sko). y is like i with rounded lips, the German ü (ny, typ). ä is like 'e' in 'bed' (äta) and ö like German ö (kök, öl).\n\nk, g and sk change before the soft vowels e, i, y, ä, ö: k becomes a soft 'ch' (kök, kyrka), g becomes y (göra, ge), sk becomes the sj-sound (sked). tj also gives the soft 'ch' (tjugo).\n\nThe sj-sound (sj, skj, stj: sjö, skjorta) is a breathy 'hw' made with rounded lips. j is like English y (ja). rs sounds like 'sh' (Lars, först).\n\nSwedish sings: two word melodies keep words apart, like anden (the duck) and anden (the spirit).",
+    "ar": "السويدي فيه تسع حروف متحركة: a وe وi وo وu وy وå وä وö. وكل واحد ممكن يبقى طويل أو قصير: الحرف بيبقى طويل قبل حرف ساكن واحد وقصير قبل اتنين: glas (كوباية، a طويلة) لكن glass (آيس كريم، a قصيرة).\n\nå بتتنطق «أو» مفتوحة (två = تفو). وo غالبًا «أوو» (bo = بوو، sko = سكوو). وy زي i بس بشفايف مدوّرة، زي ü الألماني (ny). وä زي «إ» (äta = إيتا)، وö زي ö الألماني (kök).\n\nk وg وsk بيتغيروا قبل الحروف الناعمة e وi وy وä وö: k بتبقى «ش» خفيفة (kök = شوك)، وg بتبقى ي (göra = يورا)، وsk بتبقى صوت sj (sked). وtj كمان بتدي «ش» الخفيفة (tjugo = شوجو).\n\nصوت sj (sj وskj وstj: sjö، skjorta) صوت هوا بشفايف مدوّرة، بين «ش» و«خ» الخفيفة. وj زي ي (ja = يا). وrs بتتنطق «ش» (Lars = لاش، först = فوشت).\n\nالسويدي بيغني: فيه لحنين للكلمات بيفرّقوا بينها، زي anden (البطة) وanden (الروح)."
+   },
+   "table": {
+    "headers": [
+     "letters",
+     "sounds like",
+     "example"
+    ],
+    "rows": [
+     [
+      "å",
+      "aw / أو",
+      "två, åtta"
+     ],
+     [
+      "y",
+      "German ü",
+      "ny, typ"
+     ],
+     [
+      "ä / ö",
+      "e in bed / German ö",
+      "äta / kök"
+     ],
+     [
+      "o",
+      "oo / أوو",
+      "bo, sko"
+     ],
+     [
+      "k + e i y ä ö",
+      "soft ch / ش",
+      "kök, kyrka"
+     ],
+     [
+      "g + e i y ä ö",
+      "y / ي",
+      "göra, ge"
+     ],
+     [
+      "sj, skj, stj, sk + e i",
+      "sj-sound",
+      "sjö, skjorta"
+     ],
+     [
+      "tj",
+      "soft ch / ش",
+      "tjugo"
+     ],
+     [
+      "j, dj, gj, hj",
+      "y / ي",
+      "ja, hjälp"
+     ],
+     [
+      "rs",
+      "sh / ش",
+      "Lars, först"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a0.sent.a02",
+    "sv.a0.sent.a07",
+    "sv.a0.sent.a09"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "___tta (eight, sounds 'otta')",
+     "answer": "å",
+     "base": "a / å"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "n___ (new, rounded i)",
+     "answer": "y",
+     "base": "i / y"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ök (kitchen, sounds 'shök')",
+     "answer": "k",
+     "base": "k / sj"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ö (lake, sj-sound)",
+     "answer": "sj",
+     "base": "sj / s"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ugo (twenty, sounds 'shugo')",
+     "answer": "tj",
+     "base": "tj / t"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___öra (to do, sounds 'yöra')",
+     "answer": "g",
+     "base": "g / j"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hotellet är st___rt. (big, long o)",
+     "answer": "o",
+     "base": "o / å"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___a, tack! (yes)",
+     "answer": "J",
+     "base": "j / y"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "guide": [
+    {
+     "letters": "a · e · i · o · u · y · å · ä · ö",
+     "like": {
+      "ar": "طويلة وقصيرة",
+      "en": "long and short"
+     },
+     "explain": {
+      "ar": "السويدي فيه تسع حروف متحركة. الحرف بيبقى طويل قبل حرف ساكن واحد (glas = جلااس) وقصير قبل حرفين (glass = جلاس). الفرق ده بيغيّر المعنى!",
+      "en": "Swedish has nine vowels. A vowel is long before one consonant (glas) and short before two (glass). The length changes the meaning!"
+     },
+     "examples": [
+      {
+       "text": "glas",
+       "say": "جلااس",
+       "meaning": {
+        "ar": "كوباية",
+        "en": "glass"
+       }
+      },
+      {
+       "text": "glass",
+       "say": "جلاس",
+       "meaning": {
+        "ar": "آيس كريم",
+        "en": "ice cream"
+       }
+      },
+      {
+       "text": "tak",
+       "say": "تااك",
+       "meaning": {
+        "ar": "سقف",
+        "en": "roof"
+       }
+      },
+      {
+       "text": "tack",
+       "say": "تاك",
+       "meaning": {
+        "ar": "شكرًا",
+        "en": "thanks"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "glas = كوباية، وglass = آيس كريم. طوّل الحرف لما بعده حرف واحد بس.",
+      "en": "glas = a glass, glass = ice cream. Stretch the vowel when only one consonant follows."
+     }
+    },
+    {
+     "letters": "å",
+     "like": {
+      "ar": "أو مفتوحة",
+      "en": "'aw' as in 'saw'"
+     },
+     "explain": {
+      "ar": "å بتتنطق «أو» مفتوحة بشفايف مدوّرة، زي «أو» في «أوضة».",
+      "en": "å sounds like 'aw' in 'saw', with rounded lips."
+     },
+     "examples": [
+      {
+       "text": "två",
+       "say": "تفوو",
+       "meaning": {
+        "ar": "اتنين",
+        "en": "two"
+       }
+      },
+      {
+       "text": "åtta",
+       "say": "أوتا",
+       "meaning": {
+        "ar": "تمانية",
+        "en": "eight"
+       }
+      },
+      {
+       "text": "år",
+       "say": "أوور",
+       "meaning": {
+        "ar": "سنة",
+        "en": "year"
+       }
+      }
+     ]
+    },
+    {
+     "letters": "o",
+     "like": {
+      "ar": "أوو",
+      "en": "'oo' as in 'food'"
+     },
+     "explain": {
+      "ar": "o غالبًا بتتنطق «أوو» بشفايف مدوّرة جدًا لقدام. ساعات في كلمات قصيرة بتتنطق زي å.",
+      "en": "o usually sounds like 'oo' with very rounded lips. In some short words it sounds like å."
+     },
+     "examples": [
+      {
+       "text": "bo",
+       "say": "بوو",
+       "meaning": {
+        "ar": "يسكن",
+        "en": "to live"
+       }
+      },
+      {
+       "text": "sko",
+       "say": "سكوو",
+       "meaning": {
+        "ar": "جزمة",
+        "en": "shoe"
+       }
+      },
+      {
+       "text": "stor",
+       "say": "ستوور",
+       "meaning": {
+        "ar": "كبير",
+        "en": "big"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "bo = «بوو» مش «بو». ونفس الشكل sko و stor.",
+      "en": "bo is 'boo', not 'bow'. The same in sko and stor."
+     }
+    },
+    {
+     "letters": "u",
+     "like": {
+      "ar": "صوت خاص",
+      "en": "a special 'ew' sound"
+     },
+     "explain": {
+      "ar": "u الطويلة صوت مش موجود في العربي: قول «إيي» وشفايفك مضمومة جامد لقدام كإنك بتصفّر. والقصيرة (buss) أقرب لـ «أُ».",
+      "en": "Long u has no English match: say 'ee' with tightly pinched, pushed-out lips, as if whistling. Short u (buss) is closer to 'u' in 'put'."
+     },
+     "examples": [
+      {
+       "text": "hus",
+       "say": "هيوس (تقريبًا)",
+       "meaning": {
+        "ar": "بيت",
+        "en": "house"
+       }
+      },
+      {
+       "text": "ut",
+       "say": "يوت (تقريبًا)",
+       "meaning": {
+        "ar": "برّه",
+        "en": "out"
+       }
+      },
+      {
+       "text": "buss",
+       "say": "بُس",
+       "meaning": {
+        "ar": "أتوبيس",
+        "en": "bus"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "متقولش hus «هوس»: الشفايف مضمومة والصوت لقدام في البق.",
+      "en": "Don't say hus like 'hoos': pinch the lips and keep the sound at the front of the mouth."
+     }
+    },
+    {
+     "letters": "y",
+     "like": {
+      "ar": "إي بشفايف مدوّرة",
+      "en": "German ü"
+     },
+     "explain": {
+      "ar": "y = قول «إي» ودوّر شفايفك. ده نفس ü الألماني.",
+      "en": "y = say 'ee' and round your lips. It is the German ü."
+     },
+     "examples": [
+      {
+       "text": "ny",
+       "say": "نيي (مدوّرة)",
+       "meaning": {
+        "ar": "جديد",
+        "en": "new"
+       }
+      },
+      {
+       "text": "typ",
+       "say": "تيوپ",
+       "meaning": {
+        "ar": "نوع، زي",
+        "en": "type, like"
+       }
+      },
+      {
+       "text": "by",
+       "say": "بيي (مدوّرة)",
+       "meaning": {
+        "ar": "قرية",
+        "en": "village"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "ny مش «ني»: لازم الشفايف تتدوّر.",
+      "en": "ny is not 'nee': the lips must be rounded."
+     }
+    },
+    {
+     "letters": "ä · ö",
+     "like": {
+      "ar": "إ · أو مقفولة",
+      "en": "'e' in bed · German ö"
+     },
+     "explain": {
+      "ar": "ä زي «إ» في «إيه» (وقبل r بتتفتح أكتر). ö زي ö الألماني: قول «إ» ودوّر شفايفك.",
+      "en": "ä is like 'e' in 'bed' (more open before r). ö is the German ö: say 'e' and round your lips."
+     },
+     "examples": [
+      {
+       "text": "äta",
+       "say": "إيتا",
+       "meaning": {
+        "ar": "ياكل",
+        "en": "to eat"
+       }
+      },
+      {
+       "text": "är",
+       "say": "آر",
+       "meaning": {
+        "ar": "يكون",
+        "en": "is, am, are"
+       }
+      },
+      {
+       "text": "kök",
+       "say": "شوك",
+       "meaning": {
+        "ar": "مطبخ",
+        "en": "kitchen"
+       }
+      },
+      {
+       "text": "öl",
+       "say": "أوول",
+       "meaning": {
+        "ar": "بيرة",
+        "en": "beer"
+       }
+      }
+     ]
+    },
+    {
+     "letters": "k + e · i · y · ä · ö",
+     "like": {
+      "ar": "ش خفيفة",
+      "en": "soft 'ch'"
+     },
+     "explain": {
+      "ar": "k قبل الحروف الناعمة e وi وy وä وö بتتنطق «ش» خفيفة (قريبة من ch). قبل a وo وu وå بتفضل «ك».",
+      "en": "Before the soft vowels e, i, y, ä, ö, k becomes a soft 'ch' sound. Before a, o, u, å it stays k."
+     },
+     "examples": [
+      {
+       "text": "kök",
+       "say": "شوك",
+       "meaning": {
+        "ar": "مطبخ",
+        "en": "kitchen"
+       }
+      },
+      {
+       "text": "kyrka",
+       "say": "شيركا",
+       "meaning": {
+        "ar": "كنيسة",
+        "en": "church"
+       }
+      },
+      {
+       "text": "kaffe",
+       "say": "كافيه",
+       "meaning": {
+        "ar": "قهوة",
+        "en": "coffee"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "kök = «شوك»، بس kaffe = «كافيه». بص على الحرف اللي بعد k.",
+      "en": "kök sounds 'shök', but kaffe keeps the k. Look at the vowel after k."
+     }
+    },
+    {
+     "letters": "tj · kj",
+     "like": {
+      "ar": "ش خفيفة",
+      "en": "soft 'ch'"
+     },
+     "explain": {
+      "ar": "tj وkj بيدّوا نفس «ش» الخفيفة.",
+      "en": "tj and kj give the same soft 'ch' sound."
+     },
+     "examples": [
+      {
+       "text": "tjugo",
+       "say": "شوجو",
+       "meaning": {
+        "ar": "عشرين",
+        "en": "twenty"
+       }
+      },
+      {
+       "text": "tjej",
+       "say": "شيي",
+       "meaning": {
+        "ar": "بنت",
+        "en": "girl"
+       }
+      }
+     ]
+    },
+    {
+     "letters": "sj · skj · stj · sk + e i y ä ö",
+     "like": {
+      "ar": "صوت هوا (بين ش وخ)",
+      "en": "the sj-sound"
+     },
+     "explain": {
+      "ar": "ده أشهر صوت سويدي: هوا بيطلع وشفايفك مدوّرة لقدام، بين «ش» و«خ» الخفيفة. بيتكتب sj وskj وstj، وsk قبل الحروف الناعمة.",
+      "en": "The famous Swedish sound: breathe out with rounded, pushed-out lips, between 'sh' and a soft 'hw'. It is written sj, skj, stj, and sk before soft vowels."
+     },
+     "examples": [
+      {
+       "text": "sjö",
+       "say": "شوو (هوا)",
+       "meaning": {
+        "ar": "بحيرة",
+        "en": "lake"
+       }
+      },
+      {
+       "text": "skjorta",
+       "say": "شورتا",
+       "meaning": {
+        "ar": "قميص",
+        "en": "shirt"
+       }
+      },
+      {
+       "text": "sju",
+       "say": "شُو",
+       "meaning": {
+        "ar": "سبعة",
+        "en": "seven"
+       }
+      },
+      {
+       "text": "sked",
+       "say": "شيد",
+       "meaning": {
+        "ar": "معلقة",
+        "en": "spoon"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "لو صعب، قول «ش» بشفايف مدوّرة: هيتفهم كويس.",
+      "en": "If it is hard, say 'sh' with rounded lips: people will understand you."
+     }
+    },
+    {
+     "letters": "g + e · i · y · ä · ö",
+     "like": {
+      "ar": "ي",
+      "en": "y"
+     },
+     "explain": {
+      "ar": "g قبل الحروف الناعمة بتتنطق ياء. قبل a وo وu وå بتفضل «ج» مصرية (g).",
+      "en": "Before soft vowels g sounds like y. Before a, o, u, å it is a hard g."
+     },
+     "examples": [
+      {
+       "text": "göra",
+       "say": "يورا",
+       "meaning": {
+        "ar": "يعمل",
+        "en": "to do"
+       }
+      },
+      {
+       "text": "ge",
+       "say": "ييه",
+       "meaning": {
+        "ar": "يدّي",
+        "en": "to give"
+       }
+      },
+      {
+       "text": "gata",
+       "say": "جاتا",
+       "meaning": {
+        "ar": "شارع",
+        "en": "street"
+       }
+      }
+     ]
+    },
+    {
+     "letters": "j · dj · gj · hj · lj",
+     "like": {
+      "ar": "ي",
+      "en": "y"
+     },
+     "explain": {
+      "ar": "j بتتنطق ياء، ولما ييجي قبلها d أو g أو h أو l الحرف ده مش بيتنطق.",
+      "en": "j sounds like English y, and a d, g, h or l before it is silent."
+     },
+     "examples": [
+      {
+       "text": "ja",
+       "say": "يا",
+       "meaning": {
+        "ar": "أيوه",
+        "en": "yes"
+       }
+      },
+      {
+       "text": "hjälp",
+       "say": "يِلپ",
+       "meaning": {
+        "ar": "مساعدة",
+        "en": "help"
+       }
+      },
+      {
+       "text": "ljus",
+       "say": "يوس",
+       "meaning": {
+        "ar": "منوّر",
+        "en": "bright"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "hjälp = «يِلپ»: الـ h مش بتتنطق.",
+      "en": "hjälp is 'yelp': the h is silent."
+     }
+    },
+    {
+     "letters": "rs · rt · rd · rn",
+     "like": {
+      "ar": "ش · ت ملفوفة",
+      "en": "sh · curled t, d, n"
+     },
+     "explain": {
+      "ar": "r قبل s بتدمج معاها وتبقى «ش»: Lars = «لاش». وقبل t وd وn بتخليهم ينطقوا بطرف اللسان مرفوع، والـ r نفسها مش بتبان.",
+      "en": "r merges with a following s into 'sh': Lars = 'Lash'. Before t, d, n it curls them and is not heard on its own."
+     },
+     "examples": [
+      {
+       "text": "först",
+       "say": "فوشت",
+       "meaning": {
+        "ar": "الأول",
+        "en": "first"
+       }
+      },
+      {
+       "text": "Lars",
+       "say": "لاش",
+       "meaning": {
+        "ar": "لارس (اسم)",
+        "en": "Lars (name)"
+       }
+      },
+      {
+       "text": "bord",
+       "say": "بوورد (ملفوفة)",
+       "meaning": {
+        "ar": "ترابيزة",
+        "en": "table"
+       }
+      }
+     ]
+    },
+    {
+     "letters": "´ ˋ  لحن الكلمة",
+     "like": {
+      "ar": "لحنين",
+      "en": "two word melodies"
+     },
+     "explain": {
+      "ar": "السويدي ليه نغمة: بعض الكلمات بتتقال بنغمة واحدة وبعضها بنغمتين (طالعة ونازلة). anden (البطة) وanden (الروح) بيتكتبوا زي بعض والفرق في اللحن بس.",
+      "en": "Swedish has pitch: some words have one tone and others two (a double rise and fall). anden (the duck) and anden (the spirit) are written the same; only the melody differs."
+     },
+     "examples": [
+      {
+       "text": "anden",
+       "say": "آندِن",
+       "meaning": {
+        "ar": "البطة / الروح",
+        "en": "the duck / the spirit"
+       }
+      },
+      {
+       "text": "tomten",
+       "say": "تومتِن",
+       "meaning": {
+        "ar": "بابا نويل / قطعة الأرض",
+        "en": "Santa / the plot of land"
+       }
+      }
+     ],
+     "tip": {
+      "ar": "متقلقش: الكلام بيتفهم من السياق. اسمع وقلّد الإيقاع.",
+      "en": "Don't worry: context usually makes it clear. Listen and copy the rhythm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv.a0.gram.questions",
+   "level": "A0",
+   "title": {
+    "ar": "الأسئلة: الفعل الأول وكلمات السؤال",
+    "en": "Questions: verb first and question words"
+   },
+   "explanation": {
+    "en": "For a yes/no question Swedish puts the verb first: Du pratar engelska. -> Pratar du engelska? (Do you speak English?) There is no 'do' like in English.\n\nWith a question word, the question word comes first and the verb second: Vad är det? Var ligger hotellet? När kommer bussen?\n\nQuestion words: vad (what), vem (who), var (where), vart (where to), när (when), varför (why), hur (how), vilken (which).\n\nShort words: och (and), eller (or), men (but), också (also).",
+    "ar": "في سؤال أيوه/لأ السويدي بيحط الفعل الأول: Du pratar engelska. -> Pratar du engelska? (بتتكلم إنجليزي؟) ومفيش كلمة زيادة زي do في الإنجليزي.\n\nمع كلمة سؤال، كلمة السؤال الأول وبعدها الفعل: Vad är det? (ده إيه؟) Var ligger hotellet? (الفندق فين؟) När kommer bussen? (الأتوبيس جاي إمتى؟)\n\nكلمات السؤال: vad (إيه)، vem (مين)، var (فين)، vart (على فين)، när (إمتى)، varför (ليه)، hur (إزاي)، vilken (أنهي).\n\nكلمات صغيرة: och (و)، eller (أو)، men (بس/لكن)، också (كمان)."
+   },
+   "table": {
+    "headers": [
+     "",
+     "question",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "yes/no",
+      "Pratar du engelska?",
+      "Do you speak English?"
+     ],
+     [
+      "vad",
+      "Vad är det?",
+      "What is that?"
+     ],
+     [
+      "var",
+      "Var ligger hotellet?",
+      "Where is the hotel?"
+     ],
+     [
+      "när",
+      "När kommer bussen?",
+      "When is the bus coming?"
+     ],
+     [
+      "varför",
+      "Varför lär du dig svenska?",
+      "Why are you learning Swedish?"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a0.sent.a31",
+    "sv.a0.sent.a34",
+    "sv.a0.sent.a39"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "___ är det? (who)",
+     "answer": "Vem",
+     "base": "vem"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ är toaletten? (where)",
+     "answer": "Var",
+     "base": "var"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ kommer bussen? (when)",
+     "answer": "När",
+     "base": "när"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ lär du dig svenska? (why)",
+     "answer": "Varför",
+     "base": "varför"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ är det? (what)",
+     "answer": "Vad",
+     "base": "vad"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ du engelska? (prata)",
+     "answer": "Pratar",
+     "base": "prata"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag pratar arabiska ___ engelska. (and)",
+     "answer": "och",
+     "base": "och"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag lär mig svenska, ___ långsamt. (but)",
+     "answer": "men",
+     "base": "men"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "texts": [
+  {
+   "id": "sv.a0.text.hotel",
+   "level": "A0",
+   "kind": "reading",
+   "title": "På hotellet",
+   "body": "Omar: Hej! Pratar du engelska?\nReceptionen: Lite. Och svenska?\nOmar: Jag lär mig svenska, men långsamt. Var är toaletten?\nReceptionen: Där.\nOmar: Tack! Och när kommer taxin?\nReceptionen: I dag, klockan tolv.",
+   "translation": {
+    "ar": "عمر: أهلًا! حضرتك بتتكلم إنجليزي؟ / موظفة الاستقبال: شوية. وسويدي؟ / عمر: بتعلّم سويدي، بس بالراحة. الحمّام فين؟ / الموظفة: هناك. / عمر: شكرًا! والتاكسي جاي إمتى؟ / الموظفة: النهارده، الساعة اتناشر.",
+    "en": "Omar: Hello! Do you speak English? / Receptionist: A little. And Swedish? / Omar: I'm learning Swedish, but slowly. Where is the toilet? / Receptionist: There. / Omar: Thanks! And when is the taxi coming? / Receptionist: Today, at twelve o'clock."
+   },
+   "glossary": [
+    "sv.a0.vocab.pratar_du_engelska",
+    "sv.a0.vocab.lite",
+    "sv.a0.vocab.laera_sig",
+    "sv.a0.vocab.langsamt",
+    "sv.a0.vocab.toalett",
+    "sv.a0.vocab.daer",
+    "sv.a0.vocab.naer",
+    "sv.a0.vocab.taxi",
+    "sv.a0.vocab.i_dag",
+    "sv.a0.vocab.klocka"
+   ],
+   "questions": [
+    {
+     "question": "Vem lär sig svenska?",
+     "options": [
+      "Omar",
+      "Receptionen",
+      "Taxin"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Var är toaletten?",
+     "options": [
+      "Här",
+      "Där",
+      "I taxin"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "När kommer taxin?",
+     "options": [
+      "I morgon",
+      "I dag klockan tolv",
+      "På måndag"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "writingPrompts": [
+  {
+   "id": "sv.a0.write.languages",
+   "level": "A0",
+   "prompt": {
+    "ar": "اكتب جملتين أو تلاتة قصيرين بالسويدي: بتتكلم لغات إيه، وبتتعلم إيه؟",
+    "en": "Write 2 or 3 short sentences in Swedish: which languages do you speak, and which are you learning?"
+   },
+   "minWords": 8
+  }
+ ],
+ "credits": [
+  {
+   "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

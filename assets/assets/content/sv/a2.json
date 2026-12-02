@@ -1,0 +1,4812 @@
+{
+ "schemaVersion": 2,
+ "lang": "sv",
+ "contentVersion": "2026.11.24-phase5",
+ "level": {
+  "id": "A2",
+  "title": {
+   "ar": "A2 أساسي",
+   "en": "A2 Elementary"
+  },
+  "targetHours": 200,
+  "canDo": [
+   {
+    "en": "Talk about your past, your plans and your daily life",
+    "ar": "تحكي عن ماضيك وخططك وحياتك اليومية"
+   },
+   {
+    "en": "Handle shops, travel, doctors and offices",
+    "ar": "تتعامل في المحلات والسفر والدكتور والمصالح"
+   },
+   {
+    "en": "Write short messages and personal emails",
+    "ar": "تكتب رسايل قصيرة وإيميلات شخصية"
+   }
+  ]
+ },
+ "units": [
+  {
+   "id": "sv.a2.u01",
+   "level": "A2",
+   "order": 1,
+   "theme": {
+    "ar": "قصة حياتي",
+    "en": "My life story"
+   },
+   "goals": [
+    {
+     "en": "Talk about my life story in Swedish",
+     "ar": "تتكلم عن قصة حياتي بالسويدي"
+    },
+    {
+     "en": "The past tense and för ... sedan",
+     "ar": "الماضي وför ... sedan"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u01"
+   ],
+   "lessonIds": [
+    "sv.a2.u01.l01",
+    "sv.a2.u01.l02",
+    "sv.a2.u01.l03",
+    "sv.a2.u01.l04",
+    "sv.a2.u01.l05"
+   ],
+   "sharedUnitId": "u.a2.01"
+  },
+  {
+   "id": "sv.a2.u02",
+   "level": "A2",
+   "order": 2,
+   "theme": {
+    "ar": "الأصدقاء والعلاقات",
+    "en": "Friends and relationships"
+   },
+   "goals": [
+    {
+     "en": "Talk about friends and relationships in Swedish",
+     "ar": "تتكلم عن الأصدقاء والعلاقات بالسويدي"
+    },
+    {
+     "en": "Object pronouns and particle verbs",
+     "ar": "ضماير المفعول والأفعال اللي ليها جزء"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u02"
+   ],
+   "lessonIds": [
+    "sv.a2.u02.l01",
+    "sv.a2.u02.l02",
+    "sv.a2.u02.l03",
+    "sv.a2.u02.l04",
+    "sv.a2.u02.l05"
+   ],
+   "sharedUnitId": "u.a2.02"
+  },
+  {
+   "id": "sv.a2.u03",
+   "level": "A2",
+   "order": 3,
+   "theme": {
+    "ar": "اللبس والمظهر",
+    "en": "Clothes and appearance"
+   },
+   "goals": [
+    {
+     "en": "Talk about clothes and appearance in Swedish",
+     "ar": "تتكلم عن اللبس والمظهر بالسويدي"
+    },
+    {
+     "en": "Adjective agreement and den här",
+     "ar": "مطابقة الصفة وden här"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u03"
+   ],
+   "lessonIds": [
+    "sv.a2.u03.l01",
+    "sv.a2.u03.l02",
+    "sv.a2.u03.l03",
+    "sv.a2.u03.l04",
+    "sv.a2.u03.l05"
+   ],
+   "sharedUnitId": "u.a2.03"
+  },
+  {
+   "id": "sv.a2.u04",
+   "level": "A2",
+   "order": 4,
+   "theme": {
+    "ar": "السكن والنقل لبيت جديد",
+    "en": "Living and moving house"
+   },
+   "goals": [
+    {
+     "en": "Talk about living and moving house in Swedish",
+     "ar": "تتكلم عن السكن والنقل لبيت جديد بالسويدي"
+    },
+    {
+     "en": "Putting and being: ställa/stå, lägga/ligga",
+     "ar": "الحط والوجود: ställa/stå وlägga/ligga"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u04"
+   ],
+   "lessonIds": [
+    "sv.a2.u04.l01",
+    "sv.a2.u04.l02",
+    "sv.a2.u04.l03",
+    "sv.a2.u04.l04",
+    "sv.a2.u04.l05"
+   ],
+   "sharedUnitId": "u.a2.04"
+  },
+  {
+   "id": "sv.a2.u05",
+   "level": "A2",
+   "order": 5,
+   "theme": {
+    "ar": "حياة الشغل",
+    "en": "Work life"
+   },
+   "goals": [
+    {
+     "en": "Talk about work life in Swedish",
+     "ar": "تتكلم عن حياة الشغل بالسويدي"
+    },
+    {
+     "en": "att, eftersom and skulle vilja",
+     "ar": "att وeftersom وskulle vilja"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u05"
+   ],
+   "lessonIds": [
+    "sv.a2.u05.l01",
+    "sv.a2.u05.l02",
+    "sv.a2.u05.l03",
+    "sv.a2.u05.l04",
+    "sv.a2.u05.l05"
+   ],
+   "sharedUnitId": "u.a2.05"
+  },
+  {
+   "id": "sv.a2.u06",
+   "level": "A2",
+   "order": 6,
+   "theme": {
+    "ar": "الإعلام والتكنولوجيا",
+    "en": "Media and technology"
+   },
+   "goals": [
+    {
+     "en": "Talk about media and technology in Swedish",
+     "ar": "تتكلم عن الإعلام والتكنولوجيا بالسويدي"
+    },
+    {
+     "en": "Comparative, superlative and om",
+     "ar": "المقارنة والتفضيل وom"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u06"
+   ],
+   "lessonIds": [
+    "sv.a2.u06.l01",
+    "sv.a2.u06.l02",
+    "sv.a2.u06.l03",
+    "sv.a2.u06.l04",
+    "sv.a2.u06.l05"
+   ],
+   "sharedUnitId": "u.a2.06"
+  },
+  {
+   "id": "sv.a2.u07",
+   "level": "A2",
+   "order": 7,
+   "theme": {
+    "ar": "الصحة واللياقة",
+    "en": "Health and fitness"
+   },
+   "goals": [
+    {
+     "en": "Talk about health and fitness in Swedish",
+     "ar": "تتكلم عن الصحة واللياقة بالسويدي"
+    },
+    {
+     "en": "Reflexive verbs and body parts",
+     "ar": "الأفعال الانعكاسية وأعضاء الجسم"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u07"
+   ],
+   "lessonIds": [
+    "sv.a2.u07.l01",
+    "sv.a2.u07.l02",
+    "sv.a2.u07.l03",
+    "sv.a2.u07.l04",
+    "sv.a2.u07.l05"
+   ],
+   "sharedUnitId": "u.a2.07"
+  },
+  {
+   "id": "sv.a2.u08",
+   "level": "A2",
+   "order": 8,
+   "theme": {
+    "ar": "السفر والإجازات",
+    "en": "Travel and holidays"
+   },
+   "goals": [
+    {
+     "en": "Talk about travel and holidays in Swedish",
+     "ar": "تتكلم عن السفر والإجازات بالسويدي"
+    },
+    {
+     "en": "The genitive -s, under and the weather",
+     "ar": "الملكية بـ ‎-s وunder والجو"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u08"
+   ],
+   "lessonIds": [
+    "sv.a2.u08.l01",
+    "sv.a2.u08.l02",
+    "sv.a2.u08.l03",
+    "sv.a2.u08.l04",
+    "sv.a2.u08.l05"
+   ],
+   "sharedUnitId": "u.a2.08"
+  },
+  {
+   "id": "sv.a2.u09",
+   "level": "A2",
+   "order": 9,
+   "theme": {
+    "ar": "ثقافة الأكل",
+    "en": "Food culture"
+   },
+   "goals": [
+    {
+     "en": "Talk about food culture in Swedish",
+     "ar": "تتكلم عن ثقافة الأكل بالسويدي"
+    },
+    {
+     "en": "smaka, något and ingenting",
+     "ar": "smaka وnågot وingenting"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u09"
+   ],
+   "lessonIds": [
+    "sv.a2.u09.l01",
+    "sv.a2.u09.l02",
+    "sv.a2.u09.l03",
+    "sv.a2.u09.l04",
+    "sv.a2.u09.l05"
+   ],
+   "sharedUnitId": "u.a2.09"
+  },
+  {
+   "id": "sv.a2.u10",
+   "level": "A2",
+   "order": 10,
+   "theme": {
+    "ar": "الخدمات والجهات الرسمية",
+    "en": "Services and authorities"
+   },
+   "goals": [
+    {
+     "en": "Talk about services and authorities in Swedish",
+     "ar": "تتكلم عن الخدمات والجهات الرسمية بالسويدي"
+    },
+    {
+     "en": "Indirect questions and the -s passive",
+     "ar": "السؤال غير المباشر والمبني للمجهول بـ ‎-s"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u10"
+   ],
+   "lessonIds": [
+    "sv.a2.u10.l01",
+    "sv.a2.u10.l02",
+    "sv.a2.u10.l03",
+    "sv.a2.u10.l04",
+    "sv.a2.u10.l05"
+   ],
+   "sharedUnitId": "u.a2.10"
+  },
+  {
+   "id": "sv.a2.u11",
+   "level": "A2",
+   "order": 11,
+   "theme": {
+    "ar": "الاحتفالات والعادات",
+    "en": "Celebrations and traditions"
+   },
+   "goals": [
+    {
+     "en": "Talk about celebrations and traditions in Swedish",
+     "ar": "تتكلم عن الاحتفالات والعادات بالسويدي"
+    },
+    {
+     "en": "Dates, ordinals and när",
+     "ar": "التواريخ والأعداد الترتيبية وnär"
+    }
+   ],
+   "grammarIds": [
+    "sv.a2.gram.u11"
+   ],
+   "lessonIds": [
+    "sv.a2.u11.l01",
+    "sv.a2.u11.l02",
+    "sv.a2.u11.l03",
+    "sv.a2.u11.l04",
+    "sv.a2.u11.l05"
+   ],
+   "sharedUnitId": "u.a2.11"
+  },
+  {
+   "id": "sv.a2.u12",
+   "level": "A2",
+   "order": 12,
+   "theme": {
+    "ar": "مراجعة A2 واختبار تجريبي",
+    "en": "A2 review and mock exam"
+   },
+   "goals": [
+    {
+     "en": "Show you have reached A2",
+     "ar": "توري إنك وصلت لمستوى A2"
+    }
+   ],
+   "grammarIds": [],
+   "lessonIds": [
+    "sv.a2.u12.l01",
+    "sv.a2.u12.l02"
+   ],
+   "sharedUnitId": "u.a2.12"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sv.a2.u01.l01",
+   "unitId": "sv.a2.u01",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 1",
+    "ar": "قصة حياتي: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.foedas",
+    "sv.a2.vocab.barndom",
+    "sv.a2.vocab.vaexa_upp",
+    "sv.a2.vocab.foerflutet",
+    "sv.a2.vocab.flytta",
+    "sv.a2.vocab.gifta_sig"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l02",
+   "unitId": "sv.a2.u01",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 2",
+    "ar": "قصة حياتي: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.studera",
+    "sv.a2.vocab.ga",
+    "sv.a2.vocab.komma_tillbaka",
+    "sv.a2.vocab.foer_sedan",
+    "sv.a2.vocab.da"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l03",
+   "unitId": "sv.a2.u01",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "The past tense and för ... sedan",
+    "ar": "الماضي وför ... sedan"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u01"
+  },
+  {
+   "id": "sv.a2.u01.l04",
+   "unitId": "sv.a2.u01",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: my life story",
+    "ar": "استماع: قصة حياتي"
+   },
+   "items": [
+    "sv.a2.sent.u01_01",
+    "sv.a2.sent.u01_02",
+    "sv.a2.sent.u01_03",
+    "sv.a2.sent.u01_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l05",
+   "unitId": "sv.a2.u01",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 1 review",
+    "ar": "مراجعة الوحدة 1"
+   },
+   "items": [
+    "sv.a2.vocab.foedas",
+    "sv.a2.vocab.barndom",
+    "sv.a2.vocab.vaexa_upp",
+    "sv.a2.vocab.foerflutet",
+    "sv.a2.vocab.flytta",
+    "sv.a2.vocab.gifta_sig",
+    "sv.a2.vocab.studera",
+    "sv.a2.vocab.ga",
+    "sv.a2.vocab.komma_tillbaka",
+    "sv.a2.vocab.foer_sedan",
+    "sv.a2.vocab.da"
+   ]
+  },
+  {
+   "id": "sv.a2.u02.l01",
+   "unitId": "sv.a2.u02",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Friends and relationships: words 1",
+    "ar": "الأصدقاء والعلاقات: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.traeffa",
+    "sv.a2.vocab.aelska",
+    "sv.a2.vocab.hjaelpa",
+    "sv.a2.vocab.tycka_om",
+    "sv.a2.vocab.fest",
+    "sv.a2.vocab.foerhallande"
+   ]
+  },
+  {
+   "id": "sv.a2.u02.l02",
+   "unitId": "sv.a2.u02",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Friends and relationships: words 2",
+    "ar": "الأصدقاء والعلاقات: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.granne",
+    "sv.a2.vocab.flickvaen",
+    "sv.a2.vocab.tillsammans",
+    "sv.a2.vocab.braka",
+    "sv.a2.vocab.komma_ihag",
+    "sv.a2.vocab.bjuda_in"
+   ]
+  },
+  {
+   "id": "sv.a2.u02.l03",
+   "unitId": "sv.a2.u02",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Object pronouns and particle verbs",
+    "ar": "ضماير المفعول والأفعال اللي ليها جزء"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u02"
+  },
+  {
+   "id": "sv.a2.u02.l04",
+   "unitId": "sv.a2.u02",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: friends and relationships",
+    "ar": "استماع: الأصدقاء والعلاقات"
+   },
+   "items": [
+    "sv.a2.sent.u02_01",
+    "sv.a2.sent.u02_02",
+    "sv.a2.sent.u02_03",
+    "sv.a2.sent.u02_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u02.l05",
+   "unitId": "sv.a2.u02",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 2 review",
+    "ar": "مراجعة الوحدة 2"
+   },
+   "items": [
+    "sv.a2.vocab.traeffa",
+    "sv.a2.vocab.aelska",
+    "sv.a2.vocab.hjaelpa",
+    "sv.a2.vocab.tycka_om",
+    "sv.a2.vocab.fest",
+    "sv.a2.vocab.foerhallande",
+    "sv.a2.vocab.granne",
+    "sv.a2.vocab.flickvaen",
+    "sv.a2.vocab.tillsammans",
+    "sv.a2.vocab.braka",
+    "sv.a2.vocab.komma_ihag",
+    "sv.a2.vocab.bjuda_in"
+   ]
+  },
+  {
+   "id": "sv.a2.u03.l01",
+   "unitId": "sv.a2.u03",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Clothes and appearance: words 1",
+    "ar": "اللبس والمظهر: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.klaeder",
+    "sv.a2.vocab.par_byxor",
+    "sv.a2.vocab.klaenning",
+    "sv.a2.vocab.sko",
+    "sv.a2.vocab.jacka",
+    "sv.a2.vocab.ha_pa_sig"
+   ]
+  },
+  {
+   "id": "sv.a2.u03.l02",
+   "unitId": "sv.a2.u03",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Clothes and appearance: words 2",
+    "ar": "اللبس والمظهر: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.prova",
+    "sv.a2.vocab.faerg",
+    "sv.a2.vocab.roed",
+    "sv.a2.vocab.bla",
+    "sv.a2.vocab.svart",
+    "sv.a2.vocab.storlek"
+   ]
+  },
+  {
+   "id": "sv.a2.u03.l03",
+   "unitId": "sv.a2.u03",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Adjective agreement and den här",
+    "ar": "مطابقة الصفة وden här"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u03"
+  },
+  {
+   "id": "sv.a2.u03.l04",
+   "unitId": "sv.a2.u03",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: clothes and appearance",
+    "ar": "استماع: اللبس والمظهر"
+   },
+   "items": [
+    "sv.a2.sent.u03_01",
+    "sv.a2.sent.u03_02",
+    "sv.a2.sent.u03_03",
+    "sv.a2.sent.u03_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u03.l05",
+   "unitId": "sv.a2.u03",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 3 review",
+    "ar": "مراجعة الوحدة 3"
+   },
+   "items": [
+    "sv.a2.vocab.klaeder",
+    "sv.a2.vocab.par_byxor",
+    "sv.a2.vocab.klaenning",
+    "sv.a2.vocab.sko",
+    "sv.a2.vocab.jacka",
+    "sv.a2.vocab.ha_pa_sig",
+    "sv.a2.vocab.prova",
+    "sv.a2.vocab.faerg",
+    "sv.a2.vocab.roed",
+    "sv.a2.vocab.bla",
+    "sv.a2.vocab.svart",
+    "sv.a2.vocab.storlek"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l01",
+   "unitId": "sv.a2.u04",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 1",
+    "ar": "السكن والنقل لبيت جديد: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.hyra",
+    "sv.a2.vocab.hyra_2",
+    "sv.a2.vocab.moebler",
+    "sv.a2.vocab.vaegg",
+    "sv.a2.vocab.golv",
+    "sv.a2.vocab.hylla"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l02",
+   "unitId": "sv.a2.u04",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 2",
+    "ar": "السكن والنقل لبيت جديد: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.tavla",
+    "sv.a2.vocab.staella",
+    "sv.a2.vocab.laegga",
+    "sv.a2.vocab.haenga",
+    "sv.a2.vocab.hyresvaerd",
+    "sv.a2.vocab.omrade"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l03",
+   "unitId": "sv.a2.u04",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Putting and being: ställa/stå, lägga/ligga",
+    "ar": "الحط والوجود: ställa/stå وlägga/ligga"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u04"
+  },
+  {
+   "id": "sv.a2.u04.l04",
+   "unitId": "sv.a2.u04",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: living and moving house",
+    "ar": "استماع: السكن والنقل لبيت جديد"
+   },
+   "items": [
+    "sv.a2.sent.u04_01",
+    "sv.a2.sent.u04_02",
+    "sv.a2.sent.u04_03",
+    "sv.a2.sent.u04_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l05",
+   "unitId": "sv.a2.u04",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 4 review",
+    "ar": "مراجعة الوحدة 4"
+   },
+   "items": [
+    "sv.a2.vocab.hyra",
+    "sv.a2.vocab.hyra_2",
+    "sv.a2.vocab.moebler",
+    "sv.a2.vocab.vaegg",
+    "sv.a2.vocab.golv",
+    "sv.a2.vocab.hylla",
+    "sv.a2.vocab.tavla",
+    "sv.a2.vocab.staella",
+    "sv.a2.vocab.laegga",
+    "sv.a2.vocab.haenga",
+    "sv.a2.vocab.hyresvaerd",
+    "sv.a2.vocab.omrade"
+   ]
+  },
+  {
+   "id": "sv.a2.u05.l01",
+   "unitId": "sv.a2.u05",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Work life: words 1",
+    "ar": "حياة الشغل: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.moete",
+    "sv.a2.vocab.foeretag",
+    "sv.a2.vocab.loen",
+    "sv.a2.vocab.tid",
+    "sv.a2.vocab.uppgift",
+    "sv.a2.vocab.dator"
+   ]
+  },
+  {
+   "id": "sv.a2.u05.l02",
+   "unitId": "sv.a2.u05",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Work life: words 2",
+    "ar": "حياة الشغل: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.mejl",
+    "sv.a2.vocab.tjaena",
+    "sv.a2.vocab.eftersom",
+    "sv.a2.vocab.att",
+    "sv.a2.vocab.upptagen",
+    "sv.a2.vocab.intressant"
+   ]
+  },
+  {
+   "id": "sv.a2.u05.l03",
+   "unitId": "sv.a2.u05",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "att, eftersom and skulle vilja",
+    "ar": "att وeftersom وskulle vilja"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u05"
+  },
+  {
+   "id": "sv.a2.u05.l04",
+   "unitId": "sv.a2.u05",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: work life",
+    "ar": "استماع: حياة الشغل"
+   },
+   "items": [
+    "sv.a2.sent.u05_01",
+    "sv.a2.sent.u05_02",
+    "sv.a2.sent.u05_03",
+    "sv.a2.sent.u05_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u05.l05",
+   "unitId": "sv.a2.u05",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 5 review",
+    "ar": "مراجعة الوحدة 5"
+   },
+   "items": [
+    "sv.a2.vocab.moete",
+    "sv.a2.vocab.foeretag",
+    "sv.a2.vocab.loen",
+    "sv.a2.vocab.tid",
+    "sv.a2.vocab.uppgift",
+    "sv.a2.vocab.dator",
+    "sv.a2.vocab.mejl",
+    "sv.a2.vocab.tjaena",
+    "sv.a2.vocab.eftersom",
+    "sv.a2.vocab.att",
+    "sv.a2.vocab.upptagen",
+    "sv.a2.vocab.intressant"
+   ]
+  },
+  {
+   "id": "sv.a2.u06.l01",
+   "unitId": "sv.a2.u06",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Media and technology: words 1",
+    "ar": "الإعلام والتكنولوجيا: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.mobil",
+    "sv.a2.vocab.internet",
+    "sv.a2.vocab.meddelande",
+    "sv.a2.vocab.skicka",
+    "sv.a2.vocab.ladda_ner",
+    "sv.a2.vocab.skaerm"
+   ]
+  },
+  {
+   "id": "sv.a2.u06.l02",
+   "unitId": "sv.a2.u06",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Media and technology: words 2",
+    "ar": "الإعلام والتكنولوجيا: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.loesenord",
+    "sv.a2.vocab.tidning",
+    "sv.a2.vocab.snabb",
+    "sv.a2.vocab.baettre",
+    "sv.a2.vocab.om"
+   ]
+  },
+  {
+   "id": "sv.a2.u06.l03",
+   "unitId": "sv.a2.u06",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Comparative, superlative and om",
+    "ar": "المقارنة والتفضيل وom"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u06"
+  },
+  {
+   "id": "sv.a2.u06.l04",
+   "unitId": "sv.a2.u06",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: media and technology",
+    "ar": "استماع: الإعلام والتكنولوجيا"
+   },
+   "items": [
+    "sv.a2.sent.u06_01",
+    "sv.a2.sent.u06_02",
+    "sv.a2.sent.u06_03",
+    "sv.a2.sent.u06_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u06.l05",
+   "unitId": "sv.a2.u06",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 6 review",
+    "ar": "مراجعة الوحدة 6"
+   },
+   "items": [
+    "sv.a2.vocab.mobil",
+    "sv.a2.vocab.internet",
+    "sv.a2.vocab.meddelande",
+    "sv.a2.vocab.skicka",
+    "sv.a2.vocab.ladda_ner",
+    "sv.a2.vocab.skaerm",
+    "sv.a2.vocab.loesenord",
+    "sv.a2.vocab.tidning",
+    "sv.a2.vocab.snabb",
+    "sv.a2.vocab.baettre",
+    "sv.a2.vocab.om"
+   ]
+  },
+  {
+   "id": "sv.a2.u07.l01",
+   "unitId": "sv.a2.u07",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Health and fitness: words 1",
+    "ar": "الصحة واللياقة: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.sport",
+    "sv.a2.vocab.springa",
+    "sv.a2.vocab.gym",
+    "sv.a2.vocab.troett",
+    "sv.a2.vocab.ma",
+    "sv.a2.vocab.vila"
+   ]
+  },
+  {
+   "id": "sv.a2.u07.l02",
+   "unitId": "sv.a2.u07",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Health and fitness: words 2",
+    "ar": "الصحة واللياقة: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.tvaetta",
+    "sv.a2.vocab.tand",
+    "sv.a2.vocab.kost",
+    "sv.a2.vocab.vikt",
+    "sv.a2.vocab.stress",
+    "sv.a2.vocab.tillraeckligt"
+   ]
+  },
+  {
+   "id": "sv.a2.u07.l03",
+   "unitId": "sv.a2.u07",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Reflexive verbs and body parts",
+    "ar": "الأفعال الانعكاسية وأعضاء الجسم"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u07"
+  },
+  {
+   "id": "sv.a2.u07.l04",
+   "unitId": "sv.a2.u07",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: health and fitness",
+    "ar": "استماع: الصحة واللياقة"
+   },
+   "items": [
+    "sv.a2.sent.u07_01",
+    "sv.a2.sent.u07_02",
+    "sv.a2.sent.u07_03",
+    "sv.a2.sent.u07_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u07.l05",
+   "unitId": "sv.a2.u07",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 7 review",
+    "ar": "مراجعة الوحدة 7"
+   },
+   "items": [
+    "sv.a2.vocab.sport",
+    "sv.a2.vocab.springa",
+    "sv.a2.vocab.gym",
+    "sv.a2.vocab.troett",
+    "sv.a2.vocab.ma",
+    "sv.a2.vocab.vila",
+    "sv.a2.vocab.tvaetta",
+    "sv.a2.vocab.tand",
+    "sv.a2.vocab.kost",
+    "sv.a2.vocab.vikt",
+    "sv.a2.vocab.stress",
+    "sv.a2.vocab.tillraeckligt"
+   ]
+  },
+  {
+   "id": "sv.a2.u08.l01",
+   "unitId": "sv.a2.u08",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 1",
+    "ar": "السفر والإجازات: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.boka",
+    "sv.a2.vocab.strand",
+    "sv.a2.vocab.hav",
+    "sv.a2.vocab.berg",
+    "sv.a2.vocab.vaeder",
+    "sv.a2.vocab.sol"
+   ]
+  },
+  {
+   "id": "sv.a2.u08.l02",
+   "unitId": "sv.a2.u08",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 2",
+    "ar": "السفر والإجازات: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.regn",
+    "sv.a2.vocab.pass",
+    "sv.a2.vocab.utomlands",
+    "sv.a2.vocab.under",
+    "sv.a2.vocab.sevaerdhet"
+   ]
+  },
+  {
+   "id": "sv.a2.u08.l03",
+   "unitId": "sv.a2.u08",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "The genitive -s, under and the weather",
+    "ar": "الملكية بـ ‎-s وunder والجو"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u08"
+  },
+  {
+   "id": "sv.a2.u08.l04",
+   "unitId": "sv.a2.u08",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: travel and holidays",
+    "ar": "استماع: السفر والإجازات"
+   },
+   "items": [
+    "sv.a2.sent.u08_01",
+    "sv.a2.sent.u08_02",
+    "sv.a2.sent.u08_03",
+    "sv.a2.sent.u08_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u08.l05",
+   "unitId": "sv.a2.u08",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 8 review",
+    "ar": "مراجعة الوحدة 8"
+   },
+   "items": [
+    "sv.a2.vocab.boka",
+    "sv.a2.vocab.strand",
+    "sv.a2.vocab.hav",
+    "sv.a2.vocab.berg",
+    "sv.a2.vocab.vaeder",
+    "sv.a2.vocab.sol",
+    "sv.a2.vocab.regn",
+    "sv.a2.vocab.pass",
+    "sv.a2.vocab.utomlands",
+    "sv.a2.vocab.under",
+    "sv.a2.vocab.sevaerdhet"
+   ]
+  },
+  {
+   "id": "sv.a2.u09.l01",
+   "unitId": "sv.a2.u09",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 1",
+    "ar": "ثقافة الأكل: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.recept",
+    "sv.a2.vocab.kyckling",
+    "sv.a2.vocab.salt",
+    "sv.a2.vocab.stark",
+    "sv.a2.vocab.soet"
+   ]
+  },
+  {
+   "id": "sv.a2.u09.l02",
+   "unitId": "sv.a2.u09",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 2",
+    "ar": "ثقافة الأكل: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.smaka",
+    "sv.a2.vocab.skaera",
+    "sv.a2.vocab.restaurang",
+    "sv.a2.vocab.nota",
+    "sv.a2.vocab.nagot"
+   ]
+  },
+  {
+   "id": "sv.a2.u09.l03",
+   "unitId": "sv.a2.u09",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "smaka, något and ingenting",
+    "ar": "smaka وnågot وingenting"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u09"
+  },
+  {
+   "id": "sv.a2.u09.l04",
+   "unitId": "sv.a2.u09",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: food culture",
+    "ar": "استماع: ثقافة الأكل"
+   },
+   "items": [
+    "sv.a2.sent.u09_01",
+    "sv.a2.sent.u09_02",
+    "sv.a2.sent.u09_03",
+    "sv.a2.sent.u09_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u09.l05",
+   "unitId": "sv.a2.u09",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 9 review",
+    "ar": "مراجعة الوحدة 9"
+   },
+   "items": [
+    "sv.a2.vocab.recept",
+    "sv.a2.vocab.kyckling",
+    "sv.a2.vocab.salt",
+    "sv.a2.vocab.stark",
+    "sv.a2.vocab.soet",
+    "sv.a2.vocab.smaka",
+    "sv.a2.vocab.skaera",
+    "sv.a2.vocab.restaurang",
+    "sv.a2.vocab.nota",
+    "sv.a2.vocab.nagot"
+   ]
+  },
+  {
+   "id": "sv.a2.u10.l01",
+   "unitId": "sv.a2.u10",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Services and authorities: words 1",
+    "ar": "الخدمات والجهات الرسمية: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.blankett",
+    "sv.a2.vocab.fylla_i",
+    "sv.a2.vocab.skriva_under",
+    "sv.a2.vocab.myndighet",
+    "sv.a2.vocab.uppehallstillstand",
+    "sv.a2.vocab.adress"
+   ]
+  },
+  {
+   "id": "sv.a2.u10.l02",
+   "unitId": "sv.a2.u10",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Services and authorities: words 2",
+    "ar": "الخدمات والجهات الرسمية: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.dokument",
+    "sv.a2.vocab.vaenta",
+    "sv.a2.vocab.fraga",
+    "sv.a2.vocab.oeppen",
+    "sv.a2.vocab.staengd"
+   ]
+  },
+  {
+   "id": "sv.a2.u10.l03",
+   "unitId": "sv.a2.u10",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Indirect questions and the -s passive",
+    "ar": "السؤال غير المباشر والمبني للمجهول بـ ‎-s"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u10"
+  },
+  {
+   "id": "sv.a2.u10.l04",
+   "unitId": "sv.a2.u10",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: services and authorities",
+    "ar": "استماع: الخدمات والجهات الرسمية"
+   },
+   "items": [
+    "sv.a2.sent.u10_01",
+    "sv.a2.sent.u10_02",
+    "sv.a2.sent.u10_03",
+    "sv.a2.sent.u10_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u10.l05",
+   "unitId": "sv.a2.u10",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 10 review",
+    "ar": "مراجعة الوحدة 10"
+   },
+   "items": [
+    "sv.a2.vocab.blankett",
+    "sv.a2.vocab.fylla_i",
+    "sv.a2.vocab.skriva_under",
+    "sv.a2.vocab.myndighet",
+    "sv.a2.vocab.uppehallstillstand",
+    "sv.a2.vocab.adress",
+    "sv.a2.vocab.dokument",
+    "sv.a2.vocab.vaenta",
+    "sv.a2.vocab.fraga",
+    "sv.a2.vocab.oeppen",
+    "sv.a2.vocab.staengd"
+   ]
+  },
+  {
+   "id": "sv.a2.u11.l01",
+   "unitId": "sv.a2.u11",
+   "order": 1,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 1",
+    "ar": "الاحتفالات والعادات: كلمات 1"
+   },
+   "items": [
+    "sv.a2.vocab.foedelsedag",
+    "sv.a2.vocab.fira",
+    "sv.a2.vocab.present",
+    "sv.a2.vocab.gratulera",
+    "sv.a2.vocab.broellop"
+   ]
+  },
+  {
+   "id": "sv.a2.u11.l02",
+   "unitId": "sv.a2.u11",
+   "order": 2,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 2",
+    "ar": "الاحتفالات والعادات: كلمات 2"
+   },
+   "items": [
+    "sv.a2.vocab.tradition",
+    "sv.a2.vocab.gaest",
+    "sv.a2.vocab.tarta",
+    "sv.a2.vocab.datum",
+    "sv.a2.vocab.foersta"
+   ]
+  },
+  {
+   "id": "sv.a2.u11.l03",
+   "unitId": "sv.a2.u11",
+   "order": 3,
+   "type": "grammar",
+   "title": {
+    "en": "Dates, ordinals and när",
+    "ar": "التواريخ والأعداد الترتيبية وnär"
+   },
+   "items": [],
+   "grammarId": "sv.a2.gram.u11"
+  },
+  {
+   "id": "sv.a2.u11.l04",
+   "unitId": "sv.a2.u11",
+   "order": 4,
+   "type": "listening",
+   "title": {
+    "en": "Listen: celebrations and traditions",
+    "ar": "استماع: الاحتفالات والعادات"
+   },
+   "items": [
+    "sv.a2.sent.u11_01",
+    "sv.a2.sent.u11_02",
+    "sv.a2.sent.u11_03",
+    "sv.a2.sent.u11_04"
+   ]
+  },
+  {
+   "id": "sv.a2.u11.l05",
+   "unitId": "sv.a2.u11",
+   "order": 5,
+   "type": "review",
+   "title": {
+    "en": "Unit 11 review",
+    "ar": "مراجعة الوحدة 11"
+   },
+   "items": [
+    "sv.a2.vocab.foedelsedag",
+    "sv.a2.vocab.fira",
+    "sv.a2.vocab.present",
+    "sv.a2.vocab.gratulera",
+    "sv.a2.vocab.broellop",
+    "sv.a2.vocab.tradition",
+    "sv.a2.vocab.gaest",
+    "sv.a2.vocab.tarta",
+    "sv.a2.vocab.datum",
+    "sv.a2.vocab.foersta"
+   ]
+  },
+  {
+   "id": "sv.a2.u12.l01",
+   "unitId": "sv.a2.u12",
+   "order": 1,
+   "type": "review",
+   "title": {
+    "en": "A2 words review",
+    "ar": "مراجعة كلمات A2"
+   },
+   "items": [
+    "sv.a2.vocab.foedas",
+    "sv.a2.vocab.flytta",
+    "sv.a2.vocab.komma_tillbaka",
+    "sv.a2.vocab.aelska",
+    "sv.a2.vocab.foerhallande",
+    "sv.a2.vocab.braka",
+    "sv.a2.vocab.par_byxor",
+    "sv.a2.vocab.ha_pa_sig",
+    "sv.a2.vocab.bla",
+    "sv.a2.vocab.hyra_2",
+    "sv.a2.vocab.hylla",
+    "sv.a2.vocab.haenga",
+    "sv.a2.vocab.foeretag",
+    "sv.a2.vocab.dator",
+    "sv.a2.vocab.att",
+    "sv.a2.vocab.internet",
+    "sv.a2.vocab.skaerm",
+    "sv.a2.vocab.baettre",
+    "sv.a2.vocab.gym",
+    "sv.a2.vocab.tvaetta",
+    "sv.a2.vocab.stress",
+    "sv.a2.vocab.hav",
+    "sv.a2.vocab.regn",
+    "sv.a2.vocab.sevaerdhet",
+    "sv.a2.vocab.stark",
+    "sv.a2.vocab.restaurang",
+    "sv.a2.vocab.fylla_i",
+    "sv.a2.vocab.adress",
+    "sv.a2.vocab.oeppen",
+    "sv.a2.vocab.present"
+   ]
+  },
+  {
+   "id": "sv.a2.u12.l02",
+   "unitId": "sv.a2.u12",
+   "order": 2,
+   "type": "exam",
+   "title": {
+    "en": "A2 exam",
+    "ar": "امتحان A2"
+   },
+   "items": []
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sv.a2.vocab.foedas",
+   "lemma": "födas",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتولد",
+    "en": "to be born"
+   },
+   "conceptId": "c.a2.be_born",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.barndom",
+   "lemma": "barndom",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الطفولة",
+    "en": "childhood"
+   },
+   "conceptId": "c.a2.childhood",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vaexa_upp",
+   "lemma": "växa upp",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكبر، يتربى",
+    "en": "to grow up"
+   },
+   "conceptId": "c.a2.grow_up",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foerflutet",
+   "lemma": "förflutet",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الماضي",
+    "en": "past"
+   },
+   "conceptId": "c.a2.past",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.flytta",
+   "lemma": "flytta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعزّل",
+    "en": "to move (house)"
+   },
+   "conceptId": "c.a2.move_house",
+   "sentenceIds": [
+    "sv.a2.sent.u01_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gifta_sig",
+   "lemma": "gifta sig",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتجوز",
+    "en": "to get married"
+   },
+   "conceptId": "c.a2.marry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.studera",
+   "lemma": "studera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يدرس في الجامعة",
+    "en": "to study (at university)"
+   },
+   "conceptId": "c.a2.study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ga",
+   "lemma": "gå",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يروح",
+    "en": "to go"
+   },
+   "conceptId": "c.a2.go",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.komma_tillbaka",
+   "lemma": "komma tillbaka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرجع",
+    "en": "to come back"
+   },
+   "conceptId": "c.a2.come_back",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foer_sedan",
+   "lemma": "för ... sedan",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "من (زمان)",
+    "en": "ago"
+   },
+   "conceptId": "c.a2.ago",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.da",
+   "lemma": "då",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لما (في الماضي)",
+    "en": "when (once, in the past)"
+   },
+   "conceptId": "c.a2.when_past",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.traeffa",
+   "lemma": "träffa",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقابل",
+    "en": "to meet"
+   },
+   "conceptId": "c.a2.meet",
+   "sentenceIds": [
+    "sv.a2.sent.u02_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.aelska",
+   "lemma": "älska",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحب",
+    "en": "to love"
+   },
+   "conceptId": "c.a2.love_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hjaelpa",
+   "lemma": "hjälpa",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يساعد",
+    "en": "to help"
+   },
+   "conceptId": "c.a2.help",
+   "sentenceIds": [
+    "sv.a2.sent.u02_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tycka_om",
+   "lemma": "tycka om",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستلطف، يحب",
+    "en": "to like (someone)"
+   },
+   "conceptId": "c.a2.like_person",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.fest",
+   "lemma": "fest",
+   "article": "en",
+   "plural": "fester",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حفلة",
+    "en": "party"
+   },
+   "conceptId": "c.a2.party",
+   "sentenceIds": [
+    "sv.a2.sent.u02_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foerhallande",
+   "lemma": "förhållande",
+   "article": "ett",
+   "plural": "förhållanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة",
+    "en": "relationship"
+   },
+   "conceptId": "c.a2.relationship",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.granne",
+   "lemma": "granne",
+   "article": "en",
+   "plural": "grannar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جار",
+    "en": "neighbour"
+   },
+   "conceptId": "c.a2.neighbour",
+   "sentenceIds": [
+    "sv.a2.sent.u02_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.flickvaen",
+   "lemma": "flickvän",
+   "article": "en",
+   "plural": "flickvänner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحبة، حبيبة",
+    "en": "girlfriend; female friend"
+   },
+   "conceptId": "c.a2.girlfriend",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tillsammans",
+   "lemma": "tillsammans",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مع بعض",
+    "en": "together"
+   },
+   "conceptId": "c.a2.together",
+   "sentenceIds": [
+    "sv.a2.sent.u02_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.braka",
+   "lemma": "bråka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتخانق",
+    "en": "to argue"
+   },
+   "conceptId": "c.a2.argue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.komma_ihag",
+   "lemma": "komma ihåg",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفتكر",
+    "en": "to remember"
+   },
+   "conceptId": "c.a2.remember",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.bjuda_in",
+   "lemma": "bjuda in",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعزم",
+    "en": "to invite"
+   },
+   "conceptId": "c.a2.invite",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.klaeder",
+   "lemma": "kläder",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "هدوم",
+    "en": "clothes"
+   },
+   "conceptId": "c.a2.clothes",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.par_byxor",
+   "lemma": "par byxor",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بنطلون",
+    "en": "trousers"
+   },
+   "conceptId": "c.a2.trousers",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.klaenning",
+   "lemma": "klänning",
+   "article": "en",
+   "plural": "klänningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فستان",
+    "en": "dress"
+   },
+   "conceptId": "c.a2.dress",
+   "sentenceIds": [
+    "sv.a2.sent.u03_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sko",
+   "lemma": "sko",
+   "article": "en",
+   "plural": "skor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جزمة",
+    "en": "shoe"
+   },
+   "conceptId": "c.a2.shoe",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.jacka",
+   "lemma": "jacka",
+   "article": "en",
+   "plural": "jackor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جاكيت",
+    "en": "jacket"
+   },
+   "conceptId": "c.a2.jacket",
+   "sentenceIds": [
+    "sv.a2.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ha_pa_sig",
+   "lemma": "ha på sig",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يلبس",
+    "en": "to wear"
+   },
+   "conceptId": "c.a2.wear",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.prova",
+   "lemma": "prova",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقيس",
+    "en": "to try on"
+   },
+   "conceptId": "c.a2.try_on",
+   "sentenceIds": [
+    "sv.a2.sent.u03_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.faerg",
+   "lemma": "färg",
+   "article": "en",
+   "plural": "färger",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لون",
+    "en": "colour"
+   },
+   "conceptId": "c.a2.colour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.roed",
+   "lemma": "röd",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أحمر",
+    "en": "red"
+   },
+   "conceptId": "c.a2.red",
+   "sentenceIds": [
+    "sv.a2.sent.u03_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.bla",
+   "lemma": "blå",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أزرق",
+    "en": "blue"
+   },
+   "conceptId": "c.a2.blue",
+   "sentenceIds": [
+    "sv.a2.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.svart",
+   "lemma": "svart",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أسود",
+    "en": "black"
+   },
+   "conceptId": "c.a2.black",
+   "sentenceIds": [
+    "sv.a2.sent.u03_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.storlek",
+   "lemma": "storlek",
+   "article": "en",
+   "plural": "storlekar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقاس",
+    "en": "size"
+   },
+   "conceptId": "c.a2.size",
+   "sentenceIds": [
+    "sv.a2.sent.u03_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hyra",
+   "lemma": "hyra",
+   "article": "en",
+   "plural": "hyror",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيجار",
+    "en": "rent"
+   },
+   "conceptId": "c.a2.rent",
+   "sentenceIds": [
+    "sv.a2.sent.u04_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hyra_2",
+   "lemma": "hyra",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يأجّر",
+    "en": "to rent"
+   },
+   "conceptId": "c.a2.rent_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.moebler",
+   "lemma": "möbler",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عفش، أثاث",
+    "en": "furniture"
+   },
+   "conceptId": "c.a2.furniture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vaegg",
+   "lemma": "vägg",
+   "article": "en",
+   "plural": "väggar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حيطة",
+    "en": "wall"
+   },
+   "conceptId": "c.a2.wall",
+   "sentenceIds": [
+    "sv.a2.sent.u04_02",
+    "sv.a2.sent.u04_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.golv",
+   "lemma": "golv",
+   "article": "ett",
+   "plural": "golv",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أرضية",
+    "en": "floor"
+   },
+   "conceptId": "c.a2.floor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hylla",
+   "lemma": "hylla",
+   "article": "en",
+   "plural": "hyllor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رف",
+    "en": "shelf"
+   },
+   "conceptId": "c.a2.shelf",
+   "sentenceIds": [
+    "sv.a2.sent.u04_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tavla",
+   "lemma": "tavla",
+   "article": "en",
+   "plural": "tavlor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صورة، لوحة",
+    "en": "picture"
+   },
+   "conceptId": "c.a2.picture",
+   "sentenceIds": [
+    "sv.a2.sent.u04_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.staella",
+   "lemma": "ställa",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحط (واقف)",
+    "en": "to put (upright)"
+   },
+   "conceptId": "c.a2.put_stand",
+   "sentenceIds": [
+    "sv.a2.sent.u04_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.laegga",
+   "lemma": "lägga",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحط (نايم)",
+    "en": "to put (lying)"
+   },
+   "conceptId": "c.a2.put_lay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.haenga",
+   "lemma": "hänga",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعلّق",
+    "en": "to hang"
+   },
+   "conceptId": "c.a2.hang",
+   "sentenceIds": [
+    "sv.a2.sent.u04_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hyresvaerd",
+   "lemma": "hyresvärd",
+   "article": "en",
+   "plural": "hyresvärdar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحب البيت",
+    "en": "landlord"
+   },
+   "conceptId": "c.a2.landlord",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.omrade",
+   "lemma": "område",
+   "article": "ett",
+   "plural": "områden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حي، منطقة",
+    "en": "neighbourhood"
+   },
+   "conceptId": "c.a2.neighbourhood",
+   "sentenceIds": [
+    "sv.a2.sent.u04_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.moete",
+   "lemma": "möte",
+   "article": "ett",
+   "plural": "möten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اجتماع",
+    "en": "meeting"
+   },
+   "conceptId": "c.a2.meeting",
+   "sentenceIds": [
+    "sv.a2.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foeretag",
+   "lemma": "företag",
+   "article": "ett",
+   "plural": "företag",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شركة",
+    "en": "company"
+   },
+   "conceptId": "c.a2.company",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.loen",
+   "lemma": "lön",
+   "article": "en",
+   "plural": "löner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتب",
+    "en": "salary"
+   },
+   "conceptId": "c.a2.salary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tid",
+   "lemma": "tid",
+   "article": "en",
+   "plural": "tider",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميعاد",
+    "en": "appointment"
+   },
+   "conceptId": "c.a2.appointment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.uppgift",
+   "lemma": "uppgift",
+   "article": "en",
+   "plural": "uppgifter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مهمة",
+    "en": "task"
+   },
+   "conceptId": "c.a2.task",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.dator",
+   "lemma": "dator",
+   "article": "en",
+   "plural": "datorer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كمبيوتر",
+    "en": "computer"
+   },
+   "conceptId": "c.a2.computer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.mejl",
+   "lemma": "mejl",
+   "article": "ett",
+   "plural": "mejl",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيميل",
+    "en": "email"
+   },
+   "conceptId": "c.a2.email",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tjaena",
+   "lemma": "tjäna",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكسب",
+    "en": "to earn"
+   },
+   "conceptId": "c.a2.earn",
+   "sentenceIds": [
+    "sv.a2.sent.u05_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.eftersom",
+   "lemma": "eftersom",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عشان",
+    "en": "because"
+   },
+   "conceptId": "c.a2.because",
+   "sentenceIds": [
+    "sv.a2.sent.u05_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.att",
+   "lemma": "att",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إن",
+    "en": "that"
+   },
+   "conceptId": "c.a2.that_conj",
+   "sentenceIds": [
+    "sv.a2.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.upptagen",
+   "lemma": "upptagen",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشغول",
+    "en": "busy"
+   },
+   "conceptId": "c.a2.busy",
+   "sentenceIds": [
+    "sv.a2.sent.u05_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.intressant",
+   "lemma": "intressant",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتع، مثير للاهتمام",
+    "en": "interesting"
+   },
+   "conceptId": "c.a2.interesting",
+   "sentenceIds": [
+    "sv.a2.sent.u05_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.mobil",
+   "lemma": "mobil",
+   "article": "en",
+   "plural": "mobiler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موبايل",
+    "en": "mobile phone"
+   },
+   "conceptId": "c.a2.phone",
+   "sentenceIds": [
+    "sv.a2.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.internet",
+   "lemma": "internet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إنترنت",
+    "en": "internet"
+   },
+   "conceptId": "c.a2.internet",
+   "sentenceIds": [
+    "sv.a2.sent.u06_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.meddelande",
+   "lemma": "meddelande",
+   "article": "ett",
+   "plural": "meddelanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسالة",
+    "en": "message"
+   },
+   "conceptId": "c.a2.message",
+   "sentenceIds": [
+    "sv.a2.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skicka",
+   "lemma": "skicka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبعت",
+    "en": "to send"
+   },
+   "conceptId": "c.a2.send",
+   "sentenceIds": [
+    "sv.a2.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ladda_ner",
+   "lemma": "ladda ner",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينزّل، يحمّل",
+    "en": "to download"
+   },
+   "conceptId": "c.a2.download",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skaerm",
+   "lemma": "skärm",
+   "article": "en",
+   "plural": "skärmar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاشة",
+    "en": "screen"
+   },
+   "conceptId": "c.a2.screen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.loesenord",
+   "lemma": "lösenord",
+   "article": "ett",
+   "plural": "lösenord",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "باسورد",
+    "en": "password"
+   },
+   "conceptId": "c.a2.password",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tidning",
+   "lemma": "tidning",
+   "article": "en",
+   "plural": "tidningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرنال",
+    "en": "newspaper"
+   },
+   "conceptId": "c.a2.newspaper",
+   "sentenceIds": [
+    "sv.a2.sent.u06_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.snabb",
+   "lemma": "snabb",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سريع",
+    "en": "fast"
+   },
+   "conceptId": "c.a2.fast",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.baettre",
+   "lemma": "bättre",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أحسن",
+    "en": "better"
+   },
+   "conceptId": "c.a2.better",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.om",
+   "lemma": "om",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لو، لما",
+    "en": "if, whenever"
+   },
+   "conceptId": "c.a2.if_cond",
+   "sentenceIds": [
+    "sv.a2.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sport",
+   "lemma": "sport",
+   "article": "en",
+   "plural": "sporter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رياضة",
+    "en": "sport"
+   },
+   "conceptId": "c.a2.sport",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.springa",
+   "lemma": "springa",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يجري",
+    "en": "to run"
+   },
+   "conceptId": "c.a2.run",
+   "sentenceIds": [
+    "sv.a2.sent.u07_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gym",
+   "lemma": "gym",
+   "article": "ett",
+   "plural": "gym",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جيم",
+    "en": "gym"
+   },
+   "conceptId": "c.a2.gym",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.troett",
+   "lemma": "trött",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعبان",
+    "en": "tired"
+   },
+   "conceptId": "c.a2.tired",
+   "sentenceIds": [
+    "sv.a2.sent.u07_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ma",
+   "lemma": "må",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحس",
+    "en": "to feel"
+   },
+   "conceptId": "c.a2.feel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vila",
+   "lemma": "vila",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرتاح",
+    "en": "to rest"
+   },
+   "conceptId": "c.a2.rest",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tvaetta",
+   "lemma": "tvätta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يغسل",
+    "en": "to wash"
+   },
+   "conceptId": "c.a2.wash",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tand",
+   "lemma": "tand",
+   "article": "en",
+   "plural": "tänder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سنة (ضرس)",
+    "en": "tooth"
+   },
+   "conceptId": "c.a2.teeth",
+   "sentenceIds": [
+    "sv.a2.sent.u07_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.kost",
+   "lemma": "kost",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نظام أكل",
+    "en": "diet (food habits)"
+   },
+   "conceptId": "c.a2.diet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vikt",
+   "lemma": "vikt",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وزن",
+    "en": "weight"
+   },
+   "conceptId": "c.a2.weight",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.stress",
+   "lemma": "stress",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضغط، توتر",
+    "en": "stress"
+   },
+   "conceptId": "c.a2.stress",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tillraeckligt",
+   "lemma": "tillräckligt",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كفاية",
+    "en": "enough"
+   },
+   "conceptId": "c.a2.enough",
+   "sentenceIds": [
+    "sv.a2.sent.u07_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.boka",
+   "lemma": "boka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحجز",
+    "en": "to book"
+   },
+   "conceptId": "c.a2.room_book",
+   "sentenceIds": [
+    "sv.a2.sent.u08_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.strand",
+   "lemma": "strand",
+   "article": "en",
+   "plural": "stränder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شط",
+    "en": "beach"
+   },
+   "conceptId": "c.a2.beach",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hav",
+   "lemma": "hav",
+   "article": "ett",
+   "plural": "hav",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بحر",
+    "en": "sea"
+   },
+   "conceptId": "c.a2.sea",
+   "sentenceIds": [
+    "sv.a2.sent.u08_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.berg",
+   "lemma": "berg",
+   "article": "ett",
+   "plural": "berg",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جبل",
+    "en": "mountain"
+   },
+   "conceptId": "c.a2.mountain",
+   "sentenceIds": [
+    "sv.a2.sent.u08_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vaeder",
+   "lemma": "väder",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجو",
+    "en": "weather"
+   },
+   "conceptId": "c.a2.weather",
+   "sentenceIds": [
+    "sv.a2.sent.u08_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sol",
+   "lemma": "sol",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شمس",
+    "en": "sun"
+   },
+   "conceptId": "c.a2.sun",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.regn",
+   "lemma": "regn",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مطر",
+    "en": "rain"
+   },
+   "conceptId": "c.a2.rain",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.pass",
+   "lemma": "pass",
+   "article": "ett",
+   "plural": "pass",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "باسبور",
+    "en": "passport"
+   },
+   "conceptId": "c.a2.passport",
+   "sentenceIds": [
+    "sv.a2.sent.u08_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.utomlands",
+   "lemma": "utomlands",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "برة البلد",
+    "en": "abroad"
+   },
+   "conceptId": "c.a2.abroad",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.under",
+   "lemma": "under",
+   "article": null,
+   "plural": null,
+   "pos": "preposition",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خلال",
+    "en": "during"
+   },
+   "conceptId": "c.a2.during",
+   "sentenceIds": [
+    "sv.a2.sent.u08_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sevaerdhet",
+   "lemma": "sevärdhet",
+   "article": "en",
+   "plural": "sevärdheter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "معلم سياحي",
+    "en": "sight, place of interest"
+   },
+   "conceptId": "c.a2.sightseeing",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.recept",
+   "lemma": "recept",
+   "article": "ett",
+   "plural": "recept",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وصفة",
+    "en": "recipe"
+   },
+   "conceptId": "c.a2.recipe",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.kyckling",
+   "lemma": "kyckling",
+   "article": "en",
+   "plural": "kycklingar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فراخ",
+    "en": "chicken"
+   },
+   "conceptId": "c.a2.chicken",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.salt",
+   "lemma": "salt",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملح",
+    "en": "salt"
+   },
+   "conceptId": "c.a2.salt",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.stark",
+   "lemma": "stark",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حراق",
+    "en": "spicy, hot"
+   },
+   "conceptId": "c.a2.spicy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.soet",
+   "lemma": "söt",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسكّر، حلو",
+    "en": "sweet"
+   },
+   "conceptId": "c.a2.sweet",
+   "sentenceIds": [
+    "sv.a2.sent.u09_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.smaka",
+   "lemma": "smaka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طعمه",
+    "en": "to taste"
+   },
+   "conceptId": "c.a2.taste",
+   "sentenceIds": [
+    "sv.a2.sent.u09_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skaera",
+   "lemma": "skära",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقطّع",
+    "en": "to cut"
+   },
+   "conceptId": "c.a2.cut",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.restaurang",
+   "lemma": "restaurang",
+   "article": "en",
+   "plural": "restauranger",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مطعم",
+    "en": "restaurant"
+   },
+   "conceptId": "c.a2.restaurant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.nota",
+   "lemma": "nota",
+   "article": "en",
+   "plural": "notor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الحساب",
+    "en": "bill"
+   },
+   "conceptId": "c.a2.bill",
+   "sentenceIds": [
+    "sv.a2.sent.u09_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.nagot",
+   "lemma": "något",
+   "article": null,
+   "plural": null,
+   "pos": "pronoun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حاجة",
+    "en": "something"
+   },
+   "conceptId": "c.a2.something",
+   "sentenceIds": [
+    "sv.a2.sent.u09_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.blankett",
+   "lemma": "blankett",
+   "article": "en",
+   "plural": "blanketter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "استمارة",
+    "en": "form"
+   },
+   "conceptId": "c.a2.form",
+   "sentenceIds": [
+    "sv.a2.sent.u10_01",
+    "sv.a2.sent.u10_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.fylla_i",
+   "lemma": "fylla i",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يملا",
+    "en": "to fill in"
+   },
+   "conceptId": "c.a2.fill_in",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skriva_under",
+   "lemma": "skriva under",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمضي",
+    "en": "to sign"
+   },
+   "conceptId": "c.a2.sign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.myndighet",
+   "lemma": "myndighet",
+   "article": "en",
+   "plural": "myndigheter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مصلحة حكومية",
+    "en": "public office, authority"
+   },
+   "conceptId": "c.a2.office_authority",
+   "sentenceIds": [
+    "sv.a2.sent.u10_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.uppehallstillstand",
+   "lemma": "uppehållstillstånd",
+   "article": "ett",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إقامة",
+    "en": "residence permit"
+   },
+   "conceptId": "c.a2.residence_permit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.adress",
+   "lemma": "adress",
+   "article": "en",
+   "plural": "adresser",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنوان",
+    "en": "address"
+   },
+   "conceptId": "c.a2.address",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.dokument",
+   "lemma": "dokument",
+   "article": "ett",
+   "plural": "dokument",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ورقة رسمية، مستند",
+    "en": "document"
+   },
+   "conceptId": "c.a2.documents",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vaenta",
+   "lemma": "vänta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستنى",
+    "en": "to wait"
+   },
+   "conceptId": "c.a2.wait",
+   "sentenceIds": [
+    "sv.a2.sent.u10_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.fraga",
+   "lemma": "fråga",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسأل",
+    "en": "to ask"
+   },
+   "conceptId": "c.a2.question_ask",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.oeppen",
+   "lemma": "öppen",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفتوح",
+    "en": "open"
+   },
+   "conceptId": "c.a2.open_adj",
+   "sentenceIds": [
+    "sv.a2.sent.u10_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.staengd",
+   "lemma": "stängd",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقفول",
+    "en": "closed"
+   },
+   "conceptId": "c.a2.closed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foedelsedag",
+   "lemma": "födelsedag",
+   "article": "en",
+   "plural": "födelsedagar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيد ميلاد",
+    "en": "birthday"
+   },
+   "conceptId": "c.a2.birthday",
+   "sentenceIds": [
+    "sv.a2.sent.u11_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.fira",
+   "lemma": "fira",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحتفل",
+    "en": "to celebrate"
+   },
+   "conceptId": "c.a2.celebrate",
+   "sentenceIds": [
+    "sv.a2.sent.u11_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.present",
+   "lemma": "present",
+   "article": "en",
+   "plural": "presenter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "هدية",
+    "en": "present, gift"
+   },
+   "conceptId": "c.a2.present",
+   "sentenceIds": [
+    "sv.a2.sent.u11_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gratulera",
+   "lemma": "gratulera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهنّي",
+    "en": "to congratulate"
+   },
+   "conceptId": "c.a2.congratulate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.broellop",
+   "lemma": "bröllop",
+   "article": "ett",
+   "plural": "bröllop",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرح",
+    "en": "wedding"
+   },
+   "conceptId": "c.a2.wedding",
+   "sentenceIds": [
+    "sv.a2.sent.u11_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tradition",
+   "lemma": "tradition",
+   "article": "en",
+   "plural": "traditioner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عادة، تقليد",
+    "en": "tradition"
+   },
+   "conceptId": "c.a2.tradition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gaest",
+   "lemma": "gäst",
+   "article": "en",
+   "plural": "gäster",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضيف",
+    "en": "guest"
+   },
+   "conceptId": "c.a2.guest",
+   "sentenceIds": [
+    "sv.a2.sent.u11_04"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tarta",
+   "lemma": "tårta",
+   "article": "en",
+   "plural": "tårtor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تورتة، كيكة",
+    "en": "cake"
+   },
+   "conceptId": "c.a2.cake",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.datum",
+   "lemma": "datum",
+   "article": "ett",
+   "plural": "datum",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تاريخ",
+    "en": "date"
+   },
+   "conceptId": "c.a2.date_day",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foersta",
+   "lemma": "första",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أول",
+    "en": "first"
+   },
+   "conceptId": "c.a2.first",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "sv.a2.sent.u01_01",
+   "text": "Jag föddes i Kairo 1998.",
+   "translations": {
+    "ar": "اتولدت في القاهرة سنة 1998.",
+    "en": "I was born in Cairo in 1998."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_02",
+   "text": "När jag var barn flyttade vi till Alexandria.",
+   "translations": {
+    "ar": "لما كنت صغير، عزّلنا إسكندرية.",
+    "en": "When I was a child, we moved to Alexandria."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_03",
+   "text": "För två år sedan åkte jag till Tyskland.",
+   "translations": {
+    "ar": "من سنتين رحت ألمانيا.",
+    "en": "Two years ago I went to Germany."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_04",
+   "text": "Mina föräldrar gifte sig 1990.",
+   "translations": {
+    "ar": "أهلي اتجوزوا سنة 1990.",
+    "en": "My parents got married in 1990."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u02_01",
+   "text": "Jag träffade min vän på en fest.",
+   "translations": {
+    "ar": "قابلت صاحبي في حفلة.",
+    "en": "I met my friend at a party."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u02_02",
+   "text": "Kan du hjälpa mig?",
+   "translations": {
+    "ar": "ممكن تساعدني؟",
+    "en": "Can you help me?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u02_03",
+   "text": "Jag kommer ihåg vår första semester tillsammans.",
+   "translations": {
+    "ar": "فاكر أول إجازة لينا مع بعض.",
+    "en": "I remember our first holiday together."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u02_04",
+   "text": "Vi bjuder in grannarna.",
+   "translations": {
+    "ar": "هنعزم الجيران.",
+    "en": "We are inviting the neighbours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u03_01",
+   "text": "Jag har på mig en blå jacka.",
+   "translations": {
+    "ar": "لابس جاكيت أزرق.",
+    "en": "I am wearing a blue jacket."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u03_02",
+   "text": "Kan jag prova de svarta byxorna?",
+   "translations": {
+    "ar": "ممكن أقيس البنطلون الأسود؟",
+    "en": "Can I try on the black trousers?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u03_03",
+   "text": "Vilken storlek behöver ni?",
+   "translations": {
+    "ar": "محتاج مقاس كام؟",
+    "en": "Which size do you need?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u03_04",
+   "text": "Den här röda klänningen är mycket fin.",
+   "translations": {
+    "ar": "الفستان الأحمر ده حلو جدًا.",
+    "en": "This red dress is very nice."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u04_01",
+   "text": "Hyran är för dyr.",
+   "translations": {
+    "ar": "الإيجار غالي أوي.",
+    "en": "The rent is too expensive."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u04_02",
+   "text": "Jag ställer hyllan mot väggen.",
+   "translations": {
+    "ar": "حطيت الرف على الحيطة.",
+    "en": "I put the shelf against the wall."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u04_03",
+   "text": "Tavlan hänger på väggen.",
+   "translations": {
+    "ar": "الصورة متعلقة على الحيطة.",
+    "en": "The picture is hanging on the wall."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u04_04",
+   "text": "Vi bor i ett lugnt område.",
+   "translations": {
+    "ar": "ساكنين في منطقة هادية.",
+    "en": "We live in a quiet neighbourhood."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u05_01",
+   "text": "Jag gillar mitt jobb eftersom det är intressant.",
+   "translations": {
+    "ar": "بحب شغلي عشان ممتع.",
+    "en": "I like my job because it is interesting."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u05_02",
+   "text": "Jag tror att mötet är klockan tio.",
+   "translations": {
+    "ar": "أعتقد إن الاجتماع الساعة عشرة.",
+    "en": "I think that the meeting is at ten."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u05_03",
+   "text": "Jag skulle vilja tjäna mer.",
+   "translations": {
+    "ar": "نفسي أكسب أكتر.",
+    "en": "I would like to earn more."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u05_04",
+   "text": "I dag är jag mycket upptagen.",
+   "translations": {
+    "ar": "النهاردة أنا مشغول جدًا.",
+    "en": "Today I am very busy."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u06_01",
+   "text": "Min nya mobil är snabbare än den gamla.",
+   "translations": {
+    "ar": "موبايلي الجديد أسرع من القديم.",
+    "en": "My new phone is faster than the old one."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u06_02",
+   "text": "Om jag har tid skickar jag ett meddelande till dig.",
+   "translations": {
+    "ar": "لو عندي وقت هبعتلك رسالة.",
+    "en": "If I have time, I'll send you a message."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u06_03",
+   "text": "Jag läser tidningen på internet.",
+   "translations": {
+    "ar": "بقرا الجرنال على النت.",
+    "en": "I read the newspaper on the internet."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u06_04",
+   "text": "Det här är den bästa datorn.",
+   "translations": {
+    "ar": "ده أحسن كمبيوتر.",
+    "en": "This is the best computer."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u07_01",
+   "text": "Jag springer tre gånger i veckan.",
+   "translations": {
+    "ar": "بجري تلات مرات في الأسبوع.",
+    "en": "I run three times a week."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u07_02",
+   "text": "Jag känner mig trött i dag.",
+   "translations": {
+    "ar": "حاسس إني تعبان النهاردة.",
+    "en": "I feel tired today."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u07_03",
+   "text": "Du borde sova tillräckligt.",
+   "translations": {
+    "ar": "المفروض تنام كفاية.",
+    "en": "You should sleep enough."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u07_04",
+   "text": "Jag borstar tänderna varje morgon.",
+   "translations": {
+    "ar": "بغسل سناني كل يوم الصبح.",
+    "en": "I brush my teeth every morning."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u08_01",
+   "text": "Vi bokade ett hotell vid havet.",
+   "translations": {
+    "ar": "حجزنا فندق على البحر.",
+    "en": "We booked a hotel by the sea."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u08_02",
+   "text": "Under semestern var vädret fint.",
+   "translations": {
+    "ar": "خلال الإجازة الجو كان حلو.",
+    "en": "During the holiday the weather was good."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u08_03",
+   "text": "Min systers pass ligger i väskan.",
+   "translations": {
+    "ar": "باسبور أختي في الشنطة.",
+    "en": "My sister's passport is in the bag."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u08_04",
+   "text": "I bergen regnade det mycket.",
+   "translations": {
+    "ar": "في الجبال مطرت كتير.",
+    "en": "In the mountains it rained a lot."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u09_01",
+   "text": "Soppan smakar mycket gott.",
+   "translations": {
+    "ar": "الشوربة طعمها حلو أوي.",
+    "en": "The soup tastes very good."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u09_02",
+   "text": "Jag skär de färska grönsakerna.",
+   "translations": {
+    "ar": "بقطّع الخضار الطازة.",
+    "en": "I cut the fresh vegetables."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u09_03",
+   "text": "Vill du ha något sött?",
+   "translations": {
+    "ar": "تحب حاجة حلوة؟",
+    "en": "Would you like something sweet?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u09_04",
+   "text": "Notan, tack!",
+   "translations": {
+    "ar": "الحساب لو سمحت!",
+    "en": "The bill, please!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u10_01",
+   "text": "Var snäll och fyll i blanketten.",
+   "translations": {
+    "ar": "من فضلك املا الاستمارة.",
+    "en": "Please fill in the form."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u10_02",
+   "text": "Kan ni säga mig om myndigheten är öppen?",
+   "translations": {
+    "ar": "ممكن تقولي إذا كانت المصلحة فاتحة؟",
+    "en": "Can you tell me whether the office is open?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u10_03",
+   "text": "Blanketten skrivs under här.",
+   "translations": {
+    "ar": "الاستمارة بتتمضي هنا.",
+    "en": "The form is signed here."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u10_04",
+   "text": "Jag vet inte var jag måste vänta.",
+   "translations": {
+    "ar": "مش عارف لازم أستنى فين.",
+    "en": "I don't know where I have to wait."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u11_01",
+   "text": "Min födelsedag är den tredje maj.",
+   "translations": {
+    "ar": "عيد ميلادي يوم تلاتة مايو.",
+    "en": "My birthday is on the third of May."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u11_02",
+   "text": "När jag fyllde tjugo firade vi med en stor fest.",
+   "translations": {
+    "ar": "لما كان عندي عشرين سنة، عملنا حفلة كبيرة.",
+    "en": "When I was twenty, we celebrated a big party."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u11_03",
+   "text": "Grattis till bröllopet!",
+   "translations": {
+    "ar": "مبروك على الفرح!",
+    "en": "Congratulations on your wedding!"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u11_04",
+   "text": "Gästerna har med sig presenter.",
+   "translations": {
+    "ar": "الضيوف بيجيبوا هدايا.",
+    "en": "The guests bring presents."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  }
+ ],
+ "grammar": [
+  {
+   "id": "sv.a2.gram.u01",
+   "level": "A2",
+   "title": {
+    "en": "The past tense and för ... sedan",
+    "ar": "الماضي وför ... sedan"
+   },
+   "explanation": {
+    "en": "The Swedish past has one form for every person. Group 1 (-a verbs) adds -ade: flytta -> flyttade. Group 2 adds -de or -te: gifta sig -> gifte sig, åka -> åkte. Strong verbs change vowel: vara -> var, gå -> gick, födas -> föddes.\n\nAgo = för ... sedan around the time: för två år sedan.\n\nWhen in the past = när: När jag var barn flyttade vi till Alexandria.",
+    "ar": "الماضي السويدي ليه شكل واحد لكل الأشخاص. المجموعة 1 (أفعال ‎-a) بتزود ‎-ade: flytta -> flyttade. المجموعة 2 بتزود ‎-de أو ‎-te: gifta sig -> gifte sig، åka -> åkte. والأفعال القوية بيتغير حرفها: vara -> var، gå -> gick، födas -> föddes (اتولد).\n\n«من (مدة)» = för ... sedan حوالين المدة: för två år sedan (من سنتين).\n\n«لما» في الماضي = när: När jag var barn flyttade vi till Alexandria (لما كنت صغير عزّلنا إسكندرية)."
+   },
+   "table": {
+    "headers": [
+     "group",
+     "infinitive",
+     "past"
+    ],
+    "rows": [
+     [
+      "1",
+      "flytta",
+      "flyttade"
+     ],
+     [
+      "2",
+      "åka",
+      "åkte"
+     ],
+     [
+      "2",
+      "gifta sig",
+      "gifte sig"
+     ],
+     [
+      "strong",
+      "vara",
+      "var"
+     ],
+     [
+      "strong",
+      "gå",
+      "gick"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u01_01",
+    "sv.a2.sent.u01_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "När jag ___ barn flyttade vi. (vara)",
+     "answer": "var",
+     "base": "vara"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "För två år ___ åkte jag till Tyskland.",
+     "answer": "sedan",
+     "base": "för ... sedan"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Mina föräldrar ___ sig 1990. (gifta)",
+     "answer": "gifte",
+     "base": "gifta sig"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag ___ i Kairo. (födas)",
+     "answer": "föddes",
+     "base": "födas"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u02",
+   "level": "A2",
+   "title": {
+    "en": "Object pronouns and particle verbs",
+    "ar": "ضماير المفعول والأفعال اللي ليها جزء"
+   },
+   "explanation": {
+    "en": "Object pronouns come after the verb: Kan du hjälpa mig? Jag träffade honom på en fest.\n\nMany verbs have a stressed particle: bjuda in (invite), komma ihåg (remember), tycka om (like). The particle comes straight after the verb: Vi bjuder in grannarna. Vi bjuder in dem.\n\ntycka om = like a person or thing: Jag tycker om henne.",
+    "ar": "ضماير المفعول بتيجي بعد الفعل: Kan du hjälpa mig? (ممكن تساعدني؟) Jag träffade honom på en fest.\n\nأفعال كتير ليها جزء صغير عليه الضغط: bjuda in (يعزم)، komma ihåg (يفتكر)، tycka om (يحب/يعجبه). والجزء ده بييجي على طول بعد الفعل: Vi bjuder in grannarna. Vi bjuder in dem.\n\ntycka om = يحب شخص أو حاجة: Jag tycker om henne (بحبها/هي عاجباني)."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u02_01",
+    "sv.a2.sent.u02_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Kan du hjälpa ___? (me)",
+     "answer": "mig",
+     "base": "jag"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Vi bjuder ___ grannarna.",
+     "answer": "in",
+     "base": "bjuda in"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag kommer ___ vår första semester.",
+     "answer": "ihåg",
+     "base": "komma ihåg"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag tycker ___ henne.",
+     "answer": "om",
+     "base": "tycka om"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u03",
+   "level": "A2",
+   "title": {
+    "en": "Adjective agreement and den här",
+    "ar": "مطابقة الصفة وden här"
+   },
+   "explanation": {
+    "en": "Adjectives agree with the noun: en röd jacka (en word), ett rött hus (ett word adds -t), röda skor (plural adds -a).\n\nWith the definite form you use den / det / de + adjective in -a + noun with ending: den röda klänningen, det röda huset, de svarta byxorna. This is called double definiteness.\n\nden här / det här / de här = this, these: den här jackan, det här huset.",
+    "ar": "الصفة بتمشي مع الاسم: en röd jacka (كلمة en)، ett rött hus (كلمة ett بتزود ‎-t)، röda skor (الجمع بيزود ‎-a).\n\nمع التعريف بنستخدم den / det / de + الصفة بـ ‎-a + الاسم بنهاية التعريف: den röda klänningen، det röda huset، de svarta byxorna. ده اسمه التعريف المزدوج.\n\nden här / det här / de här = ده، دي، دول: den här jackan، det här huset."
+   },
+   "table": {
+    "headers": [
+     "",
+     "en word",
+     "ett word",
+     "plural / definite"
+    ],
+    "rows": [
+     [
+      "röd",
+      "röd",
+      "rött",
+      "röda"
+     ],
+     [
+      "stor",
+      "stor",
+      "stort",
+      "stora"
+     ],
+     [
+      "blå",
+      "blå",
+      "blått",
+      "blå(a)"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u03_01",
+    "sv.a2.sent.u03_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Jag har på mig en ___ jacka. (blå)",
+     "answer": "blå",
+     "base": "blå"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Kan jag prova de ___ byxorna? (svart)",
+     "answer": "svarta",
+     "base": "svart"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ här klänningen är fin. (en klänning)",
+     "answer": "Den",
+     "base": "den / det"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Det är ett ___ hus. (röd)",
+     "answer": "rött",
+     "base": "röd"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u04",
+   "level": "A2",
+   "title": {
+    "en": "Putting and being: ställa/stå, lägga/ligga",
+    "ar": "الحط والوجود: ställa/stå وlägga/ligga"
+   },
+   "explanation": {
+    "en": "Swedish, like German and Dutch, pairs an action verb with a position verb: ställa (put upright) -> stå (stand), lägga (lay) -> ligga (lie), hänga (hang) -> hänga.\n\nJag ställer hyllan mot väggen. Hyllan står mot väggen. Jag lägger boken på bordet. Boken ligger på bordet.\n\nPlace words: på (on), i (in), under (under), bakom (behind), framför (in front of), mellan (between), bredvid (next to). No case changes.",
+    "ar": "السويدي، زي الألماني والهولندي، بيجوّز فعل الحركة مع فعل الوضع: ställa (يحط واقف) -> stå (واقف)، lägga (يحط نايم) -> ligga (نايم)، hänga (يعلّق) -> hänga (متعلق).\n\nJag ställer hyllan mot väggen. Hyllan står mot väggen. Jag lägger boken på bordet. Boken ligger på bordet.\n\nكلمات المكان: på (على)، i (في)، under (تحت)، bakom (ورا)، framför (قدام)، mellan (بين)، bredvid (جنب). ومفيش حالات إعراب."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u04_01",
+    "sv.a2.sent.u04_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Jag ___ hyllan mot väggen. (put upright)",
+     "answer": "ställer",
+     "base": "ställa"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Tavlan ___ på väggen.",
+     "answer": "hänger",
+     "base": "hänga"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Boken ___ på bordet. (lies)",
+     "answer": "ligger",
+     "base": "ligga"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hyllan ___ mot väggen. (stands)",
+     "answer": "står",
+     "base": "stå"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u05",
+   "level": "A2",
+   "title": {
+    "en": "att, eftersom and skulle vilja",
+    "ar": "att وeftersom وskulle vilja"
+   },
+   "explanation": {
+    "en": "att (that) and eftersom (because) start a subordinate clause. The word order stays subject + verb, but inte and other short adverbs come BEFORE the verb: Jag tror att mötet inte är i dag. Jag gillar jobbet eftersom det är intressant.\n\nPolite wishes: skulle vilja + infinitive: Jag skulle vilja tjäna mer. Jag skulle vilja ha en kaffe.",
+    "ar": "att (إن) وeftersom (عشان) بيبدأوا جملة تابعة. الترتيب بيفضل فاعل + فعل، بس inte والظروف القصيرة بتيجي قبل الفعل: Jag tror att mötet inte är i dag (أظن إن الاجتماع مش النهارده). Jag gillar jobbet eftersom det är intressant.\n\nالطلب المؤدب: skulle vilja + مصدر: Jag skulle vilja tjäna mer (كان نفسي أكسب أكتر). Jag skulle vilja ha en kaffe."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u05_01",
+    "sv.a2.sent.u05_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Jag tror ___ mötet är klockan tio. (that)",
+     "answer": "att",
+     "base": "att"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag gillar jobbet ___ det är intressant. (because)",
+     "answer": "eftersom",
+     "base": "eftersom"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag ___ vilja tjäna mer.",
+     "answer": "skulle",
+     "base": "skulle"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Han säger att han ___ kommer. (not)",
+     "answer": "inte",
+     "base": "inte"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u06",
+   "level": "A2",
+   "title": {
+    "en": "Comparative, superlative and om",
+    "ar": "المقارنة والتفضيل وom"
+   },
+   "explanation": {
+    "en": "Comparative: adjective + -are: snabb -> snabbare. Superlative: + -ast: snabbast. Irregular: bra -> bättre -> bäst, stor -> större -> störst, gammal -> äldre -> äldst.\n\nthan = än: Min nya mobil är snabbare än den gamla.\n\nom = if: Om jag har tid skickar jag ett meddelande. The main clause after the om-clause starts with the verb.",
+    "ar": "المقارنة: صفة + ‎-are: snabb -> snabbare (أسرع). التفضيل: + ‎-ast: snabbast (الأسرع). الشاذ: bra -> bättre -> bäst، stor -> större -> störst، gammal -> äldre -> äldst.\n\n«من» في المقارنة = än: Min nya mobil är snabbare än den gamla.\n\nom = لو: Om jag har tid skickar jag ett meddelande. والجملة الرئيسية بعد جملة om بتبدأ بالفعل."
+   },
+   "table": {
+    "headers": [
+     "",
+     "comparative",
+     "superlative"
+    ],
+    "rows": [
+     [
+      "snabb",
+      "snabbare",
+      "snabbast"
+     ],
+     [
+      "bra",
+      "bättre",
+      "bäst"
+     ],
+     [
+      "stor",
+      "större",
+      "störst"
+     ],
+     [
+      "gammal",
+      "äldre",
+      "äldst"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u06_01",
+    "sv.a2.sent.u06_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Mobilen är ___ än den gamla. (snabb)",
+     "answer": "snabbare",
+     "base": "snabb"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Det här är den ___ datorn. (bra)",
+     "answer": "bästa",
+     "base": "bra"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ jag har tid skickar jag ett meddelande. (if)",
+     "answer": "Om",
+     "base": "om"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Min mobil är bättre ___ din.",
+     "answer": "än",
+     "base": "än"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u07",
+   "level": "A2",
+   "title": {
+    "en": "Reflexive verbs and body parts",
+    "ar": "الأفعال الانعكاسية وأعضاء الجسم"
+   },
+   "explanation": {
+    "en": "Reflexive verbs use sig for han, hon, de: känna sig (feel), tvätta sig: jag känner mig, du känner dig, hon känner sig, vi känner oss, ni känner er, de känner sig.\n\nWith body parts Swedish uses the definite form, not my: Jag borstar tänderna (I brush my teeth). Jag har ont i ryggen.\n\nAdvice: du borde + infinitive: Du borde sova tillräckligt.",
+    "ar": "الأفعال الانعكاسية بتاخد sig مع han وhon وde: känna sig (يحس)، tvätta sig (يغسل نفسه): jag känner mig، du känner dig، hon känner sig، vi känner oss، ni känner er، de känner sig.\n\nمع أعضاء الجسم السويدي بيستخدم التعريف مش «بتاعي»: Jag borstar tänderna (بغسل سناني). Jag har ont i ryggen.\n\nالنصيحة: du borde + مصدر: Du borde sova tillräckligt (المفروض تنام كفاية)."
+   },
+   "table": {
+    "headers": [
+     "",
+     "känna sig"
+    ],
+    "rows": [
+     [
+      "jag",
+      "känner mig"
+     ],
+     [
+      "du",
+      "känner dig"
+     ],
+     [
+      "han / hon",
+      "känner sig"
+     ],
+     [
+      "vi",
+      "känner oss"
+     ],
+     [
+      "ni",
+      "känner er"
+     ],
+     [
+      "de",
+      "känner sig"
+     ]
+    ]
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u07_01",
+    "sv.a2.sent.u07_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Jag känner ___ trött i dag.",
+     "answer": "mig",
+     "base": "sig"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hon känner ___ trött.",
+     "answer": "sig",
+     "base": "sig"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag borstar ___ varje morgon. (the teeth)",
+     "answer": "tänderna",
+     "base": "en tand"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Du ___ sova tillräckligt. (should)",
+     "answer": "borde",
+     "base": "borde"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u08",
+   "level": "A2",
+   "title": {
+    "en": "The genitive -s, under and the weather",
+    "ar": "الملكية بـ ‎-s وunder والجو"
+   },
+   "explanation": {
+    "en": "Possession: add -s to the owner, with no apostrophe: min systers pass (my sister's passport), Sveriges huvudstad. The owned noun has no article: Annas väska.\n\nunder = during: under semestern. It also means 'under' for place.\n\nWeather uses det: Det regnar. Det är soligt. Det snöar. Vädret var fint.",
+    "ar": "الملكية: زوّد ‎-s للمالك من غير فاصلة: min systers pass (باسبور أختي)، Sveriges huvudstad (عاصمة السويد). والحاجة المملوكة من غير أداة: Annas väska.\n\nunder = خلال: under semestern (خلال الإجازة). وبتعني كمان «تحت» للمكان.\n\nالجو بـ det: Det regnar (بتمطر). Det är soligt. Det snöar (بتتلج). Vädret var fint."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u08_01",
+    "sv.a2.sent.u08_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Min ___ pass ligger i väskan. (syster)",
+     "answer": "systers",
+     "base": "syster"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ semestern var vädret fint. (during)",
+     "answer": "Under",
+     "base": "under"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "I bergen ___ det mycket. (regna, past)",
+     "answer": "regnade",
+     "base": "regna"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ regnar i dag.",
+     "answer": "Det",
+     "base": "det"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u09",
+   "level": "A2",
+   "title": {
+    "en": "smaka, något and ingenting",
+    "ar": "smaka وnågot وingenting"
+   },
+   "explanation": {
+    "en": "smaka = to taste: Soppan smakar gott. Hur smakar det? Note gott (ett form of god), because the subject is unspecific.\n\nnågot = something, ingenting / inget = nothing, någon = someone, ingen = no one: Jag vill inte ha något. Det finns ingen här.\n\nAn adjective after något takes the -t form: något sött, något gott.",
+    "ar": "smaka = طعمه: Soppan smakar gott (الشوربة طعمها حلو). Hur smakar det? لاحظ gott (شكل ett من god).\n\nnågot = حاجة، ingenting / inget = ولا حاجة، någon = حد، ingen = ولا حد: Jag vill inte ha något. Det finns ingen här (مفيش حد هنا).\n\nالصفة بعد något بتاخد ‎-t: något sött (حاجة حلوة)، något gott."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u09_01",
+    "sv.a2.sent.u09_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Soppan ___ mycket gott.",
+     "answer": "smakar",
+     "base": "smaka"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Vill du ha något ___? (söt)",
+     "answer": "sött",
+     "base": "söt"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag skär de ___ grönsakerna. (färsk)",
+     "answer": "färska",
+     "base": "färsk"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Det finns ___ här. (no one)",
+     "answer": "ingen",
+     "base": "ingen"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u10",
+   "level": "A2",
+   "title": {
+    "en": "Indirect questions and the -s passive",
+    "ar": "السؤال غير المباشر والمبني للمجهول بـ ‎-s"
+   },
+   "explanation": {
+    "en": "Indirect yes/no questions use om: Kan ni säga mig om myndigheten är öppen? With question words keep the word: Jag vet inte var jag måste vänta. inte goes before the verb: Jag vet inte om han inte kommer.\n\nPassive: add -s to the verb: Blanketten skrivs under här (is signed). Det talas svenska här.\n\nPolite request: Var snäll och fyll i blanketten.",
+    "ar": "السؤال غير المباشر أيوه/لأ بـ om: Kan ni säga mig om myndigheten är öppen? (ممكن تقولي لو المصلحة فاتحة؟) ومع أدوات السؤال خليها: Jag vet inte var jag måste vänta. وinte بتيجي قبل الفعل.\n\nالمبني للمجهول: زوّد ‎-s للفعل: Blanketten skrivs under här (الاستمارة بتتمضي هنا). Det talas svenska här (هنا بيتكلموا سويدي).\n\nالطلب المؤدب: Var snäll och fyll i blanketten (لو سمحت املا الاستمارة)."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u10_01",
+    "sv.a2.sent.u10_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Kan ni säga mig ___ kontoret är öppet? (whether)",
+     "answer": "om",
+     "base": "om"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Blanketten ___ under här. (skriva, passive)",
+     "answer": "skrivs",
+     "base": "skriva"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Jag vet inte ___ jag måste vänta. (where)",
+     "answer": "var",
+     "base": "var"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Var snäll och ___ i blanketten. (fylla)",
+     "answer": "fyll",
+     "base": "fylla"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.gram.u11",
+   "level": "A2",
+   "title": {
+    "en": "Dates, ordinals and när",
+    "ar": "التواريخ والأعداد الترتيبية وnär"
+   },
+   "explanation": {
+    "en": "Dates: den + ordinal + month: den tredje maj (3 May), den första januari. Months have no capital letter.\n\nOrdinals: första, andra, tredje, fjärde, femte ... tjugonde.\n\nAge: fylla år = have a birthday: Jag fyller tjugo i dag. When in the past = när: När jag fyllde tjugo firade vi.",
+    "ar": "التواريخ: den + العدد الترتيبي + الشهر: den tredje maj (3 مايو)، den första januari. والشهور بتتكتب بحرف صغير.\n\nالأعداد الترتيبية: första (أول)، andra، tredje، fjärde، femte ... tjugonde.\n\nالسن: fylla år = عيد ميلاده: Jag fyller tjugo i dag (النهارده بكمل عشرين). و«لما» في الماضي = när: När jag fyllde tjugo firade vi."
+   },
+   "exampleSentenceIds": [
+    "sv.a2.sent.u11_01",
+    "sv.a2.sent.u11_02"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Min födelsedag är den ___ maj. (3rd)",
+     "answer": "tredje",
+     "base": "tre"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ jag fyllde tjugo firade vi. (when)",
+     "answer": "När",
+     "base": "när"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Grattis ___ bröllopet!",
+     "answer": "till",
+     "base": "till"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Gästerna har ___ sig presenter.",
+     "answer": "med",
+     "base": "ha med sig"
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "texts": [],
+ "writingPrompts": [
+  {
+   "id": "sv.a2.write.u01",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about my life story in Swedish: where you were born, where you grew up and what you did.",
+    "ar": "اكتب بالسويدي عن قصة حياتي: اتولدت فين واتربيت فين وعملت إيه."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u02",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about friends and relationships in Swedish: your best friend and how you met.",
+    "ar": "اكتب بالسويدي عن الأصدقاء والعلاقات: أقرب صاحب ليك وإزاي اتعرفتوا."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u03",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about clothes and appearance in Swedish: what you are wearing today and your favourite clothes.",
+    "ar": "اكتب بالسويدي عن اللبس والمظهر: لابس إيه النهاردة وإيه هدومك المفضلة."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u04",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about living and moving house in Swedish: your dream flat and where you would put the furniture.",
+    "ar": "اكتب بالسويدي عن السكن والنقل لبيت جديد: شقة أحلامك وهتحط العفش فين."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u05",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about work life in Swedish: your job or the job you would like, and why.",
+    "ar": "اكتب بالسويدي عن حياة الشغل: شغلك أو الشغل اللي نفسك فيه وليه."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u06",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about media and technology in Swedish: how you use your phone and the internet.",
+    "ar": "اكتب بالسويدي عن الإعلام والتكنولوجيا: بتستخدم الموبايل والإنترنت إزاي."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u07",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about health and fitness in Swedish: what you do to stay healthy.",
+    "ar": "اكتب بالسويدي عن الصحة واللياقة: بتعمل إيه عشان تفضل صحتك كويسة."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u08",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about travel and holidays in Swedish: your last holiday: where you stayed and what you saw.",
+    "ar": "اكتب بالسويدي عن السفر والإجازات: آخر إجازة: نزلت فين وشفت إيه."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u09",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about food culture in Swedish: a dish from your country and how to make it.",
+    "ar": "اكتب بالسويدي عن ثقافة الأكل: أكلة من بلدك وإزاي تتعمل."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u10",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about services and authorities in Swedish: a visit to an office: what you needed and what happened.",
+    "ar": "اكتب بالسويدي عن الخدمات والجهات الرسمية: زيارة لمصلحة: كنت محتاج إيه وإيه اللي حصل."
+   },
+   "minWords": 40
+  },
+  {
+   "id": "sv.a2.write.u11",
+   "level": "A2",
+   "prompt": {
+    "en": "Write about celebrations and traditions in Swedish: your favourite celebration and how you celebrate it.",
+    "ar": "اكتب بالسويدي عن الاحتفالات والعادات: أحب مناسبة ليك وبتحتفل بيها إزاي."
+   },
+   "minWords": 40
+  }
+ ],
+ "credits": [
+  {
+   "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
