@@ -1,7 +1,9 @@
 // Unified Polyglot Dictionary: every word and phrase of the selected
 // languages in one searchable lexicon, with cross-language equivalents side
 // by side, filters (language, part of speech, stage, tag), adding linked
-// entries, and a quick self-test.
+// entries, and a quick self-test. A search also looks through every course
+// word (German, Dutch, Swedish, with English and Arabic meanings) and shows
+// each matching meaning with its word in all those languages.
 
 import 'dart:math' as math;
 
@@ -11,6 +13,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme.dart';
 import 'controller.dart';
+import 'course_lexicon.dart';
 import 'models.dart';
 import 'ui.dart';
 
@@ -31,6 +34,10 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
   String? _tag;
   String? _group;
   bool _allLanguages = false;
+  final _searchFocus = FocusNode();
+
+  /// Course meanings shown; "Show more" raises it.
+  int _courseLimit = 12;
 
   @override
   void initState() {
@@ -50,36 +57,88 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
   @override
   void dispose() {
     _search.dispose();
+    _searchFocus.dispose();
     super.dispose();
   }
 
-  bool _matches(DictEntry e, String q) {
-    if (q.isEmpty) return true;
-    final hay = [
-      e.term,
-      e.meaningEn,
-      e.meaningAr,
-      e.ipa,
-      e.example,
-      e.note,
-      ...e.tags,
-    ].join(' ').toLowerCase();
-    return hay.contains(q);
+  void _onQueryChanged() => setState(() => _courseLimit = 12);
+
+  /// The search button and the keyboard's search key: run the search and
+  /// put the keyboard away so the results are in view.
+  void _runSearch() {
+    _searchFocus.unfocus();
+    _onQueryChanged();
   }
 
+  /// Matching entries, best match first (dictionary order when no query).
   List<DictEntry> _filtered(PolyglotState s) {
-    final q = _search.text.trim().toLowerCase();
+    final q = _search.text.trim();
     final langs = _allLanguages ? null : s.active.toSet();
+    final scored = <(DictEntry, int)>[];
+    for (final e in s.dictionary) {
+      if ((langs == null || langs.contains(e.lang)) &&
+          (_lang == null || e.lang == _lang) &&
+          (_pos == null || e.pos == _pos) &&
+          (_stage == null || e.stage == _stage) &&
+          (_tag == null || e.tags.contains(_tag)) &&
+          (_group == null || e.group == _group)) {
+        final score = entryScore(e, q);
+        if (score > 0) scored.add((e, score));
+      }
+    }
+    if (q.isEmpty) return [for (final (e, _) in scored) e];
+    // A meaning that matches lifts its whole concept.
+    final best = <String, int>{};
+    for (final (e, sc) in scored) {
+      if (sc > (best[e.group] ?? 0)) best[e.group] = sc;
+    }
+    final order = {for (final (i, (e, _)) in scored.indexed) e.id: i};
+    scored.sort((a, b) {
+      final g = best[b.$1.group]!.compareTo(best[a.$1.group]!);
+      return g != 0 ? g : order[a.$1.id]!.compareTo(order[b.$1.id]!);
+    });
+    return [for (final (e, _) in scored) e];
+  }
+
+  /// Course meanings for the query, without the ones the learner's own
+  /// dictionary already shows.
+  List<LexHit> _courseHits(
+    PolyglotState s,
+    List<LexConcept> lexicon,
+    List<DictEntry> shown,
+  ) {
+    final q = _search.text.trim();
+    if (q.isEmpty || _stage != null || _tag != null || _group != null) {
+      return const [];
+    }
+    // Group -> the course-language words it already shows.
+    final shownTerms = <String, Set<String>>{};
+    for (final e in shown) {
+      if (courseLangs.contains(e.lang)) {
+        (shownTerms[e.group] ??= {}).add('${e.lang}|${foldForSearch(e.term)}');
+      }
+    }
+    // The same meaning, not just the same spelling: two languages agree.
+    bool alreadyShown(LexConcept c) =>
+        shownTerms.containsKey(c.group) ||
+        shownTerms.values.any(
+          (terms) =>
+              c.words.values
+                  .where(
+                    (w) =>
+                        terms.contains('${w.lang}|${foldForSearch(w.lemma)}'),
+                  )
+                  .length >=
+              2,
+        );
     return [
-      for (final e in s.dictionary)
-        if ((langs == null || langs.contains(e.lang)) &&
-            (_lang == null || e.lang == _lang) &&
-            (_pos == null || e.pos == _pos) &&
-            (_stage == null || e.stage == _stage) &&
-            (_tag == null || e.tags.contains(_tag)) &&
-            (_group == null || e.group == _group) &&
-            _matches(e, q))
-          e,
+      for (final h in searchLexicon(lexicon, q))
+        if (!alreadyShown(h.concept) &&
+            (_pos == null || h.concept.pos == _pos) &&
+            (_lang == null ||
+                !courseLangs.contains(_lang) ||
+                h.concept.words.containsKey(_lang)))
+          h,
     ];
   }
 
@@ -88,6 +147,10 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
     final s = ref.watch(polyglotProvider);
     final mx = context.mx;
     final results = _filtered(s);
+    final lexicon = ref.watch(courseLexiconProvider).value ?? const [];
+    final courseHits = _courseHits(s, lexicon, results);
+    final query = _search.text.trim();
+    final wholeWord = courseHits.where((h) => h.score >= 80).length;
     // Group matches by concept, keeping the dictionary order.
     final groups = <String, List<DictEntry>>{};
     for (final e in results) {
@@ -126,23 +189,56 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
             child: PageBody(
               maxWidth: 1100,
               children: [
-                TextField(
-                  key: const Key('dict-search'),
-                  controller: _search,
-                  onChanged: (_) => setState(() {}),
-                  decoration: InputDecoration(
-                    prefixIcon: const Icon(Icons.search),
-                    hintText: context.tr(
-                      'Search a word, meaning, pronunciation or tag',
-                      'ابحث بكلمة أو معنى أو نطق أو وسم',
-                    ),
-                    suffixIcon: _search.text.isEmpty
-                        ? null
-                        : IconButton(
-                            onPressed: () => setState(_search.clear),
-                            icon: const Icon(Icons.close),
+                Row(
+                  children: [
+                    Expanded(
+                      child: TextField(
+                        key: const Key('dict-search'),
+                        controller: _search,
+                        focusNode: _searchFocus,
+                        textInputAction: TextInputAction.search,
+                        onChanged: (_) => _onQueryChanged(),
+                        onSubmitted: (_) => _runSearch(),
+                        decoration: InputDecoration(
+                          prefixIcon: const Icon(Icons.search),
+                          hintText: context.tr(
+                            'Word or meaning in any language',
+                            'كلمة أو معنى بأي لغة',
                           ),
+                          suffixIcon: _search.text.isEmpty
+                              ? null
+                              : IconButton(
+                                  key: const Key('dict-search-clear'),
+                                  tooltip: context.tr('Clear', 'مسح'),
+                                  onPressed: () => setState(() {
+                                    _search.clear();
+                                    _courseLimit = 12;
+                                  }),
+                                  icon: const Icon(Icons.close),
+                                ),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    SizedBox(
+                      height: 56,
+                      child: FilledButton.icon(
+                        key: const Key('dict-search-go'),
+                        onPressed: _runSearch,
+                        icon: const Icon(Icons.search, size: 20),
+                        label: Text(context.tr('Search', 'بحث')),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  context.tr(
+                    'Searches German, English, Dutch, Swedish and Arabic, in your dictionary and in all ${lexicon.length} course meanings.',
+                    'بيدوّر في الألماني والإنجليزي والهولندي والسويدي والعربي، في قاموسك وفي كل معاني الكورس (${lexicon.length}).',
                   ),
+                  style: Theme.of(context).textTheme.bodySmall!
+                      .copyWith(color: mx.muted),
                 ),
                 const SizedBox(height: 12),
                 ChipRow(
@@ -218,10 +314,16 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     Text(
-                      context.tr(
-                        '${results.length} entries · ${groups.length} concepts',
-                        '${results.length} مدخل · ${groups.length} مفهوم',
-                      ),
+                      query.isEmpty
+                          ? context.tr(
+                              '${results.length} entries · ${groups.length} concepts',
+                              '${results.length} مدخل · ${groups.length} مفهوم',
+                            )
+                          : context.tr(
+                              '${groups.length + courseHits.length} meanings for "$query"',
+                              '${groups.length + courseHits.length} معنى لـ «$query»',
+                            ),
+                      key: const Key('dict-count'),
                       style: monoStyle(context),
                     ),
                     if (_group != null)
@@ -259,7 +361,9 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                   ],
                 ),
                 const SizedBox(height: 12),
-                if (groups.isEmpty)
+                if (groups.isNotEmpty && courseHits.isNotEmpty)
+                  SectionLabel(context.tr('In your dictionary', 'في قاموسك')),
+                if (groups.isEmpty && courseHits.isEmpty)
                   Panel(
                     padding: const EdgeInsets.all(24),
                     child: Column(
@@ -298,11 +402,317 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                   ),
                   const SizedBox(height: 12),
                 ],
+                if (courseHits.isNotEmpty) ...[
+                  SectionLabel(
+                    context.tr(
+                      'From the course, every level (${courseHits.length})',
+                      'من دروس الكورس، كل المستويات (${courseHits.length})',
+                    ),
+                  ),
+                  for (final (i, h)
+                      in courseHits.take(_courseLimit).indexed) ...[
+                    CourseConceptCard(
+                      key: ValueKey('course-${h.concept.id}'),
+                      hit: h,
+                      // Whole-word matches are the word's meanings; the
+                      // rest only share some letters.
+                      number: h.score < 80 || wholeWord < 2 ? null : i + 1,
+                      state: s,
+                    ),
+                    const SizedBox(height: 12),
+                  ],
+                  if (courseHits.length > _courseLimit)
+                    Center(
+                      child: OutlinedButton.icon(
+                        key: const Key('course-more'),
+                        onPressed: () => setState(() => _courseLimit += 12),
+                        icon: const Icon(Icons.expand_more),
+                        label: Text(
+                          context.tr(
+                            'Show more (${courseHits.length - _courseLimit})',
+                            'عرض المزيد (${courseHits.length - _courseLimit})',
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
               ],
             ),
           ),
         ],
       ),
+    );
+  }
+}
+
+/// One course meaning: its word in German, Dutch and Swedish, and the
+/// English and Arabic meaning, with the lines that matched the search
+/// highlighted. Can be saved to the learner's own dictionary.
+class CourseConceptCard extends ConsumerWidget {
+  const CourseConceptCard({
+    super.key,
+    required this.hit,
+    required this.state,
+    this.number,
+  });
+  final LexHit hit;
+  final PolyglotState state;
+
+  /// "Meaning 2" when the search found several.
+  final int? number;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final mx = context.mx;
+    final t = Theme.of(context).textTheme;
+    final c = hit.concept;
+    final saved = state.dictionary.any((e) => e.group == c.group);
+    final other = context.isAr ? c.en : c.ar;
+    return Panel(
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              if (number != null) ...[
+                Tag(
+                  context.tr('Meaning $number', 'معنى $number'),
+                  color: mx.primary,
+                ),
+                const SizedBox(width: 6),
+              ] else if (hit.score < 80) ...[
+                Tag(context.tr('Similar word', 'كلمة قريبة'), color: mx.muted),
+                const SizedBox(width: 6),
+              ],
+              Tag(
+                context.isAr ? (posAr[c.pos] ?? c.pos) : c.pos,
+                color: c.pos == 'verb' ? mx.primary : mx.amber,
+              ),
+              const Spacer(),
+              Text(c.level, style: monoStyle(context)),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(c.meaning(context.ui), style: t.titleLarge),
+          if (other.isNotEmpty)
+            Text(
+              other,
+              textDirection: context.isAr
+                  ? TextDirection.ltr
+                  : TextDirection.rtl,
+              style: t.bodyMedium!.copyWith(color: mx.muted),
+            ),
+          const SizedBox(height: 8),
+          for (final code in courseLangs)
+            if (c.words[code] case final w?)
+              _CourseWordRow(
+                key: Key('course-word-${c.id}-$code'),
+                word: w,
+                lang: state.lang(code) ?? fallbackLanguage(code),
+                matched: hit.matched.contains(code),
+                title: c.meaning(context.ui),
+              ),
+          Divider(color: mx.rule, height: 1),
+          const SizedBox(height: 6),
+          Align(
+            alignment: AlignmentDirectional.centerEnd,
+            child: saved
+                ? TextButton.icon(
+                    onPressed: null,
+                    icon: const Icon(Icons.check, size: 18),
+                    label: Text(context.tr('In your dictionary', 'في قاموسك')),
+                  )
+                : TextButton.icon(
+                    key: Key('course-save-${c.id}'),
+                    onPressed: () => _save(context, ref),
+                    icon: const Icon(Icons.bookmark_add_outlined, size: 18),
+                    label: Text(
+                      context.tr('Save to my dictionary', 'احفظها في قاموسي'),
+                    ),
+                  ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _save(BuildContext context, WidgetRef ref) {
+    final c = hit.concept;
+    final codes = {for (final l in state.languages) l.code};
+    ref
+        .read(polyglotProvider.notifier)
+        .addWordGroup(
+          group: c.group,
+          pos: partsOfSpeech.contains(c.pos)
+              ? c.pos
+              : c.pos == 'numeral'
+              ? 'number'
+              : c.pos == 'interjection'
+              ? 'expression'
+              : 'other',
+          meaningEn: c.en,
+          meaningAr: c.ar,
+          tags: [c.level],
+          terms: {
+            for (final w in c.words.values)
+              if (codes.contains(w.lang)) w.lang: w.display,
+            if (codes.contains('en') && c.en.isNotEmpty)
+              'en': _senses(c.en).first,
+            if (codes.contains('ar') && c.ar.isNotEmpty)
+              'ar': _senses(c.ar).first,
+          },
+          ipa: {
+            for (final w in c.words.values)
+              if (w.ipa != null) w.lang: w.ipa!,
+          },
+        );
+    showSnack(
+      context,
+      context.tr('Saved to your dictionary', 'اتحفظت في قاموسك'),
+    );
+  }
+
+  static List<String> _senses(String s) =>
+      s.split(RegExp('[,;/،؛]')).map((e) => e.trim()).toList();
+}
+
+class _CourseWordRow extends ConsumerStatefulWidget {
+  const _CourseWordRow({
+    super.key,
+    required this.word,
+    required this.lang,
+    required this.matched,
+    required this.title,
+  });
+  final LexWord word;
+  final String title;
+  final LanguageDef? lang;
+  final bool matched;
+
+  @override
+  ConsumerState<_CourseWordRow> createState() => _CourseWordRowState();
+}
+
+class _CourseWordRowState extends ConsumerState<_CourseWordRow> {
+  bool _open = false;
+
+  /// The word's own meaning when it differs from the card's title.
+  String? _ownMeaning(BuildContext context, LexWord w) {
+    final own = context.isAr && w.ar.isNotEmpty ? w.ar : w.en;
+    return own.isEmpty || own == widget.title ? null : own;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final w = widget.word;
+    final l = widget.lang;
+    final mx = context.mx;
+    final t = Theme.of(context).textTheme;
+    final hasExample = w.example != null && w.example!.isNotEmpty;
+    final translation = context.isAr
+        ? (w.exampleAr ?? w.exampleEn)
+        : (w.exampleEn ?? w.exampleAr);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Divider(color: mx.rule, height: 1),
+        Container(
+          color: widget.matched ? mx.primary.withValues(alpha: 0.08) : null,
+          child: InkWell(
+            onTap: hasExample ? () => setState(() => _open = !_open) : null,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
+              child: Row(
+                children: [
+                  SizedBox(
+                    width: 64,
+                    child: Row(
+                      children: [
+                        Text(
+                          l?.flag ?? fallbackFlags[w.lang] ?? '',
+                          style: const TextStyle(fontSize: 16),
+                        ),
+                        const SizedBox(width: 6),
+                        Text(
+                          w.lang.toUpperCase(),
+                          style: monoStyle(context, size: 10.5),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Expanded(
+                    child: Wrap(
+                      spacing: 8,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Text(
+                          w.display,
+                          textDirection: TextDirection.ltr,
+                          style: t.titleMedium!.copyWith(
+                            fontWeight: widget.matched ? FontWeight.w700 : null,
+                          ),
+                        ),
+                        if (_ownMeaning(context, w) case final m?)
+                          Text(
+                            '= $m',
+                            style: t.bodySmall!.copyWith(color: mx.amber),
+                          ),
+                        if (w.plural != null && w.plural!.isNotEmpty)
+                          Text(
+                            context.tr('pl. ${w.plural}', 'جمع: ${w.plural}'),
+                            style: t.bodySmall!.copyWith(color: mx.muted),
+                          ),
+                        if (w.ipa != null && w.ipa!.isNotEmpty)
+                          Text(
+                            w.ipa!,
+                            textDirection: TextDirection.ltr,
+                            style: ipaStyle(context).copyWith(fontSize: 12.5),
+                          ),
+                      ],
+                    ),
+                  ),
+                  if (hasExample)
+                    Icon(
+                      _open ? Icons.expand_less : Icons.expand_more,
+                      size: 18,
+                      color: mx.muted,
+                    ),
+                  if (l != null)
+                    IconButton(
+                      tooltip: context.tr('Play', 'تشغيل'),
+                      visualDensity: VisualDensity.compact,
+                      color: mx.primary,
+                      onPressed: () => speak(context, ref, w.display, l),
+                      icon: const Icon(Icons.volume_up_outlined, size: 20),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        if (_open && hasExample)
+          Padding(
+            padding: const EdgeInsetsDirectional.only(start: 64, bottom: 8),
+            child: Inset(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    w.example!,
+                    textDirection: TextDirection.ltr,
+                    style: t.bodyMedium!.copyWith(fontStyle: FontStyle.italic),
+                  ),
+                  if (translation != null && translation.isNotEmpty)
+                    Text(
+                      translation,
+                      style: t.bodySmall!.copyWith(color: mx.muted),
+                    ),
+                ],
+              ),
+            ),
+          ),
+      ],
     );
   }
 }
