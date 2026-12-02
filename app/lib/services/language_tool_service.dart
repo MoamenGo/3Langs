@@ -30,7 +30,7 @@ class WritingIssue {
   };
 }
 
-/// Grammar and spelling checks for German, Dutch and Spanish writing, via the free LanguageTool
+/// Grammar and spelling checks for German, Dutch and Swedish writing, via the free LanguageTool
 /// API. Explanations come back in the learner's explanation language when
 /// LanguageTool supports it (`motherTongue`).
 class LanguageToolService {
@@ -47,7 +47,8 @@ class LanguageToolService {
       Uri.parse('${Env.languageToolUrl}/check'),
       body: {
         'text': text,
-        'language': lang.tts,
+        // LanguageTool knows Swedish only as plain 'sv'.
+        'language': lang == Lang.sv ? 'sv' : lang.tts,
         'motherTongue': motherTongue,
         'level': 'default',
       },

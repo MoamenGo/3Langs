@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:sembast/sembast.dart';
 import 'package:three_lang/core/lang/lang.dart';
 import 'package:three_lang/data/local/local_db.dart';
 import 'package:three_lang/data/local/migrations.dart';
@@ -9,8 +10,8 @@ import 'package:three_lang/data/repositories/track_repository.dart';
 void main() {
   group('ContentId', () {
     test('reads language and level from an id', () {
-      final id = ContentId.parse('es.b1.u03.l02')!;
-      expect(id.lang, Lang.es);
+      final id = ContentId.parse('sv.b1.u03.l02')!;
+      expect(id.lang, Lang.sv);
       expect(id.level, 'B1');
       expect(ContentId.parse('a1.vocab.haus'), isNull);
     });
@@ -22,31 +23,31 @@ void main() {
     });
   });
 
-  test('German and Dutch are a similar pair, Spanish is not', () {
+  test('German and Dutch are a similar pair, Swedish is not', () {
     expect(Lang.areSimilar(Lang.de, Lang.nl), isTrue);
-    expect(Lang.areSimilar(Lang.de, Lang.es), isFalse);
-    expect(Lang.areSimilar(Lang.nl, Lang.es), isFalse);
+    expect(Lang.areSimilar(Lang.de, Lang.sv), isFalse);
+    expect(Lang.areSimilar(Lang.nl, Lang.sv), isFalse);
   });
 
   test('packs: a track studies its own level, then moves up', () {
     expect(ContentRepository.packLevelFor(Lang.de, 'A0'), 'A0');
-    expect(ContentRepository.packLevelFor(Lang.es, 'A1'), 'A1');
+    expect(ContentRepository.packLevelFor(Lang.sv, 'A1'), 'A1');
     expect(ContentRepository.packLevelFor(Lang.nl, 'B1'), 'B1');
     expect(ContentRepository.nextPackLevel(Lang.de, 'A0'), 'A1');
     expect(ContentRepository.nextPackLevel(Lang.de, 'B2'), 'C1');
     expect(ContentRepository.nextPackLevel(Lang.de, 'C1'), isNull);
   });
 
-  test('default plan: German now, Spanish week 3, Dutch week 9', () {
+  test('default plan: German now, Swedish week 3, Dutch week 9', () {
     final start = DateTime.utc(2026, 11, 23);
     final de = LanguageTrack.defaultFor(Lang.de, start);
-    final es = LanguageTrack.defaultFor(Lang.es, start);
+    final sv = LanguageTrack.defaultFor(Lang.sv, start);
     final nl = LanguageTrack.defaultFor(Lang.nl, start);
     expect(de.isActiveOn(start), isTrue);
-    expect(es.startDate, DateTime.utc(2026, 12, 7));
+    expect(sv.startDate, DateTime.utc(2026, 12, 7));
     expect(nl.startDate, DateTime.utc(2027, 1, 18));
-    expect(es.isActiveOn(start), isFalse);
-    expect(es.isActiveOn(DateTime.utc(2026, 12, 7)), isTrue);
+    expect(sv.isActiveOn(start), isFalse);
+    expect(sv.isActiveOn(DateTime.utc(2026, 12, 7)), isTrue);
   });
 
   test('old settings map to the new language choices', () {
@@ -112,7 +113,7 @@ void main() {
       final tracks = await TrackRepository(db).all();
       expect(tracks.keys, containsAll(Lang.values));
       expect(tracks[Lang.de]!.currentLevel, 'A2');
-      expect(tracks[Lang.es]!.status, TrackStatus.scheduled);
+      expect(tracks[Lang.sv]!.status, TrackStatus.scheduled);
     });
 
     test('runs only once', () async {
@@ -123,6 +124,35 @@ void main() {
       await LocalMigrations(db).run();
       // Second run leaves data alone; sync pull handles stragglers.
       expect(await db.get(LocalDb.cardStates, 'a1.vocab.x'), isNotNull);
+    });
+
+    test('Spanish becomes Swedish: plan kept, Spanish progress dropped', () async {
+      await LocalMigrations(db).run(now: DateTime.utc(2026, 11, 23));
+      await db.setMeta('local_schema_version', 2);
+      await db.putRemote(LocalDb.languageTracks, 'es', {
+        ...LanguageTrack.defaultFor(Lang.de, DateTime.utc(2026, 11, 23))
+            .toJson(),
+        'lang': 'es',
+        'current_level': 'A2',
+      });
+      await db.db.transaction((txn) async {
+        await db.store(LocalDb.languageTracks).record('sv').delete(txn);
+      });
+      await db.putRemote(LocalDb.cardStates, 'es.a1.vocab.mesa', {
+        'card_id': 'es.a1.vocab.mesa',
+      });
+      await db.putRemote(LocalDb.cardStates, 'de.a1.vocab.haus', {
+        'card_id': 'de.a1.vocab.haus',
+      });
+
+      await LocalMigrations(db).run(now: DateTime.utc(2026, 11, 29));
+
+      expect(await db.get(LocalDb.cardStates, 'es.a1.vocab.mesa'), isNull);
+      expect(await db.get(LocalDb.cardStates, 'de.a1.vocab.haus'), isNotNull);
+      expect(await db.get(LocalDb.languageTracks, 'es'), isNull);
+      final sv = (await TrackRepository(db).all())[Lang.sv]!;
+      expect(sv.status, TrackStatus.active);
+      expect(sv.currentLevel, 'A0');
     });
 
     test('rows pulled from an old server get the new ids', () {

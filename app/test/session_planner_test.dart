@@ -12,7 +12,7 @@ LangDay day(Lang l, {int due = 0, bool active = true, String? next = 'x'}) =>
 
 void main() {
   const planner = SessionPlanner();
-  final all = [day(Lang.de, due: 30), day(Lang.es, due: 10), day(Lang.nl)];
+  final all = [day(Lang.de, due: 30), day(Lang.sv, due: 10), day(Lang.nl)];
 
   test('two new lessons and one skill block on a study day', () {
     for (var d = 23; d <= 28; d++) {
@@ -45,7 +45,7 @@ void main() {
         count[b.lang!] = count[b.lang!]! + 1;
       }
     }
-    expect(count, {Lang.de: 4, Lang.es: 4, Lang.nl: 4});
+    expect(count, {Lang.de: 4, Lang.sv: 4, Lang.nl: 4});
   });
 
   test('German and Dutch new lessons are never back to back', () {
@@ -78,10 +78,10 @@ void main() {
     final plan = planner.plan(
       day: DateTime(2026, 11, 23),
       minutes: 120,
-      langs: [day(Lang.de, due: 500), day(Lang.es), day(Lang.nl)],
+      langs: [day(Lang.de, due: 500), day(Lang.sv), day(Lang.nl)],
     );
     expect(plan.newCardLimit[Lang.de], 5);
-    expect(plan.newCardLimit[Lang.es], 10);
+    expect(plan.newCardLimit[Lang.sv], 10);
   });
 
   test('mix-ups add a contrast drill', () {
@@ -98,13 +98,13 @@ void main() {
     final plan = planner.plan(
       day: DateTime(2026, 11, 23), // Monday: de + nl
       minutes: 120,
-      langs: [day(Lang.de), day(Lang.es), day(Lang.nl, active: false)],
+      langs: [day(Lang.de), day(Lang.sv), day(Lang.nl, active: false)],
     );
     final lessons = plan.blocks
         .where((b) => b.kind == BlockKind.newLesson)
         .map((b) => b.lang)
         .toSet();
-    expect(lessons, {Lang.de, Lang.es});
+    expect(lessons, {Lang.de, Lang.sv});
   });
 
   test('short days keep reviews and drop extras', () {

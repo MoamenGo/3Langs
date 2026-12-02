@@ -279,7 +279,7 @@ class UserSettings {
   };
 
   /// Older builds offered en/nl/es for the interface and explanations. Those
-  /// values are mapped to the new choices (Dutch and Spanish are now
+  /// values are mapped to the new choices (Dutch and Spanish were
   /// languages you learn, not explanation languages).
   factory UserSettings.fromJson(Map<String, dynamic> j) {
     final ui = j['ui_language'] as String?;
@@ -327,7 +327,7 @@ class LanguageTrack {
   final int newCardsPerDay;
   final DateTime updatedAt;
 
-  /// The default plan: German now, Spanish two weeks later, Dutch eight
+  /// The default plan: German now, Swedish two weeks later, Dutch eight
   /// weeks later (see Lang.startWeek).
   factory LanguageTrack.defaultFor(Lang lang, DateTime planStart) {
     final start = DateTime.utc(

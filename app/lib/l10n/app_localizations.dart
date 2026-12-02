@@ -641,7 +641,7 @@ abstract class AppLocalizations {
   /// No description provided for @sameForAllLanguages.
   ///
   /// In en, this message translates to:
-  /// **'The same units in German, Spanish and Dutch. Hours are per language.'**
+  /// **'The same units in German, Swedish and Dutch. Hours are per language.'**
   String get sameForAllLanguages;
 
   /// No description provided for @explainArabic.
@@ -911,7 +911,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeIntro.
   ///
   /// In en, this message translates to:
-  /// **'3Lang teaches German, Dutch and Spanish side by side, from A0 to C1. Every day it plans a session across your languages: reviews first, new lessons in two languages, a skill in the third, and a contrast drill when you mix them up.'**
+  /// **'3Lang teaches German, Dutch and Swedish side by side, from A0 to C1. Every day it plans a session across your languages: reviews first, new lessons in two languages, a skill in the third, and a contrast drill when you mix them up.'**
   String get welcomeIntro;
 
   /// No description provided for @stepInterface.
@@ -1046,6 +1046,12 @@ abstract class AppLocalizations {
   /// **'Rose'**
   String get themeRose;
 
+  /// No description provided for @themeMatrix.
+  ///
+  /// In en, this message translates to:
+  /// **'Polyglot Matrix'**
+  String get themeMatrix;
+
   /// No description provided for @themeMidnight.
   ///
   /// In en, this message translates to:
@@ -1103,7 +1109,7 @@ abstract class AppLocalizations {
   /// No description provided for @videosHint.
   ///
   /// In en, this message translates to:
-  /// **'Opens YouTube with lessons on this exact topic.'**
+  /// **'Plays a video on this exact topic inside the app.'**
   String get videosHint;
 
   /// No description provided for @videoInArabic.

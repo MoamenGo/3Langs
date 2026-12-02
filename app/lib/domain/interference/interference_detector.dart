@@ -1,5 +1,5 @@
 // Spots answers that come from the wrong language: typing the German word in
-// a Dutch exercise (huis -> Haus), or picking the Spanish look-alike. Each one
+// a Dutch exercise (huis -> Haus), or picking the Swedish look-alike. Each one
 // is saved as an interference event; three in a week add a contrast drill to
 // the day's plan, and the confusables list shows your own mix-ups.
 

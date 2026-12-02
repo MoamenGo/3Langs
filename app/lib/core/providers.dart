@@ -22,6 +22,7 @@ import '../data/sync/sync_service.dart';
 import '../domain/interference/interference_detector.dart';
 import '../services/language_tool_service.dart';
 import '../services/tts_service.dart';
+import '../services/usage/usage_tracker.dart';
 import '../srs/fsrs.dart';
 import 'env.dart';
 import 'lang/lang.dart';
@@ -33,7 +34,7 @@ final localDbProvider = Provider<LocalDb>(
 );
 
 final supabaseProvider = Provider<SupabaseClient?>(
-  (ref) => Env.hasSupabase ? Supabase.instance.client : null,
+  (ref) => Env.supabaseReady ? Supabase.instance.client : null,
 );
 
 final contentRepositoryProvider = Provider(
@@ -54,12 +55,16 @@ final settingsProvider = StreamProvider<UserSettings>(
 class StartupState {
   const StartupState({
     this.settings,
-    this.appTheme = AppTheme.aurora,
+    this.appTheme = AppTheme.lagoon,
     this.themeMode = ThemeMode.system,
+    this.glass = false,
   });
   final UserSettings? settings;
   final AppTheme appTheme;
   final ThemeMode themeMode;
+
+  /// The frosted glass style, which works with every colour theme.
+  final bool glass;
 }
 
 final startupStateProvider = Provider<StartupState>(
@@ -140,6 +145,23 @@ final syncServiceProvider = Provider((ref) {
   ref.onDispose(service.dispose);
   return service;
 });
+
+final usageTrackerProvider = Provider((ref) {
+  final tracker = UsageTracker(
+    ref.watch(localDbProvider),
+    ref.watch(supabaseProvider),
+  );
+  ref.onDispose(tracker.dispose);
+  return tracker;
+});
+
+/// Usage counting is on unless the learner turned it off in Settings.
+final usageOptOutProvider = StreamProvider<bool>(
+  (ref) => ref
+      .watch(localDbProvider)
+      .watchMeta(UsageTracker.optOutKey)
+      .map((v) => v == true),
+);
 
 final ttsProvider = Provider((ref) {
   final tts = TtsService();
@@ -253,6 +275,18 @@ final authUserProvider = StreamProvider<User?>((ref) {
       .startWithValue(client.auth.currentUser);
 });
 
+/// True when the signed-in account may open the usage stats page.
+final isAdminProvider = FutureProvider<bool>((ref) async {
+  final user = ref.watch(authUserProvider).value;
+  final client = ref.watch(supabaseProvider);
+  if (user == null || client == null) return false;
+  try {
+    return await client.rpc('is_app_admin') == true;
+  } catch (_) {
+    return false;
+  }
+});
+
 extension _StartWith<T> on Stream<T> {
   Stream<T> startWithValue(T value) async* {
     yield value;
@@ -352,6 +386,9 @@ final onboardedProvider = StreamProvider<bool>(
 /// Colour theme and light/dark mode, kept on this device only.
 final appThemeProvider = StreamProvider<AppTheme>(
   (ref) => ref.watch(localDbProvider).watchMeta('theme').map(AppTheme.parse),
+);
+final glassProvider = StreamProvider<bool>(
+  (ref) => ref.watch(localDbProvider).watchMeta('glass').map((v) => v == true),
 );
 final themeModeProvider = StreamProvider<ThemeMode>(
   (ref) => ref

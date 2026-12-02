@@ -17,7 +17,7 @@ class ContentRepository {
   /// languages (written by content/pipeline/build_levels.py).
   static const bundled = <Lang, List<String>>{
     Lang.de: packLevels,
-    Lang.es: packLevels,
+    Lang.sv: packLevels,
     Lang.nl: packLevels,
   };
 

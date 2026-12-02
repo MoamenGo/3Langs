@@ -354,7 +354,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sameForAllLanguages =>
-      'The same units in German, Spanish and Dutch. Hours are per language.';
+      'The same units in German, Swedish and Dutch. Hours are per language.';
 
   @override
   String get explainArabic => 'Arabic';
@@ -523,7 +523,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get welcomeIntro =>
-      '3Lang teaches German, Dutch and Spanish side by side, from A0 to C1. Every day it plans a session across your languages: reviews first, new lessons in two languages, a skill in the third, and a contrast drill when you mix them up.';
+      '3Lang teaches German, Dutch and Swedish side by side, from A0 to C1. Every day it plans a session across your languages: reviews first, new lessons in two languages, a skill in the third, and a contrast drill when you mix them up.';
 
   @override
   String get stepInterface => '1. App language';
@@ -600,6 +600,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get themeRose => 'Rose';
 
   @override
+  String get themeMatrix => 'Polyglot Matrix';
+
+  @override
   String get themeMidnight => 'Midnight';
 
   @override
@@ -628,7 +631,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get videosTitle => 'Videos on this topic';
 
   @override
-  String get videosHint => 'Opens YouTube with lessons on this exact topic.';
+  String get videosHint => 'Plays a video on this exact topic inside the app.';
 
   @override
   String get videoInArabic => 'Explained in Arabic';

@@ -6,7 +6,7 @@
 //   skill block (listening, reading, speaking or writing). Over six study days
 //   each language gets four new lessons. Sunday is reviews only.
 // * German and Dutch are close, so new lessons in those two never come back
-//   to back: Spanish, a review or a skill block goes between them.
+//   to back: Swedish, a review or a skill block goes between them.
 // * Reviews come first. When a language has more than two days of reviews
 //   waiting, its new cards are cut in half until it catches up.
 // * Three or more mix-ups between languages in the last 7 days add a
@@ -114,11 +114,11 @@ class SessionPlanner {
   /// The third language gets a skill block. Sunday (7) is reviews only.
   static const rotation = <int, List<Lang>>{
     DateTime.monday: [Lang.de, Lang.nl],
-    DateTime.tuesday: [Lang.de, Lang.es],
-    DateTime.wednesday: [Lang.es, Lang.nl],
+    DateTime.tuesday: [Lang.de, Lang.sv],
+    DateTime.wednesday: [Lang.sv, Lang.nl],
     DateTime.thursday: [Lang.nl, Lang.de],
-    DateTime.friday: [Lang.es, Lang.de],
-    DateTime.saturday: [Lang.nl, Lang.es],
+    DateTime.friday: [Lang.sv, Lang.de],
+    DateTime.saturday: [Lang.nl, Lang.sv],
   };
 
   /// Skills rotate through the week so each one comes up for each language.

@@ -17,7 +17,7 @@ LevelContent load(Lang lang, String level) => LevelContent.fromJson(
 const articles = {
   Lang.de: {'der', 'die', 'das'},
   Lang.nl: {'de', 'het'},
-  Lang.es: {'el', 'la', 'los', 'las'},
+  Lang.sv: {'en', 'ett'},
 };
 
 void main() {
@@ -127,8 +127,8 @@ void main() {
       'het huis',
     );
     expect(
-      packs[(Lang.es, 'A1')]!.vocab['es.a1.vocab.mesa']!.display,
-      'la mesa',
+      packs[(Lang.sv, 'A1')]!.vocab['sv.a1.vocab.bord']!.display,
+      'ett bord',
     );
   });
 
@@ -167,7 +167,7 @@ void main() {
       final de = concepts(Lang.de);
       expect(de, isNot(contains(null)), reason: level);
       expect(concepts(Lang.nl), de, reason: level);
-      expect(concepts(Lang.es), de, reason: level);
+      expect(concepts(Lang.sv), de, reason: level);
     }
   });
 
@@ -285,12 +285,27 @@ void main() {
       expect(hits.map((e) => e.kind), contains(ContrastKind.falseFriend));
     });
 
-    test('flags der Tisch against la mesa', () {
-      final mesa = packs[(Lang.es, 'A1')]!.vocab['es.a1.vocab.mesa']!;
+    test('flags der Tisch against ett bord', () {
+      final mesa = packs[(Lang.sv, 'A1')]!.vocab['sv.a1.vocab.bord']!;
       expect(
         entries.where((e) => e.concerns(mesa)).map((e) => e.kind),
         contains(ContrastKind.genderMismatch),
       );
     });
+  });
+
+  test('every A0 sounds page has a sound-by-sound guide', () {
+    for (final lang in Lang.values) {
+      final c = load(lang, 'A0');
+      final sounds = c.grammar['${lang.name}.a0.gram.sounds']!;
+      expect(sounds.guide.length, greaterThanOrEqualTo(12), reason: lang.name);
+      for (final s in sounds.guide) {
+        expect(s.explain.values['ar'], isNotEmpty, reason: s.letters);
+        expect(s.explain.values['en'], isNotEmpty, reason: s.letters);
+        expect(s.examples, isNotEmpty, reason: s.letters);
+        // Bundled fonts have no arrow glyphs.
+        expect(s.like.values.values.join(), isNot(contains('→')));
+      }
+    }
   });
 }

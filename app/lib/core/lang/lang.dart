@@ -12,11 +12,11 @@ enum Lang {
     tts: 'de-DE',
     startWeek: 1,
   ),
-  es(
-    nameAr: 'الإسباني',
-    nameEn: 'Spanish',
-    color: Color(0xFFC8102E),
-    tts: 'es-ES',
+  sv(
+    nameAr: 'السويدي',
+    nameEn: 'Swedish',
+    color: Color(0xFF006AA7),
+    tts: 'sv-SE',
     startWeek: 3,
   ),
   nl(
@@ -48,7 +48,7 @@ enum Lang {
   /// close, so Dutch starts once German A1 has settled.
   final int startWeek;
 
-  /// Short label shown on chips: DE, ES, NL.
+  /// Short label shown on chips: DE, SV, NL.
   String get code => name.toUpperCase();
 
   String displayName(String uiLanguage) => uiLanguage == 'ar' ? nameAr : nameEn;
@@ -73,7 +73,7 @@ enum Lang {
 const cefrLevels = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'];
 
 /// Content ids carry their language and level: `de.a1.vocab.haus`,
-/// `es.a1.u03.l02`. This reads them back.
+/// `sv.a1.u03.l02`. This reads them back.
 class ContentId {
   ContentId._(this.lang, this.level);
   final Lang lang;
@@ -81,7 +81,7 @@ class ContentId {
   /// Upper case, for example 'A1'.
   final String level;
 
-  static final _pattern = RegExp(r'^(de|nl|es)\.(a0|a1|a2|b1|b2|c1)\.');
+  static final _pattern = RegExp(r'^(de|nl|sv)\.(a0|a1|a2|b1|b2|c1)\.');
   static final _legacy = RegExp(r'^(a0|a1|a2|b1|b2|c1)\.');
 
   static ContentId? parse(String id) {

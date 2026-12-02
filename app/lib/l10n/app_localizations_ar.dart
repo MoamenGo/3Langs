@@ -364,7 +364,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sameForAllLanguages =>
-      'نفس الوحدات في الألماني والإسباني والهولندي. الساعات لكل لغة.';
+      'نفس الوحدات في الألماني والسويدي والهولندي. الساعات لكل لغة.';
 
   @override
   String get explainArabic => 'العربي';
@@ -532,7 +532,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get welcomeIntro =>
-      '3Lang بيعلّمك ألماني وهولندي وإسباني مع بعض، من A0 لحد C1. كل يوم بيعملك جلسة للغات كلها: المراجعة الأول، ودروس جديدة في لغتين، ومهارة في التالتة، وتمرين مقارنة لما تلخبط بينهم.';
+      '3Lang بيعلّمك ألماني وهولندي وسويدي مع بعض، من A0 لحد C1. كل يوم بيعملك جلسة للغات كلها: المراجعة الأول، ودروس جديدة في لغتين، ومهارة في التالتة، وتمرين مقارنة لما تلخبط بينهم.';
 
   @override
   String get stepInterface => '1. لغة التطبيق';
@@ -609,6 +609,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get themeRose => 'وردي';
 
   @override
+  String get themeMatrix => 'مصفوفة اللغات';
+
+  @override
   String get themeMidnight => 'نص الليل';
 
   @override
@@ -637,7 +640,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get videosTitle => 'فيديوهات عن الموضوع ده';
 
   @override
-  String get videosHint => 'بيفتح يوتيوب على دروس عن نفس الموضوع بالظبط.';
+  String get videosHint => 'بيشغّل جوه التطبيق فيديو عن نفس الموضوع بالظبط.';
 
   @override
   String get videoInArabic => 'شرح بالعربي';

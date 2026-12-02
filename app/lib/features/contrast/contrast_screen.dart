@@ -8,7 +8,7 @@ import 'contrast_widgets.dart';
 import '../../core/bidi.dart';
 
 /// The contrast dictionary: every false friend, look-alike and gender change
-/// between German, Dutch and Spanish, filterable by kind.
+/// between German, Dutch and Swedish, filterable by kind.
 class ContrastScreen extends ConsumerStatefulWidget {
   const ContrastScreen({super.key});
 

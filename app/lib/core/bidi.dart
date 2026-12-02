@@ -4,7 +4,7 @@ final _arabic = RegExp('[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]');
 final _letter = RegExp(r'[A-Za-zÀ-ɏ]');
 
 /// Direction a piece of text should be laid out in: Arabic text runs right
-/// to left, German/Dutch/Spanish/English text left to right. Strings with no
+/// to left, German/Dutch/Swedish/English text left to right. Strings with no
 /// letters (numbers, symbols) follow the screen.
 TextDirection? autoDir(String text) {
   if (_arabic.hasMatch(text)) return TextDirection.rtl;
