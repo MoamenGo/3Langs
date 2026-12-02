@@ -13,6 +13,7 @@ import '../contrast/contrast_widgets.dart';
 import '../../core/bidi.dart';
 import '../../core/theme.dart';
 import '../polyglot/ui.dart' show TrX;
+import '../../core/popups.dart';
 
 /// Shows one word with its translation, plural, an example, and the same
 /// word in the learner's other languages.
@@ -363,7 +364,7 @@ class _FillBlankRunnerState extends ConsumerState<FillBlankRunner> {
         if (!widget.allowRetry) _revealed = true;
       }
     });
-    final choice = await showDialog<_Feedback>(
+    final choice = await showPopDialog<_Feedback>(
       context: context,
       builder: (_) => _AnswerFeedbackDialog(
         right: right,

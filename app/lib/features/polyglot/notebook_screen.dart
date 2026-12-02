@@ -12,6 +12,7 @@ import 'controller.dart';
 import 'models.dart';
 import 'planner.dart';
 import 'ui.dart';
+import '../../core/popups.dart';
 
 class NotebookScreen extends ConsumerStatefulWidget {
   const NotebookScreen({super.key});
@@ -235,16 +236,22 @@ class _PlannerState extends ConsumerState<_Planner> {
                   () => _langFilter = _langFilter == l.code ? null : l.code,
                 ),
               ),
-            PopupMenuButton<Skill?>(
+            PopMenuButton<Skill?>(
               tooltip: context.tr('Skill', 'المهارة'),
               onSelected: (v) => setState(() => _skillFilter = v),
               itemBuilder: (_) => [
-                PopupMenuItem(
+                PopAction(
                   value: null,
-                  child: Text(context.tr('Every skill', 'كل المهارات')),
+                  icon: Icons.select_all,
+                  selected: _skillFilter == null,
+                  label: context.tr('Every skill', 'كل المهارات'),
                 ),
                 for (final sk in Skill.values)
-                  PopupMenuItem(value: sk, child: Text(sk.label(context.ui))),
+                  PopAction(
+                    value: sk,
+                    selected: _skillFilter == sk,
+                    label: sk.label(context.ui),
+                  ),
               ],
               child: IgnorePointer(
                 child: FilterPill(
@@ -834,7 +841,7 @@ Future<void> showTaskDialog(
   var minutes = task.minutes;
   var day = task.day;
   var slot = task.slot;
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
@@ -1352,7 +1359,7 @@ class _NoteCard extends ConsumerWidget {
                   ],
                 ),
               ),
-              PopupMenuButton<String>(
+              PopMenuButton<String>(
                 onSelected: (v) {
                   if (v == 'edit') showNoteEditor(context, ref, note);
                   if (v == 'delete') ctl.deleteNote(note.id);
@@ -1363,25 +1370,32 @@ class _NoteCard extends ConsumerWidget {
                   if (v == 'link') openLink(context, note.link);
                 },
                 itemBuilder: (_) => [
-                  PopupMenuItem(
+                  PopAction(
                     value: 'edit',
-                    child: Text(context.tr('Edit', 'تعديل')),
+                    icon: Icons.edit_outlined,
+                    label: context.tr('Edit', 'تعديل'),
                   ),
                   if (note.conceptId != null)
-                    PopupMenuItem(
+                    PopAction(
                       value: 'concept',
-                      child: Text(
-                        context.tr('Open in the Matrix', 'فتح في المصفوفة'),
+                      icon: Icons.grid_view_outlined,
+                      label: context.tr(
+                        'Open in the Matrix',
+                        'فتح في المصفوفة',
                       ),
                     ),
                   if (note.link.isNotEmpty)
-                    PopupMenuItem(
+                    PopAction(
                       value: 'link',
-                      child: Text(context.tr('Open link', 'فتح الرابط')),
+                      icon: Icons.open_in_new,
+                      label: context.tr('Open link', 'فتح الرابط'),
                     ),
-                  PopupMenuItem(
+                  const PopDivider(),
+                  PopAction(
                     value: 'delete',
-                    child: Text(context.tr('Delete', 'حذف')),
+                    icon: Icons.delete_outline,
+                    danger: true,
+                    label: context.tr('Delete', 'حذف'),
                   ),
                 ],
               ),
@@ -1463,7 +1477,7 @@ Future<void> showNoteEditor(
     for (final e in langs.entries) e.key: TextEditingController(text: e.value),
   };
   var skill = note.skill;
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
