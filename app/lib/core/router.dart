@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/admin/usage_stats_screen.dart';
 import '../features/auth/sign_in_screen.dart';
 import '../features/contrast/contrast_screen.dart';
 import '../features/course/course_screen.dart';
@@ -35,6 +36,7 @@ final appRouter = GoRouter(
       FirstRun.done ||
           s.matchedLocation == '/start' ||
           s.matchedLocation == '/welcome' ||
+          s.matchedLocation == '/sign-in' ||
           s.matchedLocation.startsWith('/placement')
       ? null
       : '/start',
@@ -167,6 +169,10 @@ final appRouter = GoRouter(
     GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
     GoRoute(path: '/settings/about', builder: (_, _) => const AboutScreen()),
     GoRoute(path: '/sign-in', builder: (_, _) => const SignInScreen()),
+    GoRoute(
+      path: '/admin/usage',
+      builder: (_, _) => const UsageStatsScreen(),
+    ),
   ],
   errorBuilder: (_, s) => Scaffold(body: Center(child: Text('${s.error}'))),
 );

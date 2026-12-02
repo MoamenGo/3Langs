@@ -173,15 +173,50 @@ class _AccountSection extends ConsumerWidget {
       );
     }
     final user = ref.watch(authUserProvider).value;
+    final usageOn = !(ref.watch(usageOptOutProvider).value ?? false);
+    final usageTile = SwitchListTile(
+      key: const Key('usage-switch'),
+      secondary: const Icon(Icons.insights_outlined),
+      title: BidiText(
+        context.tr('Share anonymous usage', 'مشاركة إحصائيات الاستخدام'),
+      ),
+      subtitle: BidiText(
+        context.tr(
+          'Only how long the app is open, on which platform and version. '
+              'No answers or progress. Helps improve 3Lang.',
+          'بس التطبيق اتفتح قد إيه، على أنهي منصة ونسخة. '
+              'من غير إجاباتك أو تقدمك. بيساعد في تطوير 3Lang.',
+        ),
+      ),
+      value: usageOn,
+      onChanged: (v) => ref.read(usageTrackerProvider).setEnabled(v),
+    );
     if (user == null) {
-      return ListTile(
-        leading: const Icon(Icons.cloud_outlined),
-        title: BidiText(l.account),
-        subtitle: BidiText(l.signIn),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: () => context.push('/sign-in'),
+      return Column(
+        children: [
+          ListTile(
+            key: const Key('account-sign-in'),
+            leading: const Icon(Icons.account_circle_outlined),
+            title: BidiText(
+              context.tr(
+                'Sign in or create an account',
+                'سجّل دخول أو اعمل حساب',
+              ),
+            ),
+            subtitle: BidiText(
+              context.tr(
+                'Keeps your progress safe and syncs your phone and browser',
+                'بيحفظ تقدمك وبيزامن الموبايل والمتصفح',
+              ),
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push('/sign-in'),
+          ),
+          usageTile,
+        ],
       );
     }
+    final isAdmin = ref.watch(isAdminProvider).value ?? false;
     return Column(
       children: [
         ListTile(
@@ -207,6 +242,23 @@ class _AccountSection extends ConsumerWidget {
                   ),
           ),
         ),
+        if (isAdmin)
+          ListTile(
+            key: const Key('usage-stats'),
+            leading: const Icon(Icons.bar_chart_rounded),
+            title: BidiText(
+              context.tr('Usage stats', 'إحصائيات الاستخدام'),
+            ),
+            subtitle: BidiText(
+              context.tr(
+                'Users, active days and minutes (admins only)',
+                'المستخدمين والأيام النشطة والدقايق (للأدمن بس)',
+              ),
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push('/admin/usage'),
+          ),
+        usageTile,
         ListTile(
           leading: const Icon(Icons.logout),
           title: BidiText(l.signOut),

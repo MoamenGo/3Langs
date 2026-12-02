@@ -398,6 +398,22 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
                           ),
                   ),
                 ),
+                if (ref.watch(supabaseProvider) != null &&
+                    ref.watch(authUserProvider).value == null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: TextButton.icon(
+                      key: const Key('first-run-sign-in'),
+                      onPressed: () => context.push('/sign-in'),
+                      icon: const Icon(Icons.account_circle_outlined),
+                      label: BidiText(
+                        context.tr(
+                          'Already have an account? Sign in',
+                          'عندك حساب؟ سجّل دخول',
+                        ),
+                      ),
+                    ),
+                  ),
               ],
             ),
           ),
