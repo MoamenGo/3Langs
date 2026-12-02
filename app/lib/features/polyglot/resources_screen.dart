@@ -11,6 +11,7 @@ import '../../core/theme.dart';
 import 'controller.dart';
 import 'models.dart';
 import 'ui.dart';
+import '../../core/popups.dart';
 
 class ResourcesScreen extends ConsumerStatefulWidget {
   const ResourcesScreen({super.key});
@@ -453,7 +454,7 @@ Future<void> showAddResourceDialog(BuildContext context, WidgetRef ref) async {
   var format = ResourceFormat.video;
   final skills = <Skill>{Skill.listening};
   String? error;
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
@@ -610,10 +611,8 @@ Future<void> showAddResourceDialog(BuildContext context, WidgetRef ref) async {
 
 /// Bottom drawer opened from the hub: resources for the active languages.
 Future<void> showResourcesDrawer(BuildContext context, WidgetRef ref) =>
-    showModalBottomSheet<void>(
+    showPopSheet<void>(
       context: context,
-      isScrollControlled: true,
-      showDragHandle: true,
       builder: (c) => Consumer(
         builder: (c, ref, _) {
           final s = ref.watch(polyglotProvider);

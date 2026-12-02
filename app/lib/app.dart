@@ -22,6 +22,7 @@ class _ThreeLangAppState extends ConsumerState<ThreeLangApp> {
   void initState() {
     super.initState();
     ref.read(syncServiceProvider).start();
+    ref.read(usageTrackerProvider).start();
     // Android: say once per start when a newer build is published.
     if (!kIsWeb && currentBuild > 0) {
       fetchLatestBuild().then((latest) {

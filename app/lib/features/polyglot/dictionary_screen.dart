@@ -13,6 +13,7 @@ import '../../core/theme.dart';
 import 'controller.dart';
 import 'models.dart';
 import 'ui.dart';
+import '../../core/popups.dart';
 
 class DictionaryScreen extends ConsumerStatefulWidget {
   const DictionaryScreen({super.key, this.query, this.group});
@@ -313,16 +314,22 @@ class _PosMenu extends StatelessWidget {
   final ValueChanged<String?> onChanged;
 
   @override
-  Widget build(BuildContext context) => PopupMenuButton<String>(
+  Widget build(BuildContext context) => PopMenuButton<String>(
     tooltip: context.tr('Part of speech', 'نوع الكلمة'),
     onSelected: (v) => onChanged(v == '*' ? null : v),
     itemBuilder: (_) => [
-      PopupMenuItem(
+      PopAction(
         value: '*',
-        child: Text(context.tr('Any part of speech', 'كل الأنواع')),
+        icon: Icons.select_all,
+        selected: value == null,
+        label: context.tr('Any part of speech', 'كل الأنواع'),
       ),
       for (final p in partsOfSpeech)
-        PopupMenuItem(value: p, child: Text(context.isAr ? posAr[p]! : p)),
+        PopAction(
+          value: p,
+          selected: value == p,
+          label: context.isAr ? posAr[p]! : p,
+        ),
     ],
     child: IgnorePointer(
       child: FilterPill(
@@ -517,7 +524,7 @@ class _EntryTileState extends ConsumerState<_EntryTile> {
                     onPressed: () => speak(context, ref, e.term, l),
                     icon: const Icon(Icons.volume_up_outlined, size: 20),
                   ),
-                PopupMenuButton<String>(
+                PopMenuButton<String>(
                   tooltip: context.tr('More', 'المزيد'),
                   padding: EdgeInsets.zero,
                   icon: const Icon(Icons.more_vert, size: 20),
@@ -529,18 +536,23 @@ class _EntryTileState extends ConsumerState<_EntryTile> {
                     }
                   },
                   itemBuilder: (_) => [
-                    PopupMenuItem(
+                    PopAction(
                       value: 'edit',
-                      child: Text(context.tr('Edit', 'تعديل')),
+                      icon: Icons.edit_outlined,
+                      label: context.tr('Edit', 'تعديل'),
                     ),
                     if (e.source.isNotEmpty)
-                      PopupMenuItem(
+                      PopAction(
                         value: 'source',
-                        child: Text(context.tr('Open source', 'فتح المصدر')),
+                        icon: Icons.open_in_new,
+                        label: context.tr('Open source', 'فتح المصدر'),
                       ),
-                    PopupMenuItem(
+                    const PopDivider(),
+                    PopAction(
                       value: 'delete',
-                      child: Text(context.tr('Delete', 'حذف')),
+                      icon: Icons.delete_outline,
+                      danger: true,
+                      label: context.tr('Delete', 'حذف'),
                     ),
                   ],
                 ),
@@ -629,7 +641,7 @@ Future<void> showAddEntryDialog(
   final tags = TextEditingController();
   final note = TextEditingController();
   var pos = 'noun';
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
@@ -754,7 +766,7 @@ Future<void> showEditEntryDialog(
   final tags = TextEditingController(text: e.tags.join(', '));
   final source = TextEditingController(text: e.source);
   var pos = partsOfSpeech.contains(e.pos) ? e.pos : 'other';
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
