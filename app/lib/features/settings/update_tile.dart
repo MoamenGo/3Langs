@@ -8,6 +8,7 @@ import '../../core/theme.dart';
 import '../../services/update/content_update.dart';
 import '../../services/update/app_update.dart';
 import '../polyglot/ui.dart' show TrX;
+import '../../core/popups.dart';
 
 /// "Check for updates": first brings lessons, words and videos up to date
 /// from the repo inside the app (no reinstall). Then, on Android, looks for a
@@ -137,7 +138,7 @@ class _UpdateTileState extends ConsumerState<UpdateTile> {
 /// Offers the new build: downloading it and opening the file installs it
 /// over the current app.
 Future<void> showUpdateDialog(BuildContext context, LatestBuild latest) =>
-    showDialog<void>(
+    showPopDialog<void>(
       context: context,
       builder: (c) => AlertDialog(
         icon: const Icon(Icons.system_update, size: 36),

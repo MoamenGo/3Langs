@@ -364,7 +364,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sameForAllLanguages =>
-      'نفس الوحدات في الألماني والإسباني والهولندي. الساعات لكل لغة.';
+      'نفس الوحدات في الألماني والسويدي والهولندي. الساعات لكل لغة.';
 
   @override
   String get explainArabic => 'العربي';
@@ -532,7 +532,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get welcomeIntro =>
-      '3Lang بيعلّمك ألماني وهولندي وإسباني مع بعض، من A0 لحد C1. كل يوم بيعملك جلسة للغات كلها: المراجعة الأول، ودروس جديدة في لغتين، ومهارة في التالتة، وتمرين مقارنة لما تلخبط بينهم.';
+      '3Lang بيعلّمك ألماني وهولندي وسويدي مع بعض، من A0 لحد C1. كل يوم بيعملك جلسة للغات كلها: المراجعة الأول، ودروس جديدة في لغتين، ومهارة في التالتة، وتمرين مقارنة لما تلخبط بينهم.';
 
   @override
   String get stepInterface => '1. لغة التطبيق';

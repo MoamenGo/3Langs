@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://3lang.app/schema/contrast.schema.json",
   "title": "3Lang contrast dictionary",
-  "description": "Traps and helpers between German, Dutch and Spanish (and English, which most learners know): false friends, near cognates and nouns whose gender differs.",
+  "description": "Traps and helpers between German, Dutch and Swedish (and English, which most learners know): false friends, near cognates and nouns whose gender differs.",
   "type": "object",
   "required": ["schemaVersion", "entries"],
   "properties": {
@@ -18,8 +18,8 @@
           "conceptId": {"type": "string"},
           "forms": {
             "type": "object",
-            "description": "The words involved, by language code (de, nl, es, en).",
-            "propertyNames": {"enum": ["de", "nl", "es", "en"]},
+            "description": "The words involved, by language code (de, nl, sv, en).",
+            "propertyNames": {"enum": ["de", "nl", "sv", "en"]},
             "additionalProperties": {"type": "string"}
           },
           "note": {

@@ -22,7 +22,7 @@ MANUAL = ROOT / "content" / "data" / "manual"
 OUTLINE = ROOT / "content" / "outline" / "course_outline.json"
 
 LEGACY_ID = re.compile(r"^(a0|a1|a2|b1|b2|c1)\.[a-z0-9_]")
-OLD_L10N_KEYS = {"en", "nl", "es"}
+OLD_L10N_KEYS = {"en", "nl", "es", "sv"}
 
 
 def prefix_ids(node, lang: str):
@@ -33,7 +33,7 @@ def prefix_ids(node, lang: str):
         return [prefix_ids(x, lang) for x in node]
     if isinstance(node, dict):
         if node and set(node) <= OLD_L10N_KEYS and all(isinstance(v, str) for v in node.values()):
-            # An explanation text: keep English; nl/es are target languages now.
+            # An explanation text: keep English; nl/sv are target languages now.
             return {"en": node["en"]} if "en" in node else {}
         return {k: prefix_ids(v, lang) for k, v in node.items()}
     return node
@@ -108,16 +108,16 @@ def convert_outline(legacy: dict) -> dict:
                 "theme": {"ar": ar, "en": EN_RENAME.get(u["theme"]["en"], u["theme"]["en"])},
                 "keywords": u.get("keywords", []),
                 # Grammar differs per language: German topics come from the old
-                # outline; Dutch and Spanish are added with their content.
+                # outline; Dutch and Swedish are added with their content.
                 "grammarTopics": {"de": u.get("grammarTopics", [])},
                 "newWords": u["newWords"],
             } for u, ar in zip(lvl["units"], themes_ar)],
         })
     return {
         "schemaVersion": 2,
-        "description": "Shared A0-C1 syllabus for German, Dutch and Spanish. Each unit is "
+        "description": "Shared A0-C1 syllabus for German, Dutch and Swedish. Each unit is "
                        "realised once per language; targetHours are per language.",
-        "languages": ["de", "es", "nl"],
+        "languages": ["de", "sv", "nl"],
         "hoursPerLanguage": sum(l["targetHours"] for l in levels),
         "levels": levels,
     }

@@ -1,7 +1,7 @@
 """B1: units 1-15 (unit 16 is the review and mock exam).
 
-words:     concept | pos | English | Arabic | German | Dutch | Spanish
-sentences: English | Arabic | German | Dutch | Spanish
+words:     concept | pos | English | Arabic | German | Dutch | Swedish
+sentences: English | Arabic | German | Dutch | Swedish
 """
 
 CAN_DO = [
@@ -22,21 +22,21 @@ UNITS = [
     {
         "key": "u01", "write_en": "how you learn best and a good teacher you remember", "write_ar": "إزاي بتتعلم أحسن ومدرس كويس فاكره",
         "words": """
-education | n | education | تعليم | die Bildung | het onderwijs | la educación
-university | n | university | جامعة | die Universität, Universitäten | de universiteit, universiteiten | la universidad, universidades
-course | n | course | كورس | der Kurs, Kurse | de cursus, cursussen | el curso, cursos
-exam | n | exam | امتحان | die Prüfung, Prüfungen | het examen, examens | el examen, exámenes
-pass_exam | v | to pass (an exam) | ينجح | bestehen | slagen | aprobar
-subject | n | subject (at school) | مادة | das Fach, Fächer | het vak, vakken | la asignatura, asignaturas
-knowledge | n | knowledge | معرفة | das Wissen | de kennis | el conocimiento
-understand | v | to understand | يفهم | verstehen | begrijpen | entender
-explain | v | to explain | يشرح | erklären | uitleggen | explicar
-improve | v | to improve | يحسّن | verbessern | verbeteren | mejorar
+education | n | education | تعليم | die Bildung | het onderwijs | en utbildning
+university | n | university | جامعة | die Universität, Universitäten | de universiteit, universiteiten | ett universitet, universitet
+course | n | course | كورس | der Kurs, Kurse | de cursus, cursussen | en kurs, kurser
+exam | n | exam | امتحان | die Prüfung, Prüfungen | het examen, examens | en tenta, tentor
+pass_exam | v | to pass (an exam) | ينجح | bestehen | slagen | klara
+subject | n | subject (at school) | مادة | das Fach, Fächer | het vak, vakken | ett ämne, ämnen
+knowledge | n | knowledge | معرفة | das Wissen | de kennis | en kunskap, kunskaper
+understand | v | to understand | يفهم | verstehen | begrijpen | förstå
+explain | v | to explain | يشرح | erklären | uitleggen | förklara
+improve | v | to improve | يحسّن | verbessern | verbeteren | förbättra
 """,
         "sentences": """
-Last year I passed the exam. | السنة اللي فاتت نجحت في الامتحان. | Letztes Jahr bestand ich die Prüfung. | Vorig jaar slaagde ik voor het examen. | El año pasado aprobé el examen.
-The teacher explained the grammar very well. | المدرس شرح القواعد كويس جدًا. | Die Lehrerin erklärte die Grammatik sehr gut. | De lerares legde de grammatica heel goed uit. | La profesora explicó muy bien la gramática.
-I want to improve my knowledge. | عايز أحسّن معرفتي. | Ich möchte mein Wissen verbessern. | Ik wil mijn kennis verbeteren. | Quiero mejorar mis conocimientos.
+Last year I passed the exam. | السنة اللي فاتت نجحت في الامتحان. | Letztes Jahr bestand ich die Prüfung. | Vorig jaar slaagde ik voor het examen. | Förra året klarade jag tentan.
+The teacher explained the grammar very well. | المدرس شرح القواعد كويس جدًا. | Die Lehrerin erklärte die Grammatik sehr gut. | De lerares legde de grammatica heel goed uit. | Läraren förklarade grammatiken mycket bra.
+I want to improve my knowledge. | عايز أحسّن معرفتي. | Ich möchte mein Wissen verbessern. | Ik wil mijn kennis verbeteren. | Jag vill förbättra mina kunskaper.
 """,
         "grammar": {
             "de": G(("The Präteritum", "الماضي البسيط (Präteritum)"),
@@ -49,31 +49,32 @@ I want to improve my knowledge. | عايز أحسّن معرفتي. | Ich möcht
                      "الأفعال المنتظمة: الجذر + ‎-te(n) أو ‎-de(n)، بنفس قاعدة 't kofschip: werken ← werkte، werkten؛ leren ← leerde، leerden؛ uitleggen ← legde uit.\n\nالشاذة بيتغير حرفها المتحرك: gaan ← ging، komen ← kwam، begrijpen ← begreep، وslagen منتظم (slaagde).\n\nالهولندي في الكلام بيستخدم الـ perfect أكتر، والـ imperfectum في الحكايات."),
                     [("Vorig jaar ___ ik voor het examen. (slagen)", "slaagde", "slagen"), ("De lerares ___ de grammatica uit. (uitleggen)", "legde", "uitleggen"),
                      ("Wij ___ naar huis. (gaan)", "gingen", "gaan"), ("Hij ___ het niet. (begrijpen)", "begreep", "begrijpen")]),
-            "es": G(("Irregular indefinido", "الـ indefinido الشاذ"),
-                    ("Many common verbs have an irregular indefinido stem with endings -e, -iste, -o, -imos, -isteis, -ieron: tener → tuve, estar → estuve, poder → pude, hacer → hice (hizo), venir → vine, querer → quise.\n\ndecir and traer take -eron: dijeron, trajeron. Regular: aprobé, explicó (c → qu in yo: expliqué).",
-                     "أفعال كتير منتشرة ليها جذر شاذ في الـ indefinido بالنهايات ‎-e, -iste, -o, -imos, -isteis, -ieron: tener ← tuve، estar ← estuve، poder ← pude، hacer ← hice (hizo)، venir ← vine، querer ← quise.\n\ndecir وtraer بياخدوا ‎-eron: dijeron، trajeron. والمنتظم: aprobé، explicó (وفي yo الـ c بتبقى qu: expliqué)."),
-                    [("Ayer ___ mucho trabajo. (yo, tener)", "tuve", "tener"), ("¿Qué ___ el fin de semana? (tú, hacer)", "hiciste", "hacer"),
-                     ("La profesora ___ la gramática. (explicar)", "explicó", "explicar"), ("No ___ venir. (yo, poder)", "pude", "poder")]),
+            "sv": {"title": ("Strong verbs in the past", "الأفعال القوية في الماضي"),
+ "text": ("Most verbs are regular (förklara → förklarade, klara → klarade), but the common ones are strong and change their vowel: skriva → skrev → skrivit, förstå → förstod → förstått, ta → tog → tagit, se → såg → sett, finnas → fanns.\n\nLearn them in threes: infinitive, past, supine. The past is used for stories and finished time: Förra året klarade jag tentan.\n\nförra året = last year, nästa år = next year.",
+          "أغلب الأفعال منتظمة (förklara ← förklarade، klara ← klarade)، بس الأفعال المشهورة قوية وبيتغير حرفها: skriva ← skrev ← skrivit، förstå ← förstod ← förstått، ta ← tog ← tagit، se ← såg ← sett، finnas ← fanns.\n\nاحفظهم تلاتة تلاتة: المصدر، الماضي، والـ supinum. والماضي بنستخدمه للحكايات والوقت اللي خلص: Förra året klarade jag tentan (السنة اللي فاتت نجحت في الامتحان).\n\nförra året = السنة اللي فاتت، nästa år = السنة الجاية."),
+ "exercises": [("Läraren ___ grammatiken bra. (förklara)", "förklarade", "förklara"), ("Jag ___ inte frågan. (förstå)", "förstod", "förstå"),
+               ("Hon ___ ett mejl i går. (skriva)", "skrev", "skriva"), ("Vi ___ bussen till skolan. (ta)", "tog", "ta")],
+ "table": [["infinitive", "past", "supine"], ["skriva", "skrev", "skrivit"], ["förstå", "förstod", "förstått"], ["ta", "tog", "tagit"], ["se", "såg", "sett"]]},
         },
     },
     {
         "key": "u02", "write_en": "an application email for a job you would like", "write_ar": "إيميل تقديم على شغلانة نفسك فيها",
         "words": """
-application | n | application | طلب تقديم | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | la solicitud, solicitudes
-apply | v | to apply | يقدّم على | sich bewerben | solliciteren | solicitar
-cv | n | CV | سي في | der Lebenslauf, Lebensläufe | het cv, cv's | el currículum, currículums
-experience | n | experience | خبرة | die Erfahrung, Erfahrungen | de ervaring, ervaringen | la experiencia, experiencias
-interview | n | job interview | انترفيو | das Vorstellungsgespräch, Vorstellungsgespräche | het sollicitatiegesprek, sollicitatiegesprekken | la entrevista, entrevistas
-position | n | position, post | وظيفة | die Stelle, Stellen | de functie, functies | el puesto, puestos
-skill | n | skill | مهارة | die Fähigkeit, Fähigkeiten | de vaardigheid, vaardigheden | la habilidad, habilidades
-employer | n | employer | صاحب الشغل | der Arbeitgeber, Arbeitgeber | de werkgever, werkgevers | el empleador, empleadores
-contract | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | el contrato, contratos
-unemployed | adj | unemployed | عاطل | arbeitslos | werkloos | en paro
+application | n | application | طلب تقديم | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | en ansökan, ansökningar
+apply | v | to apply | يقدّم على | sich bewerben | solliciteren | söka
+cv | n | CV | سي في | der Lebenslauf, Lebensläufe | het cv, cv's | ett cv, cv:n
+experience | n | experience | خبرة | die Erfahrung, Erfahrungen | de ervaring, ervaringen | en erfarenhet, erfarenheter
+interview | n | job interview | انترفيو | das Vorstellungsgespräch, Vorstellungsgespräche | het sollicitatiegesprek, sollicitatiegesprekken | en anställningsintervju, anställningsintervjuer
+position | n | position, post | وظيفة | die Stelle, Stellen | de functie, functies | en tjänst, tjänster
+skill | n | skill | مهارة | die Fähigkeit, Fähigkeiten | de vaardigheid, vaardigheden | en färdighet, färdigheter
+employer | n | employer | صاحب الشغل | der Arbeitgeber, Arbeitgeber | de werkgever, werkgevers | en arbetsgivare, arbetsgivare
+contract | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | ett kontrakt, kontrakt
+unemployed | adj | unemployed | عاطل | arbeitslos | werkloos | arbetslös
 """,
         "sentences": """
-I am applying for a job that suits me. | بقدّم على شغلانة تناسبني. | Ich bewerbe mich um eine Stelle, die zu mir passt. | Ik solliciteer naar een functie die bij me past. | Solicito un puesto que me va bien.
-The man who interviewed me was very friendly. | الراجل اللي عمل معايا الانترفيو كان لطيف جدًا. | Der Mann, der mich interviewt hat, war sehr freundlich. | De man die me interviewde, was heel vriendelijk. | El hombre que me entrevistó fue muy amable.
-This is the contract that I signed. | ده العقد اللي مضيته. | Das ist der Vertrag, den ich unterschrieben habe. | Dit is het contract dat ik heb ondertekend. | Este es el contrato que firmé.
+I am applying for a job that suits me. | بقدّم على شغلانة تناسبني. | Ich bewerbe mich um eine Stelle, die zu mir passt. | Ik solliciteer naar een functie die bij me past. | Jag söker en tjänst som passar mig.
+The man who interviewed me was very friendly. | الراجل اللي عمل معايا الانترفيو كان لطيف جدًا. | Der Mann, der mich interviewt hat, war sehr freundlich. | De man die me interviewde, was heel vriendelijk. | Mannen som intervjuade mig var mycket vänlig.
+This is the contract that I signed. | ده العقد اللي مضيته. | Das ist der Vertrag, den ich unterschrieben habe. | Dit is het contract dat ik heb ondertekend. | Det här är kontraktet som jag skrev under.
 """,
         "grammar": {
             "de": G(("Relative clauses (nominative, accusative)", "الجمل الموصولة (فاعل ومفعول)"),
@@ -87,31 +88,31 @@ This is the contract that I signed. | ده العقد اللي مضيته. | Das
                      "ضماير الوصل في الهولندي: die لكلمات de وكل الجمع، وdat لكلمات het. والفعل بيروح للآخر: De man die me interviewde, ... Het contract dat ik heb ondertekend, ...\n\nمفيش تغيير بالحالة: die/dat زي ما هي فاعل أو مفعول. وبعد حرف جر استخدم wie للأشخاص: de collega met wie ik werk."),
                     [("De man ___ me interviewde, was aardig.", "die", "die / dat"), ("Het contract ___ ik heb ondertekend.", "dat", "die / dat"),
                      ("De functies ___ ik zoek, ...", "die", "die / dat"), ("De collega met ___ ik werk.", "wie", "wie")]),
-            "es": G(("Relative clauses with que, quien, el que", "الجمل الموصولة بـ que وquien وel que"),
-                    ("que is the all-purpose relative pronoun for people and things: El hombre que me entrevistó ... El contrato que firmé ... The word order doesn't change.\n\nAfter a preposition: el/la/los/las que or quien(es) for people: la persona con quien trabajo, la empresa en la que trabajo.",
-                     "que هو ضمير الوصل اللي ينفع لكل حاجة، أشخاص وحاجات: El hombre que me entrevistó ... El contrato que firmé ... وترتيب الكلام مش بيتغير.\n\nبعد حرف جر: el/la/los/las que أو quien(es) للأشخاص: la persona con quien trabajo، la empresa en la que trabajo."),
-                    [("El hombre ___ me entrevistó fue amable.", "que", "que"), ("La persona con ___ trabajo. (person)", "quien", "quien"),
-                     ("La empresa en ___ que trabajo. (fem.)", "la", "el/la que"), ("Este es el contrato ___ firmé.", "que", "que")]),
+            "sv": {"title": ("Relative clauses with som", "جمل الصلة بـ som"),
+ "text": ("som = who, which, that, for people and things alike: en tjänst som passar mig, mannen som intervjuade mig.\n\nWhen som is the object it can be left out: kontraktet (som) jag skrev under. When it is the subject it must stay: mannen som intervjuade mig.\n\nIn the relative clause inte goes before the verb: en kurs som inte är dyr.",
+          "som = اللي، للأشخاص والحاجات: en tjänst som passar mig (وظيفة تناسبني)، mannen som intervjuade mig (الراجل اللي عمل معايا الإنترفيو).\n\nلما som تبقى مفعول ممكن تتشال: kontraktet (som) jag skrev under (العقد اللي مضيته). ولما تبقى فاعل لازم تفضل.\n\nفي جملة الصلة inte بتيجي قبل الفعل: en kurs som inte är dyr."),
+ "exercises": [("Jag söker en tjänst ___ passar mig.", "som", "som"), ("Mannen som ___ mig var vänlig. (intervjua, past)", "intervjuade", "intervjua"),
+               ("Det är kontraktet som jag ___ under. (skriva, past)", "skrev", "skriva"), ("En kurs som ___ är dyr. (not)", "inte", "inte")]},
         },
     },
     {
         "key": "u03", "write_en": "rules for living together in a shared flat", "write_ar": "قواعد للعيشة في شقة مشتركة",
         "words": """
-flatmate | n | flatmate | شريك في السكن | der Mitbewohner, Mitbewohner | de huisgenoot, huisgenoten | el compañero de piso
-rule | n | rule | قاعدة | die Regel, Regeln | de regel, regels | la norma, normas
-noise | n | noise | دوشة | der Lärm | het lawaai | el ruido
-clean | v | to clean | ينضّف | putzen | schoonmaken | limpiar
-rubbish | n | rubbish | زبالة | der Müll | het afval | la basura
-share | v | to share | يشارك، يقسم | teilen | delen | compartir
-respect | v | to respect | يحترم | respektieren | respecteren | respetar
-complain | v | to complain | يشتكي | sich beschweren | klagen | quejarse
-conflict | n | conflict | خلاف | der Konflikt, Konflikte | het conflict, conflicten | el conflicto, conflictos
-let | v | to let, to have (something done) | يخلّي | lassen | laten | dejar
+flatmate | n | flatmate | شريك في السكن | der Mitbewohner, Mitbewohner | de huisgenoot, huisgenoten | en rumskamrat, rumskamrater
+rule | n | rule | قاعدة | die Regel, Regeln | de regel, regels | en regel, regler
+noise | n | noise | دوشة | der Lärm | het lawaai | ett oväsen
+clean | v | to clean | ينضّف | putzen | schoonmaken | städa
+rubbish | n | rubbish | زبالة | der Müll | het afval | sopor
+share | v | to share | يشارك، يقسم | teilen | delen | dela
+respect | v | to respect | يحترم | respektieren | respecteren | respektera
+complain | v | to complain | يشتكي | sich beschweren | klagen | klaga
+conflict | n | conflict | خلاف | der Konflikt, Konflikte | het conflict, conflicten | en konflikt, konflikter
+let | v | to let, to have (something done) | يخلّي | lassen | laten | låta
 """,
         "sentences": """
-That is the flatmate with whom I share the kitchen. | ده الشريك اللي بقسم معاه المطبخ. | Das ist der Mitbewohner, mit dem ich die Küche teile. | Dat is de huisgenoot met wie ik de keuken deel. | Ese es el compañero de piso con quien comparto la cocina.
-I am having my bike repaired. | بصلّح العجلة (عند حد). | Ich lasse mein Fahrrad reparieren. | Ik laat mijn fiets repareren. | Llevo mi bici a reparar.
-The neighbours complain about the noise. | الجيران بيشتكوا من الدوشة. | Die Nachbarn beschweren sich über den Lärm. | De buren klagen over het lawaai. | Los vecinos se quejan del ruido.
+That is the flatmate with whom I share the kitchen. | ده الشريك اللي بقسم معاه المطبخ. | Das ist der Mitbewohner, mit dem ich die Küche teile. | Dat is de huisgenoot met wie ik de keuken deel. | Det är rumskamraten som jag delar köket med.
+I am having my bike repaired. | بصلّح العجلة (عند حد). | Ich lasse mein Fahrrad reparieren. | Ik laat mijn fiets repareren. | Jag låter reparera min cykel.
+The neighbours complain about the noise. | الجيران بيشتكوا من الدوشة. | Die Nachbarn beschweren sich über den Lärm. | De buren klagen over het lawaai. | Grannarna klagar på oväsendet.
 """,
         "grammar": {
             "de": G(("Relative clauses with prepositions; lassen", "الجمل الموصولة مع حروف الجر؛ lassen"),
@@ -124,31 +125,31 @@ The neighbours complain about the noise. | الجيران بيشتكوا من ا
                      "مع الأشخاص: حرف الجر + wie: de huisgenoot met wie ik deel. ومع الحاجات: waar + حرف الجر: het huis waarin ik woon، de regels waarover we praten.\n\nlaten = يخلّي أو يخلّي حد يعمل: Ik laat mijn fiets repareren. Laat me met rust! = سيبني في حالي.\n\nklagen over = يشتكي من."),
                     [("De huisgenoot met ___ ik de keuken deel.", "wie", "wie"), ("Het huis ___ ik woon. (in which)", "waarin", "waar + in"),
                      ("Ik ___ mijn fiets repareren.", "laat", "laten"), ("De buren klagen ___ het lawaai.", "over", "over")]),
-            "es": G(("Prepositions + relative pronouns; dejar", "حروف الجر مع ضماير الوصل؛ dejar"),
-                    ("Preposition + el/la/los/las que (things or people) or quien (people): la cocina en la que cocino, el compañero con quien vivo.\n\ndejar + infinitive = to let: Déjame pensar. To have something done, Spanish often just uses the verb or llevar a: Llevo mi bici a reparar.\n\nquejarse de = to complain about: Se quejan del ruido.",
-                     "حرف جر + el/la/los/las que (حاجات أو أشخاص) أو quien (أشخاص): la cocina en la que cocino، el compañero con quien vivo.\n\ndejar + مصدر = يخلّي: Déjame pensar. وعشان تخلي حد يعمل حاجة، الإسباني غالبًا بيستخدم الفعل نفسه أو llevar a: Llevo mi bici a reparar.\n\nquejarse de = يشتكي من: Se quejan del ruido."),
-                    [("El compañero con ___ vivo. (person)", "quien", "quien"), ("La cocina en la ___ cocino.", "que", "que"),
-                     ("___ pensar. (tú, dejar + me)", "Déjame", "dejar"), ("Los vecinos se quejan ___ ruido.", "del", "de + el")]),
+            "sv": {"title": ("Prepositions at the end; låta", "حرف الجر في الآخر؛ låta"),
+ "text": ("In a som-clause the preposition goes to the end: rumskamraten som jag delar köket med (the flatmate I share the kitchen with). Questions do the same: Vem bor du med?\n\nlåta + infinitive = let, or have something done: Låt mig tänka. Jag låter reparera cykeln.\n\nklaga på = complain about: Grannarna klagar på oväsendet.",
+          "في جملة som حرف الجر بيروح للآخر: rumskamraten som jag delar köket med (شريك السكن اللي بشاركه المطبخ). والسؤال نفس الكلام: Vem bor du med? (ساكن مع مين؟)\n\nlåta + مصدر = يخلّي، أو يخلّي حد يعمل حاجة: Låt mig tänka (خليني أفكر). Jag låter reparera cykeln (بخليهم يصلحوا العجلة).\n\nklaga på = يشتكي من: Grannarna klagar på oväsendet."),
+ "exercises": [("Det är rumskamraten som jag delar köket ___.", "med", "med"), ("___ mig tänka. (let)", "Låt", "låta"),
+               ("Grannarna klagar ___ oväsendet.", "på", "klaga på"), ("Vem bor du ___?", "med", "med")]},
         },
     },
     {
         "key": "u04", "write_en": "what you spend money on and how you save", "write_ar": "بتصرف فلوسك على إيه وبتحوّش إزاي",
         "words": """
-spend | v | to spend (money) | يصرف | ausgeben | uitgeven | gastar
-save | v | to save (money) | يحوّش | sparen | sparen | ahorrar
-account | n | bank account | حساب بنكي | das Konto, Konten | de rekening, rekeningen | la cuenta bancaria
-debt | n | debt | دين | die Schulden | de schuld, schulden | la deuda, deudas
-receipt | n | receipt | إيصال | die Quittung, Quittungen | de bon, bonnen | el recibo, recibos
-offer | n | offer, deal | عرض | das Angebot, Angebote | de aanbieding, aanbiedingen | la oferta, ofertas
-customer | n | customer | زبون | der Kunde, Kunden | de klant, klanten | el cliente, clientes
-consumer | n | consumer | مستهلك | der Verbraucher, Verbraucher | de consument, consumenten | el consumidor, consumidores
-exchange | v | to exchange (goods) | يبدّل، يرجّع | umtauschen | ruilen | cambiar
-expensive_b1 | adj | costly, valuable | قيّم، غالي | wertvoll | waardevol | valioso
+spend | v | to spend (money) | يصرف | ausgeben | uitgeven | lägga ut
+save | v | to save (money) | يحوّش | sparen | sparen | spara
+account | n | bank account | حساب بنكي | das Konto, Konten | de rekening, rekeningen | ett bankkonto, bankkonton
+debt | n | debt | دين | die Schulden | de schuld, schulden | en skuld, skulder
+receipt | n | receipt | إيصال | die Quittung, Quittungen | de bon, bonnen | ett kvitto, kvitton
+offer | n | offer, deal | عرض | das Angebot, Angebote | de aanbieding, aanbiedingen | ett erbjudande, erbjudanden
+customer | n | customer | زبون | der Kunde, Kunden | de klant, klanten | en kund, kunder
+consumer | n | consumer | مستهلك | der Verbraucher, Verbraucher | de consument, consumenten | en konsument, konsumenter
+exchange | v | to exchange (goods) | يبدّل، يرجّع | umtauschen | ruilen | byta
+expensive_b1 | adj | costly, valuable | قيّم، غالي | wertvoll | waardevol | värdefull
 """,
         "sentences": """
-The product can be exchanged. | المنتج ممكن يتبدّل. | Das Produkt kann umgetauscht werden. | Het product kan worden geruild. | El producto se puede cambiar.
-I spend too much money on clothes. | بصرف فلوس كتير أوي على الهدوم. | Ich gebe zu viel Geld für Kleidung aus. | Ik geef te veel geld uit aan kleding. | Gasto demasiado dinero en ropa.
-The customer wants to speak to the manager. | الزبون عايز يكلم المدير. | Der Kunde möchte mit dem Chef sprechen. | De klant wil de manager spreken. | El cliente quiere hablar con el gerente.
+The product can be exchanged. | المنتج ممكن يتبدّل. | Das Produkt kann umgetauscht werden. | Het product kan worden geruild. | Produkten kan bytas.
+I spend too much money on clothes. | بصرف فلوس كتير أوي على الهدوم. | Ich gebe zu viel Geld für Kleidung aus. | Ik geef te veel geld uit aan kleding. | Jag lägger ut för mycket pengar på kläder.
+The customer wants to speak to the manager. | الزبون عايز يكلم المدير. | Der Kunde möchte mit dem Chef sprechen. | De klant wil de manager spreken. | Kunden vill prata med chefen.
 """,
         "grammar": {
             "de": G(("Passive with modal verbs; n-declension", "المجهول مع أفعال الوجه؛ تصريف n"),
@@ -161,31 +162,31 @@ The customer wants to speak to the manager. | الزبون عايز يكلم ا�
                      "فعل وجه + worden + اسم المفعول (الترتيبين ينفعوا في الآخر): Het product kan worden geruild / kan geruild worden. De rekening moet worden betaald.\n\nالأسماء الهولندية مش بتتصرف: de klant، met de klant.\n\nيصرف على = uitgeven aan: Ik geef te veel geld uit aan kleding."),
                     [("Het product kan worden ___. (ruilen)", "geruild", "ruilen"), ("De rekening ___ worden betaald.", "moet", "moeten"),
                      ("Ik geef te veel geld uit ___ kleding.", "aan", "aan"), ("Ik geef te veel geld ___.", "uit", "uitgeven")]),
-            "es": G(("Passive with se and poder; gastar en", "المجهول بـ se مع poder؛ gastar en"),
-                    ("With modal verbs the passive se goes before the modal or attaches to the infinitive: El producto se puede cambiar = puede cambiarse. La factura se tiene que pagar.\n\nThe ser passive exists but is formal: La factura fue pagada.\n\nspend on = gastar en: Gasto demasiado dinero en ropa.",
-                     "مع أفعال الوجه، se بتاعة المجهول بتيجي قبل الفعل أو بتتلزق في المصدر: El producto se puede cambiar = puede cambiarse. La factura se tiene que pagar.\n\nالمجهول بـ ser موجود بس رسمي: La factura fue pagada.\n\nيصرف على = gastar en: Gasto demasiado dinero en ropa."),
-                    [("El producto ___ puede cambiar.", "se", "se"), ("Gasto mucho dinero ___ ropa.", "en", "en"),
-                     ("La factura fue ___. (pagar)", "pagada", "pagar"), ("Quiero ___ dinero. (save)", "ahorrar", "ahorrar")]),
+            "sv": {"title": ("Passive with modal verbs", "المبني للمجهول مع الأفعال المساعدة"),
+ "text": ("After a modal verb the passive is infinitive + s: Produkten kan bytas (can be exchanged). Det måste göras i dag.\n\nPresent passive ends in -s (often -as or -s after -r is dropped): byts, köps, görs, skrivs.\n\nlägga ut pengar på = spend money on: Jag lägger ut för mycket pengar på kläder.",
+          "بعد الفعل المساعد المجهول = مصدر + s: Produkten kan bytas (المنتج ممكن يتبدل). Det måste göras i dag (لازم يتعمل النهارده).\n\nالمضارع المجهول بيخلص بـ ‎-s: byts، köps، görs، skrivs.\n\nlägga ut pengar på = يصرف فلوس على: Jag lägger ut för mycket pengar på kläder."),
+ "exercises": [("Produkten kan ___. (byta, passive)", "bytas", "byta"), ("Det måste ___ i dag. (göra, passive)", "göras", "göra"),
+               ("Jag lägger ut för mycket pengar ___ kläder.", "på", "på"), ("Kunden vill prata ___ chefen.", "med", "med")]},
         },
     },
     {
         "key": "u05", "write_en": "an environmental problem in your city and what could be done", "write_ar": "مشكلة بيئية في مدينتك وممكن يتعمل إيه",
         "words": """
-environment | n | environment | البيئة | die Umwelt | het milieu | el medio ambiente
-nature | n | nature | الطبيعة | die Natur | de natuur | la naturaleza
-climate | n | climate | المناخ | das Klima | het klimaat | el clima
-energy | n | energy | طاقة | die Energie, Energien | de energie | la energía, energías
-pollution | n | pollution | تلوث | die Verschmutzung | de vervuiling | la contaminación
-protect | v | to protect | يحمي | schützen | beschermen | proteger
-recycle | v | to recycle | يعيد التدوير | recyceln | recyclen | reciclar
-tree | n | tree | شجرة | der Baum, Bäume | de boom, bomen | el árbol, árboles
-waste_v | v | to waste | يهدر | verschwenden | verspillen | desperdiciar
-future | n | future | المستقبل | die Zukunft | de toekomst | el futuro
+environment | n | environment | البيئة | die Umwelt | het milieu | en miljö
+nature | n | nature | الطبيعة | die Natur | de natuur | en natur
+climate | n | climate | المناخ | das Klima | het klimaat | ett klimat
+energy | n | energy | طاقة | die Energie, Energien | de energie | en energi
+pollution | n | pollution | تلوث | die Verschmutzung | de vervuiling | en förorening, föroreningar
+protect | v | to protect | يحمي | schützen | beschermen | skydda
+recycle | v | to recycle | يعيد التدوير | recyceln | recyclen | återvinna
+tree | n | tree | شجرة | der Baum, Bäume | de boom, bomen | ett träd, träd
+waste_v | v | to waste | يهدر | verschwenden | verspillen | slösa
+future | n | future | المستقبل | die Zukunft | de toekomst | en framtid
 """,
         "sentences": """
-Every year many trees are cut down. | كل سنة شجر كتير بيتقطع. | Jedes Jahr werden viele Bäume gefällt. | Elk jaar worden veel bomen gekapt. | Cada año se talan muchos árboles.
-The climate is getting warmer. | المناخ بيسخن. | Das Klima wird wärmer. | Het klimaat wordt warmer. | El clima se está volviendo más cálido.
-We must protect nature. | لازم نحمي الطبيعة. | Wir müssen die Natur schützen. | We moeten de natuur beschermen. | Tenemos que proteger la naturaleza.
+Every year many trees are cut down. | كل سنة شجر كتير بيتقطع. | Jedes Jahr werden viele Bäume gefällt. | Elk jaar worden veel bomen gekapt. | Varje år huggs många träd ner.
+The climate is getting warmer. | المناخ بيسخن. | Das Klima wird wärmer. | Het klimaat wordt warmer. | Klimatet blir varmare.
+We must protect nature. | لازم نحمي الطبيعة. | Wir müssen die Natur schützen. | We moeten de natuur beschermen. | Vi måste skydda naturen.
 """,
         "grammar": {
             "de": G(("The passive in all tenses; werden as main verb", "المجهول في كل الأزمنة؛ werden كفعل أساسي"),
@@ -198,31 +199,31 @@ We must protect nature. | لازم نحمي الطبيعة. | Wir müssen die Na
                      "المضارع: Er worden bomen gekapt. الماضي: Er werden bomen gekapt. والـ perfect: Er zijn bomen gekapt (الهولندي بيشيل geworden في المجهول التام). والفاعل: door: door de gemeente.\n\nworden = يبقى: Het klimaat wordt warmer. Hij is leraar geworden.\n\nمع فاعل غير محدد الهولندي بيحب er: Er worden veel bomen gekapt."),
                     [("Elk jaar ___ veel bomen gekapt.", "worden", "worden"), ("Vorig jaar ___ veel bomen gekapt.", "werden", "worden"),
                      ("De bomen zijn gekapt ___ de gemeente.", "door", "door"), ("Het klimaat ___ warmer.", "wordt", "worden")]),
-            "es": G(("Passive se, ser + participle; volverse", "المجهول بـ se وser + اسم المفعول؛ volverse"),
-                    ("Everyday passive: se + verb agreeing with the thing: Se talan muchos árboles. Se recicla el plástico.\n\nFormal passive: ser + participle (agreeing) + por: Los árboles fueron talados por la empresa.\n\nTo become: hacerse, ponerse, volverse: El clima se vuelve más cálido. Se hizo profesor.",
-                     "المجهول اليومي: se + فعل بيطابق الحاجة: Se talan muchos árboles. Se recicla el plástico.\n\nالمجهول الرسمي: ser + اسم المفعول (مطابق) + por: Los árboles fueron talados por la empresa.\n\nيبقى: hacerse، ponerse، volverse: El clima se vuelve más cálido. Se hizo profesor."),
-                    [("___ talan muchos árboles.", "Se", "se"), ("Los árboles fueron ___ por la empresa. (talar)", "talados", "talar"),
-                     ("Tenemos que ___ la naturaleza.", "proteger", "proteger"), ("El clima se ___ más cálido. (volver)", "vuelve", "volverse")]),
+            "sv": {"title": ("The passive in all tenses; bli", "المجهول في كل الأزمنة؛ bli"),
+ "text": ("Swedish has two passives. The -s passive is common in writing and for general facts: Varje år huggs många träd ner. Past: höggs. Perfect: har huggits.\n\nbli + past participle stresses a change or one event: Huset blev sålt. Träden blir fällda.\n\nbli on its own = become: Klimatet blir varmare.",
+          "السويدي فيه طريقتين للمجهول. ‎-s شائعة في الكتابة والحقايق العامة: Varje år huggs många träd ner (كل سنة شجر كتير بيتقطع). الماضي: höggs. التام: har huggits.\n\nbli + اسم المفعول بتركّز على تغيير أو حدث واحد: Huset blev sålt (البيت اتباع).\n\nوbli لوحدها = يبقى/يصير: Klimatet blir varmare (الجو بيبقى أدفى)."),
+ "exercises": [("Varje år ___ många träd ner. (hugga, passive)", "huggs", "hugga"), ("Klimatet ___ varmare. (become)", "blir", "bli"),
+               ("Vi måste ___ naturen. (protect)", "skydda", "skydda"), ("Huset ___ sålt förra året. (bli, past)", "blev", "bli")]},
         },
     },
     {
         "key": "u06", "write_en": "a piece of news you read recently and what you think of it", "write_ar": "خبر قريته قريب ورأيك فيه",
         "words": """
-news | n | news | أخبار | die Nachrichten | het nieuws | las noticias
-article | n | article | مقالة | der Artikel, Artikel | het artikel, artikelen | el artículo, artículos
-report | v | to report | يبلّغ، يغطّي (خبر) | berichten | berichten | informar
-journalist | n | journalist | صحفي | der Journalist, Journalisten | de journalist, journalisten | el periodista, periodistas
-opinion | n | opinion | رأي | die Meinung, Meinungen | de mening, meningen | la opinión, opiniones
-claim | v | to claim | يدّعي | behaupten | beweren | afirmar
-although | conj | although | رغم إن | obwohl | hoewel | aunque
-nevertheless | adv | nevertheless | ومع ذلك | trotzdem | toch | sin embargo
-true | adj | true | حقيقي، صح | wahr | waar | verdadero
-source | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | la fuente, fuentes
+news | n | news | أخبار | die Nachrichten | het nieuws | nyheter
+article | n | article | مقالة | der Artikel, Artikel | het artikel, artikelen | en artikel, artiklar
+report | v | to report | يبلّغ، يغطّي (خبر) | berichten | berichten | rapportera
+journalist | n | journalist | صحفي | der Journalist, Journalisten | de journalist, journalisten | en journalist, journalister
+opinion | n | opinion | رأي | die Meinung, Meinungen | de mening, meningen | en åsikt, åsikter
+claim | v | to claim | يدّعي | behaupten | beweren | påstå
+although | conj | although | رغم إن | obwohl | hoewel | fast
+nevertheless | adv | nevertheless | ومع ذلك | trotzdem | toch | ändå
+true | adj | true | حقيقي، صح | wahr | waar | sann
+source | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | en källa, källor
 """,
         "sentences": """
-The journalist says that the news is true. | الصحفي بيقول إن الخبر صح. | Der Journalist sagt, die Nachricht sei wahr. | De journalist zegt dat het nieuws waar is. | El periodista dice que la noticia es verdadera.
-Although it was late, I read the article. | رغم إن الوقت كان متأخر، قريت المقالة. | Obwohl es spät war, habe ich den Artikel gelesen. | Hoewel het laat was, heb ik het artikel gelezen. | Aunque era tarde, leí el artículo.
-It was raining; nevertheless we went out. | كانت بتمطر؛ ومع ذلك خرجنا. | Es regnete; trotzdem sind wir hinausgegangen. | Het regende; toch zijn we naar buiten gegaan. | Llovía; sin embargo, salimos.
+The journalist says that the news is true. | الصحفي بيقول إن الخبر صح. | Der Journalist sagt, die Nachricht sei wahr. | De journalist zegt dat het nieuws waar is. | Journalisten säger att nyheten är sann.
+Although it was late, I read the article. | رغم إن الوقت كان متأخر، قريت المقالة. | Obwohl es spät war, habe ich den Artikel gelesen. | Hoewel het laat was, heb ik het artikel gelezen. | Fast det var sent läste jag artikeln.
+It was raining; nevertheless we went out. | كانت بتمطر؛ ومع ذلك خرجنا. | Es regnete; trotzdem sind wir hinausgegangen. | Het regende; toch zijn we naar buiten gegaan. | Det regnade; ändå gick vi ut.
 """,
         "grammar": {
             "de": G(("obwohl vs. trotzdem; indirect speech (intro)", "obwohl ولا trotzdem؛ الكلام المنقول (مقدمة)"),
@@ -235,31 +236,31 @@ It was raining; nevertheless we went out. | كانت بتمطر؛ ومع ذلك 
                      "hoewel (رغم إن) بتبعت الفعل للآخر: Hoewel het laat was, ... وtoch (ومع ذلك) ظرف وبعده الفعل: Het regende; toch zijn we gegaan.\n\nالهولندي مفيهوش صيغة خاصة للكلام المنقول: Hij zegt dat het nieuws waar is. وVolgens de krant ... = حسب الجرنال."),
                     [("___ het laat was, las ik het artikel.", "Hoewel", "hoewel / toch"), ("Het regende; ___ gingen we naar buiten.", "toch", "hoewel / toch"),
                      ("Hij zegt ___ het waar is.", "dat", "dat"), ("___ de krant is het waar. (according to)", "Volgens", "volgens")]),
-            "es": G(("aunque, sin embargo; reported speech", "aunque وsin embargo؛ الكلام المنقول"),
-                    ("aunque + indicative = although (a fact): Aunque era tarde, leí el artículo. sin embargo = nevertheless, between sentences.\n\nReported speech shifts tenses after a past verb: Dice que es verdad → Dijo que era verdad. Dijo que vendría.",
-                     "aunque + indicativo = رغم إن (حقيقة): Aunque era tarde, leí el artículo. وsin embargo = ومع ذلك، بين الجمل.\n\nالكلام المنقول بيغير الزمن بعد فعل ماضي: Dice que es verdad ← Dijo que era verdad. Dijo que vendría."),
-                    [("___ era tarde, leí el artículo.", "Aunque", "aunque"), ("Llovía; sin ___, salimos.", "embargo", "sin embargo"),
-                     ("Dijo que ___ verdad. (ser, past)", "era", "ser"), ("Dijo que ___ mañana. (venir, conditional)", "vendría", "venir")]),
+            "sv": {"title": ("fast vs. ändå; reporting with att", "fast مقابل ändå؛ النقل بـ att"),
+ "text": ("fast (or fastän) = although, starts a subordinate clause: Fast det var sent läste jag artikeln.\n\nändå = nevertheless, is an adverb: Det regnade; ändå gick vi ut. After ändå at the start, the verb comes second: Ändå gick vi ut.\n\nReported speech needs no special verb form, just att: Journalisten säger att nyheten är sann.",
+          "fast (أو fastän) = رغم إن، بتبدأ جملة تابعة: Fast det var sent läste jag artikeln (رغم إن الوقت كان متأخر قريت المقالة).\n\nändå = ومع ذلك، ظرف: Det regnade; ändå gick vi ut. ولو بدأت بيها الجملة الفعل بييجي تاني: Ändå gick vi ut.\n\nالكلام المنقول مش محتاج صيغة خاصة، بس att: Journalisten säger att nyheten är sann."),
+ "exercises": [("___ det var sent läste jag artikeln. (although)", "Fast", "fast"), ("Det regnade; ___ gick vi ut. (nevertheless)", "ändå", "ändå"),
+               ("Han säger ___ nyheten är sann.", "att", "att"), ("Ändå ___ vi ut. (gå, past)", "gick", "gå")]},
         },
     },
     {
         "key": "u07", "write_en": "how the health system works in your country", "write_ar": "النظام الصحي في بلدك شغال إزاي",
         "words": """
-health_insurance | n | health insurance | تأمين صحي | die Krankenversicherung | de zorgverzekering | el seguro médico
-hospital | n | hospital | مستشفى | das Krankenhaus, Krankenhäuser | het ziekenhuis, ziekenhuizen | el hospital, hospitales
-patient | n | patient | مريض | der Patient, Patienten | de patiënt, patiënten | el paciente, pacientes
-prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | la receta, recetas
-treatment | n | treatment | علاج | die Behandlung, Behandlungen | de behandeling, behandelingen | el tratamiento, tratamientos
-emergency | n | emergency | طوارئ | der Notfall, Notfälle | het noodgeval, noodgevallen | la emergencia, emergencias
-nurse | n | nurse | ممرض | die Pflegekraft, Pflegekräfte | de verpleegkundige, verpleegkundigen | el enfermero, enfermeros
-avoid | v | to avoid | يتجنّب | vermeiden | vermijden | evitar
-in_order_to | conj | in order to | عشان (هدف) | um ... zu | om ... te | para
-so_that | conj | so that | عشان (يحصل كذا) | damit | zodat | para que
+health_insurance | n | health insurance | تأمين صحي | die Krankenversicherung | de zorgverzekering | en sjukförsäkring
+hospital | n | hospital | مستشفى | das Krankenhaus, Krankenhäuser | het ziekenhuis, ziekenhuizen | ett sjukhus, sjukhus
+patient | n | patient | مريض | der Patient, Patienten | de patiënt, patiënten | en patient, patienter
+prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | ett recept på medicin
+treatment | n | treatment | علاج | die Behandlung, Behandlungen | de behandeling, behandelingen | en behandling, behandlingar
+emergency | n | emergency | طوارئ | der Notfall, Notfälle | het noodgeval, noodgevallen | en nödsituation, nödsituationer
+nurse | n | nurse | ممرض | die Pflegekraft, Pflegekräfte | de verpleegkundige, verpleegkundigen | en sjuksköterska, sjuksköterskor
+avoid | v | to avoid | يتجنّب | vermeiden | vermijden | undvika
+in_order_to | conj | in order to | عشان (هدف) | um ... zu | om ... te | för att
+so_that | conj | so that | عشان (يحصل كذا) | damit | zodat | så att
 """,
         "sentences": """
-I go to the doctor in order to get a prescription. | بروح للدكتور عشان آخد روشتة. | Ich gehe zum Arzt, um ein Rezept zu bekommen. | Ik ga naar de dokter om een recept te krijgen. | Voy al médico para conseguir una receta.
-It is important to have health insurance. | مهم يكون عندك تأمين صحي. | Es ist wichtig, eine Krankenversicherung zu haben. | Het is belangrijk om een zorgverzekering te hebben. | Es importante tener seguro médico.
-The nurse explains it so that the patient understands. | الممرضة بتشرح عشان المريض يفهم. | Die Pflegekraft erklärt es, damit der Patient es versteht. | De verpleegkundige legt het uit, zodat de patiënt het begrijpt. | La enfermera lo explica para que el paciente lo entienda.
+I go to the doctor in order to get a prescription. | بروح للدكتور عشان آخد روشتة. | Ich gehe zum Arzt, um ein Rezept zu bekommen. | Ik ga naar de dokter om een recept te krijgen. | Jag går till läkaren för att få ett recept.
+It is important to have health insurance. | مهم يكون عندك تأمين صحي. | Es ist wichtig, eine Krankenversicherung zu haben. | Het is belangrijk om een zorgverzekering te hebben. | Det är viktigt att ha en sjukförsäkring.
+The nurse explains it so that the patient understands. | الممرضة بتشرح عشان المريض يفهم. | Die Pflegekraft erklärt es, damit der Patient es versteht. | De verpleegkundige legt het uit, zodat de patiënt het begrijpt. | Sjuksköterskan förklarar så att patienten förstår.
 """,
         "grammar": {
             "de": G(("zu + infinitive; um ... zu and damit", "zu + مصدر؛ um ... zu وdamit"),
@@ -272,31 +273,31 @@ The nurse explains it so that the patient understands. | الممرضة بتشر
                      "الهولندي بيحط te قبل المصدر في الآخر، وغالبًا مع om: Het is belangrijk om een verzekering te hebben. والهدف: om ... te لما الفاعل واحد: Ik ga naar de dokter om een recept te krijgen.\n\nلما الفاعل مختلف: zodat + الفعل في الآخر: ..., zodat de patiënt het begrijpt.\n\nالأفعال المنفصلة: op te bellen."),
                     [("Het is belangrijk om een verzekering ___ hebben.", "te", "te"), ("Ik ga naar de dokter ___ een recept te krijgen.", "om", "om ... te"),
                      ("Ze legt het uit, ___ hij het begrijpt.", "zodat", "zodat"), ("Vergeet niet me op ___ bellen.", "te", "te")]),
-            "es": G(("para + infinitive and para que + subjunctive", "para + مصدر وpara que + subjuntivo"),
-                    ("Same subject: para + infinitive: Voy al médico para conseguir una receta.\n\nDifferent subject: para que + present subjunctive: Lo explica para que el paciente lo entienda. Subjunctive: -ar verbs take -e endings, -er/-ir verbs take -a endings: hable, entienda, viva.\n\nEs importante + infinitive: Es importante tener seguro.",
-                     "نفس الفاعل: para + مصدر: Voy al médico para conseguir una receta.\n\nفاعل مختلف: para que + المضارع الـ subjuntivo: Lo explica para que el paciente lo entienda. الـ subjuntivo: أفعال ‎-ar بتاخد نهايات ‎-e، وأفعال ‎-er/-ir بتاخد ‎-a: hable، entienda، viva.\n\nEs importante + مصدر: Es importante tener seguro."),
-                    [("Voy al médico ___ conseguir una receta.", "para", "para"), ("Lo explica para que el paciente lo ___. (entender)", "entienda", "entender"),
-                     ("Habla despacio para que yo ___. (comprender)", "comprenda", "comprender"), ("Es importante ___ seguro. (tener)", "tener", "tener")]),
+            "sv": {"title": ("för att and så att", "för att وså att"),
+ "text": ("för att + infinitive = in order to: Jag går till läkaren för att få ett recept.\n\nså att + clause = so that: Hon förklarar så att patienten förstår.\n\natt + infinitive after adjectives: Det är viktigt att ha en försäkring. Det är svårt att förstå.",
+          "för att + مصدر = عشان: Jag går till läkaren för att få ett recept (بروح للدكتور عشان آخد روشتة).\n\nså att + جملة = بحيث: Hon förklarar så att patienten förstår (بتشرح بحيث المريض يفهم).\n\natt + مصدر بعد الصفات: Det är viktigt att ha en försäkring (مهم يكون عندك تأمين)."),
+ "exercises": [("Jag går till läkaren för ___ få ett recept.", "att", "för att"), ("Hon förklarar ___ att patienten förstår.", "så", "så att"),
+               ("Det är viktigt ___ ha en försäkring.", "att", "att"), ("Vi måste ___ stress. (avoid)", "undvika", "undvika")]},
         },
     },
     {
         "key": "u08", "write_en": "a film, concert or exhibition you saw and what had happened before", "write_ar": "فيلم أو حفلة أو معرض شفته وإيه اللي حصل قبلها",
         "words": """
-art | n | art | فن | die Kunst | de kunst | el arte
-exhibition | n | exhibition | معرض | die Ausstellung, Ausstellungen | de tentoonstelling, tentoonstellingen | la exposición, exposiciones
-painting | n | painting (picture) | لوحة | das Gemälde, Gemälde | de schilderij-tentoonstelling | la pintura, pinturas
-artist | n | artist | فنان | der Künstler, Künstler | de kunstenaar, kunstenaars | el artista, artistas
-concert | n | concert | حفلة موسيقية | das Konzert, Konzerte | het concert, concerten | el concierto, conciertos
-theatre | n | theatre | مسرح | das Theater, Theater | het theater, theaters | el teatro, teatros
-audience | n | audience | الجمهور | das Publikum | het publiek | el público
-after_conj | conj | after (doing) | بعد ما | nachdem | nadat | después de que
-before_conj | conj | before (doing) | قبل ما | bevor | voordat | antes de que
-famous | adj | famous | مشهور | berühmt | beroemd | famoso
+art | n | art | فن | die Kunst | de kunst | en konst
+exhibition | n | exhibition | معرض | die Ausstellung, Ausstellungen | de tentoonstelling, tentoonstellingen | en utställning, utställningar
+painting | n | painting (picture) | لوحة | das Gemälde, Gemälde | de schilderij-tentoonstelling | en målning, målningar
+artist | n | artist | فنان | der Künstler, Künstler | de kunstenaar, kunstenaars | en konstnär, konstnärer
+concert | n | concert | حفلة موسيقية | das Konzert, Konzerte | het concert, concerten | en konsert, konserter
+theatre | n | theatre | مسرح | das Theater, Theater | het theater, theaters | en teater, teatrar
+audience | n | audience | الجمهور | das Publikum | het publiek | en publik
+after_conj | conj | after (doing) | بعد ما | nachdem | nadat | efter att
+before_conj | conj | before (doing) | قبل ما | bevor | voordat | innan
+famous | adj | famous | مشهور | berühmt | beroemd | berömd
 """,
         "sentences": """
-After we had eaten, we went to the concert. | بعد ما كنا أكلنا، رحنا الحفلة. | Nachdem wir gegessen hatten, gingen wir ins Konzert. | Nadat we hadden gegeten, gingen we naar het concert. | Después de que habíamos comido, fuimos al concierto.
-Before the exhibition opened, many people were waiting. | قبل ما المعرض يفتح، ناس كتير كانوا مستنيين. | Bevor die Ausstellung öffnete, warteten viele Leute. | Voordat de tentoonstelling openging, wachtten veel mensen. | Antes de que abriera la exposición, mucha gente esperaba.
-The artist is very famous. | الفنان مشهور جدًا. | Der Künstler ist sehr berühmt. | De kunstenaar is heel beroemd. | El artista es muy famoso.
+After we had eaten, we went to the concert. | بعد ما كنا أكلنا، رحنا الحفلة. | Nachdem wir gegessen hatten, gingen wir ins Konzert. | Nadat we hadden gegeten, gingen we naar het concert. | Efter att vi hade ätit gick vi på konserten.
+Before the exhibition opened, many people were waiting. | قبل ما المعرض يفتح، ناس كتير كانوا مستنيين. | Bevor die Ausstellung öffnete, warteten viele Leute. | Voordat de tentoonstelling openging, wachtten veel mensen. | Innan utställningen öppnade väntade många människor.
+The artist is very famous. | الفنان مشهور جدًا. | Der Künstler ist sehr berühmt. | De kunstenaar is heel beroemd. | Konstnären är mycket berömd.
 """,
         "grammar": {
             "de": G(("Plusquamperfekt; nachdem, bevor", "الماضي الأسبق (Plusquamperfekt)؛ nachdem وbevor"),
@@ -309,31 +310,31 @@ The artist is very famous. | الفنان مشهور جدًا. | Der Künstler i
                      "had/was + اسم المفعول: We hadden gegeten. Hij was al vertrokken.\n\nnadat (بعد ما) + الماضي الأسبق والفعل في الآخر: Nadat we hadden gegeten, gingen we naar het concert. وvoordat (قبل ما): Voordat de tentoonstelling openging, wachtten veel mensen.\n\nخلي بالك: nadat/voordat أدوات ربط؛ وna/voor حروف جر: na het eten، voor het concert."),
                     [("Nadat we ___ gegeten, gingen we.", "hadden", "hebben"), ("Hij ___ al vertrokken. (past perfect)", "was", "zijn"),
                      ("___ de tentoonstelling openging, wachtten we.", "Voordat", "voordat"), ("___ het eten gingen we weg. (after, prep.)", "Na", "na")]),
-            "es": G(("Pluscuamperfecto; después de, antes de", "الماضي الأسبق؛ después de وantes de"),
-                    ("había + participle: Habíamos comido. Él ya se había ido.\n\nWith the same subject use después de / antes de + infinitive: Después de comer, fuimos al concierto. With a different subject: después de que / antes de que + verb; antes de que always takes the subjunctive: Antes de que abriera la exposición, ...",
-                     "había + اسم المفعول: Habíamos comido. Él ya se había ido.\n\nمع نفس الفاعل استخدم después de / antes de + مصدر: Después de comer, fuimos al concierto. ومع فاعل مختلف: después de que / antes de que + فعل؛ وantes de que دايمًا بتاخد subjuntivo: Antes de que abriera la exposición, ..."),
-                    [("Ya ___ comido. (nosotros)", "habíamos", "haber"), ("Después ___ comer, fuimos al concierto.", "de", "de"),
-                     ("Él ya se había ___. (ir)", "ido", "ir"), ("Antes ___ que abriera, esperábamos.", "de", "de")]),
+            "sv": {"title": ("Pluperfect; efter att and innan", "الماضي التام؛ efter att وinnan"),
+ "text": ("Pluperfect = hade + supine: Vi hade ätit (we had eaten). It shows what happened before another past event.\n\nefter att (after) and innan (before) start subordinate clauses: Efter att vi hade ätit gick vi på konserten. Innan utställningen öppnade väntade många.\n\nWhen the subordinate clause comes first, the main clause starts with the verb.",
+          "الماضي التام = hade + supinum: Vi hade ätit (كنا أكلنا). بيوضح اللي حصل قبل حدث تاني في الماضي.\n\nefter att (بعد ما) وinnan (قبل ما) بيبدأوا جمل تابعة: Efter att vi hade ätit gick vi på konserten. Innan utställningen öppnade väntade många.\n\nلما الجملة التابعة تيجي الأول، الجملة الرئيسية بتبدأ بالفعل."),
+ "exercises": [("Efter att vi ___ ätit gick vi ut.", "hade", "ha"), ("___ utställningen öppnade väntade många. (before)", "Innan", "innan"),
+               ("Vi hade ___ middag. (äta, supine)", "ätit", "äta"), ("Konstnären är mycket ___. (famous)", "berömd", "berömd")]},
         },
     },
     {
         "key": "u09", "write_en": "how you get around and the problems of traffic in your city", "write_ar": "بتتنقل إزاي ومشاكل المرور في مدينتك",
         "words": """
-traffic | n | traffic | مرور، زحمة | der Verkehr | het verkeer | el tráfico
-traffic_jam | n | traffic jam | زحمة | der Stau, Staus | de file, files | el atasco, atascos
-delay | n | delay | تأخير | die Verspätung, Verspätungen | de vertraging, vertragingen | el retraso, retrasos
-bicycle | n | bicycle | عجلة | das Fahrrad, Fahrräder | de fiets, fietsen | la bicicleta, bicicletas
-connection | n | connection (transport) | مواصلة | die Verbindung, Verbindungen | de verbinding, verbindingen | la conexión, conexiones
-public_transport | n | public transport | مواصلات عامة | die öffentlichen Verkehrsmittel | het openbaar vervoer | el transporte público
-because_of | prep | because of | بسبب | wegen | vanwege | debido a
-instead_of | prep | instead of | بدل | statt | in plaats van | en lugar de
-arrive | v | to arrive | يوصل | ankommen | aankomen | llegar
-miss | v | to miss (a train) | يفوّت | verpassen | missen | perder
+traffic | n | traffic | مرور، زحمة | der Verkehr | het verkeer | en trafik
+traffic_jam | n | traffic jam | زحمة | der Stau, Staus | de file, files | en kö, köer
+delay | n | delay | تأخير | die Verspätung, Verspätungen | de vertraging, vertragingen | en försening, förseningar
+bicycle | n | bicycle | عجلة | das Fahrrad, Fahrräder | de fiets, fietsen | en cykel, cyklar
+connection | n | connection (transport) | مواصلة | die Verbindung, Verbindungen | de verbinding, verbindingen | en förbindelse, förbindelser
+public_transport | n | public transport | مواصلات عامة | die öffentlichen Verkehrsmittel | het openbaar vervoer | kollektivtrafik
+because_of | prep | because of | بسبب | wegen | vanwege | på grund av
+instead_of | prep | instead of | بدل | statt | in plaats van | i stället för
+arrive | v | to arrive | يوصل | ankommen | aankomen | komma fram
+miss | v | to miss (a train) | يفوّت | verpassen | missen | missa
 """,
         "sentences": """
-Because of the traffic jam I missed the train. | بسبب الزحمة فوّت القطر. | Wegen des Staus habe ich den Zug verpasst. | Vanwege de file heb ik de trein gemist. | Debido al atasco perdí el tren.
-During the journey the train had a delay. | خلال الرحلة القطر اتأخر. | Während der Fahrt hatte der Zug Verspätung. | Tijdens de reis had de trein vertraging. | Durante el viaje el tren tuvo retraso.
-Instead of the car I take the bike. | بدل العربية باخد العجلة. | Statt des Autos nehme ich das Fahrrad. | In plaats van de auto neem ik de fiets. | En lugar del coche tomo la bicicleta.
+Because of the traffic jam I missed the train. | بسبب الزحمة فوّت القطر. | Wegen des Staus habe ich den Zug verpasst. | Vanwege de file heb ik de trein gemist. | På grund av kön missade jag tåget.
+During the journey the train had a delay. | خلال الرحلة القطر اتأخر. | Während der Fahrt hatte der Zug Verspätung. | Tijdens de reis had de trein vertraging. | Under resan var tåget försenat.
+Instead of the car I take the bike. | بدل العربية باخد العجلة. | Statt des Autos nehme ich das Fahrrad. | In plaats van de auto neem ik de fiets. | I stället för bilen tar jag cykeln.
 """,
         "grammar": {
             "de": G(("Genitive and genitive prepositions", "الجينيتيف وحروف الجر بتاعته"),
@@ -346,31 +347,31 @@ Instead of the car I take the bike. | بدل العربية باخد العجل�
                      "الهولندي بيستخدم حروف الجر دي من غير تغيير: vanwege de file، tijdens de reis، in plaats van de auto، ondanks de regen.\n\nmissen = يفوّت (قطر) أو يوحشه (شخص): Ik heb de trein gemist. Ik mis je. وخلي بالك: الألماني بيقول vermissen للأشخاص وverpassen للقطر."),
                     [("___ de file kwam ik te laat. (because of)", "Vanwege", "vanwege"), ("In ___ van de auto neem ik de fiets.", "plaats", "in plaats van"),
                      ("Ik heb de trein ___. (missen)", "gemist", "missen"), ("___ de regen gingen we. (despite)", "Ondanks", "ondanks")]),
-            "es": G(("debido a, durante, en lugar de, a pesar de", "debido a وdurante وen lugar de وa pesar de"),
-                    ("Spanish prepositions of cause and contrast: debido a / por (because of), durante (during), en lugar de / en vez de (instead of), a pesar de (despite). a + el = al, de + el = del: debido al atasco, en lugar del coche.\n\nperder = to miss (a train) and to lose: Perdí el tren.",
-                     "حروف الجر للسبب والمقارنة في الإسباني: debido a / por (بسبب)، durante (خلال)، en lugar de / en vez de (بدل)، a pesar de (رغم). وa + el = al، de + el = del: debido al atasco، en lugar del coche.\n\nperder = يفوّت (قطر) ويضيّع: Perdí el tren."),
-                    [("Debido ___ atasco llegué tarde.", "al", "a + el"), ("En lugar ___ coche tomo la bici.", "del", "de + el"),
-                     ("A pesar ___ la lluvia salimos.", "de", "de"), ("Ayer ___ el tren. (yo, perder)", "perdí", "perder")]),
+            "sv": {"title": ("på grund av, i stället för, under", "på grund av وi stället för وunder"),
+ "text": ("Swedish has no cases, so these prepositions simply go before the noun: på grund av kön (because of the queue), i stället för bilen (instead of the car), under resan (during the journey), trots regnet (despite the rain).\n\nWith a clause use eftersom instead of på grund av: Jag missade tåget eftersom det var kö.\n\nmissa = miss (a train), förlora = lose.",
+          "السويدي مفيهوش إعراب، فحروف الجر دي بتيجي قبل الاسم بس: på grund av kön (بسبب الزحمة)، i stället för bilen (بدل العربية)، under resan (خلال الرحلة)، trots regnet (رغم المطر).\n\nمع جملة استخدم eftersom بدل på grund av: Jag missade tåget eftersom det var kö.\n\nmissa = يفوّت (قطر)، وförlora = يخسر/يضيّع."),
+ "exercises": [("På grund av kön ___ jag tåget. (missa, past)", "missade", "missa"), ("I stället ___ bilen tar jag cykeln.", "för", "i stället för"),
+               ("___ resan var tåget försenat. (during)", "Under", "under"), ("Jag kom sent ___ det var kö. (because)", "eftersom", "eftersom")]},
         },
     },
     {
         "key": "u10", "write_en": "what you would change if you were the mayor of your city", "write_ar": "كنت هتغير إيه لو كنت محافظ مدينتك",
         "words": """
-politics | n | politics | سياسة | die Politik | de politiek | la política
-government | n | government | حكومة | die Regierung, Regierungen | de regering, regeringen | el gobierno, gobiernos
-election | n | election | انتخابات | die Wahl, Wahlen | de verkiezing, verkiezingen | las elecciones
-vote | v | to vote | ينتخب، يصوّت | wählen | stemmen | votar
-citizen | n | citizen | مواطن | der Bürger, Bürger | de burger, burgers | el ciudadano, ciudadanos
-society | n | society | مجتمع | die Gesellschaft, Gesellschaften | de samenleving, samenlevingen | la sociedad, sociedades
-law | n | law | قانون | das Gesetz, Gesetze | de wet, wetten | la ley, leyes
-right_n | n | right (entitlement) | حق | das Recht, Rechte | het recht, rechten | el derecho, derechos
-equal | adj | equal | متساوي | gleich | gelijk | igual
-the_more | conj | the more ... the more | كل ما ... كل ما | je ... desto | hoe ... hoe | cuanto más ... más
+politics | n | politics | سياسة | die Politik | de politiek | en politik
+government | n | government | حكومة | die Regierung, Regierungen | de regering, regeringen | en regering, regeringar
+election | n | election | انتخابات | die Wahl, Wahlen | de verkiezing, verkiezingen | ett val, val
+vote | v | to vote | ينتخب، يصوّت | wählen | stemmen | rösta
+citizen | n | citizen | مواطن | der Bürger, Bürger | de burger, burgers | en medborgare, medborgare
+society | n | society | مجتمع | die Gesellschaft, Gesellschaften | de samenleving, samenlevingen | ett samhälle, samhällen
+law | n | law | قانون | das Gesetz, Gesetze | de wet, wetten | en lag, lagar
+right_n | n | right (entitlement) | حق | das Recht, Rechte | het recht, rechten | en rättighet, rättigheter
+equal | adj | equal | متساوي | gleich | gelijk | lika
+the_more | conj | the more ... the more | كل ما ... كل ما | je ... desto | hoe ... hoe | ju ... desto
 """,
         "sentences": """
-If I had voted, the result would have been different. | لو كنت صوّت، النتيجة كانت هتبقى مختلفة. | Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. | Als ik had gestemd, was de uitslag anders geweest. | Si hubiera votado, el resultado habría sido diferente.
-The more people vote, the better. | كل ما الناس تصوّت أكتر، كل ما يبقى أحسن. | Je mehr Menschen wählen, desto besser. | Hoe meer mensen stemmen, hoe beter. | Cuantas más personas votan, mejor.
-All citizens have equal rights. | كل المواطنين ليهم حقوق متساوية. | Alle Bürger haben gleiche Rechte. | Alle burgers hebben gelijke rechten. | Todos los ciudadanos tienen los mismos derechos.
+If I had voted, the result would have been different. | لو كنت صوّت، النتيجة كانت هتبقى مختلفة. | Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. | Als ik had gestemd, was de uitslag anders geweest. | Om jag hade röstat hade resultatet blivit annorlunda.
+The more people vote, the better. | كل ما الناس تصوّت أكتر، كل ما يبقى أحسن. | Je mehr Menschen wählen, desto besser. | Hoe meer mensen stemmen, hoe beter. | Ju fler som röstar, desto bättre.
+All citizens have equal rights. | كل المواطنين ليهم حقوق متساوية. | Alle Bürger haben gleiche Rechte. | Alle burgers hebben gelijke rechten. | Alla medborgare har lika rättigheter.
 """,
         "grammar": {
             "de": G(("Konjunktiv II past; je ... desto", "الـ Konjunktiv II في الماضي؛ je ... desto"),
@@ -383,31 +384,31 @@ All citizens have equal rights. | كل المواطنين ليهم حقوق مت
                      "الماضي غير الحقيقي في الهولندي غالبًا بالماضي الأسبق: Als ik had gestemd, was de uitslag anders geweest. أو بـ zou: ..., zou de uitslag anders zijn geweest.\n\nكل ما ... كل ما: hoe + صيغة مقارنة ...، hoe + صيغة مقارنة: Hoe meer mensen stemmen, hoe beter. وكمان: hoe ..., des te ..."),
                     [("Als ik ___ gestemd, ...", "had", "hebben"), ("..., ___ de uitslag anders geweest.", "was", "zijn"),
                      ("___ meer mensen stemmen, hoe beter.", "Hoe", "hoe"), ("..., zou het anders zijn ___.", "geweest", "zijn")]),
-            "es": G(("Past unreal conditions; cuanto más", "الشرط غير الحقيقي في الماضي؛ cuanto más"),
-                    ("si + pluscuamperfecto de subjuntivo (hubiera + participle), then condicional compuesto (habría + participle): Si hubiera votado, el resultado habría sido diferente.\n\ncuanto más ..., más ...; cuanto + noun agrees: cuantas más personas: Cuantas más personas votan, mejor.",
-                     "si + pluscuamperfecto de subjuntivo (hubiera + اسم المفعول)، وبعدها condicional compuesto (habría + اسم المفعول): Si hubiera votado, el resultado habría sido diferente.\n\ncuanto más ...، más ...؛ وcuanto بتطابق الاسم: cuantas más personas: Cuantas más personas votan, mejor."),
-                    [("Si ___ votado, ... (yo)", "hubiera", "haber"), ("..., el resultado ___ sido diferente.", "habría", "haber"),
-                     ("___ más personas votan, mejor.", "Cuantas", "cuanto"), ("Cuanto más estudio, ___ aprendo.", "más", "más")]),
+            "sv": {"title": ("Past unreal conditions; ju ... desto", "الشرط غير الحقيقي في الماضي؛ ju ... desto"),
+ "text": ("If ... had ... would have: Om jag hade röstat, hade resultatet blivit annorlunda. Both halves use hade + supine. You can also say skulle ha: ... skulle resultatet ha blivit annorlunda.\n\nju + comparative ..., desto + comparative = the more ..., the more: Ju fler som röstar, desto bättre. Ju mer jag läser, desto mer förstår jag.",
+          "لو كان ... كان ...: Om jag hade röstat, hade resultatet blivit annorlunda (لو كنت صوّت كانت النتيجة اختلفت). الجزئين بـ hade + supinum. وممكن تقول skulle ha كمان.\n\nju + مقارنة ...، desto + مقارنة = كل ما ... كل ما: Ju fler som röstar, desto bättre (كل ما ناس أكتر صوتت كل ما أحسن)."),
+ "exercises": [("Om jag ___ röstat, hade resultatet blivit annorlunda.", "hade", "ha"), ("___ fler som röstar, desto bättre.", "Ju", "ju"),
+               ("Ju mer jag läser, ___ mer förstår jag.", "desto", "desto"), ("Alla medborgare har ___ rättigheter. (equal)", "lika", "lika")]},
         },
     },
     {
         "key": "u11", "write_en": "a person who is important to you and why", "write_ar": "شخص مهم بالنسبالك وليه",
         "words": """
-feeling | n | feeling | إحساس | das Gefühl, Gefühle | het gevoel, gevoelens | el sentimiento, sentimientos
-happy | adj | happy | مبسوط، سعيد | glücklich | gelukkig | feliz
-sad | adj | sad | زعلان | traurig | verdrietig | triste
-angry | adj | angry | متضايق، غضبان | wütend | boos | enfadado
-jealous | adj | jealous | غيران | eifersüchtig | jaloers | celoso
-trust | v | to trust | يثق | vertrauen | vertrouwen | confiar
-wait_for | v | to wait for | يستنى (حد) | warten auf | wachten op | esperar
-think_of | v | to think of | يفكر في | denken an | denken aan | pensar en
-be_afraid | v | to be afraid of | يخاف من | Angst haben vor | bang zijn voor | tener miedo de
-dream | v | to dream of | يحلم بـ | träumen von | dromen van | soñar con
+feeling | n | feeling | إحساس | das Gefühl, Gefühle | het gevoel, gevoelens | en känsla, känslor
+happy | adj | happy | مبسوط، سعيد | glücklich | gelukkig | lycklig
+sad | adj | sad | زعلان | traurig | verdrietig | ledsen
+angry | adj | angry | متضايق، غضبان | wütend | boos | arg
+jealous | adj | jealous | غيران | eifersüchtig | jaloers | svartsjuk
+trust | v | to trust | يثق | vertrauen | vertrouwen | lita på
+wait_for | v | to wait for | يستنى (حد) | warten auf | wachten op | vänta på
+think_of | v | to think of | يفكر في | denken an | denken aan | tänka på
+be_afraid | v | to be afraid of | يخاف من | Angst haben vor | bang zijn voor | vara rädd för
+dream | v | to dream of | يحلم بـ | träumen von | dromen van | drömma om
 """,
         "sentences": """
-I often think of my family. | بفكر في عيلتي كتير. | Ich denke oft an meine Familie. | Ik denk vaak aan mijn familie. | Pienso a menudo en mi familia.
-What are you waiting for? – For the bus. | مستني إيه؟ – الأتوبيس. | Worauf wartest du? – Auf den Bus. | Waarop wacht je? – Op de bus. | ¿Qué esperas? – El autobús.
-She dreams of a house by the sea. | بتحلم ببيت على البحر. | Sie träumt von einem Haus am Meer. | Ze droomt van een huis aan zee. | Sueña con una casa junto al mar.
+I often think of my family. | بفكر في عيلتي كتير. | Ich denke oft an meine Familie. | Ik denk vaak aan mijn familie. | Jag tänker ofta på min familj.
+What are you waiting for? – For the bus. | مستني إيه؟ – الأتوبيس. | Worauf wartest du? – Auf den Bus. | Waarop wacht je? – Op de bus. | Vad väntar du på? – På bussen.
+She dreams of a house by the sea. | بتحلم ببيت على البحر. | Sie träumt von einem Haus am Meer. | Ze droomt van een huis aan zee. | Hon drömmer om ett hus vid havet.
 """,
         "grammar": {
             "de": G(("Verbs with prepositions; da- and wo- words", "أفعال مع حروف جر؛ كلمات da- وwo-"),
@@ -420,31 +421,31 @@ She dreams of a house by the sea. | بتحلم ببيت على البحر. | Sie
                      "حروف جر ثابتة: denken aan، wachten op، dromen van، bang zijn voor، houden van.\n\nللحاجات: waar + حرف الجر في السؤال (Waarop wacht je? Waarvan droom je?)، وer + حرف الجر في الإجابة (Ik wacht erop). وغالبًا بيتفصلوا: Waar wacht je op? Ik wacht er al lang op.\n\nللأشخاص: Op wie wacht je?"),
                     [("Ik denk vaak ___ mijn familie.", "aan", "denken aan"), ("___ wacht je? (what for)", "Waarop", "waar + op"),
                      ("Ze droomt ___ een huis aan zee.", "van", "dromen van"), ("Ik wacht ___. (for it)", "erop", "er + op")]),
-            "es": G(("Verbs with prepositions", "أفعال مع حروف جر"),
-                    ("Spanish verbs also have fixed prepositions, often different from German and Dutch: pensar en (think of), soñar con (dream of), tener miedo de (be afraid of), confiar en (trust), enamorarse de (fall in love with).\n\nesperar takes no preposition: Espero el autobús. Questions keep the preposition first: ¿En qué piensas? ¿Con qué sueñas?",
-                     "الأفعال الإسبانية برضه ليها حروف جر ثابتة، وغالبًا مختلفة عن الألماني والهولندي: pensar en (يفكر في)، soñar con (يحلم بـ)، tener miedo de (يخاف من)، confiar en (يثق في)، enamorarse de (يحب).\n\nesperar من غير حرف جر: Espero el autobús. والسؤال بيبدأ بحرف الجر: ¿En qué piensas? ¿Con qué sueñas?"),
-                    [("Pienso a menudo ___ mi familia.", "en", "pensar en"), ("Sueña ___ una casa junto al mar.", "con", "soñar con"),
-                     ("Tengo miedo ___ los perros.", "de", "tener miedo de"), ("¿___ qué piensas?", "En", "en")]),
+            "sv": {"title": ("Verbs with prepositions", "أفعال بحروف جر ثابتة"),
+ "text": ("Many verbs have a fixed preposition, often different from German and Dutch: tänka på (think of), vänta på (wait for), drömma om (dream of), lita på (trust), vara rädd för (be afraid of), tycka om (like).\n\nIn questions the preposition goes to the end: Vad väntar du på? Vem tänker du på?\n\nThe short answer keeps the preposition: På bussen.",
+          "أفعال كتير ليها حرف جر ثابت، وغالبًا مختلف عن الألماني والهولندي: tänka på (يفكر في)، vänta på (يستنى)، drömma om (يحلم بـ)، lita på (يثق في)، vara rädd för (يخاف من)، tycka om (يحب).\n\nفي السؤال حرف الجر بيروح للآخر: Vad väntar du på? (مستني إيه؟) Vem tänker du på?\n\nوالرد القصير بيحتفظ بحرف الجر: På bussen."),
+ "exercises": [("Jag tänker ofta ___ min familj.", "på", "tänka på"), ("Vad väntar du ___?", "på", "vänta på"),
+               ("Hon drömmer ___ ett hus vid havet.", "om", "drömma om"), ("Han är rädd ___ hundar.", "för", "vara rädd för")]},
         },
     },
     {
         "key": "u12", "write_en": "a technology you use every day and how it has changed your life", "write_ar": "تكنولوجيا بتستخدمها كل يوم وغيّرت حياتك إزاي",
         "words": """
-science | n | science | علم | die Wissenschaft, Wissenschaften | de wetenschap, wetenschappen | la ciencia, ciencias
-research | n | research | بحث | die Forschung | het onderzoek | la investigación
-invention | n | invention | اختراع | die Erfindung, Erfindungen | de uitvinding, uitvindingen | el invento, inventos
-develop | v | to develop | يطوّر | entwickeln | ontwikkelen | desarrollar
-device | n | device | جهاز | das Gerät, Geräte | het apparaat, apparaten | el aparato, aparatos
-data | n | data | بيانات | die Daten | de gegevens | los datos
-robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | el robot, robots
-progress | n | progress | تقدم | der Fortschritt, Fortschritte | de vooruitgang | el progreso
-growing | adj | growing | متزايد | wachsend | groeiend | creciente
-developed | adj | developed | متطور | entwickelt | ontwikkeld | desarrollado
+science | n | science | علم | die Wissenschaft, Wissenschaften | de wetenschap, wetenschappen | en vetenskap, vetenskaper
+research | n | research | بحث | die Forschung | het onderzoek | en forskning
+invention | n | invention | اختراع | die Erfindung, Erfindungen | de uitvinding, uitvindingen | en uppfinning, uppfinningar
+develop | v | to develop | يطوّر | entwickeln | ontwikkelen | utveckla
+device | n | device | جهاز | das Gerät, Geräte | het apparaat, apparaten | en apparat, apparater
+data | n | data | بيانات | die Daten | de gegevens | data
+robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | en robot, robotar
+progress | n | progress | تقدم | der Fortschritt, Fortschritte | de vooruitgang | ett framsteg, framsteg
+growing | adj | growing | متزايد | wachsend | groeiend | växande
+developed | adj | developed | متطور | entwickelt | ontwikkeld | utvecklad
 """,
         "sentences": """
-The newly developed device is very fast. | الجهاز اللي اتطور جديد سريع جدًا. | Das neu entwickelte Gerät ist sehr schnell. | Het nieuw ontwikkelde apparaat is heel snel. | El aparato recién desarrollado es muy rápido.
-The growing amount of data is a problem. | كمية البيانات المتزايدة مشكلة. | Die wachsende Menge an Daten ist ein Problem. | De groeiende hoeveelheid gegevens is een probleem. | La creciente cantidad de datos es un problema.
-Research makes progress every day. | البحث بيتقدم كل يوم. | Die Forschung macht jeden Tag Fortschritte. | Het onderzoek boekt elke dag vooruitgang. | La investigación progresa cada día.
+The newly developed device is very fast. | الجهاز اللي اتطور جديد سريع جدًا. | Das neu entwickelte Gerät ist sehr schnell. | Het nieuw ontwikkelde apparaat is heel snel. | Den nyutvecklade apparaten är mycket snabb.
+The growing amount of data is a problem. | كمية البيانات المتزايدة مشكلة. | Die wachsende Menge an Daten ist ein Problem. | De groeiende hoeveelheid gegevens is een probleem. | Den växande mängden data är ett problem.
+Research makes progress every day. | البحث بيتقدم كل يوم. | Die Forschung macht jeden Tag Fortschritte. | Het onderzoek boekt elke dag vooruitgang. | Forskningen gör framsteg varje dag.
 """,
         "grammar": {
             "de": G(("Participles as adjectives", "اسم الفاعل واسم المفعول كصفات"),
@@ -457,31 +458,31 @@ Research makes progress every day. | البحث بيتقدم كل يوم. | Die 
                      "اسم الفاعل = المصدر + d(e): groeien ← groeiend، de groeiende hoeveelheid. واسم المفعول: ontwikkelen ← ontwikkeld، het ontwikkelde apparaat. وبيمشوا على قاعدة ‎-e العادية: een groeiende markt، een ontwikkeld land.\n\nboeken هنا معناها يحقق: vooruitgang boeken = يتقدم."),
                     [("de ___ hoeveelheid (groeien)", "groeiende", "groeien"), ("het nieuw ___ apparaat (ontwikkelen)", "ontwikkelde", "ontwikkelen"),
                      ("een ___ land (ontwikkelen)", "ontwikkeld", "ontwikkelen"), ("Het onderzoek boekt ___.", "vooruitgang", "vooruitgang")]),
-            "es": G(("Participles and -ente adjectives", "اسم المفعول وصفات ‎-ente"),
-                    ("Past participles work as adjectives and agree: el aparato desarrollado, las ciudades desarrolladas. recién + participle = newly: recién desarrollado.\n\nMany adjectives in -ante / -ente come from verbs: creciente (growing), interesante, sorprendente. They change only for number: crecientes.",
-                     "اسم المفعول بيشتغل صفة وبيطابق: el aparato desarrollado، las ciudades desarrolladas. وrecién + اسم المفعول = لسه/حديثًا: recién desarrollado.\n\nصفات كتير بتخلص بـ ‎-ante / -ente جاية من أفعال: creciente (متزايد)، interesante، sorprendente. وبتتغير في العدد بس: crecientes."),
-                    [("el aparato ___ (desarrollar)", "desarrollado", "desarrollar"), ("las ciudades ___ (desarrollar)", "desarrolladas", "desarrollar"),
-                     ("la ___ cantidad de datos (crecer)", "creciente", "crecer"), ("un aparato ___ desarrollado (newly)", "recién", "recién")]),
+            "sv": {"title": ("Participles as adjectives", "اسم الفاعل واسم المفعول كصفة"),
+ "text": ("Present participle: -ande / -ende: växa → växande (growing), gå → gående. It works like an adjective that never changes: den växande mängden.\n\nPast participle: utvecklad (developed), stängd, skriven. It agrees like an adjective: en utvecklad apparat, ett utvecklat land, utvecklade länder.\n\nPrefixes can join: nyutvecklad = newly developed.",
+          "اسم الفاعل: ‎-ande / ‎-ende: växa ← växande (بيكبر)، gå ← gående. بيشتغل زي صفة مش بتتغير: den växande mängden.\n\nاسم المفعول: utvecklad (متطور)، stängd، skriven. وبيتغير زي الصفة: en utvecklad apparat، ett utvecklat land، utvecklade länder.\n\nوممكن يتلزق فيه حاجة قدامه: nyutvecklad = متطور حديثًا."),
+ "exercises": [("Den ___ mängden data är ett problem. (växa)", "växande", "växa"), ("Den nyutvecklade apparaten är ___. (fast)", "snabb", "snabb"),
+               ("Ett ___ land. (utvecklad)", "utvecklat", "utvecklad"), ("Forskningen gör ___ varje dag.", "framsteg", "framsteg")]},
         },
     },
     {
         "key": "u13", "write_en": "a sport or hobby you would recommend and why", "write_ar": "رياضة أو هواية تنصح بيها وليه",
         "words": """
-team | n | team | فريق | die Mannschaft, Mannschaften | het team, teams | el equipo, equipos
-match | n | match, game | ماتش | das Spiel, Spiele | de wedstrijd, wedstrijden | el partido, partidos
-win | v | to win | يكسب | gewinnen | winnen | ganar
-lose | v | to lose | يخسر | verlieren | verliezen | perder
-training | n | training | تمرين | das Training | de training, trainingen | el entrenamiento
-competition | n | competition | مسابقة | der Wettbewerb, Wettbewerbe | de wedstrijd-competitie | la competición, competiciones
-hobby | n | hobby | هواية | das Hobby, Hobbys | de hobby, hobby's | el pasatiempo, pasatiempos
-both_and | conj | both ... and | سواء ... أو، الاتنين | sowohl ... als auch | zowel ... als | tanto ... como
-neither_nor | conj | neither ... nor | لا ... ولا | weder ... noch | noch ... noch | ni ... ni
-either_or | conj | either ... or | يا ... يا | entweder ... oder | óf ... óf | o ... o
+team | n | team | فريق | die Mannschaft, Mannschaften | het team, teams | ett lag, lag
+match | n | match, game | ماتش | das Spiel, Spiele | de wedstrijd, wedstrijden | en match, matcher
+win | v | to win | يكسب | gewinnen | winnen | vinna
+lose | v | to lose | يخسر | verlieren | verliezen | förlora
+training | n | training | تمرين | das Training | de training, trainingen | en träning
+competition | n | competition | مسابقة | der Wettbewerb, Wettbewerbe | de wedstrijd-competitie | en tävling, tävlingar
+hobby | n | hobby | هواية | das Hobby, Hobbys | de hobby, hobby's | en hobby, hobbyer
+both_and | conj | both ... and | سواء ... أو، الاتنين | sowohl ... als auch | zowel ... als | både ... och
+neither_nor | conj | neither ... nor | لا ... ولا | weder ... noch | noch ... noch | varken ... eller
+either_or | conj | either ... or | يا ... يا | entweder ... oder | óf ... óf | antingen ... eller
 """,
         "sentences": """
-I like both football and tennis. | بحب الكورة والتنس الاتنين. | Ich mag sowohl Fußball als auch Tennis. | Ik hou zowel van voetbal als van tennis. | Me gustan tanto el fútbol como el tenis.
-Our team neither won nor lost. | فريقنا لا كسب ولا خسر. | Unsere Mannschaft hat weder gewonnen noch verloren. | Ons team heeft noch gewonnen noch verloren. | Nuestro equipo ni ganó ni perdió.
-Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Óf we trainen vandaag, óf morgen. | O entrenamos hoy o mañana.
+I like both football and tennis. | بحب الكورة والتنس الاتنين. | Ich mag sowohl Fußball als auch Tennis. | Ik hou zowel van voetbal als van tennis. | Jag gillar både fotboll och tennis.
+Our team neither won nor lost. | فريقنا لا كسب ولا خسر. | Unsere Mannschaft hat weder gewonnen noch verloren. | Ons team heeft noch gewonnen noch verloren. | Vårt lag varken vann eller förlorade.
+Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Óf we trainen vandaag, óf morgen. | Antingen tränar vi i dag eller i morgon.
 """,
         "grammar": {
             "de": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
@@ -494,68 +495,68 @@ Either we train today or tomorrow. | يا نتمرن النهاردة يا بك�
                      "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ óf ... óf = يا ... يا (بعلامة للتأكيد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
                     [("Ik hou zowel van voetbal ___ van tennis.", "als", "zowel ... als"), ("We hebben noch gewonnen ___ verloren.", "noch", "noch ... noch"),
                      ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, óf morgen.", "Óf", "óf ... óf")]),
-            "es": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
-                    ("tanto ... como = both ... and; ni ... ni = neither ... nor (with no before the verb if ni comes after it: No ganó ni perdió); o ... o = either ... or; no solo ... sino también = not only ... but also.\n\no becomes u before o-/ho-: siete u ocho. y becomes e before i-/hi-: padres e hijos.",
-                     "tanto ... como = الاتنين؛ ni ... ni = لا ... ولا (ومع no قبل الفعل لو ni جت بعده: No ganó ni perdió)؛ o ... o = يا ... يا؛ no solo ... sino también = مش بس ... لكن كمان.\n\no بتبقى u قبل كلمة بتبدأ بـ o/ho: siete u ocho. وy بتبقى e قبل i/hi: padres e hijos."),
-                    [("Me gustan tanto el fútbol ___ el tenis.", "como", "tanto ... como"), ("Nuestro equipo ___ ganó ni perdió.", "ni", "ni ... ni"),
-                     ("no solo rápido ___ también fuerte", "sino", "no solo ... sino"), ("siete ___ ocho", "u", "o")]),
+            "sv": {"title": ("Two-part conjunctions", "أدوات الربط اللي من جزئين"),
+ "text": ("både ... och = both ... and: Jag gillar både fotboll och tennis.\n\nvarken ... eller = neither ... nor: Vårt lag varken vann eller förlorade. In a main clause varken comes after the verb.\n\nantingen ... eller = either ... or: Antingen tränar vi i dag eller i morgon.",
+          "både ... och = الاتنين: Jag gillar både fotboll och tennis (بحب الكورة والتنس الاتنين).\n\nvarken ... eller = لا ... ولا: Vårt lag varken vann eller förlorade (فريقنا لا كسب ولا خسر). وفي الجملة الرئيسية varken بتيجي بعد الفعل.\n\nantingen ... eller = يا ... يا: Antingen tränar vi i dag eller i morgon."),
+ "exercises": [("Jag gillar ___ fotboll och tennis. (both)", "både", "både ... och"), ("Laget varken vann ___ förlorade.", "eller", "varken ... eller"),
+               ("___ tränar vi i dag eller i morgon. (either)", "Antingen", "antingen"), ("Vårt lag ___ i går. (vinna, past)", "vann", "vinna")]},
         },
     },
     {
         "key": "u14", "write_en": "your plans for living or studying abroad", "write_ar": "خططك للعيشة أو الدراسة برة",
         "words": """
-abroad_live | v | to emigrate | يهاجر | auswandern | emigreren | emigrar
-foreigner | n | foreigner | أجنبي | der Ausländer, Ausländer | de buitenlander, buitenlanders | el extranjero, extranjeros
-integration | n | integration | اندماج | die Integration | de integratie | la integración
-homesickness | n | homesickness | الحنين للوطن | das Heimweh | de heimwee | la nostalgia
-culture | n | culture | ثقافة | die Kultur, Kulturen | de cultuur, culturen | la cultura, culturas
-language | n | language | لغة | die Sprache, Sprachen | de taal, talen | el idioma, idiomas
-get_used | v | to get used to | يتعوّد | sich gewöhnen an | wennen aan | acostumbrarse a
-plan_v | v | to plan | يخطط | planen | plannen | planear
-visa | n | visa | فيزا | das Visum, Visa | het visum, visa | el visado, visados
-probably | adv | probably | غالبًا، على الأرجح | wahrscheinlich | waarschijnlijk | probablemente
+abroad_live | v | to emigrate | يهاجر | auswandern | emigreren | emigrera
+foreigner | n | foreigner | أجنبي | der Ausländer, Ausländer | de buitenlander, buitenlanders | en utlänning, utlänningar
+integration | n | integration | اندماج | die Integration | de integratie | en integration
+homesickness | n | homesickness | الحنين للوطن | das Heimweh | de heimwee | en hemlängtan
+culture | n | culture | ثقافة | die Kultur, Kulturen | de cultuur, culturen | en kultur, kulturer
+language | n | language | لغة | die Sprache, Sprachen | de taal, talen | ett språk, språk
+get_used | v | to get used to | يتعوّد | sich gewöhnen an | wennen aan | vänja sig vid
+plan_v | v | to plan | يخطط | planen | plannen | planera
+visa | n | visa | فيزا | das Visum, Visa | het visum, visa | ett visum, visum
+probably | adv | probably | غالبًا، على الأرجح | wahrscheinlich | waarschijnlijk | förmodligen
 """,
         "sentences": """
-Next year I will move to Spain. | السنة الجاية هعزّل إسبانيا. | Nächstes Jahr werde ich nach Spanien ziehen. | Volgend jaar ga ik naar Spanje verhuizen. | El año que viene me mudaré a España.
-I will probably have homesickness. | غالبًا هيوحشني بلدي. | Ich werde wahrscheinlich Heimweh haben. | Ik zal waarschijnlijk heimwee hebben. | Probablemente tendré nostalgia.
-You get used to a new culture. | الواحد بيتعوّد على ثقافة جديدة. | Man gewöhnt sich an eine neue Kultur. | Je went aan een nieuwe cultuur. | Uno se acostumbra a una nueva cultura.
+Next year I will move to Sweden. | السنة الجاية هعزّل السويد. | Nächstes Jahr werde ich nach Schweden ziehen. | Volgend jaar ga ik naar Zweden verhuizen. | Nästa år ska jag flytta till Sverige.
+I will probably have homesickness. | غالبًا هيوحشني بلدي. | Ich werde wahrscheinlich Heimweh haben. | Ik zal waarschijnlijk heimwee hebben. | Jag kommer förmodligen att ha hemlängtan.
+You get used to a new culture. | الواحد بيتعوّد على ثقافة جديدة. | Man gewöhnt sich an eine neue Kultur. | Je went aan een nieuwe cultuur. | Man vänjer sig vid en ny kultur.
 """,
         "grammar": {
             "de": G(("The future with werden", "المستقبل بـ werden"),
-                    ("Future = werden + infinitive at the end: Nächstes Jahr werde ich nach Spanien ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nIn everyday speech the present with a time word is usual: Nächstes Jahr ziehe ich nach Spanien. werden + infinitive also expresses a guess: Er wird wohl krank sein.",
-                     "المستقبل = werden + مصدر في الآخر: Nächstes Jahr werde ich nach Spanien ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nفي الكلام اليومي المضارع مع كلمة وقت هو المعتاد: Nächstes Jahr ziehe ich nach Spanien. وwerden + مصدر بتعبر كمان عن توقع: Er wird wohl krank sein (غالبًا عيان)."),
-                    [("Nächstes Jahr ___ ich nach Spanien ziehen.", "werde", "werden"), ("Du ___ Heimweh haben.", "wirst", "werden"),
+                    ("Future = werden + infinitive at the end: Nächstes Jahr werde ich nach Schweden ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nIn everyday speech the present with a time word is usual: Nächstes Jahr ziehe ich nach Schweden. werden + infinitive also expresses a guess: Er wird wohl krank sein.",
+                     "المستقبل = werden + مصدر في الآخر: Nächstes Jahr werde ich nach Schweden ziehen. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\n\nفي الكلام اليومي المضارع مع كلمة وقت هو المعتاد: Nächstes Jahr ziehe ich nach Schweden. وwerden + مصدر بتعبر كمان عن توقع: Er wird wohl krank sein (غالبًا عيان)."),
+                    [("Nächstes Jahr ___ ich nach Schweden ziehen.", "werde", "werden"), ("Du ___ Heimweh haben.", "wirst", "werden"),
                      ("Man gewöhnt sich ___ eine neue Kultur.", "an", "an"), ("Er ___ wohl krank sein.", "wird", "werden")]),
             "nl": G(("The future with zullen and gaan", "المستقبل بـ zullen وgaan"),
                     ("Dutch has two futures: gaan + infinitive for plans (Volgend jaar ga ik verhuizen) and zullen + infinitive for predictions and promises (Ik zal waarschijnlijk heimwee hebben. Ik zal je helpen).\n\nzullen: ik zal, jij zult/zal, hij zal, wij zullen.\n\nwennen aan = to get used to: Je went eraan.",
                      "الهولندي فيه مستقبلين: gaan + مصدر للخطط (Volgend jaar ga ik verhuizen)، وzullen + مصدر للتوقعات والوعود (Ik zal waarschijnlijk heimwee hebben. Ik zal je helpen).\n\nzullen: ik zal, jij zult/zal, hij zal, wij zullen.\n\nwennen aan = يتعوّد على: Je went eraan."),
-                    [("Volgend jaar ___ ik naar Spanje verhuizen. (plan)", "ga", "gaan"), ("Ik ___ waarschijnlijk heimwee hebben.", "zal", "zullen"),
+                    [("Volgend jaar ___ ik naar Zweden verhuizen. (plan)", "ga", "gaan"), ("Ik ___ waarschijnlijk heimwee hebben.", "zal", "zullen"),
                      ("Je went ___ een nieuwe cultuur.", "aan", "aan"), ("Wij ___ je helpen. (promise)", "zullen", "zullen")]),
-            "es": G(("The future tense and ir a", "المستقبل وir a"),
-                    ("ir a + infinitive for plans: Voy a mudarme. Simple future = infinitive + -é, -ás, -á, -emos, -éis, -án: me mudaré, tendrás. Irregular stems: tener → tendr-, hacer → har-, poder → podr-, salir → saldr-, venir → vendr-, decir → dir-.\n\nThe future also expresses guesses: Serán las diez = it's probably ten.",
-                     "ir a + مصدر للخطط: Voy a mudarme. والمستقبل البسيط = المصدر + ‎-é, -ás, -á, -emos, -éis, -án: me mudaré، tendrás. والجذور الشاذة: tener ← tendr-، hacer ← har-، poder ← podr-، salir ← saldr-، venir ← vendr-، decir ← dir-.\n\nالمستقبل بيعبر كمان عن التخمين: Serán las diez = غالبًا الساعة عشرة."),
-                    [("El año que viene me ___ a España. (mudarse)", "mudaré", "mudarse"), ("Probablemente ___ nostalgia. (yo, tener)", "tendré", "tener"),
-                     ("Uno se acostumbra ___ una nueva cultura.", "a", "a"), ("___ a estudiar en Madrid. (yo, ir)", "Voy", "ir")]),
+            "sv": {"title": ("The future: ska, kommer att", "المستقبل: ska وkommer att"),
+ "text": ("Swedish has no future ending. Use:\n\nska + infinitive for plans and decisions: Nästa år ska jag flytta till Sverige.\n\nkommer att + infinitive for predictions: Jag kommer förmodligen att ha hemlängtan.\n\nThe present with a time word also works: I morgon flyttar jag.",
+          "السويدي مفيهوش نهاية للمستقبل. بنستخدم:\n\nska + مصدر للخطط والقرارات: Nästa år ska jag flytta till Sverige (السنة الجاية هعزّل السويد).\n\nkommer att + مصدر للتوقعات: Jag kommer förmodligen att ha hemlängtan (غالبًا هيوحشني بلدي).\n\nوالمضارع مع كلمة وقت ينفع كمان: I morgon flyttar jag."),
+ "exercises": [("Nästa år ___ jag flytta till Sverige. (plan)", "ska", "ska"), ("Jag kommer ___ ha hemlängtan.", "att", "kommer att"),
+               ("Man vänjer sig ___ en ny kultur.", "vid", "vänja sig vid"), ("Det ___ att regna i morgon. (prediction)", "kommer", "kommer att")]},
         },
     },
     {
         "key": "u15", "write_en": "a formal email asking for information about a course", "write_ar": "إيميل رسمي تسأل فيه عن معلومات كورس",
         "words": """
-request | n | request | طلب | die Anfrage, Anfragen | het verzoek, verzoeken | la petición, peticiones
-inform | v | to inform | يبلّغ | informieren | informeren | informar
-attach | v | to attach | يرفق | anhängen | bijvoegen | adjuntar
-reply_n | n | reply | رد | die Antwort, Antworten | het antwoord, antwoorden | la respuesta, respuestas
-regards | phr | kind regards | مع خالص التحية | mit freundlichen Grüßen | met vriendelijke groet | atentamente
-dear_formal | phr | Dear Sir or Madam | السادة الأفاضل | sehr geehrte Damen und Herren | geachte heer, mevrouw | estimados señores
-confirm | v | to confirm | يأكّد | bestätigen | bevestigen | confirmar
-cancel | v | to cancel | يلغي | absagen | afzeggen | cancelar
-registration | n | registration | تسجيل | die Anmeldung, Anmeldungen | de aanmelding, aanmeldingen | la inscripción, inscripciones
-grateful | adj | grateful | ممتن | dankbar | dankbaar | agradecido
+request | n | request | طلب | die Anfrage, Anfragen | het verzoek, verzoeken | en förfrågan, förfrågningar
+inform | v | to inform | يبلّغ | informieren | informeren | informera
+attach | v | to attach | يرفق | anhängen | bijvoegen | bifoga
+reply_n | n | reply | رد | die Antwort, Antworten | het antwoord, antwoorden | ett svar, svar
+regards | phr | kind regards | مع خالص التحية | mit freundlichen Grüßen | met vriendelijke groet | med vänliga hälsningar
+dear_formal | phr | Dear Sir or Madam | السادة الأفاضل | sehr geehrte Damen und Herren | geachte heer, mevrouw | till berörda
+confirm | v | to confirm | يأكّد | bestätigen | bevestigen | bekräfta
+cancel | v | to cancel | يلغي | absagen | afzeggen | ställa in
+registration | n | registration | تسجيل | die Anmeldung, Anmeldungen | de aanmelding, aanmeldingen | en anmälan, anmälningar
+grateful | adj | grateful | ممتن | dankbar | dankbaar | tacksam
 """,
         "sentences": """
-I would be grateful for a quick reply. | أكون ممتن لو رديتوا بسرعة. | Für eine schnelle Antwort wäre ich Ihnen dankbar. | Ik zou u dankbaar zijn voor een snel antwoord. | Le agradecería una respuesta rápida.
-Please find my CV attached. | مرفق السي في بتاعي. | Im Anhang finden Sie meinen Lebenslauf. | Bijgevoegd vindt u mijn cv. | Adjunto le envío mi currículum.
-I would like to confirm my registration. | حابب أأكد تسجيلي. | Ich möchte meine Anmeldung bestätigen. | Ik wil graag mijn aanmelding bevestigen. | Quisiera confirmar mi inscripción.
+I would be grateful for a quick reply. | أكون ممتن لو رديتوا بسرعة. | Für eine schnelle Antwort wäre ich Ihnen dankbar. | Ik zou u dankbaar zijn voor een snel antwoord. | Jag vore tacksam för ett snabbt svar.
+Please find my CV attached. | مرفق السي في بتاعي. | Im Anhang finden Sie meinen Lebenslauf. | Bijgevoegd vindt u mijn cv. | Bifogat finns mitt cv.
+I would like to confirm my registration. | حابب أأكد تسجيلي. | Ich möchte meine Anmeldung bestätigen. | Ik wil graag mijn aanmelding bevestigen. | Jag vill bekräfta min anmälan.
 """,
         "grammar": {
             "de": G(("Formal register and nominal style", "الأسلوب الرسمي والأسلوب الاسمي"),
@@ -568,11 +569,11 @@ I would like to confirm my registration. | حابب أأكد تسجيلي. | Ich
                      "الهولندي الرسمي بيستخدم u وuw (بحرف صغير): Kunt u mij informeren? Ik stuur u mijn cv.\n\nالبداية: Geachte heer Jansen, / Geachte mevrouw De Vries, / Geachte heer, mevrouw,. والنهاية: Met vriendelijke groet.\n\nتعبيرات مؤدبة: Ik zou graag ... willen، Zou u ... kunnen ...?، Bijgevoegd vindt u ..."),
                     [("___ heer Jansen,", "Geachte", "geacht"), ("Met vriendelijke ___", "groet", "groet"),
                      ("___ u mij kunnen helpen?", "Zou", "zullen"), ("Bijgevoegd vindt u ___ cv. (my)", "mijn", "mijn")]),
-            "es": G(("Formal register: usted and polite forms", "الأسلوب الرسمي: usted والصيغ المؤدبة"),
-                    ("Formal Spanish uses usted/ustedes with third-person verbs and the pronouns le/les, su: Le envío mi currículum. ¿Podría usted informarme?\n\nOpenings: Estimado señor García: / Estimada señora López: / Estimados señores: (with a colon). Closings: Atentamente, / Un cordial saludo,\n\nPolite verbs: quisiera, podría, le agradecería.",
-                     "الإسباني الرسمي بيستخدم usted/ustedes مع أفعال الغايب والضماير le/les وsu: Le envío mi currículum. ¿Podría usted informarme?\n\nالبداية: Estimado señor García: / Estimada señora López: / Estimados señores: (بنقطتين). والنهاية: Atentamente, / Un cordial saludo,\n\nأفعال مؤدبة: quisiera، podría، le agradecería."),
-                    [("___ señores:", "Estimados", "estimado"), ("¿___ usted informarme? (poder, polite)", "Podría", "poder"),
-                     ("___ confirmar mi inscripción. (querer, polite)", "Quisiera", "querer"), ("Le ___ una respuesta rápida. (agradecer)", "agradecería", "agradecer")]),
+            "sv": {"title": ("Formal register: du, ni and letters", "اللغة الرسمية: du وni والجوابات"),
+ "text": ("In Sweden almost everyone says du, even to a boss or a stranger. ni for one person sounds old-fashioned or very formal; ni is normal for several people.\n\nEmails often begin Hej + name, even when formal. End with Med vänliga hälsningar.\n\nPolite forms: Jag vore tacksam för ... (I would be grateful for), Jag skulle vilja ... , Bifogat finns ... (Please find attached).",
+          "في السويد تقريبًا كله بيقول du، حتى للمدير أو حد غريب. ni لشخص واحد بتبان قديمة أو رسمية جدًا، وni عادية لكذا شخص.\n\nالإيميلات غالبًا بتبدأ بـ Hej + الاسم حتى لو رسمية، وبتخلص بـ Med vänliga hälsningar (مع أطيب التحيات).\n\nصيغ مؤدبة: Jag vore tacksam för ... (أكون ممتن لـ)، Jag skulle vilja ...، Bifogat finns ... (مرفق ...)."),
+ "exercises": [("Jag ___ tacksam för ett snabbt svar.", "vore", "vara"), ("Med vänliga ___", "hälsningar", "hälsning"),
+               ("Jag skulle ___ bekräfta min anmälan.", "vilja", "vilja"), ("___ finns mitt cv. (attached)", "Bifogat", "bifoga")]},
         },
     },
 ]

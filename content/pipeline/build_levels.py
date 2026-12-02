@@ -1,5 +1,5 @@
 """Build the course packs after the starter: A1 units 5-12, then A2, B1, B2
-and C1, for German, Dutch and Spanish (phases 4 and 5).
+and C1, for German, Dutch and Swedish (phases 4 and 5).
 
     python content/pipeline/starter_v2.py          # A0 + A1 units 1-4 first
     python content/pipeline/build_levels.py        # all languages, all levels
@@ -29,20 +29,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
 
-LANGS = ("de", "nl", "es")
+LANGS = ("de", "nl", "sv")
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 VERSION = "2026.11.24-phase5"
 SRC, LIC = "3lang-original", "CC BY-SA 4.0"
 OUTLINE = json.loads((ROOT / "content" / "outline" / "course_outline.json").read_text(encoding="utf-8"))
-ARTICLES = {"der", "die", "das", "de", "het", "el", "la", "los", "las"}
+ARTICLES = {"de": {"der", "die", "das"}, "nl": {"de", "het"}, "sv": {"en", "ett"}}
 POS = {"n": "noun", "v": "verb", "adj": "adjective", "adv": "adverb", "phr": "phrase",
        "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "numeral",
        "int": "interjection"}
-LANG_COL = {"de": 0, "nl": 1, "es": 2}
-NAMES = {"de": ("German", "الألماني"), "nl": ("Dutch", "الهولندي"), "es": ("Spanish", "الإسباني")}
+LANG_COL = {"de": 0, "nl": 1, "sv": 2}
+NAMES = {"de": ("German", "الألماني"), "nl": ("Dutch", "الهولندي"), "sv": ("Swedish", "السويدي")}
 
 
-def parse_word(cell: str):
+def parse_word(cell: str, lang: str):
     """'der Bahnhof, Bahnhöfe' -> ('Bahnhof', 'der', 'Bahnhöfe')."""
     cell = cell.strip()
     plural = None
@@ -50,7 +50,7 @@ def parse_word(cell: str):
         cell, plural = (x.strip() for x in cell.split(",", 1))
         plural = plural or None
     parts = cell.split(" ", 1)
-    if len(parts) == 2 and parts[0] in ARTICLES:
+    if len(parts) == 2 and parts[0] in ARTICLES[lang]:
         return parts[1], parts[0], plural
     return cell, None, plural
 
@@ -72,8 +72,8 @@ def outline_level(level: str) -> dict:
     return next(l for l in OUTLINE["levels"] if l["id"] == level)
 
 
-def parse_display(cell: str) -> str:
-    lemma, article, _ = parse_word(cell)
+def parse_display(cell: str, lang: str) -> str:
+    lemma, article, _ = parse_word(cell, lang)
     return f"{article} {lemma}" if article else lemma
 
 
@@ -93,7 +93,7 @@ def skipped_concepts(level: str, data) -> set[str]:
     skip = set()
     for u in data.UNITS:
         for r in rows(u["words"], 7):
-            disp = {l: parse_display(r[4 + LANG_COL[l]]) for l in LANGS}
+            disp = {l: parse_display(r[4 + LANG_COL[l]], l) for l in LANGS}
             dup = [l for l in LANGS if disp[l] in seen[l]]
             if dup:
                 print(f"  skip {level} {u['key']} {r[0]}: already taught in {', '.join(dup)}")
@@ -133,7 +133,7 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         word_ids = []
         unit_vocab = []
         for concept, pos, en, ar, *forms in [r for r in rows(u["words"], 7) if r[0] not in skip]:
-            lemma, article, plural = parse_word(forms[col])
+            lemma, article, plural = parse_word(forms[col], lang)
             e = starter_v2.vocab_entry(lang, level, lemma, article, plural, POS.get(pos, pos),
                                        en, ar, concept, taken)
             unit_vocab.append(e)
@@ -279,7 +279,7 @@ def main() -> None:
 
 # The app's bundled fonts (Noto Sans Arabic plus the web default) have no
 # arrow glyphs, so arrows would show as empty boxes. In Arabic text the
-# examples on both sides are German, Dutch or Spanish, so the arrow sits in a
+# examples on both sides are German, Dutch or Swedish, so the arrow sits in a
 # left-to-right run: "->" reads the right way in both UI languages.
 ARROWS = {"\u2192": "->", "\u2190": "->"}
 

@@ -1,5 +1,5 @@
 // Per-language spaced repetition. Each language has its own difficulty for
-// you (Dutch may be easy after German, Spanish verbs harder), so once a
+// you (Dutch may be easy after German, Swedish word melody harder), so once a
 // language has enough reviews, its target retention is nudged until the
 // recall you actually show matches the target. Intervals in that language
 // then stretch or shrink accordingly.

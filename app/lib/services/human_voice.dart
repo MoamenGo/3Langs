@@ -17,7 +17,7 @@ class HumanVoice {
   static const _prefix = {
     Lang.de: 'LL-Q188 (deu)',
     Lang.nl: 'LL-Q7411 (nld)',
-    Lang.es: 'LL-Q1321 (spa)',
+    Lang.sv: 'LL-Q9027 (swe)',
   };
 
   static const _articles = {
@@ -26,12 +26,8 @@ class HumanVoice {
     'das',
     'de',
     'het',
-    'el',
-    'la',
-    'los',
-    'las',
-    'un',
-    'una',
+    'en',
+    'ett',
     'een',
     'ein',
     'eine',
@@ -42,7 +38,7 @@ class HumanVoice {
   /// Words worth looking up for [text]: the text itself and, for a noun
   /// with its article, the noun alone. Sentences have no recordings.
   static List<String> candidates(String text) {
-    final t = text.trim().replaceAll(RegExp(r'[.!?¡¿,]'), '');
+    final t = text.trim().replaceAll(RegExp(r'[.!?,]'), '');
     final words = t.split(RegExp(r'\s+'));
     if (t.isEmpty || words.length > 3) return const [];
     return [

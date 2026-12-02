@@ -25,6 +25,7 @@ import '../services/update/content_check.dart';
 import '../services/update/content_update.dart';
 import '../features/video/video_picks.dart';
 import '../services/tts_service.dart';
+import '../services/usage/usage_tracker.dart';
 import '../srs/fsrs.dart';
 import 'env.dart';
 import 'lang/lang.dart';
@@ -36,7 +37,7 @@ final localDbProvider = Provider<LocalDb>(
 );
 
 final supabaseProvider = Provider<SupabaseClient?>(
-  (ref) => Env.hasSupabase ? Supabase.instance.client : null,
+  (ref) => Env.supabaseReady ? Supabase.instance.client : null,
 );
 
 /// Lesson files downloaded from the repo (see content_update.dart). Opened
@@ -170,6 +171,23 @@ final syncServiceProvider = Provider((ref) {
   return service;
 });
 
+final usageTrackerProvider = Provider((ref) {
+  final tracker = UsageTracker(
+    ref.watch(localDbProvider),
+    ref.watch(supabaseProvider),
+  );
+  ref.onDispose(tracker.dispose);
+  return tracker;
+});
+
+/// Usage counting is on unless the learner turned it off in Settings.
+final usageOptOutProvider = StreamProvider<bool>(
+  (ref) => ref
+      .watch(localDbProvider)
+      .watchMeta(UsageTracker.optOutKey)
+      .map((v) => v == true),
+);
+
 final ttsProvider = Provider((ref) {
   final tts = TtsService();
   ref.listen(
@@ -280,6 +298,18 @@ final authUserProvider = StreamProvider<User?>((ref) {
   return client.auth.onAuthStateChange
       .map((s) => s.session?.user)
       .startWithValue(client.auth.currentUser);
+});
+
+/// True when the signed-in account may open the usage stats page.
+final isAdminProvider = FutureProvider<bool>((ref) async {
+  final user = ref.watch(authUserProvider).value;
+  final client = ref.watch(supabaseProvider);
+  if (user == null || client == null) return false;
+  try {
+    return await client.rpc('is_app_admin') == true;
+  } catch (_) {
+    return false;
+  }
 });
 
 extension _StartWith<T> on Stream<T> {

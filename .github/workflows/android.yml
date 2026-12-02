@@ -2,7 +2,7 @@ name: Android APK
 
 on:
   push:
-    branches: [main, claude/project-thread-5c37ht, claude/project-thread-1sfuxr]
+    branches: [main, claude/project-thread-5c37ht, claude/project-thread-1sfuxr, claude/project-thread-bam1mq, claude/project-thread-wpatr8]
     # Lesson-only changes reach phones through content.yml, inside the app,
     # so they do not need a new APK.
     paths: ['app/**', '!app/assets/content/**', '.github/workflows/android.yml']

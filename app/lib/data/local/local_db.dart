@@ -119,12 +119,30 @@ class LocalDb {
   Stream<Object?> watchMeta(String key) =>
       meta.record(key).onSnapshot(db).map((s) => s?.value);
 
+  /// Settings that belong to the device, not the account: kept on sign-out.
+  static const deviceMetaKeys = {
+    'device_id',
+    'usage_opt_out',
+    'usage_pending',
+    'theme',
+    'theme_mode',
+    'glass',
+    'look_version',
+    'human_voice',
+    'local_schema_version',
+  };
+
   /// Wipes everything, used on sign-out so the next account starts clean.
   Future<void> clearAll() async {
     for (final t in syncedTables) {
       await store(t).delete(db);
     }
-    await meta.delete(db);
+    await meta.delete(
+      db,
+      finder: Finder(
+        filter: Filter.custom((r) => !deviceMetaKeys.contains(r.key)),
+      ),
+    );
   }
 }
 

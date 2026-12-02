@@ -13,6 +13,7 @@ import 'language_dialogs.dart';
 import 'models.dart';
 import 'resources_screen.dart' show showResourcesDrawer;
 import 'ui.dart';
+import '../../core/popups.dart';
 
 class MatrixHubScreen extends ConsumerWidget {
   const MatrixHubScreen({super.key});
@@ -763,7 +764,7 @@ class _ConceptCardState extends ConsumerState<ConceptCard> {
                   saved ? Icons.bookmark : Icons.bookmark_add_outlined,
                 ),
               ),
-              PopupMenuButton<String>(
+              PopMenuButton<String>(
                 tooltip: context.tr('More', 'المزيد'),
                 icon: const Icon(Icons.more_horiz),
                 onSelected: (v) {
@@ -771,21 +772,21 @@ class _ConceptCardState extends ConsumerState<ConceptCard> {
                   if (v == 'reveal') setState(() => _revealed = !_revealed);
                 },
                 itemBuilder: (_) => [
-                  PopupMenuItem(
+                  PopAction(
                     value: 'edit',
-                    child: Text(
-                      context.tr('Edit this line', 'تعديل هذا السطر'),
-                    ),
+                    icon: Icons.edit_outlined,
+                    label: context.tr('Edit this line', 'تعديل هذا السطر'),
                   ),
                   if (widget.mode == Aspect.listening ||
                       widget.mode == Aspect.writing)
-                    PopupMenuItem(
+                    PopAction(
                       value: 'reveal',
-                      child: Text(
-                        _revealed
-                            ? context.tr('Hide text', 'إخفاء النص')
-                            : context.tr('Reveal text', 'كشف النص'),
-                      ),
+                      icon: _revealed
+                          ? Icons.visibility_off_outlined
+                          : Icons.visibility_outlined,
+                      label: _revealed
+                          ? context.tr('Hide text', 'إخفاء النص')
+                          : context.tr('Reveal text', 'كشف النص'),
                     ),
                 ],
               ),

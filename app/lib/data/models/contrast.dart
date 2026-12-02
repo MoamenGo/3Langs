@@ -1,5 +1,5 @@
 // The contrast dictionary (assets/content/contrast.json): false friends, near
-// cognates and gender mismatches between German, Dutch and Spanish. Mirrors
+// cognates and gender mismatches between German, Dutch and Swedish. Mirrors
 // content/schema/contrast.schema.json.
 
 import '../../core/lang/lang.dart';
@@ -57,7 +57,7 @@ class ContrastEntry {
 }
 
 /// The language codes of [ContrastEntry.forms] in display order.
-const contrastLangOrder = ['de', 'nl', 'es', 'en'];
+const contrastLangOrder = ['de', 'nl', 'sv', 'en'];
 
 /// The [Lang] for a form's code, or null for English.
 Lang? langOfCode(String code) => Lang.tryParse(code);

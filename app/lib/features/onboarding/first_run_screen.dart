@@ -226,9 +226,9 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
                     'ما اللغات التي تريد تعلمها؟',
                   ),
                   context.tr(
-                    'Pick one or more. German, Dutch and Spanish come with '
+                    'Pick one or more. German, Dutch and Swedish come with '
                         'the full A0 to C1 course.',
-                    'اختر لغة أو أكثر. الألمانية والهولندية والإسبانية لها '
+                    'اختر لغة أو أكثر. الألمانية والهولندية والسويدية لها '
                         'منهج كامل من A0 إلى C1.',
                   ),
                 ),
@@ -398,6 +398,22 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
                           ),
                   ),
                 ),
+                if (ref.watch(supabaseProvider) != null &&
+                    ref.watch(authUserProvider).value == null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: TextButton.icon(
+                      key: const Key('first-run-sign-in'),
+                      onPressed: () => context.push('/sign-in'),
+                      icon: const Icon(Icons.account_circle_outlined),
+                      label: BidiText(
+                        context.tr(
+                          'Already have an account? Sign in',
+                          'عندك حساب؟ سجّل دخول',
+                        ),
+                      ),
+                    ),
+                  ),
               ],
             ),
           ),

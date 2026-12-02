@@ -1350,6 +1350,7 @@
    },
    "items": [
     "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
     "nl.b1.vocab.dromen_van"
@@ -1398,6 +1399,7 @@
     "nl.b1.vocab.boos",
     "nl.b1.vocab.jaloers",
     "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
     "nl.b1.vocab.dromen_van"
@@ -1498,8 +1500,9 @@
    "items": [
     "nl.b1.vocab.team",
     "nl.b1.vocab.wedstrijd",
-    "nl.b1.vocab.training",
-    "nl.b1.vocab.wedstrijd_competitie"
+    "nl.b1.vocab.winnen",
+    "nl.b1.vocab.verliezen",
+    "nl.b1.vocab.training"
    ]
   },
   {
@@ -1512,6 +1515,7 @@
     "ar": "الرياضة والترفيه: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.wedstrijd_competitie",
     "nl.b1.vocab.hobby",
     "nl.b1.vocab.zowel_als",
     "nl.b1.vocab.noch_noch",
@@ -1557,6 +1561,8 @@
    "items": [
     "nl.b1.vocab.team",
     "nl.b1.vocab.wedstrijd",
+    "nl.b1.vocab.winnen",
+    "nl.b1.vocab.verliezen",
     "nl.b1.vocab.training",
     "nl.b1.vocab.wedstrijd_competitie",
     "nl.b1.vocab.hobby",
@@ -1657,10 +1663,10 @@
    },
    "items": [
     "nl.b1.vocab.verzoek",
+    "nl.b1.vocab.informeren",
     "nl.b1.vocab.bijvoegen",
     "nl.b1.vocab.antwoord",
-    "nl.b1.vocab.met_vriendelijke_groet",
-    "nl.b1.vocab.geachte_heer"
+    "nl.b1.vocab.met_vriendelijke_groet"
    ]
   },
   {
@@ -1673,6 +1679,7 @@
     "ar": "الرسائل والإيميلات الرسمية: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.geachte_heer",
     "nl.b1.vocab.bevestigen",
     "nl.b1.vocab.afzeggen",
     "nl.b1.vocab.aanmelding",
@@ -1717,6 +1724,7 @@
    },
    "items": [
     "nl.b1.vocab.verzoek",
+    "nl.b1.vocab.informeren",
     "nl.b1.vocab.bijvoegen",
     "nl.b1.vocab.antwoord",
     "nl.b1.vocab.met_vriendelijke_groet",
@@ -1763,10 +1771,10 @@
     "nl.b1.vocab.samenleving",
     "nl.b1.vocab.hoe_hoe",
     "nl.b1.vocab.boos",
-    "nl.b1.vocab.bang_zijn_voor",
-    "nl.b1.vocab.uitvinding",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.team"
+    "nl.b1.vocab.denken_aan",
+    "nl.b1.vocab.onderzoek",
+    "nl.b1.vocab.gegevens",
+    "nl.b1.vocab.ontwikkeld"
    ]
   },
   {
@@ -3606,6 +3614,23 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.b1.vocab.wachten_op",
+   "lemma": "wachten op",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستنى (حد)",
+    "en": "to wait for"
+   },
+   "conceptId": "c.b1.wait_for",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.b1.vocab.denken_aan",
    "lemma": "denken aan",
    "article": null,
@@ -3866,6 +3891,40 @@
     "en": "match, game"
    },
    "conceptId": "c.b1.match",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.vocab.winnen",
+   "lemma": "winnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكسب",
+    "en": "to win"
+   },
+   "conceptId": "c.b1.win",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.vocab.verliezen",
+   "lemma": "verliezen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخسر",
+    "en": "to lose"
+   },
+   "conceptId": "c.b1.lose",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -4144,6 +4203,23 @@
     "en": "request"
    },
    "conceptId": "c.b1.request",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.vocab.informeren",
+   "lemma": "informeren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبلّغ",
+    "en": "to inform"
+   },
+   "conceptId": "c.b1.inform",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -4725,10 +4801,10 @@
   },
   {
    "id": "nl.b1.sent.u14_01",
-   "text": "Volgend jaar ga ik naar Spanje verhuizen.",
+   "text": "Volgend jaar ga ik naar Zweden verhuizen.",
    "translations": {
-    "ar": "السنة الجاية هعزّل إسبانيا.",
-    "en": "Next year I will move to Spain."
+    "ar": "السنة الجاية هعزّل السويد.",
+    "en": "Next year I will move to Sweden."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5381,7 +5457,7 @@
    "exercises": [
     {
      "type": "fill_blank",
-     "prompt": "Volgend jaar ___ ik naar Spanje verhuizen. (plan)",
+     "prompt": "Volgend jaar ___ ik naar Zweden verhuizen. (plan)",
      "answer": "ga",
      "base": "gaan"
     },

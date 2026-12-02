@@ -5,7 +5,7 @@ import '../core/lang/lang.dart';
 import 'audio/audio_player.dart' as audio;
 import 'human_voice.dart';
 
-/// Speech in German, Dutch, Spanish and any other language on the deck.
+/// Speech in German, Dutch, Swedish and any other language on the deck.
 ///
 /// Words play a real recording by a native speaker when one exists (see
 /// [HumanVoice]); everything else uses the most natural text-to-speech voice

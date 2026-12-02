@@ -19,10 +19,15 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   if (Env.hasSupabase) {
-    await Supabase.initialize(
-      url: Env.supabaseUrl,
-      publishableKey: Env.supabasePublishableKey,
-    );
+    try {
+      await Supabase.initialize(
+        url: Env.supabaseUrl,
+        publishableKey: Env.supabasePublishableKey,
+      );
+      Env.supabaseReady = true;
+    } catch (e) {
+      debugPrint('Supabase did not start, staying offline: $e');
+    }
   }
   final db = await LocalDb.open();
   await LocalMigrations(db).run();

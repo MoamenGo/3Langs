@@ -23,6 +23,7 @@ class _ThreeLangAppState extends ConsumerState<ThreeLangApp> {
   void initState() {
     super.initState();
     ref.read(syncServiceProvider).start();
+    ref.read(usageTrackerProvider).start();
     // New lessons, words and videos from the repo arrive by themselves.
     Future.delayed(const Duration(seconds: 3), () async {
       if (!mounted) return;

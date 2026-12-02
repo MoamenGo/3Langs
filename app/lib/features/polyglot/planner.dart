@@ -5,7 +5,7 @@
 // skills so every language gets listening, speaking, reading, writing,
 // grammar, vocabulary, pronunciation and real-world input during the week,
 // and ends every study day with a spaced-repetition review across all
-// languages. Close pairs (German/Dutch, Spanish/French) are put in different
+// languages. Close pairs (German/Dutch, German/Swedish) are put in different
 // blocks of the day to limit interference.
 
 import 'models.dart';
@@ -35,7 +35,7 @@ const _receptive = {
 /// Languages that are easy to mix up.
 const _closePairs = [
   {'de', 'nl'},
-  {'es', 'fr'},
+  {'de', 'sv'},
 ];
 
 bool areClose(String a, String b) =>
