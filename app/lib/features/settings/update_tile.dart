@@ -5,6 +5,7 @@ import '../../core/bidi.dart';
 import '../../core/theme.dart';
 import '../../services/update/app_update.dart';
 import '../polyglot/ui.dart' show TrX;
+import '../../core/popups.dart';
 
 /// "Check for updates": installs the newest build over the app (Android)
 /// or loads the newest version of the site (web), keeping all data.
@@ -91,7 +92,7 @@ class _UpdateTileState extends State<UpdateTile> {
 /// Offers the new build: downloading it and opening the file installs it
 /// over the current app.
 Future<void> showUpdateDialog(BuildContext context, LatestBuild latest) =>
-    showDialog<void>(
+    showPopDialog<void>(
       context: context,
       builder: (c) => AlertDialog(
         icon: const Icon(Icons.system_update, size: 36),

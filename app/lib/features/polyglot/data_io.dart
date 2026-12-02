@@ -9,6 +9,7 @@ import 'controller.dart';
 import 'file_io_stub.dart' if (dart.library.js_interop) 'file_io_web.dart';
 import 'models.dart';
 import 'ui.dart';
+import '../../core/popups.dart';
 
 String _fileName() => 'polyglot-matrix-${dayKey(DateTime.now())}.json';
 
@@ -21,7 +22,7 @@ Future<void> exportData(BuildContext context, WidgetRef ref) async {
     );
     return;
   }
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => AlertDialog(
       title: Text(c.tr('Export data', 'تصدير البيانات')),
@@ -76,7 +77,7 @@ Future<void> exportData(BuildContext context, WidgetRef ref) async {
 
 Future<void> importData(BuildContext context, WidgetRef ref) async {
   final text = TextEditingController();
-  final ok = await showDialog<bool>(
+  final ok = await showPopDialog<bool>(
     context: context,
     builder: (c) => AlertDialog(
       title: Text(c.tr('Import data', 'استيراد البيانات')),
@@ -146,7 +147,7 @@ Future<void> importData(BuildContext context, WidgetRef ref) async {
 }
 
 Future<void> resetData(BuildContext context, WidgetRef ref) async {
-  final ok = await showDialog<bool>(
+  final ok = await showPopDialog<bool>(
     context: context,
     builder: (c) => AlertDialog(
       title: Text(
