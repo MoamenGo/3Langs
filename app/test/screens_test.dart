@@ -166,8 +166,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Spanish and Dutch have lessons too', (tester) async {
-    for (final lang in [Lang.es, Lang.nl]) {
+  testWidgets('Swedish and Dutch have lessons too', (tester) async {
+    for (final lang in [Lang.sv, Lang.nl]) {
       await tester.binding.setSurfaceSize(const Size(800, 1400));
       addTearDown(() => tester.binding.setSurfaceSize(null));
       await pumpScreen(
@@ -221,16 +221,16 @@ void main() {
   testWidgets('a word card shows the word in the other two languages', (
     tester,
   ) async {
-    final es = jsonDecode(
-      File('assets/content/es/a1.json').readAsStringSync(),
+    final sv = jsonDecode(
+      File('assets/content/sv/a1.json').readAsStringSync(),
     ) as Map<String, dynamic>;
-    final content = LevelContent.fromJson(es);
+    final content = LevelContent.fromJson(sv);
     await pumpScreen(
       tester,
       Scaffold(
         body: SingleChildScrollView(
           child: WordCard(
-            item: content.vocab['es.a1.vocab.mesa']!,
+            item: content.vocab['sv.a1.vocab.bord']!,
             content: content,
           ),
         ),
@@ -239,7 +239,7 @@ void main() {
     );
     await pumpUntilFound(tester, find.text('der Tisch'));
     expect(tester.takeException(), isNull);
-    expect(find.text('la mesa'), findsOneWidget);
+    expect(find.text('ett bord'), findsOneWidget);
     expect(find.text('der Tisch'), findsOneWidget);
     expect(find.text('de tafel'), findsOneWidget);
     expect(find.textContaining('الجنس مختلف'), findsOneWidget);
@@ -272,26 +272,26 @@ void main() {
   ) async {
     await tester.binding.setSurfaceSize(const Size(420, 900));
     addTearDown(() => tester.binding.setSurfaceSize(null));
-    final es = jsonDecode(
-      File('assets/content/es/a0.json').readAsStringSync(),
+    final sv = jsonDecode(
+      File('assets/content/sv/a0.json').readAsStringSync(),
     ) as Map<String, dynamic>;
-    final content = LevelContent.fromJson(es);
+    final content = LevelContent.fromJson(sv);
     await pumpScreen(
       tester,
       Scaffold(
         body: GrammarView(
-          point: content.grammar['es.a0.gram.sounds']!,
+          point: content.grammar['sv.a0.gram.sounds']!,
           content: content,
         ),
       ),
       locale: const Locale('ar'),
-      setup: (db) => useLanguage(db, Lang.es),
+      setup: (db) => useLanguage(db, Lang.sv),
       theme: buildTheme(Brightness.light),
     );
     expect(tester.takeException(), isNull);
     expect(find.text('صوت بصوت'), findsOneWidget);
     expect(find.byKey(const Key('sound-1')), findsOneWidget);
-    expect(find.byKey(const Key('ex-casa'), skipOffstage: false), findsWidgets);
+    expect(find.byKey(const Key('ex-glas'), skipOffstage: false), findsWidgets);
     // Scroll through every card: none may overflow on a phone.
     for (var i = 0; i < 30; i++) {
       await tester.drag(find.byType(ListView), const Offset(0, -500));

@@ -449,10 +449,10 @@
    },
    "items": [
     "de.b2.vocab.karriere",
+    "de.b2.vocab.geschaeftsfuehrung",
     "de.b2.vocab.befoerderung",
     "de.b2.vocab.verantwortung",
-    "de.b2.vocab.verhandeln",
-    "de.b2.vocab.entscheidung"
+    "de.b2.vocab.verhandeln"
    ]
   },
   {
@@ -465,6 +465,7 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
+    "de.b2.vocab.entscheidung",
     "de.b2.vocab.entwicklung",
     "de.b2.vocab.erreichen",
     "de.b2.vocab.belegschaft",
@@ -509,6 +510,7 @@
    },
    "items": [
     "de.b2.vocab.karriere",
+    "de.b2.vocab.geschaeftsfuehrung",
     "de.b2.vocab.befoerderung",
     "de.b2.vocab.verantwortung",
     "de.b2.vocab.verhandeln",
@@ -1189,6 +1191,7 @@
    "items": [
     "de.b2.vocab.schuldig",
     "de.b2.vocab.pflicht",
+    "de.b2.vocab.aufgrund",
     "de.b2.vocab.trotz"
    ]
   },
@@ -1235,6 +1238,7 @@
     "de.b2.vocab.strafe",
     "de.b2.vocab.schuldig",
     "de.b2.vocab.pflicht",
+    "de.b2.vocab.aufgrund",
     "de.b2.vocab.trotz"
    ]
   },
@@ -1490,35 +1494,35 @@
    },
    "items": [
     "de.b2.vocab.karriere",
-    "de.b2.vocab.verhandeln",
-    "de.b2.vocab.erreichen",
-    "de.b2.vocab.wirtschaft",
-    "de.b2.vocab.wachstum",
-    "de.b2.vocab.konkurrenz",
-    "de.b2.vocab.experiment",
-    "de.b2.vocab.forscher",
-    "de.b2.vocab.entdeckung",
-    "de.b2.vocab.gefaelscht",
-    "de.b2.vocab.einfluss",
-    "de.b2.vocab.wert",
-    "de.b2.vocab.vorurteil",
-    "de.b2.vocab.gerechtigkeit",
-    "de.b2.vocab.klimawandel",
-    "de.b2.vocab.verringern",
-    "de.b2.vocab.vorhersagen",
-    "de.b2.vocab.verhalten",
-    "de.b2.vocab.deprimiert",
-    "de.b2.vocab.therapie",
-    "de.b2.vocab.jahrhundert",
-    "de.b2.vocab.reich",
-    "de.b2.vocab.erobern",
-    "de.b2.vocab.roman",
-    "de.b2.vocab.figur",
-    "de.b2.vocab.fantasievoll",
-    "de.b2.vocab.gericht",
-    "de.b2.vocab.strafe",
-    "de.b2.vocab.trotz",
-    "de.b2.vocab.netzwerk"
+    "de.b2.vocab.verantwortung",
+    "de.b2.vocab.entwicklung",
+    "de.b2.vocab.selbststaendig",
+    "de.b2.vocab.handel",
+    "de.b2.vocab.importieren",
+    "de.b2.vocab.krise",
+    "de.b2.vocab.ergebnis",
+    "de.b2.vocab.messen",
+    "de.b2.vocab.labor",
+    "de.b2.vocab.zuverlaessig",
+    "de.b2.vocab.aussage",
+    "de.b2.vocab.respekt",
+    "de.b2.vocab.religion",
+    "de.b2.vocab.nachhaltig",
+    "de.b2.vocab.emission",
+    "de.b2.vocab.ressource",
+    "de.b2.vocab.verstand",
+    "de.b2.vocab.selbstvertrauen",
+    "de.b2.vocab.sich_entspannen",
+    "de.b2.vocab.geschichte",
+    "de.b2.vocab.frieden",
+    "de.b2.vocab.revolution",
+    "de.b2.vocab.grenze",
+    "de.b2.vocab.autor",
+    "de.b2.vocab.beschreiben",
+    "de.b2.vocab.meisterwerk",
+    "de.b2.vocab.beschwerde",
+    "de.b2.vocab.pflicht",
+    "de.b2.vocab.privatsphaere"
    ]
   },
   {
@@ -1550,6 +1554,23 @@
    "sentenceIds": [
     "de.b2.sent.u01_03"
    ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.vocab.geschaeftsfuehrung",
+   "lemma": "Geschäftsführung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إدارة",
+    "en": "management"
+   },
+   "conceptId": "c.b2.management",
+   "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -3030,6 +3051,25 @@
    "conceptId": "c.b2.obligation",
    "sentenceIds": [
     "de.b2.sent.u10_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.vocab.aufgrund",
+   "lemma": "aufgrund",
+   "article": null,
+   "plural": null,
+   "pos": "preposition",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بسبب",
+    "en": "due to"
+   },
+   "conceptId": "c.b2.due_to",
+   "sentenceIds": [
+    "de.b2.sent.u10_02"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

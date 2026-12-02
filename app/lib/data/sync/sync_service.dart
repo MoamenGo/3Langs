@@ -144,6 +144,10 @@ class SyncService {
           t,
           Map<String, Object?>.from(remote)..remove('user_id'),
         );
+        if (isRetiredRow(t, row)) {
+          newest = row['updated_at'] as String;
+          continue;
+        }
         final key = _localKey(t, row);
         final mine = await local.get(t, key);
         final mineIsNewer =

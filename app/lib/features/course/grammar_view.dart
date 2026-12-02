@@ -477,7 +477,7 @@ class _BulletsCard extends StatelessWidget {
 }
 
 /// "from -> to" shown as two chips joined by an arrow, always left to right
-/// because the examples are in German, Dutch or Spanish.
+/// because the examples are in German, Dutch or Swedish.
 class _PairChip extends StatelessWidget {
   const _PairChip({required this.from, required this.to});
   final String from;
@@ -576,7 +576,7 @@ class YouTubeCard extends ConsumerWidget {
   static const _native = {
     Lang.de: 'Deutsch erklärt',
     Lang.nl: 'Nederlands uitleg',
-    Lang.es: 'español explicación',
+    Lang.sv: 'svenska förklaring',
   };
 
   /// A YouTube search for lessons on [topic] in [lang].

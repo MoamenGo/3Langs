@@ -9,6 +9,7 @@ import '../../core/theme.dart';
 import 'controller.dart';
 import 'models.dart';
 import 'ui.dart';
+import '../../core/popups.dart';
 
 /// Ready-made picks for common extra languages.
 const _presets = [
@@ -46,7 +47,7 @@ Future<void> showAddLanguageDialog(BuildContext context, WidgetRef ref) async {
     for (final l in ref.read(polyglotProvider).languages) l.code,
   };
 
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => StatefulBuilder(
       builder: (c, setState) => AlertDialog(
@@ -225,10 +226,8 @@ Future<void> showAddLanguageDialog(BuildContext context, WidgetRef ref) async {
 Future<void> showManageLanguages(
   BuildContext context,
   WidgetRef ref,
-) => showModalBottomSheet<void>(
+) => showPopSheet<void>(
   context: context,
-  isScrollControlled: true,
-  showDragHandle: true,
   builder: (c) => Consumer(
     builder: (c, ref, _) {
       final s = ref.watch(polyglotProvider);
@@ -314,7 +313,7 @@ Future<void> showEditLineDialog(
   final text = TextEditingController(text: line?.text ?? '');
   final ipa = TextEditingController(text: line?.ipa ?? '');
   final lit = TextEditingController(text: line?.literal ?? '');
-  await showDialog<void>(
+  await showPopDialog<void>(
     context: context,
     builder: (c) => AlertDialog(
       title: Text('${lang.flag} ${concept.title(c.ui)}'),

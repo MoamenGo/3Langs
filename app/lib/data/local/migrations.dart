@@ -3,6 +3,10 @@
 // Version 2 (three languages): content ids gained a language prefix
 // (`a1.vocab.haus` became `de.a1.vocab.haus`), Dutch and Spanish stopped
 // being explanation languages, and every learner got one track per language.
+//
+// Version 3 (Swedish): Swedish replaced Spanish. Spanish progress is dropped
+// and the Spanish track's plan (start date, status, time share) moves to a
+// fresh Swedish track that starts at A0.
 
 import 'package:sembast/sembast.dart';
 
@@ -10,7 +14,7 @@ import '../../core/lang/lang.dart';
 import '../models/learner.dart';
 import 'local_db.dart';
 
-const localSchemaVersion = 2;
+const localSchemaVersion = 3;
 const _versionKey = 'local_schema_version';
 
 /// Columns that hold a content id, per table.
@@ -31,6 +35,21 @@ Map<String, Object?> migrateLegacyRow(SyncedTable t, Map<String, Object?> row) {
   return migrated == value ? row : {...row, column!: migrated};
 }
 
+/// Languages the app no longer teaches. Rows that belong to them are
+/// dropped locally and ignored when pulled from the server.
+const retiredLangs = {'es'};
+
+/// True for a row that belongs to a retired language.
+bool isRetiredRow(SyncedTable t, Map<String, Object?> row) {
+  final column = _idColumns[t.name];
+  final id = column == null ? null : row[column];
+  if (id is String && retiredLangs.any((l) => id.startsWith('$l.'))) {
+    return true;
+  }
+  return retiredLangs.contains(row['lang']) ||
+      retiredLangs.contains(row['other_lang']);
+}
+
 class LocalMigrations {
   LocalMigrations(this.local);
   final LocalDb local;
@@ -38,6 +57,7 @@ class LocalMigrations {
   Future<void> run({DateTime? now}) async {
     final version = await local.getMeta<int>(_versionKey) ?? 1;
     if (version < 2) await _toV2(now ?? DateTime.now().toUtc());
+    if (version < 3) await _toV3(now ?? DateTime.now().toUtc());
     await ensureTracks(now ?? DateTime.now().toUtc());
     await local.setMeta(_versionKey, localSchemaVersion);
   }
@@ -88,6 +108,36 @@ class LocalMigrations {
         if (!changed) 'updated_at': settings['updated_at'],
         LocalDb.dirtyField: changed || settings[LocalDb.dirtyField] == true,
       });
+    }
+  }
+
+  /// Spanish became Swedish: keep the plan, drop the Spanish progress.
+  Future<void> _toV3(DateTime now) async {
+    final db = local.db;
+    final es = await local.get(LocalDb.languageTracks, 'es');
+    await db.transaction((txn) async {
+      for (final t in LocalDb.syncedTables) {
+        final store = local.store(t);
+        for (final r in await store.find(txn)) {
+          if (isRetiredRow(t, r.value)) await store.record(r.key).delete(txn);
+        }
+      }
+    });
+    if (es != null &&
+        await local.get(LocalDb.languageTracks, Lang.sv.name) == null) {
+      final old = LanguageTrack.fromJson({
+        ...Map<String, dynamic>.from(es),
+        'lang': Lang.sv.name,
+      });
+      final sv = LanguageTrack(
+        lang: Lang.sv,
+        status: old.status,
+        startDate: old.startDate,
+        timeShare: old.timeShare,
+        newCardsPerDay: old.newCardsPerDay,
+        updatedAt: now,
+      );
+      await local.putLocal(LocalDb.languageTracks, Lang.sv.name, sv.toJson());
     }
   }
 

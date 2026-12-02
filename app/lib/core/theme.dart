@@ -13,6 +13,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../services/splash/splash_memory.dart';
 import 'lang/lang.dart';
+import 'popups.dart' show GlowBorder;
 
 /// Fonts bundled in pubspec.yaml. Arabic and IPA symbols fall back to their
 /// own fonts so diacritics and phonetic marks never show as boxes.
@@ -545,10 +546,16 @@ ThemeData buildTheme(
         borderSide: BorderSide(color: c.primary, width: 1.5),
       ),
     ),
+    // Dialogs open through showPopDialog (core/popups.dart): a rounded
+    // card with a glowing rim in the theme's colours.
     dialogTheme: DialogThemeData(
       backgroundColor: floating,
       surfaceTintColor: Colors.transparent,
-      shape: r(12, rule),
+      elevation: 24,
+      shadowColor: c.primary.withValues(alpha: 0.45),
+      shape: GlowBorder(
+        colors: [c.primary, c.amber, glassColors.blobC, c.primary],
+      ),
     ),
     bottomSheetTheme: BottomSheetThemeData(
       backgroundColor: floating,

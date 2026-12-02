@@ -1,9 +1,9 @@
 """A1 units 5-11 (units 1-4 are in content/data/starter/). Unit 12 is the
 review and mock exam, built automatically.
 
-words:     concept | pos | English | Arabic | German | Dutch | Spanish
+words:     concept | pos | English | Arabic | German | Dutch | Swedish
            (nouns with article; ", plural" after the noun when useful)
-sentences: English | Arabic | German | Dutch | Spanish
+sentences: English | Arabic | German | Dutch | Swedish
 """
 
 UNITS = [
@@ -12,24 +12,24 @@ UNITS = [
         "write_en": "what you buy every week and how much it costs",
         "write_ar": "إيه اللي بتشتريه كل أسبوع وبكام",
         "words": """
-shop | n | shop | محل | das Geschäft, Geschäfte | de winkel, winkels | la tienda, tiendas
-supermarket | n | supermarket | سوبر ماركت | der Supermarkt, Supermärkte | de supermarkt, supermarkten | el supermercado, supermercados
-money | n | money | فلوس | das Geld | het geld | el dinero
-price | n | price | سعر | der Preis, Preise | de prijs, prijzen | el precio, precios
-euro | n | euro | يورو | der Euro, Euro | de euro, euro's | el euro, euros
-cheap_a1 | adj | cheap | رخيص | billig | goedkoop | barato
-buy | v | to buy | يشتري | kaufen | kopen | comprar
-pay | v | to pay | يدفع | bezahlen | betalen | pagar
-cost | v | to cost | يكلّف، تمنه | kosten | kosten | costar
-how_much | phr | how much | بكام، قد إيه | wie viel | hoeveel | cuánto
-shirt | n | shirt | قميص | das Hemd, Hemden | het overhemd, overhemden | la camisa, camisas
-bag | n | bag | شنطة | die Tasche, Taschen | de tas, tassen | la bolsa, bolsas
+shop | n | shop | محل | das Geschäft, Geschäfte | de winkel, winkels | en affär, affärer
+supermarket | n | supermarket | سوبر ماركت | der Supermarkt, Supermärkte | de supermarkt, supermarkten | en stormarknad, stormarknader
+money | n | money | فلوس | das Geld | het geld | pengar
+price | n | price | سعر | der Preis, Preise | de prijs, prijzen | ett pris, priser
+euro | n | euro | يورو | der Euro, Euro | de euro, euro's | en euro, euro
+cheap_a1 | adj | cheap | رخيص | billig | goedkoop | billig
+buy | v | to buy | يشتري | kaufen | kopen | köpa
+pay | v | to pay | يدفع | bezahlen | betalen | betala
+cost | v | to cost | يكلّف، تمنه | kosten | kosten | kosta
+how_much | phr | how much | بكام، قد إيه | wie viel | hoeveel | hur mycket
+shirt | n | shirt | قميص | das Hemd, Hemden | het overhemd, overhemden | en skjorta, skjortor
+bag | n | bag | شنطة | die Tasche, Taschen | de tas, tassen | en väska, väskor
 """,
         "sentences": """
-How much does the bread cost? | العيش بكام؟ | Wie viel kostet das Brot? | Hoeveel kost het brood? | ¿Cuánto cuesta el pan?
-The shirt costs twenty euros. | القميص بعشرين يورو. | Das Hemd kostet zwanzig Euro. | Het overhemd kost twintig euro. | La camisa cuesta veinte euros.
-I don't have any money. | معييش فلوس. | Ich habe kein Geld. | Ik heb geen geld. | No tengo dinero.
-Can I pay by card? | ينفع أدفع بالكارت؟ | Kann ich mit Karte bezahlen? | Kan ik met de kaart betalen? | ¿Puedo pagar con tarjeta?
+How much does the bread cost? | العيش بكام؟ | Wie viel kostet das Brot? | Hoeveel kost het brood? | Hur mycket kostar brödet?
+The shirt costs twenty euros. | القميص بعشرين يورو. | Das Hemd kostet zwanzig Euro. | Het overhemd kost twintig euro. | Skjortan kostar tjugo euro.
+I don't have any money. | معييش فلوس. | Ich habe kein Geld. | Ik heb geen geld. | Jag har inga pengar.
+Can I pay by card? | ينفع أدفع بالكارت؟ | Kann ich mit Karte bezahlen? | Kan ik met de kaart betalen? | Kan jag betala med kort?
 """,
         "grammar": {
             "de": {
@@ -59,17 +59,18 @@ Can I pay by card? | ينفع أدفع بالكارت؟ | Kann ich mit Karte bez
                     ("Dat is ___ supermarkt.", "geen", "geen / niet"),
                 ],
             },
-            "es": {
-                "title": ("costar and numbers with prices", "costar والأرقام مع الأسعار"),
+            "sv": {
+                "title": ("inga or inte? Prices and ett/en", "inga ولا inte؟ والأسعار"),
                 "text": (
-                    "costar changes o to ue when stressed: cuesta (one thing), cuestan (several): La camisa cuesta veinte euros. Las bolsas cuestan dos euros.\n\nAsk: ¿Cuánto cuesta? / ¿Cuánto cuestan? cuánto agrees with the noun: ¿Cuánto dinero? ¿Cuántas bolsas?\n\nNegation is simple: put no before the verb: No tengo dinero. No es barato.",
-                    "costar الـ o بتبقى ue: cuesta (لحاجة واحدة) وcuestan (لكذا حاجة): La camisa cuesta veinte euros. Las bolsas cuestan dos euros.\n\nتسأل: ¿Cuánto cuesta? / ¿Cuánto cuestan? وcuánto بتتغير مع الاسم: ¿Cuánto dinero? ¿Cuántas bolsas?\n\nالنفي سهل: حط no قبل الفعل: No tengo dinero. No es barato.",
+                    "Swedish negates with inte, right after the verb in a main clause: Skjortan är inte billig. Jag köper inte brödet.\n\nBefore a noun you can also use ingen (en word), inget (ett word) or inga (plural): Jag har inga pengar. Det är ingen väska.\n\nPrices: tjugo euro, fem kronor. Ask: Hur mycket kostar ...? or Vad kostar ...? The verb only has one form for every person: jag kostar, du kostar, den kostar.",
+                    "السويدي بينفي بـ inte، على طول بعد الفعل في الجملة الرئيسية: Skjortan är inte billig (القميص مش رخيص). Jag köper inte brödet.\n\nقبل الاسم ممكن تستخدم ingen (لكلمة en) أو inget (لكلمة ett) أو inga (للجمع): Jag har inga pengar (معييش فلوس). Det är ingen väska.\n\nالأسعار: tjugo euro، fem kronor. تسأل: Hur mycket kostar ...? أو Vad kostar ...? والفعل ليه شكل واحد لكل الأشخاص: jag kostar، du kostar، den kostar.",
                 ),
+                "table": [["", "en word", "ett word", "plural"], ["no / not any", "ingen", "inget", "inga"], ["example", "ingen väska", "inget pris", "inga pengar"]],
                 "exercises": [
-                    ("La camisa ___ veinte euros.", "cuesta", "costar"),
-                    ("Las bolsas ___ dos euros.", "cuestan", "costar"),
-                    ("¿___ bolsas quieres?", "Cuántas", "cuánto"),
-                    ("Yo ___ tengo dinero.", "no", "no"),
+                    ("Jag har ___ pengar.", "inga", "ingen / inget / inga"),
+                    ("Skjortan är ___ dyr.", "inte", "inte / inga"),
+                    ("Hur mycket ___ väskan?", "kostar", "kosta"),
+                    ("Det är ___ stormarknad här.", "ingen", "ingen / inget"),
                 ],
             },
         },
@@ -79,24 +80,24 @@ Can I pay by card? | ينفع أدفع بالكارت؟ | Kann ich mit Karte bez
         "write_en": "your typical day from morning to evening",
         "write_ar": "يومك العادي من الصبح لبالليل",
         "words": """
-get_up | v | to get up | يصحى، يقوم | aufstehen | opstaan | levantarse
-sleep | v | to sleep | ينام | schlafen | slapen | dormir
-work | v | to work | يشتغل | arbeiten | werken | trabajar
-morning | n | morning | الصبح | der Morgen, Morgen | de ochtend, ochtenden | la mañana, mañanas
-evening | n | evening | المسا، بالليل | der Abend, Abende | de avond, avonden | la noche, noches
-hour | n | hour | ساعة | die Stunde, Stunden | het uur, uren | la hora, horas
-clock_time | n | clock; o'clock | ساعة (الوقت) | die Uhr, Uhren | de klok, klokken | el reloj, relojes
-always | adv | always | دايمًا | immer | altijd | siempre
-often | adv | often | كتير، غالبًا | oft | vaak | a menudo
-today | adv | today | النهاردة | heute | vandaag | hoy
-tomorrow | adv | tomorrow | بكرة | morgen | morgen | mañana
-late | adj | late | متأخر | spät | laat | tarde
+get_up | v | to get up | يصحى، يقوم | aufstehen | opstaan | stiga upp
+sleep | v | to sleep | ينام | schlafen | slapen | sova
+work | v | to work | يشتغل | arbeiten | werken | arbeta
+morning | n | morning | الصبح | der Morgen, Morgen | de ochtend, ochtenden | en morgon, morgnar
+evening | n | evening | المسا، بالليل | der Abend, Abende | de avond, avonden | en kväll, kvällar
+hour | n | hour | ساعة | die Stunde, Stunden | het uur, uren | en timme, timmar
+clock_time | n | clock; o'clock | ساعة (الوقت) | die Uhr, Uhren | de klok, klokken | en klocka, klockor
+always | adv | always | دايمًا | immer | altijd | alltid
+often | adv | often | كتير، غالبًا | oft | vaak | ofta
+today | adv | today | النهاردة | heute | vandaag | i dag
+tomorrow | adv | tomorrow | بكرة | morgen | morgen | i morgon
+late | adj | late | متأخر | spät | laat | sent
 """,
         "sentences": """
-I get up at seven o'clock. | بصحى الساعة سبعة. | Ich stehe um sieben Uhr auf. | Ik sta om zeven uur op. | Me levanto a las siete.
-What time is it? | الساعة كام؟ | Wie spät ist es? | Hoe laat is het? | ¿Qué hora es?
-Today I work until five. | النهاردة هشتغل لحد خمسة. | Heute arbeite ich bis fünf. | Vandaag werk ik tot vijf uur. | Hoy trabajo hasta las cinco.
-In the evening I often sleep late. | بالليل غالبًا بنام متأخر. | Am Abend schlafe ich oft spät. | 's Avonds slaap ik vaak laat. | Por la noche a menudo duermo tarde.
+I get up at seven o'clock. | بصحى الساعة سبعة. | Ich stehe um sieben Uhr auf. | Ik sta om zeven uur op. | Jag stiger upp klockan sju.
+What time is it? | الساعة كام؟ | Wie spät ist es? | Hoe laat is het? | Vad är klockan?
+Today I work until five. | النهاردة هشتغل لحد خمسة. | Heute arbeite ich bis fünf. | Vandaag werk ik tot vijf uur. | I dag arbetar jag till fem.
+In the evening I often sleep late. | بالليل غالبًا بنام متأخر. | Am Abend schlafe ich oft spät. | 's Avonds slaap ik vaak laat. | På kvällen sover jag ofta sent.
 """,
         "grammar": {
             "de": {
@@ -125,17 +126,18 @@ In the evening I often sleep late. | بالليل غالبًا بنام متأخ
                     ("'s Avonds ___ zij vaak laat.", "slaapt", "slapen"),
                 ],
             },
-            "es": {
-                "title": ("Reflexive verbs and telling the time", "الأفعال الانعكاسية ومعرفة الوقت"),
+            "sv": {
+                "title": ("Verb second and telling the time", "الفعل في المكان التاني والساعة"),
                 "text": (
-                    "levantarse (to get up) is reflexive: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.\n\ndormir changes o to ue: duermo, duermes, duerme, dormimos, dormís, duermen.\n\nTime: ¿Qué hora es? – Es la una. Son las siete. At seven = a las siete. Note: mañana means both morning (la mañana) and tomorrow (mañana).",
-                    "levantarse (يصحى) فعل انعكاسي: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.\n\ndormir الـ o بتبقى ue: duermo, duermes, duerme, dormimos, dormís, duermen.\n\nالوقت: ¿Qué hora es? – Es la una. Son las siete. الساعة سبعة (في) = a las siete. خلي بالك: mañana معناها الصبح (la mañana) وبكرة (mañana).",
+                    "In a Swedish main clause the verb is always in second place. If the sentence starts with a time word, the subject moves after the verb: Jag arbetar i dag. I dag arbetar jag.\n\nParticle verbs: the small word stays after the verb and is stressed: stiga upp (get up): Jag stiger upp klockan sju.\n\nTime: Vad är klockan? Klockan är sju. halv åtta = 7:30 (half to eight, like German), kvart över sju = 7:15, kvart i åtta = 7:45.",
+                    "في الجملة الرئيسية السويدي الفعل دايمًا في المكان التاني. لو الجملة بدأت بكلمة وقت، الفاعل بيروح بعد الفعل: Jag arbetar i dag. I dag arbetar jag.\n\nالأفعال اللي ليها جزء صغير: الجزء ده بييجي بعد الفعل وعليه الضغط: stiga upp (يصحى/يقوم): Jag stiger upp klockan sju.\n\nالساعة: Vad är klockan? (الساعة كام؟) Klockan är sju. halv åtta = سبعة ونص (نص لتمانية، زي الألماني)، kvart över sju = سبعة وربع، kvart i åtta = تمانية إلا ربع.",
                 ),
+                "table": [["", "1", "2 (verb)", "3"], ["normal", "Jag", "arbetar", "i dag."], ["time first", "I dag", "arbetar", "jag."], ["question word", "Vad", "är", "klockan?"]],
                 "exercises": [
-                    ("Yo ___ levanto a las siete.", "me", "levantarse"),
-                    ("Ella ___ hasta las nueve.", "duerme", "dormir"),
-                    ("Nosotros ___ levantamos tarde.", "nos", "levantarse"),
-                    ("___ las cinco.", "Son", "ser"),
+                    ("I dag ___ jag till fem. (arbeta)", "arbetar", "arbeta"),
+                    ("Jag stiger ___ klockan sju.", "upp", "stiga upp"),
+                    ("Vad ___ klockan?", "är", "vara"),
+                    ("På kvällen ___ jag ofta sent. (sova)", "sover", "sova"),
                 ],
             },
         },
@@ -145,24 +147,24 @@ In the evening I often sleep late. | بالليل غالبًا بنام متأخ
         "write_en": "what you like to do in your free time",
         "write_ar": "بتحب تعمل إيه في وقت فراغك",
         "words": """
-play | v | to play | يلعب | spielen | spelen | jugar
-read | v | to read | يقرا | lesen | lezen | leer
-swim | v | to swim | يعوم | schwimmen | zwemmen | nadar
-cook | v | to cook | يطبخ | kochen | koken | cocinar
-music | n | music | مزيكا | die Musik | de muziek | la música
-football | n | football | كورة | der Fußball | het voetbal | el fútbol
-book | n | book | كتاب | das Buch, Bücher | het boek, boeken | el libro, libros
-film | n | film | فيلم | der Film, Filme | de film, films | la película, películas
-friend | n | friend | صاحب | der Freund, Freunde | de vriend, vrienden | el amigo, amigos
-weekend | n | weekend | الويك إند | das Wochenende, Wochenenden | het weekend, weekenden | el fin de semana, fines de semana
-can | v | can, to be able to | يقدر | können | kunnen | poder
-gladly | adv | gladly (like to) | بحب، بكل سرور | gern | graag | con gusto
+play | v | to play | يلعب | spielen | spelen | spela
+read | v | to read | يقرا | lesen | lezen | läsa
+swim | v | to swim | يعوم | schwimmen | zwemmen | simma
+cook | v | to cook | يطبخ | kochen | koken | laga mat
+music | n | music | مزيكا | die Musik | de muziek | musik
+football | n | football | كورة | der Fußball | het voetbal | fotboll
+book | n | book | كتاب | das Buch, Bücher | het boek, boeken | en bok, böcker
+film | n | film | فيلم | der Film, Filme | de film, films | en film, filmer
+friend | n | friend | صاحب | der Freund, Freunde | de vriend, vrienden | en vän, vänner
+weekend | n | weekend | الويك إند | das Wochenende, Wochenenden | het weekend, weekenden | en helg, helger
+can | v | can, to be able to | يقدر | können | kunnen | kunna
+gladly | adv | gladly (like to) | بحب، بكل سرور | gern | graag | gärna
 """,
         "sentences": """
-I like to read books. | بحب أقرا كتب. | Ich lese gern Bücher. | Ik lees graag boeken. | Me gusta leer libros.
-Can you swim? | تعرف تعوم؟ | Kannst du schwimmen? | Kun jij zwemmen? | ¿Sabes nadar?
-At the weekend I play football with friends. | في الويك إند بلعب كورة مع أصحابي. | Am Wochenende spiele ich mit Freunden Fußball. | In het weekend speel ik voetbal met vrienden. | El fin de semana juego al fútbol con amigos.
-We want to see a film. | عايزين نشوف فيلم. | Wir wollen einen Film sehen. | We willen een film zien. | Queremos ver una película.
+I like to read books. | بحب أقرا كتب. | Ich lese gern Bücher. | Ik lees graag boeken. | Jag läser gärna böcker.
+Can you swim? | تعرف تعوم؟ | Kannst du schwimmen? | Kun jij zwemmen? | Kan du simma?
+At the weekend I play football with friends. | في الويك إند بلعب كورة مع أصحابي. | Am Wochenende spiele ich mit Freunden Fußball. | In het weekend speel ik voetbal met vrienden. | På helgen spelar jag fotboll med vänner.
+We want to see a film. | عايزين نشوف فيلم. | Wir wollen einen Film sehen. | We willen een film zien. | Vi vill se en film.
 """,
         "grammar": {
             "de": {
@@ -192,17 +194,18 @@ We want to see a film. | عايزين نشوف فيلم. | Wir wollen einen Film
                     ("Hij ___ goed koken.", "kan", "kunnen"),
                 ],
             },
-            "es": {
-                "title": ("gustar, poder and saber", "gustar وpoder وsaber"),
+            "sv": {
+                "title": ("gärna and the modal verbs kan, vill", "gärna وأفعال kan وvill"),
                 "text": (
-                    "gustar works backwards: the thing you like is the subject. Me gusta leer. Me gusta la música. Me gustan los libros (plural → gustan).\n\npoder (o → ue) = can, be allowed: puedo, puedes, puede, podemos, podéis, pueden. For a learned skill Spanish uses saber: ¿Sabes nadar? = Can you swim?\n\njugar (u → ue) takes a: juego al fútbol.",
-                    "gustar بتشتغل بالعكس: الحاجة اللي بتحبها هي الفاعل. Me gusta leer. Me gusta la música. Me gustan los libros (جمع ← gustan).\n\npoder (o ← ue) = يقدر أو مسموح له: puedo, puedes, puede, podemos, podéis, pueden. وللمهارة اللي اتعلمتها الإسباني بيستخدم saber: ¿Sabes nadar? = تعرف تعوم؟\n\njugar (u ← ue) بتاخد a: juego al fútbol.",
+                    "gärna means 'gladly': Jag läser gärna böcker = I like reading books. It comes right after the verb.\n\nModal verbs take a plain infinitive with no att: Jag kan simma. Vi vill se en film. Present forms: kan (can), vill (want), ska (shall, will), måste (must).\n\nSwedish infinitives usually end in -a: läsa, spela, simma. The present adds -r: läser, spelar, simmar, the same for every person.",
+                    "gärna معناها «بكل سرور/بحب»: Jag läser gärna böcker = بحب أقرا كتب. وبتيجي على طول بعد الفعل.\n\nالأفعال المساعدة بتاخد مصدر من غير att: Jag kan simma (أعرف أعوم). Vi vill se en film (عايزين نشوف فيلم). المضارع: kan (يقدر)، vill (عايز)، ska (هـ، المفروض)، måste (لازم).\n\nالمصدر السويدي غالبًا بيخلص بـ ‎-a: läsa، spela، simma. والمضارع بيزوّد ‎-r: läser، spelar، simmar، ونفس الشكل لكل الأشخاص.",
                 ),
+                "table": [["", "kunna", "vilja", "spela"], ["jag / du / hon", "kan", "vill", "spelar"], ["vi / ni / de", "kan", "vill", "spelar"]],
                 "exercises": [
-                    ("Me ___ la música.", "gusta", "gustar"),
-                    ("Me ___ los libros.", "gustan", "gustar"),
-                    ("¿___ nadar? (tú)", "Sabes", "saber"),
-                    ("Yo ___ al fútbol.", "juego", "jugar"),
+                    ("Jag läser ___ böcker. (gladly)", "gärna", "gärna"),
+                    ("___ du simma? (can)", "Kan", "kunna"),
+                    ("Vi ___ se en film. (want)", "vill", "vilja"),
+                    ("På helgen ___ jag fotboll. (spela)", "spelar", "spela"),
                 ],
             },
         },
@@ -212,24 +215,24 @@ We want to see a film. | عايزين نشوف فيلم. | Wir wollen einen Film
         "write_en": "the way from your home to a place you like in your city",
         "write_ar": "الطريق من بيتك لمكان بتحبه في مدينتك",
         "words": """
-street | n | street | شارع | die Straße, Straßen | de straat, straten | la calle, calles
-station | n | station | محطة | der Bahnhof, Bahnhöfe | het station, stations | la estación, estaciones
-bank | n | bank | بنك | die Bank, Banken | de bank, banken | el banco, bancos
-pharmacy | n | pharmacy | صيدلية | die Apotheke, Apotheken | de apotheek, apotheken | la farmacia, farmacias
-museum | n | museum | متحف | das Museum, Museen | het museum, musea | el museo, museos
-park | n | park | جنينة، حديقة | der Park, Parks | het park, parken | el parque, parques
-left | adv | left | شمال | links | links | a la izquierda
-right_dir | adv | right | يمين | rechts | rechts | a la derecha
-straight_on | adv | straight on | على طول | geradeaus | rechtdoor | todo recto
-near | adj | near | قريب | nah | dichtbij | cerca
-far | adj | far | بعيد | weit | ver | lejos
-where | adv | where | فين | wo | waar | dónde
+street | n | street | شارع | die Straße, Straßen | de straat, straten | en gata, gator
+station | n | station | محطة | der Bahnhof, Bahnhöfe | het station, stations | en station, stationer
+bank | n | bank | بنك | die Bank, Banken | de bank, banken | en bank, banker
+pharmacy | n | pharmacy | صيدلية | die Apotheke, Apotheken | de apotheek, apotheken | ett apotek, apotek
+museum | n | museum | متحف | das Museum, Museen | het museum, musea | ett museum, museer
+park | n | park | جنينة، حديقة | der Park, Parks | het park, parken | en park, parker
+left | adv | left | شمال | links | links | till vänster
+right_dir | adv | right | يمين | rechts | rechts | till höger
+straight_on | adv | straight on | على طول | geradeaus | rechtdoor | rakt fram
+near | adj | near | قريب | nah | dichtbij | nära
+far | adj | far | بعيد | weit | ver | långt
+where | adv | where | فين | wo | waar | var
 """,
         "sentences": """
-Excuse me, where is the station? | لو سمحت، المحطة فين؟ | Entschuldigung, wo ist der Bahnhof? | Pardon, waar is het station? | Perdone, ¿dónde está la estación?
-Go straight on and then left. | امشي على طول وبعدين شمال. | Gehen Sie geradeaus und dann links. | Ga rechtdoor en dan links. | Siga todo recto y luego a la izquierda.
-The pharmacy is next to the bank. | الصيدلية جنب البنك. | Die Apotheke ist neben der Bank. | De apotheek is naast de bank. | La farmacia está al lado del banco.
-Is the museum far? No, it is near. | المتحف بعيد؟ لأ، قريب. | Ist das Museum weit? Nein, es ist nah. | Is het museum ver? Nee, het is dichtbij. | ¿Está lejos el museo? No, está cerca.
+Excuse me, where is the station? | لو سمحت، المحطة فين؟ | Entschuldigung, wo ist der Bahnhof? | Pardon, waar is het station? | Ursäkta, var ligger stationen?
+Go straight on and then left. | امشي على طول وبعدين شمال. | Gehen Sie geradeaus und dann links. | Ga rechtdoor en dan links. | Gå rakt fram och sedan till vänster.
+The pharmacy is next to the bank. | الصيدلية جنب البنك. | Die Apotheke ist neben der Bank. | De apotheek is naast de bank. | Apoteket ligger bredvid banken.
+Is the museum far? No, it is near. | المتحف بعيد؟ لأ، قريب. | Ist das Museum weit? Nein, es ist nah. | Is het museum ver? Nee, het is dichtbij. | Ligger museet långt bort? Nej, det ligger nära.
 """,
         "grammar": {
             "de": {
@@ -259,17 +262,17 @@ Is the museum far? No, it is near. | المتحف بعيد؟ لأ، قريب. | 
                     ("___ de bus! (nemen)", "Neem", "nemen"),
                 ],
             },
-            "es": {
-                "title": ("estar for location and the polite imperative", "estar للمكان والأمر المؤدب"),
+            "sv": {
+                "title": ("Where things are: ligger, and the imperative", "الحاجة فين: ligger، وصيغة الأمر"),
                 "text": (
-                    "For where something is, Spanish uses estar, not ser: ¿Dónde está la estación? El museo está cerca.\n\nPolite (usted) imperative: -ar verbs take -e, -er/-ir verbs take -a: tomar → tome, seguir → siga, girar → gire. Informal (tú): toma, sigue, gira.\n\nde + el = del, a + el = al: al lado del banco.",
-                    "عشان تقول الحاجة فين، الإسباني بيستخدم estar مش ser: ¿Dónde está la estación? El museo está cerca.\n\nالأمر المؤدب (usted): أفعال ‎-ar بتاخد ‎-e، وأفعال ‎-er/-ir بتاخد ‎-a: tomar ← tome، seguir ← siga، girar ← gire. والعادي (tú): toma، sigue، gira.\n\nde + el = del، وa + el = al: al lado del banco.",
+                    "For where buildings and places are, Swedish says ligger (lies): Var ligger stationen? Apoteket ligger bredvid banken.\n\nThe imperative is just the verb stem, the infinitive without -a when it ends in -a after a consonant: gå! (go), ta! (take), sväng! (turn, from svänga). It is the same for one or many people: Gå rakt fram!\n\nThe definite article is an ending: en station → stationen, ett apotek → apoteket.",
+                    "عشان تقول المباني والأماكن فين، السويدي بيقول ligger (نايمة/موجودة): Var ligger stationen? (المحطة فين؟) Apoteket ligger bredvid banken (الصيدلية جنب البنك).\n\nصيغة الأمر هي جذر الفعل: gå! (امشي)، ta! (خد)، sväng! (لف، من svänga). ونفس الشكل لواحد أو لكذا حد: Gå rakt fram! (امشي على طول).\n\nأداة التعريف نهاية في آخر الكلمة: en station ← stationen، ett apotek ← apoteket.",
                 ),
                 "exercises": [
-                    ("¿Dónde ___ la farmacia?", "está", "estar"),
-                    ("___ todo recto. (usted, seguir)", "Siga", "seguir"),
-                    ("La farmacia está al lado ___ banco.", "del", "de + el"),
-                    ("El museo ___ lejos.", "está", "estar"),
+                    ("Var ___ stationen? (lie)", "ligger", "ligga"),
+                    ("___ rakt fram! (go)", "Gå", "gå"),
+                    ("Apoteket ligger bredvid ___. (the bank)", "banken", "en bank"),
+                    ("Museet ligger ___ till höger. (turn: svänga)", "sväng", "svänga"),
                 ],
             },
         },
@@ -279,24 +282,24 @@ Is the museum far? No, it is near. | المتحف بعيد؟ لأ، قريب. | 
         "write_en": "a trip you took: where, how and with whom",
         "write_ar": "رحلة عملتها: فين وإزاي ومع مين",
         "words": """
-train | n | train | قطر | der Zug, Züge | de trein, treinen | el tren, trenes
-bus | n | bus | أتوبيس | der Bus, Busse | de bus, bussen | el autobús, autobuses
-car | n | car | عربية | das Auto, Autos | de auto, auto's | el coche, coches
-plane | n | plane | طيارة | das Flugzeug, Flugzeuge | het vliegtuig, vliegtuigen | el avión, aviones
-ticket | n | ticket | تذكرة | die Fahrkarte, Fahrkarten | het kaartje, kaartjes | el billete, billetes
-suitcase | n | suitcase | شنطة سفر | der Koffer, Koffer | de koffer, koffers | la maleta, maletas
-travel | v | to travel | يسافر | reisen | reizen | viajar
-drive | v | to drive; to go (by vehicle) | يسوق؛ يروح بمواصلة | fahren | rijden | conducir
-fly | v | to fly | يطير، يسافر بالطيارة | fliegen | vliegen | volar
-must | v | must, to have to | لازم | müssen | moeten | tener que
-departure | n | departure | قيام، مغادرة | die Abfahrt, Abfahrten | het vertrek | la salida, salidas
-holiday | n | holiday, vacation | إجازة | der Urlaub, Urlaube | de vakantie, vakanties | las vacaciones
+train | n | train | قطر | der Zug, Züge | de trein, treinen | ett tåg, tåg
+bus | n | bus | أتوبيس | der Bus, Busse | de bus, bussen | en buss, bussar
+car | n | car | عربية | das Auto, Autos | de auto, auto's | en bil, bilar
+plane | n | plane | طيارة | das Flugzeug, Flugzeuge | het vliegtuig, vliegtuigen | ett flygplan, flygplan
+ticket | n | ticket | تذكرة | die Fahrkarte, Fahrkarten | het kaartje, kaartjes | en biljett, biljetter
+suitcase | n | suitcase | شنطة سفر | der Koffer, Koffer | de koffer, koffers | en resväska, resväskor
+travel | v | to travel | يسافر | reisen | reizen | resa
+drive | v | to drive; to go (by vehicle) | يسوق؛ يروح بمواصلة | fahren | rijden | köra
+fly | v | to fly | يطير، يسافر بالطيارة | fliegen | vliegen | flyga
+must | v | must, to have to | لازم | müssen | moeten | måste
+departure | n | departure | قيام، مغادرة | die Abfahrt, Abfahrten | het vertrek | en avgång, avgångar
+holiday | n | holiday, vacation | إجازة | der Urlaub, Urlaube | de vakantie, vakanties | en semester, semestrar
 """,
         "sentences": """
-I go to work by train. | بروح الشغل بالقطر. | Ich fahre mit dem Zug zur Arbeit. | Ik ga met de trein naar mijn werk. | Voy al trabajo en tren.
-We have to buy a ticket. | لازم نشتري تذكرة. | Wir müssen eine Fahrkarte kaufen. | We moeten een kaartje kopen. | Tenemos que comprar un billete.
-When does the bus leave? | الأتوبيس بيقوم إمتى؟ | Wann fährt der Bus ab? | Wanneer vertrekt de bus? | ¿Cuándo sale el autobús?
-In the holidays we fly to Spain. | في الإجازة هنسافر إسبانيا بالطيارة. | Im Urlaub fliegen wir nach Spanien. | In de vakantie vliegen we naar Spanje. | En vacaciones volamos a España.
+I go to work by train. | بروح الشغل بالقطر. | Ich fahre mit dem Zug zur Arbeit. | Ik ga met de trein naar mijn werk. | Jag åker tåg till jobbet.
+We have to buy a ticket. | لازم نشتري تذكرة. | Wir müssen eine Fahrkarte kaufen. | We moeten een kaartje kopen. | Vi måste köpa en biljett.
+When does the bus leave? | الأتوبيس بيقوم إمتى؟ | Wann fährt der Bus ab? | Wanneer vertrekt de bus? | När går bussen?
+In the holidays we fly to Sweden. | في الإجازة هنسافر السويد بالطيارة. | Im Urlaub fliegen wir nach Schweden. | In de vakantie vliegen we naar Zweden. | På semestern flyger vi till Sverige.
 """,
         "grammar": {
             "de": {
@@ -325,17 +328,17 @@ In the holidays we fly to Spain. | في الإجازة هنسافر إسباني
                     ("Hij ___ naar Utrecht. (drive)", "rijdt", "rijden"),
                 ],
             },
-            "es": {
-                "title": ("tener que, salir and transport with en", "tener que وsalir والمواصلات بـ en"),
+            "sv": {
+                "title": ("måste, åka and the future with ska", "måste وåka والمستقبل بـ ska"),
                 "text": (
-                    "Must = tener que + infinitive: Tengo que trabajar. Tenemos que comprar un billete.\n\nTransport uses en: en tren, en autobús, en coche, en avión (but a pie = on foot).\n\nsalir (to leave) has yo salgo; ¿Cuándo sale el tren? volar changes o → ue: vuelo, vuelas, vuela, volamos.",
-                    "لازم = tener que + مصدر: Tengo que trabajar. Tenemos que comprar un billete.\n\nالمواصلات بـ en: en tren، en autobús، en coche، en avión (بس a pie = ماشي على رجلك).\n\nsalir (يقوم/يخرج) ليها yo salgo؛ ¿Cuándo sale el tren? وvolar الـ o بتبقى ue: vuelo, vuelas, vuela, volamos.",
+                    "måste = must, have to: Vi måste köpa en biljett. Like other modals it takes an infinitive with no att.\n\nåka is to go by vehicle: Jag åker tåg (I go by train), Vi åker till Stockholm. gå is to walk, but also 'leave' for buses and trains: När går bussen?\n\nska + infinitive is used for plans: I morgon ska vi flyga till Sverige.",
+                    "måste = لازم: Vi måste köpa en biljett (لازم نشتري تذكرة). وزي باقي الأفعال المساعدة بتاخد مصدر من غير att.\n\nåka يعني يروح بمواصلة: Jag åker tåg (بروح بالقطر)، Vi åker till Stockholm. وgå يعني يمشي، بس كمان «يتحرك» للأتوبيس والقطر: När går bussen? (الأتوبيس بيتحرك إمتى؟)\n\nska + مصدر للخطط: I morgon ska vi flyga till Sverige (بكرة هنسافر السويد بالطيارة).",
                 ),
                 "exercises": [
-                    ("Tenemos ___ comprar un billete.", "que", "tener que"),
-                    ("Voy al trabajo ___ tren.", "en", "en"),
-                    ("¿Cuándo ___ el autobús?", "sale", "salir"),
-                    ("Yo ___ a Madrid. (volar)", "vuelo", "volar"),
+                    ("Vi ___ köpa en biljett. (must)", "måste", "måste"),
+                    ("Jag ___ tåg till jobbet.", "åker", "åka"),
+                    ("När ___ bussen?", "går", "gå"),
+                    ("I morgon ___ vi flyga. (plan)", "ska", "ska"),
                 ],
             },
         },
@@ -345,24 +348,24 @@ In the holidays we fly to Spain. | في الإجازة هنسافر إسباني
         "write_en": "a time you were ill and what you did",
         "write_ar": "مرة كنت عيان وعملت إيه",
         "words": """
-head | n | head | راس | der Kopf, Köpfe | het hoofd, hoofden | la cabeza, cabezas
-belly | n | belly, stomach | بطن | der Bauch, Bäuche | de buik, buiken | la barriga, barrigas
-arm | n | arm | دراع | der Arm, Arme | de arm, armen | el brazo, brazos
-leg | n | leg | رجل | das Bein, Beine | het been, benen | la pierna, piernas
-doctor | n | doctor | دكتور | der Arzt, Ärzte | de dokter, dokters | el médico, médicos
-medicine | n | medicine | دوا | das Medikament, Medikamente | het medicijn, medicijnen | el medicamento, medicamentos
-ill | adj | ill, sick | عيان | krank | ziek | enfermo
-healthy | adj | healthy | صحي، بصحة كويسة | gesund | gezond | sano
-hurt | v | to hurt | يوجع | wehtun | pijn doen | doler
-pain | n | pain | وجع | der Schmerz, Schmerzen | de pijn | el dolor, dolores
-fever | n | fever | سخونية، حرارة | das Fieber | de koorts | la fiebre
-should | v | should, to be supposed to | المفروض | sollen | moeten | deber
+head | n | head | راس | der Kopf, Köpfe | het hoofd, hoofden | ett huvud, huvuden
+belly | n | belly, stomach | بطن | der Bauch, Bäuche | de buik, buiken | en mage, magar
+arm | n | arm | دراع | der Arm, Arme | de arm, armen | en arm, armar
+leg | n | leg | رجل | das Bein, Beine | het been, benen | ett ben, ben
+doctor | n | doctor | دكتور | der Arzt, Ärzte | de dokter, dokters | en läkare, läkare
+medicine | n | medicine | دوا | das Medikament, Medikamente | het medicijn, medicijnen | ett läkemedel, läkemedel
+ill | adj | ill, sick | عيان | krank | ziek | sjuk
+healthy | adj | healthy | صحي، بصحة كويسة | gesund | gezond | frisk
+hurt | v | to hurt | يوجع | wehtun | pijn doen | göra ont
+pain | n | pain | وجع | der Schmerz, Schmerzen | de pijn | en smärta, smärtor
+fever | n | fever | سخونية، حرارة | das Fieber | de koorts | feber
+should | v | should, to be supposed to | المفروض | sollen | moeten | borde
 """,
         "sentences": """
-My head hurts. | راسي بتوجعني. | Mein Kopf tut weh. | Mijn hoofd doet pijn. | Me duele la cabeza.
-I am ill and have a fever. | أنا عيان وعندي سخونية. | Ich bin krank und habe Fieber. | Ik ben ziek en heb koorts. | Estoy enfermo y tengo fiebre.
-You should go to the doctor. | المفروض تروح للدكتور. | Du sollst zum Arzt gehen. | Je moet naar de dokter gaan. | Debes ir al médico.
-Take this medicine three times a day. | خد الدوا ده تلات مرات في اليوم. | Nehmen Sie das Medikament dreimal am Tag. | Neem dit medicijn drie keer per dag. | Tome este medicamento tres veces al día.
+My head hurts. | راسي بتوجعني. | Mein Kopf tut weh. | Mijn hoofd doet pijn. | Jag har ont i huvudet.
+I am ill and have a fever. | أنا عيان وعندي سخونية. | Ich bin krank und habe Fieber. | Ik ben ziek en heb koorts. | Jag är sjuk och har feber.
+You should go to the doctor. | المفروض تروح للدكتور. | Du sollst zum Arzt gehen. | Je moet naar de dokter gaan. | Du borde gå till läkaren.
+Take this medicine three times a day. | خد الدوا ده تلات مرات في اليوم. | Nehmen Sie das Medikament dreimal am Tag. | Neem dit medicijn drie keer per dag. | Ta det här läkemedlet tre gånger om dagen.
 """,
         "grammar": {
             "de": {
@@ -392,17 +395,18 @@ Take this medicine three times a day. | خد الدوا ده تلات مرات �
                     ("Ik zie ___ morgen. (hij)", "hem", "hij"),
                 ],
             },
-            "es": {
-                "title": ("doler, estar enfermo and deber", "doler وestar enfermo وdeber"),
+            "sv": {
+                "title": ("ha ont i, borde and object pronouns", "ha ont i وborde وضماير المفعول"),
                 "text": (
-                    "doler works like gustar: Me duele la cabeza (one thing), Me duelen las piernas (plural). Use the article, not a possessive: la cabeza, not mi cabeza.\n\nIllness is a state, so estar: Estoy enfermo/enferma. But tener for fever: Tengo fiebre.\n\ndeber + infinitive = should: Debes ir al médico.",
-                    "doler بتشتغل زي gustar: Me duele la cabeza (حاجة واحدة)، Me duelen las piernas (جمع). استخدم الأداة مش الملكية: la cabeza مش mi cabeza.\n\nالعيا حالة، فبنستخدم estar: Estoy enfermo/enferma. بس الحرارة بـ tener: Tengo fiebre.\n\ndeber + مصدر = المفروض: Debes ir al médico.",
+                    "Pain: jag har ont i + body part with the definite ending: Jag har ont i huvudet (my head hurts), ont i magen.\n\nborde = should (advice): Du borde gå till läkaren. måste is stronger: Du måste ta medicinen.\n\nObject pronouns: mig (me), dig (you), honom (him), henne (her), oss (us), er (you), dem (them). In speech mig, dig are said 'mej, dej'.",
+                    "الوجع: jag har ont i + عضو الجسم بأداة التعريف في الآخر: Jag har ont i huvudet (راسي بتوجعني)، ont i magen (بطني بتوجعني).\n\nborde = المفروض (نصيحة): Du borde gå till läkaren (المفروض تروح للدكتور). وmåste أقوى: Du måste ta medicinen.\n\nضماير المفعول: mig (ـني)، dig (ـك)، honom (ـه)، henne (ـها)، oss (ـنا)، er (ـكم)، dem (ـهم). وفي الكلام mig وdig بيتنطقوا «مِي، دِي».",
                 ),
+                "table": [["subject", "object"], ["jag", "mig"], ["du", "dig"], ["han / hon", "honom / henne"], ["vi", "oss"], ["ni", "er"], ["de", "dem"]],
                 "exercises": [
-                    ("Me ___ la cabeza.", "duele", "doler"),
-                    ("Me ___ las piernas.", "duelen", "doler"),
-                    ("___ enfermo. (yo)", "Estoy", "estar"),
-                    ("___ ir al médico. (tú)", "Debes", "deber"),
+                    ("Jag har ont ___ huvudet.", "i", "i"),
+                    ("Du ___ gå till läkaren. (should)", "borde", "borde"),
+                    ("Kan du hjälpa ___? (me)", "mig", "jag"),
+                    ("Jag ser ___. (him)", "honom", "han"),
                 ],
             },
         },
@@ -412,24 +416,24 @@ Take this medicine three times a day. | خد الدوا ده تلات مرات �
         "write_en": "what you did last week at work or school",
         "write_ar": "عملت إيه الأسبوع اللي فات في الشغل أو المدرسة",
         "words": """
-job | n | job, work | شغل | die Arbeit | het werk | el trabajo
-office | n | office | مكتب | das Büro, Büros | het kantoor, kantoren | la oficina, oficinas
-colleague | n | colleague | زميل | der Kollege, Kollegen | de collega, collega's | el compañero, compañeros
-boss | n | boss | مدير | der Chef, Chefs | de baas, bazen | el jefe, jefes
-school | n | school | مدرسة | die Schule, Schulen | de school, scholen | la escuela, escuelas
-teacher | n | teacher | مدرس | der Lehrer, Lehrer | de leraar, leraren | el profesor, profesores
-student | n | student | طالب | der Student, Studenten | de student, studenten | el estudiante, estudiantes
-learn | v | to learn | يتعلّم | lernen | leren | aprender
-write | v | to write | يكتب | schreiben | schrijven | escribir
-make_do | v | to make, to do | يعمل | machen | maken | hacer
-yesterday | adv | yesterday | امبارح | gestern | gisteren | ayer
-why | adv | why | ليه | warum | waarom | por qué
+job | n | job, work | شغل | die Arbeit | het werk | ett arbete
+office | n | office | مكتب | das Büro, Büros | het kantoor, kantoren | ett kontor, kontor
+colleague | n | colleague | زميل | der Kollege, Kollegen | de collega, collega's | en kollega, kollegor
+boss | n | boss | مدير | der Chef, Chefs | de baas, bazen | en chef, chefer
+school | n | school | مدرسة | die Schule, Schulen | de school, scholen | en skola, skolor
+teacher | n | teacher | مدرس | der Lehrer, Lehrer | de leraar, leraren | en lärare, lärare
+student | n | student | طالب | der Student, Studenten | de student, studenten | en student, studenter
+learn | v | to learn | يتعلّم | lernen | leren | lära sig
+write | v | to write | يكتب | schreiben | schrijven | skriva
+make_do | v | to make, to do | يعمل | machen | maken | göra
+yesterday | adv | yesterday | امبارح | gestern | gisteren | i går
+why | adv | why | ليه | warum | waarom | varför
 """,
         "sentences": """
-Yesterday I worked a lot. | امبارح اشتغلت كتير. | Gestern habe ich viel gearbeitet. | Gisteren heb ik veel gewerkt. | Ayer trabajé mucho.
-My colleague has written an email. | زميلي كتب إيميل. | Mein Kollege hat eine E-Mail geschrieben. | Mijn collega heeft een e-mail geschreven. | Mi compañero ha escrito un correo.
-Why are you learning Spanish? | بتتعلم إسباني ليه؟ | Warum lernst du Spanisch? | Waarom leer je Spaans? | ¿Por qué aprendes español?
-What did you do at school? | عملت إيه في المدرسة؟ | Was hast du in der Schule gemacht? | Wat heb je op school gedaan? | ¿Qué has hecho en la escuela?
+Yesterday I worked a lot. | امبارح اشتغلت كتير. | Gestern habe ich viel gearbeitet. | Gisteren heb ik veel gewerkt. | I går arbetade jag mycket.
+My colleague has written an email. | زميلي كتب إيميل. | Mein Kollege hat eine E-Mail geschrieben. | Mijn collega heeft een e-mail geschreven. | Min kollega har skrivit ett mejl.
+Why are you learning Swedish? | بتتعلم سويدي ليه؟ | Warum lernst du Schwedisch? | Waarom leer je Zweeds? | Varför lär du dig svenska?
+What did you do at school? | عملت إيه في المدرسة؟ | Was hast du in der Schule gemacht? | Wat heb je op school gedaan? | Vad har du gjort i skolan?
 """,
         "grammar": {
             "de": {
@@ -442,7 +446,7 @@ What did you do at school? | عملت إيه في المدرسة؟ | Was hast du
                     ("Ich ___ viel gearbeitet.", "habe", "haben"),
                     ("Was hast du ___? (machen)", "gemacht", "machen"),
                     ("Er hat eine E-Mail ___. (schreiben)", "geschrieben", "schreiben"),
-                    ("___ lernst du Spanisch? (why)", "Warum", "warum"),
+                    ("___ lernst du Schwedisch? (why)", "Warum", "warum"),
                 ],
             },
             "nl": {
@@ -458,17 +462,18 @@ What did you do at school? | عملت إيه في المدرسة؟ | Was hast du
                     ("Wij hebben Nederlands ___. (leren)", "geleerd", "leren"),
                 ],
             },
-            "es": {
-                "title": ("Two pasts: pretérito perfecto and indefinido", "ماضيين: pretérito perfecto وindefinido"),
+            "sv": {
+                "title": ("Past and perfect: arbetade, har skrivit", "الماضي والتام: arbetade وhar skrivit"),
                 "text": (
-                    "pretérito perfecto = haber + participle, for today, this week, life so far: He trabajado. Ha escrito un correo. (he, has, ha, hemos, habéis, han). Participles: -ar → -ado, -er/-ir → -ido; irregular: hecho (hacer), escrito (escribir).\n\nindefinido for finished times like ayer: trabajé, trabajaste, trabajó, trabajamos, trabajaron.\n\npor qué (why, two words) vs porque (because).",
-                    "pretérito perfecto = haber + اسم المفعول، للنهاردة والأسبوع ده والحياة لحد دلوقتي: He trabajado. Ha escrito un correo. (he, has, ha, hemos, habéis, han). اسم المفعول: ‎-ar ← ‎-ado، و‎-er/-ir ← ‎-ido؛ والشاذ: hecho (hacer)، escrito (escribir).\n\nindefinido للوقت اللي خلص زي ayer (امبارح): trabajé, trabajaste, trabajó, trabajamos, trabajaron.\n\npor qué (ليه، كلمتين) غير porque (عشان).",
+                    "Swedish has a simple past and a perfect, like English. Past (preteritum): arbeta → arbetade, köpa → köpte, bo → bodde. Strong verbs change vowel: skriva → skrev, gå → gick.\n\nPerfect = har + supine: Jag har arbetat. Hon har skrivit ett mejl. Use it for things with a link to now; use the past with a finished time: I går arbetade jag mycket.\n\nThe verb stays in second place: I går arbetade jag mycket.",
+                    "السويدي فيه ماضي بسيط وتام، زي الإنجليزي. الماضي: arbeta ← arbetade، köpa ← köpte، bo ← bodde. والأفعال القوية بيتغير فيها الحرف المتحرك: skriva ← skrev، gå ← gick.\n\nالتام = har + supinum: Jag har arbetat (اشتغلت). Hon har skrivit ett mejl (هي كتبت إيميل). بنستخدمه للحاجة اللي ليها علاقة بدلوقتي، والماضي البسيط مع وقت خلص: I går arbetade jag mycket (امبارح اشتغلت كتير).\n\nالفعل بيفضل في المكان التاني: I går arbetade jag mycket.",
                 ),
+                "table": [["infinitive", "past", "perfect"], ["arbeta", "arbetade", "har arbetat"], ["köpa", "köpte", "har köpt"], ["skriva", "skrev", "har skrivit"], ["göra", "gjorde", "har gjort"]],
                 "exercises": [
-                    ("Mi compañero ___ escrito un correo.", "ha", "haber"),
-                    ("¿Qué has ___? (hacer)", "hecho", "hacer"),
-                    ("Ayer ___ mucho. (yo, trabajar)", "trabajé", "trabajar"),
-                    ("¿___ aprendes español?", "Por qué", "por qué"),
+                    ("I går ___ jag mycket. (arbeta, past)", "arbetade", "arbeta"),
+                    ("Min kollega har ___ ett mejl. (skriva)", "skrivit", "skriva"),
+                    ("Vad har du ___ i skolan? (göra)", "gjort", "göra"),
+                    ("___ lär du dig svenska? (why)", "Varför", "varför"),
                 ],
             },
         },
