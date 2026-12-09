@@ -65,7 +65,8 @@
     "sv.b2.u01.l02",
     "sv.b2.u01.l03",
     "sv.b2.u01.l04",
-    "sv.b2.u01.l05"
+    "sv.b2.u01.l05",
+    "sv.b2.u01.l06"
    ],
    "sharedUnitId": "u.b2.01",
    "exerciseIds": [
@@ -828,6 +829,18 @@
    "id": "sv.b2.u01.l05",
    "unitId": "sv.b2.u01",
    "order": 5,
+   "type": "reading",
+   "title": {
+    "en": "Read: Work and careers",
+    "ar": "قراءة: الشغل والمسار المهني"
+   },
+   "items": [],
+   "textId": "sv.b2.text.a_year_without_a_plan"
+  },
+  {
+   "id": "sv.b2.u01.l06",
+   "unitId": "sv.b2.u01",
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -18646,6 +18659,53 @@
  ],
  "texts": [
   {
+   "id": "sv.b2.text.a_year_without_a_plan",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Ett år utan plan",
+   "body": "När Sara var tjugonio sade hon upp sig från jobbet på reklambyrån. Hon hade ingen plan, bara en summa på kontot som räckte i elva månader. I början var friheten en gåva: ingen väckarklocka, ingen chef, inget mejl klockan tio på kvällen. Efter tre månader blev tystnaden obehaglig. Hon saknade kollegorna mer än arbetsuppgifterna. Så sökte hon jobb på ett litet företag som bygger solpaneler och tog lägre lön för mer ansvar. I dag säger hon: modet var inte uppsägningen, utan ansökan efteråt.",
+   "translation": {
+    "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
+    "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
+   },
+   "glossary": [
+    "sv.b2.vocab.ansvar"
+   ],
+   "questions": [
+    {
+     "question": "Varför sade Sara upp sig?",
+     "options": [
+      "Hon hade ett nytt jobb",
+      "Hon hade en plan för ett år",
+      "Hon hade pengar för elva månader"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Vad saknade hon efter tre månader?",
+     "options": [
+      "Lönen",
+      "Kollegan",
+      "Väckarklockan"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad menar hon med sin sista mening?",
+     "options": [
+      "Uppsägningen var det modiga",
+      "Den nya ansökan var det modiga",
+      "Det nya jobbet betalar mer"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.text.a_year_without_a_plan.audio",
+   "wordCount": 83
+  },
+  {
    "id": "sv.b2.text.what_is_in_a_tshirt",
    "level": "B2",
    "kind": "reading",
@@ -18866,7 +18926,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.01",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Beslutet om min ____ kommer nästa vecka.",
@@ -18877,7 +18937,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.02",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Personalens ____ är viktig för oss.",
@@ -18888,7 +18948,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.03",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Hon vill uppnå mycket i sin ____.",
@@ -18899,7 +18959,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.04",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Min arbetsbelastning har ökat sedan ____.",
@@ -18910,7 +18970,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.05",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Hon vill ____ om flextid.",
@@ -18921,7 +18981,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.06",
-   "lessonId": "sv.b2.u01.l05",
+   "lessonId": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Han bär ____ för hela projektet.",

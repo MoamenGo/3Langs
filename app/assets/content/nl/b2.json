@@ -65,7 +65,8 @@
     "nl.b2.u01.l02",
     "nl.b2.u01.l03",
     "nl.b2.u01.l04",
-    "nl.b2.u01.l05"
+    "nl.b2.u01.l05",
+    "nl.b2.u01.l06"
    ],
    "sharedUnitId": "u.b2.01",
    "exerciseIds": [
@@ -832,6 +833,18 @@
    "id": "nl.b2.u01.l05",
    "unitId": "nl.b2.u01",
    "order": 5,
+   "type": "reading",
+   "title": {
+    "en": "Read: Work and careers",
+    "ar": "قراءة: الشغل والمسار المهني"
+   },
+   "items": [],
+   "textId": "nl.b2.text.a_year_without_a_plan"
+  },
+  {
+   "id": "nl.b2.u01.l06",
+   "unitId": "nl.b2.u01",
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -18681,6 +18694,53 @@
  ],
  "texts": [
   {
+   "id": "nl.b2.text.a_year_without_a_plan",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Een jaar zonder plan",
+   "body": "Op haar negenentwintigste zei Sara haar baan bij het reclamebureau op. Ze had geen plan, alleen een bedrag op haar rekening dat elf maanden meeging. In het begin was de vrijheid een geschenk: geen wekker, geen baas, geen e-mail om tien uur 's avonds. Na drie maanden werd de stilte onaangenaam. Ze miste de collega's meer dan de taken. Dus solliciteerde ze bij een klein bedrijf dat zonnepanelen bouwt, en nam minder salaris voor meer verantwoordelijkheid. Vandaag zegt ze: de moed was niet het ontslag, maar de sollicitatie daarna.",
+   "translation": {
+    "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
+    "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
+   },
+   "glossary": [
+    "nl.b2.vocab.verantwoordelijkheid"
+   ],
+   "questions": [
+    {
+     "question": "Waarom zei Sara haar baan op?",
+     "options": [
+      "Ze had een nieuwe baan",
+      "Ze had een plan voor een jaar",
+      "Ze had geld voor elf maanden"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Wat miste ze na drie maanden?",
+     "options": [
+      "Het salaris",
+      "De collega's",
+      "De wekker"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat bedoelt ze met haar laatste zin?",
+     "options": [
+      "Het ontslag was het dappere deel",
+      "De nieuwe sollicitatie was het dappere deel",
+      "De nieuwe baan betaalt meer"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.text.a_year_without_a_plan.audio",
+   "wordCount": 89
+  },
+  {
    "id": "nl.b2.text.what_is_in_a_tshirt",
    "level": "B2",
    "kind": "reading",
@@ -18901,7 +18961,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.01",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "De beslissing over mijn ____ komt volgende week.",
@@ -18912,7 +18972,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.02",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "De ____ van het personeel is belangrijk voor ons.",
@@ -18923,7 +18983,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.03",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "Ze wil veel bereiken in haar ____.",
@@ -18934,7 +18994,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.04",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "Mijn werkdruk is gegroeid sinds de ____.",
@@ -18945,7 +19005,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.05",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "Ze wil flexibele werktijden ____.",
@@ -18956,7 +19016,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.06",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "Hij draagt de ____ voor het hele project.",
@@ -18967,7 +19027,7 @@
   },
   {
    "id": "nl.b2.u01.cloze.07",
-   "lessonId": "nl.b2.u01.l05",
+   "lessonId": "nl.b2.u01.l06",
    "unitId": "nl.b2.u01",
    "type": "cloze",
    "prompt": "Ze loopt ____ bij een bank.",

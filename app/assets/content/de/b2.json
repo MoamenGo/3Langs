@@ -65,7 +65,8 @@
     "de.b2.u01.l02",
     "de.b2.u01.l03",
     "de.b2.u01.l04",
-    "de.b2.u01.l05"
+    "de.b2.u01.l05",
+    "de.b2.u01.l06"
    ],
    "sharedUnitId": "u.b2.01",
    "exerciseIds": [
@@ -829,6 +830,18 @@
    "id": "de.b2.u01.l05",
    "unitId": "de.b2.u01",
    "order": 5,
+   "type": "reading",
+   "title": {
+    "en": "Read: Work and careers",
+    "ar": "قراءة: الشغل والمسار المهني"
+   },
+   "items": [],
+   "textId": "de.b2.text.a_year_without_a_plan"
+  },
+  {
+   "id": "de.b2.u01.l06",
+   "unitId": "de.b2.u01",
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -18704,6 +18717,53 @@
  ],
  "texts": [
   {
+   "id": "de.b2.text.a_year_without_a_plan",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Ein Jahr ohne Plan",
+   "body": "Mit neunundzwanzig kündigte Sara ihren Job in der Werbeagentur. Sie hatte keinen Plan, nur eine Zahl auf dem Konto, die für elf Monate reichte. Am Anfang war die Freiheit ein Geschenk: kein Wecker, kein Chef, keine E-Mail um zehn Uhr abends. Nach drei Monaten wurde die Stille unangenehm. Sie vermisste die Kollegen mehr als die Aufgaben. Also bewarb sie sich bei einer kleinen Firma, die Solaranlagen baut, und nahm weniger Gehalt für mehr Verantwortung. Heute sagt sie: Der Mut war nicht die Kündigung, sondern die Bewerbung danach.",
+   "translation": {
+    "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
+    "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
+   },
+   "glossary": [
+    "de.b2.vocab.verantwortung"
+   ],
+   "questions": [
+    {
+     "question": "Warum kündigte Sara?",
+     "options": [
+      "Sie hatte einen neuen Job",
+      "Sie hatte einen Plan für ein Jahr",
+      "Sie hatte Geld für elf Monate"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Was fehlte ihr nach drei Monaten?",
+     "options": [
+      "Das Gehalt",
+      "Die Kollegen",
+      "Der Wecker"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was bedeutet ihre Aussage am Ende?",
+     "options": [
+      "Die Kündigung war der mutige Teil",
+      "Die neue Bewerbung war der mutige Teil",
+      "Der neue Job zahlt mehr"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.text.a_year_without_a_plan.audio",
+   "wordCount": 87
+  },
+  {
    "id": "de.b2.text.what_is_in_a_tshirt",
    "level": "B2",
    "kind": "reading",
@@ -18924,7 +18984,7 @@
   },
   {
    "id": "de.b2.u01.cloze.01",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Die Entscheidung über meine ____ kommt nächste Woche.",
@@ -18935,7 +18995,7 @@
   },
   {
    "id": "de.b2.u01.cloze.02",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Die ____ der Belegschaft ist uns wichtig.",
@@ -18946,7 +19006,7 @@
   },
   {
    "id": "de.b2.u01.cloze.03",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie möchte in ihrer ____ viel erreichen.",
@@ -18957,7 +19017,7 @@
   },
   {
    "id": "de.b2.u01.cloze.04",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Meine Arbeitsbelastung ist seit der ____ gestiegen.",
@@ -18968,7 +19028,7 @@
   },
   {
    "id": "de.b2.u01.cloze.05",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie möchte flexible Arbeitszeiten ____.",
@@ -18979,7 +19039,7 @@
   },
   {
    "id": "de.b2.u01.cloze.06",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Er trägt die ____ für das ganze Projekt.",
@@ -18990,7 +19050,7 @@
   },
   {
    "id": "de.b2.u01.cloze.07",
-   "lessonId": "de.b2.u01.l05",
+   "lessonId": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie macht ein ____ bei einer Bank.",

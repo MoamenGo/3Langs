@@ -127,6 +127,29 @@ The employment contract mentions flexible hours and a company pension. | عقد 
 After the probation period the application and the CV go into the file. | بعد فترة التجربة الطلب والسيرة الذاتية بيتحطوا في الملف. | Nach der Probezeit kommen die Bewerbung und der Lebenslauf in die Akte. | Na de proeftijd gaan de sollicitatie en het cv in het dossier. | Efter provanställningen läggs ansökan och cv:t i akten.
 The cover letter explains the plan and shows that she works independently. | خطاب التقديم بيشرح الخطة وبيوضح إنها بتشتغل باستقلالية. | Das Anschreiben erklärt das Vorhaben und zeigt, dass sie selbstständig arbeitet. | De sollicitatiebrief legt het voornemen uit en toont dat ze zelfstandig werkt. | Det personliga brevet förklarar planen och visar att hon arbetar självständigt.
 """,
+        "text": {
+            "slug": "a_year_without_a_plan",
+            "title": {"de": "Ein Jahr ohne Plan", "nl": "Een jaar zonder plan", "sv": "Ett år utan plan"},
+            "body": {
+                "de": "Mit neunundzwanzig kündigte Sara ihren Job in der Werbeagentur. Sie hatte keinen Plan, nur eine Zahl auf dem Konto, die für elf Monate reichte. Am Anfang war die Freiheit ein Geschenk: kein Wecker, kein Chef, keine E-Mail um zehn Uhr abends. Nach drei Monaten wurde die Stille unangenehm. Sie vermisste die Kollegen mehr als die Aufgaben. Also bewarb sie sich bei einer kleinen Firma, die Solaranlagen baut, und nahm weniger Gehalt für mehr Verantwortung. Heute sagt sie: Der Mut war nicht die Kündigung, sondern die Bewerbung danach.",
+                "nl": "Op haar negenentwintigste zei Sara haar baan bij het reclamebureau op. Ze had geen plan, alleen een bedrag op haar rekening dat elf maanden meeging. In het begin was de vrijheid een geschenk: geen wekker, geen baas, geen e-mail om tien uur 's avonds. Na drie maanden werd de stilte onaangenaam. Ze miste de collega's meer dan de taken. Dus solliciteerde ze bij een klein bedrijf dat zonnepanelen bouwt, en nam minder salaris voor meer verantwoordelijkheid. Vandaag zegt ze: de moed was niet het ontslag, maar de sollicitatie daarna.",
+                "sv": "När Sara var tjugonio sade hon upp sig från jobbet på reklambyrån. Hon hade ingen plan, bara en summa på kontot som räckte i elva månader. I början var friheten en gåva: ingen väckarklocka, ingen chef, inget mejl klockan tio på kvällen. Efter tre månader blev tystnaden obehaglig. Hon saknade kollegorna mer än arbetsuppgifterna. Så sökte hon jobb på ett litet företag som bygger solpaneler och tog lägre lön för mer ansvar. I dag säger hon: modet var inte uppsägningen, utan ansökan efteråt.",
+            },
+            "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
+            "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها.",
+            "glossary": ["resign", "colleague", "salary", "responsibility_job"],
+            "questions": {
+                "de": [("Warum kündigte Sara?", ["Sie hatte einen neuen Job", "Sie hatte einen Plan für ein Jahr", "Sie hatte Geld für elf Monate"], 2),
+                       ("Was fehlte ihr nach drei Monaten?", ["Das Gehalt", "Die Kollegen", "Der Wecker"], 1),
+                       ("Was bedeutet ihre Aussage am Ende?", ["Die Kündigung war der mutige Teil", "Die neue Bewerbung war der mutige Teil", "Der neue Job zahlt mehr"], 1)],
+                "nl": [("Waarom zei Sara haar baan op?", ["Ze had een nieuwe baan", "Ze had een plan voor een jaar", "Ze had geld voor elf maanden"], 2),
+                       ("Wat miste ze na drie maanden?", ["Het salaris", "De collega's", "De wekker"], 1),
+                       ("Wat bedoelt ze met haar laatste zin?", ["Het ontslag was het dappere deel", "De nieuwe sollicitatie was het dappere deel", "De nieuwe baan betaalt meer"], 1)],
+                "sv": [("Varför sade Sara upp sig?", ["Hon hade ett nytt jobb", "Hon hade en plan för ett år", "Hon hade pengar för elva månader"], 2),
+                       ("Vad saknade hon efter tre månader?", ["Lönen", "Kollegan", "Väckarklockan"], 1),
+                       ("Vad menar hon med sin sista mening?", ["Uppsägningen var det modiga", "Den nya ansökan var det modiga", "Det nya jobbet betalar mer"], 1)],
+            },
+        },
         "grammar": {
             "de": G(("Nominalisation", "تحويل الفعل لاسم"),
                     ("Formal German often turns verbs and adjectives into nouns. Common patterns:\n- verb stem + -ung (feminine): entscheiden → die Entscheidung, entwickeln → die Entwicklung\n- infinitive as a neuter noun: verhandeln → das Verhandeln\n- adjective + -heit/-keit (feminine): frei → die Freiheit, möglich → die Möglichkeit\n\nThe object of the verb becomes a genitive: Man entwickelt die Firma → die Entwicklung der Firma.",
