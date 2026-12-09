@@ -1328,7 +1328,7 @@
     "nl.c1.vocab.tarief",
     "nl.c1.vocab.subsidie",
     "nl.c1.vocab.begroting",
-    "nl.c1.vocab.tekort_2",
+    "nl.c1.vocab.deficit",
     "nl.c1.vocab.inflatie",
     "nl.c1.vocab.recessie"
    ]
@@ -1443,7 +1443,7 @@
     "nl.c1.vocab.tarief",
     "nl.c1.vocab.subsidie",
     "nl.c1.vocab.begroting",
-    "nl.c1.vocab.tekort_2",
+    "nl.c1.vocab.deficit",
     "nl.c1.vocab.inflatie",
     "nl.c1.vocab.recessie",
     "nl.c1.vocab.werkloosheid",
@@ -6724,23 +6724,25 @@
    "audioId": "nl.c1.vocab.begroting.audio"
   },
   {
-   "id": "nl.c1.vocab.tekort_2",
-   "lemma": "tekort",
+   "id": "nl.c1.vocab.deficit",
+   "lemma": "deficit",
    "article": "het",
-   "plural": "tekorten — collide with shortage nl tekort. Use \"het deficit, deficits\"",
+   "plural": "deficits",
    "pos": "noun",
    "level": "C1",
    "freqRank": null,
    "translations": {
-    "ar": "عجز",
+    "ar": "عجز في الموازنة",
     "en": "deficit"
    },
    "conceptId": "c.c1.deficit",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.c1.sent.u04_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 4,
-   "audioId": "nl.c1.vocab.tekort_2.audio"
+   "audioId": "nl.c1.vocab.deficit.audio"
   },
   {
    "id": "nl.c1.vocab.inflatie",
