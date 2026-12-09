@@ -107,7 +107,7 @@ cup | n | cup | فنجان | die Tasse, Tassen | het kopje, kopjes | en kopp, ko
 glass_n | n | glass | كباية | das Glas, Gläser | het glas, glazen | ett glas, glas
 napkin | n | napkin | منديل | die Serviette, Servietten | het servet, servetten | en servett, servetter
 soup | n | soup | شوربة | die Suppe, Suppen | de soep, soepen | en soppa, soppor
-sandwich | n | sandwich | ساندوتش | das Sandwich, Sandwiches | het broodje, broodjes | en smörgås, smörgåsar
+sandwich | n | sandwich | ساندوتش | das Sandwich, Sandwiches | de boterham, boterhammen | en smörgås, smörgåsar
 ham | n | ham | رومي | der Schinken, Schinken | de ham, hammen | en skinka, skinkor
 honey | n | honey | عسل | der Honig | de honing | honung
 jam | n | jam | مربى | die Marmelade, Marmeladen | de jam | sylt
