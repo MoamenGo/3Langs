@@ -263,12 +263,19 @@ def merge_topup(pack: dict, lang: str, taken: set) -> None:
         all_ids = [i for l in vocab_lessons for i in l["items"]] + new_ids
         n = max(1, -(-len(all_ids) // 18))
         theme = unit["theme"]
+        # the units starter_v2.py writes carry hand-written list titles; keep them on
+        # the lists that survive the re-split and only name the extra ones
+        old_titles = [l.get("title", {}) for l in vocab_lessons]
         rebuilt = []
         for i in range(n):
+            if i < len(old_titles) and old_titles[i].get("ar"):
+                title = {"en": old_titles[i].get("en", f"{theme['en']}: words {i + 1}"),
+                         "ar": old_titles[i]["ar"]}
+            else:
+                title = {"en": f"{theme['en']}: words {i + 1}",
+                         "ar": f"{theme['ar']}: كلمات {i + 1}"}
             rebuilt.append({"id": f'{unit["id"]}.v{i + 1:02d}', "unitId": unit["id"], "order": i + 1,
-                            "type": "vocab",
-                            "title": {"en": f"{theme['en']}: words {i + 1}",
-                                      "ar": f"{theme['ar']}: كلمات {i + 1}"},
+                            "type": "vocab", "title": title,
                             "items": all_ids[i * len(all_ids) // n:(i + 1) * len(all_ids) // n]})
         for j, l in enumerate([l for l in lessons if l["type"] != "vocab"], start=n + 1):
             l["order"] = j
