@@ -250,6 +250,10 @@ COVER_MOTIF = MOTIF.replace('class="motif"', 'class="cover-motif"').replace(
 
 
 WORDS_LABEL = {"de": "WÖRTER", "nl": "WOORDEN", "sv": "ORD"}
+# one language per volume on the vocabulary pages: the lesson title is
+# English, so the kicker carries a localized label instead
+VOCAB_KICKER = {"de": ("WORTLISTE", "WÖRTER"), "nl": ("WOORDENLIJST", "WOORDEN"),
+                "sv": ("ORDLISTA", "ORD")}
 
 
 def bi(text: str) -> str:
@@ -614,7 +618,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
-<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} {WORDS_LABEL[lang]}</div>
+<div class="kicker-lat" style="margin-bottom:2.5mm">{VOCAB_KICKER[lang][0]} {gi + 1} · {len(group)} {VOCAB_KICKER[lang][1]}</div>
 {legend}
 {vocab_table(group, sum(len(g) for g in word_groups[:gi]) + 1)}
 {note_html}

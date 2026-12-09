@@ -32,6 +32,90 @@ development | n | development | تطوير | die Entwicklung, Entwicklungen | de
 achieve | v | to achieve | يحقق | erreichen | bereiken | uppnå
 staff | n | staff, workforce | الموظفين | die Belegschaft, Belegschaften | het personeel | en personal
 self_employed | adj | self-employed | شغال لحسابه | selbstständig | zelfstandig | egenföretagare
+leadership | n | leadership | قيادة | die Führungskompetenz, Führungskompetenzen | de leiderschapsvaardigheid, leiderschapsvaardigheden | ledarskapskompetens, ledarskapskompetenser
+teamwork | n | teamwork | شغل جماعي | die Teamarbeit | het teamwork | lagarbete
+deadline_n | n | deadline | ميعاد نهائي | die Frist, Fristen | de deadline, deadlines | tidsfristen, tidsfrister
+workload | n | workload | حجم الشغل | die Arbeitsbelastung, Arbeitsbelastungen | de werkdruk | arbetsbelastning, arbetsbelastningar
+overtime | n | overtime | ساعات إضافية | die Überstunde, Überstunden | het overwerk | övertid, övertider
+colleague | n | colleague | زميل شغل | der Kollege, Kollegen | de collega, collega's | kollegan, kollegor
+employer | n | employer | صاحب العمل | der Arbeitgeber, Arbeitgeber | de werkgever, werkgevers | arbetsgivaren, arbetsgivare
+employee | n | employee | موظف | der Arbeitnehmer, Arbeitnehmer | de werknemer, werknemers | arbetstagaren, arbetstagare
+qualification | n | qualification | مؤهل | die Qualifikation, Qualifikationen | de kwalificatie, kwalificaties | kvalifikationen, kvalifikationer
+skill | n | skill | مهارة | die Fertigkeit, Fertigkeiten | de vaardigheid, vaardigheden | färdigheten, färdigheter
+internship | n | internship | تدريب عملي | das Praktikum, Praktika | de stage, stages | praktiken, praktiker
+mentor | n | mentor | مرشد مهني | der Mentor, Mentoren | de mentor, mentoren | mentorn, mentorer
+feedback_n | n | feedback | ملاحظات على الشغل | die Rückmeldung, Rückmeldungen | de feedback | återkopplingen, återkopplingar
+appraisal | n | performance review | تقييم أداء | das Mitarbeitergespräch, Mitarbeitergespräche | het functioneringsgesprek, functioneringsgesprekken | medarbetarsamtalet, medarbetarsamtal
+target_n | n | target | هدف رقمي | das Ziel, Ziele | de doelstelling, doelstellingen | målet, mål
+objective | n | objective | غرض | das Vorhaben, Vorhaben | de doelstelling, doelstellingen | målsättningen, målsättningar
+delegate | v | to delegate | يفوّض | delegieren | delegeren | delegera
+supervise | v | to supervise | يشرف على | beaufsichtigen | toezicht houden op | övervaka
+subordinate_n | n | subordinate | مرؤوس | der Untergebene, Untergebenen | de ondergeschikte, ondergeschikten | underställd, underställda
+department | n | department | قسم | die Abteilung, Abteilungen | de afdeling, afdelingen | avdelningen, avdelningar
+hierarchy | n | hierarchy | تسلسل إداري | die Hierarchie, Hierarchien | de hiërarchie, hiërarchieën | hierarkin, hierarkier
+recruit | v | to recruit | يوظّف | einstellen | werven | rekrytera
+resign | v | to resign | يستقيل | kündigen | ontslag nemen | säga upp sig
+retire | v | to retire | يتقاعد | in Rente gehen | met pensioen gaan | gå i pension
+contract_job | n | employment contract | عقد شغل | der Arbeitsvertrag, Arbeitsverträge | het arbeidscontract, arbeidscontracten | anställningsavtalet, anställningsavtal
+wage | n | wage | أجر يومي | der Lohn, Löhne | het loon, lonen | lönen, löner
+bonus | n | bonus | مكافأة | der Bonus, Boni | de bonus, bonussen | bonusen, bonusar
+pension_job | n | company pension | معاش | die Betriebsrente, Betriebsrenten | het bedrijfspensioen, bedrijfspensioenen | tjänstepensionen, tjänstepensioner
+probation | n | probation period | فترة تجربة | die Probezeit, Probezeiten | de proeftijd, proeftijden | provanställningen, provanställningar
+vacancy | n | vacancy | وظيفة خالية | die offene Stelle, offene Stellen | de vacature, vacatures | ledig tjänst, lediga tjänster
+candidate | n | candidate | متقدم للوظيفة | der Bewerber, Bewerber | de kandidaat, kandidaten | kandidaten, kandidater
+cv | n | CV | سيرة ذاتية | der Lebenslauf, Lebensläufe | het cv, cv's | cv:t, cv:n
+cover_letter | n | cover letter | خطاب تقديم | das Anschreiben, Anschreiben | de sollicitatiebrief, sollicitatiebrieven | personliga brevet, personliga brev
+flexible_hours | n | flexible hours | مواعيد مرنة | die Gleitzeit | de flexibele werktijden | flextiden
+remote_work | n | remote work | شغل من البيت | die Heimarbeit | het thuiswerken | distansarbete
+commute | v | to commute | يتنقل للشغل | pendeln | forenzen | pendla
+productive | adj | productive | منتج | produktiv | productief | produktiv
+efficient | adj | efficient | فعّال | effizient | efficiënt | effektiv
+ambitious | adj | ambitious | طموح | ehrgeizig | ambitieus | ambitiös
+autonomous | adj | autonomous | مستقل في شغله | eigenverantwortlich | zelfstandig | självständig
+motivate | v | to motivate | يحفّز | motivieren | motiveren | motivera
+reward | v | to reward | يكافئ | belohnen | belonen | belöna
+dismiss | v | to dismiss | يفصل من الشغل | entlassen | ontslaan | avskeda
+application_job | n | job application | طلب وظيفة | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | ansökan, ansökningar
+shift_n | n | shift | وردية | die Schicht, Schichten | de dienst, diensten | skiftet, skiften
+workplace | n | workplace | مكان الشغل | der Arbeitsplatz, Arbeitsplätze | de werkplek, werkplekken | arbetsplatsen, arbetsplatser
+supervisor | n | supervisor | مشرف | der Vorgesetzte, Vorgesetzten | de leidinggevende, leidinggevenden | arbetsledaren, arbetsledare
+training_course | n | training course | دورة تدريبية | die Schulung, Schulungen | de training, trainingen | utbildningen, utbildningar
+workshop_n | n | workshop | ورشة عمل | der Workshop, Workshops | de workshop, workshops | workshopen, workshops
+certificate | n | certificate | شهادة | das Zertifikat, Zertifikate | het certificaat, certificaten | certifikatet, certifikat
+reference_letter | n | reference | توصية | das Empfehlungsschreiben, Empfehlungsschreiben | de aanbevelingsbrief, aanbevelingsbrieven | rekommendationsbrevet, rekommendationsbrev
+expenses | n | expenses | مصاريف | die Auslagen | de onkosten | utläggen
+timesheet | n | timesheet | كشف ساعات العمل | der Stundenzettel, Stundenzettel | de urenlijst, urenlijsten | tidrapporten, tidrapporter
+safety_at_work | n | workplace safety | سلامة في الشغل | die Arbeitssicherheit | de veiligheid op het werk | arbetsmiljön
+meeting_agenda | n | agenda | جدول أعمال | die Tagesordnung, Tagesordnungen | de agenda, agenda's | dagordningen, dagordningar
+minutes_meeting | n | minutes | محضر اجتماع | das Protokoll, Protokolle | de notulen | protokollet, protokoll
+task_deadline | n | task | مهمة | die Aufgabe, Aufgaben | de taak, taken | uppgiften, uppgifter
+team_leader | n | team leader | قائد فريق | der Teamleiter, Teamleiter | de teamleider, teamleiders | teamledaren, teamledare
+job_rotation | n | job rotation | تبادل مهام | die Jobrotation | de functieroulatie | arbetsrotationen
+salary | n | salary | راتب | das Gehalt, Gehälter | het salaris, salarissen | lönen2, löner
+pay_rise | n | pay rise | زيادة في الراتب | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | löneökningen, löneökningar
+application_form | n | application form | استمارة تقديم | das Bewerbungsformular, Bewerbungsformulare | het sollicitatieformulier, sollicitatieformulieren | ansökningsformuläret, ansökningsformulär
+workplace_conflict | n | conflict at work | خلاف في الشغل | der Konflikt am Arbeitsplatz | het conflict op het werk | konflikten på jobbet
+career_change | n | career change | تغيير مسار مهني | der Berufswechsel, Berufswechsel | de carrièreswitch, carrièreswitches | karriärbytet, karriärbyten
+shift_n | n | shift | وردية | die Schicht, Schichten | de dienst, diensten | skiftet, skiften
+workplace | n | workplace | مكان الشغل | der Arbeitsplatz, Arbeitsplätze | de werkplek, werkplekken | arbetsplatsen, arbetsplatser
+supervisor | n | supervisor | مشرف | der Vorgesetzte, Vorgesetzten | de leidinggevende, leidinggevenden | arbetsledaren, arbetsledare
+training_course | n | training course | دورة تدريبية | die Schulung, Schulungen | de training, trainingen | utbildningen, utbildningar
+workshop_n | n | workshop | ورشة عمل | der Workshop, Workshops | de workshop, workshops | workshopen, workshops
+certificate | n | certificate | شهادة | das Zertifikat, Zertifikate | het certificaat, certificaten | certifikatet, certifikat
+reference_letter | n | reference | توصية | das Empfehlungsschreiben, Empfehlungsschreiben | de aanbevelingsbrief, aanbevelingsbrieven | rekommendationsbrevet, rekommendationsbrev
+expenses | n | expenses | مصاريف | die Auslagen | de onkosten | utläggen
+timesheet | n | timesheet | كشف ساعات العمل | der Stundenzettel, Stundenzettel | de urenlijst, urenlijsten | tidrapporten, tidrapporter
+safety_at_work | n | workplace safety | سلامة في الشغل | die Arbeitssicherheit | de veiligheid op het werk | arbetsmiljön
+meeting_agenda | n | agenda | جدول أعمال | die Tagesordnung, Tagesordnungen | de agenda, agenda's | dagordningen, dagordningar
+minutes_meeting | n | minutes | محضر اجتماع | das Protokoll, Protokolle | de notulen | protokollet, protokoll
+task_deadline | n | task | مهمة | die Aufgabe, Aufgaben | de taak, taken | uppgiften, uppgifter
+team_leader | n | team leader | قائد فريق | der Teamleiter, Teamleiter | de teamleider, teamleiders | teamledaren, teamledare
+job_rotation | n | job rotation | تبادل مهام | die Jobrotation | de functieroulatie | arbetsrotationen
+salary | n | salary | راتب | das Gehalt, Gehälter | het salaris, salarissen | lönen2, löner
+pay_rise | n | pay rise | زيادة في الراتب | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | löneökningen, löneökningar
+application_form | n | application form | استمارة تقديم | das Bewerbungsformular, Bewerbungsformulare | het sollicitatieformulier, sollicitatieformulieren | ansökningsformuläret, ansökningsformulär
+workplace_conflict | n | conflict at work | خلاف في الشغل | der Konflikt am Arbeitsplatz | het conflict op het werk | konflikten på jobbet
+career_change | n | career change | تغيير مسار مهني | der Berufswechsel, Berufswechsel | de carrièreswitch, carrièreswitches | karriärbytet, karriärbyten
 """,
         "sentences": """
 The decision about my promotion comes next week. | القرار بتاع ترقيتي هيطلع الأسبوع الجاي. | Die Entscheidung über meine Beförderung kommt nächste Woche. | De beslissing over mijn promotie komt volgende week. | Beslutet om min befordran kommer nästa vecka.
@@ -69,6 +153,88 @@ competition | n | competition | منافسة | die Konkurrenz | de concurrentie 
 consumer | n | consumer | مستهلك | der Verbraucher, Verbraucher | de consument, consumenten | en konsument, konsumenter
 rise | v | to rise | يزيد | steigen | stijgen | stiga
 crisis | n | crisis | أزمة | die Krise, Krisen | de crisis, crises | en kris, kriser
+globalisation | n | globalisation | عولمة | die Globalisierung | de globalisering | globaliseringen
+supply_chain | n | supply chain | سلسلة توريد | die Lieferkette, Lieferketten | de toeleveringsketen, toeleveringsketens | leveranskedjan, leveranskedjor
+tariff | n | tariff | تعريفة جمركية | der Zoll, Zölle | het tarief, tarieven | tullen, tullar
+investment | n | investment | استثمار | die Investition, Investitionen | de investering, investeringen | investeringen, investeringar
+profit | n | profit | ربح | der Gewinn, Gewinne | de winst | vinsten, vinster
+loss_fin | n | loss | خسارة | der Verlust, Verluste | het verlies, verliezen | förlusten, förluster
+turnover | n | turnover | حجم المبيعات | der Umsatz, Umsätze | de omzet | omsättningen, omsättningar
+shareholder | n | shareholder | مساهم | der Aktionär, Aktionäre | de aandeelhouder, aandeelhouders | aktieägaren, aktieägare
+merger | n | merger | اندماج شركات | die Fusion, Fusionen | de fusie, fusies | fusionen, fusioner
+bankrupt | adj | bankrupt | مفلس | zahlungsunfähig | failliet | konkursmässig
+subsidy | n | subsidy | دعم حكومي | die Subvention, Subventionen | de subsidie, subsidies | subventionen, subventioner
+tax | n | tax | ضريبة | die Steuer, Steuern | de belasting, belastingen | skatten, skatter
+inflation_rate | n | inflation rate | معدل التضخم | die Inflationsrate, Inflationsraten | de inflatie, inflaties | inflationstakten, inflationstakter
+currency | n | currency | عملة | die Währung, Währungen | de munteenheid, munteenheden | valutan, valutor
+exchange_rate | n | exchange rate | سعر الصرف | der Wechselkurs, Wechselkurse | de wisselkoers, wisselkoersen | växelkursen, växelkurser
+labour_market | n | labour market | سوق العمل | der Arbeitsmarkt, Arbeitsmärkte | de arbeidsmarkt, arbeidsmarkten | arbetsmarknaden, arbetsmarknader
+outsourcing | n | outsourcing | نقل الشغل لبره | die Auslagerung, Auslagerungen | de uitbesteding, uitbestedingen | utkontraktering, utkontrakteringar
+brand | n | brand | علامة تجارية | die Marke, Marken | het merk, merken | varumärket, varumärken
+advertise | v | to advertise | يعمل دعاية | werben | adverteren | annonsera
+purchase | v | to purchase | يشتري | erwerben | aanschaffen | införskaffa
+wholesale | adj | wholesale | بالجملة | im Großhandel | groothandel | grossist
+retail | n | retail | بيع بالقطاعي | der Einzelhandel | de detailhandel | detaljhandeln
+productivity | n | productivity | إنتاجية | die Produktivität | de productiviteit | produktiviteten
+competitiveness | n | competitiveness | قدرة على المنافسة | die Wettbewerbsfähigkeit | het concurrentievermogen | konkurrenskraften
+monopoly | n | monopoly | احتكار | das Monopol, Monopole | het monopolie, monopolies | monopolet, monopol
+sanction | n | sanction | عقوبة اقتصادية | die Sanktion, Sanktionen | de sanctie, sancties | sanktionen, sanktioner
+trade_deal | n | trade agreement | اتفاقية تجارية | das Handelsabkommen, Handelsabkommen | de handelsovereenkomst, handelsovereenkomsten | handelsavtalet, handelsavtal
+deficit_budget | n | deficit | عجز في الميزانية | das Defizit, Defizite | het tekort, tekorten | underskottet, underskott
+surplus_budget | n | surplus | فائض | der Überschuss, Überschüsse | het overschot, overschotten | överskottet, överskott
+debt | n | debt | دين | die Schuld, Schulden | de schuld, schulden | skulden, skulder
+loan | n | loan | قرض | das Darlehen, Darlehen | de lening, leningen | lånet, lån
+interest_rate | n | interest rate | فايدة | der Zinssatz, Zinssätze | de rente, rentes | räntan, räntor
+insolvent | adj | insolvent | مايقدرش يسدد | überschuldet | insolvent | insolvent
+stake | n | stake | حصة في شركة | die Beteiligung, Beteiligungen | het belang, belangen | andelen, andelar
+entrepreneur | n | entrepreneur | رجل أعمال | der Unternehmer, Unternehmer | de ondernemer, ondernemers | entreprenören, entreprenörer
+startup | n | startup | شركة ناشئة | das Start-up, Start-ups | de startup, startups | startupföretaget, startupföretag
+prosperity | n | prosperity | رخاء | der Wohlstand | de welvaart | välståndet
+poverty_line | n | poverty line | خط الفقر | die Armutsgrenze, Armutsgrenzen | de armoedegrens, armoedegrenzen | fattigdomsgränsen, fattigdomsgränser
+income | n | income | دخل | das Einkommen, Einkommen | het inkomen, inkomens | inkomsten, inkomster
+wealth_gap | n | wealth gap | فجوة الثروة | die Vermögensschere | de welvaartskloof | förmögenhetsklyftan
+efficiency_gain | n | efficiency gain | مكسب في الكفاءة | der Effizienzgewinn, Effizienzgewinne | de efficiëntiewinst, efficiëntiewinsten | effektivitetsvinsten, effektivitetsvinster
+consumer_rights | n | consumer rights | حقوق المستهلك | die Verbraucherrechte | de consumentenrechten | konsumenträtten
+trade_fair | n | trade fair | معرض تجاري | die Messe, Messen | de beurs, beurzen | mässan, mässor
+invoice_payment | n | payment terms | شروط الدفع | die Zahlungsbedingungen | de betalingsvoorwaarden | betalningsvillkoren
+stock_market | n | stock market | سوق الأسهم | die Börse, Börsen | de beurs2, beurzen | börsen, börserna
+share_price | n | share price | سعر السهم | der Aktienkurs, Aktienkurse | de aandelenkoers, aandelenkoersen | aktiekursen, aktiekurser
+branch_office | n | branch | فرع | die Filiale, Filialen | de vestiging, vestigingen | filialen, filialer
+headquarters | n | headquarters | مقر رئيسي | der Hauptsitz, Hauptsitze | het hoofdkantoor, hoofdkantoren | huvudkontoret, huvudkontor
+small_business | n | small business | شركة صغيرة | der Kleinbetrieb, Kleinbetriebe | het kleinbedrijf, kleinbedrijven | småföretaget, småföretag
+franchise | n | franchise | امتياز تجاري | das Franchise, Franchises | de franchise, franchises | franchisekedjan, franchisekedjor
+raw_material | n | raw material | مادة خام | der Rohstoff, Rohstoffe | de grondstof, grondstoffen | råvaran, råvaror
+customs_duty | n | customs duty | رسوم جمركية | die Zollgebühr, Zollgebühren | de douanerechten | tullavgiften, tullavgifter
+shipping_cost | n | shipping cost | مصاريف شحن | die Versandkosten | de verzendkosten | fraktkostnaden, fraktkostnader
+warehouse | n | warehouse | مخزن | das Lager, Lager | het magazijn, magazijnen | lagret, lager
+delivery_time | n | delivery time | مدة التوصيل | die Lieferzeit, Lieferzeiten | de levertijd, levertijden | leveranstiden, leveranstider
+demand_n | n | demand | طلب على منتج | die Nachfrage | de vraag | efterfrågan
+competitor | n | competitor | منافس | der Konkurrent, Konkurrenten | de concurrent, concurrenten | konkurrenten, konkurrenter
+market_share | n | market share | حصة سوقية | der Marktanteil, Marktanteile | het marktaandeel, marktaandelen | marknadsandelen, marknadsandelar
+price_wage | n | price war | حرب أسعار | der Preiskampf, Preiskämpfe | de prijzenoorlog, prijzenoorlogen | priskriget, priskrig
+discount_n | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | rabatten, rabatter
+loyalty_programme | n | loyalty programme | برنامج ولاء | das Kundenprogramm, Kundenprogramme | het loyaliteitsprogramma, loyaliteitsprogramma's | lojalitetsprogrammet, lojalitetsprogram
+ethical_trade | n | fair trade | تجارة عادلة | der faire Handel | de eerlijke handel | rättvis handel
+trade_fair | n | trade fair | معرض تجاري | die Messe, Messen | de beurs, beurzen | mässan, mässor
+invoice_payment | n | payment terms | شروط الدفع | die Zahlungsbedingungen | de betalingsvoorwaarden | betalningsvillkoren
+stock_market | n | stock market | سوق الأسهم | die Börse, Börsen | de beurs2, beurzen | börsen, börserna
+share_price | n | share price | سعر السهم | der Aktienkurs, Aktienkurse | de aandelenkoers, aandelenkoersen | aktiekursen, aktiekurser
+branch_office | n | branch | فرع | die Filiale, Filialen | de vestiging, vestigingen | filialen, filialer
+headquarters | n | headquarters | مقر رئيسي | der Hauptsitz, Hauptsitze | het hoofdkantoor, hoofdkantoren | huvudkontoret, huvudkontor
+small_business | n | small business | شركة صغيرة | der Kleinbetrieb, Kleinbetriebe | het kleinbedrijf, kleinbedrijven | småföretaget, småföretag
+franchise | n | franchise | امتياز تجاري | das Franchise, Franchises | de franchise, franchises | franchisekedjan, franchisekedjor
+raw_material | n | raw material | مادة خام | der Rohstoff, Rohstoffe | de grondstof, grondstoffen | råvaran, råvaror
+customs_duty | n | customs duty | رسوم جمركية | die Zollgebühr, Zollgebühren | de douanerechten | tullavgiften, tullavgifter
+shipping_cost | n | shipping cost | مصاريف شحن | die Versandkosten | de verzendkosten | fraktkostnaden, fraktkostnader
+warehouse | n | warehouse | مخزن | das Lager, Lager | het magazijn, magazijnen | lagret, lager
+delivery_time | n | delivery time | مدة التوصيل | die Lieferzeit, Lieferzeiten | de levertijd, levertijden | leveranstiden, leveranstider
+demand_n | n | demand | طلب على منتج | die Nachfrage | de vraag | efterfrågan
+competitor | n | competitor | منافس | der Konkurrent, Konkurrenten | de concurrent, concurrenten | konkurrenten, konkurrenter
+market_share | n | market share | حصة سوقية | der Marktanteil, Marktanteile | het marktaandeel, marktaandelen | marknadsandelen, marknadsandelar
+price_wage | n | price war | حرب أسعار | der Preiskampf, Preiskämpfe | de prijzenoorlog, prijzenoorlogen | priskriget, priskrig
+discount_n | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | rabatten, rabatter
+loyalty_programme | n | loyalty programme | برنامج ولاء | das Kundenprogramm, Kundenprogramme | het loyaliteitsprogramma, loyaliteitsprogramma's | lojalitetsprogrammet, lojalitetsprogram
+ethical_trade | n | fair trade | تجارة عادلة | der faire Handel | de eerlijke handel | rättvis handel
 """,
         "sentences": """
 The rising prices worry the consumers. | الأسعار اللي بتزيد مقلقة المستهلكين. | Die steigenden Preise beunruhigen die Verbraucher. | De stijgende prijzen maken de consumenten ongerust. | De stigande priserna oroar konsumenterna.
@@ -106,6 +272,86 @@ measure | v | to measure | يقيس | messen | meten | mäta
 discovery | n | discovery | اكتشاف | die Entdeckung, Entdeckungen | de ontdekking, ontdekkingen | en upptäckt, upptäckter
 explainable | adj | explainable | ممكن يتشرح | erklärbar | verklaarbaar | förklarlig
 laboratory | n | laboratory | معمل | das Labor, Labore | het laboratorium, laboratoria | ett laboratorium, laboratorier
+evidence | n | evidence | دليل | der Beleg, Belege | het bewijs | beviset, bevis
+sample_size | n | sample size | حجم العينة | die Stichprobengröße, Stichprobengrößen | de steekproefomvang, steekproefomvangen | urvalsstorleken, urvalsstorlekar
+variable | n | variable | متغير | die Variable, Variablen | de variabele, variabelen | variabeln, variabler
+correlation | n | correlation | ارتباط | die Korrelation, Korrelationen | de correlatie, correlaties | korrelationen, korrelationer
+causation | n | causation | علاقة سبب ونتيجة | die Kausalität | de causaliteit | kausaliteten
+peer_review | n | peer review | مراجعة علمية | die Begutachtung durch Fachkollegen | de peerreview | peer review-granskningen
+publication | n | publication | نشر بحث | die Veröffentlichung, Veröffentlichungen | de publicatie, publicaties | publikationen, publikationer
+citation | n | citation | إشارة مرجعية | die Quellenangabe, Quellenangaben | de bronvermelding, bronvermeldingen | källhänvisningen, källhänvisningar
+methodology | n | methodology | منهجية | die Methodik, Methodiken | de methodologie, methodologieën | metodiken, metodiker
+verify | v | to verify | يتحقق | überprüfen | verifiëren | verifiera
+replicate | v | to replicate | يعيد التجربة | wiederholen | repliceren | replikera
+statistically | adv | statistically | إحصائياً | statistisch | statistisch | statistiskt
+significance | n | significance | دلالة إحصائية | die Signifikanz | de significantie | signifikansen
+error_margin | n | margin of error | هامش خطأ | die Fehlertoleranz, Fehlertoleranzen | de foutmarge, foutmarges | felmarginalen, felmarginaler
+observation | n | observation | ملاحظة | die Beobachtung, Beobachtungen | de waarneming, waarnemingen | observationen, observationer
+measurement | n | measurement | قياس | die Messung, Messungen | de meting, metingen | mätningen, mätningar
+microscope | n | microscope | ميكروسكوب | das Mikroskop, Mikroskope | de microscoop, microscopen | mikroskopet, mikroskop
+molecule | n | molecule | جزيء | das Molekül, Moleküle | het molecuul, moleculen | molekylen, molekyler
+gene | n | gene | جين | das Gen, Gene | het gen, genen | genen, gener
+protein | n | protein | بروتين | das Protein, Proteine | het eiwit, eiwitten | proteinet, proteiner
+vaccine | n | vaccine | تطعيم | der Impfstoff, Impfstoffe | het vaccin, vaccins | vaccinet, vacciner
+immune | adj | immune | مناعي | immun | immuun | immun
+virus | n | virus | فيروس | der Virus, Viren | het virus, virussen | viruset, virus
+bacteria | n | bacteria | بكتيريا | die Bakterie, Bakterien | de bacterie, bacteriën | bakterien, bakterier
+diagnosis | n | diagnosis | تشخيص | die Diagnose, Diagnosen | de diagnose, diagnoses | diagnosen, diagnoser
+treatment | n | treatment | علاج | die Behandlung, Behandlungen | de behandeling, behandelingen | behandlingen, behandlingar
+side_effect | n | side effect | أثر جانبي | die Nebenwirkung, Nebenwirkungen | de bijwerking, bijwerkingen | biverkningen, biverkningar
+clinical_trial | n | clinical trial | تجربة إكلينيكية | die klinische Studie, klinische Studien | de klinische proef, klinische proeven | kliniska prövningen, kliniska prövningar
+patent | n | patent | براءة اختراع | das Patent, Patente | het patent, patenten | patentet, patent
+innovation | n | innovation | ابتكار | die Innovation, Innovationen | de innovatie, innovaties | innovationen, innovationer
+breakthrough | n | breakthrough | اكتشاف كبير | der Durchbruch, Durchbrüche | de doorbraak, doorbraken | genombrottet, genombrott
+prototype | n | prototype | نموذج أولي | der Prototyp, Prototypen | het prototype, prototypes | prototypen, prototyper
+engineer | n | engineer | مهندس | der Ingenieur, Ingenieure | de ingenieur, ingenieurs | ingenjören, ingenjörer
+technical | adj | technical | تقني | technisch | technisch | teknisk
+funding_research | n | research funding | تمويل بحث | die Forschungsförderung | de onderzoeksfinanciering | forskningsfinansieringen
+ethics | n | ethics | أخلاقيات | die Ethik | de ethiek | etiken
+uncertainty | n | uncertainty | عدم يقين | die Unsicherheit, Unsicherheiten | de onzekerheid, onzekerheden | osäkerheten, osäkerheter
+conclusion_research | n | conclusion | استنتاج | die Schlussfolgerung, Schlussfolgerungen | de conclusie, conclusies | slutsatsen, slutsatser
+data_set | n | data set | مجموعة بيانات | der Datensatz, Datensätze | de dataset, datasets | datamängden, datamängder
+trend_data | n | trend | اتجاه في البيانات | der Trend, Trends | de trend, trends | trenden, trender
+test_tube | n | test tube | أنبوبة اختبار | das Reagenzglas, Reagenzgläser | de reageerbuis, reageerbuizen | provröret, provrör
+laboratory_assistant | n | lab assistant | مساعد مختبر | der Laborassistent, Laborassistenten | de laborant, laboranten | laboranten, laboranter
+formula | n | formula | صيغة | die Formel, Formeln | de formule, formules | formeln, formler
+unit_of_measure | n | unit of measurement | وحدة قياس | die Maßeinheit, Maßeinheiten | de maateenheid, maateenheden | måttenheten, måttenheter
+accuracy | n | accuracy | دقة | die Genauigkeit | de nauwkeurigheid | noggrannheten
+random | adj | random | عشوائي | zufällig | willekeurig | slumpmässig
+control_group | n | control group | مجموعة ضابطة | die Kontrollgruppe, Kontrollgruppen | de controlegroep, controlegroepen | kontrollgruppen, kontrollgrupper
+blind_study | n | blind study | دراسة معمّاة | die Blindstudie, Blindstudien | de blinde studie, blinde studies | blindstudien, blindstudier
+funding_body | n | funding body | جهة تمويل | der Geldgeber, Geldgeber | de financier, financiers | finansiären, finansiärer
+journal_paper | n | journal article | مقال في دورية | der Fachartikel, Fachartikel | het vakartikel, vakartikelen | fackartikeln, fackartiklar
+data_collection | n | data collection | جمع بيانات | die Datenerhebung, Datenerhebungen | de gegevensverzameling | datainsamlingen
+statistics | n | statistics | إحصاء | die Statistik, Statistiken | de statistiek, statistieken | statistiken, statistik
+graph_n | n | graph | رسم بياني | das Diagramm, Diagramme | de grafiek, grafieken | diagrammet, diagram
+temperature_rise | n | rise in temperature | ارتفاع الحرارة | der Temperaturanstieg | de temperatuurstijging, temperatuurstijgingen | temperaturökningen, temperaturökningar
+soil_sample | n | soil sample | عينة تربة | die Bodenprobe, Bodenproben | het bodemmonster, bodemmonsters | jordprovet, jordprov
+species | n | species | نوع بيولوجي | die Art, Arten | de soort, soorten | arten, arter
+evolution | n | evolution | تطور | die Evolution | de evolutie | evolutionen
+cell_bio | n | cell | خلية | die Zelle, Zellen | de cel, cellen | cellen, celler
+nervous_system | n | nervous system | جهاز عصبي | das Nervensystem, Nervensysteme | het zenuwstelsel, zenuwstelsels | nervsystemet, nervsystem
+research_grant | n | research grant | منحة بحثية | das Forschungsstipendium, Forschungsstipendien | de onderzoeksbeurs, onderzoeksbeurzen | forskningsanslaget, forskningsanslag
+test_tube | n | test tube | أنبوبة اختبار | das Reagenzglas, Reagenzgläser | de reageerbuis, reageerbuizen | provröret, provrör
+laboratory_assistant | n | lab assistant | مساعد مختبر | der Laborassistent, Laborassistenten | de laborant, laboranten | laboranten, laboranter
+formula | n | formula | صيغة | die Formel, Formeln | de formule, formules | formeln, formler
+unit_of_measure | n | unit of measurement | وحدة قياس | die Maßeinheit, Maßeinheiten | de maateenheid, maateenheden | måttenheten, måttenheter
+accuracy | n | accuracy | دقة | die Genauigkeit | de nauwkeurigheid | noggrannheten
+random | adj | random | عشوائي | zufällig | willekeurig | slumpmässig
+control_group | n | control group | مجموعة ضابطة | die Kontrollgruppe, Kontrollgruppen | de controlegroep, controlegroepen | kontrollgruppen, kontrollgrupper
+blind_study | n | blind study | دراسة معمّاة | die Blindstudie, Blindstudien | de blinde studie, blinde studies | blindstudien, blindstudier
+funding_body | n | funding body | جهة تمويل | der Geldgeber, Geldgeber | de financier, financiers | finansiären, finansiärer
+journal_paper | n | journal article | مقال في دورية | der Fachartikel, Fachartikel | het vakartikel, vakartikelen | fackartikeln, fackartiklar
+data_collection | n | data collection | جمع بيانات | die Datenerhebung, Datenerhebungen | de gegevensverzameling | datainsamlingen
+statistics | n | statistics | إحصاء | die Statistik, Statistiken | de statistiek, statistieken | statistiken, statistik
+graph_n | n | graph | رسم بياني | das Diagramm, Diagramme | de grafiek, grafieken | diagrammet, diagram
+temperature_rise | n | rise in temperature | ارتفاع الحرارة | der Temperaturanstieg | de temperatuurstijging, temperatuurstijgingen | temperaturökningen, temperaturökningar
+soil_sample | n | soil sample | عينة تربة | die Bodenprobe, Bodenproben | het bodemmonster, bodemmonsters | jordprovet, jordprov
+species | n | species | نوع بيولوجي | die Art, Arten | de soort, soorten | arten, arter
+evolution | n | evolution | تطور | die Evolution | de evolutie | evolutionen
+cell_bio | n | cell | خلية | die Zelle, Zellen | de cel, cellen | cellen, celler
+nervous_system | n | nervous system | جهاز عصبي | das Nervensystem, Nervensysteme | het zenuwstelsel, zenuwstelsels | nervsystemet, nervsystem
+research_grant | n | research grant | منحة بحثية | das Forschungsstipendium, Forschungsstipendien | de onderzoeksbeurs, onderzoeksbeurzen | forskningsanslaget, forskningsanslag
 """,
         "sentences": """
 The result can easily be measured. | النتيجة ممكن تتقاس بسهولة. | Das Ergebnis lässt sich leicht messen. | Het resultaat is makkelijk te meten. | Resultatet går lätt att mäta.
@@ -143,6 +389,86 @@ reliable | adj | reliable | موثوق | zuverlässig | betrouwbaar | pålitlig
 influence | n | influence | تأثير | der Einfluss, Einflüsse | de invloed, invloeden | ett inflytande, inflytanden
 spread | v | to spread | ينتشر / ينشر | verbreiten | verspreiden | sprida
 statement | n | statement | تصريح | die Aussage, Aussagen | de uitspraak, uitspraken | ett uttalande, uttalanden
+editor | n | editor | محرر | der Redakteur, Redakteure | de redacteur, redacteurs | redaktören, redaktörer
+broadcast | v | to broadcast | يبث | senden | uitzenden | sända
+coverage_n | n | coverage | تغطية إعلامية | die Berichterstattung, Berichterstattungen | de berichtgeving | bevakningen, bevakningar
+censorship | n | censorship | رقابة على الإعلام | die Zensur | de censuur | censuren
+propaganda | n | propaganda | دعاية سياسية | die Propaganda | de propaganda | propagandan
+objectivity | n | objectivity | موضوعية | die Objektivität | de objectiviteit | objektiviteten
+anonymous | adj | anonymous | مجهول | anonym | anoniem | anonym
+verify_fact | v | to fact-check | يتأكد من الخبر | überprüfen | factchecken | faktagranska
+misinformation | n | misinformation | معلومات غلط | die Falschinformation, Falschinformationen | de desinformatie | felinformationen
+disinformation | n | disinformation | تضليل متعمد | die Desinformation | de desinformatie | desinformationen
+clickbait | n | clickbait | عنوان مثير للضغط | der Klickköder, Klickköder | de clickbait | klickbetet, klickbeten
+filter_bubble | n | filter bubble | فقاعة تصفية | die Filterblase, Filterblasen | de filterbubbel, filterbubbels | filterbubblan, filterbubblor
+circulation | n | circulation | توزيع النسخ | die Auflage, Auflagen | de oplage, oplagen | upplagan, upplagor
+subscription | n | subscription | اشتراك | das Abonnement, Abonnements | het abonnement, abonnementen | prenumerationen, prenumerationer
+press_freedom | n | press freedom | حرية الصحافة | die Pressefreiheit | de persvrijheid | pressfriheten
+interview_n | n | interview | مقابلة | das Interview, Interviews | het interview, interviews | intervjun, intervjuer
+press_release | n | press release | بيان صحفي | die Pressemitteilung, Pressemitteilungen | het persbericht, persberichten | pressmeddelandet, pressmeddelanden
+tabloid | n | tabloid | صحيفة شعبية | die Boulevardzeitung, Boulevardzeitungen | de boulevardkrant, boulevardkranten | kvällstidningen, kvällstidningar
+documentary | n | documentary | فيلم وثائقي | die Dokumentation, Dokumentationen | de documentaire, documentaires | dokumentären, dokumentärer
+commentary | n | commentary | تعليق | der Kommentar, Kommentare | het commentaar, commentaren | kommentaren, kommentarer
+opinion_piece | n | opinion piece | مقال رأي | der Meinungsbeitrag, Meinungsbeiträge | het opinieartikel, opinieartikelen | debattartikeln, debattartiklar
+rumour | n | rumour | شائعة | das Gerücht, Gerüchte | het gerucht, geruchten | ryktet, rykten
+witness | n | witness | شاهد | der Zeuge, Zeugen | de getuige, getuigen | vittnet, vittnen
+leak | v | to leak | يسرّب | durchsickern lassen | lekken | läcka
+transparency_media2 | n | transparency | شفافية | die Transparenz | de transparantie | transparensen
+accountability | n | accountability | مساءلة | die Rechenschaftspflicht | de verantwoordingsplicht | ansvarsskyldigheten
+narrative | n | narrative | سرد | das Narrativ, Narrative | het narratief, narratieven | narrativet, narrativ
+framing | n | framing | صياغة الخبر | die Rahmung, Rahmungen | de framing | inramningen, inramningar
+manipulate | v | to manipulate | يتلاعب | manipulieren | manipuleren | manipulera
+credible | adj | credible | موثوق | glaubwürdig | geloofwaardig | trovärdig
+outlet | n | media outlet | وسيلة إعلامية | das Medium, Medien | het medium, media | mediet, medier
+correspondent | n | correspondent | مراسل | der Korrespondent, Korrespondenten | de correspondent, correspondenten | korrespondenten, korrespondenter
+archive | n | archive | أرشيف | das Archiv, Archive | het archief, archieven | arkivet, arkiv
+source_check | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | källan, källor
+headline_sell | n | headline | عنوان رئيسي | die Schlagzeile, Schlagzeilen | de kop, koppen | rubriken, rubriker
+editorial | n | editorial | افتتاحية | der Leitartikel, Leitartikel | het hoofdartikel, hoofdartikelen | ledaren, ledare
+controversy | n | controversy | جدل | die Kontroverse, Kontroversen | de controverse, controverses | kontroversen, kontroverser
+mislead | v | to mislead | يضلل | irreführen | misleiden | vilseleda
+impartial | adj | impartial | محايد | unparteiisch | onpartijdig | opartisk
+verify_source | v | to check a source | يراجع المصدر | die Quelle prüfen | de bron controleren | kontrollera källan
+newsroom | n | newsroom | غرفة الأخبار | die Redaktion, Redaktionen | de redactie, redacties | redaktionen, redaktioner
+wire_service | n | news agency | وكالة أنباء | die Nachrichtenagentur, Nachrichtenagenturen | het persbureau, persbureaus | nyhetsbyrån, nyhetsbyråer
+photojournalist | n | photojournalist | مصور صحفي | der Fotojournalist, Fotojournalisten | de fotojournalist, fotojournalisten | fotojournalisten, fotojournalister
+column | n | column | عمود صحفي | die Kolumne, Kolumnen | de column, columns | kolumnen, kolumner
+subscription_cancel | n | cancellation | إلغاء اشتراك | die Kündigung, Kündigungen | de opzegging, opzeggingen | uppsägningen, uppsägningar
+advertorial | n | advertorial | إعلان في شكل خبر | die Anzeige, Anzeigen | de advertentie, advertenties | annonsen, annonser
+fact_check | n | fact check | تحقق من الخبر | die Faktenprüfung, Faktenprüfungen | de factcheck, factchecks | faktagranskningen, faktagranskningar
+public_opinion | n | public opinion | رأي عام | die öffentliche Meinung | de publieke opinie | den allmänna opinionen
+poll_n | n | poll | استطلاع رأي | die Umfrage, Umfragen | de peiling, peilingen | opinionsundersökningen, opinionsundersökningar
+media_landscape | n | media landscape | مشهد إعلامي | die Medienlandschaft, Medienlandschaften | het medialandschap, medialandschappen | medielandskapet, medielandskap
+publisher_news | n | publisher | ناشر صحفي | der Herausgeber, Herausgeber | de uitgever2, uitgevers | utgivaren, utgivare
+reader_letter | n | letter to the editor | خطاب للتحرير | der Leserbrief, Leserbriefe | de lezersbrief, lezersbrieven | insändaren, insändare
+exclusive_n | n | exclusive | خبر حصري | die Exklusivmeldung, Exklusivmeldungen | het exclusieve bericht, exclusieve berichten | exklusiven, exklusiver
+update_live | n | live update | تغطية مباشرة | die Live-Berichterstattung | de liveverslaggeving | direktsändningen
+verify_photo | v | to authenticate | يتحقق من صحة | überprüfen2 | authenticeren | autentisera
+source_protection | n | source protection | حماية المصادر | der Quellenschutz | de bronbescherming | källskyddet
+news_cycle | n | news cycle | دورة الأخبار | der Nachrichtenzyklus, Nachrichtenzyklen | de nieuwscyclus, nieuwscycli | nyhetscykeln, nyhetscykler
+bias_confirmation | n | confirmation bias | تحيز التأكيد | die Bestätigungsfehler | de bevestigingsbias | bekräftelsebiasen
+subscription_model | n | paywall | جدار دفع | die Bezahlschranke, Bezahlschranken | de betaalmuur, betaalmuren | betalväggen, betalväggar
+media_literacy | n | media literacy | وعي إعلامي | die Medienkompetenz2 | de mediawijsheid | mediekunnigheten
+newsroom | n | newsroom | غرفة الأخبار | die Redaktion, Redaktionen | de redactie, redacties | redaktionen, redaktioner
+wire_service | n | news agency | وكالة أنباء | die Nachrichtenagentur, Nachrichtenagenturen | het persbureau, persbureaus | nyhetsbyrån, nyhetsbyråer
+photojournalist | n | photojournalist | مصور صحفي | der Fotojournalist, Fotojournalisten | de fotojournalist, fotojournalisten | fotojournalisten, fotojournalister
+column | n | column | عمود صحفي | die Kolumne, Kolumnen | de column, columns | kolumnen, kolumner
+subscription_cancel | n | cancellation | إلغاء اشتراك | die Kündigung, Kündigungen | de opzegging, opzeggingen | uppsägningen, uppsägningar
+advertorial | n | advertorial | إعلان في شكل خبر | die Anzeige, Anzeigen | de advertentie, advertenties | annonsen, annonser
+fact_check | n | fact check | تحقق من الخبر | die Faktenprüfung, Faktenprüfungen | de factcheck, factchecks | faktagranskningen, faktagranskningar
+public_opinion | n | public opinion | رأي عام | die öffentliche Meinung | de publieke opinie | den allmänna opinionen
+poll_n | n | poll | استطلاع رأي | die Umfrage, Umfragen | de peiling, peilingen | opinionsundersökningen, opinionsundersökningar
+media_landscape | n | media landscape | مشهد إعلامي | die Medienlandschaft, Medienlandschaften | het medialandschap, medialandschappen | medielandskapet, medielandskap
+publisher_news | n | publisher | ناشر صحفي | der Herausgeber, Herausgeber | de uitgever2, uitgevers | utgivaren, utgivare
+reader_letter | n | letter to the editor | خطاب للتحرير | der Leserbrief, Leserbriefe | de lezersbrief, lezersbrieven | insändaren, insändare
+exclusive_n | n | exclusive | خبر حصري | die Exklusivmeldung, Exklusivmeldungen | het exclusieve bericht, exclusieve berichten | exklusiven, exklusiver
+update_live | n | live update | تغطية مباشرة | die Live-Berichterstattung | de liveverslaggeving | direktsändningen
+verify_photo | v | to authenticate | يتحقق من صحة | überprüfen2 | authenticeren | autentisera
+source_protection | n | source protection | حماية المصادر | der Quellenschutz | de bronbescherming | källskyddet
+news_cycle | n | news cycle | دورة الأخبار | der Nachrichtenzyklus, Nachrichtenzyklen | de nieuwscyclus, nieuwscycli | nyhetscykeln, nyhetscykler
+bias_confirmation | n | confirmation bias | تحيز التأكيد | die Bestätigungsfehler | de bevestigingsbias | bekräftelsebiasen
+subscription_model | n | paywall | جدار دفع | die Bezahlschranke, Bezahlschranken | de betaalmuur, betaalmuren | betalväggen, betalväggar
+media_literacy | n | media literacy | وعي إعلامي | die Medienkompetenz2 | de mediawijsheid | mediekunnigheten
 """,
         "sentences": """
 The minister claims that the source is reliable. | الوزير بيدّعي إن المصدر موثوق. | Der Minister behauptet, die Quelle sei zuverlässig. | De minister beweert dat de bron betrouwbaar is. | Ministern påstår att källan är pålitlig.
@@ -181,6 +507,43 @@ religion | n | religion | دين | die Religion, Religionen | de religie, religi
 society | n | society | مجتمع | die Gesellschaft, Gesellschaften | de samenleving, samenlevingen | ett samhälle, samhällen
 justice | n | justice | عدالة | die Gerechtigkeit | de rechtvaardigheid | en rättvisa
 generation | n | generation | جيل | die Generation, Generationen | de generatie, generaties | en generation, generationer
+heritage | n | heritage | تراث | das Erbe | het erfgoed | arvet
+custom_n | n | custom | عرف | der Brauch, Bräuche | de gewoonte, gewoonten | sedvänjan, sedvänjor
+ritual | n | ritual | طقس | das Ritual, Rituale | het ritueel, rituelen | ritualen, ritualer
+festival | n | festival | مهرجان | das Fest, Feste | het festival, festivals | festivalen, festivaler
+ceremony | n | ceremony | حفل | die Zeremonie, Zeremonien | de ceremonie, ceremonies | ceremonin, ceremonier
+superstition | n | superstition | خرافة | der Aberglaube | het bijgeloof | vidskepelsen
+belonging | n | sense of belonging | إحساس بالانتماء | das Zusammengehörigkeitsgefühl | het saamhorigheidsgevoel | samhörighetskänslan
+tolerance | n | tolerance | تسامح | die Toleranz | de tolerantie | toleransen
+discrimination | n | discrimination | تمييز | die Diskriminierung, Diskriminierungen | de discriminatie | diskrimineringen
+stereotype | n | stereotype | صورة نمطية | das Klischee, Klischees | het stereotype, stereotypen | stereotypen, stereotyper
+assimilation | n | assimilation | ذوبان في المجتمع | die Assimilation | de assimilatie | assimilationen
+tradition_keep | v | to preserve | يحافظ على | bewahren | bewaren | bevara
+generation_gap | n | generation gap | فجوة الأجيال | die Generationsklubft | de generatiekloof | generationsklyftan
+ancestor | n | ancestor | جد | der Vorfahr, Vorfahren | de voorouder, voorouders | förfadern, förfäder
+descendant | n | descendant | سليل | der Nachkomme, Nachkommen | de nakomeling, nakomelingen | ättlingen, ättlingar
+community | n | community | مجتمع محلي | die Gemeinschaft, Gemeinschaften | de gemeenschap, gemeenschappen | gemenskapen, gemenskaper
+multicultural | adj | multicultural | متعدد الثقافات | multikulturell | multicultureel | mångkulturell
+secular | adj | secular | علماني | säkular | seculier | sekulär
+religious | adj | religious | ديني | religiös | religieus | religiös
+faith | n | faith | إيمان | der Glaube | het geloof | tron
+values_n | n | values | قيم | die Werte | de waarden | värderingarna
+norm | n | norm | معيار اجتماعي | die Norm, Normen | de norm, normen | normen, normer
+etiquette | n | etiquette | آداب التعامل | die Etikette | de etiquette | etiketten
+hospitality | n | hospitality | كرم ضيافة | die Gastfreundschaft | de gastvrijheid | gästvänligheten
+taboo | n | taboo | محظور اجتماعي | das Tabu, Tabus | het taboe, taboes | tabut, tabun
+prejudice_n | n | prejudice | حكم مسبق | das Vorurteil, Vorurteile | het vooroordeel, vooroordelen | fördomen, fördomar
+inclusion | n | inclusion | شمول | die Inklusion | de inclusie | inkluderingen
+minority_group | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid, minderheden | minoriteten, minoriteter
+tradition_change | v | to modernise | يحدّث | modernisieren | modernisieren | modernisera
+conservative | adj | conservative | محافظ | konservativ | conservatief | konservativ
+progressive | adj | progressive | تقدمي | fortschrittlich | vooruitstrevend | progressiv
+custom_adopt | v | to adopt a custom | يتبنى عادة | einen Brauch übernehmen | een gewoonte overnemen | anamma en sed
+ritual_daily | n | daily routine | روتين يومي | der Tagesablauf, Tagesabläufe | de dagelijkse routine, dagelijkse routines | vardagsrutinen, vardagsrutiner
+customs_official | n | customs | جمارك | der Zoll, Zölle | de douane | tullen
+cultural_exchange | n | cultural exchange | تبادل ثقافي | der Kulturaustausch | de culturele uitwisseling | kulturutbytet
+folk_music | n | folk music | موسيقى شعبية | die Volksmusik | de volksmuziek | folkmusiken
+handicraft | n | handicraft | حرفة يدوية | das Kunsthandwerk | de handenarbeid | hantverket
 """,
         "sentences": """
 Every society has its own values. | كل مجتمع ليه قيمه الخاصة. | Jede Gesellschaft hat ihre eigenen Werte. | Elke samenleving heeft haar eigen waarden. | Varje samhälle har sina egna värden.
@@ -218,6 +581,46 @@ consumption | n | consumption | استهلاك | der Verbrauch | het verbruik | 
 resources | n | resources | موارد | die Ressource, Ressourcen | de grondstof, grondstoffen | en resurs, resurser
 predict | v | to predict | يتوقع | vorhersagen | voorspellen | förutsäga
 by_then | adv | by then | ساعتها | bis dahin | tegen die tijd | till dess
+urban | adj | urban | حضري | städtisch | stedelijk | urban
+rural | adj | rural | ريفي | ländlich | landelijk | landsbygd
+infrastructure_city | n | infrastructure | بنية تحتية | die Infrastruktur, Infrastrukturen | de infrastructuur | infrastrukturen
+transport_network | n | transport network | شبكة مواصلات | das Verkehrsnetz, Verkehrsnetze | het vervoersnetwerk, vervoersnetwerken | transportnätet, transportnät
+congestion_city | n | congestion | زحمة مرورية | der Stau, Staus | de file, files | bilköerna, bilköer
+pedestrian | n | pedestrian | ماشي | der Fußgänger, Fußgänger | de voetganger, voetgangers | fotgängaren, fotgängare
+cycle_lane | n | cycle lane | حارة دراجات | der Radweg, Radwege | het fietspad, fietspaden | cykelbanan, cykelbanor
+public_transport | n | public transport | مواصلات عامة | die öffentliche Verkehrsmittel | het openbaar vervoer | kollektivtrafiken
+housing_shortage | n | housing shortage | نقص مساكن | die Wohnungsnot | het woningtekort | bostadsbristen
+rent | n | rent | إيجار | die Miete, Mieten | de huur | hyran, hyror
+landlord | n | landlord | صاحب العقار | der Vermieter, Vermieter | de verhuurder, verhuurders | hyresvärden, hyresvärdar
+tenant | n | tenant | مستأجر | der Mieter, Mieter | de huurder, huurders | hyresgästen, hyresgäster
+demolish | v | to demolish | يهدم | abreißen | slopen | riva
+renovate | v | to renovate | يجدّد | renovieren | renoveren | renovera
+green_space | n | green space | مساحة خضراء | die Grünfläche, Grünflächen | het groen, groengebieden | grönområdet, grönområden
+playground | n | playground | ملعب أطفال | der Spielplatz, Spielplätze | de speeltuin, speeltuinen | lekplatsen, lekplatser
+skyline | n | skyline | أفق المدينة | die Skyline, Skylines | de skyline, skylines | stadssiluetten, stadssiluetter
+suburb | n | suburb | ضاحية | der Vorort, Vororte | de buitenwijk, buitenwijken | förorten, förorter
+district_city | n | district | حي | das Viertel, Viertel | de wijk, wijken | stadsdelen, stadsdelar
+municipality | n | municipality | بلدية | die Gemeinde, Gemeinden | de gemeente, gemeenten | kommunen, kommuner
+urban_planning | n | urban planning | تخطيط عمراني | die Stadtplanung | de stadsplanning | stadsplaneringen
+accessibility | n | accessibility | سهولة الوصول | die Barrierefreiheit | de toegankelijkheid | tillgängligheten
+noise_pollution | n | noise pollution | تلوث صوتي | die Lärmbelastung | de geluidsoverlast | bullerstörningen
+waste_management | n | waste management | إدارة المخلفات | die Abfallwirtschaft | het afvalbeheer | avfallshanteringen
+recycling_bin | n | recycling bin | سلة إعادة تدوير | der Wertstoffbehälter, Wertstoffbehälter | de recyclebak, recyclebakken | återvinningskärlet, återvinningskärl
+greenhouse_gas | n | greenhouse gas | غاز دفيئة | das Treibhausgas, Treibhausgase | het broeikasgas, broeikasgassen | växthusgasen, växthusgaser
+emission_limit | n | emission limit | حد الانبعاثات | der Grenzwert, Grenzwerte | de emissiegrens, emissiegrenzen | utsläppsgränsen, utsläppsgränser
+district_heating | n | district heating | تدفئة مركزية | die Fernwärme | de stadsverwarming | fjärrvärmen
+insulation_home | n | insulation | عزل حراري | die Dämmung, Dämmungen | de isolatie | isoleringen
+smart_city | n | smart city | مدينة ذكية | die intelligente Stadt | de slimme stad | den smarta staden
+car_free | adj | car-free | من غير عربيات | autofrei | autovrij | bilfri
+density | n | density | كثافة سكانية | die Dichte, Dichten | de dichtheid, dichtheden | tätheten, tätheter
+population_growth | n | population growth | نمو السكان | das Bevölkerungswachstum | de bevolkingsgroei | befolkningsökningen
+residential | adj | residential | سكني | Wohn- | residentieel | bostads-
+commercial_zone | n | commercial zone | منطقة تجارية | das Gewerbegebiet, Gewerbegebiete | het bedrijventerrein, bedrijventerreinen | handelsområdet, handelsområden
+facilities | n | facilities | مرافق | die Einrichtungen | de voorzieningen | anläggningarna
+maintenance | n | maintenance | صيانة | die Instandhaltung | het onderhoud | underhållet
+sewage | n | sewage system | شبكة صرف | die Kanalisation | de riolering | avloppsnätet
+flood_risk | n | flood risk | خطر فيضان | die Hochwassergefahr | het overstromingsrisiko | översvämningsrisken
+heatwave | n | heatwave | موجة حر | die Hitzewelle, Hitzewellen | de hittegolf, hittegolven | värmeböljan, värmeböljor
 """,
         "sentences": """
 By then we will have reduced our consumption. | ساعتها هنكون قللنا استهلاكنا. | Bis dahin werden wir unseren Verbrauch verringert haben. | Tegen die tijd zullen we ons verbruik verminderd hebben. | Till dess kommer vi att ha minskat vår förbrukning.
@@ -255,6 +658,46 @@ cope | v | to cope (with) | يتعامل مع | bewältigen | omgaan met | hante
 relax | v | to relax | يسترخي | sich entspannen | ontspannen | koppla av
 therapy | n | therapy | علاج نفسي | die Therapie, Therapien | de therapie, therapieën | en terapi, terapier
 burnout | n | burnout | احتراق نفسي | das Burn-out | de burn-out | en utbrändhet
+mental_health | n | mental health | صحة نفسية | die psychische Gesundheit | de geestelijke gezondheid | den psykiska hälsan
+wellbeing | n | wellbeing | راحة نفسية | das Wohlbefinden | het welzijn | välbefinnandet
+symptom | n | symptom | عرض مرضي | das Symptom, Symptome | het symptoom, symptomen | symtomet, symtom
+insomnia | n | insomnia | أرق | die Schlaflosigkeit | de slapeloosheid | sömnlösheten
+fatigue | n | fatigue | إجهاد | die Erschöpfung | de vermoeidheid | utmattningen
+panic | n | panic attack | نوبة هلع | die Panikattacke, Panikattacken | de paniekaanval, paniekaanvallen | panikattacken, panikattacker
+meditation | n | meditation | تأمل | die Meditation, Meditationen | de meditatie, meditaties | meditationen, meditationer
+mindfulness | n | mindfulness | انتباه للحظة | die Achtsamkeit | de mindfulness | medveten närvaro
+resilience | n | resilience | قدرة على التحمل | die Widerstandskraft | de veerkracht | motståndskraften
+pressure_n | n | pressure | ضغط | der Druck | de druk | pressen
+exhaustion | n | exhaustion | إنهاك | die Überlastung | de uitputting | utmattningen2
+chronic | adj | chronic | مزمن | chronisch | chronisch | kronisk
+acute | adj | acute | حاد | akut | acuut | akut
+prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | receptet, recept
+dosage | n | dosage | جرعة | die Dosierung, Dosierungen | de dosering, doseringen | doseringen, doseringar
+allergy | n | allergy | حساسية | die Allergie, Allergien | de allergie, allergieën | allergin, allergier
+migraine | n | migraine | صداع نصفي | die Migräne | de migraine | migränen
+trauma | n | trauma | صدمة نفسية | das Trauma, Traumata | het trauma, trauma's | traumat, trauman
+counselling | n | counselling | إرشاد نفسي | die Beratung, Beratungen | de begeleiding | samtalsstödet
+coping_strategy | n | coping strategy | طريقة تعامل | die Bewältigungsstrategie, Bewältigungsstrategien | de copingstrategie, copingstrategieën | hanteringsstrategin, hanteringsstrategier
+support_network | n | support network | شبكة دعم | das soziale Netz, soziale Netze | het netwerk, netwerken | stödnätverket, stödnätverk
+stigma | n | stigma | وصمة | das Stigma, Stigmata | het stigma, stigma's | stigmat, stigman
+recovery | n | recovery | تعافي | die Genesung | het herstel | återhämtningen
+relapse | n | relapse | انتكاسة | der Rückfall, Rückfälle | de terugval, terugvallen | återfallet, återfall
+prevention | n | prevention | وقاية | die Vorbeugung | de preventie | förebyggandet
+screening | n | screening | فحص مبدئي | die Vorsorgeuntersuchung, Vorsorgeuntersuchungen | de screening, screenings | screeningen, screeningar
+waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistor
+referral | n | referral | تحويل لطبيب | die Überweisung, Überweisungen | de verwijzing, verwijzingen | remissen, remisser
+appointment_medical | n | medical appointment | ميعاد عند الدكتور | der Arzttermin, Arzttermine | de doktersafspraak, doktersafspraken | läkartiden, läkartider
+sick_note | n | sick note | شهادة مرضية | die Krankmeldung, Krankmeldungen | de ziekmelding, ziekmeldingen | sjukintyget, sjukintyg
+sick_leave | n | sick leave | إجازة مرضية | der Krankenstand | het ziekteverlof | sjukskrivningen
+health_insurance | n | health insurance | تأمين صحي | die Krankenversicherung, Krankenversicherungen | de ziektekostenverzekering, ziektekostenverzekeringen | sjukförsäkringen
+physiotherapy | n | physiotherapy | علاج طبيعي | die Physiotherapie | de fysiotherapie | sjukgymnastiken
+yoga | n | yoga | يوجا | das Yoga | de yoga | yogan
+screen_time | n | screen time | وقت الشاشة | die Bildschirmzeit | de schermtijd | skärmtiden
+work_life_balance | n | work-life balance | توازن بين الشغل والحياة | die Work-Life-Balance | de werk-privébalans | balansen mellan arbete och fritid
+nutrition | n | nutrition | تغذية | die Ernährung | de voeding | näringen
+sedentary | adj | sedentary | قليل الحركة | sitzend | zittend | stillasittande
+posture | n | posture | وقفة الجسم | die Haltung, Haltungen | de houding, houdingen | hållningen, hållningar
+overwhelmed | adj | overwhelmed | محاصر بالضغط | überfordert | overweldigd | överväldigad
 """,
         "sentences": """
 He must be very stressed. | أكيد عنده ضغط جامد. | Er muss sehr gestresst sein. | Hij moet erg gestrest zijn. | Han måste vara mycket stressad.
@@ -292,6 +735,45 @@ revolution | n | revolution | ثورة | die Revolution, Revolutionen | de revol
 conquer | v | to conquer | يحتل / يفتح | erobern | veroveren | erövra
 flee | v | to flee | يهرب | fliehen | vluchten | fly
 border | n | border | حدود | die Grenze, Grenzen | de grens, grenzen | en gräns, gränser
+treaty | n | treaty | معاهدة | der Vertrag, Verträge | het verdrag, verdragen | fördraget, fördrag
+alliance | n | alliance | تحالف | das Bündnis, Bündnisse | het bondgenootschap, bondgenootschappen | alliansen, allianser
+monarchy | n | monarchy | ملكية | die Monarchie, Monarchien | de monarchie, monarchieën | monarkin, monarkier
+republic | n | republic | جمهورية | die Republik, Republiken | de republiek, republieken | republiken, republiker
+dictatorship | n | dictatorship | ديكتاتورية | die Diktatur, Diktaturen | de dictatuur, dictaturen | diktaturen, diktaturer
+democracy | n | democracy | ديمقراطية | die Demokratie, Demokratien | de democratie, democratieën | demokratin, demokratier
+independence | n | independence | استقلال | die Unabhängigkeit | de onafhankelijkheid | självständigheten
+colony | n | colony | مستعمرة | die Kolonie, Kolonien | de kolonie, koloniën | kolonin, kolonier
+dynasty | n | dynasty | سلالة حاكمة | die Dynastie, Dynastien | de dynastie, dynastieën | dynastin, dynastier
+uprising | n | uprising | انتفاضة | der Aufstand, Aufstände | de opstand, opstanden | upproret, uppror
+civil_war | n | civil war | حرب أهلية | der Bürgerkrieg, Bürgerkriege | de burgeroorlog, burgeroorlogen | inbördeskriget, inbördeskrig
+liberation | n | liberation | تحرير | die Befreiung, Befreiungen | de bevrijding, bevrijdingen | befrielsen
+occupation | n | occupation | احتلال | die Besatzung | de bezetting | ockupationen
+surrender | v | to surrender | يستسلم | sich ergeben | zich overgeven | ge upp
+truce | n | truce | هدنة | der Waffenstillstand, Waffenstillstände | het staakt-het-vuren | vapenvilan, vapenvilor
+ideology | n | ideology | أيديولوجيا | die Ideologie, Ideologien | de ideologie, ideologieën | ideologin, ideologier
+reform | n | reform | إصلاح | die Reform, Reformen | de hervorming, hervormingen | reformen, reformer
+constitution | n | constitution | دستور | die Verfassung, Verfassungen | de grondwet, grondwetten | grundlagen, grundlagar
+suffrage | n | right to vote | حق التصويت | das Wahlrecht | het kiesrecht | rösträtten
+abolition | n | abolition | إلغاء | die Abschaffung, Abschaffungen | de afschaffing, afschaffingen | avskaffandet
+industrialisation | n | industrialisation | تصنيع | die Industrialisierung | de industrialisatie | industrialiseringen
+exile | n | exile | منفى | das Exil | de ballingschap | exilen
+memorial | n | memorial | نصب تذكاري | das Denkmal, Denkmäler | het gedenkteken, gedenktekens | minnesmärket, minnesmärken
+monument | n | monument | أثر | das Monument, Monumente | het monument, monumenten | monumentet, monument
+excavation | n | excavation | حفريات | die Ausgrabung, Ausgrabungen | de opgraving, opgravingen | utgrävningen, utgrävningar
+artefact | n | artefact | قطعة أثرية | der Fundgegenstand, Fundgegenstände | het artefact, artefacten | artefakten, artefakter
+era | n | era | عصر | die Epoche, Epochen | het tijdperk, tijdperken | epoken, epoker
+decade | n | decade | عقد | das Jahrzehnt, Jahrzehnte | het decennium, decennia | decenniet, decennier
+postwar | adj | post-war | بعد الحرب | Nachkriegs- | naoorlogs | efterkrigstida
+legacy | n | legacy | إرث | das Vermächtnis, Vermächtnisse | de erfenis, erfenissen | arvet2
+anniversary | n | anniversary | ذكرى سنوية | der Jahrestag, Jahrestage | de verjaardag, verjaardagen | årsdagen, årsdagar
+commemorate | v | to commemorate | يحيي ذكرى | gedenken | herdenken | högtidlighålla
+treaty_sign | v | to sign a treaty | يوقّع معاهدة | einen Vertrag unterzeichnen | een verdrag ondertekenen | underteckna ett fördrag
+border_dispute | n | border dispute | نزاع حدود | der Grenzstreit, Grenzstreiten | het grensgeschil, grensgeschillen | gränstvisten, gränstvister
+migration_wave | n | wave of migration | موجة هجرة | die Migrationswelle, Migrationswellen | de migratiegolf, migratiegolven | migrationsvågen, migrationsvågor
+refugee_camp | n | refugee camp | مخيم لاجئين | das Flüchtlingslager, Flüchtlingslager | het vluchtelingenkamp, vluchtelingenkampen | flyktinglägret, flyktingläger
+wartime | n | wartime | وقت الحرب | die Kriegszeit | de oorlogstijd | krigstiden
+rebellion | n | rebellion | تمرد | die Rebellion, Rebellionen | de opstand, opstanden | revolten, revolter
+coup | n | coup | انقلاب | der Staatsstreich, Staatsstreiche | de staatsgreep, staatsgrepen | statskuppen, statskupper
 """,
         "sentences": """
 In the last century there was a long war. | في القرن اللي فات كان فيه حرب طويلة. | Im letzten Jahrhundert gab es einen langen Krieg. | In de vorige eeuw was er een lange oorlog. | Under förra århundradet var det ett långt krig.
@@ -329,6 +811,41 @@ imaginative | adj | imaginative | خيالي | fantasievoll | fantasierijk | fan
 unreadable | adj | unreadable | ما ينفعش يتقري | unlesbar | onleesbaar | oläslig
 exhibition | n | exhibition | معرض | die Ausstellung, Ausstellungen | de tentoonstelling, tentoonstellingen | en utställning, utställningar
 masterpiece | n | masterpiece | تحفة فنية | das Meisterwerk, Meisterwerke | het meesterwerk, meesterwerken | ett mästerverk, mästerverk
+genre_lit | n | genre | نوع فني | die Gattung, Gattungen | het genre, genres | genren, genrer
+symbolism | n | symbolism | رمزية | die Symbolik | de symboliek | symboliken
+verse | n | verse | بيت شعر | der Vers, Verse | het vers, verzen | versen, verser
+stanza | n | stanza | مقطع شعري | die Strophe, Strophen | het couplet, coupletten | strofen, strofer
+rhyme | n | rhyme | قافية | der Reim, Reime | het rijm | rimmet, rim
+essay | n | essay | مقال أدبي | der Essay, Essays | het essay, essays | essän, essäer
+short_story | n | short story | قصة قصيرة | die Kurzgeschichte, Kurzgeschichten | het kort verhaal, korte verhalen | novellen, noveller
+biography | n | biography | سيرة شخصية | die Biografie, Biografien | de biografie, biografieën | biografin, biografier
+autobiography | n | autobiography | سيرة ذاتية | die Autobiografie, Autobiografien | de autobiografie, autobiografieën | självbiografin, självbiografier
+fiction | n | fiction | خيال أدبي | die Belletristik | de fictie | skönlitteraturen
+non_fiction | n | non-fiction | غير خيالي | das Sachbuch, Sachbücher | de non-fictie | facklitteraturen
+manuscript | n | manuscript | مخطوطة | das Manuskript, Manuskripte | het manuscript, manuscripten | manuskriptet, manuskript
+publisher | n | publisher | ناشر | der Verlag, Verlage | de uitgever, uitgevers | förlaget, förlag
+edition | n | edition | طبعة | die Auflage, Auflagen | de druk, drukken | upplagan2, upplagor
+translation | n | translation | ترجمة | die Übersetzung, Übersetzungen | de vertaling, vertalingen | översättningen, översättningar
+translator | n | translator | مترجم | der Übersetzer, Übersetzer | de vertaler, vertalers | översättaren, översättare
+review_n | n | review | مراجعة | die Rezension, Rezensionen | de recensie, recensies | recensionen, recensioner
+critic | n | critic | ناقد | der Kritiker, Kritiker | de criticus, critici | kritikern, kritiker
+award_lit | n | award | جايزة | der Preis, Preise | de prijs, prijzen | priset, priser
+protagonist | n | protagonist | بطل العمل | die Hauptfigur, Hauptfiguren | de hoofdpersoon, hoofdpersonen | huvudpersonen, huvudpersoner
+theme_lit | n | theme | فكرة رئيسية | das Thema, Themen | het thema, thema's | temat, teman
+tone_n | n | tone | نبرة | der Ton, Töne | de toon, tonen | tonen, toner
+imagery | n | imagery | صور بلاغية | die Bildsprache | de beeldspraak | bildspråket
+sarcasm | n | sarcasm | تهكم | der Sarkasmus | het sarcasme | sarkasmen
+allusion | n | allusion | تلميح أدبي | die Anspielung, Anspielungen | de toespeling, toespelingen | anspelningen, anspelningar
+foreshadow | v | to foreshadow | يمهد لحدث | vorausdeuten | vooruitwijzen | förebåda
+interpret | v | to interpret | يفسّر | interpretieren | interpreteren | tolka
+adapt_film | v | to adapt | يقتبس للسينما | verfilmen | verfilmen | filmatisera
+screenplay | n | screenplay | سيناريو | das Drehbuch, Drehbücher | het scenario, scenario's | filmmanuset, filmmanus
+performance | n | performance | عرض مسرحي | die Aufführung, Aufführungen | de voorstelling, voorstellingen | föreställningen, föreställningar
+rehearsal | n | rehearsal | بروفة | die Probe, Proben | de repetitie, repetities | repetitionen, repetitioner
+exhibit_n | v | to exhibit | يعرض | ausstellen | tentoonstellen | ställa ut
+gallery | n | gallery | جاليري | die Galerie, Galerien | de galerie, galeries | galleriet, gallerier
+sculpture | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeldhouwwerk, beeldhouwwerken | skulpturen, skulpturer
+portrait | n | portrait | صورة شخصية | das Porträt, Porträts | het portret, portretten | porträttet, porträtt
 """,
         "sentences": """
 The author published her first novel last year. | المؤلفة نشرت أول رواية ليها السنة اللي فاتت. | Die Autorin veröffentlichte letztes Jahr ihren ersten Roman. | De auteur publiceerde vorig jaar haar eerste roman. | Författaren publicerade sin första roman förra året.
@@ -366,6 +883,48 @@ guilty | adj | guilty | مذنب | schuldig | schuldig | skyldig
 obligation | n | obligation, duty | واجب | die Pflicht, Pflichten | de plicht, plichten | en skyldighet, skyldigheter
 due_to | prep | due to | بسبب | aufgrund | wegens | till följd av
 despite | prep | despite | رغم | trotz | ondanks | trots
+contract_legal | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | avtalet, avtal
+clause | n | clause | بند | die Klausel, Klauseln | de clausule, clausules | klausulen, klausuler
+breach | n | breach of contract | إخلال بالعقد | die Vertragsverletzung, Vertragsverletzungen | de contractbreuk | avtalsbrottet, avtalsbrott
+compensation | n | compensation | تعويض | die Entschädigung, Entschädigungen | de schadevergoeding, schadevergoedingen | ersättningen, ersättningar
+liability_legal | n | liability | مسؤولية قانونية | die Haftung | de aansprakelijkheid | ansvarsskyldigheten2
+warranty | n | warranty | ضمان | die Garantie, Garantien | de garantie, garanties | garantin, garantier
+refund | n | refund | استرداد فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | återbetalningen, återbetalningar
+receipt_n | n | receipt | إيصال | die Quittung, Quittungen | de bon, bonnen | kvittot, kvitton
+invoice_n | n | invoice | فاتورة | die Rechnung, Rechnungen | de factuur, facturen | fakturan, fakturor
+terms_conditions | n | terms and conditions | شروط وأحكام | die Geschäftsbedingungen | de algemene voorwaarden | villkoren
+cancel_policy | n | cancellation policy | سياسة الإلغاء | die Stornobedingungen | het annuleringsbeleid | avbokningsvillkoren
+deadline_legal | n | notice period | مدة إشعار | die Kündigungsfrist, Kündigungsfristen | de opzegtermijn, opzegtermijnen | uppsägningstiden, uppsägningstider
+eviction | n | eviction | طرد من السكن | die Kündigung der Wohnung | de uitzetting, uitzettingen | vräkningen, vräkningar
+deposit_rent | n | deposit | تأمين | die Kaution, Kautionen | de borg, borgen | depositionen, depositioner
+utility_bill | n | utility bill | فاتورة مرافق | die Nebenkostenabrechnung, Nebenkostenabrechnungen | de energierekening, energierekeningen | elräkningen, elräkningar
+insurance_policy | n | insurance policy | بوليصة تأمين | die Versicherungspolice, Versicherungspolicen | de verzekeringspolis, verzekeringspolissen | försäkringsbrevet, försäkringsbrev
+claim_insurance | v | to file a claim | يقدم مطالبة | einen Anspruch geltend machen | een claim indienen | göra anspråk
+consumer_ombudsman | n | ombudsman | جهة شكاوى | der Ombudsmann, Ombudsmänner | de ombudsman, ombudsmannen | ombudsmannen, ombudsmän
+lawsuit | n | lawsuit | قضية | die Klage, Klagen | de rechtszaak, rechtszaken | stämningen, stämningar
+settlement | n | settlement | تسوية | der Vergleich, Vergleiche | de schikking, schikkingen | förlikningen, förlikningar
+witness_statement | n | witness statement | إفادة شاهد | die Zeugenaussage, Zeugenaussagen | de getuigenverklaring, getuigenverklaringen | vittnesmålet, vittnesmål
+evidence_court | n | evidence in court | دليل في المحكمة | das Beweismittel, Beweismittel | het bewijsstuk, bewijsstukken | bevisningen, bevisningar
+hearing | n | hearing | جلسة | die Anhörung, Anhörungen | de hoorzitting, hoorzittingen | förhandlingen, förhandlingar
+appeal | n | appeal | استئناف | die Berufung, Berufungen | het hoger beroep | överklagandet, överklaganden
+verdict | n | verdict | حكم | das Urteil, Urteile | de uitspraak, uitspraken | domen, domar
+penalty | n | penalty | غرامة | die Strafe, Strafen | de boete, boetes | böterna, böter
+liable | adj | liable | مسؤول قانونياً | haftbar | aansprakelijk | ansvarig
+binding | adj | binding | ملزم | verbindlich | bindend | bindande
+void | adj | void | لاغي | ungültig | ongeldig | ogiltig
+notify | v | to notify | يبلّغ | benachrichtigen | inlichten | meddela
+dispute | n | dispute | نزاع | der Streit, Streiten | het geschil, geschillen | tvisten, tvister
+mediation | n | mediation | وساطة | die Vermittlung, Vermittlungen | de bemiddeling, bemiddelingen | medlingen, medlingar
+arbitration | n | arbitration | تحكيم | das Schiedsverfahren, Schiedsverfahren | de arbitrage | skiljeförfarandet
+comply | v | to comply | يلتزم | einhalten | naleven | följa
+regulation_n | n | regulation | لائحة | die Verordnung, Verordnungen | de verordening, verordeningen | förordningen, förordningar
+fine_payment | n | fine | غرامة مالية | das Bußgeld, Bußgelder | de geldboete, geldboetes | bötesbeloppet, bötesbelopp
+deadline_response | n | response deadline | ميعاد الرد | die Antwortfrist, Antwortfristen | de reactietermijn, reactietermijnen | svarstiden, svarstider
+landlord_dispute | n | tenancy dispute | نزاع مع صاحب السكن | der Mietstreit, Mietstreiten | het huurgeschil, huurgeschillen | hyrestvisten, hyrestvister
+sublet | v | to sublet | يؤجّر من الباطن | untervermieten | onderverhuren | hyra ut i andra hand
+inspection | n | inspection | معاينة | die Besichtigung, Besichtigungen | de inspectie, inspecties | inspektionen, inspektioner
+document_legal | n | document | مستند | das Dokument, Dokumente | het document, documenten | dokumentet, dokument
+signature | n | signature | توقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | underskriften, underskrifter
 """,
         "sentences": """
 Despite the rain the court case took place. | رغم المطر القضية اتعملت. | Trotz des Regens fand die Verhandlung statt. | Ondanks de regen vond de rechtszaak plaats. | Trots regnet hölls rättegången.
@@ -403,6 +962,48 @@ protect | v | to protect | يحمي | schützen | beschermen | skydda
 addicted | adj | addicted | مدمن | süchtig | verslaafd | beroende
 consequently | adv | consequently | وبالتالي | folglich | bijgevolg | följaktligen
 nevertheless | adv | nevertheless | ومع ذلك | dennoch | desondanks | likväl
+platform | n | platform | منصة | die Plattform, Plattformen | het platform, platforms | plattformen, plattformar
+engagement | n | engagement | تفاعل | die Interaktion, Interaktionen | de betrokkenheid | engagemanget
+follower | n | follower | متابع | der Follower, Follower | de volger, volgers | följaren, följare
+influencer | n | influencer | مؤثر | der Influencer, Influencer | de influencer, influencers | influeraren, influerare
+viral | adj | viral | منتشر بسرعة | viral | viraal | viral
+hashtag | n | hashtag | هاشتاج | der Hashtag, Hashtags | de hashtag, hashtags | hashtaggen, hashtags
+content_moderation | n | content moderation | مراجعة المحتوى | die Inhaltskontrolle | de inhoudsmoderatie | innehållsmodereringen
+hate_speech | n | hate speech | خطاب كراهية | die Hassrede | de haatzaaiende taal | hatpropagandan
+cyberbullying | n | cyberbullying | تنمر إلكتروني | das Cybermobbing | het cyberpesten | nätmobbningen
+trolling | n | trolling | استفزاز على النت | das Trolling | het trollen | trollningen
+deepfake | n | deepfake | فيديو مفبرك | der Deepfake, Deepfakes | de deepfake, deepfakes | deepfake-videon, deepfake-videor
+privacy_setting | n | privacy setting | إعداد الخصوصية | die Datenschutzeinstellung, Datenschutzeinstellungen | de privacy-instelling, privacy-instellingen | sekretessinställningen, sekretessinställningar
+data_breach | n | data breach | تسريب بيانات | der Datendiebstahl | de datalek, datalekken | dataintrånget, dataintrång
+consent | n | consent | موافقة | die Einwilligung, Einwilligungen | de toestemming, toestemmingen | samtycket, samtycken
+tracking | n | tracking | تتبع | die Nachverfolgung | het volgen | spårningen
+cookies | n | cookies | كوكيز | die Cookies | de cookies | kakorna
+targeted_ads | n | targeted advertising | إعلانات موجهة | die personalisierte Werbung | de gerichte advertenties | riktade annonser
+monetisation | n | monetisation | تحقيق دخل | die Monetarisierung | de monetisering | intäktsgenereringen
+streaming | n | streaming | بث | das Streaming | de streaming | streaming
+podcast | n | podcast | بودكاست | der Podcast, Podcasts | de podcast, podcasts | podden, poddar
+newsletter | n | newsletter | نشرة بريدية | der Newsletter, Newsletter | de nieuwsbrief, nieuwsbrieven | nyhetsbrevet, nyhetsbrev
+notification | n | notification | إشعار | die Benachrichtigung, Benachrichtigungen | de melding, meldingen | aviseringen, aviseringar
+doomscrolling | n | doomscrolling | تقليب الأخبار المزعجة | das Doomscrolling | het doomscrollen | doomscrollandet
+echo_chamber | n | echo chamber | غرفة صدى | die Echokammer, Echokammern | de echokamer, echokamers | ekokammaren, ekokammare
+anonymity | n | anonymity | إخفاء الهوية | die Anonymität | de anonimiteit | anonymiteten
+digital_literacy | n | digital literacy | معرفة رقمية | die Medienkompetenz | de digitale geletterdheid | digital kompetens
+verification_badge | n | verification badge | علامة توثيق | das Verifizierungsabzeichen, Verifizierungsabzeichen | het verificatiebadge, verificatiebadges | verifieringsmärket, verifieringsmärken
+bot | n | bot | بوت | der Bot, Bots | de bot, bots | boten, botar
+spam | n | spam | رسائل مزعجة | der Spam | de spam | skräpposten
+phishing | n | phishing | تصيد احتيالي | das Phishing | de phishing | nätfisket
+malware | n | malware | برمجيات خبيثة | die Schadsoftware | de malware | skadlig programvara
+encryption | n | encryption | تشفير | die Verschlüsselung, Verschlüsselungen | de versleuteling, versleutelingen | krypteringen
+backup | n | backup | نسخة احتياطية | die Sicherungskopie, Sicherungskopien | de back-up, back-ups | säkerhetskopian, säkerhetskopior
+cloud_storage | n | cloud storage | تخزين سحابي | der Cloudspeicher | de cloudopslag | molnlagringen
+open_source | adj | open source | مفتوح المصدر | quelloffen | opensource | öppen källkod
+update_n | n | update | تحديث | die Aktualisierung, Aktualisierungen | de update, updates | uppdateringen, uppdateringar
+glitch | n | glitch | عطل تقني | die Störung, Störungen | de storing, storingen | störningen, störningar
+screen_time_limit | n | screen time limit | حد لوقت الشاشة | die Bildschirmzeitbegrenzung | de schermtijdlimiet, schermtijdlimieten | skärmtidsgränsen, skärmtidsgränser
+digital_detox | n | digital detox | استراحة من النت | die digitale Auszeit | de digitale detox | den digitala avgiftningen
+online_reputation | n | online reputation | سمعة على النت | der Ruf im Netz | de online reputatie | det digitala ryktet
+hate_comment | n | hate comment | تعليق كراهية | der Hasskommentar, Hasskommentare | de haatreactie, haatreacties | hatkommentaren, hatkommentarer
+fact_check_platform | v | to flag content | يبلّغ عن محتوى | melden | melden | rapportera
 """,
         "sentences": """
 Many users are addicted; consequently they sleep badly. | مستخدمين كتير مدمنين، وبالتالي بيناموا وحش. | Viele Nutzer sind süchtig, folglich schlafen sie schlecht. | Veel gebruikers zijn verslaafd; bijgevolg slapen ze slecht. | Många användare är beroende; följaktligen sover de dåligt.
@@ -440,6 +1041,46 @@ express | v | to express | يعبّر | ausdrücken | uitdrukken | uttrycka
 interrupt | v | to interrupt | يقاطع | unterbrechen | onderbreken | avbryta
 body_language | n | body language | لغة الجسد | die Körpersprache | de lichaamstaal | ett kroppsspråk
 fluent | adj | fluent | بطلاقة | fließend | vloeiend | flytande
+register_n | n | register | مستوى اللغة | die Sprachebene, Sprachebenen | het taalregister, taalregisters | språkliga registret
+formality | n | formality | رسمية | die Förmlichkeit | de formaliteit | formaliteten
+informal | adj | informal | غير رسمي | informell | informeel | informell
+colloquial | adj | colloquial | عامي | umgangssprachlich | informeel | vardaglig
+slang | n | slang | كلام شوارع | der Slang | de straattaal | slangen
+jargon | n | jargon | مصطلحات مهنية | der Fachjargon | het jargon | jargongen
+euphemism | n | euphemism | تلطيف | der Euphemismus, Euphemismen | het eufemisme, eufemismen | eufemismen, eufemismer
+small_talk | n | small talk | كلام اجتماعي خفيف | der Small Talk | de smalltalk | småpratet
+honorific | n | polite form of address | صيغة تبجيل | die Höflichkeitsform, Höflichkeitsformen | de beleefdheidsvorm, beleefdheidsvormen | artighetsformen, artighetsformer
+indirectness | n | indirectness | كلام غير مباشر | die Indirektheit | de indirectheid | indirektheten
+tact | n | tact | لباقة | das Taktgefühl | de tact | taktkänslan
+turn_taking | n | turn-taking | تبادل الأدوار في الكلام | der Sprecherwechsel | de beurtwisseling | turtagningen
+active_listening | n | active listening | إنصات فعّال | das aktive Zuhören | het actief luisteren | aktivt lyssnande
+assertiveness | n | assertiveness | حزم | die Durchsetzungsfähigkeit | de assertiviteit | självhävdelsen
+empathy | n | empathy | تعاطف | die Empathie | de empathie | empatin
+courtesy | n | courtesy | مجاملة | die Höflichkeit | de beleefdheid | artigheten
+apology_n | n | apology | اعتذار | die Entschuldigung, Entschuldigungen | de verontschuldiging, verontschuldigingen | ursäkten, ursäkter
+compliment | n | compliment | كلمة مدح | das Kompliment, Komplimente | het compliment, complimenten | komplimangen, komplimanger
+polite_request | n | polite request | طلب بلطف | die höfliche Bitte, höfliche Bitten | het beleefde verzoek, beleefde verzoeken | den vänliga förfrågan
+refusal | n | refusal | رفض | die Ablehnung, Ablehnungen | de weigering, weigeringen | avslaget, avslag
+criticism | n | criticism | نقد | die Kritik | de kritiek | kritiken
+praise | n | praise | مدح | das Lob | de lof | berömmet
+tone_of_voice | n | tone of voice | نبرة الصوت | der Tonfall, Tonfälle | de toon, tonen | röstläget, röstlägen
+non_verbal | adj | non-verbal | غير لفظي | nonverbal | non-verbaal | icke-verbal
+gesture | n | gesture | إيماءة | die Geste, Gesten | het gebaar, gebaren | gesten, gester
+eye_contact | n | eye contact | تواصل بصري | der Blickkontakt | het oogcontact | ögonkontakten
+personal_space | n | personal space | مساحة شخصية | die Distanzzone, Distanzzonen | de persoonlijke ruimte | det personliga utrymmet
+cultural_norm | n | cultural norm | عرف ثقافي | die kulturelle Norm, kulturelle Normen | de culturele norm, culturele normen | den kulturella normen
+code_switching | n | code-switching | تنويع اللغة | der Sprachwechsel | de codewisseling | kodväxlingen
+pronunciation | n | pronunciation | نطق | die Aussprache | de uitspraak | uttalet
+intonation | n | intonation | تنغيم | die Satzmelodie, Satzmelodien | de intonatie | intonationen
+misunderstanding_n | n | misunderstanding | سوء فهم | das Missverständnis, Missverständnisse | het misverstand, misverstanden | missförståndet, missförstånd
+address_form | n | form of address | صيغة المخاطبة | die Anrede, Anreden | de aanspreekvorm, aanspreekvormen | tilltalsordet, tilltalsord
+rude_joke | n | inappropriate joke | نكتة مش مناسبة | der unpassende Scherz, unpassende Scherze | de ongepaste grap, ongepaste grappen | det opassande skämtet
+feedback_polite | n | constructive feedback | ملاحظات بنّاءة | die konstruktive Rückmeldung | de opbouwende feedback | den konstruktiva återkopplingen
+negotiate_tone | v | to soften a statement | يلطّف الكلام | abschwächen | afzwakken | mildra
+diplomatic | adj | diplomatic | دبلوماسي في كلامه | diplomatisch | diplomatiek | diplomatisk
+blunt | adj | blunt | صريح لدرجة جارحة | direkt | bot | burdus
+hint_v | v | to hint | يلمّح | andeuten | hinten | antyda
+interrupt_v | v | to interrupt | يقاطع | unterbrechen | onderbreken | avbryta
 """,
         "sentences": """
 Would you mind if I interrupted you briefly? | تسمح لي أقاطعك ثانية؟ | Würde es Sie stören, wenn ich Sie kurz unterbreche? | Zou u het erg vinden als ik u even onderbreek? | Skulle det störa er om jag avbröt er en kort stund?
@@ -477,6 +1118,44 @@ convince | v | to convince | يقنع | überzeugen | overtuigen | övertyga
 in_conclusion | phr | in conclusion | في الختام | abschließend | tot slot | avslutningsvis
 on_the_one_hand | phr | on the one hand | من ناحية | einerseits | enerzijds | å ena sidan
 on_the_other_hand | phr | on the other hand | من ناحية تانية | andererseits | anderzijds | å andra sidan
+thesis | n | thesis statement | فكرة رئيسية في مقال | die These, Thesen | de stelling, stellingen | tesen, teser
+rebuttal | n | rebuttal | رد على الحجة | die Gegenrede, Gegenreden | de weerlegging, weerleggingen | motbevisningen, motbevisningar
+premise | n | premise | مقدمة منطقية | die Prämisse, Prämissen | de premisse, premissen | premissen, premisser
+fallacy | n | fallacy | مغالطة | der Fehlschluss, Fehlschlüsse | de drogreden, drogredenen | felslutningen, felslutningar
+logic | n | logic | منطق | die Logik | de logica | logiken
+consistency | n | consistency | اتساق | die Folgerichtigkeit | de consistentie | konsekvensen
+stance | n | stance | موقف | die Haltung, Haltungen | de stellingname, stellingnames | hållningen, hållningarna
+persuade | v | to persuade | يقنع | überreden | overtuigen | övertala
+concede | v | to concede | يعترف بصحة نقطة | einräumen | toegeven | medge
+emphasise | v | to emphasise | يؤكد | betonen | benadrukken | betona
+summarise | v | to summarise | يلخص | zusammenfassen | samenvatten | sammanfatta
+paraphrase | v | to paraphrase | يعيد الصياغة | umformulieren | parafraseren | parafrasera
+cite | v | to cite | يستشهد بمصدر | anführen | aanhalen | hänvisa till
+bibliography | n | bibliography | قائمة مصادر | das Literaturverzeichnis, Literaturverzeichnisse | de literatuurlijst, literatuurlijsten | litteraturförteckningen, litteraturförteckningar
+paragraph | n | paragraph | فقرة | der Absatz, Absätze | de alinea, alinea's | stycket, stycken
+topic_sentence | n | topic sentence | جملة الموضوع | der Themensatz, Themensätze | de kernzin, kernzinnen | ämnesmeningen, ämnesmeningar
+cohesion | n | cohesion | ترابط النص | der Zusammenhalt | de samenhang | sammanhanget
+outline_n | n | outline | مخطط | die Gliederung, Gliederungen | de opzet, opzetten | dispositionen, dispositioner
+draft_n | n | draft | مسودة | der Entwurf, Entwürfe | de kladversie, kladversies | utkastet, utkast
+revise | v | to revise | يراجع ويعدل | überarbeiten | herzien | revidera
+proofread | v | to proofread | يصحح اللغة | Korrektur lesen | proeflezen | korrekturläsa
+plagiarism | n | plagiarism | سرقة أدبية | das Plagiat, Plagiate | het plagiaat | plagiatet, plagiat
+word_count | n | word count | عدد الكلمات | die Wortzahl, Wortzahlen | het woordenaantal | ordantalet
+nuance_n | n | nuance | فرق دقيق | die Nuance, Nuancen | de nuance, nuances | nyansen, nyanser
+qualify_statement | v | to qualify a statement | يقيّد الكلام | einschränken | nuanceren | nyansera
+assert | v | to assert | يجزم | behaupten | beweren | hävda
+advocate | v | to advocate | يدعو لـ | befürworten | bepleiten | förespråka
+counter_example | n | counterexample | مثال معاكس | das Gegenbeispiel, Gegenbeispiele | het tegenvoorbeeld, tegenvoorbeelden | motexemplet, motexempel
+assumption_arg | n | underlying assumption | افتراض ضمني | die Grundannahme, Grundannahmen | de basisaanname, basisaannames | grundantagandet, grundantaganden
+argument_strength | n | strong argument | حجة قوية | das starke Argument, starke Argumente | het sterke argument, sterke argumenten | det starka argumentet
+logical_connector | n | linking word | أداة ربط | das Bindewort, Bindewörter | het verbindingswoord, verbindingswoorden | konjunktionen, konjunktioner
+conclusion_essay | n | conclusion | خاتمة | der Schlussteil, Schlussteile | de slotconclusie, slotconclusies | avslutningen, avslutningar
+introduction_essay | n | introduction | مقدمة | die Einleitung, Einleitungen | de inleiding, inleidingen | inledningen, inledningar
+structure_essay | n | structure | بنية | der Aufbau, Aufbauten | de structuur, structuren | strukturen, strukturer
+formal_style | n | formal style | أسلوب رسمي | der förmliche Stil | de formele stijl | den formella stilen
+clarity | n | clarity | وضوح | die Klarheit | de duidelijkheid | tydligheten
+word_choice | n | word choice | اختيار الكلمات | die Wortwahl | de woordkeuze | ordvalet
+red_thread | n | common thread | خيط رابط | der rote Faden | de rode draad | den röda tråden
 """,
         "sentences": """
 On the one hand it is cheaper, on the other hand it takes longer. | من ناحية أرخص، ومن ناحية تانية بياخد وقت أطول. | Einerseits ist es billiger, andererseits dauert es länger. | Enerzijds is het goedkoper, anderzijds duurt het langer. | Å ena sidan är det billigare, å andra sidan tar det längre tid.
