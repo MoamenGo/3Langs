@@ -38,7 +38,7 @@ and exits non-zero when a level is under the floor.
 | A1 | 663 | 650 | 9 |
 | A2 | 675 | 670 | 5 |
 | B1 | 676 | 660-700 | 5 |
-| B2 | 118 | 900 | 0 |
+| B2 | 662 | 660-700 | 0 |
 | C1 | 107 | 900 | 0 |
 
 The B1 target for this pass is 660-700 words per language: that is a realistic
@@ -122,6 +122,18 @@ dropped, seven more that collided with B2 or C1 lemmas were removed, and the
 sentences and the five reading texts moved with their words. Each unit now
 holds words from one theme, and each reading text sits in the unit whose words
 gloss it.
+
+## B2 state
+
+B2's vocabulary pass is done at 662 words per language, inside the 660-700
+window, spread over u01-u13. Twenty-eight candidate rows were dropped because
+C1 already owns the lemma (C1 keeps them under rule 1, and C1 stayed at 107);
+a few more were dropped by the cross-level dedupe against A1, A2 and B1.
+
+Still to do on B2, in the order this note sets out: sentences (39 of about 156
+written), five reading texts in de, nl and sv, the review unit and mock exam
+content, review sheets, then the three volumes with --fit and the scaled-page
+check.
 
 ## C1 at 107
 
