@@ -72,7 +72,9 @@
     "de.b2.gram.u01.ex04",
     "de.b2.u01.cloze.01",
     "de.b2.u01.cloze.02",
-    "de.b2.u01.cloze.03"
+    "de.b2.u01.cloze.03",
+    "de.b2.u01.cloze.04",
+    "de.b2.u01.cloze.05"
    ],
    "recycleFrom": []
   },
@@ -113,7 +115,9 @@
     "de.b2.gram.u02.ex03",
     "de.b2.gram.u02.ex04",
     "de.b2.u02.cloze.01",
-    "de.b2.u02.cloze.02"
+    "de.b2.u02.cloze.02",
+    "de.b2.u02.cloze.03",
+    "de.b2.u02.cloze.04"
    ],
    "recycleFrom": [
     "de.b2.u01"
@@ -157,7 +161,10 @@
     "de.b2.gram.u03.ex04",
     "de.b2.u03.cloze.01",
     "de.b2.u03.cloze.02",
-    "de.b2.u03.cloze.03"
+    "de.b2.u03.cloze.03",
+    "de.b2.u03.cloze.04",
+    "de.b2.u03.cloze.05",
+    "de.b2.u03.cloze.06"
    ],
    "recycleFrom": [
     "de.b2.u01",
@@ -201,7 +208,10 @@
     "de.b2.gram.u04.ex04",
     "de.b2.u04.cloze.01",
     "de.b2.u04.cloze.02",
-    "de.b2.u04.cloze.03"
+    "de.b2.u04.cloze.03",
+    "de.b2.u04.cloze.04",
+    "de.b2.u04.cloze.05",
+    "de.b2.u04.cloze.06"
    ],
    "recycleFrom": [
     "de.b2.u01",
@@ -246,7 +256,11 @@
     "de.b2.gram.u05.ex04",
     "de.b2.u05.cloze.01",
     "de.b2.u05.cloze.02",
-    "de.b2.u05.cloze.03"
+    "de.b2.u05.cloze.03",
+    "de.b2.u05.cloze.04",
+    "de.b2.u05.cloze.05",
+    "de.b2.u05.cloze.06",
+    "de.b2.u05.cloze.07"
    ],
    "recycleFrom": [
     "de.b2.u02",
@@ -727,7 +741,12 @@
    "items": [
     "de.b2.sent.u01_01",
     "de.b2.sent.u01_02",
-    "de.b2.sent.u01_03"
+    "de.b2.sent.u01_03",
+    "de.b2.sent.u01_04",
+    "de.b2.sent.u01_05",
+    "de.b2.sent.u01_06",
+    "de.b2.sent.u01_07",
+    "de.b2.sent.u01_08"
    ]
   },
   {
@@ -910,7 +929,12 @@
    "items": [
     "de.b2.sent.u02_01",
     "de.b2.sent.u02_02",
-    "de.b2.sent.u02_03"
+    "de.b2.sent.u02_03",
+    "de.b2.sent.u02_04",
+    "de.b2.sent.u02_05",
+    "de.b2.sent.u02_06",
+    "de.b2.sent.u02_07",
+    "de.b2.sent.u02_08"
    ]
   },
   {
@@ -1119,7 +1143,12 @@
    "items": [
     "de.b2.sent.u03_01",
     "de.b2.sent.u03_02",
-    "de.b2.sent.u03_03"
+    "de.b2.sent.u03_03",
+    "de.b2.sent.u03_04",
+    "de.b2.sent.u03_05",
+    "de.b2.sent.u03_06",
+    "de.b2.sent.u03_07",
+    "de.b2.sent.u03_08"
    ]
   },
   {
@@ -1302,7 +1331,12 @@
    "items": [
     "de.b2.sent.u04_01",
     "de.b2.sent.u04_02",
-    "de.b2.sent.u04_03"
+    "de.b2.sent.u04_03",
+    "de.b2.sent.u04_04",
+    "de.b2.sent.u04_05",
+    "de.b2.sent.u04_06",
+    "de.b2.sent.u04_07",
+    "de.b2.sent.u04_08"
    ]
   },
   {
@@ -1479,7 +1513,12 @@
    "items": [
     "de.b2.sent.u05_01",
     "de.b2.sent.u05_02",
-    "de.b2.sent.u05_03"
+    "de.b2.sent.u05_03",
+    "de.b2.sent.u05_04",
+    "de.b2.sent.u05_05",
+    "de.b2.sent.u05_06",
+    "de.b2.sent.u05_07",
+    "de.b2.sent.u05_08"
    ]
   },
   {
@@ -3162,7 +3201,8 @@
    },
    "conceptId": "c.b2.promotion",
    "sentenceIds": [
-    "de.b2.sent.u01_01"
+    "de.b2.sent.u01_01",
+    "de.b2.sent.u01_05"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3201,7 +3241,9 @@
     "en": "to negotiate"
    },
    "conceptId": "c.b2.negotiate",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u01_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 1,
@@ -3915,7 +3957,8 @@
    },
    "conceptId": "c.b2.crisis",
    "sentenceIds": [
-    "de.b2.sent.u02_02"
+    "de.b2.sent.u02_02",
+    "de.b2.sent.u02_04"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3954,7 +3997,9 @@
     "en": "supply chain"
    },
    "conceptId": "c.b2.supply_chain",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u02_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 2,
@@ -4049,7 +4094,9 @@
     "en": "labour market"
    },
    "conceptId": "c.b2.labour_market",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u02_07"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 2,
@@ -4847,7 +4894,9 @@
     "en": "experiment"
    },
    "conceptId": "c.b2.experiment",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -4888,7 +4937,8 @@
    },
    "conceptId": "c.b2.researcher",
    "sentenceIds": [
-    "de.b2.sent.u03_03"
+    "de.b2.sent.u03_03",
+    "de.b2.sent.u03_04"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5026,7 +5076,9 @@
     "en": "sample size"
    },
    "conceptId": "c.b2.sample_size",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5045,7 +5097,9 @@
     "en": "correlation"
    },
    "conceptId": "c.b2.correlation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5064,7 +5118,9 @@
     "en": "causation"
    },
    "conceptId": "c.b2.causation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5977,7 +6033,9 @@
    },
    "conceptId": "c.b2.source",
    "sentenceIds": [
-    "de.b2.sent.u04_01"
+    "de.b2.sent.u04_01",
+    "de.b2.sent.u04_04",
+    "de.b2.sent.u04_06"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6054,7 +6112,9 @@
     "en": "headline"
    },
    "conceptId": "c.b2.headline",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u04_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 4,
@@ -6668,7 +6728,9 @@
     "en": "paywall"
    },
    "conceptId": "c.b2.subscription_model",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u04_07"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 4,
@@ -6842,7 +6904,8 @@
    },
    "conceptId": "c.b2.tradition",
    "sentenceIds": [
-    "de.b2.sent.u05_02"
+    "de.b2.sent.u05_02",
+    "de.b2.sent.u05_05"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6881,7 +6944,9 @@
     "en": "prejudice"
    },
    "conceptId": "c.b2.prejudice",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u05_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7419,7 +7484,9 @@
     "en": "wedding custom"
    },
    "conceptId": "c.b2.wedding_custom",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u05_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7476,7 +7543,9 @@
     "en": "folk dance"
    },
    "conceptId": "c.b2.folk_dance",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u05_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7571,7 +7640,9 @@
     "en": "proverb"
    },
    "conceptId": "c.b2.proverb",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u05_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -15831,6 +15902,66 @@
    "audioId": "de.b2.sent.u01_03.audio"
   },
   {
+   "id": "de.b2.sent.u01_04",
+   "text": "Die Frist für die Bewerbung ist am Freitag.",
+   "translations": {
+    "ar": "آخر ميعاد للتقديم يوم الجمعة.",
+    "en": "The deadline for the application is Friday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u01_04.audio"
+  },
+  {
+   "id": "de.b2.sent.u01_05",
+   "text": "Meine Arbeitsbelastung ist seit der Beförderung gestiegen.",
+   "translations": {
+    "ar": "حجم شغلي زاد بعد الترقية.",
+    "en": "My workload has grown since the promotion."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u01_05.audio"
+  },
+  {
+   "id": "de.b2.sent.u01_06",
+   "text": "Sie möchte flexible Arbeitszeiten verhandeln.",
+   "translations": {
+    "ar": "هي عايزة تتفاوض على مواعيد مرنة.",
+    "en": "She wants to negotiate flexible hours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u01_06.audio"
+  },
+  {
+   "id": "de.b2.sent.u01_07",
+   "text": "Der Arbeitgeber zahlt Überstunden und einen Bonus.",
+   "translations": {
+    "ar": "صاحب العمل بيدفع ساعات إضافية ومكافأة.",
+    "en": "The employer pays overtime and a bonus."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u01_07.audio"
+  },
+  {
+   "id": "de.b2.sent.u01_08",
+   "text": "Er kündigte, bevor die Probezeit endete.",
+   "translations": {
+    "ar": "استقال قبل ما فترة التجربة تخلص.",
+    "en": "He resigned before the probation period ended."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u01_08.audio"
+  },
+  {
    "id": "de.b2.sent.u02_01",
    "text": "Die steigenden Preise beunruhigen die Verbraucher.",
    "translations": {
@@ -15865,6 +15996,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "de.b2.sent.u02_03.audio"
+  },
+  {
+   "id": "de.b2.sent.u02_04",
+   "text": "Die Lieferkette brach während der Krise zusammen.",
+   "translations": {
+    "ar": "سلسلة التوريد اتقطعت وقت الأزمة.",
+    "en": "The supply chain broke down during the crisis."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u02_04.audio"
+  },
+  {
+   "id": "de.b2.sent.u02_05",
+   "text": "Die Inflation senkte den Wert der Währung.",
+   "translations": {
+    "ar": "التضخم قلّل قيمة العملة.",
+    "en": "Inflation lowered the value of the currency."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u02_05.audio"
+  },
+  {
+   "id": "de.b2.sent.u02_06",
+   "text": "Die Firma machte zum ersten Mal Gewinn.",
+   "translations": {
+    "ar": "الشركة عملت ربح لأول مرة.",
+    "en": "The company made a profit for the first time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u02_06.audio"
+  },
+  {
+   "id": "de.b2.sent.u02_07",
+   "text": "Sie investierten in den Arbeitsmarkt und in Schulungen.",
+   "translations": {
+    "ar": "استثمروا في سوق العمل والتدريب.",
+    "en": "They invested in the labour market and in training."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u02_07.audio"
+  },
+  {
+   "id": "de.b2.sent.u02_08",
+   "text": "Kleine Läden können mit den großen Ketten nicht konkurrieren.",
+   "translations": {
+    "ar": "المحلات الصغيرة مش قادرة تنافس السلاسل الكبيرة.",
+    "en": "Small shops cannot compete with the big chains."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u02_08.audio"
   },
   {
    "id": "de.b2.sent.u03_01",
@@ -15903,6 +16094,66 @@
    "audioId": "de.b2.sent.u03_03.audio"
   },
   {
+   "id": "de.b2.sent.u03_04",
+   "text": "Die Forscher prüften die Stichprobengröße vor dem Test.",
+   "translations": {
+    "ar": "الباحثين راجعوا حجم العينة قبل التجربة.",
+    "en": "The researchers checked the sample size before the test."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_04.audio"
+  },
+  {
+   "id": "de.b2.sent.u03_05",
+   "text": "Die Daten zeigen eine Korrelation, keine Kausalität.",
+   "translations": {
+    "ar": "البيانات بتوضح ارتباط مش علاقة سبب ونتيجة.",
+    "en": "The data show a correlation, not a causation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_05.audio"
+  },
+  {
+   "id": "de.b2.sent.u03_06",
+   "text": "Das Ergebnis wurde nach der Begutachtung veröffentlicht.",
+   "translations": {
+    "ar": "النتيجة اتنشرت بعد المراجعة العلمية.",
+    "en": "The result was published after peer review."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_06.audio"
+  },
+  {
+   "id": "de.b2.sent.u03_07",
+   "text": "Der Impfstoff hatte eine ernste Nebenwirkung.",
+   "translations": {
+    "ar": "التطعيم كان له أثر جانبي خطير واحد.",
+    "en": "The vaccine had one serious side effect."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_07.audio"
+  },
+  {
+   "id": "de.b2.sent.u03_08",
+   "text": "Sie wiederholten das Experiment zweimal.",
+   "translations": {
+    "ar": "كرروا التجربة مرتين.",
+    "en": "They replicated the experiment twice."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_08.audio"
+  },
+  {
    "id": "de.b2.sent.u04_01",
    "text": "Der Minister behauptet, die Quelle sei zuverlässig.",
    "translations": {
@@ -15939,6 +16190,66 @@
    "audioId": "de.b2.sent.u04_03.audio"
   },
   {
+   "id": "de.b2.sent.u04_04",
+   "text": "Der Redakteur prüfte jede Quelle im Artikel.",
+   "translations": {
+    "ar": "المحرر راجع كل مصدر في المقال.",
+    "en": "The editor checked every source in the article."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u04_04.audio"
+  },
+  {
+   "id": "de.b2.sent.u04_05",
+   "text": "Die Schlagzeile war irreführend, deshalb korrigierten sie sie.",
+   "translations": {
+    "ar": "العنوان كان مضلل، فصححوه.",
+    "en": "The headline was misleading, so they corrected it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u04_05.audio"
+  },
+  {
+   "id": "de.b2.sent.u04_06",
+   "text": "Anonyme Quellen machen eine Geschichte schwer überprüfbar.",
+   "translations": {
+    "ar": "المصادر المجهولة بتصعّب التأكد من الخبر.",
+    "en": "Anonymous sources make a story hard to verify."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u04_06.audio"
+  },
+  {
+   "id": "de.b2.sent.u04_07",
+   "text": "Die Zeitung verlor Leser nach der Bezahlschranke.",
+   "translations": {
+    "ar": "الجريدة خسرت قراء بعد جدار الدفع.",
+    "en": "The paper lost readers after the paywall."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u04_07.audio"
+  },
+  {
+   "id": "de.b2.sent.u04_08",
+   "text": "Sie arbeitet als Korrespondentin in Brüssel.",
+   "translations": {
+    "ar": "هي بتشتغل مراسلة في بروكسل.",
+    "en": "She works as a correspondent in Brussels."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u04_08.audio"
+  },
+  {
    "id": "de.b2.sent.u05_01",
    "text": "Jede Gesellschaft hat ihre eigenen Werte.",
    "translations": {
@@ -15973,6 +16284,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "de.b2.sent.u05_03.audio"
+  },
+  {
+   "id": "de.b2.sent.u05_04",
+   "text": "Der Hochzeitsbrauch unterscheidet sich von Dorf zu Dorf.",
+   "translations": {
+    "ar": "عادة الفرح بتختلف من قرية لقرية.",
+    "en": "The wedding custom differs from village to village."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u05_04.audio"
+  },
+  {
+   "id": "de.b2.sent.u05_05",
+   "text": "Das Fasten gehört hier zur Tradition.",
+   "translations": {
+    "ar": "الصيام جزء من التراث هنا.",
+    "en": "Fasting is part of the tradition here."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u05_05.audio"
+  },
+  {
+   "id": "de.b2.sent.u05_06",
+   "text": "Sie bewahrten die alten Lieder und den Volkstanz.",
+   "translations": {
+    "ar": "حافظوا على الأغاني القديمة والرقصة الشعبية.",
+    "en": "They kept the old songs and the folk dance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u05_06.audio"
+  },
+  {
+   "id": "de.b2.sent.u05_07",
+   "text": "Die Generationskluft zeigt sich in der Art, wie sie sich begrüßen.",
+   "translations": {
+    "ar": "فجوة الأجيال بتبان في طريقة السلام.",
+    "en": "The generation gap shows in the way they greet each other."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u05_07.audio"
+  },
+  {
+   "id": "de.b2.sent.u05_08",
+   "text": "Ein Vorurteil versteckt sich oft hinter einem Sprichwort.",
+   "translations": {
+    "ar": "الحكم المسبق كتير بيستخبى ورا مثل شعبي.",
+    "en": "Prejudice often hides behind a proverb."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u05_08.audio"
   },
   {
    "id": "de.b2.sent.u06_01",
@@ -17070,6 +17441,28 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "de.b2.u01.cloze.04",
+   "lessonId": "de.b2.u01.l05",
+   "unitId": "de.b2.u01",
+   "type": "cloze",
+   "prompt": "Meine Arbeitsbelastung ist seit der ____ gestiegen.",
+   "answer": "Beförderung",
+   "base": "Beförderung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u01.cloze.05",
+   "lessonId": "de.b2.u01.l05",
+   "unitId": "de.b2.u01",
+   "type": "cloze",
+   "prompt": "Sie möchte flexible Arbeitszeiten ____.",
+   "answer": "verhandeln",
+   "base": "verhandeln",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "de.b2.gram.u02.ex01",
    "lessonId": "de.b2.u02.l05",
    "unitId": "de.b2.u02",
@@ -17132,6 +17525,28 @@
    "prompt": "Die ____ ist nach der Krise gewachsen.",
    "answer": "Wirtschaft",
    "base": "Wirtschaft",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u02.cloze.03",
+   "lessonId": "de.b2.u02.l07",
+   "unitId": "de.b2.u02",
+   "type": "cloze",
+   "prompt": "Die Lieferkette brach während der ____ zusammen.",
+   "answer": "Krise",
+   "base": "Krise",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u02.cloze.04",
+   "lessonId": "de.b2.u02.l07",
+   "unitId": "de.b2.u02",
+   "type": "cloze",
+   "prompt": "Sie investierten in den ____ und in Schulungen.",
+   "answer": "Arbeitsmarkt",
+   "base": "Arbeitsmarkt",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -17213,6 +17628,39 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "de.b2.u03.cloze.04",
+   "lessonId": "de.b2.u03.l07",
+   "unitId": "de.b2.u03",
+   "type": "cloze",
+   "prompt": "Die ____ prüften die Stichprobengröße vor dem Test.",
+   "answer": "Forscher",
+   "base": "Forscher",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u03.cloze.05",
+   "lessonId": "de.b2.u03.l07",
+   "unitId": "de.b2.u03",
+   "type": "cloze",
+   "prompt": "Die Daten zeigen eine ____, keine Kausalität.",
+   "answer": "Korrelation",
+   "base": "Korrelation",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u03.cloze.06",
+   "lessonId": "de.b2.u03.l07",
+   "unitId": "de.b2.u03",
+   "type": "cloze",
+   "prompt": "Sie wiederholten das ____ zweimal.",
+   "answer": "Experiment",
+   "base": "Experiment",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "de.b2.gram.u04.ex01",
    "lessonId": "de.b2.u04.l04",
    "unitId": "de.b2.u04",
@@ -17290,6 +17738,39 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "de.b2.u04.cloze.04",
+   "lessonId": "de.b2.u04.l06",
+   "unitId": "de.b2.u04",
+   "type": "cloze",
+   "prompt": "Der Redakteur prüfte jede ____ im Artikel.",
+   "answer": "Quelle",
+   "base": "Quelle",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u04.cloze.05",
+   "lessonId": "de.b2.u04.l06",
+   "unitId": "de.b2.u04",
+   "type": "cloze",
+   "prompt": "Die ____ war irreführend, deshalb korrigierten sie sie.",
+   "answer": "Schlagzeile",
+   "base": "Schlagzeile",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u04.cloze.06",
+   "lessonId": "de.b2.u04.l06",
+   "unitId": "de.b2.u04",
+   "type": "cloze",
+   "prompt": "Die Zeitung verlor Leser nach der ____.",
+   "answer": "Bezahlschranke",
+   "base": "Bezahlschranke",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "de.b2.gram.u05.ex01",
    "lessonId": "de.b2.u05.l04",
    "unitId": "de.b2.u05",
@@ -17363,6 +17844,50 @@
    "prompt": "Die junge ____ ist toleranter.",
    "answer": "Generation",
    "base": "Generation",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u05.cloze.04",
+   "lessonId": "de.b2.u05.l06",
+   "unitId": "de.b2.u05",
+   "type": "cloze",
+   "prompt": "Der ____ unterscheidet sich von Dorf zu Dorf.",
+   "answer": "Hochzeitsbrauch",
+   "base": "Hochzeitsbrauch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u05.cloze.05",
+   "lessonId": "de.b2.u05.l06",
+   "unitId": "de.b2.u05",
+   "type": "cloze",
+   "prompt": "Das Fasten gehört hier zur ____.",
+   "answer": "Tradition",
+   "base": "Tradition",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u05.cloze.06",
+   "lessonId": "de.b2.u05.l06",
+   "unitId": "de.b2.u05",
+   "type": "cloze",
+   "prompt": "Sie bewahrten die alten Lieder und den ____.",
+   "answer": "Volkstanz",
+   "base": "Volkstanz",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u05.cloze.07",
+   "lessonId": "de.b2.u05.l06",
+   "unitId": "de.b2.u05",
+   "type": "cloze",
+   "prompt": "Ein ____ versteckt sich oft hinter einem Sprichwort.",
+   "answer": "Vorurteil",
+   "base": "Vorurteil",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

@@ -111,6 +111,11 @@ desk_job | n | desk | مكتب | der Schreibtisch, Schreibtische | het bureau, b
 The decision about my promotion comes next week. | القرار بتاع ترقيتي هيطلع الأسبوع الجاي. | Die Entscheidung über meine Beförderung kommt nächste Woche. | De beslissing over mijn promotie komt volgende week. | Beslutet om min befordran kommer nästa vecka.
 The development of the staff is important to us. | تطوير الموظفين مهم بالنسبة لنا. | Die Entwicklung der Belegschaft ist uns wichtig. | De ontwikkeling van het personeel is belangrijk voor ons. | Personalens utveckling är viktig för oss.
 She wants to achieve a lot in her career. | هي عايزة تحقق حاجات كتير في مسارها المهني. | Sie möchte in ihrer Karriere viel erreichen. | Ze wil veel bereiken in haar loopbaan. | Hon vill uppnå mycket i sin karriär.
+The deadline for the application is Friday. | آخر ميعاد للتقديم يوم الجمعة. | Die Frist für die Bewerbung ist am Freitag. | De deadline voor de sollicitatie is vrijdag. | Tidsfristen för ansökan är på fredag.
+My workload has grown since the promotion. | حجم شغلي زاد بعد الترقية. | Meine Arbeitsbelastung ist seit der Beförderung gestiegen. | Mijn werkdruk is gegroeid sinds de promotie. | Min arbetsbelastning har ökat sedan befordran.
+She wants to negotiate flexible hours. | هي عايزة تتفاوض على مواعيد مرنة. | Sie möchte flexible Arbeitszeiten verhandeln. | Ze wil flexibele werktijden onderhandelen. | Hon vill förhandla om flextid.
+The employer pays overtime and a bonus. | صاحب العمل بيدفع ساعات إضافية ومكافأة. | Der Arbeitgeber zahlt Überstunden und einen Bonus. | De werkgever betaalt overwerk en een bonus. | Arbetsgivaren betalar övertid och bonus.
+He resigned before the probation period ended. | استقال قبل ما فترة التجربة تخلص. | Er kündigte, bevor die Probezeit endete. | Hij nam ontslag voordat de proeftijd afliep. | Han sade upp sig innan provanställningen tog slut.
 """,
         "grammar": {
             "de": G(("Nominalisation", "تحويل الفعل لاسم"),
@@ -220,6 +225,11 @@ receipt_shop | n | shop receipt | إيصال شراء | der Kassenbon, Kassenbon
 The rising prices worry the consumers. | الأسعار اللي بتزيد مقلقة المستهلكين. | Die steigenden Preise beunruhigen die Verbraucher. | De stijgende prijzen maken de consumenten ongerust. | De stigande priserna oroar konsumenterna.
 The economy grew after the crisis. | الاقتصاد نما بعد الأزمة. | Die Wirtschaft ist nach der Krise gewachsen. | De economie is na de crisis gegroeid. | Ekonomin växte efter krisen.
 Germany exports many cars. | ألمانيا بتصدّر عربيات كتير. | Deutschland exportiert viele Autos. | Duitsland exporteert veel auto's. | Tyskland exporterar många bilar.
+The supply chain broke down during the crisis. | سلسلة التوريد اتقطعت وقت الأزمة. | Die Lieferkette brach während der Krise zusammen. | De toeleveringsketen viel stil tijdens de crisis. | Leveranskedjan bröt samman under krisen.
+Inflation lowered the value of the currency. | التضخم قلّل قيمة العملة. | Die Inflation senkte den Wert der Währung. | De inflatie verlaagde de waarde van de munteenheid. | Inflationen sänkte valutan.
+The company made a profit for the first time. | الشركة عملت ربح لأول مرة. | Die Firma machte zum ersten Mal Gewinn. | Het bedrijf maakte voor het eerst winst. | Företaget gjorde vinst för första gången.
+They invested in the labour market and in training. | استثمروا في سوق العمل والتدريب. | Sie investierten in den Arbeitsmarkt und in Schulungen. | Ze investeerden in de arbeidsmarkt en in training. | De investerade i arbetsmarknaden och i utbildning.
+Small shops cannot compete with the big chains. | المحلات الصغيرة مش قادرة تنافس السلاسل الكبيرة. | Kleine Läden können mit den großen Ketten nicht konkurrieren. | Kleine winkels kunnen niet concurreren met de grote ketens. | Små butiker kan inte konkurrera med de stora kedjorna.
 """,
         "grammar": {
             "de": G(("Extended participle attributes", "الصفة الممتدة بالـ Partizip"),
@@ -325,6 +335,11 @@ measuring_cylinder | n | measuring cylinder | أسطوانة قياس | der Mess
 The result can easily be measured. | النتيجة ممكن تتقاس بسهولة. | Das Ergebnis lässt sich leicht messen. | Het resultaat is makkelijk te meten. | Resultatet går lätt att mäta.
 The theory has not been proven yet. | النظرية لسه ما اتثبتتش. | Die Theorie ist noch nicht bewiesen. | De theorie is nog niet bewezen. | Teorin har ännu inte bevisats.
 The researcher works in a laboratory. | الباحث بيشتغل في معمل. | Der Forscher arbeitet in einem Labor. | De onderzoeker werkt in een laboratorium. | Forskaren arbetar i ett laboratorium.
+The researchers checked the sample size before the test. | الباحثين راجعوا حجم العينة قبل التجربة. | Die Forscher prüften die Stichprobengröße vor dem Test. | De onderzoekers controleerden de steekproefomvang voor de test. | Forskarna kontrollerade urvalsstorleken före testet.
+The data show a correlation, not a causation. | البيانات بتوضح ارتباط مش علاقة سبب ونتيجة. | Die Daten zeigen eine Korrelation, keine Kausalität. | De gegevens tonen een correlatie, geen causaliteit. | Data visar en korrelation, inte en kausalitet.
+The result was published after peer review. | النتيجة اتنشرت بعد المراجعة العلمية. | Das Ergebnis wurde nach der Begutachtung veröffentlicht. | Het resultaat werd na de peerreview gepubliceerd. | Resultatet publicerades efter peer review-granskning.
+The vaccine had one serious side effect. | التطعيم كان له أثر جانبي خطير واحد. | Der Impfstoff hatte eine ernste Nebenwirkung. | Het vaccin had één ernstige bijwerking. | Vaccinet hade en allvarlig biverkning.
+They replicated the experiment twice. | كرروا التجربة مرتين. | Sie wiederholten das Experiment zweimal. | Ze herhaalden het experiment twee keer. | De upprepade experimentet två gånger.
 """,
         "grammar": {
             "de": G(("Alternatives to the passive", "بدائل المبني للمجهول"),
@@ -430,6 +445,11 @@ news_ticker | n | news ticker | شريط أخبار | der Nachrichtenticker, Nac
 The minister claims that the source is reliable. | الوزير بيدّعي إن المصدر موثوق. | Der Minister behauptet, die Quelle sei zuverlässig. | De minister beweert dat de bron betrouwbaar is. | Ministern påstår att källan är pålitlig.
 The journalist said he had no time. | الصحفي قال إنه ماكانش عنده وقت. | Der Journalist sagte, er habe keine Zeit gehabt. | De journalist zei dat hij geen tijd had gehad. | Journalisten sa att han inte hade haft tid.
 Fake news spreads quickly. | الأخبار المزيفة بتنتشر بسرعة. | Gefälschte Nachrichten verbreiten sich schnell. | Nepnieuws verspreidt zich snel. | Falska nyheter sprids snabbt.
+The editor checked every source in the article. | المحرر راجع كل مصدر في المقال. | Der Redakteur prüfte jede Quelle im Artikel. | De redacteur controleerde elke bron in het artikel. | Redaktören kontrollerade varje källa i artikeln.
+The headline was misleading, so they corrected it. | العنوان كان مضلل، فصححوه. | Die Schlagzeile war irreführend, deshalb korrigierten sie sie. | De kop was misleidend, dus ze corrigeerden hem. | Rubriken var vilseledande, så de rättade den.
+Anonymous sources make a story hard to verify. | المصادر المجهولة بتصعّب التأكد من الخبر. | Anonyme Quellen machen eine Geschichte schwer überprüfbar. | Anonieme bronnen maken een verhaal moeilijk te verifiëren. | Anonyma källor gör en historia svår att verifiera.
+The paper lost readers after the paywall. | الجريدة خسرت قراء بعد جدار الدفع. | Die Zeitung verlor Leser nach der Bezahlschranke. | De krant verloor lezers na de betaalmuur. | Tidningen förlorade läsare efter betalväggen.
+She works as a correspondent in Brussels. | هي بتشتغل مراسلة في بروكسل. | Sie arbeitet als Korrespondentin in Brüssel. | Ze werkt als correspondent in Brussel. | Hon arbetar som korrespondent i Bryssel.
 """,
         "grammar": {
             "de": G(("Indirect speech: Konjunktiv I", "الكلام المنقول: Konjunktiv I"),
@@ -534,6 +554,11 @@ family_album | n | family album | ألبوم عيلة | das Familienalbum, Famil
 Every society has its own values. | كل مجتمع ليه قيمه الخاصة. | Jede Gesellschaft hat ihre eigenen Werte. | Elke samenleving heeft haar eigen waarden. | Varje samhälle har sina egna värden.
 Just look, that is an old tradition! | بص بقى، دي عادة قديمة! | Schau mal, das ist doch eine alte Tradition! | Kijk maar, dat is toch een oude traditie! | Titta, det är ju en gammal tradition!
 The young generation is more tolerant. | الجيل الصغير أكتر تسامح. | Die junge Generation ist toleranter. | De jonge generatie is toleranter. | Den unga generationen är mer tolerant.
+The wedding custom differs from village to village. | عادة الفرح بتختلف من قرية لقرية. | Der Hochzeitsbrauch unterscheidet sich von Dorf zu Dorf. | De trouwgewoonte verschilt van dorp tot dorp. | Bröllopsseden skiljer sig från by till by.
+Fasting is part of the tradition here. | الصيام جزء من التراث هنا. | Das Fasten gehört hier zur Tradition. | Het vasten hoort hier bij de traditie. | Fastan är en del av traditionen här.
+They kept the old songs and the folk dance. | حافظوا على الأغاني القديمة والرقصة الشعبية. | Sie bewahrten die alten Lieder und den Volkstanz. | Ze bewaarden de oude liedjes en de volksdans. | De bevarade de gamla sångerna och folkdansen.
+The generation gap shows in the way they greet each other. | فجوة الأجيال بتبان في طريقة السلام. | Die Generationskluft zeigt sich in der Art, wie sie sich begrüßen. | De generatiekloof blijkt uit de manier waarop ze elkaar groeten. | Generationsklyftan syns i hur de hälsar på varandra.
+Prejudice often hides behind a proverb. | الحكم المسبق كتير بيستخبى ورا مثل شعبي. | Ein Vorurteil versteckt sich oft hinter einem Sprichwort. | Een vooroordeel schuilt vaak achter een spreekwoord. | En fördom gömmer sig ofta bakom ett ordspråk.
 """,
         "grammar": {
             "de": G(("Modal particles: doch, mal, ja, eben", "كلمات النبرة: doch، mal، ja، eben"),

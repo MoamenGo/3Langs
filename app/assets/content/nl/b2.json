@@ -72,7 +72,9 @@
     "nl.b2.gram.u01.ex04",
     "nl.b2.u01.cloze.01",
     "nl.b2.u01.cloze.02",
-    "nl.b2.u01.cloze.03"
+    "nl.b2.u01.cloze.03",
+    "nl.b2.u01.cloze.04",
+    "nl.b2.u01.cloze.05"
    ],
    "recycleFrom": []
   },
@@ -113,7 +115,9 @@
     "nl.b2.gram.u02.ex03",
     "nl.b2.gram.u02.ex04",
     "nl.b2.u02.cloze.01",
-    "nl.b2.u02.cloze.02"
+    "nl.b2.u02.cloze.02",
+    "nl.b2.u02.cloze.03",
+    "nl.b2.u02.cloze.04"
    ],
    "recycleFrom": [
     "nl.b2.u01"
@@ -157,7 +161,11 @@
     "nl.b2.gram.u03.ex04",
     "nl.b2.u03.cloze.01",
     "nl.b2.u03.cloze.02",
-    "nl.b2.u03.cloze.03"
+    "nl.b2.u03.cloze.03",
+    "nl.b2.u03.cloze.04",
+    "nl.b2.u03.cloze.05",
+    "nl.b2.u03.cloze.06",
+    "nl.b2.u03.cloze.07"
    ],
    "recycleFrom": [
     "nl.b2.u01",
@@ -200,7 +208,11 @@
     "nl.b2.gram.u04.ex03",
     "nl.b2.gram.u04.ex04",
     "nl.b2.u04.cloze.01",
-    "nl.b2.u04.cloze.02"
+    "nl.b2.u04.cloze.02",
+    "nl.b2.u04.cloze.03",
+    "nl.b2.u04.cloze.04",
+    "nl.b2.u04.cloze.05",
+    "nl.b2.u04.cloze.06"
    ],
    "recycleFrom": [
     "nl.b2.u01",
@@ -245,7 +257,12 @@
     "nl.b2.gram.u05.ex04",
     "nl.b2.u05.cloze.01",
     "nl.b2.u05.cloze.02",
-    "nl.b2.u05.cloze.03"
+    "nl.b2.u05.cloze.03",
+    "nl.b2.u05.cloze.04",
+    "nl.b2.u05.cloze.05",
+    "nl.b2.u05.cloze.06",
+    "nl.b2.u05.cloze.07",
+    "nl.b2.u05.cloze.08"
    ],
    "recycleFrom": [
     "nl.b2.u02",
@@ -728,7 +745,12 @@
    "items": [
     "nl.b2.sent.u01_01",
     "nl.b2.sent.u01_02",
-    "nl.b2.sent.u01_03"
+    "nl.b2.sent.u01_03",
+    "nl.b2.sent.u01_04",
+    "nl.b2.sent.u01_05",
+    "nl.b2.sent.u01_06",
+    "nl.b2.sent.u01_07",
+    "nl.b2.sent.u01_08"
    ]
   },
   {
@@ -911,7 +933,12 @@
    "items": [
     "nl.b2.sent.u02_01",
     "nl.b2.sent.u02_02",
-    "nl.b2.sent.u02_03"
+    "nl.b2.sent.u02_03",
+    "nl.b2.sent.u02_04",
+    "nl.b2.sent.u02_05",
+    "nl.b2.sent.u02_06",
+    "nl.b2.sent.u02_07",
+    "nl.b2.sent.u02_08"
    ]
   },
   {
@@ -1120,7 +1147,12 @@
    "items": [
     "nl.b2.sent.u03_01",
     "nl.b2.sent.u03_02",
-    "nl.b2.sent.u03_03"
+    "nl.b2.sent.u03_03",
+    "nl.b2.sent.u03_04",
+    "nl.b2.sent.u03_05",
+    "nl.b2.sent.u03_06",
+    "nl.b2.sent.u03_07",
+    "nl.b2.sent.u03_08"
    ]
   },
   {
@@ -1303,7 +1335,12 @@
    "items": [
     "nl.b2.sent.u04_01",
     "nl.b2.sent.u04_02",
-    "nl.b2.sent.u04_03"
+    "nl.b2.sent.u04_03",
+    "nl.b2.sent.u04_04",
+    "nl.b2.sent.u04_05",
+    "nl.b2.sent.u04_06",
+    "nl.b2.sent.u04_07",
+    "nl.b2.sent.u04_08"
    ]
   },
   {
@@ -1480,7 +1517,12 @@
    "items": [
     "nl.b2.sent.u05_01",
     "nl.b2.sent.u05_02",
-    "nl.b2.sent.u05_03"
+    "nl.b2.sent.u05_03",
+    "nl.b2.sent.u05_04",
+    "nl.b2.sent.u05_05",
+    "nl.b2.sent.u05_06",
+    "nl.b2.sent.u05_07",
+    "nl.b2.sent.u05_08"
    ]
   },
   {
@@ -3163,7 +3205,8 @@
    },
    "conceptId": "c.b2.promotion",
    "sentenceIds": [
-    "nl.b2.sent.u01_01"
+    "nl.b2.sent.u01_01",
+    "nl.b2.sent.u01_05"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3202,7 +3245,9 @@
     "en": "to negotiate"
    },
    "conceptId": "c.b2.negotiate",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u01_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 1,
@@ -3474,7 +3519,9 @@
     "en": "flexible hours"
    },
    "conceptId": "c.b2.flexible_hours",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u01_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 1,
@@ -3916,7 +3963,8 @@
    },
    "conceptId": "c.b2.crisis",
    "sentenceIds": [
-    "nl.b2.sent.u02_02"
+    "nl.b2.sent.u02_02",
+    "nl.b2.sent.u02_04"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3955,7 +4003,9 @@
     "en": "supply chain"
    },
    "conceptId": "c.b2.supply_chain",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u02_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 2,
@@ -4050,7 +4100,9 @@
     "en": "labour market"
    },
    "conceptId": "c.b2.labour_market",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u02_07"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 2,
@@ -4848,7 +4900,9 @@
     "en": "experiment"
    },
    "conceptId": "c.b2.experiment",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -4889,7 +4943,8 @@
    },
    "conceptId": "c.b2.researcher",
    "sentenceIds": [
-    "nl.b2.sent.u03_03"
+    "nl.b2.sent.u03_03",
+    "nl.b2.sent.u03_04"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5027,7 +5082,9 @@
     "en": "sample size"
    },
    "conceptId": "c.b2.sample_size",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5046,7 +5103,9 @@
     "en": "correlation"
    },
    "conceptId": "c.b2.correlation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5065,7 +5124,9 @@
     "en": "causation"
    },
    "conceptId": "c.b2.causation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5084,7 +5145,9 @@
     "en": "peer review"
    },
    "conceptId": "c.b2.peer_review",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5978,7 +6041,9 @@
    },
    "conceptId": "c.b2.source",
    "sentenceIds": [
-    "nl.b2.sent.u04_01"
+    "nl.b2.sent.u04_01",
+    "nl.b2.sent.u04_04",
+    "nl.b2.sent.u04_06"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6055,7 +6120,9 @@
     "en": "headline"
    },
    "conceptId": "c.b2.headline",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u04_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 4,
@@ -6667,7 +6734,9 @@
     "en": "paywall"
    },
    "conceptId": "c.b2.subscription_model",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u04_07"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 4,
@@ -6841,7 +6910,8 @@
    },
    "conceptId": "c.b2.tradition",
    "sentenceIds": [
-    "nl.b2.sent.u05_02"
+    "nl.b2.sent.u05_02",
+    "nl.b2.sent.u05_05"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6880,7 +6950,9 @@
     "en": "prejudice"
    },
    "conceptId": "c.b2.prejudice",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u05_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7112,7 +7184,9 @@
     "en": "generation gap"
    },
    "conceptId": "c.b2.generation_gap",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u05_07"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7418,7 +7492,9 @@
     "en": "wedding custom"
    },
    "conceptId": "c.b2.wedding_custom",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u05_04"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7475,7 +7551,9 @@
     "en": "folk dance"
    },
    "conceptId": "c.b2.folk_dance",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u05_06"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -7570,7 +7648,9 @@
     "en": "proverb"
    },
    "conceptId": "c.b2.proverb",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u05_08"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 5,
@@ -15836,6 +15916,66 @@
    "audioId": "nl.b2.sent.u01_03.audio"
   },
   {
+   "id": "nl.b2.sent.u01_04",
+   "text": "De deadline voor de sollicitatie is vrijdag.",
+   "translations": {
+    "ar": "آخر ميعاد للتقديم يوم الجمعة.",
+    "en": "The deadline for the application is Friday."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u01_04.audio"
+  },
+  {
+   "id": "nl.b2.sent.u01_05",
+   "text": "Mijn werkdruk is gegroeid sinds de promotie.",
+   "translations": {
+    "ar": "حجم شغلي زاد بعد الترقية.",
+    "en": "My workload has grown since the promotion."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u01_05.audio"
+  },
+  {
+   "id": "nl.b2.sent.u01_06",
+   "text": "Ze wil flexibele werktijden onderhandelen.",
+   "translations": {
+    "ar": "هي عايزة تتفاوض على مواعيد مرنة.",
+    "en": "She wants to negotiate flexible hours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u01_06.audio"
+  },
+  {
+   "id": "nl.b2.sent.u01_07",
+   "text": "De werkgever betaalt overwerk en een bonus.",
+   "translations": {
+    "ar": "صاحب العمل بيدفع ساعات إضافية ومكافأة.",
+    "en": "The employer pays overtime and a bonus."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u01_07.audio"
+  },
+  {
+   "id": "nl.b2.sent.u01_08",
+   "text": "Hij nam ontslag voordat de proeftijd afliep.",
+   "translations": {
+    "ar": "استقال قبل ما فترة التجربة تخلص.",
+    "en": "He resigned before the probation period ended."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u01_08.audio"
+  },
+  {
    "id": "nl.b2.sent.u02_01",
    "text": "De stijgende prijzen maken de consumenten ongerust.",
    "translations": {
@@ -15870,6 +16010,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.b2.sent.u02_03.audio"
+  },
+  {
+   "id": "nl.b2.sent.u02_04",
+   "text": "De toeleveringsketen viel stil tijdens de crisis.",
+   "translations": {
+    "ar": "سلسلة التوريد اتقطعت وقت الأزمة.",
+    "en": "The supply chain broke down during the crisis."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u02_04.audio"
+  },
+  {
+   "id": "nl.b2.sent.u02_05",
+   "text": "De inflatie verlaagde de waarde van de munteenheid.",
+   "translations": {
+    "ar": "التضخم قلّل قيمة العملة.",
+    "en": "Inflation lowered the value of the currency."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u02_05.audio"
+  },
+  {
+   "id": "nl.b2.sent.u02_06",
+   "text": "Het bedrijf maakte voor het eerst winst.",
+   "translations": {
+    "ar": "الشركة عملت ربح لأول مرة.",
+    "en": "The company made a profit for the first time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u02_06.audio"
+  },
+  {
+   "id": "nl.b2.sent.u02_07",
+   "text": "Ze investeerden in de arbeidsmarkt en in training.",
+   "translations": {
+    "ar": "استثمروا في سوق العمل والتدريب.",
+    "en": "They invested in the labour market and in training."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u02_07.audio"
+  },
+  {
+   "id": "nl.b2.sent.u02_08",
+   "text": "Kleine winkels kunnen niet concurreren met de grote ketens.",
+   "translations": {
+    "ar": "المحلات الصغيرة مش قادرة تنافس السلاسل الكبيرة.",
+    "en": "Small shops cannot compete with the big chains."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u02_08.audio"
   },
   {
    "id": "nl.b2.sent.u03_01",
@@ -15908,6 +16108,66 @@
    "audioId": "nl.b2.sent.u03_03.audio"
   },
   {
+   "id": "nl.b2.sent.u03_04",
+   "text": "De onderzoekers controleerden de steekproefomvang voor de test.",
+   "translations": {
+    "ar": "الباحثين راجعوا حجم العينة قبل التجربة.",
+    "en": "The researchers checked the sample size before the test."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_04.audio"
+  },
+  {
+   "id": "nl.b2.sent.u03_05",
+   "text": "De gegevens tonen een correlatie, geen causaliteit.",
+   "translations": {
+    "ar": "البيانات بتوضح ارتباط مش علاقة سبب ونتيجة.",
+    "en": "The data show a correlation, not a causation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_05.audio"
+  },
+  {
+   "id": "nl.b2.sent.u03_06",
+   "text": "Het resultaat werd na de peerreview gepubliceerd.",
+   "translations": {
+    "ar": "النتيجة اتنشرت بعد المراجعة العلمية.",
+    "en": "The result was published after peer review."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_06.audio"
+  },
+  {
+   "id": "nl.b2.sent.u03_07",
+   "text": "Het vaccin had één ernstige bijwerking.",
+   "translations": {
+    "ar": "التطعيم كان له أثر جانبي خطير واحد.",
+    "en": "The vaccine had one serious side effect."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_07.audio"
+  },
+  {
+   "id": "nl.b2.sent.u03_08",
+   "text": "Ze herhaalden het experiment twee keer.",
+   "translations": {
+    "ar": "كرروا التجربة مرتين.",
+    "en": "They replicated the experiment twice."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_08.audio"
+  },
+  {
    "id": "nl.b2.sent.u04_01",
    "text": "De minister beweert dat de bron betrouwbaar is.",
    "translations": {
@@ -15944,6 +16204,66 @@
    "audioId": "nl.b2.sent.u04_03.audio"
   },
   {
+   "id": "nl.b2.sent.u04_04",
+   "text": "De redacteur controleerde elke bron in het artikel.",
+   "translations": {
+    "ar": "المحرر راجع كل مصدر في المقال.",
+    "en": "The editor checked every source in the article."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u04_04.audio"
+  },
+  {
+   "id": "nl.b2.sent.u04_05",
+   "text": "De kop was misleidend, dus ze corrigeerden hem.",
+   "translations": {
+    "ar": "العنوان كان مضلل، فصححوه.",
+    "en": "The headline was misleading, so they corrected it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u04_05.audio"
+  },
+  {
+   "id": "nl.b2.sent.u04_06",
+   "text": "Anonieme bronnen maken een verhaal moeilijk te verifiëren.",
+   "translations": {
+    "ar": "المصادر المجهولة بتصعّب التأكد من الخبر.",
+    "en": "Anonymous sources make a story hard to verify."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u04_06.audio"
+  },
+  {
+   "id": "nl.b2.sent.u04_07",
+   "text": "De krant verloor lezers na de betaalmuur.",
+   "translations": {
+    "ar": "الجريدة خسرت قراء بعد جدار الدفع.",
+    "en": "The paper lost readers after the paywall."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u04_07.audio"
+  },
+  {
+   "id": "nl.b2.sent.u04_08",
+   "text": "Ze werkt als correspondent in Brussel.",
+   "translations": {
+    "ar": "هي بتشتغل مراسلة في بروكسل.",
+    "en": "She works as a correspondent in Brussels."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u04_08.audio"
+  },
+  {
    "id": "nl.b2.sent.u05_01",
    "text": "Elke samenleving heeft haar eigen waarden.",
    "translations": {
@@ -15978,6 +16298,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.b2.sent.u05_03.audio"
+  },
+  {
+   "id": "nl.b2.sent.u05_04",
+   "text": "De trouwgewoonte verschilt van dorp tot dorp.",
+   "translations": {
+    "ar": "عادة الفرح بتختلف من قرية لقرية.",
+    "en": "The wedding custom differs from village to village."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u05_04.audio"
+  },
+  {
+   "id": "nl.b2.sent.u05_05",
+   "text": "Het vasten hoort hier bij de traditie.",
+   "translations": {
+    "ar": "الصيام جزء من التراث هنا.",
+    "en": "Fasting is part of the tradition here."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u05_05.audio"
+  },
+  {
+   "id": "nl.b2.sent.u05_06",
+   "text": "Ze bewaarden de oude liedjes en de volksdans.",
+   "translations": {
+    "ar": "حافظوا على الأغاني القديمة والرقصة الشعبية.",
+    "en": "They kept the old songs and the folk dance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u05_06.audio"
+  },
+  {
+   "id": "nl.b2.sent.u05_07",
+   "text": "De generatiekloof blijkt uit de manier waarop ze elkaar groeten.",
+   "translations": {
+    "ar": "فجوة الأجيال بتبان في طريقة السلام.",
+    "en": "The generation gap shows in the way they greet each other."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u05_07.audio"
+  },
+  {
+   "id": "nl.b2.sent.u05_08",
+   "text": "Een vooroordeel schuilt vaak achter een spreekwoord.",
+   "translations": {
+    "ar": "الحكم المسبق كتير بيستخبى ورا مثل شعبي.",
+    "en": "Prejudice often hides behind a proverb."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u05_08.audio"
   },
   {
    "id": "nl.b2.sent.u06_01",
@@ -17047,6 +17427,28 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.b2.u01.cloze.04",
+   "lessonId": "nl.b2.u01.l05",
+   "unitId": "nl.b2.u01",
+   "type": "cloze",
+   "prompt": "Mijn werkdruk is gegroeid sinds de ____.",
+   "answer": "promotie",
+   "base": "promotie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u01.cloze.05",
+   "lessonId": "nl.b2.u01.l05",
+   "unitId": "nl.b2.u01",
+   "type": "cloze",
+   "prompt": "Ze wil flexibele werktijden ____.",
+   "answer": "onderhandelen",
+   "base": "onderhandelen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.b2.gram.u02.ex01",
    "lessonId": "nl.b2.u02.l05",
    "unitId": "nl.b2.u02",
@@ -17109,6 +17511,28 @@
    "prompt": "De ____ is na de crisis gegroeid.",
    "answer": "economie",
    "base": "economie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u02.cloze.03",
+   "lessonId": "nl.b2.u02.l07",
+   "unitId": "nl.b2.u02",
+   "type": "cloze",
+   "prompt": "De toeleveringsketen viel stil tijdens de ____.",
+   "answer": "crisis",
+   "base": "crisis",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u02.cloze.04",
+   "lessonId": "nl.b2.u02.l07",
+   "unitId": "nl.b2.u02",
+   "type": "cloze",
+   "prompt": "Ze investeerden in de ____ en in training.",
+   "answer": "arbeidsmarkt",
+   "base": "arbeidsmarkt",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -17190,6 +17614,50 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.b2.u03.cloze.04",
+   "lessonId": "nl.b2.u03.l07",
+   "unitId": "nl.b2.u03",
+   "type": "cloze",
+   "prompt": "De ____ controleerden de steekproefomvang voor de test.",
+   "answer": "onderzoekers",
+   "base": "onderzoeker",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u03.cloze.05",
+   "lessonId": "nl.b2.u03.l07",
+   "unitId": "nl.b2.u03",
+   "type": "cloze",
+   "prompt": "De gegevens tonen een ____, geen causaliteit.",
+   "answer": "correlatie",
+   "base": "correlatie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u03.cloze.06",
+   "lessonId": "nl.b2.u03.l07",
+   "unitId": "nl.b2.u03",
+   "type": "cloze",
+   "prompt": "Het resultaat werd na de ____ gepubliceerd.",
+   "answer": "peerreview",
+   "base": "peerreview",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u03.cloze.07",
+   "lessonId": "nl.b2.u03.l07",
+   "unitId": "nl.b2.u03",
+   "type": "cloze",
+   "prompt": "Ze herhaalden het ____ twee keer.",
+   "answer": "experiment",
+   "base": "experiment",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.b2.gram.u04.ex01",
    "lessonId": "nl.b2.u04.l04",
    "unitId": "nl.b2.u04",
@@ -17252,6 +17720,50 @@
    "prompt": "De ____ zei dat hij geen tijd had gehad.",
    "answer": "journalist",
    "base": "journalist",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u04.cloze.03",
+   "lessonId": "nl.b2.u04.l06",
+   "unitId": "nl.b2.u04",
+   "type": "cloze",
+   "prompt": "De redacteur controleerde elke ____ in het artikel.",
+   "answer": "bron",
+   "base": "bron",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u04.cloze.04",
+   "lessonId": "nl.b2.u04.l06",
+   "unitId": "nl.b2.u04",
+   "type": "cloze",
+   "prompt": "De ____ was misleidend, dus ze corrigeerden hem.",
+   "answer": "kop",
+   "base": "kop",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u04.cloze.05",
+   "lessonId": "nl.b2.u04.l06",
+   "unitId": "nl.b2.u04",
+   "type": "cloze",
+   "prompt": "Anonieme ____ maken een verhaal moeilijk te verifiëren.",
+   "answer": "bronnen",
+   "base": "bron",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u04.cloze.06",
+   "lessonId": "nl.b2.u04.l06",
+   "unitId": "nl.b2.u04",
+   "type": "cloze",
+   "prompt": "De krant verloor lezers na de ____.",
+   "answer": "betaalmuur",
+   "base": "betaalmuur",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -17329,6 +17841,61 @@
    "prompt": "De jonge generatie is ____.",
    "answer": "toleranter",
    "base": "tolerant",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.04",
+   "lessonId": "nl.b2.u05.l06",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "De ____ verschilt van dorp tot dorp.",
+   "answer": "trouwgewoonte",
+   "base": "trouwgewoonte",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.05",
+   "lessonId": "nl.b2.u05.l06",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "Het vasten hoort hier bij de ____.",
+   "answer": "traditie",
+   "base": "traditie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.06",
+   "lessonId": "nl.b2.u05.l06",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "Ze bewaarden de oude liedjes en de ____.",
+   "answer": "volksdans",
+   "base": "volksdans",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.07",
+   "lessonId": "nl.b2.u05.l06",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "De ____ blijkt uit de manier waarop ze elkaar groeten.",
+   "answer": "generatiekloof",
+   "base": "generatiekloof",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.08",
+   "lessonId": "nl.b2.u05.l06",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "Een ____ schuilt vaak achter een spreekwoord.",
+   "answer": "vooroordeel",
+   "base": "vooroordeel",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
