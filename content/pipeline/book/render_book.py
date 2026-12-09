@@ -614,7 +614,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         # a long list fills the type area on its own, so the tip box only goes on
         # the shorter lists rather than pushing the table into the folio
         note_html = (f'<div class="box" style="margin-top:3mm"><h3>{note_title}</h3>'
-                     f'<p style="margin:0">{bi(note_body)}</p></div>' if len(group) <= 14 else "")
+                     f'<p style="margin:0">{bi(note_body)}</p></div>' if len(group) <= 10 else "")
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
