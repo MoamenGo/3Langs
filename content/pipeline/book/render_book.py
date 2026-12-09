@@ -494,7 +494,10 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                           bleed='<div class="bleedbg"></div>'))
 
     # ---------- 2. unit opener (12) ----------
-    lesson_pages, pg = {}, 14
+    # lesson folios are absolute: the unit opener sits on first_folio, so its
+    # lessons start one page later. A hardcoded 14 made every unit's own lesson
+    # index and the glossary index point at the first unit's pages.
+    lesson_pages, pg = {}, first_folio + 1
     for l in lessons:
         lesson_pages[l["id"]] = pg
         pg += 2 if l["type"] == "grammar" else 1
@@ -822,9 +825,17 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     if text:
         ranswers = "".join(f'<span><i>{i}</i> {e(q["options"][q["answer"]])}</span>'
                            for i, q in enumerate(text.get("questions", []), 1))
+    # each word points at the vocabulary page it is actually printed on, not at
+    # the unit's first one: the glossary index was sending every word of a unit
+    # to the same page
+    word_page_of = {}
+    for gi, group in enumerate(word_groups):
+        pg = lesson_pages.get(vocab_lessons[gi]["id"], first_folio + 1 + gi)
+        for w in group:
+            word_page_of[w["id"]] = pg
     idx = ""
     for w in words[:8]:
-        idx += (f'<tr><td class="p">{lesson_pages.get(vocab_lessons[0]["id"], 14)}</td>'
+        idx += (f'<tr><td class="p">{word_page_of.get(w["id"], first_folio)}</td>'
                 f'<td class="w">{(w.get("article") + " ") if w.get("article") else ""}{e(w["lemma"])}</td>'
                 f'<td class="mean">{bi(w["translations"]["ar"])}</td></tr>')
     back = f"""
@@ -860,7 +871,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         pages.append(page(back, folio=back_folio, runhead=f"3LANG · DEUTSCH {level}", side="even"))
 
     meta = {"unit_folio": first_folio, "lesson_pages": lesson_pages,
-            "word_pages": {w["id"]: lesson_pages[vocab_lessons[0]["id"]] for w in words},
+            "word_pages": word_page_of,
             "last_folio": first_folio + 6 + len(word_groups)}
 
     return pages, meta
