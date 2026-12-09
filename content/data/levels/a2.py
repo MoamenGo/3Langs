@@ -50,7 +50,7 @@ grade | n | grade, mark | الدرجة | die Note, Noten | het cijfer, cijfers |
 scholarship | n | scholarship | منحة دراسية | das Stipendium, Stipendien | de beurs, beurzen | ett stipendium, stipendier
 professor | n | professor | أستاذ جامعي | der Professor, Professoren | de professor, professoren | en professor, professorer
 employee | n | employee | موظف | der Angestellte, Angestellten | de werknemer, werknemers | en anställd, anställda
-unemployed | adj | unemployed | عاطل | arbeitslos | werkloos | arbetslös
+challenge | n | challenge | التحدي | die Herausforderung, Herausforderungen | de uitdaging, uitdagingen | en utmaning, utmaningar
 shift | n | work shift | وردية | die Schicht, Schichten | de dienst, diensten | ett skift, skift
 engagement | n | engagement (to marry) | الخطوبة | die Verlobung, Verlobungen | de verloving, verlovingen | en förlovning, förlovningar
 divorce | n | divorce | الطلاق | die Scheidung, Scheidungen | de scheiding, scheidingen | en skilsmässa, skilsmässor
@@ -64,11 +64,11 @@ memory | n | memory | ذكرى | die Erinnerung, Erinnerungen | de herinnering, 
 moment | n | moment | لحظة | der Moment, Momente | het moment, momenten | ett ögonblick, ögonblick
 proud | adj | proud | فخور | stolz | trots | stolt
 nervous | adj | nervous | متوتر | nervös | nerveus | nervös
-grateful | adj | grateful | ممتن | dankbar | dankbaar | tacksam
+mistake | n | mistake | الغلطة | der Fehler, Fehler | de fout, fouten | ett misstag, misstag
 lonely | adj | lonely | وحيد | einsam | eenzaam | ensam
 hope | v | to hope | يأمل | hoffen | hopen | hoppas
 regret | v | to regret | يندم | bereuen | betreuren | ångra
-miss | v | to miss (someone) | يوحشني | vermissen | missen | sakna
+ancestor | n | ancestor | الجد | der Vorfahre, Vorfahren | de voorouder, voorouders | en förfader, förfäder
 forget | v | to forget | ينسى | vergessen | vergeten | glömma
 signature | n | signature | التوقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | en underskrift, underskrifter
 insurance | n | insurance | التأمين | die Versicherung, Versicherungen | de verzekering, verzekeringen | en försäkring, försäkringar
@@ -78,7 +78,7 @@ income | n | income | الدخل | das Einkommen, Einkommen | het inkomen, inkom
 letter | n | letter (mail) | خطاب | der Brief, Briefe | de brief, brieven | ett brev, brev
 diary | n | diary | يوميات | das Tagebuch, Tagebücher | het dagboek, dagboeken | en dagbok, dagböcker
 photo_album | n | photo album | ألبوم صور | das Fotoalbum, Fotoalben | het fotoalbum, fotoalbums | ett fotoalbum, fotoalbum
-emigrate | v | to emigrate | يهاجر | auswandern | emigreren | emigrera
+witness | n | witness | شاهد | der Zeuge, Zeugen | de getuige, getuigen | ett vittne, vittnen
 milestone | n | milestone | محطة مهمة | der Meilenstein, Meilensteine | de mijlpaal, mijlpalen | en milstolpe, milstolpar
 turning_point | n | turning point | نقطة تحول | der Wendepunkt, Wendepunkte | het keerpunt, keerpunten | en vändpunkt, vändpunkter
 origin | n | origin | الأصل | die Herkunft | de afkomst | en härkomst
@@ -121,10 +121,11 @@ In my second semester I studied every day in the library. | في الترم ال
 One of my classmates became my best friend. | واحد من زمايلي في الدراسة بقى أعز أصحابي. | Einer meiner Mitschüler wurde mein bester Freund. | Een van mijn klasgenoten werd mijn beste vriend. | En av mina klasskamrater blev min bästa vän.
 My parents were proud when I got my diploma. | أهلي كانوا فخورين لما أخدت الشهادة. | Meine Eltern waren stolz, als ich mein Zeugnis bekommen habe. | Mijn ouders waren trots toen ik mijn diploma haalde. | Mina föräldrar var stolta när jag fick mitt diplom.
 I worked as an employee in a factory, and my shift started at six. | اشتغلت موظف في مصنع، والوردية بتبدأ الساعة ستة. | Ich habe als Angestellter in einer Fabrik gearbeitet, und meine Schicht begann um sechs. | Ik werkte als werknemer in een fabriek, en mijn dienst begon om zes uur. | Jag arbetade som anställd på en fabrik, och mitt skift började klockan sex.
-After the factory closed I was unemployed for a year. | بعد ما المصنع قفل كنت عاطل لمدة سنة. | Nachdem die Fabrik geschlossen hatte, war ich ein Jahr arbeitslos. | Nadat de fabriek sloot, was ik een jaar werkloos. | Efter att fabriken stängde var jag arbetslös i ett år.
+After the factory closed, finding work was a real challenge. | بعد ما المصنع قفل، إني ألاقي شغل كان تحدي حقيقي. | Nachdem die Fabrik geschlossen hatte, war es eine echte Herausforderung, Arbeit zu finden. | Nadat de fabriek sloot, was werk vinden een echte uitdaging. | Efter att fabriken stängde var det en riktig utmaning att hitta arbete.
 I hoped for a new opportunity, and my dream came true. | كنت بأمل في فرصة جديدة، وحلمي اتحقق. | Ich habe auf eine neue Gelegenheit gehofft, und mein Traum ist wahr geworden. | Ik hoopte op een nieuwe kans, en mijn droom kwam uit. | Jag hoppades på en ny möjlighet, och min dröm gick i uppfyllelse.
 Then I decided to change my life. | وقتها قررت أغيّر حياتي. | Dann habe ich entschieden, mein Leben zu verändern. | Toen besloot ik mijn leven te veranderen. | Då bestämde jag mig för att förändra mitt liv.
-When I emigrated, everything was new. | لما هاجرت، كل حاجة كانت جديدة. | Als ich ausgewandert bin, war alles neu. | Toen ik emigreerde, was alles nieuw. | När jag emigrerade var allt nytt.
+Two of my friends were witnesses at our wedding. | اتنين من أصحابي كانوا شهود في فرحي. | Zwei meiner Freunde waren Zeugen bei unserer Hochzeit. | Twee van mijn vrienden waren getuigen bij onze bruiloft. | Två av mina vänner var vittnen på vårt bröllop.
+My ancestors come from a village in the south. | أجدادي من قرية في الجنوب. | Meine Vorfahren kommen aus einem Dorf im Süden. | Mijn voorouders komen uit een dorp in het zuiden. | Mina förfäder kommer från en by i söder.
 Later I settled down in a small town near my hometown. | بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد. | Später habe ich mich in einer kleinen Stadt in der Nähe meiner Heimatstadt niedergelassen. | Later vestigde ik me in een klein stadje bij mijn geboortestad. | Senare slog jag mig ner i en liten stad nära min hemstad.
 Our engagement party was small, and we sent an invitation to every relative. | حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب. | Unsere Verlobungsfeier war klein, und wir haben jedem Verwandten eine Einladung geschickt. | Ons verlovingsfeest was klein, en we stuurden een uitnodiging naar elk familielid. | Vår förlovningsfest var liten, och vi skickade en inbjudan till varje släkting.
 My aunt went through a divorce last year. | خالتي اتطلقت السنة اللي فاتت. | Meine Tante hat sich letztes Jahr scheiden lassen. | Mijn tante is vorig jaar gescheiden. | Min faster skilde sig förra året.
@@ -138,7 +139,7 @@ Moving to another country was a turning point, a real milestone in my life. | ا
 People often ask about my origin. | الناس كتير بتسأل عن أصلي. | Die Leute fragen oft nach meiner Herkunft. | Mensen vragen vaak naar mijn afkomst. | Folk frågar ofta om min härkomst.
 That summer is my best memory. | الصيف ده أحلى ذكرى عندي. | Dieser Sommer ist meine schönste Erinnerung. | Die zomer is mijn mooiste herinnering. | Den sommaren är mitt bästa minne.
 I will never forget that moment. | عمري ما هنسى اللحظة دي. | Ich werde diesen Moment nie vergessen. | Ik zal dat moment nooit vergeten. | Jag kommer aldrig att glömma det ögonblicket.
-I am grateful for my family, and I miss my old friends. | أنا ممتن لعيلتي، ووحشني أصحابي القدام. | Ich bin meiner Familie dankbar, und ich vermisse meine alten Freunde. | Ik ben dankbaar voor mijn familie, en ik mis mijn oude vrienden. | Jag är tacksam för min familj, och jag saknar mina gamla vänner.
+I learned from every mistake. | اتعلمت من كل غلطة. | Ich habe aus jedem Fehler gelernt. | Ik heb van elke fout geleerd. | Jag lärde mig av varje misstag.
 The first months were lonely. | أول شهور كنت وحيد. | Die ersten Monate waren einsam. | De eerste maanden waren eenzaam. | De första månaderna var ensamma.
 I regret nothing. | مش نادم على حاجة. | Ich bereue nichts. | Ik betreur niets. | Jag ångrar ingenting.
 At the beginning I wanted to stay, but at the end I wanted to return. | في الأول كنت عايز أقعد، وفي الآخر عايز أرجع. | Am Anfang wollte ich bleiben, aber am Ende wollte ich zurückkehren. | In het begin wilde ik blijven, maar op het einde wilde ik terugkeren. | I början ville jag stanna, men till slut ville jag återvända.
