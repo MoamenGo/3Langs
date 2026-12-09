@@ -107,8 +107,7 @@
     "nl.a2.u02.l02",
     "nl.a2.u02.l03",
     "nl.a2.u02.l04",
-    "nl.a2.u02.l05",
-    "nl.a2.u02.l06"
+    "nl.a2.u02.l05"
    ],
    "sharedUnitId": "u.a2.02",
    "exerciseIds": [
@@ -119,8 +118,7 @@
     "nl.a2.u02.cloze.01",
     "nl.a2.u02.cloze.02",
     "nl.a2.u02.cloze.03",
-    "nl.a2.u02.cloze.04",
-    "nl.a2.u02.cloze.05"
+    "nl.a2.u02.cloze.04"
    ],
    "recycleFrom": [
     "nl.a2.u01"
@@ -167,8 +165,7 @@
     "nl.a2.u03.cloze.04",
     "nl.a2.u03.cloze.05",
     "nl.a2.u03.cloze.06",
-    "nl.a2.u03.cloze.07",
-    "nl.a2.u03.cloze.08"
+    "nl.a2.u03.cloze.07"
    ],
    "recycleFrom": [
     "nl.a2.u01",
@@ -806,11 +803,14 @@
     "nl.a2.vocab.zich_herinneren",
     "nl.a2.vocab.vriendschap",
     "nl.a2.vocab.beste_vriend",
-    "nl.a2.vocab.huisgenoot",
     "nl.a2.vocab.kennis",
     "nl.a2.vocab.gastheer",
     "nl.a2.vocab.stel",
-    "nl.a2.vocab.partner"
+    "nl.a2.vocab.partner",
+    "nl.a2.vocab.echtgenoot",
+    "nl.a2.vocab.echtgenote",
+    "nl.a2.vocab.blijven_slapen",
+    "nl.a2.vocab.lachen"
    ]
   },
   {
@@ -823,11 +823,6 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
-    "nl.a2.vocab.echtgenoot",
-    "nl.a2.vocab.echtgenote",
-    "nl.a2.vocab.vertrouwen",
-    "nl.a2.vocab.blijven_slapen",
-    "nl.a2.vocab.lachen",
     "nl.a2.vocab.sms_en",
     "nl.a2.vocab.beloven",
     "nl.a2.vocab.vergeven",
@@ -835,28 +830,12 @@
     "nl.a2.vocab.grap",
     "nl.a2.vocab.eerlijk",
     "nl.a2.vocab.verlegen",
-    "nl.a2.vocab.jaloers"
-   ]
-  },
-  {
-   "id": "nl.a2.u02.l03",
-   "unitId": "nl.a2.u02",
-   "order": 3,
-   "type": "vocab",
-   "title": {
-    "en": "Friends and relationships: words 3",
-    "ar": "الأصدقاء والعلاقات: كلمات 3"
-   },
-   "items": [
-    "nl.a2.vocab.boos",
     "nl.a2.vocab.contact",
     "nl.a2.vocab.afspraakje",
     "nl.a2.vocab.ruzie",
     "nl.a2.vocab.advies",
-    "nl.a2.vocab.mening",
     "nl.a2.vocab.oneens_zijn",
     "nl.a2.vocab.steunen",
-    "nl.a2.vocab.delen",
     "nl.a2.vocab.lenen",
     "nl.a2.vocab.uitlenen",
     "nl.a2.vocab.verrassing",
@@ -864,9 +843,9 @@
    ]
   },
   {
-   "id": "nl.a2.u02.l04",
+   "id": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
-   "order": 4,
+   "order": 3,
    "type": "grammar",
    "title": {
     "en": "Reflexive verbs and separable invite",
@@ -882,9 +861,9 @@
    ]
   },
   {
-   "id": "nl.a2.u02.l05",
+   "id": "nl.a2.u02.l04",
    "unitId": "nl.a2.u02",
-   "order": 5,
+   "order": 4,
    "type": "listening",
    "title": {
     "en": "Listen: friends and relationships",
@@ -904,9 +883,9 @@
    ]
   },
   {
-   "id": "nl.a2.u02.l06",
+   "id": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
-   "order": 6,
+   "order": 5,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -921,14 +900,12 @@
     "nl.a2.vocab.zich_herinneren",
     "nl.a2.vocab.vriendschap",
     "nl.a2.vocab.beste_vriend",
-    "nl.a2.vocab.huisgenoot",
     "nl.a2.vocab.kennis",
     "nl.a2.vocab.gastheer",
     "nl.a2.vocab.stel",
     "nl.a2.vocab.partner",
     "nl.a2.vocab.echtgenoot",
     "nl.a2.vocab.echtgenote",
-    "nl.a2.vocab.vertrouwen",
     "nl.a2.vocab.blijven_slapen",
     "nl.a2.vocab.lachen",
     "nl.a2.vocab.sms_en",
@@ -938,16 +915,12 @@
     "nl.a2.vocab.grap",
     "nl.a2.vocab.eerlijk",
     "nl.a2.vocab.verlegen",
-    "nl.a2.vocab.jaloers",
-    "nl.a2.vocab.boos",
     "nl.a2.vocab.contact",
     "nl.a2.vocab.afspraakje",
     "nl.a2.vocab.ruzie",
     "nl.a2.vocab.advies",
-    "nl.a2.vocab.mening",
     "nl.a2.vocab.oneens_zijn",
     "nl.a2.vocab.steunen",
-    "nl.a2.vocab.delen",
     "nl.a2.vocab.lenen",
     "nl.a2.vocab.uitlenen",
     "nl.a2.vocab.verrassing",
@@ -1032,7 +1005,6 @@
     "nl.a2.vocab.tweedehands",
     "nl.a2.vocab.uitverkoop",
     "nl.a2.vocab.terugbetaling",
-    "nl.a2.vocab.omruilen",
     "nl.a2.vocab.verkoper",
     "nl.a2.vocab.spiegel",
     "nl.a2.vocab.kapsel",
@@ -1136,7 +1108,6 @@
     "nl.a2.vocab.tweedehands",
     "nl.a2.vocab.uitverkoop",
     "nl.a2.vocab.terugbetaling",
-    "nl.a2.vocab.omruilen",
     "nl.a2.vocab.verkoper",
     "nl.a2.vocab.spiegel",
     "nl.a2.vocab.kapsel",
@@ -1486,8 +1457,7 @@
     "nl.a2.vocab.bijwerken",
     "nl.a2.vocab.opslaan",
     "nl.a2.vocab.verwijderen",
-    "nl.a2.vocab.bestand",
-    "nl.a2.vocab.map"
+    "nl.a2.vocab.bestand"
    ]
   },
   {
@@ -1500,6 +1470,7 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.map",
     "nl.a2.vocab.cloud",
     "nl.a2.vocab.back_up",
     "nl.a2.vocab.virus",
@@ -1514,9 +1485,7 @@
     "nl.a2.vocab.streamen",
     "nl.a2.vocab.serie",
     "nl.a2.vocab.aflevering",
-    "nl.a2.vocab.documentaire",
-    "nl.a2.vocab.nieuws",
-    "nl.a2.vocab.artikel"
+    "nl.a2.vocab.documentaire"
    ]
   },
   {
@@ -1529,7 +1498,6 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 3"
    },
    "items": [
-    "nl.a2.vocab.journalist",
     "nl.a2.vocab.kop",
     "nl.a2.vocab.advertentie",
     "nl.a2.vocab.abonnement",
@@ -1629,9 +1597,6 @@
     "nl.a2.vocab.serie",
     "nl.a2.vocab.aflevering",
     "nl.a2.vocab.documentaire",
-    "nl.a2.vocab.nieuws",
-    "nl.a2.vocab.artikel",
-    "nl.a2.vocab.journalist",
     "nl.a2.vocab.kop",
     "nl.a2.vocab.advertentie",
     "nl.a2.vocab.abonnement",
@@ -1666,7 +1631,6 @@
     "nl.a2.vocab.ziekte",
     "nl.a2.vocab.symptoom",
     "nl.a2.vocab.praktijk",
-    "nl.a2.vocab.noodgeval",
     "nl.a2.vocab.ambulance",
     "nl.a2.vocab.operatie",
     "nl.a2.vocab.bloedonderzoek",
@@ -1762,7 +1726,6 @@
     "nl.a2.vocab.ziekte",
     "nl.a2.vocab.symptoom",
     "nl.a2.vocab.praktijk",
-    "nl.a2.vocab.noodgeval",
     "nl.a2.vocab.ambulance",
     "nl.a2.vocab.operatie",
     "nl.a2.vocab.bloedonderzoek",
@@ -2108,29 +2071,29 @@
     "nl.a2.vocab.erfenis",
     "nl.a2.vocab.wens",
     "nl.a2.vocab.ruzie_maken",
-    "nl.a2.vocab.echtgenote",
-    "nl.a2.vocab.verlegen",
-    "nl.a2.vocab.delen",
-    "nl.a2.vocab.zwart",
-    "nl.a2.vocab.hoed",
-    "nl.a2.vocab.zonnebril",
-    "nl.a2.vocab.effen",
-    "nl.a2.vocab.verkoper",
-    "nl.a2.vocab.hangen",
-    "nl.a2.vocab.intrekken",
-    "nl.a2.vocab.repareren",
-    "nl.a2.vocab.in_elkaar_zetten",
-    "nl.a2.vocab.uurloon",
-    "nl.a2.vocab.fabriek",
-    "nl.a2.vocab.promotie",
-    "nl.a2.vocab.pendelen",
-    "nl.a2.vocab.account",
-    "nl.a2.vocab.back_up",
-    "nl.a2.vocab.streamen",
+    "nl.a2.vocab.blijven_slapen",
+    "nl.a2.vocab.afspraakje",
+    "nl.a2.vocab.schoen",
+    "nl.a2.vocab.pak",
+    "nl.a2.vocab.ring",
+    "nl.a2.vocab.stijl",
+    "nl.a2.vocab.tweedehands",
+    "nl.a2.vocab.schilderij",
+    "nl.a2.vocab.waterrekening",
+    "nl.a2.vocab.hek",
+    "nl.a2.vocab.behang",
+    "nl.a2.vocab.opslag",
+    "nl.a2.vocab.presentatie",
+    "nl.a2.vocab.monteur",
+    "nl.a2.vocab.verantwoordelijkheid",
+    "nl.a2.vocab.oplader",
+    "nl.a2.vocab.bestand",
+    "nl.a2.vocab.liken",
     "nl.a2.vocab.kanaal",
     "nl.a2.vocab.schermtijd",
-    "nl.a2.vocab.ambulance",
-    "nl.a2.vocab.spier"
+    "nl.a2.vocab.operatie",
+    "nl.a2.vocab.strekken",
+    "nl.a2.vocab.stoppen_met_roken"
    ]
   },
   {
@@ -3384,26 +3347,6 @@
    "audioId": "nl.a2.vocab.beste_vriend.audio"
   },
   {
-   "id": "nl.a2.vocab.huisgenoot",
-   "lemma": "huisgenoot",
-   "article": "de",
-   "plural": "huisgenoten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شريك في الشقة",
-    "en": "flatmate"
-   },
-   "conceptId": "c.a2.flatmate",
-   "sentenceIds": [
-    "nl.a2.sent.u02_07"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.huisgenoot.audio"
-  },
-  {
    "id": "nl.a2.vocab.kennis",
    "lemma": "kennis",
    "article": "de",
@@ -3519,24 +3462,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.echtgenote.audio"
-  },
-  {
-   "id": "nl.a2.vocab.vertrouwen",
-   "lemma": "vertrouwen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يثق في",
-    "en": "to trust"
-   },
-   "conceptId": "c.a2.trust",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.vertrouwen.audio"
   },
   {
    "id": "nl.a2.vocab.blijven_slapen",
@@ -3713,44 +3638,6 @@
    "audioId": "nl.a2.vocab.verlegen.audio"
   },
   {
-   "id": "nl.a2.vocab.jaloers",
-   "lemma": "jaloers",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غيران",
-    "en": "jealous"
-   },
-   "conceptId": "c.a2.jealous",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.jaloers.audio"
-  },
-  {
-   "id": "nl.a2.vocab.boos",
-   "lemma": "boos",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "زعلان",
-    "en": "angry"
-   },
-   "conceptId": "c.a2.angry",
-   "sentenceIds": [
-    "nl.a2.sent.u02_09"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.boos.audio"
-  },
-  {
    "id": "nl.a2.vocab.contact",
    "lemma": "contact",
    "article": "het",
@@ -3829,26 +3716,6 @@
    "audioId": "nl.a2.vocab.advies.audio"
   },
   {
-   "id": "nl.a2.vocab.mening",
-   "lemma": "mening",
-   "article": "de",
-   "plural": "meningen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "رأي",
-    "en": "opinion"
-   },
-   "conceptId": "c.a2.opinion",
-   "sentenceIds": [
-    "nl.a2.sent.u02_14"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.mening.audio"
-  },
-  {
    "id": "nl.a2.vocab.oneens_zijn",
    "lemma": "oneens zijn",
    "article": "het",
@@ -3883,26 +3750,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.steunen.audio"
-  },
-  {
-   "id": "nl.a2.vocab.delen",
-   "lemma": "delen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يشارك",
-    "en": "to share"
-   },
-   "conceptId": "c.a2.share",
-   "sentenceIds": [
-    "nl.a2.sent.u02_15"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.delen.audio"
   },
   {
    "id": "nl.a2.vocab.lenen",
@@ -4809,26 +4656,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.terugbetaling.audio"
-  },
-  {
-   "id": "nl.a2.vocab.omruilen",
-   "lemma": "omruilen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يستبدل",
-    "en": "to exchange"
-   },
-   "conceptId": "c.a2.exchange",
-   "sentenceIds": [
-    "nl.a2.sent.u03_09"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.omruilen.audio"
   },
   {
    "id": "nl.a2.vocab.verkoper",
@@ -7053,66 +6880,6 @@
    "audioId": "nl.a2.vocab.documentaire.audio"
   },
   {
-   "id": "nl.a2.vocab.nieuws",
-   "lemma": "nieuws",
-   "article": "het",
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أخبار",
-    "en": "news"
-   },
-   "conceptId": "c.a2.news",
-   "sentenceIds": [
-    "nl.a2.sent.u06_14"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.nieuws.audio"
-  },
-  {
-   "id": "nl.a2.vocab.artikel",
-   "lemma": "artikel",
-   "article": "het",
-   "plural": "artikelen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقال",
-    "en": "article"
-   },
-   "conceptId": "c.a2.article",
-   "sentenceIds": [
-    "nl.a2.sent.u06_15"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.artikel.audio"
-  },
-  {
-   "id": "nl.a2.vocab.journalist",
-   "lemma": "journalist",
-   "article": "de",
-   "plural": "journalisten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.a2.journalist",
-   "sentenceIds": [
-    "nl.a2.sent.u06_15"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.journalist.audio"
-  },
-  {
    "id": "nl.a2.vocab.kop",
    "lemma": "kop",
    "article": "de",
@@ -7542,26 +7309,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.praktijk.audio"
-  },
-  {
-   "id": "nl.a2.vocab.noodgeval",
-   "lemma": "noodgeval",
-   "article": "het",
-   "plural": "noodgevallen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طوارئ",
-    "en": "emergency"
-   },
-   "conceptId": "c.a2.emergency",
-   "sentenceIds": [
-    "nl.a2.sent.u07_09"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.noodgeval.audio"
   },
   {
    "id": "nl.a2.vocab.ambulance",
@@ -11173,7 +10920,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex01",
-   "lessonId": "nl.a2.u02.l04",
+   "lessonId": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Ik herinner ___ de vakantie.",
@@ -11184,7 +10931,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex02",
-   "lessonId": "nl.a2.u02.l04",
+   "lessonId": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "We nodigen de buren ___.",
@@ -11195,7 +10942,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex03",
-   "lessonId": "nl.a2.u02.l04",
+   "lessonId": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Ik hou ___ jou.",
@@ -11206,7 +10953,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex04",
-   "lessonId": "nl.a2.u02.l04",
+   "lessonId": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Hij herinnert ___ niets.",
@@ -11217,7 +10964,7 @@
   },
   {
    "id": "nl.a2.u02.cloze.01",
-   "lessonId": "nl.a2.u02.l06",
+   "lessonId": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Mijn ____ en ik hebben elkaar op school leren kennen.",
@@ -11228,18 +10975,7 @@
   },
   {
    "id": "nl.a2.u02.cloze.02",
-   "lessonId": "nl.a2.u02.l06",
-   "unitId": "nl.a2.u02",
-   "type": "cloze",
-   "prompt": "Mijn collega en mijn ____ komen naar het feest.",
-   "answer": "huisgenoot",
-   "base": "huisgenoot",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.a2.u02.cloze.03",
-   "lessonId": "nl.a2.u02.l06",
+   "lessonId": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Het stel nodigde de gasten uit en de ____ bedankte hen.",
@@ -11249,19 +10985,19 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u02.cloze.04",
-   "lessonId": "nl.a2.u02.l06",
+   "id": "nl.a2.u02.cloze.03",
+   "lessonId": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
    "type": "cloze",
-   "prompt": "Mijn vrouw is ____ omdat ik ons afspraakje vergeten ben.",
-   "answer": "boos",
-   "base": "boos",
+   "prompt": "Mijn vrouw is boos omdat ik ons ____ vergeten ben.",
+   "answer": "afspraakje",
+   "base": "afspraakje",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u02.cloze.05",
-   "lessonId": "nl.a2.u02.l06",
+   "id": "nl.a2.u02.cloze.04",
+   "lessonId": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Hij is verlegen, maar hij lacht om elke ____.",
@@ -11382,17 +11118,6 @@
   },
   {
    "id": "nl.a2.u03.cloze.07",
-   "lessonId": "nl.a2.u03.l06",
-   "unitId": "nl.a2.u03",
-   "type": "cloze",
-   "prompt": "Ik wil dit overhemd ____, hier is de bon.",
-   "answer": "omruilen",
-   "base": "omruilen",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.a2.u03.cloze.08",
    "lessonId": "nl.a2.u03.l06",
    "unitId": "nl.a2.u03",
    "type": "cloze",
@@ -11836,9 +11561,9 @@
    "lessonId": "nl.a2.u07.l05",
    "unitId": "nl.a2.u07",
    "type": "cloze",
-   "prompt": "Neem de ambulance naar het ziekenhuis; dit is een ____.",
-   "answer": "noodgeval",
-   "base": "noodgeval",
+   "prompt": "Neem de ____ naar het ziekenhuis; dit is een noodgeval.",
+   "answer": "ambulance",
+   "base": "ambulance",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

@@ -8505,21 +8505,6 @@
    }
   },
   {
-   "id": "x.cognate_trust",
-   "kind": "near_cognate",
-   "conceptId": "c.a2.trust",
-   "level": "A2",
-   "forms": {
-    "de": "vertrauen",
-    "nl": "vertrouwen",
-    "sv": "lita på"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (to trust)",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يثق في)"
-   }
-  },
-  {
    "id": "x.cognate_laugh",
    "kind": "near_cognate",
    "conceptId": "c.a2.laugh",
@@ -8690,36 +8675,6 @@
    "note": {
     "en": "Different gender: German der Rat (masculine), Swedish ett råd (neuter).",
     "ar": "الجنس مختلف: ألماني der Rat (مذكر)، سويدي ett råd (محايد)."
-   }
-  },
-  {
-   "id": "x.cognate_opinion",
-   "kind": "near_cognate",
-   "conceptId": "c.a2.opinion",
-   "level": "A2",
-   "forms": {
-    "de": "die Meinung",
-    "nl": "de mening",
-    "sv": "en åsikt"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (opinion)",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (رأي)"
-   }
-  },
-  {
-   "id": "x.cognate_share",
-   "kind": "near_cognate",
-   "conceptId": "c.a2.share",
-   "level": "A2",
-   "forms": {
-    "de": "teilen",
-    "nl": "delen",
-    "sv": "dela"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (to share)",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يشارك)"
    }
   },
   {
@@ -10350,64 +10305,6 @@
    }
   },
   {
-   "id": "x.gender_nl_news",
-   "kind": "gender_mismatch",
-   "conceptId": "c.a2.news",
-   "level": "A2",
-   "forms": {
-    "de": "die Nachrichten",
-    "nl": "het nieuws"
-   },
-   "note": {
-    "en": "Different gender: German die Nachrichten (feminine), Dutch het nieuws (neuter).",
-    "ar": "الجنس مختلف: ألماني die Nachrichten (مؤنث)، هولندي het nieuws (محايد)."
-   }
-  },
-  {
-   "id": "x.gender_nl_article",
-   "kind": "gender_mismatch",
-   "conceptId": "c.a2.article",
-   "level": "A2",
-   "forms": {
-    "de": "der Artikel",
-    "nl": "het artikel"
-   },
-   "note": {
-    "en": "Different gender: German der Artikel (masculine), Dutch het artikel (neuter).",
-    "ar": "الجنس مختلف: ألماني der Artikel (مذكر)، هولندي het artikel (محايد)."
-   }
-  },
-  {
-   "id": "x.cognate_article",
-   "kind": "near_cognate",
-   "conceptId": "c.a2.article",
-   "level": "A2",
-   "forms": {
-    "de": "der Artikel",
-    "nl": "het artikel",
-    "sv": "en artikel"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (article)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (مقال)"
-   }
-  },
-  {
-   "id": "x.cognate_journalist",
-   "kind": "near_cognate",
-   "conceptId": "c.a2.journalist",
-   "level": "A2",
-   "forms": {
-    "de": "der Journalist",
-    "nl": "de journalist",
-    "sv": "en journalist"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (journalist)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (صحفي)"
-   }
-  },
-  {
    "id": "x.gender_sv_subscription",
    "kind": "gender_mismatch",
    "conceptId": "c.a2.subscription",
@@ -10596,34 +10493,6 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (symptom)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (عَرَض)"
-   }
-  },
-  {
-   "id": "x.gender_nl_emergency",
-   "kind": "gender_mismatch",
-   "conceptId": "c.a2.emergency",
-   "level": "A2",
-   "forms": {
-    "de": "der Notfall",
-    "nl": "het noodgeval"
-   },
-   "note": {
-    "en": "Different gender: German der Notfall (masculine), Dutch het noodgeval (neuter).",
-    "ar": "الجنس مختلف: ألماني der Notfall (مذكر)، هولندي het noodgeval (محايد)."
-   }
-  },
-  {
-   "id": "x.gender_sv_emergency",
-   "kind": "gender_mismatch",
-   "conceptId": "c.a2.emergency",
-   "level": "A2",
-   "forms": {
-    "de": "der Notfall",
-    "sv": "ett nödläge"
-   },
-   "note": {
-    "en": "Different gender: German der Notfall (masculine), Swedish ett nödläge (neuter).",
-    "ar": "الجنس مختلف: ألماني der Notfall (مذكر)، سويدي ett nödläge (محايد)."
    }
   },
   {
@@ -11169,6 +11038,21 @@
    }
   },
   {
+   "id": "x.cognate_share",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.share",
+   "level": "B1",
+   "forms": {
+    "de": "teilen",
+    "nl": "delen",
+    "sv": "dela"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to share)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يشارك، يقسم)"
+   }
+  },
+  {
    "id": "x.cognate_respect",
    "kind": "near_cognate",
    "conceptId": "c.b1.respect",
@@ -11375,6 +11259,49 @@
    }
   },
   {
+   "id": "x.gender_nl_news",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.news",
+   "level": "B1",
+   "forms": {
+    "de": "die Nachrichten",
+    "nl": "het nieuws"
+   },
+   "note": {
+    "en": "Different gender: German die Nachrichten (feminine), Dutch het nieuws (neuter).",
+    "ar": "الجنس مختلف: ألماني die Nachrichten (مؤنث)، هولندي het nieuws (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_article",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.article",
+   "level": "B1",
+   "forms": {
+    "de": "der Artikel",
+    "nl": "het artikel"
+   },
+   "note": {
+    "en": "Different gender: German der Artikel (masculine), Dutch het artikel (neuter).",
+    "ar": "الجنس مختلف: ألماني der Artikel (مذكر)، هولندي het artikel (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_article",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.article",
+   "level": "B1",
+   "forms": {
+    "de": "der Artikel",
+    "nl": "het artikel",
+    "sv": "en artikel"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (article)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (مقالة)"
+   }
+  },
+  {
    "id": "x.cognate_report",
    "kind": "near_cognate",
    "conceptId": "c.b1.report",
@@ -11390,6 +11317,36 @@
    }
   },
   {
+   "id": "x.cognate_journalist",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.journalist",
+   "level": "B1",
+   "forms": {
+    "de": "der Journalist",
+    "nl": "de journalist",
+    "sv": "en journalist"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (journalist)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (صحفي)"
+   }
+  },
+  {
+   "id": "x.cognate_opinion",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.opinion",
+   "level": "B1",
+   "forms": {
+    "de": "die Meinung",
+    "nl": "de mening",
+    "sv": "en åsikt"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (opinion)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (رأي)"
+   }
+  },
+  {
    "id": "x.cognate_patient",
    "kind": "near_cognate",
    "conceptId": "c.b1.patient",
@@ -11402,6 +11359,20 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (patient)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (مريض)"
+   }
+  },
+  {
+   "id": "x.gender_nl_emergency",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.emergency",
+   "level": "B1",
+   "forms": {
+    "de": "der Notfall",
+    "nl": "het noodgeval"
+   },
+   "note": {
+    "en": "Different gender: German der Notfall (masculine), Dutch het noodgeval (neuter).",
+    "ar": "الجنس مختلف: ألماني der Notfall (مذكر)، هولندي het noodgeval (محايد)."
    }
   },
   {
@@ -11691,6 +11662,21 @@
    "note": {
     "en": "Different gender: German das Gefühl (neuter), Swedish en känsla (common (de / en)).",
     "ar": "الجنس مختلف: ألماني das Gefühl (محايد)، سويدي en känsla (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_trust",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.trust",
+   "level": "B1",
+   "forms": {
+    "de": "vertrauen",
+    "nl": "vertrouwen",
+    "sv": "lita på"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to trust)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يثق)"
    }
   },
   {

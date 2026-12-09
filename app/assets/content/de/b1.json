@@ -146,7 +146,8 @@
     "de.b1.gram.u03.ex01",
     "de.b1.gram.u03.ex02",
     "de.b1.gram.u03.ex03",
-    "de.b1.gram.u03.ex04"
+    "de.b1.gram.u03.ex04",
+    "de.b1.u03.cloze.01"
    ],
    "recycleFrom": [
     "de.b1.u01",
@@ -271,7 +272,9 @@
     "de.b1.gram.u06.ex02",
     "de.b1.gram.u06.ex03",
     "de.b1.gram.u06.ex04",
-    "de.b1.u06.cloze.01"
+    "de.b1.u06.cloze.01",
+    "de.b1.u06.cloze.02",
+    "de.b1.u06.cloze.03"
    ],
    "recycleFrom": [
     "de.b1.u03",
@@ -847,8 +850,9 @@
     "ar": "العيش مع الآخرين: كلمات 1"
    },
    "items": [
+    "de.b1.vocab.mitbewohner",
     "de.b1.vocab.regel",
-    "de.b1.vocab.respektieren"
+    "de.b1.vocab.teilen"
    ]
   },
   {
@@ -861,6 +865,7 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.respektieren",
     "de.b1.vocab.sich_beschweren",
     "de.b1.vocab.konflikt",
     "de.b1.vocab.lassen"
@@ -909,7 +914,9 @@
     "ar": "مراجعة الوحدة 3"
    },
    "items": [
+    "de.b1.vocab.mitbewohner",
     "de.b1.vocab.regel",
+    "de.b1.vocab.teilen",
     "de.b1.vocab.respektieren",
     "de.b1.vocab.sich_beschweren",
     "de.b1.vocab.konflikt",
@@ -927,7 +934,8 @@
    },
    "items": [
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.schulden"
+    "de.b1.vocab.schulden",
+    "de.b1.vocab.angebot"
    ]
   },
   {
@@ -940,8 +948,8 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
+    "de.b1.vocab.umtauschen",
     "de.b1.vocab.wertvoll"
    ]
   },
@@ -992,6 +1000,7 @@
     "de.b1.vocab.schulden",
     "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
+    "de.b1.vocab.umtauschen",
     "de.b1.vocab.wertvoll"
    ]
   },
@@ -1094,8 +1103,10 @@
     "ar": "الإعلام والأخبار: كلمات 1"
    },
    "items": [
+    "de.b1.vocab.nachrichten",
+    "de.b1.vocab.artikel",
     "de.b1.vocab.berichten",
-    "de.b1.vocab.behaupten"
+    "de.b1.vocab.journalist"
    ]
   },
   {
@@ -1108,6 +1119,8 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.meinung",
+    "de.b1.vocab.behaupten",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
    ]
@@ -1155,7 +1168,11 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
+    "de.b1.vocab.nachrichten",
+    "de.b1.vocab.artikel",
     "de.b1.vocab.berichten",
+    "de.b1.vocab.journalist",
+    "de.b1.vocab.meinung",
     "de.b1.vocab.behaupten",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
@@ -1172,7 +1189,7 @@
    },
    "items": [
     "de.b1.vocab.patient",
-    "de.b1.vocab.vermeiden"
+    "de.b1.vocab.notfall"
    ]
   },
   {
@@ -1185,6 +1202,7 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.damit"
    ]
@@ -1233,6 +1251,7 @@
    },
    "items": [
     "de.b1.vocab.patient",
+    "de.b1.vocab.notfall",
     "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.damit"
@@ -1503,7 +1522,8 @@
    "items": [
     "de.b1.vocab.gefuehl",
     "de.b1.vocab.gluecklich",
-    "de.b1.vocab.warten_auf"
+    "de.b1.vocab.wuetend",
+    "de.b1.vocab.eifersuechtig"
    ]
   },
   {
@@ -1516,6 +1536,8 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.warten_auf",
     "de.b1.vocab.denken_an",
     "de.b1.vocab.angst_haben_vor",
     "de.b1.vocab.traeumen_von"
@@ -1566,6 +1588,9 @@
    "items": [
     "de.b1.vocab.gefuehl",
     "de.b1.vocab.gluecklich",
+    "de.b1.vocab.wuetend",
+    "de.b1.vocab.eifersuechtig",
+    "de.b1.vocab.vertrauen",
     "de.b1.vocab.warten_auf",
     "de.b1.vocab.denken_an",
     "de.b1.vocab.angst_haben_vor",
@@ -1920,34 +1945,34 @@
    "items": [
     "de.b1.vocab.bestehen",
     "de.b1.vocab.arbeitslos",
-    "de.b1.vocab.sich_beschweren",
-    "de.b1.vocab.ausgeben",
-    "de.b1.vocab.verbraucher",
+    "de.b1.vocab.teilen",
+    "de.b1.vocab.konflikt",
+    "de.b1.vocab.schulden",
+    "de.b1.vocab.umtauschen",
     "de.b1.vocab.natur",
     "de.b1.vocab.verschmutzung",
     "de.b1.vocab.baum",
-    "de.b1.vocab.berichten",
-    "de.b1.vocab.quelle",
-    "de.b1.vocab.um_zu",
-    "de.b1.vocab.ausstellung",
-    "de.b1.vocab.publikum",
-    "de.b1.vocab.verkehr",
-    "de.b1.vocab.oeffentlichen_verkehrsmittel",
-    "de.b1.vocab.politik",
-    "de.b1.vocab.waehlen",
-    "de.b1.vocab.gesetz",
-    "de.b1.vocab.je_desto",
-    "de.b1.vocab.warten_auf",
-    "de.b1.vocab.traeumen_von",
-    "de.b1.vocab.entwickeln",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.entwickelt",
-    "de.b1.vocab.sowohl_als_auch",
-    "de.b1.vocab.auswandern",
-    "de.b1.vocab.heimweh",
-    "de.b1.vocab.wahrscheinlich",
-    "de.b1.vocab.anhaengen",
-    "de.b1.vocab.bestaetigen"
+    "de.b1.vocab.nachrichten",
+    "de.b1.vocab.journalist",
+    "de.b1.vocab.trotzdem",
+    "de.b1.vocab.notfall",
+    "de.b1.vocab.damit",
+    "de.b1.vocab.gemaelde",
+    "de.b1.vocab.nachdem",
+    "de.b1.vocab.stau",
+    "de.b1.vocab.wegen",
+    "de.b1.vocab.regierung",
+    "de.b1.vocab.buerger",
+    "de.b1.vocab.recht",
+    "de.b1.vocab.gefuehl",
+    "de.b1.vocab.eifersuechtig",
+    "de.b1.vocab.denken_an",
+    "de.b1.vocab.wissenschaft",
+    "de.b1.vocab.geraet",
+    "de.b1.vocab.fortschritt",
+    "de.b1.vocab.training",
+    "de.b1.vocab.weder_noch",
+    "de.b1.vocab.auslaender"
    ]
   },
   {
@@ -2038,6 +2063,26 @@
    "audioId": "de.b1.vocab.arbeitslos.audio"
   },
   {
+   "id": "de.b1.vocab.mitbewohner",
+   "lemma": "Mitbewohner",
+   "article": "der",
+   "plural": "Mitbewohner",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريك في السكن",
+    "en": "flatmate"
+   },
+   "conceptId": "c.b1.flatmate",
+   "sentenceIds": [
+    "de.b1.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mitbewohner.audio"
+  },
+  {
    "id": "de.b1.vocab.regel",
    "lemma": "Regel",
    "article": "die",
@@ -2054,6 +2099,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.regel.audio"
+  },
+  {
+   "id": "de.b1.vocab.teilen",
+   "lemma": "teilen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشارك، يقسم",
+    "en": "to share"
+   },
+   "conceptId": "c.b1.share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.teilen.audio"
   },
   {
    "id": "de.b1.vocab.respektieren",
@@ -2198,6 +2261,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.verbraucher.audio"
+  },
+  {
+   "id": "de.b1.vocab.umtauschen",
+   "lemma": "umtauschen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبدّل، يرجّع",
+    "en": "to exchange (goods)"
+   },
+   "conceptId": "c.b1.exchange",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.umtauschen.audio"
   },
   {
    "id": "de.b1.vocab.wertvoll",
@@ -2406,6 +2487,44 @@
    "audioId": "de.b1.vocab.zukunft.audio"
   },
   {
+   "id": "de.b1.vocab.nachrichten",
+   "lemma": "Nachrichten",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار",
+    "en": "news"
+   },
+   "conceptId": "c.b1.news",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nachrichten.audio"
+  },
+  {
+   "id": "de.b1.vocab.artikel",
+   "lemma": "Artikel",
+   "article": "der",
+   "plural": "Artikel",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقالة",
+    "en": "article"
+   },
+   "conceptId": "c.b1.article",
+   "sentenceIds": [
+    "de.b1.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.artikel.audio"
+  },
+  {
    "id": "de.b1.vocab.berichten",
    "lemma": "berichten",
    "article": null,
@@ -2422,6 +2541,44 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.berichten.audio"
+  },
+  {
+   "id": "de.b1.vocab.journalist",
+   "lemma": "Journalist",
+   "article": "der",
+   "plural": "Journalisten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحفي",
+    "en": "journalist"
+   },
+   "conceptId": "c.b1.journalist",
+   "sentenceIds": [
+    "de.b1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.journalist.audio"
+  },
+  {
+   "id": "de.b1.vocab.meinung",
+   "lemma": "Meinung",
+   "article": "die",
+   "plural": "Meinungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رأي",
+    "en": "opinion"
+   },
+   "conceptId": "c.b1.opinion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.meinung.audio"
   },
   {
    "id": "de.b1.vocab.behaupten",
@@ -2498,6 +2655,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.patient.audio"
+  },
+  {
+   "id": "de.b1.vocab.notfall",
+   "lemma": "Notfall",
+   "article": "der",
+   "plural": "Notfälle",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طوارئ",
+    "en": "emergency"
+   },
+   "conceptId": "c.b1.emergency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.notfall.audio"
   },
   {
    "id": "de.b1.vocab.vermeiden",
@@ -3024,6 +3199,60 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.gluecklich.audio"
+  },
+  {
+   "id": "de.b1.vocab.wuetend",
+   "lemma": "wütend",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متضايق، غضبان",
+    "en": "angry"
+   },
+   "conceptId": "c.b1.angry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wuetend.audio"
+  },
+  {
+   "id": "de.b1.vocab.eifersuechtig",
+   "lemma": "eifersüchtig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غيران",
+    "en": "jealous"
+   },
+   "conceptId": "c.b1.jealous",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.eifersuechtig.audio"
+  },
+  {
+   "id": "de.b1.vocab.vertrauen",
+   "lemma": "vertrauen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يثق",
+    "en": "to trust"
+   },
+   "conceptId": "c.b1.trust",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vertrauen.audio"
   },
   {
    "id": "de.b1.vocab.warten_auf",
@@ -5174,6 +5403,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "de.b1.u03.cloze.01",
+   "lessonId": "de.b1.u03.l05",
+   "unitId": "de.b1.u03",
+   "type": "cloze",
+   "prompt": "Das ist der ____, mit dem ich die Küche teile.",
+   "answer": "Mitbewohner",
+   "base": "Mitbewohner",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "de.b1.gram.u04.ex01",
    "lessonId": "de.b1.u04.l03",
    "unitId": "de.b1.u04",
@@ -5329,6 +5569,28 @@
   },
   {
    "id": "de.b1.u06.cloze.01",
+   "lessonId": "de.b1.u06.l05",
+   "unitId": "de.b1.u06",
+   "type": "cloze",
+   "prompt": "Der ____ sagt, die Nachricht sei wahr.",
+   "answer": "Journalist",
+   "base": "Journalist",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u06.cloze.02",
+   "lessonId": "de.b1.u06.l05",
+   "unitId": "de.b1.u06",
+   "type": "cloze",
+   "prompt": "Obwohl es spät war, habe ich den ____ gelesen.",
+   "answer": "Artikel",
+   "base": "Artikel",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u06.cloze.03",
    "lessonId": "de.b1.u06.l05",
    "unitId": "de.b1.u06",
    "type": "cloze",

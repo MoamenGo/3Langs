@@ -147,7 +147,8 @@
     "nl.b1.gram.u03.ex02",
     "nl.b1.gram.u03.ex03",
     "nl.b1.gram.u03.ex04",
-    "nl.b1.u03.cloze.01"
+    "nl.b1.u03.cloze.01",
+    "nl.b1.u03.cloze.02"
    ],
    "recycleFrom": [
     "nl.b1.u01",
@@ -272,7 +273,9 @@
     "nl.b1.gram.u06.ex02",
     "nl.b1.gram.u06.ex03",
     "nl.b1.gram.u06.ex04",
-    "nl.b1.u06.cloze.01"
+    "nl.b1.u06.cloze.01",
+    "nl.b1.u06.cloze.02",
+    "nl.b1.u06.cloze.03"
    ],
    "recycleFrom": [
     "nl.b1.u03",
@@ -848,8 +851,9 @@
     "ar": "العيش مع الآخرين: كلمات 1"
    },
    "items": [
+    "nl.b1.vocab.huisgenoot",
     "nl.b1.vocab.regel",
-    "nl.b1.vocab.respecteren"
+    "nl.b1.vocab.delen"
    ]
   },
   {
@@ -862,6 +866,7 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.respecteren",
     "nl.b1.vocab.klagen",
     "nl.b1.vocab.conflict",
     "nl.b1.vocab.laten"
@@ -910,7 +915,9 @@
     "ar": "مراجعة الوحدة 3"
    },
    "items": [
+    "nl.b1.vocab.huisgenoot",
     "nl.b1.vocab.regel",
+    "nl.b1.vocab.delen",
     "nl.b1.vocab.respecteren",
     "nl.b1.vocab.klagen",
     "nl.b1.vocab.conflict",
@@ -928,7 +935,8 @@
    },
    "items": [
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.schuld"
+    "nl.b1.vocab.schuld",
+    "nl.b1.vocab.aanbieding"
    ]
   },
   {
@@ -941,8 +949,8 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
+    "nl.b1.vocab.ruilen",
     "nl.b1.vocab.waardevol"
    ]
   },
@@ -993,6 +1001,7 @@
     "nl.b1.vocab.schuld",
     "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
+    "nl.b1.vocab.ruilen",
     "nl.b1.vocab.waardevol"
    ]
   },
@@ -1095,8 +1104,10 @@
     "ar": "الإعلام والأخبار: كلمات 1"
    },
    "items": [
+    "nl.b1.vocab.nieuws",
+    "nl.b1.vocab.artikel",
     "nl.b1.vocab.berichten",
-    "nl.b1.vocab.beweren"
+    "nl.b1.vocab.journalist"
    ]
   },
   {
@@ -1109,6 +1120,8 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.mening",
+    "nl.b1.vocab.beweren",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
    ]
@@ -1156,7 +1169,11 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
+    "nl.b1.vocab.nieuws",
+    "nl.b1.vocab.artikel",
     "nl.b1.vocab.berichten",
+    "nl.b1.vocab.journalist",
+    "nl.b1.vocab.mening",
     "nl.b1.vocab.beweren",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
@@ -1173,7 +1190,7 @@
    },
    "items": [
     "nl.b1.vocab.patient",
-    "nl.b1.vocab.vermijden"
+    "nl.b1.vocab.noodgeval"
    ]
   },
   {
@@ -1186,6 +1203,7 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.vermijden",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.zodat"
    ]
@@ -1234,6 +1252,7 @@
    },
    "items": [
     "nl.b1.vocab.patient",
+    "nl.b1.vocab.noodgeval",
     "nl.b1.vocab.vermijden",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.zodat"
@@ -1504,7 +1523,8 @@
    "items": [
     "nl.b1.vocab.gevoel",
     "nl.b1.vocab.gelukkig",
-    "nl.b1.vocab.wachten_op"
+    "nl.b1.vocab.boos",
+    "nl.b1.vocab.jaloers"
    ]
   },
   {
@@ -1517,6 +1537,8 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
     "nl.b1.vocab.dromen_van"
@@ -1567,6 +1589,9 @@
    "items": [
     "nl.b1.vocab.gevoel",
     "nl.b1.vocab.gelukkig",
+    "nl.b1.vocab.boos",
+    "nl.b1.vocab.jaloers",
+    "nl.b1.vocab.vertrouwen",
     "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
@@ -1921,34 +1946,34 @@
    "items": [
     "nl.b1.vocab.slagen",
     "nl.b1.vocab.werkloos",
-    "nl.b1.vocab.klagen",
-    "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.consument",
+    "nl.b1.vocab.delen",
+    "nl.b1.vocab.conflict",
+    "nl.b1.vocab.schuld",
+    "nl.b1.vocab.ruilen",
     "nl.b1.vocab.natuur",
     "nl.b1.vocab.vervuiling",
     "nl.b1.vocab.boom",
-    "nl.b1.vocab.berichten",
-    "nl.b1.vocab.bron",
-    "nl.b1.vocab.om_te",
-    "nl.b1.vocab.tentoonstelling",
-    "nl.b1.vocab.publiek",
-    "nl.b1.vocab.verkeer",
-    "nl.b1.vocab.openbaar_vervoer",
-    "nl.b1.vocab.politiek",
-    "nl.b1.vocab.stemmen",
-    "nl.b1.vocab.wet",
-    "nl.b1.vocab.hoe_hoe",
-    "nl.b1.vocab.wachten_op",
-    "nl.b1.vocab.dromen_van",
-    "nl.b1.vocab.ontwikkelen",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.ontwikkeld",
-    "nl.b1.vocab.zowel_als",
-    "nl.b1.vocab.emigreren",
-    "nl.b1.vocab.heimwee",
-    "nl.b1.vocab.waarschijnlijk",
-    "nl.b1.vocab.bijvoegen",
-    "nl.b1.vocab.bevestigen"
+    "nl.b1.vocab.nieuws",
+    "nl.b1.vocab.journalist",
+    "nl.b1.vocab.toch",
+    "nl.b1.vocab.noodgeval",
+    "nl.b1.vocab.zodat",
+    "nl.b1.vocab.schilderij_tentoonstelling",
+    "nl.b1.vocab.nadat",
+    "nl.b1.vocab.file",
+    "nl.b1.vocab.vanwege",
+    "nl.b1.vocab.regering",
+    "nl.b1.vocab.burger",
+    "nl.b1.vocab.recht",
+    "nl.b1.vocab.gevoel",
+    "nl.b1.vocab.jaloers",
+    "nl.b1.vocab.denken_aan",
+    "nl.b1.vocab.wetenschap",
+    "nl.b1.vocab.apparaat",
+    "nl.b1.vocab.vooruitgang",
+    "nl.b1.vocab.training",
+    "nl.b1.vocab.noch_noch",
+    "nl.b1.vocab.buitenlander"
    ]
   },
   {
@@ -2039,6 +2064,26 @@
    "audioId": "nl.b1.vocab.werkloos.audio"
   },
   {
+   "id": "nl.b1.vocab.huisgenoot",
+   "lemma": "huisgenoot",
+   "article": "de",
+   "plural": "huisgenoten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريك في السكن",
+    "en": "flatmate"
+   },
+   "conceptId": "c.b1.flatmate",
+   "sentenceIds": [
+    "nl.b1.sent.u03_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.huisgenoot.audio"
+  },
+  {
    "id": "nl.b1.vocab.regel",
    "lemma": "regel",
    "article": "de",
@@ -2055,6 +2100,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.regel.audio"
+  },
+  {
+   "id": "nl.b1.vocab.delen",
+   "lemma": "delen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشارك، يقسم",
+    "en": "to share"
+   },
+   "conceptId": "c.b1.share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.delen.audio"
   },
   {
    "id": "nl.b1.vocab.respecteren",
@@ -2201,6 +2264,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.consument.audio"
+  },
+  {
+   "id": "nl.b1.vocab.ruilen",
+   "lemma": "ruilen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبدّل، يرجّع",
+    "en": "to exchange (goods)"
+   },
+   "conceptId": "c.b1.exchange",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ruilen.audio"
   },
   {
    "id": "nl.b1.vocab.waardevol",
@@ -2409,6 +2490,46 @@
    "audioId": "nl.b1.vocab.toekomst.audio"
   },
   {
+   "id": "nl.b1.vocab.nieuws",
+   "lemma": "nieuws",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار",
+    "en": "news"
+   },
+   "conceptId": "c.b1.news",
+   "sentenceIds": [
+    "nl.b1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.nieuws.audio"
+  },
+  {
+   "id": "nl.b1.vocab.artikel",
+   "lemma": "artikel",
+   "article": "het",
+   "plural": "artikelen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقالة",
+    "en": "article"
+   },
+   "conceptId": "c.b1.article",
+   "sentenceIds": [
+    "nl.b1.sent.u06_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.artikel.audio"
+  },
+  {
    "id": "nl.b1.vocab.berichten",
    "lemma": "berichten",
    "article": null,
@@ -2425,6 +2546,44 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.berichten.audio"
+  },
+  {
+   "id": "nl.b1.vocab.journalist",
+   "lemma": "journalist",
+   "article": "de",
+   "plural": "journalisten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحفي",
+    "en": "journalist"
+   },
+   "conceptId": "c.b1.journalist",
+   "sentenceIds": [
+    "nl.b1.sent.u06_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.journalist.audio"
+  },
+  {
+   "id": "nl.b1.vocab.mening",
+   "lemma": "mening",
+   "article": "de",
+   "plural": "meningen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رأي",
+    "en": "opinion"
+   },
+   "conceptId": "c.b1.opinion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.mening.audio"
   },
   {
    "id": "nl.b1.vocab.beweren",
@@ -2501,6 +2660,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.patient.audio"
+  },
+  {
+   "id": "nl.b1.vocab.noodgeval",
+   "lemma": "noodgeval",
+   "article": "het",
+   "plural": "noodgevallen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طوارئ",
+    "en": "emergency"
+   },
+   "conceptId": "c.b1.emergency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.noodgeval.audio"
   },
   {
    "id": "nl.b1.vocab.vermijden",
@@ -3027,6 +3204,60 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.gelukkig.audio"
+  },
+  {
+   "id": "nl.b1.vocab.boos",
+   "lemma": "boos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متضايق، غضبان",
+    "en": "angry"
+   },
+   "conceptId": "c.b1.angry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.boos.audio"
+  },
+  {
+   "id": "nl.b1.vocab.jaloers",
+   "lemma": "jaloers",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غيران",
+    "en": "jealous"
+   },
+   "conceptId": "c.b1.jealous",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.jaloers.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vertrouwen",
+   "lemma": "vertrouwen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يثق",
+    "en": "to trust"
+   },
+   "conceptId": "c.b1.trust",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vertrouwen.audio"
   },
   {
    "id": "nl.b1.vocab.wachten_op",
@@ -5156,6 +5387,17 @@
    "lessonId": "nl.b1.u03.l05",
    "unitId": "nl.b1.u03",
    "type": "cloze",
+   "prompt": "Dat is de ____ met wie ik de keuken deel.",
+   "answer": "huisgenoot",
+   "base": "huisgenoot",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u03.cloze.02",
+   "lessonId": "nl.b1.u03.l05",
+   "unitId": "nl.b1.u03",
+   "type": "cloze",
    "prompt": "De buren ____ over het lawaai.",
    "answer": "klagen",
    "base": "klagen",
@@ -5318,6 +5560,28 @@
   },
   {
    "id": "nl.b1.u06.cloze.01",
+   "lessonId": "nl.b1.u06.l05",
+   "unitId": "nl.b1.u06",
+   "type": "cloze",
+   "prompt": "De journalist zegt dat het ____ waar is.",
+   "answer": "nieuws",
+   "base": "nieuws",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u06.cloze.02",
+   "lessonId": "nl.b1.u06.l05",
+   "unitId": "nl.b1.u06",
+   "type": "cloze",
+   "prompt": "Hoewel het laat was, heb ik het ____ gelezen.",
+   "answer": "artikel",
+   "base": "artikel",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u06.cloze.03",
    "lessonId": "nl.b1.u06.l05",
    "unitId": "nl.b1.u06",
    "type": "cloze",

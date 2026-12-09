@@ -227,7 +227,6 @@ friendship | n | friendship | صداقة | die Freundschaft, Freundschaften | de
 best_friend | n | best friend | أعز صاحب | der beste Freund, besten Freunde | de beste vriend, beste vrienden | en bästa vän, bästa vänner
 colleague | n | colleague | زميل شغل | der Kollege, Kollegen | de collega, collega's | en kollega, kollegor
 classmate | n | classmate | زميل دراسة | der Mitschüler, Mitschüler | de klasgenoot, klasgenoten | en klasskamrat, klasskamrater
-flatmate | n | flatmate | شريك في الشقة | der Mitbewohner, Mitbewohner | de huisgenoot, huisgenoten | en rumskamrat, rumskamrater
 acquaintance | n | acquaintance | معرفة | der Bekannte, Bekannten | de kennis, kennissen | en bekant, bekanta
 guest | n | guest | ضيف | der Gast, Gäste | de gast, gasten | en gäst, gäster
 host | n | host | المضيف | der Gastgeber, Gastgeber | de gastheer, gastheren | en värd, värdar
@@ -236,7 +235,6 @@ partner | n | partner | شريك | der Partner, Partner | de partner, partners |
 husband | n | husband | جوز | der Ehemann, Ehemänner | de echtgenoot, echtgenoten | en make, makar
 wife | n | wife | مرات | die Ehefrau, Ehefrauen | de echtgenote, echtgenotes | en fru, fruar
 boyfriend | n | boyfriend | حبيب | der Freund, Freunde | de vriend, vrienden | en pojkvän, pojkvänner
-trust | v | to trust | يثق في | vertrauen | vertrouwen | lita på
 miss_person | v | to miss (someone) | يوحشك حد | vermissen | missen | sakna
 visit | v | to visit | يزور | besuchen | bezoeken | besöka
 stay_overnight | v | to stay overnight | يبات | übernachten | blijven slapen | övernatta
@@ -252,8 +250,6 @@ funny | adj | funny | مسلي | lustig | grappig | rolig
 honest | adj | honest | صادق | ehrlich | eerlijk | ärlig
 nice_person | adj | kind, nice | طيب | nett | aardig | snäll
 shy | adj | shy | خجول | schüchtern | verlegen | blyg
-jealous | adj | jealous | غيران | eifersüchtig | jaloers | svartsjuk
-angry | adj | angry | زعلان | wütend | boos | arg
 upset | adj | upset | متضايق | verärgert | verdrietig | ledsen
 lonely | adj | lonely | لوحده | einsam | eenzaam | ensam
 close_adj | adj | close (of a relationship) | قريب | eng | hecht | nära
@@ -263,11 +259,9 @@ phone_call | n | phone call | مكالمة | der Anruf, Anrufe | het telefoontje
 date_n | n | date (romantic) | موعد | die Verabredung, Verabredungen | het afspraakje, afspraakjes | en dejt, dejter
 quarrel | n | quarrel | خناقة | der Streit, Streite | de ruzie, ruzies | ett gräl, gräl
 advice | n | advice | نصيحة | der Rat, Ratschläge | het advies, adviezen | ett råd, råd
-opinion | n | opinion | رأي | die Meinung, Meinungen | de mening, meningen | en åsikt, åsikter
 agree | v | to agree | يوافق | zustimmen | het eens zijn | hålla med
 disagree | v | to disagree | يختلف | widersprechen | het oneens zijn | inte hålla med
 support | v | to support | يدعم | unterstützen | steunen | stötta
-share | v | to share | يشارك | teilen | delen | dela
 borrow | v | to borrow | يستلف | leihen | lenen | låna
 lend | v | to lend | يسلف | verleihen | uitlenen | låna ut
 gift | n | gift | هدية | das Geschenk, Geschenke | het cadeau, cadeaus | en present, presenter
@@ -386,7 +380,6 @@ second_hand | adj | second-hand | مستعمل | gebraucht | tweedehands | begag
 sale | n | sale | تخفيضات | der Schlussverkauf, Schlussverkäufe | de uitverkoop, uitverkopen | en rea, reor
 discount | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | en rabatt, rabatter
 refund | n | refund | استرجاع فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
-exchange | v | to exchange | يستبدل | umtauschen | omruilen | byta
 receipt | n | receipt | فاتورة | der Kassenzettel, Kassenzettel | de bon, bonnen | ett kvitto, kvitton
 shop_assistant | n | shop assistant | البياع | der Verkäufer, Verkäufer | de verkoper, verkopers | en expedit, expediter
 wardrobe | n | wardrobe | دولاب هدوم | der Kleiderschrank, Kleiderschränke | de kledingkast, kledingkasten | en garderob, garderober
@@ -498,7 +491,6 @@ delivery | n | delivery | توصيل | die Lieferung, Lieferungen | de bezorging
 assemble | v | to assemble | يركّب | aufbauen | in elkaar zetten | montera
 bin | n | bin | زبالة (سلة) | der Mülleimer, Mülleimer | de vuilnisbak, vuilnisbakken | en soptunna, soptunnor
 recycling | n | recycling | إعادة تدوير | das Recycling | het recyclen | återvinning, återvinning
-contract | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | ett kontrakt, kontrakt
 sign_v | v | to sign | يوقّع | unterschreiben | ondertekenen | skriva under
 quiet_area | n | quiet area | منطقة هادية | die ruhige Gegend | de rustige buurt | ett lugnt område
 noisy_street | n | noisy street | شارع فيه دوشة | die laute Straße | de lawaaiige straat | en bullrig gata
@@ -566,7 +558,6 @@ because | conj | because | عشان | weil | omdat | eftersom
 that_conj | conj | that | إن | dass | dat | att
 busy | adj | busy | مشغول | beschäftigt | druk | upptagen
 interesting | adj | interesting | ممتع، مثير للاهتمام | interessant | interessant | intressant
-employer | n | employer | صاحب العمل | der Arbeitgeber, Arbeitgeber | de werkgever, werkgevers | en arbetsgivare, arbetsgivare
 boss | n | boss | المدير | der Chef, Chefs | de baas, bazen | en chef, chefer
 manager | n | manager | مدير الإدارة | der Manager, Manager | de manager, managers | en chef, chefer
 department | n | department | قسم | die Abteilung, Abteilungen | de afdeling, afdelingen | en avdelning, avdelningar
@@ -581,9 +572,6 @@ temporary | adj | temporary | مؤقت | befristet | tijdelijk | tillfällig
 permanent | adj | permanent | دائم | unbefristet | vast | fast
 probation | n | probation period | فترة تجربة | die Probezeit, Probezeiten | de proeftijd, proeftijden | en provanställning, provanställningar
 apply_job | v | to apply for a job | يقدم على شغل | sich bewerben | solliciteren | söka jobb
-application | n | application | طلب توظيف | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | en ansökan, ansökningar
-cv | n | CV, résumé | السيرة الذاتية | der Lebenslauf, Lebensläufe | het cv, cv's | ett cv, cv
-interview | n | job interview | مقابلة | das Vorstellungsgespräch, Vorstellungsgespräche | het sollicitatiegesprek, sollicitatiegesprekken | en intervju, intervjuer
 hire | v | to hire | يوظّف | einstellen | aannemen | anställa
 fire | v | to fire, to dismiss | يفصل من الشغل | kündigen | ontslaan | säga upp
 resign | v | to resign | يستقيل | kündigen | ontslag nemen | säga upp sig
@@ -592,7 +580,6 @@ union | n | trade union | نقابة | die Gewerkschaft, Gewerkschaften | de vak
 meeting | n | meeting | اجتماع | die Besprechung, Besprechungen | de vergadering, vergaderingen | ett möte, möten
 deadline | n | deadline | آخر موعد | die Frist, Fristen | de deadline, deadlines | en deadline, deadlines
 project | n | project | مشروع | das Projekt, Projekte | het project, projecten | ett projekt, projekt
-client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en kund, kunder
 task | n | task | مهمة | die Aufgabe, Aufgaben | de taak, taken | en uppgift, uppgifter
 report | n | report | تقرير | der Bericht, Berichte | het verslag, verslagen | en rapport, rapporter
 presentation | n | presentation | عرض تقديمي | der Vortrag, Vorträge | de presentatie, presentaties | en presentation, presentationer
@@ -613,10 +600,8 @@ farmer | n | farmer | فلاح | der Bauer, Bauern | de boer, boeren | en bonde,
 raise | n | pay rise | زيادة | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | en löneförhöjning, löneförhöjningar
 promotion | n | promotion | ترقية | die Beförderung, Beförderungen | de promotie, promoties | en befordran, befordringar
 career | n | career | مسار مهني | die Karriere, Karrieren | de carrière, carrières | en karriär, karriärer
-experience | n | experience | خبرة | die Erfahrung, Erfahrungen | de ervaring, ervaringen | en erfarenhet, erfarenheter
 skills | n | skills | مهارات | die Fähigkeiten | de vaardigheden | färdigheter, färdigheter
 training | n | training | تدريب | die Schulung, Schulungen | de training, trainingen | en utbildning, utbildningar
-course | n | course | كورس | der Kurs, Kurse | de cursus, cursussen | en kurs, kurser
 certificate | n | certificate | شهادة معتمدة | das Zertifikat, Zertifikate | het certificaat, certificaten | ett certifikat, certifikat
 internship | n | internship | تدريب عملي | das Praktikum, Praktika | de stage, stages | en praktik, praktiker
 volunteer | v | to volunteer | يتطوع | sich ehrenamtlich engagieren | vrijwilligerswerk doen | volontärarbeta
@@ -724,11 +709,8 @@ stream | v | to stream | يشغّل أونلاين | streamen | streamen | strea
 series | n | series | مسلسل | die Serie, Serien | de serie, series | en serie, serier
 episode | n | episode | حلقة | die Folge, Folgen | de aflevering, afleveringen | ett avsnitt, avsnitt
 documentary | n | documentary | فيلم وثائقي | die Dokumentation, Dokumentationen | de documentaire, documentaires | en dokumentär, dokumentärer
-news | n | news | أخبار | die Nachrichten | het nieuws | nyheter, nyheter
 newspaper | n | newspaper | جريدة | die Zeitung, Zeitungen | de krant, kranten | en tidning, tidningar
 magazine | n | magazine | مجلة | die Zeitschrift, Zeitschriften | het tijdschrift, tijdschriften | en tidskrift, tidskrifter
-article | n | article | مقال | der Artikel, Artikel | het artikel, artikelen | en artikel, artiklar
-journalist | n | journalist | صحفي | der Journalist, Journalisten | de journalist, journalisten | en journalist, journalister
 headline | n | headline | عنوان الخبر | die Schlagzeile, Schlagzeilen | de kop, koppen | en rubrik, rubriker
 advertisement | n | advertisement | إعلان | die Werbung, Werbungen | de advertentie, advertenties | en annons, annonser
 subscription | n | subscription | اشتراك | das Abo, Abos | het abonnement, abonnementen | en prenumeration, prenumerationer
@@ -824,8 +806,6 @@ medicine | n | medicine | دوا | das Medikament, Medikamente | het medicijn, m
 pill | n | pill | حباية | die Tablette, Tabletten | de pil, pillen | en tablett, tabletter
 prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | ett recept, recept
 clinic | n | clinic | عيادة | die Praxis, Praxen | de praktijk, praktijken | en vårdcentral, vårdcentraler
-hospital | n | hospital | مستشفى | das Krankenhaus, Krankenhäuser | het ziekenhuis, ziekenhuizen | ett sjukhus, sjukhus
-emergency | n | emergency | طوارئ | der Notfall, Notfälle | het noodgeval, noodgevallen | ett nödläge, nödlägen
 ambulance | n | ambulance | إسعاف | der Krankenwagen, Krankenwagen | de ambulance, ambulances | en ambulans, ambulanser
 operation | n | operation | عملية | die Operation, Operationen | de operatie, operaties | en operation, operationer
 injection | n | injection | حقنة | die Spritze, Spritzen | de injectie, injecties | en spruta, sprutor
