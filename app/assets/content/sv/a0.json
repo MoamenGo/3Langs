@@ -79,7 +79,11 @@
     "sv.a0.gram.sounds.ex08",
     "sv.a0.u01.cloze.01",
     "sv.a0.u01.cloze.02",
-    "sv.a0.u01.cloze.03"
+    "sv.a0.u01.cloze.03",
+    "sv.a0.u01.cloze.04",
+    "sv.a0.u01.cloze.05",
+    "sv.a0.u01.cloze.06",
+    "sv.a0.u01.cloze.07"
    ],
    "recycleFrom": []
   },
@@ -114,7 +118,8 @@
     "sv.a0.u02.cloze.03",
     "sv.a0.u02.cloze.04",
     "sv.a0.u02.cloze.05",
-    "sv.a0.u02.cloze.06"
+    "sv.a0.u02.cloze.06",
+    "sv.a0.u02.cloze.07"
    ],
    "recycleFrom": [
     "sv.a0.u01"
@@ -153,7 +158,8 @@
     "sv.a0.u03.cloze.04",
     "sv.a0.u03.cloze.05",
     "sv.a0.u03.cloze.06",
-    "sv.a0.u03.cloze.07"
+    "sv.a0.u03.cloze.07",
+    "sv.a0.u03.cloze.08"
    ],
    "recycleFrom": [
     "sv.a0.u01",
@@ -3095,6 +3101,28 @@
    "lessonId": "sv.a0.u01.l04",
    "unitId": "sv.a0.u01",
    "type": "cloze",
+   "prompt": "____ är här.",
+   "answer": "Taxin",
+   "base": "taxi",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u01.cloze.02",
+   "lessonId": "sv.a0.u01.l04",
+   "unitId": "sv.a0.u01",
+   "type": "cloze",
+   "prompt": "____ är stort.",
+   "answer": "Hotellet",
+   "base": "hotell",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u01.cloze.03",
+   "lessonId": "sv.a0.u01.l04",
+   "unitId": "sv.a0.u01",
+   "type": "cloze",
    "prompt": "Jag gillar ____.",
    "answer": "musik",
    "base": "musik",
@@ -3102,7 +3130,18 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a0.u01.cloze.02",
+   "id": "sv.a0.u01.cloze.04",
+   "lessonId": "sv.a0.u01.l04",
+   "unitId": "sv.a0.u01",
+   "type": "cloze",
+   "prompt": "____ kommer.",
+   "answer": "Bussen",
+   "base": "buss",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u01.cloze.05",
    "lessonId": "sv.a0.u01.l04",
    "unitId": "sv.a0.u01",
    "type": "cloze",
@@ -3113,13 +3152,24 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a0.u01.cloze.03",
+   "id": "sv.a0.u01.cloze.06",
    "lessonId": "sv.a0.u01.l04",
    "unitId": "sv.a0.u01",
    "type": "cloze",
    "prompt": "En pizza och en ____, tack.",
    "answer": "banan",
    "base": "banan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u01.cloze.07",
+   "lessonId": "sv.a0.u01.l04",
+   "unitId": "sv.a0.u01",
+   "type": "cloze",
+   "prompt": "____ är ny.",
+   "answer": "Skolan",
+   "base": "skola",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -3183,6 +3233,17 @@
    "lessonId": "sv.a0.u02.l03",
    "unitId": "sv.a0.u02",
    "type": "cloze",
+   "prompt": "Var är ____?",
+   "answer": "toaletten",
+   "base": "toalett",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u02.cloze.07",
+   "lessonId": "sv.a0.u02.l03",
+   "unitId": "sv.a0.u02",
+   "type": "cloze",
    "prompt": "____ – Fem euro.",
    "answer": "Vad kostar det?",
    "base": "vad kostar det?",
@@ -3227,6 +3288,17 @@
    "lessonId": "sv.a0.u03.l04",
    "unitId": "sv.a0.u03",
    "type": "cloze",
+   "prompt": "____ har sju dagar.",
+   "answer": "Veckan",
+   "base": "vecka",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a0.u03.cloze.05",
+   "lessonId": "sv.a0.u03.l04",
+   "unitId": "sv.a0.u03",
+   "type": "cloze",
    "prompt": "Klockan är ____.",
    "answer": "tolv",
    "base": "tolv",
@@ -3234,7 +3306,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a0.u03.cloze.05",
+   "id": "sv.a0.u03.cloze.06",
    "lessonId": "sv.a0.u03.l04",
    "unitId": "sv.a0.u03",
    "type": "cloze",
@@ -3245,7 +3317,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a0.u03.cloze.06",
+   "id": "sv.a0.u03.cloze.07",
    "lessonId": "sv.a0.u03.l04",
    "unitId": "sv.a0.u03",
    "type": "cloze",
@@ -3256,7 +3328,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a0.u03.cloze.07",
+   "id": "sv.a0.u03.cloze.08",
    "lessonId": "sv.a0.u03.l04",
    "unitId": "sv.a0.u03",
    "type": "cloze",

@@ -78,8 +78,9 @@ h2.ar-h { font-family: "Noto Naskh Arabic", serif; font-weight: 700; font-size: 
 h3.ar-h { font-family: "Noto Naskh Arabic", serif; font-weight: 700; font-size: 10.4pt; margin: 0 0 1.4mm 0; }
 .kicker { font-family: "Noto Naskh Arabic", serif; font-weight: 600; font-size: 8.6pt; color: #2A7B76;
           margin: 0 0 1.2mm 0; }
-.kicker-lat { font-family: "Liberation Sans", sans-serif; font-size: 7.4pt; letter-spacing: 0.14em;
-              text-transform: uppercase; color: #93a09d; direction: ltr; unicode-bidi: isolate; }
+.kicker-lat { font-family: "Liberation Sans", sans-serif; font-size: 7.1pt; letter-spacing: 0.12em;
+              text-transform: uppercase; color: #93a09d; direction: ltr; unicode-bidi: isolate;
+              text-align: left; }
 p { margin: 0 0 2.2mm 0; }
 .small { font-size: 8.2pt; line-height: 1.6; color: #5c6764; }
 .latin-note { font-family: "Liberation Sans", sans-serif; font-size: 7.4pt; color: #93a09d; }
@@ -239,6 +240,9 @@ MOTIF = """<svg class="motif" viewBox="0 0 100 100" xmlns="http://www.w3.org/200
 
 COVER_MOTIF = MOTIF.replace('class="motif"', 'class="cover-motif"').replace(
     '#C87D28', '#F8F7F4').replace('#8FC7C1', '#FFFFFF').replace('#2A7B76" opacity="0.85', '#8FC7C1" opacity="0.85')
+
+
+WORDS_LABEL = {"de": "WÖRTER", "nl": "WOORDEN", "sv": "ORD"}
 
 
 def bi(text: str) -> str:
@@ -565,7 +569,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
-<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} WÖRTER</div>
+<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} {WORDS_LABEL[lang]}</div>
 {legend}
 {vocab_table(group, sum(len(g) for g in word_groups[:gi]) + 1)}
 {note_html}
@@ -708,7 +712,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         read_body = f"""
 <div class="kicker">قراءة الوحدة</div>
 <h1 class="ar-h">{bi(reading_lesson['title']['ar'].split(':', 1)[-1].strip())}</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">{e(text['title'])} · {len(text['body'].split())} WÖRTER</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{e(text['title'])} · {len(text['body'].split())} {WORDS_LABEL[lang]}</div>
 <div class="rule"></div>
 <div class="textde">{de_text}</div>
 <h2 class="ar-h" style="margin-top:4.5mm">كلمات النص</h2>

@@ -44,7 +44,18 @@ def _word_re(lemma: str) -> re.Pattern:
     return re.compile(rf"(?<![{WORD_CH}]){re.escape(lemma)}(?![{WORD_CH}])", re.IGNORECASE)
 
 
-def cloze_items(words: list[dict], sentences: list[dict], limit: int = 10) -> list[tuple[str, str, str]]:
+def _suffix_re(lemma: str, extra: int = 3) -> re.Pattern:
+    """Match a citation form plus a short inflectional ending.
+
+    Swedish (and to a lesser degree Dutch) inflect inside the word: the pack
+    stores `gryta` while the sentence says `grytan`, so an exact-form match
+    leaves those sentences without a cloze item."""
+    return re.compile(rf"(?<![{WORD_CH}]){re.escape(lemma)}[a-z\u00C0-\u024F]{{1,{extra}}}(?![{WORD_CH}])",
+                      re.IGNORECASE)
+
+
+def cloze_items(words: list[dict], sentences: list[dict], limit: int = 10,
+                lang: str = "de") -> list[tuple[str, str, str]]:
     """Blank a unit word inside the unit's own sentences; the answer is the form
     that was in the sentence, so the key cannot disagree with the text."""
     out: list[tuple[str, str, str]] = []
@@ -56,6 +67,8 @@ def cloze_items(words: list[dict], sentences: list[dict], limit: int = 10) -> li
             if len(lemma) < 3:
                 continue
             m = _word_re(lemma).search(text)
+            if not m and lang in ("sv", "nl") and len(lemma) >= 4:
+                m = _suffix_re(lemma).search(text)
             if not m:
                 continue
             surface = text[m.start():m.end()]
@@ -114,7 +127,7 @@ def enrich(pack: dict) -> dict:
         unit_lessons = sorted(lessons_by_unit.get(unit["id"], []), key=lambda l: l["order"])
         anchor = next((l["id"] for l in unit_lessons if l["type"] == "review"),
                       unit_lessons[-1]["id"] if unit_lessons else None)
-        for n, (prompt, answer, base) in enumerate(cloze_items(words, sents), start=1):
+        for n, (prompt, answer, base) in enumerate(cloze_items(words, sents, lang=pack.get("lang", "de")), start=1):
             if not anchor:
                 break
             eid = f'{unit["id"]}.cloze.{n:02d}'

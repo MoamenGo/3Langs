@@ -70,7 +70,8 @@
     "sv.b1.gram.u01.ex02",
     "sv.b1.gram.u01.ex03",
     "sv.b1.gram.u01.ex04",
-    "sv.b1.u01.cloze.01"
+    "sv.b1.u01.cloze.01",
+    "sv.b1.u01.cloze.02"
    ],
    "recycleFrom": []
   },
@@ -146,7 +147,9 @@
     "sv.b1.gram.u03.ex01",
     "sv.b1.gram.u03.ex02",
     "sv.b1.gram.u03.ex03",
-    "sv.b1.gram.u03.ex04"
+    "sv.b1.gram.u03.ex04",
+    "sv.b1.u03.cloze.01",
+    "sv.b1.u03.cloze.02"
    ],
    "recycleFrom": [
     "sv.b1.u01",
@@ -186,7 +189,8 @@
     "sv.b1.gram.u04.ex01",
     "sv.b1.gram.u04.ex02",
     "sv.b1.gram.u04.ex03",
-    "sv.b1.gram.u04.ex04"
+    "sv.b1.gram.u04.ex04",
+    "sv.b1.u04.cloze.01"
    ],
    "recycleFrom": [
     "sv.b1.u01",
@@ -229,7 +233,8 @@
     "sv.b1.gram.u05.ex03",
     "sv.b1.gram.u05.ex04",
     "sv.b1.u05.cloze.01",
-    "sv.b1.u05.cloze.02"
+    "sv.b1.u05.cloze.02",
+    "sv.b1.u05.cloze.03"
    ],
    "recycleFrom": [
     "sv.b1.u02",
@@ -271,7 +276,9 @@
     "sv.b1.gram.u06.ex02",
     "sv.b1.gram.u06.ex03",
     "sv.b1.gram.u06.ex04",
-    "sv.b1.u06.cloze.01"
+    "sv.b1.u06.cloze.01",
+    "sv.b1.u06.cloze.02",
+    "sv.b1.u06.cloze.03"
    ],
    "recycleFrom": [
     "sv.b1.u03",
@@ -357,7 +364,8 @@
     "sv.b1.gram.u08.ex03",
     "sv.b1.gram.u08.ex04",
     "sv.b1.u08.cloze.01",
-    "sv.b1.u08.cloze.02"
+    "sv.b1.u08.cloze.02",
+    "sv.b1.u08.cloze.03"
    ],
    "recycleFrom": [
     "sv.b1.u05",
@@ -442,7 +450,9 @@
     "sv.b1.gram.u10.ex02",
     "sv.b1.gram.u10.ex03",
     "sv.b1.gram.u10.ex04",
-    "sv.b1.u10.cloze.01"
+    "sv.b1.u10.cloze.01",
+    "sv.b1.u10.cloze.02",
+    "sv.b1.u10.cloze.03"
    ],
    "recycleFrom": [
     "sv.b1.u07",
@@ -526,7 +536,8 @@
     "sv.b1.gram.u12.ex03",
     "sv.b1.gram.u12.ex04",
     "sv.b1.u12.cloze.01",
-    "sv.b1.u12.cloze.02"
+    "sv.b1.u12.cloze.02",
+    "sv.b1.u12.cloze.03"
    ],
    "recycleFrom": [
     "sv.b1.u09",
@@ -1521,9 +1532,9 @@
    },
    "items": [
     "sv.b1.vocab.kaensla",
-    "sv.b1.vocab.lycklig",
     "sv.b1.vocab.arg",
-    "sv.b1.vocab.svartsjuk"
+    "sv.b1.vocab.svartsjuk",
+    "sv.b1.vocab.lita_pa"
    ]
   },
   {
@@ -1536,7 +1547,6 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.lita_pa",
     "sv.b1.vocab.vaenta_pa",
     "sv.b1.vocab.taenka_pa",
     "sv.b1.vocab.vara_raedd_foer",
@@ -1587,7 +1597,6 @@
    },
    "items": [
     "sv.b1.vocab.kaensla",
-    "sv.b1.vocab.lycklig",
     "sv.b1.vocab.arg",
     "sv.b1.vocab.svartsjuk",
     "sv.b1.vocab.lita_pa",
@@ -1961,14 +1970,14 @@
     "sv.b1.vocab.val",
     "sv.b1.vocab.samhaelle",
     "sv.b1.vocab.lika",
-    "sv.b1.vocab.lycklig",
-    "sv.b1.vocab.lita_pa",
-    "sv.b1.vocab.vara_raedd_foer",
-    "sv.b1.vocab.uppfinning",
-    "sv.b1.vocab.data",
-    "sv.b1.vocab.vaexande",
-    "sv.b1.vocab.bade_och",
-    "sv.b1.vocab.emigrera"
+    "sv.b1.vocab.arg",
+    "sv.b1.vocab.vaenta_pa",
+    "sv.b1.vocab.droemma_om",
+    "sv.b1.vocab.utveckla",
+    "sv.b1.vocab.robot",
+    "sv.b1.vocab.utvecklad",
+    "sv.b1.vocab.varken_eller",
+    "sv.b1.vocab.utlaenning"
    ]
   },
   {
@@ -3227,24 +3236,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.kaensla.audio"
-  },
-  {
-   "id": "sv.b1.vocab.lycklig",
-   "lemma": "lycklig",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مبسوط، سعيد",
-    "en": "happy"
-   },
-   "conceptId": "c.b1.happy",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.lycklig.audio"
   },
   {
    "id": "sv.b1.vocab.arg",
@@ -5324,6 +5315,17 @@
    "lessonId": "sv.b1.u01.l05",
    "unitId": "sv.b1.u01",
    "type": "cloze",
+   "prompt": "Förra året ____ jag tentan.",
+   "answer": "klarade",
+   "base": "klara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u01.cloze.02",
+   "lessonId": "sv.b1.u01.l05",
+   "unitId": "sv.b1.u01",
+   "type": "cloze",
    "prompt": "Jag vill ____ mina kunskaper.",
    "answer": "förbättra",
    "base": "förbättra",
@@ -5419,6 +5421,28 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.b1.u03.cloze.01",
+   "lessonId": "sv.b1.u03.l05",
+   "unitId": "sv.b1.u03",
+   "type": "cloze",
+   "prompt": "Det är ____ som jag delar köket med.",
+   "answer": "rumskamraten",
+   "base": "rumskamrat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u03.cloze.02",
+   "lessonId": "sv.b1.u03.l05",
+   "unitId": "sv.b1.u03",
+   "type": "cloze",
+   "prompt": "Grannarna ____ på oväsendet.",
+   "answer": "klagar",
+   "base": "klaga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.b1.gram.u04.ex01",
    "lessonId": "sv.b1.u04.l03",
    "unitId": "sv.b1.u04",
@@ -5459,6 +5483,17 @@
    "prompt": "Kunden vill prata ___ chefen.",
    "answer": "med",
    "base": "med",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u04.cloze.01",
+   "lessonId": "sv.b1.u04.l05",
+   "unitId": "sv.b1.u04",
+   "type": "cloze",
+   "prompt": "Produkten kan ____.",
+   "answer": "bytas",
+   "base": "byta",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5522,9 +5557,20 @@
    "lessonId": "sv.b1.u05.l05",
    "unitId": "sv.b1.u05",
    "type": "cloze",
-   "prompt": "Vi måste ____ naturen.",
-   "answer": "skydda",
-   "base": "skydda",
+   "prompt": "____ blir varmare.",
+   "answer": "Klimatet",
+   "base": "klimat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u05.cloze.03",
+   "lessonId": "sv.b1.u05.l05",
+   "unitId": "sv.b1.u05",
+   "type": "cloze",
+   "prompt": "Vi måste skydda ____.",
+   "answer": "naturen",
+   "base": "natur",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5574,6 +5620,28 @@
   },
   {
    "id": "sv.b1.u06.cloze.01",
+   "lessonId": "sv.b1.u06.l05",
+   "unitId": "sv.b1.u06",
+   "type": "cloze",
+   "prompt": "____ säger att nyheten är sann.",
+   "answer": "Journalisten",
+   "base": "journalist",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u06.cloze.02",
+   "lessonId": "sv.b1.u06.l05",
+   "unitId": "sv.b1.u06",
+   "type": "cloze",
+   "prompt": "Fast det var sent läste jag ____.",
+   "answer": "artikeln",
+   "base": "artikel",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u06.cloze.03",
    "lessonId": "sv.b1.u06.l05",
    "unitId": "sv.b1.u06",
    "type": "cloze",
@@ -5643,9 +5711,9 @@
    "lessonId": "sv.b1.u07.l05",
    "unitId": "sv.b1.u07",
    "type": "cloze",
-   "prompt": "Sjuksköterskan förklarar ____ patienten förstår.",
-   "answer": "så att",
-   "base": "så att",
+   "prompt": "Sjuksköterskan förklarar så att ____ förstår.",
+   "answer": "patienten",
+   "base": "patient",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5709,9 +5777,20 @@
    "lessonId": "sv.b1.u08.l05",
    "unitId": "sv.b1.u08",
    "type": "cloze",
-   "prompt": "____ utställningen öppnade väntade många människor.",
-   "answer": "Innan",
-   "base": "innan",
+   "prompt": "Innan ____ öppnade väntade många människor.",
+   "answer": "utställningen",
+   "base": "utställning",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u08.cloze.03",
+   "lessonId": "sv.b1.u08.l05",
+   "unitId": "sv.b1.u08",
+   "type": "cloze",
+   "prompt": "____ är mycket berömd.",
+   "answer": "Konstnären",
+   "base": "konstnär",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5830,6 +5909,28 @@
    "lessonId": "sv.b1.u10.l05",
    "unitId": "sv.b1.u10",
    "type": "cloze",
+   "prompt": "Om jag hade ____ hade resultatet blivit annorlunda.",
+   "answer": "röstat",
+   "base": "rösta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u10.cloze.02",
+   "lessonId": "sv.b1.u10.l05",
+   "unitId": "sv.b1.u10",
+   "type": "cloze",
+   "prompt": "Ju fler som ____, desto bättre.",
+   "answer": "röstar",
+   "base": "rösta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u10.cloze.03",
+   "lessonId": "sv.b1.u10.l05",
+   "unitId": "sv.b1.u10",
+   "type": "cloze",
    "prompt": "Alla ____ har lika rättigheter.",
    "answer": "medborgare",
    "base": "medborgare",
@@ -5929,6 +6030,17 @@
    "lessonId": "sv.b1.u12.l05",
    "unitId": "sv.b1.u12",
    "type": "cloze",
+   "prompt": "Den nyutvecklade ____ är mycket snabb.",
+   "answer": "apparaten",
+   "base": "apparat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u12.cloze.02",
+   "lessonId": "sv.b1.u12.l05",
+   "unitId": "sv.b1.u12",
+   "type": "cloze",
    "prompt": "Den växande mängden ____ är ett problem.",
    "answer": "data",
    "base": "data",
@@ -5936,7 +6048,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.b1.u12.cloze.02",
+   "id": "sv.b1.u12.cloze.03",
    "lessonId": "sv.b1.u12.l05",
    "unitId": "sv.b1.u12",
    "type": "cloze",

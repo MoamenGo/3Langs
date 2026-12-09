@@ -179,7 +179,11 @@
     "sv.a1.u03.cloze.01",
     "sv.a1.u03.cloze.02",
     "sv.a1.u03.cloze.03",
-    "sv.a1.u03.cloze.04"
+    "sv.a1.u03.cloze.04",
+    "sv.a1.u03.cloze.05",
+    "sv.a1.u03.cloze.06",
+    "sv.a1.u03.cloze.07",
+    "sv.a1.u03.cloze.08"
    ],
    "recycleFrom": [
     "sv.a1.u01",
@@ -282,7 +286,8 @@
     "sv.a1.u05.cloze.03",
     "sv.a1.u05.cloze.04",
     "sv.a1.u05.cloze.05",
-    "sv.a1.u05.cloze.06"
+    "sv.a1.u05.cloze.06",
+    "sv.a1.u05.cloze.07"
    ],
    "recycleFrom": [
     "sv.a1.u02",
@@ -330,7 +335,10 @@
     "sv.a1.u06.cloze.01",
     "sv.a1.u06.cloze.02",
     "sv.a1.u06.cloze.03",
-    "sv.a1.u06.cloze.04"
+    "sv.a1.u06.cloze.04",
+    "sv.a1.u06.cloze.05",
+    "sv.a1.u06.cloze.06",
+    "sv.a1.u06.cloze.07"
    ],
    "recycleFrom": [
     "sv.a1.u03",
@@ -380,7 +388,9 @@
     "sv.a1.u07.cloze.03",
     "sv.a1.u07.cloze.04",
     "sv.a1.u07.cloze.05",
-    "sv.a1.u07.cloze.06"
+    "sv.a1.u07.cloze.06",
+    "sv.a1.u07.cloze.07",
+    "sv.a1.u07.cloze.08"
    ],
    "recycleFrom": [
     "sv.a1.u04",
@@ -430,7 +440,11 @@
     "sv.a1.u08.cloze.03",
     "sv.a1.u08.cloze.04",
     "sv.a1.u08.cloze.05",
-    "sv.a1.u08.cloze.06"
+    "sv.a1.u08.cloze.06",
+    "sv.a1.u08.cloze.07",
+    "sv.a1.u08.cloze.08",
+    "sv.a1.u08.cloze.09",
+    "sv.a1.u08.cloze.10"
    ],
    "recycleFrom": [
     "sv.a1.u05",
@@ -478,7 +492,11 @@
     "sv.a1.u09.cloze.01",
     "sv.a1.u09.cloze.02",
     "sv.a1.u09.cloze.03",
-    "sv.a1.u09.cloze.04"
+    "sv.a1.u09.cloze.04",
+    "sv.a1.u09.cloze.05",
+    "sv.a1.u09.cloze.06",
+    "sv.a1.u09.cloze.07",
+    "sv.a1.u09.cloze.08"
    ],
    "recycleFrom": [
     "sv.a1.u06",
@@ -525,7 +543,11 @@
     "sv.a1.u10.cloze.02",
     "sv.a1.u10.cloze.03",
     "sv.a1.u10.cloze.04",
-    "sv.a1.u10.cloze.05"
+    "sv.a1.u10.cloze.05",
+    "sv.a1.u10.cloze.06",
+    "sv.a1.u10.cloze.07",
+    "sv.a1.u10.cloze.08",
+    "sv.a1.u10.cloze.09"
    ],
    "recycleFrom": [
     "sv.a1.u07",
@@ -572,7 +594,9 @@
     "sv.a1.u11.cloze.01",
     "sv.a1.u11.cloze.02",
     "sv.a1.u11.cloze.03",
-    "sv.a1.u11.cloze.04"
+    "sv.a1.u11.cloze.04",
+    "sv.a1.u11.cloze.05",
+    "sv.a1.u11.cloze.06"
    ],
    "recycleFrom": [
     "sv.a1.u08",
@@ -20872,9 +20896,9 @@
    "lessonId": "sv.a1.u03.l06",
    "unitId": "sv.a1.u03",
    "type": "cloze",
-   "prompt": "Lampan är ____.",
-   "answer": "dyr",
-   "base": "dyr",
+   "prompt": "Köket är ____ och ljust.",
+   "answer": "stort",
+   "base": "stor",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -20883,9 +20907,53 @@
    "lessonId": "sv.a1.u03.l06",
    "unitId": "sv.a1.u03",
    "type": "cloze",
-   "prompt": "Stolen är ____.",
-   "answer": "billig",
-   "base": "billig",
+   "prompt": "____ är ny. Den är mycket bekväm.",
+   "answer": "Soffan",
+   "base": "soffa",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.05",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "____ är dyr.",
+   "answer": "Lampan",
+   "base": "lampa",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.06",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "____ är billig.",
+   "answer": "Stolen",
+   "base": "stol",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.07",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "____ är stängd.",
+   "answer": "Dörren",
+   "base": "dörr",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.08",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "____ är mycket litet.",
+   "answer": "Badrummet",
+   "base": "badrum",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21103,6 +21171,17 @@
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
+   "prompt": "Hur mycket ____ brödet?",
+   "answer": "kostar",
+   "base": "kosta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u05.cloze.02",
+   "lessonId": "sv.a1.u05.l07",
+   "unitId": "sv.a1.u05",
+   "type": "cloze",
    "prompt": "Skjortan kostar tjugo ____.",
    "answer": "euro",
    "base": "euro",
@@ -21110,7 +21189,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u05.cloze.02",
+   "id": "sv.a1.u05.cloze.03",
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
@@ -21121,7 +21200,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u05.cloze.03",
+   "id": "sv.a1.u05.cloze.04",
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
@@ -21132,18 +21211,18 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u05.cloze.04",
+   "id": "sv.a1.u05.cloze.05",
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
-   "prompt": "Är marknaden ____ i dag?",
-   "answer": "stängd",
-   "base": "stängd",
+   "prompt": "Är ____ stängd i dag?",
+   "answer": "marknaden",
+   "base": "marknad",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u05.cloze.05",
+   "id": "sv.a1.u05.cloze.06",
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
@@ -21154,7 +21233,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u05.cloze.06",
+   "id": "sv.a1.u05.cloze.07",
    "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
@@ -21213,14 +21292,47 @@
    "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
-   "prompt": "På kvällen sover jag ____ sent.",
-   "answer": "ofta",
-   "base": "ofta",
+   "prompt": "I dag ____ jag till fem.",
+   "answer": "arbetar",
+   "base": "arbeta",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
    "id": "sv.a1.u06.cloze.02",
+   "lessonId": "sv.a1.u06.l08",
+   "unitId": "sv.a1.u06",
+   "type": "cloze",
+   "prompt": "På ____ sover jag ofta sent.",
+   "answer": "kvällen",
+   "base": "kväll",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u06.cloze.03",
+   "lessonId": "sv.a1.u06.l08",
+   "unitId": "sv.a1.u06",
+   "type": "cloze",
+   "prompt": "Jag ____ klockan sex.",
+   "answer": "vaknar",
+   "base": "vakna",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u06.cloze.04",
+   "lessonId": "sv.a1.u06.l08",
+   "unitId": "sv.a1.u06",
+   "type": "cloze",
+   "prompt": "Tåget går om tio ____.",
+   "answer": "minuter",
+   "base": "minut",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u06.cloze.05",
    "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
@@ -21231,7 +21343,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u06.cloze.03",
+   "id": "sv.a1.u06.cloze.06",
    "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
@@ -21242,7 +21354,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u06.cloze.04",
+   "id": "sv.a1.u06.cloze.07",
    "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
@@ -21323,9 +21435,9 @@
    "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
-   "prompt": "På helgen spelar jag ____ med vänner.",
-   "answer": "fotboll",
-   "base": "fotboll",
+   "prompt": "På helgen ____ jag fotboll med vänner.",
+   "answer": "spelar",
+   "base": "spela",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21345,9 +21457,9 @@
    "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
-   "prompt": "Jag spelar gärna ____ med mitt lag.",
-   "answer": "fotboll",
-   "base": "fotboll",
+   "prompt": "Jag ____ gärna fotboll med mitt lag.",
+   "answer": "spelar",
+   "base": "spela",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21359,6 +21471,28 @@
    "prompt": "____ går jag på bio.",
    "answer": "Ibland",
    "base": "ibland",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.07",
+   "lessonId": "sv.a1.u07.l08",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "Vill du komma till ____?",
+   "answer": "konserten",
+   "base": "konsert",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.08",
+   "lessonId": "sv.a1.u07.l08",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "Jag bjuder in mina vänner till ____.",
+   "answer": "festen",
+   "base": "fest",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21411,6 +21545,17 @@
    "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
+   "prompt": "Ursäkta, var ligger ____?",
+   "answer": "stationen",
+   "base": "station",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.02",
+   "lessonId": "sv.a1.u08.l08",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
    "prompt": "Gå rakt fram och sedan ____.",
    "answer": "till vänster",
    "base": "till vänster",
@@ -21418,7 +21563,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u08.cloze.02",
+   "id": "sv.a1.u08.cloze.03",
    "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
@@ -21429,7 +21574,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u08.cloze.03",
+   "id": "sv.a1.u08.cloze.04",
    "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
@@ -21440,24 +21585,13 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u08.cloze.04",
-   "lessonId": "sv.a1.u08.l08",
-   "unitId": "sv.a1.u08",
-   "type": "cloze",
-   "prompt": "Sjukhuset ligger ____ stationen.",
-   "answer": "nära",
-   "base": "nära",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "sv.a1.u08.cloze.05",
    "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
-   "prompt": "Finns det en ____ i byggnaden?",
-   "answer": "hiss",
-   "base": "hiss",
+   "prompt": "Var ligger ____, tack?",
+   "answer": "rådhuset",
+   "base": "rådhus",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21466,9 +21600,53 @@
    "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
-   "prompt": "Caféet ligger ____ kyrkan.",
-   "answer": "mittemot",
-   "base": "mittemot",
+   "prompt": "Sjukhuset ligger nära ____.",
+   "answer": "stationen",
+   "base": "station",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.07",
+   "lessonId": "sv.a1.u08.l08",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "Sväng vänster vid ____.",
+   "answer": "trafikljuset",
+   "base": "trafikljus",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.08",
+   "lessonId": "sv.a1.u08.l08",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "____ ligger på andra våningen.",
+   "answer": "Biblioteket",
+   "base": "bibliotek",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.09",
+   "lessonId": "sv.a1.u08.l08",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "Finns det en hiss i ____?",
+   "answer": "byggnaden",
+   "base": "byggnad",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.10",
+   "lessonId": "sv.a1.u08.l08",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "Caféet ligger mittemot ____.",
+   "answer": "kyrkan",
+   "base": "kyrka",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21543,9 +21721,9 @@
    "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
-   "prompt": "Jag bokar en ____ till Stockholm.",
-   "answer": "returbiljett",
-   "base": "returbiljett",
+   "prompt": "På ____ flyger vi till Sverige.",
+   "answer": "semestern",
+   "base": "semester",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21554,9 +21732,53 @@
    "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
+   "prompt": "____ till Berlin är försenat.",
+   "answer": "Flyget",
+   "base": "flyg",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.05",
+   "lessonId": "sv.a1.u09.l08",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
+   "prompt": "Jag bokar en ____ till Stockholm.",
+   "answer": "returbiljett",
+   "base": "returbiljett",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.06",
+   "lessonId": "sv.a1.u09.l08",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
+   "prompt": "Var är ____ för tåget?",
+   "answer": "perrongen",
+   "base": "perrong",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.07",
+   "lessonId": "sv.a1.u09.l08",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
    "prompt": "Ditt ____, tack.",
    "answer": "pass",
    "base": "pass",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.08",
+   "lessonId": "sv.a1.u09.l08",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
+   "prompt": "Vädret är kallt och det ____.",
+   "answer": "regnar",
+   "base": "regn",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21609,9 +21831,9 @@
    "lessonId": "sv.a1.u10.l06",
    "unitId": "sv.a1.u10",
    "type": "cloze",
-   "prompt": "Jag är ____ och har feber.",
-   "answer": "sjuk",
-   "base": "sjuk",
+   "prompt": "Jag har ont i ____.",
+   "answer": "huvudet",
+   "base": "huvud",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21620,14 +21842,47 @@
    "lessonId": "sv.a1.u10.l06",
    "unitId": "sv.a1.u10",
    "type": "cloze",
-   "prompt": "Jag har ont i huvudet och ____.",
-   "answer": "feber",
-   "base": "feber",
+   "prompt": "Jag är ____ och har feber.",
+   "answer": "sjuk",
+   "base": "sjuk",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
    "id": "sv.a1.u10.cloze.03",
+   "lessonId": "sv.a1.u10.l06",
+   "unitId": "sv.a1.u10",
+   "type": "cloze",
+   "prompt": "Du borde gå till ____.",
+   "answer": "läkaren",
+   "base": "läkare",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u10.cloze.04",
+   "lessonId": "sv.a1.u10.l06",
+   "unitId": "sv.a1.u10",
+   "type": "cloze",
+   "prompt": "Jag har ont i ____ och feber.",
+   "answer": "huvudet",
+   "base": "huvud",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u10.cloze.05",
+   "lessonId": "sv.a1.u10.l06",
+   "unitId": "sv.a1.u10",
+   "type": "cloze",
+   "prompt": "Jag har ont i ____ och hostar.",
+   "answer": "halsen",
+   "base": "hals",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u10.cloze.06",
    "lessonId": "sv.a1.u10.l06",
    "unitId": "sv.a1.u10",
    "type": "cloze",
@@ -21638,7 +21893,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u10.cloze.04",
+   "id": "sv.a1.u10.cloze.07",
    "lessonId": "sv.a1.u10.l06",
    "unitId": "sv.a1.u10",
    "type": "cloze",
@@ -21649,13 +21904,24 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a1.u10.cloze.05",
+   "id": "sv.a1.u10.cloze.08",
    "lessonId": "sv.a1.u10.l06",
    "unitId": "sv.a1.u10",
    "type": "cloze",
-   "prompt": "Läkaren undersöker min ____.",
-   "answer": "rygg",
-   "base": "rygg",
+   "prompt": "____ undersöker min rygg.",
+   "answer": "Läkaren",
+   "base": "läkare",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u10.cloze.09",
+   "lessonId": "sv.a1.u10.l06",
+   "unitId": "sv.a1.u10",
+   "type": "cloze",
+   "prompt": "Jag är ____ mot det här läkemedlet.",
+   "answer": "allergisk",
+   "base": "allergi",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21738,6 +22004,28 @@
   },
   {
    "id": "sv.a1.u11.cloze.04",
+   "lessonId": "sv.a1.u11.l07",
+   "unitId": "sv.a1.u11",
+   "type": "cloze",
+   "prompt": "____ är klockan tio i projektrummet.",
+   "answer": "Mötet",
+   "base": "möte",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u11.cloze.05",
+   "lessonId": "sv.a1.u11.l07",
+   "unitId": "sv.a1.u11",
+   "type": "cloze",
+   "prompt": "____ är på fredag, jag behöver rapporten.",
+   "answer": "Deadlinen",
+   "base": "deadline",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u11.cloze.06",
    "lessonId": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
    "type": "cloze",

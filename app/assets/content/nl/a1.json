@@ -235,7 +235,8 @@
     "nl.a1.u04.cloze.04",
     "nl.a1.u04.cloze.05",
     "nl.a1.u04.cloze.06",
-    "nl.a1.u04.cloze.07"
+    "nl.a1.u04.cloze.07",
+    "nl.a1.u04.cloze.08"
    ],
    "recycleFrom": [
     "nl.a1.u01",
@@ -493,7 +494,9 @@
     "nl.a1.u09.cloze.05",
     "nl.a1.u09.cloze.06",
     "nl.a1.u09.cloze.07",
-    "nl.a1.u09.cloze.08"
+    "nl.a1.u09.cloze.08",
+    "nl.a1.u09.cloze.09",
+    "nl.a1.u09.cloze.10"
    ],
    "recycleFrom": [
     "nl.a1.u06",
@@ -20559,9 +20562,9 @@
    "lessonId": "nl.a1.u02.l06",
    "unitId": "nl.a1.u02",
    "type": "cloze",
-   "prompt": "Ik heb ____ broers.",
-   "answer": "twee",
-   "base": "twee",
+   "prompt": "Ik heb twee ____.",
+   "answer": "broers",
+   "base": "broer",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -20973,6 +20976,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.a1.u04.cloze.08",
+   "lessonId": "nl.a1.u04.l06",
+   "unitId": "nl.a1.u04",
+   "type": "cloze",
+   "prompt": "Twee ____, alstublieft.",
+   "answer": "broodjes",
+   "base": "brood",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.a1.gram.u05.ex01",
    "lessonId": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
@@ -21153,9 +21167,9 @@
    "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
-   "prompt": "'s Avonds slaap ik ____ laat.",
-   "answer": "vaak",
-   "base": "vaak",
+   "prompt": "'s ____ slaap ik vaak laat.",
+   "answer": "Avonds",
+   "base": "avond",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21241,9 +21255,9 @@
    "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
-   "prompt": "Ik lees ____ boeken.",
-   "answer": "graag",
-   "base": "graag",
+   "prompt": "Ik lees graag ____.",
+   "answer": "boeken",
+   "base": "boek",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21329,9 +21343,9 @@
    "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
-   "prompt": "Ik nodig mijn vrienden uit voor het ____.",
-   "answer": "feest",
-   "base": "feest",
+   "prompt": "Ik nodig mijn ____ uit voor het feest.",
+   "answer": "vrienden",
+   "base": "vriend",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21450,9 +21464,9 @@
    "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
-   "prompt": "Sla linksaf bij het ____.",
-   "answer": "verkeerslicht",
-   "base": "verkeerslicht",
+   "prompt": "Sla ____ bij het verkeerslicht.",
+   "answer": "linksaf",
+   "base": "links",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -21560,6 +21574,17 @@
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
+   "prompt": "Wanneer ____ de bus?",
+   "answer": "vertrekt",
+   "base": "vertrek",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a1.u09.cloze.04",
+   "lessonId": "nl.a1.u09.l08",
+   "unitId": "nl.a1.u09",
+   "type": "cloze",
    "prompt": "In de vakantie ____ we naar Zweden.",
    "answer": "vliegen",
    "base": "vliegen",
@@ -21567,7 +21592,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a1.u09.cloze.04",
+   "id": "nl.a1.u09.cloze.05",
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
@@ -21578,7 +21603,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a1.u09.cloze.05",
+   "id": "nl.a1.u09.cloze.06",
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
@@ -21589,7 +21614,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a1.u09.cloze.06",
+   "id": "nl.a1.u09.cloze.07",
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
@@ -21600,7 +21625,18 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a1.u09.cloze.07",
+   "id": "nl.a1.u09.cloze.08",
+   "lessonId": "nl.a1.u09.l08",
+   "unitId": "nl.a1.u09",
+   "type": "cloze",
+   "prompt": "Ik heb twee ____ en een tas.",
+   "answer": "koffers",
+   "base": "koffer",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a1.u09.cloze.09",
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
@@ -21611,7 +21647,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a1.u09.cloze.08",
+   "id": "nl.a1.u09.cloze.10",
    "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
