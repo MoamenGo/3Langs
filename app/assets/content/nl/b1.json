@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "lang": "nl",
- "contentVersion": "2026.11.24-phase5",
+ "contentVersion": "2026.12.09-book-fields",
  "level": {
   "id": "B1",
   "title": {
@@ -22,7 +22,18 @@
     "en": "Give reasons and explanations for opinions and plans",
     "ar": "تدي أسباب وتوضيح لآرائك وخططك"
    }
-  ]
+  ],
+  "book": {
+   "imprint": "3Lang",
+   "edition": "الطبعة الأولى 2026",
+   "isbn": null,
+   "trim": "176x250",
+   "bleedMm": 3,
+   "paper": "ورق داخلي 90 جم غير مطلي",
+   "cover": "غلاف 300 جم",
+   "audioBaseUrl": null,
+   "license": "CC BY-SA 4.0"
+  }
  },
  "units": [
   {
@@ -53,7 +64,16 @@
     "nl.b1.u01.l04",
     "nl.b1.u01.l05"
    ],
-   "sharedUnitId": "u.b1.01"
+   "sharedUnitId": "u.b1.01",
+   "exerciseIds": [
+    "nl.b1.gram.u01.ex01",
+    "nl.b1.gram.u01.ex02",
+    "nl.b1.gram.u01.ex03",
+    "nl.b1.gram.u01.ex04",
+    "nl.b1.u01.cloze.01",
+    "nl.b1.u01.cloze.02"
+   ],
+   "recycleFrom": []
   },
   {
    "id": "nl.b1.u02",
@@ -83,7 +103,18 @@
     "nl.b1.u02.l04",
     "nl.b1.u02.l05"
    ],
-   "sharedUnitId": "u.b1.02"
+   "sharedUnitId": "u.b1.02",
+   "exerciseIds": [
+    "nl.b1.gram.u02.ex01",
+    "nl.b1.gram.u02.ex02",
+    "nl.b1.gram.u02.ex03",
+    "nl.b1.gram.u02.ex04",
+    "nl.b1.u02.cloze.01",
+    "nl.b1.u02.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u01"
+   ]
   },
   {
    "id": "nl.b1.u03",
@@ -113,7 +144,19 @@
     "nl.b1.u03.l04",
     "nl.b1.u03.l05"
    ],
-   "sharedUnitId": "u.b1.03"
+   "sharedUnitId": "u.b1.03",
+   "exerciseIds": [
+    "nl.b1.gram.u03.ex01",
+    "nl.b1.gram.u03.ex02",
+    "nl.b1.gram.u03.ex03",
+    "nl.b1.gram.u03.ex04",
+    "nl.b1.u03.cloze.01",
+    "nl.b1.u03.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u01",
+    "nl.b1.u02"
+   ]
   },
   {
    "id": "nl.b1.u04",
@@ -143,7 +186,19 @@
     "nl.b1.u04.l04",
     "nl.b1.u04.l05"
    ],
-   "sharedUnitId": "u.b1.04"
+   "sharedUnitId": "u.b1.04",
+   "exerciseIds": [
+    "nl.b1.gram.u04.ex01",
+    "nl.b1.gram.u04.ex02",
+    "nl.b1.gram.u04.ex03",
+    "nl.b1.gram.u04.ex04",
+    "nl.b1.u04.cloze.01"
+   ],
+   "recycleFrom": [
+    "nl.b1.u01",
+    "nl.b1.u02",
+    "nl.b1.u03"
+   ]
   },
   {
    "id": "nl.b1.u05",
@@ -173,7 +228,20 @@
     "nl.b1.u05.l04",
     "nl.b1.u05.l05"
    ],
-   "sharedUnitId": "u.b1.05"
+   "sharedUnitId": "u.b1.05",
+   "exerciseIds": [
+    "nl.b1.gram.u05.ex01",
+    "nl.b1.gram.u05.ex02",
+    "nl.b1.gram.u05.ex03",
+    "nl.b1.gram.u05.ex04",
+    "nl.b1.u05.cloze.01",
+    "nl.b1.u05.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u02",
+    "nl.b1.u03",
+    "nl.b1.u04"
+   ]
   },
   {
    "id": "nl.b1.u06",
@@ -203,7 +271,21 @@
     "nl.b1.u06.l04",
     "nl.b1.u06.l05"
    ],
-   "sharedUnitId": "u.b1.06"
+   "sharedUnitId": "u.b1.06",
+   "exerciseIds": [
+    "nl.b1.gram.u06.ex01",
+    "nl.b1.gram.u06.ex02",
+    "nl.b1.gram.u06.ex03",
+    "nl.b1.gram.u06.ex04",
+    "nl.b1.u06.cloze.01",
+    "nl.b1.u06.cloze.02",
+    "nl.b1.u06.cloze.03"
+   ],
+   "recycleFrom": [
+    "nl.b1.u03",
+    "nl.b1.u04",
+    "nl.b1.u05"
+   ]
   },
   {
    "id": "nl.b1.u07",
@@ -233,7 +315,20 @@
     "nl.b1.u07.l04",
     "nl.b1.u07.l05"
    ],
-   "sharedUnitId": "u.b1.07"
+   "sharedUnitId": "u.b1.07",
+   "exerciseIds": [
+    "nl.b1.gram.u07.ex01",
+    "nl.b1.gram.u07.ex02",
+    "nl.b1.gram.u07.ex03",
+    "nl.b1.gram.u07.ex04",
+    "nl.b1.u07.cloze.01",
+    "nl.b1.u07.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u04",
+    "nl.b1.u05",
+    "nl.b1.u06"
+   ]
   },
   {
    "id": "nl.b1.u08",
@@ -263,7 +358,21 @@
     "nl.b1.u08.l04",
     "nl.b1.u08.l05"
    ],
-   "sharedUnitId": "u.b1.08"
+   "sharedUnitId": "u.b1.08",
+   "exerciseIds": [
+    "nl.b1.gram.u08.ex01",
+    "nl.b1.gram.u08.ex02",
+    "nl.b1.gram.u08.ex03",
+    "nl.b1.gram.u08.ex04",
+    "nl.b1.u08.cloze.01",
+    "nl.b1.u08.cloze.02",
+    "nl.b1.u08.cloze.03"
+   ],
+   "recycleFrom": [
+    "nl.b1.u05",
+    "nl.b1.u06",
+    "nl.b1.u07"
+   ]
   },
   {
    "id": "nl.b1.u09",
@@ -293,7 +402,21 @@
     "nl.b1.u09.l04",
     "nl.b1.u09.l05"
    ],
-   "sharedUnitId": "u.b1.09"
+   "sharedUnitId": "u.b1.09",
+   "exerciseIds": [
+    "nl.b1.gram.u09.ex01",
+    "nl.b1.gram.u09.ex02",
+    "nl.b1.gram.u09.ex03",
+    "nl.b1.gram.u09.ex04",
+    "nl.b1.u09.cloze.01",
+    "nl.b1.u09.cloze.02",
+    "nl.b1.u09.cloze.03"
+   ],
+   "recycleFrom": [
+    "nl.b1.u06",
+    "nl.b1.u07",
+    "nl.b1.u08"
+   ]
   },
   {
    "id": "nl.b1.u10",
@@ -323,7 +446,19 @@
     "nl.b1.u10.l04",
     "nl.b1.u10.l05"
    ],
-   "sharedUnitId": "u.b1.10"
+   "sharedUnitId": "u.b1.10",
+   "exerciseIds": [
+    "nl.b1.gram.u10.ex01",
+    "nl.b1.gram.u10.ex02",
+    "nl.b1.gram.u10.ex03",
+    "nl.b1.gram.u10.ex04",
+    "nl.b1.u10.cloze.01"
+   ],
+   "recycleFrom": [
+    "nl.b1.u07",
+    "nl.b1.u08",
+    "nl.b1.u09"
+   ]
   },
   {
    "id": "nl.b1.u11",
@@ -353,7 +488,18 @@
     "nl.b1.u11.l04",
     "nl.b1.u11.l05"
    ],
-   "sharedUnitId": "u.b1.11"
+   "sharedUnitId": "u.b1.11",
+   "exerciseIds": [
+    "nl.b1.gram.u11.ex01",
+    "nl.b1.gram.u11.ex02",
+    "nl.b1.gram.u11.ex03",
+    "nl.b1.gram.u11.ex04"
+   ],
+   "recycleFrom": [
+    "nl.b1.u08",
+    "nl.b1.u09",
+    "nl.b1.u10"
+   ]
   },
   {
    "id": "nl.b1.u12",
@@ -383,7 +529,21 @@
     "nl.b1.u12.l04",
     "nl.b1.u12.l05"
    ],
-   "sharedUnitId": "u.b1.12"
+   "sharedUnitId": "u.b1.12",
+   "exerciseIds": [
+    "nl.b1.gram.u12.ex01",
+    "nl.b1.gram.u12.ex02",
+    "nl.b1.gram.u12.ex03",
+    "nl.b1.gram.u12.ex04",
+    "nl.b1.u12.cloze.01",
+    "nl.b1.u12.cloze.02",
+    "nl.b1.u12.cloze.03"
+   ],
+   "recycleFrom": [
+    "nl.b1.u09",
+    "nl.b1.u10",
+    "nl.b1.u11"
+   ]
   },
   {
    "id": "nl.b1.u13",
@@ -413,7 +573,19 @@
     "nl.b1.u13.l04",
     "nl.b1.u13.l05"
    ],
-   "sharedUnitId": "u.b1.13"
+   "sharedUnitId": "u.b1.13",
+   "exerciseIds": [
+    "nl.b1.gram.u13.ex01",
+    "nl.b1.gram.u13.ex02",
+    "nl.b1.gram.u13.ex03",
+    "nl.b1.gram.u13.ex04",
+    "nl.b1.u13.cloze.01"
+   ],
+   "recycleFrom": [
+    "nl.b1.u10",
+    "nl.b1.u11",
+    "nl.b1.u12"
+   ]
   },
   {
    "id": "nl.b1.u14",
@@ -443,7 +615,20 @@
     "nl.b1.u14.l04",
     "nl.b1.u14.l05"
    ],
-   "sharedUnitId": "u.b1.14"
+   "sharedUnitId": "u.b1.14",
+   "exerciseIds": [
+    "nl.b1.gram.u14.ex01",
+    "nl.b1.gram.u14.ex02",
+    "nl.b1.gram.u14.ex03",
+    "nl.b1.gram.u14.ex04",
+    "nl.b1.u14.cloze.01",
+    "nl.b1.u14.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u11",
+    "nl.b1.u12",
+    "nl.b1.u13"
+   ]
   },
   {
    "id": "nl.b1.u15",
@@ -473,7 +658,20 @@
     "nl.b1.u15.l04",
     "nl.b1.u15.l05"
    ],
-   "sharedUnitId": "u.b1.15"
+   "sharedUnitId": "u.b1.15",
+   "exerciseIds": [
+    "nl.b1.gram.u15.ex01",
+    "nl.b1.gram.u15.ex02",
+    "nl.b1.gram.u15.ex03",
+    "nl.b1.gram.u15.ex04",
+    "nl.b1.u15.cloze.01",
+    "nl.b1.u15.cloze.02"
+   ],
+   "recycleFrom": [
+    "nl.b1.u12",
+    "nl.b1.u13",
+    "nl.b1.u14"
+   ]
   },
   {
    "id": "nl.b1.u16",
@@ -494,7 +692,13 @@
     "nl.b1.u16.l01",
     "nl.b1.u16.l02"
    ],
-   "sharedUnitId": "u.b1.16"
+   "sharedUnitId": "u.b1.16",
+   "exerciseIds": [],
+   "recycleFrom": [
+    "nl.b1.u13",
+    "nl.b1.u14",
+    "nl.b1.u15"
+   ]
   }
  ],
  "lessons": [
@@ -542,7 +746,13 @@
     "ar": "الماضي البسيط (imperfectum)"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u01"
+   "grammarId": "nl.b1.gram.u01",
+   "exerciseIds": [
+    "nl.b1.gram.u01.ex01",
+    "nl.b1.gram.u01.ex02",
+    "nl.b1.gram.u01.ex03",
+    "nl.b1.gram.u01.ex04"
+   ]
   },
   {
    "id": "nl.b1.u01.l04",
@@ -611,8 +821,7 @@
     "nl.b1.vocab.functie",
     "nl.b1.vocab.vaardigheid",
     "nl.b1.vocab.werkgever",
-    "nl.b1.vocab.contract",
-    "nl.b1.vocab.werkloos"
+    "nl.b1.vocab.contract"
    ]
   },
   {
@@ -625,7 +834,13 @@
     "ar": "الجمل الموصولة بـ die وdat"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u02"
+   "grammarId": "nl.b1.gram.u02",
+   "exerciseIds": [
+    "nl.b1.gram.u02.ex01",
+    "nl.b1.gram.u02.ex02",
+    "nl.b1.gram.u02.ex03",
+    "nl.b1.gram.u02.ex04"
+   ]
   },
   {
    "id": "nl.b1.u02.l04",
@@ -660,8 +875,7 @@
     "nl.b1.vocab.functie",
     "nl.b1.vocab.vaardigheid",
     "nl.b1.vocab.werkgever",
-    "nl.b1.vocab.contract",
-    "nl.b1.vocab.werkloos"
+    "nl.b1.vocab.contract"
    ]
   },
   {
@@ -708,7 +922,13 @@
     "ar": "حروف الجر في الجمل الموصولة؛ laten"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u03"
+   "grammarId": "nl.b1.gram.u03",
+   "exerciseIds": [
+    "nl.b1.gram.u03.ex01",
+    "nl.b1.gram.u03.ex02",
+    "nl.b1.gram.u03.ex03",
+    "nl.b1.gram.u03.ex04"
+   ]
   },
   {
    "id": "nl.b1.u03.l04",
@@ -790,7 +1010,13 @@
     "ar": "المجهول مع أفعال الوجه؛ uitgeven aan"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u04"
+   "grammarId": "nl.b1.gram.u04",
+   "exerciseIds": [
+    "nl.b1.gram.u04.ex01",
+    "nl.b1.gram.u04.ex02",
+    "nl.b1.gram.u04.ex03",
+    "nl.b1.gram.u04.ex04"
+   ]
   },
   {
    "id": "nl.b1.u04.l04",
@@ -872,7 +1098,13 @@
     "ar": "المجهول في الأزمنة المختلفة؛ worden"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u05"
+   "grammarId": "nl.b1.gram.u05",
+   "exerciseIds": [
+    "nl.b1.gram.u05.ex01",
+    "nl.b1.gram.u05.ex02",
+    "nl.b1.gram.u05.ex03",
+    "nl.b1.gram.u05.ex04"
+   ]
   },
   {
    "id": "nl.b1.u05.l04",
@@ -954,7 +1186,13 @@
     "ar": "hoewel ولا toch؛ الكلام المنقول"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u06"
+   "grammarId": "nl.b1.gram.u06",
+   "exerciseIds": [
+    "nl.b1.gram.u06.ex01",
+    "nl.b1.gram.u06.ex02",
+    "nl.b1.gram.u06.ex03",
+    "nl.b1.gram.u06.ex04"
+   ]
   },
   {
    "id": "nl.b1.u06.l04",
@@ -1035,7 +1273,13 @@
     "ar": "om ... te وzodat"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u07"
+   "grammarId": "nl.b1.gram.u07",
+   "exerciseIds": [
+    "nl.b1.gram.u07.ex01",
+    "nl.b1.gram.u07.ex02",
+    "nl.b1.gram.u07.ex03",
+    "nl.b1.gram.u07.ex04"
+   ]
   },
   {
    "id": "nl.b1.u07.l04",
@@ -1117,7 +1361,13 @@
     "ar": "الماضي الأسبق؛ nadat وvoordat"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u08"
+   "grammarId": "nl.b1.gram.u08",
+   "exerciseIds": [
+    "nl.b1.gram.u08.ex01",
+    "nl.b1.gram.u08.ex02",
+    "nl.b1.gram.u08.ex03",
+    "nl.b1.gram.u08.ex04"
+   ]
   },
   {
    "id": "nl.b1.u08.l04",
@@ -1186,8 +1436,7 @@
     "nl.b1.vocab.openbaar_vervoer",
     "nl.b1.vocab.vanwege",
     "nl.b1.vocab.in_plaats_van",
-    "nl.b1.vocab.aankomen",
-    "nl.b1.vocab.missen"
+    "nl.b1.vocab.aankomen"
    ]
   },
   {
@@ -1200,7 +1449,13 @@
     "ar": "vanwege وtijdens وin plaats van وondanks"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u09"
+   "grammarId": "nl.b1.gram.u09",
+   "exerciseIds": [
+    "nl.b1.gram.u09.ex01",
+    "nl.b1.gram.u09.ex02",
+    "nl.b1.gram.u09.ex03",
+    "nl.b1.gram.u09.ex04"
+   ]
   },
   {
    "id": "nl.b1.u09.l04",
@@ -1235,8 +1490,7 @@
     "nl.b1.vocab.openbaar_vervoer",
     "nl.b1.vocab.vanwege",
     "nl.b1.vocab.in_plaats_van",
-    "nl.b1.vocab.aankomen",
-    "nl.b1.vocab.missen"
+    "nl.b1.vocab.aankomen"
    ]
   },
   {
@@ -1283,7 +1537,13 @@
     "ar": "الماضي غير الحقيقي؛ hoe ... hoe"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u10"
+   "grammarId": "nl.b1.gram.u10",
+   "exerciseIds": [
+    "nl.b1.gram.u10.ex01",
+    "nl.b1.gram.u10.ex02",
+    "nl.b1.gram.u10.ex03",
+    "nl.b1.gram.u10.ex04"
+   ]
   },
   {
    "id": "nl.b1.u10.l04",
@@ -1366,7 +1626,13 @@
     "ar": "أفعال مع حروف جر؛ waar- وer-"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u11"
+   "grammarId": "nl.b1.gram.u11",
+   "exerciseIds": [
+    "nl.b1.gram.u11.ex01",
+    "nl.b1.gram.u11.ex02",
+    "nl.b1.gram.u11.ex03",
+    "nl.b1.gram.u11.ex04"
+   ]
   },
   {
    "id": "nl.b1.u11.l04",
@@ -1449,7 +1715,13 @@
     "ar": "اسم الفاعل واسم المفعول كصفات"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u12"
+   "grammarId": "nl.b1.gram.u12",
+   "exerciseIds": [
+    "nl.b1.gram.u12.ex01",
+    "nl.b1.gram.u12.ex02",
+    "nl.b1.gram.u12.ex03",
+    "nl.b1.gram.u12.ex04"
+   ]
   },
   {
    "id": "nl.b1.u12.l04",
@@ -1532,7 +1804,13 @@
     "ar": "أدوات الربط المزدوجة"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u13"
+   "grammarId": "nl.b1.gram.u13",
+   "exerciseIds": [
+    "nl.b1.gram.u13.ex01",
+    "nl.b1.gram.u13.ex02",
+    "nl.b1.gram.u13.ex03",
+    "nl.b1.gram.u13.ex04"
+   ]
   },
   {
    "id": "nl.b1.u13.l04",
@@ -1581,7 +1859,6 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
     "nl.b1.vocab.integratie",
     "nl.b1.vocab.heimwee",
@@ -1614,7 +1891,13 @@
     "ar": "المستقبل بـ zullen وgaan"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u14"
+   "grammarId": "nl.b1.gram.u14",
+   "exerciseIds": [
+    "nl.b1.gram.u14.ex01",
+    "nl.b1.gram.u14.ex02",
+    "nl.b1.gram.u14.ex03",
+    "nl.b1.gram.u14.ex04"
+   ]
   },
   {
    "id": "nl.b1.u14.l04",
@@ -1641,7 +1924,6 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
-    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
     "nl.b1.vocab.integratie",
     "nl.b1.vocab.heimwee",
@@ -1682,8 +1964,7 @@
     "nl.b1.vocab.geachte_heer",
     "nl.b1.vocab.bevestigen",
     "nl.b1.vocab.afzeggen",
-    "nl.b1.vocab.aanmelding",
-    "nl.b1.vocab.dankbaar"
+    "nl.b1.vocab.aanmelding"
    ]
   },
   {
@@ -1696,7 +1977,13 @@
     "ar": "الأسلوب الرسمي في الإيميلات"
    },
    "items": [],
-   "grammarId": "nl.b1.gram.u15"
+   "grammarId": "nl.b1.gram.u15",
+   "exerciseIds": [
+    "nl.b1.gram.u15.ex01",
+    "nl.b1.gram.u15.ex02",
+    "nl.b1.gram.u15.ex03",
+    "nl.b1.gram.u15.ex04"
+   ]
   },
   {
    "id": "nl.b1.u15.l04",
@@ -1731,8 +2018,7 @@
     "nl.b1.vocab.geachte_heer",
     "nl.b1.vocab.bevestigen",
     "nl.b1.vocab.afzeggen",
-    "nl.b1.vocab.aanmelding",
-    "nl.b1.vocab.dankbaar"
+    "nl.b1.vocab.aanmelding"
    ]
   },
   {
@@ -1750,31 +2036,31 @@
     "nl.b1.vocab.uitleggen",
     "nl.b1.vocab.cv",
     "nl.b1.vocab.vaardigheid",
-    "nl.b1.vocab.huisgenoot",
-    "nl.b1.vocab.afval",
-    "nl.b1.vocab.conflict",
-    "nl.b1.vocab.schuld",
-    "nl.b1.vocab.consument",
-    "nl.b1.vocab.natuur",
-    "nl.b1.vocab.beschermen",
-    "nl.b1.vocab.toekomst",
-    "nl.b1.vocab.journalist",
-    "nl.b1.vocab.toch",
-    "nl.b1.vocab.patient",
-    "nl.b1.vocab.vermijden",
-    "nl.b1.vocab.tentoonstelling",
-    "nl.b1.vocab.theater",
-    "nl.b1.vocab.beroemd",
-    "nl.b1.vocab.fiets",
-    "nl.b1.vocab.in_plaats_van",
-    "nl.b1.vocab.regering",
-    "nl.b1.vocab.samenleving",
-    "nl.b1.vocab.hoe_hoe",
-    "nl.b1.vocab.boos",
-    "nl.b1.vocab.denken_aan",
-    "nl.b1.vocab.onderzoek",
-    "nl.b1.vocab.gegevens",
-    "nl.b1.vocab.ontwikkeld"
+    "nl.b1.vocab.regel",
+    "nl.b1.vocab.delen",
+    "nl.b1.vocab.laten",
+    "nl.b1.vocab.bon",
+    "nl.b1.vocab.ruilen",
+    "nl.b1.vocab.klimaat",
+    "nl.b1.vocab.recyclen",
+    "nl.b1.vocab.nieuws",
+    "nl.b1.vocab.mening",
+    "nl.b1.vocab.bron",
+    "nl.b1.vocab.behandeling",
+    "nl.b1.vocab.om_te",
+    "nl.b1.vocab.schilderij_tentoonstelling",
+    "nl.b1.vocab.publiek",
+    "nl.b1.vocab.verkeer",
+    "nl.b1.vocab.verbinding",
+    "nl.b1.vocab.aankomen",
+    "nl.b1.vocab.stemmen",
+    "nl.b1.vocab.recht",
+    "nl.b1.vocab.gelukkig",
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.dromen_van",
+    "nl.b1.vocab.ontwikkelen",
+    "nl.b1.vocab.vooruitgang",
+    "nl.b1.vocab.wedstrijd"
    ]
   },
   {
@@ -1805,7 +2091,8 @@
    "conceptId": "c.b1.education",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.onderwijs.audio"
   },
   {
    "id": "nl.b1.vocab.universiteit",
@@ -1822,7 +2109,8 @@
    "conceptId": "c.b1.university",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.universiteit.audio"
   },
   {
    "id": "nl.b1.vocab.cursus",
@@ -1839,7 +2127,8 @@
    "conceptId": "c.b1.course",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.cursus.audio"
   },
   {
    "id": "nl.b1.vocab.examen",
@@ -1858,7 +2147,8 @@
     "nl.b1.sent.u01_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.examen.audio"
   },
   {
    "id": "nl.b1.vocab.slagen",
@@ -1875,7 +2165,8 @@
    "conceptId": "c.b1.pass_exam",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.slagen.audio"
   },
   {
    "id": "nl.b1.vocab.vak",
@@ -1892,7 +2183,8 @@
    "conceptId": "c.b1.subject",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vak.audio"
   },
   {
    "id": "nl.b1.vocab.kennis",
@@ -1911,7 +2203,8 @@
     "nl.b1.sent.u01_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kennis.audio"
   },
   {
    "id": "nl.b1.vocab.begrijpen",
@@ -1928,7 +2221,8 @@
    "conceptId": "c.b1.understand",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.begrijpen.audio"
   },
   {
    "id": "nl.b1.vocab.uitleggen",
@@ -1945,7 +2239,8 @@
    "conceptId": "c.b1.explain",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uitleggen.audio"
   },
   {
    "id": "nl.b1.vocab.verbeteren",
@@ -1964,7 +2259,8 @@
     "nl.b1.sent.u01_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verbeteren.audio"
   },
   {
    "id": "nl.b1.vocab.sollicitatie",
@@ -1981,7 +2277,8 @@
    "conceptId": "c.b1.application",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.sollicitatie.audio"
   },
   {
    "id": "nl.b1.vocab.solliciteren",
@@ -1998,7 +2295,8 @@
    "conceptId": "c.b1.apply",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.solliciteren.audio"
   },
   {
    "id": "nl.b1.vocab.cv",
@@ -2015,7 +2313,8 @@
    "conceptId": "c.b1.cv",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.cv.audio"
   },
   {
    "id": "nl.b1.vocab.ervaring",
@@ -2032,7 +2331,8 @@
    "conceptId": "c.b1.experience",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ervaring.audio"
   },
   {
    "id": "nl.b1.vocab.sollicitatiegesprek",
@@ -2049,7 +2349,8 @@
    "conceptId": "c.b1.interview",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.sollicitatiegesprek.audio"
   },
   {
    "id": "nl.b1.vocab.functie",
@@ -2068,7 +2369,8 @@
     "nl.b1.sent.u02_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.functie.audio"
   },
   {
    "id": "nl.b1.vocab.vaardigheid",
@@ -2085,7 +2387,8 @@
    "conceptId": "c.b1.skill",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vaardigheid.audio"
   },
   {
    "id": "nl.b1.vocab.werkgever",
@@ -2102,7 +2405,8 @@
    "conceptId": "c.b1.employer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.werkgever.audio"
   },
   {
    "id": "nl.b1.vocab.contract",
@@ -2121,24 +2425,8 @@
     "nl.b1.sent.u02_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.vocab.werkloos",
-   "lemma": "werkloos",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
-   },
-   "conceptId": "c.b1.unemployed",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.contract.audio"
   },
   {
    "id": "nl.b1.vocab.huisgenoot",
@@ -2157,7 +2445,8 @@
     "nl.b1.sent.u03_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.huisgenoot.audio"
   },
   {
    "id": "nl.b1.vocab.regel",
@@ -2174,7 +2463,8 @@
    "conceptId": "c.b1.rule",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.regel.audio"
   },
   {
    "id": "nl.b1.vocab.lawaai",
@@ -2193,7 +2483,8 @@
     "nl.b1.sent.u03_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.lawaai.audio"
   },
   {
    "id": "nl.b1.vocab.schoonmaken",
@@ -2210,7 +2501,8 @@
    "conceptId": "c.b1.clean",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.schoonmaken.audio"
   },
   {
    "id": "nl.b1.vocab.afval",
@@ -2227,7 +2519,8 @@
    "conceptId": "c.b1.rubbish",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.afval.audio"
   },
   {
    "id": "nl.b1.vocab.delen",
@@ -2244,7 +2537,8 @@
    "conceptId": "c.b1.share",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.delen.audio"
   },
   {
    "id": "nl.b1.vocab.respecteren",
@@ -2261,7 +2555,8 @@
    "conceptId": "c.b1.respect",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.respecteren.audio"
   },
   {
    "id": "nl.b1.vocab.klagen",
@@ -2280,7 +2575,8 @@
     "nl.b1.sent.u03_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.klagen.audio"
   },
   {
    "id": "nl.b1.vocab.conflict",
@@ -2297,7 +2593,8 @@
    "conceptId": "c.b1.conflict",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.conflict.audio"
   },
   {
    "id": "nl.b1.vocab.laten",
@@ -2314,7 +2611,8 @@
    "conceptId": "c.b1.let",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.laten.audio"
   },
   {
    "id": "nl.b1.vocab.uitgeven",
@@ -2331,7 +2629,8 @@
    "conceptId": "c.b1.spend",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uitgeven.audio"
   },
   {
    "id": "nl.b1.vocab.sparen",
@@ -2348,7 +2647,8 @@
    "conceptId": "c.b1.save",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.sparen.audio"
   },
   {
    "id": "nl.b1.vocab.schuld",
@@ -2365,7 +2665,8 @@
    "conceptId": "c.b1.debt",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.schuld.audio"
   },
   {
    "id": "nl.b1.vocab.bon",
@@ -2382,7 +2683,8 @@
    "conceptId": "c.b1.receipt",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bon.audio"
   },
   {
    "id": "nl.b1.vocab.aanbieding",
@@ -2399,7 +2701,8 @@
    "conceptId": "c.b1.offer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.aanbieding.audio"
   },
   {
    "id": "nl.b1.vocab.klant",
@@ -2418,7 +2721,8 @@
     "nl.b1.sent.u04_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.klant.audio"
   },
   {
    "id": "nl.b1.vocab.consument",
@@ -2435,7 +2739,8 @@
    "conceptId": "c.b1.consumer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.consument.audio"
   },
   {
    "id": "nl.b1.vocab.ruilen",
@@ -2452,7 +2757,8 @@
    "conceptId": "c.b1.exchange",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ruilen.audio"
   },
   {
    "id": "nl.b1.vocab.waardevol",
@@ -2469,7 +2775,8 @@
    "conceptId": "c.b1.expensive_b1",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.waardevol.audio"
   },
   {
    "id": "nl.b1.vocab.milieu",
@@ -2486,7 +2793,8 @@
    "conceptId": "c.b1.environment",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.milieu.audio"
   },
   {
    "id": "nl.b1.vocab.natuur",
@@ -2505,7 +2813,8 @@
     "nl.b1.sent.u05_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.natuur.audio"
   },
   {
    "id": "nl.b1.vocab.klimaat",
@@ -2524,7 +2833,8 @@
     "nl.b1.sent.u05_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.klimaat.audio"
   },
   {
    "id": "nl.b1.vocab.energie",
@@ -2541,7 +2851,8 @@
    "conceptId": "c.b1.energy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.energie.audio"
   },
   {
    "id": "nl.b1.vocab.vervuiling",
@@ -2558,7 +2869,8 @@
    "conceptId": "c.b1.pollution",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vervuiling.audio"
   },
   {
    "id": "nl.b1.vocab.beschermen",
@@ -2577,7 +2889,8 @@
     "nl.b1.sent.u05_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.beschermen.audio"
   },
   {
    "id": "nl.b1.vocab.recyclen",
@@ -2594,7 +2907,8 @@
    "conceptId": "c.b1.recycle",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.recyclen.audio"
   },
   {
    "id": "nl.b1.vocab.boom",
@@ -2613,7 +2927,8 @@
     "nl.b1.sent.u05_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.boom.audio"
   },
   {
    "id": "nl.b1.vocab.verspillen",
@@ -2630,7 +2945,8 @@
    "conceptId": "c.b1.waste_v",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verspillen.audio"
   },
   {
    "id": "nl.b1.vocab.toekomst",
@@ -2647,7 +2963,8 @@
    "conceptId": "c.b1.future",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.toekomst.audio"
   },
   {
    "id": "nl.b1.vocab.nieuws",
@@ -2666,7 +2983,8 @@
     "nl.b1.sent.u06_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.nieuws.audio"
   },
   {
    "id": "nl.b1.vocab.artikel",
@@ -2685,7 +3003,8 @@
     "nl.b1.sent.u06_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.artikel.audio"
   },
   {
    "id": "nl.b1.vocab.berichten",
@@ -2702,7 +3021,8 @@
    "conceptId": "c.b1.report",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.berichten.audio"
   },
   {
    "id": "nl.b1.vocab.journalist",
@@ -2721,7 +3041,8 @@
     "nl.b1.sent.u06_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.journalist.audio"
   },
   {
    "id": "nl.b1.vocab.mening",
@@ -2738,7 +3059,8 @@
    "conceptId": "c.b1.opinion",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.mening.audio"
   },
   {
    "id": "nl.b1.vocab.beweren",
@@ -2755,7 +3077,8 @@
    "conceptId": "c.b1.claim",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.beweren.audio"
   },
   {
    "id": "nl.b1.vocab.hoewel",
@@ -2774,7 +3097,8 @@
     "nl.b1.sent.u06_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hoewel.audio"
   },
   {
    "id": "nl.b1.vocab.toch",
@@ -2793,7 +3117,8 @@
     "nl.b1.sent.u06_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.toch.audio"
   },
   {
    "id": "nl.b1.vocab.bron",
@@ -2810,7 +3135,8 @@
    "conceptId": "c.b1.source",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bron.audio"
   },
   {
    "id": "nl.b1.vocab.zorgverzekering",
@@ -2829,7 +3155,8 @@
     "nl.b1.sent.u07_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zorgverzekering.audio"
   },
   {
    "id": "nl.b1.vocab.ziekenhuis",
@@ -2846,7 +3173,8 @@
    "conceptId": "c.b1.hospital",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ziekenhuis.audio"
   },
   {
    "id": "nl.b1.vocab.patient",
@@ -2865,7 +3193,8 @@
     "nl.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.patient.audio"
   },
   {
    "id": "nl.b1.vocab.behandeling",
@@ -2882,7 +3211,8 @@
    "conceptId": "c.b1.treatment",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.behandeling.audio"
   },
   {
    "id": "nl.b1.vocab.noodgeval",
@@ -2899,7 +3229,8 @@
    "conceptId": "c.b1.emergency",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.noodgeval.audio"
   },
   {
    "id": "nl.b1.vocab.verpleegkundige",
@@ -2918,7 +3249,8 @@
     "nl.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verpleegkundige.audio"
   },
   {
    "id": "nl.b1.vocab.vermijden",
@@ -2935,7 +3267,8 @@
    "conceptId": "c.b1.avoid",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vermijden.audio"
   },
   {
    "id": "nl.b1.vocab.om_te",
@@ -2952,7 +3285,8 @@
    "conceptId": "c.b1.in_order_to",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.om_te.audio"
   },
   {
    "id": "nl.b1.vocab.zodat",
@@ -2971,7 +3305,8 @@
     "nl.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zodat.audio"
   },
   {
    "id": "nl.b1.vocab.kunst",
@@ -2988,7 +3323,8 @@
    "conceptId": "c.b1.art",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kunst.audio"
   },
   {
    "id": "nl.b1.vocab.tentoonstelling",
@@ -3007,7 +3343,8 @@
     "nl.b1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.tentoonstelling.audio"
   },
   {
    "id": "nl.b1.vocab.schilderij_tentoonstelling",
@@ -3024,7 +3361,8 @@
    "conceptId": "c.b1.painting",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.schilderij_tentoonstelling.audio"
   },
   {
    "id": "nl.b1.vocab.kunstenaar",
@@ -3043,7 +3381,8 @@
     "nl.b1.sent.u08_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kunstenaar.audio"
   },
   {
    "id": "nl.b1.vocab.concert",
@@ -3062,7 +3401,8 @@
     "nl.b1.sent.u08_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.concert.audio"
   },
   {
    "id": "nl.b1.vocab.theater",
@@ -3079,7 +3419,8 @@
    "conceptId": "c.b1.theatre",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.theater.audio"
   },
   {
    "id": "nl.b1.vocab.publiek",
@@ -3096,7 +3437,8 @@
    "conceptId": "c.b1.audience",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.publiek.audio"
   },
   {
    "id": "nl.b1.vocab.nadat",
@@ -3115,7 +3457,8 @@
     "nl.b1.sent.u08_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.nadat.audio"
   },
   {
    "id": "nl.b1.vocab.voordat",
@@ -3134,7 +3477,8 @@
     "nl.b1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.voordat.audio"
   },
   {
    "id": "nl.b1.vocab.beroemd",
@@ -3153,7 +3497,8 @@
     "nl.b1.sent.u08_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.beroemd.audio"
   },
   {
    "id": "nl.b1.vocab.verkeer",
@@ -3170,7 +3515,8 @@
    "conceptId": "c.b1.traffic",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verkeer.audio"
   },
   {
    "id": "nl.b1.vocab.file",
@@ -3189,7 +3535,8 @@
     "nl.b1.sent.u09_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.file.audio"
   },
   {
    "id": "nl.b1.vocab.vertraging",
@@ -3208,7 +3555,8 @@
     "nl.b1.sent.u09_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vertraging.audio"
   },
   {
    "id": "nl.b1.vocab.fiets",
@@ -3227,7 +3575,8 @@
     "nl.b1.sent.u09_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.fiets.audio"
   },
   {
    "id": "nl.b1.vocab.verbinding",
@@ -3244,7 +3593,8 @@
    "conceptId": "c.b1.connection",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verbinding.audio"
   },
   {
    "id": "nl.b1.vocab.openbaar_vervoer",
@@ -3261,7 +3611,8 @@
    "conceptId": "c.b1.public_transport",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.openbaar_vervoer.audio"
   },
   {
    "id": "nl.b1.vocab.vanwege",
@@ -3280,7 +3631,8 @@
     "nl.b1.sent.u09_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vanwege.audio"
   },
   {
    "id": "nl.b1.vocab.in_plaats_van",
@@ -3299,7 +3651,8 @@
     "nl.b1.sent.u09_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.in_plaats_van.audio"
   },
   {
    "id": "nl.b1.vocab.aankomen",
@@ -3316,24 +3669,8 @@
    "conceptId": "c.b1.arrive",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.vocab.missen",
-   "lemma": "missen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يفوّت",
-    "en": "to miss (a train)"
-   },
-   "conceptId": "c.b1.miss",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.aankomen.audio"
   },
   {
    "id": "nl.b1.vocab.politiek",
@@ -3350,7 +3687,8 @@
    "conceptId": "c.b1.politics",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.politiek.audio"
   },
   {
    "id": "nl.b1.vocab.regering",
@@ -3367,7 +3705,8 @@
    "conceptId": "c.b1.government",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.regering.audio"
   },
   {
    "id": "nl.b1.vocab.verkiezing",
@@ -3384,7 +3723,8 @@
    "conceptId": "c.b1.election",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verkiezing.audio"
   },
   {
    "id": "nl.b1.vocab.stemmen",
@@ -3403,7 +3743,8 @@
     "nl.b1.sent.u10_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.stemmen.audio"
   },
   {
    "id": "nl.b1.vocab.burger",
@@ -3422,7 +3763,8 @@
     "nl.b1.sent.u10_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.burger.audio"
   },
   {
    "id": "nl.b1.vocab.samenleving",
@@ -3439,7 +3781,8 @@
    "conceptId": "c.b1.society",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.samenleving.audio"
   },
   {
    "id": "nl.b1.vocab.wet",
@@ -3456,7 +3799,8 @@
    "conceptId": "c.b1.law",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wet.audio"
   },
   {
    "id": "nl.b1.vocab.recht",
@@ -3475,7 +3819,8 @@
     "nl.b1.sent.u10_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.recht.audio"
   },
   {
    "id": "nl.b1.vocab.gelijk",
@@ -3492,7 +3837,8 @@
    "conceptId": "c.b1.equal",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gelijk.audio"
   },
   {
    "id": "nl.b1.vocab.hoe_hoe",
@@ -3509,7 +3855,8 @@
    "conceptId": "c.b1.the_more",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hoe_hoe.audio"
   },
   {
    "id": "nl.b1.vocab.gevoel",
@@ -3526,7 +3873,8 @@
    "conceptId": "c.b1.feeling",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gevoel.audio"
   },
   {
    "id": "nl.b1.vocab.gelukkig",
@@ -3543,7 +3891,8 @@
    "conceptId": "c.b1.happy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gelukkig.audio"
   },
   {
    "id": "nl.b1.vocab.verdrietig",
@@ -3560,7 +3909,8 @@
    "conceptId": "c.b1.sad",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verdrietig.audio"
   },
   {
    "id": "nl.b1.vocab.boos",
@@ -3577,7 +3927,8 @@
    "conceptId": "c.b1.angry",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.boos.audio"
   },
   {
    "id": "nl.b1.vocab.jaloers",
@@ -3594,7 +3945,8 @@
    "conceptId": "c.b1.jealous",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.jaloers.audio"
   },
   {
    "id": "nl.b1.vocab.vertrouwen",
@@ -3611,7 +3963,8 @@
    "conceptId": "c.b1.trust",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vertrouwen.audio"
   },
   {
    "id": "nl.b1.vocab.wachten_op",
@@ -3628,7 +3981,8 @@
    "conceptId": "c.b1.wait_for",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wachten_op.audio"
   },
   {
    "id": "nl.b1.vocab.denken_aan",
@@ -3645,7 +3999,8 @@
    "conceptId": "c.b1.think_of",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.denken_aan.audio"
   },
   {
    "id": "nl.b1.vocab.bang_zijn_voor",
@@ -3662,7 +4017,8 @@
    "conceptId": "c.b1.be_afraid",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bang_zijn_voor.audio"
   },
   {
    "id": "nl.b1.vocab.dromen_van",
@@ -3679,7 +4035,8 @@
    "conceptId": "c.b1.dream",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.dromen_van.audio"
   },
   {
    "id": "nl.b1.vocab.wetenschap",
@@ -3696,7 +4053,8 @@
    "conceptId": "c.b1.science",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wetenschap.audio"
   },
   {
    "id": "nl.b1.vocab.onderzoek",
@@ -3715,7 +4073,8 @@
     "nl.b1.sent.u12_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.onderzoek.audio"
   },
   {
    "id": "nl.b1.vocab.uitvinding",
@@ -3732,7 +4091,8 @@
    "conceptId": "c.b1.invention",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uitvinding.audio"
   },
   {
    "id": "nl.b1.vocab.ontwikkelen",
@@ -3749,7 +4109,8 @@
    "conceptId": "c.b1.develop",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ontwikkelen.audio"
   },
   {
    "id": "nl.b1.vocab.apparaat",
@@ -3768,7 +4129,8 @@
     "nl.b1.sent.u12_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.apparaat.audio"
   },
   {
    "id": "nl.b1.vocab.gegevens",
@@ -3787,7 +4149,8 @@
     "nl.b1.sent.u12_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gegevens.audio"
   },
   {
    "id": "nl.b1.vocab.robot",
@@ -3804,7 +4167,8 @@
    "conceptId": "c.b1.robot",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.robot.audio"
   },
   {
    "id": "nl.b1.vocab.vooruitgang",
@@ -3823,7 +4187,8 @@
     "nl.b1.sent.u12_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vooruitgang.audio"
   },
   {
    "id": "nl.b1.vocab.groeiend",
@@ -3840,7 +4205,8 @@
    "conceptId": "c.b1.growing",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.groeiend.audio"
   },
   {
    "id": "nl.b1.vocab.ontwikkeld",
@@ -3857,7 +4223,8 @@
    "conceptId": "c.b1.developed",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ontwikkeld.audio"
   },
   {
    "id": "nl.b1.vocab.team",
@@ -3876,7 +4243,8 @@
     "nl.b1.sent.u13_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.team.audio"
   },
   {
    "id": "nl.b1.vocab.wedstrijd",
@@ -3893,7 +4261,8 @@
    "conceptId": "c.b1.match",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wedstrijd.audio"
   },
   {
    "id": "nl.b1.vocab.winnen",
@@ -3910,7 +4279,8 @@
    "conceptId": "c.b1.win",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.winnen.audio"
   },
   {
    "id": "nl.b1.vocab.verliezen",
@@ -3927,7 +4297,8 @@
    "conceptId": "c.b1.lose",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verliezen.audio"
   },
   {
    "id": "nl.b1.vocab.training",
@@ -3944,7 +4315,8 @@
    "conceptId": "c.b1.training",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.training.audio"
   },
   {
    "id": "nl.b1.vocab.wedstrijd_competitie",
@@ -3961,7 +4333,8 @@
    "conceptId": "c.b1.competition",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wedstrijd_competitie.audio"
   },
   {
    "id": "nl.b1.vocab.hobby",
@@ -3978,7 +4351,8 @@
    "conceptId": "c.b1.hobby",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hobby.audio"
   },
   {
    "id": "nl.b1.vocab.zowel_als",
@@ -3995,7 +4369,8 @@
    "conceptId": "c.b1.both_and",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zowel_als.audio"
   },
   {
    "id": "nl.b1.vocab.noch_noch",
@@ -4012,7 +4387,8 @@
    "conceptId": "c.b1.neither_nor",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.noch_noch.audio"
   },
   {
    "id": "nl.b1.vocab.of_of",
@@ -4029,24 +4405,8 @@
    "conceptId": "c.b1.either_or",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.vocab.emigreren",
-   "lemma": "emigreren",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
-   },
-   "conceptId": "c.b1.abroad_live",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.of_of.audio"
   },
   {
    "id": "nl.b1.vocab.buitenlander",
@@ -4063,7 +4423,8 @@
    "conceptId": "c.b1.foreigner",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.buitenlander.audio"
   },
   {
    "id": "nl.b1.vocab.integratie",
@@ -4080,7 +4441,8 @@
    "conceptId": "c.b1.integration",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.integratie.audio"
   },
   {
    "id": "nl.b1.vocab.heimwee",
@@ -4099,7 +4461,8 @@
     "nl.b1.sent.u14_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.heimwee.audio"
   },
   {
    "id": "nl.b1.vocab.cultuur",
@@ -4118,7 +4481,8 @@
     "nl.b1.sent.u14_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.cultuur.audio"
   },
   {
    "id": "nl.b1.vocab.wennen_aan",
@@ -4135,7 +4499,8 @@
    "conceptId": "c.b1.get_used",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.wennen_aan.audio"
   },
   {
    "id": "nl.b1.vocab.plannen",
@@ -4152,7 +4517,8 @@
    "conceptId": "c.b1.plan_v",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.plannen.audio"
   },
   {
    "id": "nl.b1.vocab.visum",
@@ -4169,7 +4535,8 @@
    "conceptId": "c.b1.visa",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.visum.audio"
   },
   {
    "id": "nl.b1.vocab.waarschijnlijk",
@@ -4188,7 +4555,8 @@
     "nl.b1.sent.u14_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.waarschijnlijk.audio"
   },
   {
    "id": "nl.b1.vocab.verzoek",
@@ -4205,7 +4573,8 @@
    "conceptId": "c.b1.request",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verzoek.audio"
   },
   {
    "id": "nl.b1.vocab.informeren",
@@ -4222,7 +4591,8 @@
    "conceptId": "c.b1.inform",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.informeren.audio"
   },
   {
    "id": "nl.b1.vocab.bijvoegen",
@@ -4239,7 +4609,8 @@
    "conceptId": "c.b1.attach",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bijvoegen.audio"
   },
   {
    "id": "nl.b1.vocab.antwoord",
@@ -4258,7 +4629,8 @@
     "nl.b1.sent.u15_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.antwoord.audio"
   },
   {
    "id": "nl.b1.vocab.met_vriendelijke_groet",
@@ -4275,7 +4647,8 @@
    "conceptId": "c.b1.regards",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.met_vriendelijke_groet.audio"
   },
   {
    "id": "nl.b1.vocab.geachte_heer",
@@ -4292,7 +4665,8 @@
    "conceptId": "c.b1.dear_formal",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.geachte_heer.audio"
   },
   {
    "id": "nl.b1.vocab.bevestigen",
@@ -4311,7 +4685,8 @@
     "nl.b1.sent.u15_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bevestigen.audio"
   },
   {
    "id": "nl.b1.vocab.afzeggen",
@@ -4328,7 +4703,8 @@
    "conceptId": "c.b1.cancel",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.afzeggen.audio"
   },
   {
    "id": "nl.b1.vocab.aanmelding",
@@ -4347,26 +4723,8 @@
     "nl.b1.sent.u15_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.vocab.dankbaar",
-   "lemma": "dankbaar",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتن",
-    "en": "grateful"
-   },
-   "conceptId": "c.b1.grateful",
-   "sentenceIds": [
-    "nl.b1.sent.u15_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.aanmelding.audio"
   }
  ],
  "sentences": [
@@ -4379,7 +4737,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u01_01.audio"
   },
   {
    "id": "nl.b1.sent.u01_02",
@@ -4390,7 +4749,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u01_02.audio"
   },
   {
    "id": "nl.b1.sent.u01_03",
@@ -4401,7 +4761,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u01_03.audio"
   },
   {
    "id": "nl.b1.sent.u02_01",
@@ -4412,7 +4773,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u02_01.audio"
   },
   {
    "id": "nl.b1.sent.u02_02",
@@ -4423,7 +4785,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u02_02.audio"
   },
   {
    "id": "nl.b1.sent.u02_03",
@@ -4434,7 +4797,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u02_03.audio"
   },
   {
    "id": "nl.b1.sent.u03_01",
@@ -4445,7 +4809,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u03_01.audio"
   },
   {
    "id": "nl.b1.sent.u03_02",
@@ -4456,7 +4821,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u03_02.audio"
   },
   {
    "id": "nl.b1.sent.u03_03",
@@ -4467,7 +4833,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u03_03.audio"
   },
   {
    "id": "nl.b1.sent.u04_01",
@@ -4478,7 +4845,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u04_01.audio"
   },
   {
    "id": "nl.b1.sent.u04_02",
@@ -4489,7 +4857,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u04_02.audio"
   },
   {
    "id": "nl.b1.sent.u04_03",
@@ -4500,7 +4869,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u04_03.audio"
   },
   {
    "id": "nl.b1.sent.u05_01",
@@ -4511,7 +4881,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u05_01.audio"
   },
   {
    "id": "nl.b1.sent.u05_02",
@@ -4522,7 +4893,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u05_02.audio"
   },
   {
    "id": "nl.b1.sent.u05_03",
@@ -4533,7 +4905,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u05_03.audio"
   },
   {
    "id": "nl.b1.sent.u06_01",
@@ -4544,7 +4917,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u06_01.audio"
   },
   {
    "id": "nl.b1.sent.u06_02",
@@ -4555,7 +4929,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u06_02.audio"
   },
   {
    "id": "nl.b1.sent.u06_03",
@@ -4566,7 +4941,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u06_03.audio"
   },
   {
    "id": "nl.b1.sent.u07_01",
@@ -4577,7 +4953,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u07_01.audio"
   },
   {
    "id": "nl.b1.sent.u07_02",
@@ -4588,7 +4965,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u07_02.audio"
   },
   {
    "id": "nl.b1.sent.u07_03",
@@ -4599,7 +4977,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u07_03.audio"
   },
   {
    "id": "nl.b1.sent.u08_01",
@@ -4610,7 +4989,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u08_01.audio"
   },
   {
    "id": "nl.b1.sent.u08_02",
@@ -4621,7 +5001,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u08_02.audio"
   },
   {
    "id": "nl.b1.sent.u08_03",
@@ -4632,7 +5013,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u08_03.audio"
   },
   {
    "id": "nl.b1.sent.u09_01",
@@ -4643,7 +5025,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u09_01.audio"
   },
   {
    "id": "nl.b1.sent.u09_02",
@@ -4654,7 +5037,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u09_02.audio"
   },
   {
    "id": "nl.b1.sent.u09_03",
@@ -4665,7 +5049,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u09_03.audio"
   },
   {
    "id": "nl.b1.sent.u10_01",
@@ -4676,7 +5061,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u10_01.audio"
   },
   {
    "id": "nl.b1.sent.u10_02",
@@ -4687,7 +5073,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u10_02.audio"
   },
   {
    "id": "nl.b1.sent.u10_03",
@@ -4698,7 +5085,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u10_03.audio"
   },
   {
    "id": "nl.b1.sent.u11_01",
@@ -4709,7 +5097,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u11_01.audio"
   },
   {
    "id": "nl.b1.sent.u11_02",
@@ -4720,7 +5109,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u11_02.audio"
   },
   {
    "id": "nl.b1.sent.u11_03",
@@ -4731,7 +5121,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u11_03.audio"
   },
   {
    "id": "nl.b1.sent.u12_01",
@@ -4742,7 +5133,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u12_01.audio"
   },
   {
    "id": "nl.b1.sent.u12_02",
@@ -4753,7 +5145,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u12_02.audio"
   },
   {
    "id": "nl.b1.sent.u12_03",
@@ -4764,7 +5157,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u12_03.audio"
   },
   {
    "id": "nl.b1.sent.u13_01",
@@ -4775,7 +5169,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u13_01.audio"
   },
   {
    "id": "nl.b1.sent.u13_02",
@@ -4786,7 +5181,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u13_02.audio"
   },
   {
    "id": "nl.b1.sent.u13_03",
@@ -4797,7 +5193,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u13_03.audio"
   },
   {
    "id": "nl.b1.sent.u14_01",
@@ -4808,7 +5205,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u14_01.audio"
   },
   {
    "id": "nl.b1.sent.u14_02",
@@ -4819,7 +5217,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u14_02.audio"
   },
   {
    "id": "nl.b1.sent.u14_03",
@@ -4830,7 +5229,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u14_03.audio"
   },
   {
    "id": "nl.b1.sent.u15_01",
@@ -4841,7 +5241,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u15_01.audio"
   },
   {
    "id": "nl.b1.sent.u15_02",
@@ -4852,7 +5253,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u15_02.audio"
   },
   {
    "id": "nl.b1.sent.u15_03",
@@ -4863,7 +5265,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "nl.b1.sent.u15_03.audio"
   }
  ],
  "grammar": [
@@ -5669,6 +6072,987 @@
  "credits": [
   {
    "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "nl.b1.gram.u01.ex01",
+   "lessonId": "nl.b1.u01.l03",
+   "unitId": "nl.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Vorig jaar ___ ik voor het examen. (slagen)",
+   "answer": "slaagde",
+   "base": "slagen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u01.ex02",
+   "lessonId": "nl.b1.u01.l03",
+   "unitId": "nl.b1.u01",
+   "type": "fill_blank",
+   "prompt": "De lerares ___ de grammatica uit. (uitleggen)",
+   "answer": "legde",
+   "base": "uitleggen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u01.ex03",
+   "lessonId": "nl.b1.u01.l03",
+   "unitId": "nl.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Wij ___ naar huis. (gaan)",
+   "answer": "gingen",
+   "base": "gaan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u01.ex04",
+   "lessonId": "nl.b1.u01.l03",
+   "unitId": "nl.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Hij ___ het niet. (begrijpen)",
+   "answer": "begreep",
+   "base": "begrijpen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u01.cloze.01",
+   "lessonId": "nl.b1.u01.l05",
+   "unitId": "nl.b1.u01",
+   "type": "cloze",
+   "prompt": "Vorig jaar slaagde ik voor het ____.",
+   "answer": "examen",
+   "base": "examen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u01.cloze.02",
+   "lessonId": "nl.b1.u01.l05",
+   "unitId": "nl.b1.u01",
+   "type": "cloze",
+   "prompt": "Ik wil mijn ____ verbeteren.",
+   "answer": "kennis",
+   "base": "kennis",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u02.ex01",
+   "lessonId": "nl.b1.u02.l03",
+   "unitId": "nl.b1.u02",
+   "type": "fill_blank",
+   "prompt": "De man ___ me interviewde, was aardig.",
+   "answer": "die",
+   "base": "die / dat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u02.ex02",
+   "lessonId": "nl.b1.u02.l03",
+   "unitId": "nl.b1.u02",
+   "type": "fill_blank",
+   "prompt": "Het contract ___ ik heb ondertekend.",
+   "answer": "dat",
+   "base": "die / dat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u02.ex03",
+   "lessonId": "nl.b1.u02.l03",
+   "unitId": "nl.b1.u02",
+   "type": "fill_blank",
+   "prompt": "De functies ___ ik zoek, ...",
+   "answer": "die",
+   "base": "die / dat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u02.ex04",
+   "lessonId": "nl.b1.u02.l03",
+   "unitId": "nl.b1.u02",
+   "type": "fill_blank",
+   "prompt": "De collega met ___ ik werk.",
+   "answer": "wie",
+   "base": "wie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u02.cloze.01",
+   "lessonId": "nl.b1.u02.l05",
+   "unitId": "nl.b1.u02",
+   "type": "cloze",
+   "prompt": "Ik solliciteer naar een ____ die bij me past.",
+   "answer": "functie",
+   "base": "functie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u02.cloze.02",
+   "lessonId": "nl.b1.u02.l05",
+   "unitId": "nl.b1.u02",
+   "type": "cloze",
+   "prompt": "Dit is het ____ dat ik heb ondertekend.",
+   "answer": "contract",
+   "base": "contract",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u03.ex01",
+   "lessonId": "nl.b1.u03.l03",
+   "unitId": "nl.b1.u03",
+   "type": "fill_blank",
+   "prompt": "De huisgenoot met ___ ik de keuken deel.",
+   "answer": "wie",
+   "base": "wie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u03.ex02",
+   "lessonId": "nl.b1.u03.l03",
+   "unitId": "nl.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Het huis ___ ik woon. (in which)",
+   "answer": "waarin",
+   "base": "waar + in",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u03.ex03",
+   "lessonId": "nl.b1.u03.l03",
+   "unitId": "nl.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Ik ___ mijn fiets repareren.",
+   "answer": "laat",
+   "base": "laten",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u03.ex04",
+   "lessonId": "nl.b1.u03.l03",
+   "unitId": "nl.b1.u03",
+   "type": "fill_blank",
+   "prompt": "De buren klagen ___ het lawaai.",
+   "answer": "over",
+   "base": "over",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u03.cloze.01",
+   "lessonId": "nl.b1.u03.l05",
+   "unitId": "nl.b1.u03",
+   "type": "cloze",
+   "prompt": "Dat is de ____ met wie ik de keuken deel.",
+   "answer": "huisgenoot",
+   "base": "huisgenoot",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u03.cloze.02",
+   "lessonId": "nl.b1.u03.l05",
+   "unitId": "nl.b1.u03",
+   "type": "cloze",
+   "prompt": "De buren klagen over het ____.",
+   "answer": "lawaai",
+   "base": "lawaai",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u04.ex01",
+   "lessonId": "nl.b1.u04.l03",
+   "unitId": "nl.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Het product kan worden ___. (ruilen)",
+   "answer": "geruild",
+   "base": "ruilen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u04.ex02",
+   "lessonId": "nl.b1.u04.l03",
+   "unitId": "nl.b1.u04",
+   "type": "fill_blank",
+   "prompt": "De rekening ___ worden betaald.",
+   "answer": "moet",
+   "base": "moeten",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u04.ex03",
+   "lessonId": "nl.b1.u04.l03",
+   "unitId": "nl.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Ik geef te veel geld uit ___ kleding.",
+   "answer": "aan",
+   "base": "aan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u04.ex04",
+   "lessonId": "nl.b1.u04.l03",
+   "unitId": "nl.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Ik geef te veel geld ___.",
+   "answer": "uit",
+   "base": "uitgeven",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u04.cloze.01",
+   "lessonId": "nl.b1.u04.l05",
+   "unitId": "nl.b1.u04",
+   "type": "cloze",
+   "prompt": "De ____ wil de manager spreken.",
+   "answer": "klant",
+   "base": "klant",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u05.ex01",
+   "lessonId": "nl.b1.u05.l03",
+   "unitId": "nl.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Elk jaar ___ veel bomen gekapt.",
+   "answer": "worden",
+   "base": "worden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u05.ex02",
+   "lessonId": "nl.b1.u05.l03",
+   "unitId": "nl.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Vorig jaar ___ veel bomen gekapt.",
+   "answer": "werden",
+   "base": "worden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u05.ex03",
+   "lessonId": "nl.b1.u05.l03",
+   "unitId": "nl.b1.u05",
+   "type": "fill_blank",
+   "prompt": "De bomen zijn gekapt ___ de gemeente.",
+   "answer": "door",
+   "base": "door",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u05.ex04",
+   "lessonId": "nl.b1.u05.l03",
+   "unitId": "nl.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Het klimaat ___ warmer.",
+   "answer": "wordt",
+   "base": "worden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u05.cloze.01",
+   "lessonId": "nl.b1.u05.l05",
+   "unitId": "nl.b1.u05",
+   "type": "cloze",
+   "prompt": "Het ____ wordt warmer.",
+   "answer": "klimaat",
+   "base": "klimaat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u05.cloze.02",
+   "lessonId": "nl.b1.u05.l05",
+   "unitId": "nl.b1.u05",
+   "type": "cloze",
+   "prompt": "We moeten de ____ beschermen.",
+   "answer": "natuur",
+   "base": "natuur",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u06.ex01",
+   "lessonId": "nl.b1.u06.l03",
+   "unitId": "nl.b1.u06",
+   "type": "fill_blank",
+   "prompt": "___ het laat was, las ik het artikel.",
+   "answer": "Hoewel",
+   "base": "hoewel / toch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u06.ex02",
+   "lessonId": "nl.b1.u06.l03",
+   "unitId": "nl.b1.u06",
+   "type": "fill_blank",
+   "prompt": "Het regende; ___ gingen we naar buiten.",
+   "answer": "toch",
+   "base": "hoewel / toch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u06.ex03",
+   "lessonId": "nl.b1.u06.l03",
+   "unitId": "nl.b1.u06",
+   "type": "fill_blank",
+   "prompt": "Hij zegt ___ het waar is.",
+   "answer": "dat",
+   "base": "dat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u06.ex04",
+   "lessonId": "nl.b1.u06.l03",
+   "unitId": "nl.b1.u06",
+   "type": "fill_blank",
+   "prompt": "___ de krant is het waar. (according to)",
+   "answer": "Volgens",
+   "base": "volgens",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u06.cloze.01",
+   "lessonId": "nl.b1.u06.l05",
+   "unitId": "nl.b1.u06",
+   "type": "cloze",
+   "prompt": "De journalist zegt dat het ____ waar is.",
+   "answer": "nieuws",
+   "base": "nieuws",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u06.cloze.02",
+   "lessonId": "nl.b1.u06.l05",
+   "unitId": "nl.b1.u06",
+   "type": "cloze",
+   "prompt": "Hoewel het laat was, heb ik het ____ gelezen.",
+   "answer": "artikel",
+   "base": "artikel",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u06.cloze.03",
+   "lessonId": "nl.b1.u06.l05",
+   "unitId": "nl.b1.u06",
+   "type": "cloze",
+   "prompt": "Het regende; ____ zijn we naar buiten gegaan.",
+   "answer": "toch",
+   "base": "toch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u07.ex01",
+   "lessonId": "nl.b1.u07.l03",
+   "unitId": "nl.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Het is belangrijk om een verzekering ___ hebben.",
+   "answer": "te",
+   "base": "te",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u07.ex02",
+   "lessonId": "nl.b1.u07.l03",
+   "unitId": "nl.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Ik ga naar de dokter ___ een recept te krijgen.",
+   "answer": "om",
+   "base": "om ... te",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u07.ex03",
+   "lessonId": "nl.b1.u07.l03",
+   "unitId": "nl.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Ze legt het uit, ___ hij het begrijpt.",
+   "answer": "zodat",
+   "base": "zodat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u07.ex04",
+   "lessonId": "nl.b1.u07.l03",
+   "unitId": "nl.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Vergeet niet me op ___ bellen.",
+   "answer": "te",
+   "base": "te",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u07.cloze.01",
+   "lessonId": "nl.b1.u07.l05",
+   "unitId": "nl.b1.u07",
+   "type": "cloze",
+   "prompt": "Het is belangrijk om een ____ te hebben.",
+   "answer": "zorgverzekering",
+   "base": "zorgverzekering",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u07.cloze.02",
+   "lessonId": "nl.b1.u07.l05",
+   "unitId": "nl.b1.u07",
+   "type": "cloze",
+   "prompt": "De verpleegkundige legt het uit, zodat de ____ het begrijpt.",
+   "answer": "patiënt",
+   "base": "patiënt",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u08.ex01",
+   "lessonId": "nl.b1.u08.l03",
+   "unitId": "nl.b1.u08",
+   "type": "fill_blank",
+   "prompt": "Nadat we ___ gegeten, gingen we.",
+   "answer": "hadden",
+   "base": "hebben",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u08.ex02",
+   "lessonId": "nl.b1.u08.l03",
+   "unitId": "nl.b1.u08",
+   "type": "fill_blank",
+   "prompt": "Hij ___ al vertrokken. (past perfect)",
+   "answer": "was",
+   "base": "zijn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u08.ex03",
+   "lessonId": "nl.b1.u08.l03",
+   "unitId": "nl.b1.u08",
+   "type": "fill_blank",
+   "prompt": "___ de tentoonstelling openging, wachtten we.",
+   "answer": "Voordat",
+   "base": "voordat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u08.ex04",
+   "lessonId": "nl.b1.u08.l03",
+   "unitId": "nl.b1.u08",
+   "type": "fill_blank",
+   "prompt": "___ het eten gingen we weg. (after, prep.)",
+   "answer": "Na",
+   "base": "na",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u08.cloze.01",
+   "lessonId": "nl.b1.u08.l05",
+   "unitId": "nl.b1.u08",
+   "type": "cloze",
+   "prompt": "Nadat we hadden gegeten, gingen we naar het ____.",
+   "answer": "concert",
+   "base": "concert",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u08.cloze.02",
+   "lessonId": "nl.b1.u08.l05",
+   "unitId": "nl.b1.u08",
+   "type": "cloze",
+   "prompt": "Voordat de ____ openging, wachtten veel mensen.",
+   "answer": "tentoonstelling",
+   "base": "tentoonstelling",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u08.cloze.03",
+   "lessonId": "nl.b1.u08.l05",
+   "unitId": "nl.b1.u08",
+   "type": "cloze",
+   "prompt": "De ____ is heel beroemd.",
+   "answer": "kunstenaar",
+   "base": "kunstenaar",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u09.ex01",
+   "lessonId": "nl.b1.u09.l03",
+   "unitId": "nl.b1.u09",
+   "type": "fill_blank",
+   "prompt": "___ de file kwam ik te laat. (because of)",
+   "answer": "Vanwege",
+   "base": "vanwege",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u09.ex02",
+   "lessonId": "nl.b1.u09.l03",
+   "unitId": "nl.b1.u09",
+   "type": "fill_blank",
+   "prompt": "In ___ van de auto neem ik de fiets.",
+   "answer": "plaats",
+   "base": "in plaats van",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u09.ex03",
+   "lessonId": "nl.b1.u09.l03",
+   "unitId": "nl.b1.u09",
+   "type": "fill_blank",
+   "prompt": "Ik heb de trein ___. (missen)",
+   "answer": "gemist",
+   "base": "missen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u09.ex04",
+   "lessonId": "nl.b1.u09.l03",
+   "unitId": "nl.b1.u09",
+   "type": "fill_blank",
+   "prompt": "___ de regen gingen we. (despite)",
+   "answer": "Ondanks",
+   "base": "ondanks",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u09.cloze.01",
+   "lessonId": "nl.b1.u09.l05",
+   "unitId": "nl.b1.u09",
+   "type": "cloze",
+   "prompt": "Vanwege de ____ heb ik de trein gemist.",
+   "answer": "file",
+   "base": "file",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u09.cloze.02",
+   "lessonId": "nl.b1.u09.l05",
+   "unitId": "nl.b1.u09",
+   "type": "cloze",
+   "prompt": "Tijdens de reis had de trein ____.",
+   "answer": "vertraging",
+   "base": "vertraging",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u09.cloze.03",
+   "lessonId": "nl.b1.u09.l05",
+   "unitId": "nl.b1.u09",
+   "type": "cloze",
+   "prompt": "In plaats van de auto neem ik de ____.",
+   "answer": "fiets",
+   "base": "fiets",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u10.ex01",
+   "lessonId": "nl.b1.u10.l03",
+   "unitId": "nl.b1.u10",
+   "type": "fill_blank",
+   "prompt": "Als ik ___ gestemd, ...",
+   "answer": "had",
+   "base": "hebben",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u10.ex02",
+   "lessonId": "nl.b1.u10.l03",
+   "unitId": "nl.b1.u10",
+   "type": "fill_blank",
+   "prompt": "..., ___ de uitslag anders geweest.",
+   "answer": "was",
+   "base": "zijn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u10.ex03",
+   "lessonId": "nl.b1.u10.l03",
+   "unitId": "nl.b1.u10",
+   "type": "fill_blank",
+   "prompt": "___ meer mensen stemmen, hoe beter.",
+   "answer": "Hoe",
+   "base": "hoe",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u10.ex04",
+   "lessonId": "nl.b1.u10.l03",
+   "unitId": "nl.b1.u10",
+   "type": "fill_blank",
+   "prompt": "..., zou het anders zijn ___.",
+   "answer": "geweest",
+   "base": "zijn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u10.cloze.01",
+   "lessonId": "nl.b1.u10.l05",
+   "unitId": "nl.b1.u10",
+   "type": "cloze",
+   "prompt": "Hoe meer mensen ____, hoe beter.",
+   "answer": "stemmen",
+   "base": "stemmen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u11.ex01",
+   "lessonId": "nl.b1.u11.l03",
+   "unitId": "nl.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Ik denk vaak ___ mijn familie.",
+   "answer": "aan",
+   "base": "denken aan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u11.ex02",
+   "lessonId": "nl.b1.u11.l03",
+   "unitId": "nl.b1.u11",
+   "type": "fill_blank",
+   "prompt": "___ wacht je? (what for)",
+   "answer": "Waarop",
+   "base": "waar + op",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u11.ex03",
+   "lessonId": "nl.b1.u11.l03",
+   "unitId": "nl.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Ze droomt ___ een huis aan zee.",
+   "answer": "van",
+   "base": "dromen van",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u11.ex04",
+   "lessonId": "nl.b1.u11.l03",
+   "unitId": "nl.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Ik wacht ___. (for it)",
+   "answer": "erop",
+   "base": "er + op",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u12.ex01",
+   "lessonId": "nl.b1.u12.l03",
+   "unitId": "nl.b1.u12",
+   "type": "fill_blank",
+   "prompt": "de ___ hoeveelheid (groeien)",
+   "answer": "groeiende",
+   "base": "groeien",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u12.ex02",
+   "lessonId": "nl.b1.u12.l03",
+   "unitId": "nl.b1.u12",
+   "type": "fill_blank",
+   "prompt": "het nieuw ___ apparaat (ontwikkelen)",
+   "answer": "ontwikkelde",
+   "base": "ontwikkelen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u12.ex03",
+   "lessonId": "nl.b1.u12.l03",
+   "unitId": "nl.b1.u12",
+   "type": "fill_blank",
+   "prompt": "een ___ land (ontwikkelen)",
+   "answer": "ontwikkeld",
+   "base": "ontwikkelen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u12.ex04",
+   "lessonId": "nl.b1.u12.l03",
+   "unitId": "nl.b1.u12",
+   "type": "fill_blank",
+   "prompt": "Het onderzoek boekt ___.",
+   "answer": "vooruitgang",
+   "base": "vooruitgang",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u12.cloze.01",
+   "lessonId": "nl.b1.u12.l05",
+   "unitId": "nl.b1.u12",
+   "type": "cloze",
+   "prompt": "Het nieuw ontwikkelde ____ is heel snel.",
+   "answer": "apparaat",
+   "base": "apparaat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u12.cloze.02",
+   "lessonId": "nl.b1.u12.l05",
+   "unitId": "nl.b1.u12",
+   "type": "cloze",
+   "prompt": "De groeiende hoeveelheid ____ is een probleem.",
+   "answer": "gegevens",
+   "base": "gegevens",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u12.cloze.03",
+   "lessonId": "nl.b1.u12.l05",
+   "unitId": "nl.b1.u12",
+   "type": "cloze",
+   "prompt": "Het ____ boekt elke dag vooruitgang.",
+   "answer": "onderzoek",
+   "base": "onderzoek",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u13.ex01",
+   "lessonId": "nl.b1.u13.l03",
+   "unitId": "nl.b1.u13",
+   "type": "fill_blank",
+   "prompt": "Ik hou zowel van voetbal ___ van tennis.",
+   "answer": "als",
+   "base": "zowel ... als",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u13.ex02",
+   "lessonId": "nl.b1.u13.l03",
+   "unitId": "nl.b1.u13",
+   "type": "fill_blank",
+   "prompt": "We hebben noch gewonnen ___ verloren.",
+   "answer": "noch",
+   "base": "noch ... noch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u13.ex03",
+   "lessonId": "nl.b1.u13.l03",
+   "unitId": "nl.b1.u13",
+   "type": "fill_blank",
+   "prompt": "niet alleen snel, ___ ook sterk",
+   "answer": "maar",
+   "base": "niet alleen ... maar ook",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u13.ex04",
+   "lessonId": "nl.b1.u13.l03",
+   "unitId": "nl.b1.u13",
+   "type": "fill_blank",
+   "prompt": "___ vandaag, óf morgen.",
+   "answer": "Óf",
+   "base": "óf ... óf",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u13.cloze.01",
+   "lessonId": "nl.b1.u13.l05",
+   "unitId": "nl.b1.u13",
+   "type": "cloze",
+   "prompt": "Ons ____ heeft noch gewonnen noch verloren.",
+   "answer": "team",
+   "base": "team",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u14.ex01",
+   "lessonId": "nl.b1.u14.l03",
+   "unitId": "nl.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Volgend jaar ___ ik naar Zweden verhuizen. (plan)",
+   "answer": "ga",
+   "base": "gaan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u14.ex02",
+   "lessonId": "nl.b1.u14.l03",
+   "unitId": "nl.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Ik ___ waarschijnlijk heimwee hebben.",
+   "answer": "zal",
+   "base": "zullen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u14.ex03",
+   "lessonId": "nl.b1.u14.l03",
+   "unitId": "nl.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Je went ___ een nieuwe cultuur.",
+   "answer": "aan",
+   "base": "aan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u14.ex04",
+   "lessonId": "nl.b1.u14.l03",
+   "unitId": "nl.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Wij ___ je helpen. (promise)",
+   "answer": "zullen",
+   "base": "zullen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u14.cloze.01",
+   "lessonId": "nl.b1.u14.l05",
+   "unitId": "nl.b1.u14",
+   "type": "cloze",
+   "prompt": "Ik zal waarschijnlijk ____ hebben.",
+   "answer": "heimwee",
+   "base": "heimwee",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u14.cloze.02",
+   "lessonId": "nl.b1.u14.l05",
+   "unitId": "nl.b1.u14",
+   "type": "cloze",
+   "prompt": "Je went aan een nieuwe ____.",
+   "answer": "cultuur",
+   "base": "cultuur",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u15.ex01",
+   "lessonId": "nl.b1.u15.l03",
+   "unitId": "nl.b1.u15",
+   "type": "fill_blank",
+   "prompt": "___ heer Jansen,",
+   "answer": "Geachte",
+   "base": "geacht",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u15.ex02",
+   "lessonId": "nl.b1.u15.l03",
+   "unitId": "nl.b1.u15",
+   "type": "fill_blank",
+   "prompt": "Met vriendelijke ___",
+   "answer": "groet",
+   "base": "groet",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u15.ex03",
+   "lessonId": "nl.b1.u15.l03",
+   "unitId": "nl.b1.u15",
+   "type": "fill_blank",
+   "prompt": "___ u mij kunnen helpen?",
+   "answer": "Zou",
+   "base": "zullen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.gram.u15.ex04",
+   "lessonId": "nl.b1.u15.l03",
+   "unitId": "nl.b1.u15",
+   "type": "fill_blank",
+   "prompt": "Bijgevoegd vindt u ___ cv. (my)",
+   "answer": "mijn",
+   "base": "mijn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u15.cloze.01",
+   "lessonId": "nl.b1.u15.l05",
+   "unitId": "nl.b1.u15",
+   "type": "cloze",
+   "prompt": "Ik zou u dankbaar zijn voor een snel ____.",
+   "answer": "antwoord",
+   "base": "antwoord",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u15.cloze.02",
+   "lessonId": "nl.b1.u15.l05",
+   "unitId": "nl.b1.u15",
+   "type": "cloze",
+   "prompt": "Ik wil graag mijn aanmelding ____.",
+   "answer": "bevestigen",
+   "base": "bevestigen",
+   "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   }
  ]

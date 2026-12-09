@@ -28,10 +28,11 @@ sys.path.insert(0, str(ROOT / "content" / "data"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
+import enrich as enrich_mod  # noqa: E402
 
 LANGS = ("de", "nl", "sv")
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
-VERSION = "2026.11.24-phase5"
+VERSION = "2026.12.09-book-fields"
 LISTENING_MAX = 10  # dictation items per listening lesson; the unit's other sentences still exist
 SRC, LIC = "3lang-original", "CC BY-SA 4.0"
 OUTLINE = json.loads((ROOT / "content" / "outline" / "course_outline.json").read_text(encoding="utf-8"))
@@ -283,12 +284,19 @@ def main() -> None:
     for level in levels:
         skip = skipped_concepts(level, importlib.import_module(f"levels.{level.lower()}"))
         for lang in (LANGS if level == "A1" else langs):  # A1 is rebuilt whole
-            pack = build_pack(lang, level, skip)
+            pack = enrich_mod.enrich(build_pack(lang, level, skip))
             check(pack)
             out = APP_CONTENT_DIR / lang / f"{level.lower()}.json"
             out.write_text(json.dumps(pack, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"wrote {out.relative_to(ROOT)}: {len(pack['units'])} units, {len(pack['vocab'])} words, "
                   f"{len(pack['sentences'])} sentences, {len(pack['lessons'])} lessons")
+    # Enrich every pack in the app, including A0 and the A1 starter units,
+    # so the book fields exist everywhere they are read.
+    for lang in LANGS:
+        for f in sorted((APP_CONTENT_DIR / lang).glob("*.json")):
+            p = json.loads(f.read_text(encoding="utf-8"))
+            f.write_text(json.dumps(enrich_mod.enrich(p), ensure_ascii=False, indent=1), encoding="utf-8")
+
     # Rebuild the contrast dictionary over every pack in the app.
     packs = {}
     for lang in LANGS:

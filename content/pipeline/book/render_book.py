@@ -321,6 +321,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     grammar = gram_by_id.get(unit["grammarIds"][0]) if unit.get("grammarIds") else None
     review_lesson = next((l for l in lessons if l["type"] == "review"), None)
     review_words = [vocab_by_id[i] for i in review_lesson["items"] if i in vocab_by_id] if review_lesson else words
+    review_words = review_words[:18]  # one page holds eighteen rows; the rest stay in the app
     prompt = next((w for w in pack.get("writingPrompts", [])), None)
 
     sister_map: dict[str, dict[str, str]] = {}
@@ -332,6 +333,62 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 
     unit_label = f"الوحدة {unit['order']}"
     theme_ar = unit["theme"]["ar"]
+
+    # The last unit of a level is its review and mock exam: no vocabulary of its
+    # own, so it prints as two pages instead of the usual unit spread.
+    if not vocab_lessons:
+        pages: list[str] = []
+        sample = [vocab_by_id[i] for l in lessons for i in l.get("items", []) if i in vocab_by_id][:18]
+        rows = "".join(f'<tr><td class="cb"><span class="bx"></span></td>'
+                       f'<td class="w">{(w.get("article") + " ") if w.get("article") else ""}{e(w["lemma"])}</td>'
+                       f'<td class="mean">{bi(w["translations"]["ar"])}</td></tr>' for w in sample)
+        open_pg = f"""
+<div class="kicker">{e(unit_label)} · مراجعة وامتحان</div>
+<h1 class="ar-h">{bi(theme_ar)}</h1>
+<div class="rule teal"></div>
+<div class="two-col">
+  <div>
+    <h2 class="ar-h">امتحان المستوى {level}</h2>
+    <ul class="cando">
+      <li>{bi('40 سؤال كلمات وجرامر، زي تمارين الوحدات بالظبط.')}</li>
+      <li>{bi('نص قراءة قصير وعليه 5 أسئلة.')}</li>
+      <li>{bi('كتابة 20 كلمة عن موضوع من مواضيع المستوى.')}</li>
+      <li>{bi('مقابلة قصيرة: تعرّف نفسك وتسأل سؤالين.')}</li>
+    </ul>
+    <div class="box" style="margin-top:4mm">
+      <h3>شرط النجاح</h3>
+      <p style="margin:0">{bi('70% في التحريري و70% في المقابلة. لو جبت أقل، راجع الوحدات اللي علمت عليها في الشيك ليست وجرّب تاني بعد أسبوع.')}</p>
+    </div>
+  </div>
+  <div>
+    <div class="box grey">
+      <h3>إزاي تراجع في أسبوع</h3>
+      <p style="margin:0">{bi('يوم لكلمات الوحدات 1-4، يوم لـ5-8، يوم لـ9-12، ويوم لكل قاعدة جرامر على حدة. الامتحان في التطبيق بيصحح لوحده وبيقولك ضعيف في إيه.')}</p>
+    </div>
+    <div class="box orange" style="margin-top:4mm">
+      <h3>قبل ما تقفل المستوى</h3>
+      <p style="margin:0">{bi('لو عرفت تعمل التلاتة دول من غير ما تبص في الكتاب، يبقى المستوى خلص: تعرّف نفسك في خمس جمل، تحكي عن يومك، وتفهم نص قصير من غير قاموس.')}</p>
+    </div>
+  </div>
+</div>
+"""
+        pages.append(page(open_pg, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd",
+                          unitno=unit_label))
+        check_pg = f"""
+<div class="kicker">{e(unit_label)} · قائمة المراجعة</div>
+<h1 class="ar-h">علّم على اللي مش متأكد منه</h1>
+<div class="rule teal"></div>
+<table class="check">{rows}</table>
+<div class="box" style="margin-top:5mm">
+  <h3>آخر خطوة</h3>
+  <p style="margin:0">{bi('كل كلمة عليها علامة، ارجع لصفحتها في الكتاب واقرا الجملة بتاعتها. الكلمات اللي من غير علامة هي رصيدك اللي هتكمّل بيه للمستوى اللي بعده.')}</p>
+</div>
+"""
+        pages.append(page(check_pg, folio=first_folio + 1, runhead=theme_ar, runhead_ar=True, side="even",
+                          unitno=unit_label))
+        return pages, {"unit_folio": first_folio, "lesson_pages": {}, "word_pages": {},
+                       "last_folio": first_folio + 1}
+
     P = {}  # page number -> lesson
 
     # ---------- 1. cover ----------
@@ -510,7 +567,9 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                       unitno=unit_label, side="even"))
 
     # ---------- 6. practice (16) ----------
-    ex_items = grammar.get("exercises", []) if grammar else []
+    unit_ex = [x for x in pack.get("exercises", []) if x.get("unitId") == unit["id"]]
+    ex_items = [x for x in unit_ex if x["type"] != "cloze"] or (grammar.get("exercises", []) if grammar else [])
+    cloze_items = [x for x in unit_ex if x["type"] == "cloze"]
     ex = "".join(f'<div><span class="no">{i}</span>{e(item["prompt"])}'
                  f'<span style="color:#c9d3d0"> ______________</span></div>'
                  for i, item in enumerate(ex_items, 1))
@@ -519,7 +578,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 <h1 class="ar-h">جرّب بنفسك</h1>
 <div class="kicker-lat" style="margin-bottom:3mm">ÜBUNGEN · {len(ex_items)} AUFGABEN</div>
 <p class="ar-s lead" style="margin-bottom:3mm">كمّل الفراغ بالتصريف الصح. حلّها بالقلم الأول، وبعدين
-راجع الإجابات في آخر الكتاب (ص 131). التمارين دي نفسها موجودة في التطبيق وبتتصحح لوحدها.</p>
+راجع الإجابات في مفاتيح الإجابات في آخر الكتاب. التمارين دي نفسها موجودة في التطبيق وبتتصحح لوحدها.</p>
 <div class="ex">{ex}</div>
 <div class="box grey" style="margin-top:5mm">
   <h3>قاعدة الشغل</h3>
@@ -536,6 +595,26 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 """
     pages.append(page(practice, folio=first_folio + 2 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
                       side="odd", unitno=unit_label))
+
+    # ---------- 6b. practice from the unit's own sentences ----------
+    if cloze_items:
+        cz = "".join(f'<div><span class="no">{i}</span>{e(x["prompt"])}</div>'
+                     for i, x in enumerate(cloze_items, 1))
+        practice2 = f"""
+<div class="kicker">تمارين الوحدة · 2</div>
+<h1 class="ar-h">كمّل الجملة</h1>
+<div class="kicker-lat" style="margin-bottom:3mm">LÜCKEN · {len(cloze_items)} SÄTZE</div>
+<p class="ar-s lead" style="margin-bottom:4mm">{bi('الجمل دي من الوحدة نفسها. كمّل الكلمة الناقصة من غير ما ترجع للصفحة اللي فاتت، وبعدين صحّح من مفاتيح الإجابات.')}</p>
+<div class="ex">{cz}</div>
+<div class="box" style="margin-top:5mm">
+  <h3>إزاي تصحح نفسك</h3>
+  <p style="margin:0">{bi('لو غلطت في كلمة، ارجع لصفحة الكلمة في الكتاب واكتب الجملة كاملة. التكرار في نفس الجملة هو اللي بيثبّت.')}</p>
+</div>
+<h2 class="ar-h" style="margin-top:5mm">مساحة الحل</h2>
+{''.join('<div class="dict"></div>' for _ in range(4))}
+"""
+        pages.append(page(practice2, folio=first_folio + 3 + len(word_groups),
+                          runhead=theme_ar, runhead_ar=True, side="even", unitno=unit_label))
 
     # ---------- 7. listening (17) ----------
     sent_rows = "".join(f'<div class="sentrow"><span class="sn">{i}</span>'
@@ -557,7 +636,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 </div>
 <div class="dict"></div><div class="dict"></div><div class="dict"></div>
 """
-    pages.append(page(listening, folio=first_folio + 3 + len(word_groups), runhead=theme_ar, runhead_ar=True,
+    pages.append(page(listening, folio=first_folio + 4 + len(word_groups), runhead=theme_ar, runhead_ar=True,
                       unitno=unit_label, side="even"))
 
     # ---------- 8. reading (18) ----------
@@ -597,7 +676,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
   <p style="margin:0">{bi(text['translation']['ar'])}</p>
 </div>
 """
-    pages.append(page(read_body, folio=first_folio + 4 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
+    pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
                       side="odd", unitno=unit_label))
 
     # ---------- 9. review (19) ----------
@@ -636,7 +715,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 <h2 class="ar-h" style="margin-top:6mm">كلمات الوحدة — علّم على اللي مش متأكد منه</h2>
 {check_table}
 """
-    pages.append(page(review, folio=first_folio + 5 + len(word_groups), runhead=theme_ar, runhead_ar=True,
+    pages.append(page(review, folio=first_folio + 6 + len(word_groups), runhead=theme_ar, runhead_ar=True,
                       unitno=unit_label, side="even"))
 
     # ---------- 10. back matter ----------
@@ -885,20 +964,22 @@ def back_pages(lang: str, level: str, pack: dict, metas: list[dict], start: int)
     ex_by_id = {x["id"]: x for x in pack.get("exercises", [])}
     # --- answer keys, two units per page
     units = sorted(pack["units"], key=lambda u: u["order"])
-    per_page = 2
+    per_page = 6
     for i in range(0, len(units), per_page):
-        cols = ""
+        cells = ""
         for u in units[i:i + per_page]:
             ids = [i2 for l in pack["lessons"] if l["unitId"] == u["id"] for i2 in l.get("exerciseIds", [])]
-            items = "".join(f'<span class="an">{n}</span>{e(ex_by_id[x]["answer"])} '
-                            for n, x in enumerate([x for x in ids if x in ex_by_id], 1))
-            cols += (f'<div><h2 class="ar-h">{bi(f"الوحدة {u[chr(111)+chr(114)+chr(100)+chr(101)+chr(114)]}")}</h2>'
-                     f'<div class="answers">{items or bi("مفيش تمارين مسجلة للوحدة دي")}</div></div>')
+            ids = [x for x in ids if x in ex_by_id]
+            rows = "".join(f'<tr><td class="p">{n}</td><td class="mean">{e(ex_by_id[x]["answer"])}</td></tr>'
+                           for n, x in enumerate(ids, 1))
+            cells += ('<div style="flex:1 1 30%;min-width:0">'
+                      f'<h2 class="ar-h" style="font-size:11pt">{bi("الوحدة " + str(u["order"]))}</h2>'
+                      f'<table class="idx" style="font-size:8.4pt">{rows}</table></div>')
         body = f"""
 <div class="kicker">ملاحق</div>
 <h1 class="ar-h">مفاتيح الإجابات</h1>
 <div class="rule teal"></div>
-<div class="two-col">{cols}</div>
+<div style="display:flex;flex-wrap:wrap;gap:6mm">{cells}</div>
 """
         out.append(page(body, folio=f, side="odd" if f % 2 else "even", runhead=f"3LANG · {la} {level}"))
         f += 1

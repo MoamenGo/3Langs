@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "lang": "de",
- "contentVersion": "2026.11.24-phase5",
+ "contentVersion": "2026.12.09-book-fields",
  "level": {
   "id": "B1",
   "title": {
@@ -22,7 +22,18 @@
     "en": "Give reasons and explanations for opinions and plans",
     "ar": "تدي أسباب وتوضيح لآرائك وخططك"
    }
-  ]
+  ],
+  "book": {
+   "imprint": "3Lang",
+   "edition": "الطبعة الأولى 2026",
+   "isbn": null,
+   "trim": "176x250",
+   "bleedMm": 3,
+   "paper": "ورق داخلي 90 جم غير مطلي",
+   "cover": "غلاف 300 جم",
+   "audioBaseUrl": null,
+   "license": "CC BY-SA 4.0"
+  }
  },
  "units": [
   {
@@ -53,7 +64,16 @@
     "de.b1.u01.l04",
     "de.b1.u01.l05"
    ],
-   "sharedUnitId": "u.b1.01"
+   "sharedUnitId": "u.b1.01",
+   "exerciseIds": [
+    "de.b1.gram.u01.ex01",
+    "de.b1.gram.u01.ex02",
+    "de.b1.gram.u01.ex03",
+    "de.b1.gram.u01.ex04",
+    "de.b1.u01.cloze.01",
+    "de.b1.u01.cloze.02"
+   ],
+   "recycleFrom": []
   },
   {
    "id": "de.b1.u02",
@@ -83,7 +103,18 @@
     "de.b1.u02.l04",
     "de.b1.u02.l05"
    ],
-   "sharedUnitId": "u.b1.02"
+   "sharedUnitId": "u.b1.02",
+   "exerciseIds": [
+    "de.b1.gram.u02.ex01",
+    "de.b1.gram.u02.ex02",
+    "de.b1.gram.u02.ex03",
+    "de.b1.gram.u02.ex04",
+    "de.b1.u02.cloze.01",
+    "de.b1.u02.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u01"
+   ]
   },
   {
    "id": "de.b1.u03",
@@ -113,7 +144,19 @@
     "de.b1.u03.l04",
     "de.b1.u03.l05"
    ],
-   "sharedUnitId": "u.b1.03"
+   "sharedUnitId": "u.b1.03",
+   "exerciseIds": [
+    "de.b1.gram.u03.ex01",
+    "de.b1.gram.u03.ex02",
+    "de.b1.gram.u03.ex03",
+    "de.b1.gram.u03.ex04",
+    "de.b1.u03.cloze.01",
+    "de.b1.u03.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u01",
+    "de.b1.u02"
+   ]
   },
   {
    "id": "de.b1.u04",
@@ -143,7 +186,19 @@
     "de.b1.u04.l04",
     "de.b1.u04.l05"
    ],
-   "sharedUnitId": "u.b1.04"
+   "sharedUnitId": "u.b1.04",
+   "exerciseIds": [
+    "de.b1.gram.u04.ex01",
+    "de.b1.gram.u04.ex02",
+    "de.b1.gram.u04.ex03",
+    "de.b1.gram.u04.ex04",
+    "de.b1.u04.cloze.01"
+   ],
+   "recycleFrom": [
+    "de.b1.u01",
+    "de.b1.u02",
+    "de.b1.u03"
+   ]
   },
   {
    "id": "de.b1.u05",
@@ -173,7 +228,20 @@
     "de.b1.u05.l04",
     "de.b1.u05.l05"
    ],
-   "sharedUnitId": "u.b1.05"
+   "sharedUnitId": "u.b1.05",
+   "exerciseIds": [
+    "de.b1.gram.u05.ex01",
+    "de.b1.gram.u05.ex02",
+    "de.b1.gram.u05.ex03",
+    "de.b1.gram.u05.ex04",
+    "de.b1.u05.cloze.01",
+    "de.b1.u05.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u02",
+    "de.b1.u03",
+    "de.b1.u04"
+   ]
   },
   {
    "id": "de.b1.u06",
@@ -203,7 +271,21 @@
     "de.b1.u06.l04",
     "de.b1.u06.l05"
    ],
-   "sharedUnitId": "u.b1.06"
+   "sharedUnitId": "u.b1.06",
+   "exerciseIds": [
+    "de.b1.gram.u06.ex01",
+    "de.b1.gram.u06.ex02",
+    "de.b1.gram.u06.ex03",
+    "de.b1.gram.u06.ex04",
+    "de.b1.u06.cloze.01",
+    "de.b1.u06.cloze.02",
+    "de.b1.u06.cloze.03"
+   ],
+   "recycleFrom": [
+    "de.b1.u03",
+    "de.b1.u04",
+    "de.b1.u05"
+   ]
   },
   {
    "id": "de.b1.u07",
@@ -233,7 +315,20 @@
     "de.b1.u07.l04",
     "de.b1.u07.l05"
    ],
-   "sharedUnitId": "u.b1.07"
+   "sharedUnitId": "u.b1.07",
+   "exerciseIds": [
+    "de.b1.gram.u07.ex01",
+    "de.b1.gram.u07.ex02",
+    "de.b1.gram.u07.ex03",
+    "de.b1.gram.u07.ex04",
+    "de.b1.u07.cloze.01",
+    "de.b1.u07.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u04",
+    "de.b1.u05",
+    "de.b1.u06"
+   ]
   },
   {
    "id": "de.b1.u08",
@@ -263,7 +358,21 @@
     "de.b1.u08.l04",
     "de.b1.u08.l05"
    ],
-   "sharedUnitId": "u.b1.08"
+   "sharedUnitId": "u.b1.08",
+   "exerciseIds": [
+    "de.b1.gram.u08.ex01",
+    "de.b1.gram.u08.ex02",
+    "de.b1.gram.u08.ex03",
+    "de.b1.gram.u08.ex04",
+    "de.b1.u08.cloze.01",
+    "de.b1.u08.cloze.02",
+    "de.b1.u08.cloze.03"
+   ],
+   "recycleFrom": [
+    "de.b1.u05",
+    "de.b1.u06",
+    "de.b1.u07"
+   ]
   },
   {
    "id": "de.b1.u09",
@@ -293,7 +402,21 @@
     "de.b1.u09.l04",
     "de.b1.u09.l05"
    ],
-   "sharedUnitId": "u.b1.09"
+   "sharedUnitId": "u.b1.09",
+   "exerciseIds": [
+    "de.b1.gram.u09.ex01",
+    "de.b1.gram.u09.ex02",
+    "de.b1.gram.u09.ex03",
+    "de.b1.gram.u09.ex04",
+    "de.b1.u09.cloze.01",
+    "de.b1.u09.cloze.02",
+    "de.b1.u09.cloze.03"
+   ],
+   "recycleFrom": [
+    "de.b1.u06",
+    "de.b1.u07",
+    "de.b1.u08"
+   ]
   },
   {
    "id": "de.b1.u10",
@@ -323,7 +446,20 @@
     "de.b1.u10.l04",
     "de.b1.u10.l05"
    ],
-   "sharedUnitId": "u.b1.10"
+   "sharedUnitId": "u.b1.10",
+   "exerciseIds": [
+    "de.b1.gram.u10.ex01",
+    "de.b1.gram.u10.ex02",
+    "de.b1.gram.u10.ex03",
+    "de.b1.gram.u10.ex04",
+    "de.b1.u10.cloze.01",
+    "de.b1.u10.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u07",
+    "de.b1.u08",
+    "de.b1.u09"
+   ]
   },
   {
    "id": "de.b1.u11",
@@ -353,7 +489,18 @@
     "de.b1.u11.l04",
     "de.b1.u11.l05"
    ],
-   "sharedUnitId": "u.b1.11"
+   "sharedUnitId": "u.b1.11",
+   "exerciseIds": [
+    "de.b1.gram.u11.ex01",
+    "de.b1.gram.u11.ex02",
+    "de.b1.gram.u11.ex03",
+    "de.b1.gram.u11.ex04"
+   ],
+   "recycleFrom": [
+    "de.b1.u08",
+    "de.b1.u09",
+    "de.b1.u10"
+   ]
   },
   {
    "id": "de.b1.u12",
@@ -383,7 +530,21 @@
     "de.b1.u12.l04",
     "de.b1.u12.l05"
    ],
-   "sharedUnitId": "u.b1.12"
+   "sharedUnitId": "u.b1.12",
+   "exerciseIds": [
+    "de.b1.gram.u12.ex01",
+    "de.b1.gram.u12.ex02",
+    "de.b1.gram.u12.ex03",
+    "de.b1.gram.u12.ex04",
+    "de.b1.u12.cloze.01",
+    "de.b1.u12.cloze.02",
+    "de.b1.u12.cloze.03"
+   ],
+   "recycleFrom": [
+    "de.b1.u09",
+    "de.b1.u10",
+    "de.b1.u11"
+   ]
   },
   {
    "id": "de.b1.u13",
@@ -413,7 +574,19 @@
     "de.b1.u13.l04",
     "de.b1.u13.l05"
    ],
-   "sharedUnitId": "u.b1.13"
+   "sharedUnitId": "u.b1.13",
+   "exerciseIds": [
+    "de.b1.gram.u13.ex01",
+    "de.b1.gram.u13.ex02",
+    "de.b1.gram.u13.ex03",
+    "de.b1.gram.u13.ex04",
+    "de.b1.u13.cloze.01"
+   ],
+   "recycleFrom": [
+    "de.b1.u10",
+    "de.b1.u11",
+    "de.b1.u12"
+   ]
   },
   {
    "id": "de.b1.u14",
@@ -443,7 +616,20 @@
     "de.b1.u14.l04",
     "de.b1.u14.l05"
    ],
-   "sharedUnitId": "u.b1.14"
+   "sharedUnitId": "u.b1.14",
+   "exerciseIds": [
+    "de.b1.gram.u14.ex01",
+    "de.b1.gram.u14.ex02",
+    "de.b1.gram.u14.ex03",
+    "de.b1.gram.u14.ex04",
+    "de.b1.u14.cloze.01",
+    "de.b1.u14.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u11",
+    "de.b1.u12",
+    "de.b1.u13"
+   ]
   },
   {
    "id": "de.b1.u15",
@@ -473,7 +659,20 @@
     "de.b1.u15.l04",
     "de.b1.u15.l05"
    ],
-   "sharedUnitId": "u.b1.15"
+   "sharedUnitId": "u.b1.15",
+   "exerciseIds": [
+    "de.b1.gram.u15.ex01",
+    "de.b1.gram.u15.ex02",
+    "de.b1.gram.u15.ex03",
+    "de.b1.gram.u15.ex04",
+    "de.b1.u15.cloze.01",
+    "de.b1.u15.cloze.02"
+   ],
+   "recycleFrom": [
+    "de.b1.u12",
+    "de.b1.u13",
+    "de.b1.u14"
+   ]
   },
   {
    "id": "de.b1.u16",
@@ -494,7 +693,13 @@
     "de.b1.u16.l01",
     "de.b1.u16.l02"
    ],
-   "sharedUnitId": "u.b1.16"
+   "sharedUnitId": "u.b1.16",
+   "exerciseIds": [],
+   "recycleFrom": [
+    "de.b1.u13",
+    "de.b1.u14",
+    "de.b1.u15"
+   ]
   }
  ],
  "lessons": [
@@ -542,7 +747,13 @@
     "ar": "الماضي البسيط (Präteritum)"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u01"
+   "grammarId": "de.b1.gram.u01",
+   "exerciseIds": [
+    "de.b1.gram.u01.ex01",
+    "de.b1.gram.u01.ex02",
+    "de.b1.gram.u01.ex03",
+    "de.b1.gram.u01.ex04"
+   ]
   },
   {
    "id": "de.b1.u01.l04",
@@ -611,8 +822,7 @@
     "de.b1.vocab.stelle",
     "de.b1.vocab.faehigkeit",
     "de.b1.vocab.arbeitgeber",
-    "de.b1.vocab.vertrag",
-    "de.b1.vocab.arbeitslos"
+    "de.b1.vocab.vertrag"
    ]
   },
   {
@@ -625,7 +835,13 @@
     "ar": "الجمل الموصولة (فاعل ومفعول)"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u02"
+   "grammarId": "de.b1.gram.u02",
+   "exerciseIds": [
+    "de.b1.gram.u02.ex01",
+    "de.b1.gram.u02.ex02",
+    "de.b1.gram.u02.ex03",
+    "de.b1.gram.u02.ex04"
+   ]
   },
   {
    "id": "de.b1.u02.l04",
@@ -660,8 +876,7 @@
     "de.b1.vocab.stelle",
     "de.b1.vocab.faehigkeit",
     "de.b1.vocab.arbeitgeber",
-    "de.b1.vocab.vertrag",
-    "de.b1.vocab.arbeitslos"
+    "de.b1.vocab.vertrag"
    ]
   },
   {
@@ -708,7 +923,13 @@
     "ar": "الجمل الموصولة مع حروف الجر؛ lassen"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u03"
+   "grammarId": "de.b1.gram.u03",
+   "exerciseIds": [
+    "de.b1.gram.u03.ex01",
+    "de.b1.gram.u03.ex02",
+    "de.b1.gram.u03.ex03",
+    "de.b1.gram.u03.ex04"
+   ]
   },
   {
    "id": "de.b1.u03.l04",
@@ -790,7 +1011,13 @@
     "ar": "المجهول مع أفعال الوجه؛ تصريف n"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u04"
+   "grammarId": "de.b1.gram.u04",
+   "exerciseIds": [
+    "de.b1.gram.u04.ex01",
+    "de.b1.gram.u04.ex02",
+    "de.b1.gram.u04.ex03",
+    "de.b1.gram.u04.ex04"
+   ]
   },
   {
    "id": "de.b1.u04.l04",
@@ -872,7 +1099,13 @@
     "ar": "المجهول في كل الأزمنة؛ werden كفعل أساسي"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u05"
+   "grammarId": "de.b1.gram.u05",
+   "exerciseIds": [
+    "de.b1.gram.u05.ex01",
+    "de.b1.gram.u05.ex02",
+    "de.b1.gram.u05.ex03",
+    "de.b1.gram.u05.ex04"
+   ]
   },
   {
    "id": "de.b1.u05.l04",
@@ -954,7 +1187,13 @@
     "ar": "obwohl ولا trotzdem؛ الكلام المنقول (مقدمة)"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u06"
+   "grammarId": "de.b1.gram.u06",
+   "exerciseIds": [
+    "de.b1.gram.u06.ex01",
+    "de.b1.gram.u06.ex02",
+    "de.b1.gram.u06.ex03",
+    "de.b1.gram.u06.ex04"
+   ]
   },
   {
    "id": "de.b1.u06.l04",
@@ -1035,7 +1274,13 @@
     "ar": "zu + مصدر؛ um ... zu وdamit"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u07"
+   "grammarId": "de.b1.gram.u07",
+   "exerciseIds": [
+    "de.b1.gram.u07.ex01",
+    "de.b1.gram.u07.ex02",
+    "de.b1.gram.u07.ex03",
+    "de.b1.gram.u07.ex04"
+   ]
   },
   {
    "id": "de.b1.u07.l04",
@@ -1117,7 +1362,13 @@
     "ar": "الماضي الأسبق (Plusquamperfekt)؛ nachdem وbevor"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u08"
+   "grammarId": "de.b1.gram.u08",
+   "exerciseIds": [
+    "de.b1.gram.u08.ex01",
+    "de.b1.gram.u08.ex02",
+    "de.b1.gram.u08.ex03",
+    "de.b1.gram.u08.ex04"
+   ]
   },
   {
    "id": "de.b1.u08.l04",
@@ -1186,8 +1437,7 @@
     "de.b1.vocab.oeffentlichen_verkehrsmittel",
     "de.b1.vocab.wegen",
     "de.b1.vocab.statt",
-    "de.b1.vocab.ankommen",
-    "de.b1.vocab.verpassen"
+    "de.b1.vocab.ankommen"
    ]
   },
   {
@@ -1200,7 +1450,13 @@
     "ar": "الجينيتيف وحروف الجر بتاعته"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u09"
+   "grammarId": "de.b1.gram.u09",
+   "exerciseIds": [
+    "de.b1.gram.u09.ex01",
+    "de.b1.gram.u09.ex02",
+    "de.b1.gram.u09.ex03",
+    "de.b1.gram.u09.ex04"
+   ]
   },
   {
    "id": "de.b1.u09.l04",
@@ -1235,8 +1491,7 @@
     "de.b1.vocab.oeffentlichen_verkehrsmittel",
     "de.b1.vocab.wegen",
     "de.b1.vocab.statt",
-    "de.b1.vocab.ankommen",
-    "de.b1.vocab.verpassen"
+    "de.b1.vocab.ankommen"
    ]
   },
   {
@@ -1283,7 +1538,13 @@
     "ar": "الـ Konjunktiv II في الماضي؛ je ... desto"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u10"
+   "grammarId": "de.b1.gram.u10",
+   "exerciseIds": [
+    "de.b1.gram.u10.ex01",
+    "de.b1.gram.u10.ex02",
+    "de.b1.gram.u10.ex03",
+    "de.b1.gram.u10.ex04"
+   ]
   },
   {
    "id": "de.b1.u10.l04",
@@ -1366,7 +1627,13 @@
     "ar": "أفعال مع حروف جر؛ كلمات da- وwo-"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u11"
+   "grammarId": "de.b1.gram.u11",
+   "exerciseIds": [
+    "de.b1.gram.u11.ex01",
+    "de.b1.gram.u11.ex02",
+    "de.b1.gram.u11.ex03",
+    "de.b1.gram.u11.ex04"
+   ]
   },
   {
    "id": "de.b1.u11.l04",
@@ -1449,7 +1716,13 @@
     "ar": "اسم الفاعل واسم المفعول كصفات"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u12"
+   "grammarId": "de.b1.gram.u12",
+   "exerciseIds": [
+    "de.b1.gram.u12.ex01",
+    "de.b1.gram.u12.ex02",
+    "de.b1.gram.u12.ex03",
+    "de.b1.gram.u12.ex04"
+   ]
   },
   {
    "id": "de.b1.u12.l04",
@@ -1532,7 +1805,13 @@
     "ar": "أدوات الربط المزدوجة"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u13"
+   "grammarId": "de.b1.gram.u13",
+   "exerciseIds": [
+    "de.b1.gram.u13.ex01",
+    "de.b1.gram.u13.ex02",
+    "de.b1.gram.u13.ex03",
+    "de.b1.gram.u13.ex04"
+   ]
   },
   {
    "id": "de.b1.u13.l04",
@@ -1581,7 +1860,6 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
     "de.b1.vocab.integration",
     "de.b1.vocab.heimweh",
@@ -1614,7 +1892,13 @@
     "ar": "المستقبل بـ werden"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u14"
+   "grammarId": "de.b1.gram.u14",
+   "exerciseIds": [
+    "de.b1.gram.u14.ex01",
+    "de.b1.gram.u14.ex02",
+    "de.b1.gram.u14.ex03",
+    "de.b1.gram.u14.ex04"
+   ]
   },
   {
    "id": "de.b1.u14.l04",
@@ -1641,7 +1925,6 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
-    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
     "de.b1.vocab.integration",
     "de.b1.vocab.heimweh",
@@ -1682,8 +1965,7 @@
     "de.b1.vocab.sehr_geehrte_damen_und_herren",
     "de.b1.vocab.bestaetigen",
     "de.b1.vocab.absagen",
-    "de.b1.vocab.anmeldung",
-    "de.b1.vocab.dankbar"
+    "de.b1.vocab.anmeldung"
    ]
   },
   {
@@ -1696,7 +1978,13 @@
     "ar": "الأسلوب الرسمي والأسلوب الاسمي"
    },
    "items": [],
-   "grammarId": "de.b1.gram.u15"
+   "grammarId": "de.b1.gram.u15",
+   "exerciseIds": [
+    "de.b1.gram.u15.ex01",
+    "de.b1.gram.u15.ex02",
+    "de.b1.gram.u15.ex03",
+    "de.b1.gram.u15.ex04"
+   ]
   },
   {
    "id": "de.b1.u15.l04",
@@ -1731,8 +2019,7 @@
     "de.b1.vocab.sehr_geehrte_damen_und_herren",
     "de.b1.vocab.bestaetigen",
     "de.b1.vocab.absagen",
-    "de.b1.vocab.anmeldung",
-    "de.b1.vocab.dankbar"
+    "de.b1.vocab.anmeldung"
    ]
   },
   {
@@ -1750,31 +2037,31 @@
     "de.b1.vocab.erklaeren",
     "de.b1.vocab.lebenslauf",
     "de.b1.vocab.faehigkeit",
-    "de.b1.vocab.mitbewohner",
-    "de.b1.vocab.muell",
-    "de.b1.vocab.konflikt",
-    "de.b1.vocab.schulden",
-    "de.b1.vocab.verbraucher",
-    "de.b1.vocab.natur",
-    "de.b1.vocab.schuetzen",
-    "de.b1.vocab.zukunft",
-    "de.b1.vocab.journalist",
-    "de.b1.vocab.trotzdem",
-    "de.b1.vocab.patient",
-    "de.b1.vocab.vermeiden",
-    "de.b1.vocab.ausstellung",
-    "de.b1.vocab.theater",
-    "de.b1.vocab.beruehmt",
-    "de.b1.vocab.fahrrad",
-    "de.b1.vocab.statt",
-    "de.b1.vocab.regierung",
-    "de.b1.vocab.gesellschaft",
-    "de.b1.vocab.je_desto",
-    "de.b1.vocab.wuetend",
-    "de.b1.vocab.denken_an",
-    "de.b1.vocab.forschung",
-    "de.b1.vocab.daten",
-    "de.b1.vocab.entwickelt"
+    "de.b1.vocab.regel",
+    "de.b1.vocab.teilen",
+    "de.b1.vocab.lassen",
+    "de.b1.vocab.quittung",
+    "de.b1.vocab.umtauschen",
+    "de.b1.vocab.klima",
+    "de.b1.vocab.recyceln",
+    "de.b1.vocab.nachrichten",
+    "de.b1.vocab.meinung",
+    "de.b1.vocab.quelle",
+    "de.b1.vocab.behandlung",
+    "de.b1.vocab.um_zu",
+    "de.b1.vocab.gemaelde",
+    "de.b1.vocab.publikum",
+    "de.b1.vocab.verkehr",
+    "de.b1.vocab.verbindung",
+    "de.b1.vocab.ankommen",
+    "de.b1.vocab.waehlen",
+    "de.b1.vocab.recht",
+    "de.b1.vocab.gluecklich",
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.traeumen_von",
+    "de.b1.vocab.entwickeln",
+    "de.b1.vocab.fortschritt",
+    "de.b1.vocab.spiel"
    ]
   },
   {
@@ -1805,7 +2092,8 @@
    "conceptId": "c.b1.education",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bildung.audio"
   },
   {
    "id": "de.b1.vocab.universitaet",
@@ -1822,7 +2110,8 @@
    "conceptId": "c.b1.university",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.universitaet.audio"
   },
   {
    "id": "de.b1.vocab.kurs",
@@ -1839,7 +2128,8 @@
    "conceptId": "c.b1.course",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kurs.audio"
   },
   {
    "id": "de.b1.vocab.pruefung",
@@ -1858,7 +2148,8 @@
     "de.b1.sent.u01_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.pruefung.audio"
   },
   {
    "id": "de.b1.vocab.bestehen",
@@ -1875,7 +2166,8 @@
    "conceptId": "c.b1.pass_exam",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bestehen.audio"
   },
   {
    "id": "de.b1.vocab.fach",
@@ -1892,7 +2184,8 @@
    "conceptId": "c.b1.subject",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fach.audio"
   },
   {
    "id": "de.b1.vocab.wissen",
@@ -1911,7 +2204,8 @@
     "de.b1.sent.u01_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wissen.audio"
   },
   {
    "id": "de.b1.vocab.verstehen",
@@ -1928,7 +2222,8 @@
    "conceptId": "c.b1.understand",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verstehen.audio"
   },
   {
    "id": "de.b1.vocab.erklaeren",
@@ -1945,7 +2240,8 @@
    "conceptId": "c.b1.explain",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erklaeren.audio"
   },
   {
    "id": "de.b1.vocab.verbessern",
@@ -1964,7 +2260,8 @@
     "de.b1.sent.u01_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verbessern.audio"
   },
   {
    "id": "de.b1.vocab.bewerbung",
@@ -1981,7 +2278,8 @@
    "conceptId": "c.b1.application",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewerbung.audio"
   },
   {
    "id": "de.b1.vocab.sich_bewerben",
@@ -1998,7 +2296,8 @@
    "conceptId": "c.b1.apply",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_bewerben.audio"
   },
   {
    "id": "de.b1.vocab.lebenslauf",
@@ -2015,7 +2314,8 @@
    "conceptId": "c.b1.cv",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.lebenslauf.audio"
   },
   {
    "id": "de.b1.vocab.erfahrung",
@@ -2032,7 +2332,8 @@
    "conceptId": "c.b1.experience",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erfahrung.audio"
   },
   {
    "id": "de.b1.vocab.vorstellungsgespraech",
@@ -2049,7 +2350,8 @@
    "conceptId": "c.b1.interview",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vorstellungsgespraech.audio"
   },
   {
    "id": "de.b1.vocab.stelle",
@@ -2068,7 +2370,8 @@
     "de.b1.sent.u02_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.stelle.audio"
   },
   {
    "id": "de.b1.vocab.faehigkeit",
@@ -2085,7 +2388,8 @@
    "conceptId": "c.b1.skill",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.faehigkeit.audio"
   },
   {
    "id": "de.b1.vocab.arbeitgeber",
@@ -2102,7 +2406,8 @@
    "conceptId": "c.b1.employer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.arbeitgeber.audio"
   },
   {
    "id": "de.b1.vocab.vertrag",
@@ -2121,24 +2426,8 @@
     "de.b1.sent.u02_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.vocab.arbeitslos",
-   "lemma": "arbeitslos",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
-   },
-   "conceptId": "c.b1.unemployed",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vertrag.audio"
   },
   {
    "id": "de.b1.vocab.mitbewohner",
@@ -2157,7 +2446,8 @@
     "de.b1.sent.u03_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mitbewohner.audio"
   },
   {
    "id": "de.b1.vocab.regel",
@@ -2174,7 +2464,8 @@
    "conceptId": "c.b1.rule",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.regel.audio"
   },
   {
    "id": "de.b1.vocab.laerm",
@@ -2193,7 +2484,8 @@
     "de.b1.sent.u03_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.laerm.audio"
   },
   {
    "id": "de.b1.vocab.putzen",
@@ -2210,7 +2502,8 @@
    "conceptId": "c.b1.clean",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.putzen.audio"
   },
   {
    "id": "de.b1.vocab.muell",
@@ -2227,7 +2520,8 @@
    "conceptId": "c.b1.rubbish",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.muell.audio"
   },
   {
    "id": "de.b1.vocab.teilen",
@@ -2244,7 +2538,8 @@
    "conceptId": "c.b1.share",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.teilen.audio"
   },
   {
    "id": "de.b1.vocab.respektieren",
@@ -2261,7 +2556,8 @@
    "conceptId": "c.b1.respect",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.respektieren.audio"
   },
   {
    "id": "de.b1.vocab.sich_beschweren",
@@ -2278,7 +2574,8 @@
    "conceptId": "c.b1.complain",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_beschweren.audio"
   },
   {
    "id": "de.b1.vocab.konflikt",
@@ -2295,7 +2592,8 @@
    "conceptId": "c.b1.conflict",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.konflikt.audio"
   },
   {
    "id": "de.b1.vocab.lassen",
@@ -2312,7 +2610,8 @@
    "conceptId": "c.b1.let",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.lassen.audio"
   },
   {
    "id": "de.b1.vocab.ausgeben",
@@ -2329,7 +2628,8 @@
    "conceptId": "c.b1.spend",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ausgeben.audio"
   },
   {
    "id": "de.b1.vocab.sparen",
@@ -2346,7 +2646,8 @@
    "conceptId": "c.b1.save",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sparen.audio"
   },
   {
    "id": "de.b1.vocab.schulden",
@@ -2363,7 +2664,8 @@
    "conceptId": "c.b1.debt",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schulden.audio"
   },
   {
    "id": "de.b1.vocab.quittung",
@@ -2380,7 +2682,8 @@
    "conceptId": "c.b1.receipt",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.quittung.audio"
   },
   {
    "id": "de.b1.vocab.angebot",
@@ -2397,7 +2700,8 @@
    "conceptId": "c.b1.offer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.angebot.audio"
   },
   {
    "id": "de.b1.vocab.kunde",
@@ -2416,7 +2720,8 @@
     "de.b1.sent.u04_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kunde.audio"
   },
   {
    "id": "de.b1.vocab.verbraucher",
@@ -2433,7 +2738,8 @@
    "conceptId": "c.b1.consumer",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verbraucher.audio"
   },
   {
    "id": "de.b1.vocab.umtauschen",
@@ -2450,7 +2756,8 @@
    "conceptId": "c.b1.exchange",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.umtauschen.audio"
   },
   {
    "id": "de.b1.vocab.wertvoll",
@@ -2467,7 +2774,8 @@
    "conceptId": "c.b1.expensive_b1",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wertvoll.audio"
   },
   {
    "id": "de.b1.vocab.umwelt",
@@ -2484,7 +2792,8 @@
    "conceptId": "c.b1.environment",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.umwelt.audio"
   },
   {
    "id": "de.b1.vocab.natur",
@@ -2503,7 +2812,8 @@
     "de.b1.sent.u05_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.natur.audio"
   },
   {
    "id": "de.b1.vocab.klima",
@@ -2522,7 +2832,8 @@
     "de.b1.sent.u05_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.klima.audio"
   },
   {
    "id": "de.b1.vocab.energie",
@@ -2539,7 +2850,8 @@
    "conceptId": "c.b1.energy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.energie.audio"
   },
   {
    "id": "de.b1.vocab.verschmutzung",
@@ -2556,7 +2868,8 @@
    "conceptId": "c.b1.pollution",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verschmutzung.audio"
   },
   {
    "id": "de.b1.vocab.schuetzen",
@@ -2575,7 +2888,8 @@
     "de.b1.sent.u05_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schuetzen.audio"
   },
   {
    "id": "de.b1.vocab.recyceln",
@@ -2592,7 +2906,8 @@
    "conceptId": "c.b1.recycle",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.recyceln.audio"
   },
   {
    "id": "de.b1.vocab.baum",
@@ -2611,7 +2926,8 @@
     "de.b1.sent.u05_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.baum.audio"
   },
   {
    "id": "de.b1.vocab.verschwenden",
@@ -2628,7 +2944,8 @@
    "conceptId": "c.b1.waste_v",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verschwenden.audio"
   },
   {
    "id": "de.b1.vocab.zukunft",
@@ -2645,7 +2962,8 @@
    "conceptId": "c.b1.future",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zukunft.audio"
   },
   {
    "id": "de.b1.vocab.nachrichten",
@@ -2662,7 +2980,8 @@
    "conceptId": "c.b1.news",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nachrichten.audio"
   },
   {
    "id": "de.b1.vocab.artikel",
@@ -2681,7 +3000,8 @@
     "de.b1.sent.u06_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.artikel.audio"
   },
   {
    "id": "de.b1.vocab.berichten",
@@ -2698,7 +3018,8 @@
    "conceptId": "c.b1.report",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.berichten.audio"
   },
   {
    "id": "de.b1.vocab.journalist",
@@ -2717,7 +3038,8 @@
     "de.b1.sent.u06_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.journalist.audio"
   },
   {
    "id": "de.b1.vocab.meinung",
@@ -2734,7 +3056,8 @@
    "conceptId": "c.b1.opinion",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.meinung.audio"
   },
   {
    "id": "de.b1.vocab.behaupten",
@@ -2751,7 +3074,8 @@
    "conceptId": "c.b1.claim",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.behaupten.audio"
   },
   {
    "id": "de.b1.vocab.obwohl",
@@ -2770,7 +3094,8 @@
     "de.b1.sent.u06_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.obwohl.audio"
   },
   {
    "id": "de.b1.vocab.trotzdem",
@@ -2789,7 +3114,8 @@
     "de.b1.sent.u06_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.trotzdem.audio"
   },
   {
    "id": "de.b1.vocab.quelle",
@@ -2806,7 +3132,8 @@
    "conceptId": "c.b1.source",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.quelle.audio"
   },
   {
    "id": "de.b1.vocab.krankenversicherung",
@@ -2825,7 +3152,8 @@
     "de.b1.sent.u07_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.krankenversicherung.audio"
   },
   {
    "id": "de.b1.vocab.krankenhaus",
@@ -2842,7 +3170,8 @@
    "conceptId": "c.b1.hospital",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.krankenhaus.audio"
   },
   {
    "id": "de.b1.vocab.patient",
@@ -2861,7 +3190,8 @@
     "de.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.patient.audio"
   },
   {
    "id": "de.b1.vocab.behandlung",
@@ -2878,7 +3208,8 @@
    "conceptId": "c.b1.treatment",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.behandlung.audio"
   },
   {
    "id": "de.b1.vocab.notfall",
@@ -2895,7 +3226,8 @@
    "conceptId": "c.b1.emergency",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.notfall.audio"
   },
   {
    "id": "de.b1.vocab.pflegekraft",
@@ -2914,7 +3246,8 @@
     "de.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.pflegekraft.audio"
   },
   {
    "id": "de.b1.vocab.vermeiden",
@@ -2931,7 +3264,8 @@
    "conceptId": "c.b1.avoid",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vermeiden.audio"
   },
   {
    "id": "de.b1.vocab.um_zu",
@@ -2948,7 +3282,8 @@
    "conceptId": "c.b1.in_order_to",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.um_zu.audio"
   },
   {
    "id": "de.b1.vocab.damit",
@@ -2967,7 +3302,8 @@
     "de.b1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.damit.audio"
   },
   {
    "id": "de.b1.vocab.kunst",
@@ -2984,7 +3320,8 @@
    "conceptId": "c.b1.art",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kunst.audio"
   },
   {
    "id": "de.b1.vocab.ausstellung",
@@ -3003,7 +3340,8 @@
     "de.b1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ausstellung.audio"
   },
   {
    "id": "de.b1.vocab.gemaelde",
@@ -3020,7 +3358,8 @@
    "conceptId": "c.b1.painting",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gemaelde.audio"
   },
   {
    "id": "de.b1.vocab.kuenstler",
@@ -3039,7 +3378,8 @@
     "de.b1.sent.u08_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kuenstler.audio"
   },
   {
    "id": "de.b1.vocab.konzert",
@@ -3058,7 +3398,8 @@
     "de.b1.sent.u08_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.konzert.audio"
   },
   {
    "id": "de.b1.vocab.theater",
@@ -3075,7 +3416,8 @@
    "conceptId": "c.b1.theatre",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.theater.audio"
   },
   {
    "id": "de.b1.vocab.publikum",
@@ -3092,7 +3434,8 @@
    "conceptId": "c.b1.audience",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.publikum.audio"
   },
   {
    "id": "de.b1.vocab.nachdem",
@@ -3111,7 +3454,8 @@
     "de.b1.sent.u08_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nachdem.audio"
   },
   {
    "id": "de.b1.vocab.bevor",
@@ -3130,7 +3474,8 @@
     "de.b1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bevor.audio"
   },
   {
    "id": "de.b1.vocab.beruehmt",
@@ -3149,7 +3494,8 @@
     "de.b1.sent.u08_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.beruehmt.audio"
   },
   {
    "id": "de.b1.vocab.verkehr",
@@ -3166,7 +3512,8 @@
    "conceptId": "c.b1.traffic",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verkehr.audio"
   },
   {
    "id": "de.b1.vocab.stau",
@@ -3185,7 +3532,8 @@
     "de.b1.sent.u09_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.stau.audio"
   },
   {
    "id": "de.b1.vocab.verspaetung",
@@ -3204,7 +3552,8 @@
     "de.b1.sent.u09_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verspaetung.audio"
   },
   {
    "id": "de.b1.vocab.fahrrad",
@@ -3223,7 +3572,8 @@
     "de.b1.sent.u09_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fahrrad.audio"
   },
   {
    "id": "de.b1.vocab.verbindung",
@@ -3240,7 +3590,8 @@
    "conceptId": "c.b1.connection",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verbindung.audio"
   },
   {
    "id": "de.b1.vocab.oeffentlichen_verkehrsmittel",
@@ -3257,7 +3608,8 @@
    "conceptId": "c.b1.public_transport",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.oeffentlichen_verkehrsmittel.audio"
   },
   {
    "id": "de.b1.vocab.wegen",
@@ -3276,7 +3628,8 @@
     "de.b1.sent.u09_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wegen.audio"
   },
   {
    "id": "de.b1.vocab.statt",
@@ -3295,7 +3648,8 @@
     "de.b1.sent.u09_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.statt.audio"
   },
   {
    "id": "de.b1.vocab.ankommen",
@@ -3312,24 +3666,8 @@
    "conceptId": "c.b1.arrive",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.vocab.verpassen",
-   "lemma": "verpassen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يفوّت",
-    "en": "to miss (a train)"
-   },
-   "conceptId": "c.b1.miss",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ankommen.audio"
   },
   {
    "id": "de.b1.vocab.politik",
@@ -3346,7 +3684,8 @@
    "conceptId": "c.b1.politics",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.politik.audio"
   },
   {
    "id": "de.b1.vocab.regierung",
@@ -3363,7 +3702,8 @@
    "conceptId": "c.b1.government",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.regierung.audio"
   },
   {
    "id": "de.b1.vocab.wahl",
@@ -3380,7 +3720,8 @@
    "conceptId": "c.b1.election",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wahl.audio"
   },
   {
    "id": "de.b1.vocab.waehlen",
@@ -3399,7 +3740,8 @@
     "de.b1.sent.u10_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.waehlen.audio"
   },
   {
    "id": "de.b1.vocab.buerger",
@@ -3418,7 +3760,8 @@
     "de.b1.sent.u10_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.buerger.audio"
   },
   {
    "id": "de.b1.vocab.gesellschaft",
@@ -3435,7 +3778,8 @@
    "conceptId": "c.b1.society",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gesellschaft.audio"
   },
   {
    "id": "de.b1.vocab.gesetz",
@@ -3452,7 +3796,8 @@
    "conceptId": "c.b1.law",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gesetz.audio"
   },
   {
    "id": "de.b1.vocab.recht",
@@ -3471,7 +3816,8 @@
     "de.b1.sent.u10_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.recht.audio"
   },
   {
    "id": "de.b1.vocab.gleich",
@@ -3488,7 +3834,8 @@
    "conceptId": "c.b1.equal",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gleich.audio"
   },
   {
    "id": "de.b1.vocab.je_desto",
@@ -3505,7 +3852,8 @@
    "conceptId": "c.b1.the_more",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.je_desto.audio"
   },
   {
    "id": "de.b1.vocab.gefuehl",
@@ -3522,7 +3870,8 @@
    "conceptId": "c.b1.feeling",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gefuehl.audio"
   },
   {
    "id": "de.b1.vocab.gluecklich",
@@ -3539,7 +3888,8 @@
    "conceptId": "c.b1.happy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gluecklich.audio"
   },
   {
    "id": "de.b1.vocab.traurig",
@@ -3556,7 +3906,8 @@
    "conceptId": "c.b1.sad",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.traurig.audio"
   },
   {
    "id": "de.b1.vocab.wuetend",
@@ -3573,7 +3924,8 @@
    "conceptId": "c.b1.angry",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wuetend.audio"
   },
   {
    "id": "de.b1.vocab.eifersuechtig",
@@ -3590,7 +3942,8 @@
    "conceptId": "c.b1.jealous",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.eifersuechtig.audio"
   },
   {
    "id": "de.b1.vocab.vertrauen",
@@ -3607,7 +3960,8 @@
    "conceptId": "c.b1.trust",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vertrauen.audio"
   },
   {
    "id": "de.b1.vocab.warten_auf",
@@ -3624,7 +3978,8 @@
    "conceptId": "c.b1.wait_for",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.warten_auf.audio"
   },
   {
    "id": "de.b1.vocab.denken_an",
@@ -3641,7 +3996,8 @@
    "conceptId": "c.b1.think_of",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.denken_an.audio"
   },
   {
    "id": "de.b1.vocab.angst_haben_vor",
@@ -3658,7 +4014,8 @@
    "conceptId": "c.b1.be_afraid",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.angst_haben_vor.audio"
   },
   {
    "id": "de.b1.vocab.traeumen_von",
@@ -3675,7 +4032,8 @@
    "conceptId": "c.b1.dream",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.traeumen_von.audio"
   },
   {
    "id": "de.b1.vocab.wissenschaft",
@@ -3692,7 +4050,8 @@
    "conceptId": "c.b1.science",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wissenschaft.audio"
   },
   {
    "id": "de.b1.vocab.forschung",
@@ -3711,7 +4070,8 @@
     "de.b1.sent.u12_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.forschung.audio"
   },
   {
    "id": "de.b1.vocab.erfindung",
@@ -3728,7 +4088,8 @@
    "conceptId": "c.b1.invention",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erfindung.audio"
   },
   {
    "id": "de.b1.vocab.entwickeln",
@@ -3745,7 +4106,8 @@
    "conceptId": "c.b1.develop",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.entwickeln.audio"
   },
   {
    "id": "de.b1.vocab.geraet",
@@ -3764,7 +4126,8 @@
     "de.b1.sent.u12_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geraet.audio"
   },
   {
    "id": "de.b1.vocab.daten",
@@ -3783,7 +4146,8 @@
     "de.b1.sent.u12_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.daten.audio"
   },
   {
    "id": "de.b1.vocab.roboter",
@@ -3800,7 +4164,8 @@
    "conceptId": "c.b1.robot",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.roboter.audio"
   },
   {
    "id": "de.b1.vocab.fortschritt",
@@ -3819,7 +4184,8 @@
     "de.b1.sent.u12_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fortschritt.audio"
   },
   {
    "id": "de.b1.vocab.wachsend",
@@ -3836,7 +4202,8 @@
    "conceptId": "c.b1.growing",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wachsend.audio"
   },
   {
    "id": "de.b1.vocab.entwickelt",
@@ -3853,7 +4220,8 @@
    "conceptId": "c.b1.developed",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.entwickelt.audio"
   },
   {
    "id": "de.b1.vocab.mannschaft",
@@ -3872,7 +4240,8 @@
     "de.b1.sent.u13_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mannschaft.audio"
   },
   {
    "id": "de.b1.vocab.spiel",
@@ -3889,7 +4258,8 @@
    "conceptId": "c.b1.match",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.spiel.audio"
   },
   {
    "id": "de.b1.vocab.gewinnen",
@@ -3906,7 +4276,8 @@
    "conceptId": "c.b1.win",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gewinnen.audio"
   },
   {
    "id": "de.b1.vocab.verlieren",
@@ -3923,7 +4294,8 @@
    "conceptId": "c.b1.lose",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verlieren.audio"
   },
   {
    "id": "de.b1.vocab.training",
@@ -3940,7 +4312,8 @@
    "conceptId": "c.b1.training",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.training.audio"
   },
   {
    "id": "de.b1.vocab.wettbewerb",
@@ -3957,7 +4330,8 @@
    "conceptId": "c.b1.competition",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wettbewerb.audio"
   },
   {
    "id": "de.b1.vocab.hobby",
@@ -3974,7 +4348,8 @@
    "conceptId": "c.b1.hobby",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hobby.audio"
   },
   {
    "id": "de.b1.vocab.sowohl_als_auch",
@@ -3991,7 +4366,8 @@
    "conceptId": "c.b1.both_and",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sowohl_als_auch.audio"
   },
   {
    "id": "de.b1.vocab.weder_noch",
@@ -4008,7 +4384,8 @@
    "conceptId": "c.b1.neither_nor",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.weder_noch.audio"
   },
   {
    "id": "de.b1.vocab.entweder_oder",
@@ -4025,24 +4402,8 @@
    "conceptId": "c.b1.either_or",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.vocab.auswandern",
-   "lemma": "auswandern",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
-   },
-   "conceptId": "c.b1.abroad_live",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.entweder_oder.audio"
   },
   {
    "id": "de.b1.vocab.auslaender",
@@ -4059,7 +4420,8 @@
    "conceptId": "c.b1.foreigner",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auslaender.audio"
   },
   {
    "id": "de.b1.vocab.integration",
@@ -4076,7 +4438,8 @@
    "conceptId": "c.b1.integration",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.integration.audio"
   },
   {
    "id": "de.b1.vocab.heimweh",
@@ -4095,7 +4458,8 @@
     "de.b1.sent.u14_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.heimweh.audio"
   },
   {
    "id": "de.b1.vocab.kultur",
@@ -4114,7 +4478,8 @@
     "de.b1.sent.u14_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kultur.audio"
   },
   {
    "id": "de.b1.vocab.sich_gewoehnen_an",
@@ -4131,7 +4496,8 @@
    "conceptId": "c.b1.get_used",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_gewoehnen_an.audio"
   },
   {
    "id": "de.b1.vocab.planen",
@@ -4148,7 +4514,8 @@
    "conceptId": "c.b1.plan_v",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.planen.audio"
   },
   {
    "id": "de.b1.vocab.visum",
@@ -4165,7 +4532,8 @@
    "conceptId": "c.b1.visa",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.visum.audio"
   },
   {
    "id": "de.b1.vocab.wahrscheinlich",
@@ -4184,7 +4552,8 @@
     "de.b1.sent.u14_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wahrscheinlich.audio"
   },
   {
    "id": "de.b1.vocab.anfrage",
@@ -4201,7 +4570,8 @@
    "conceptId": "c.b1.request",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anfrage.audio"
   },
   {
    "id": "de.b1.vocab.informieren",
@@ -4218,7 +4588,8 @@
    "conceptId": "c.b1.inform",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.informieren.audio"
   },
   {
    "id": "de.b1.vocab.anhaengen",
@@ -4235,7 +4606,8 @@
    "conceptId": "c.b1.attach",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anhaengen.audio"
   },
   {
    "id": "de.b1.vocab.antwort",
@@ -4254,7 +4626,8 @@
     "de.b1.sent.u15_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.antwort.audio"
   },
   {
    "id": "de.b1.vocab.mit_freundlichen_gruessen",
@@ -4271,7 +4644,8 @@
    "conceptId": "c.b1.regards",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mit_freundlichen_gruessen.audio"
   },
   {
    "id": "de.b1.vocab.sehr_geehrte_damen_und_herren",
@@ -4288,7 +4662,8 @@
    "conceptId": "c.b1.dear_formal",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sehr_geehrte_damen_und_herren.audio"
   },
   {
    "id": "de.b1.vocab.bestaetigen",
@@ -4307,7 +4682,8 @@
     "de.b1.sent.u15_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bestaetigen.audio"
   },
   {
    "id": "de.b1.vocab.absagen",
@@ -4324,7 +4700,8 @@
    "conceptId": "c.b1.cancel",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.absagen.audio"
   },
   {
    "id": "de.b1.vocab.anmeldung",
@@ -4343,26 +4720,8 @@
     "de.b1.sent.u15_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.vocab.dankbar",
-   "lemma": "dankbar",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتن",
-    "en": "grateful"
-   },
-   "conceptId": "c.b1.grateful",
-   "sentenceIds": [
-    "de.b1.sent.u15_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anmeldung.audio"
   }
  ],
  "sentences": [
@@ -4375,7 +4734,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u01_01.audio"
   },
   {
    "id": "de.b1.sent.u01_02",
@@ -4386,7 +4746,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u01_02.audio"
   },
   {
    "id": "de.b1.sent.u01_03",
@@ -4397,7 +4758,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u01_03.audio"
   },
   {
    "id": "de.b1.sent.u02_01",
@@ -4408,7 +4770,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u02_01.audio"
   },
   {
    "id": "de.b1.sent.u02_02",
@@ -4419,7 +4782,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u02_02.audio"
   },
   {
    "id": "de.b1.sent.u02_03",
@@ -4430,7 +4794,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u02_03.audio"
   },
   {
    "id": "de.b1.sent.u03_01",
@@ -4441,7 +4806,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u03_01.audio"
   },
   {
    "id": "de.b1.sent.u03_02",
@@ -4452,7 +4818,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u03_02.audio"
   },
   {
    "id": "de.b1.sent.u03_03",
@@ -4463,7 +4830,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u03_03.audio"
   },
   {
    "id": "de.b1.sent.u04_01",
@@ -4474,7 +4842,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u04_01.audio"
   },
   {
    "id": "de.b1.sent.u04_02",
@@ -4485,7 +4854,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u04_02.audio"
   },
   {
    "id": "de.b1.sent.u04_03",
@@ -4496,7 +4866,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u04_03.audio"
   },
   {
    "id": "de.b1.sent.u05_01",
@@ -4507,7 +4878,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u05_01.audio"
   },
   {
    "id": "de.b1.sent.u05_02",
@@ -4518,7 +4890,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u05_02.audio"
   },
   {
    "id": "de.b1.sent.u05_03",
@@ -4529,7 +4902,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u05_03.audio"
   },
   {
    "id": "de.b1.sent.u06_01",
@@ -4540,7 +4914,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u06_01.audio"
   },
   {
    "id": "de.b1.sent.u06_02",
@@ -4551,7 +4926,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u06_02.audio"
   },
   {
    "id": "de.b1.sent.u06_03",
@@ -4562,7 +4938,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u06_03.audio"
   },
   {
    "id": "de.b1.sent.u07_01",
@@ -4573,7 +4950,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u07_01.audio"
   },
   {
    "id": "de.b1.sent.u07_02",
@@ -4584,7 +4962,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u07_02.audio"
   },
   {
    "id": "de.b1.sent.u07_03",
@@ -4595,7 +4974,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u07_03.audio"
   },
   {
    "id": "de.b1.sent.u08_01",
@@ -4606,7 +4986,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u08_01.audio"
   },
   {
    "id": "de.b1.sent.u08_02",
@@ -4617,7 +4998,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u08_02.audio"
   },
   {
    "id": "de.b1.sent.u08_03",
@@ -4628,7 +5010,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u08_03.audio"
   },
   {
    "id": "de.b1.sent.u09_01",
@@ -4639,7 +5022,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u09_01.audio"
   },
   {
    "id": "de.b1.sent.u09_02",
@@ -4650,7 +5034,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u09_02.audio"
   },
   {
    "id": "de.b1.sent.u09_03",
@@ -4661,7 +5046,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u09_03.audio"
   },
   {
    "id": "de.b1.sent.u10_01",
@@ -4672,7 +5058,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u10_01.audio"
   },
   {
    "id": "de.b1.sent.u10_02",
@@ -4683,7 +5070,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u10_02.audio"
   },
   {
    "id": "de.b1.sent.u10_03",
@@ -4694,7 +5082,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u10_03.audio"
   },
   {
    "id": "de.b1.sent.u11_01",
@@ -4705,7 +5094,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u11_01.audio"
   },
   {
    "id": "de.b1.sent.u11_02",
@@ -4716,7 +5106,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u11_02.audio"
   },
   {
    "id": "de.b1.sent.u11_03",
@@ -4727,7 +5118,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u11_03.audio"
   },
   {
    "id": "de.b1.sent.u12_01",
@@ -4738,7 +5130,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u12_01.audio"
   },
   {
    "id": "de.b1.sent.u12_02",
@@ -4749,7 +5142,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u12_02.audio"
   },
   {
    "id": "de.b1.sent.u12_03",
@@ -4760,7 +5154,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u12_03.audio"
   },
   {
    "id": "de.b1.sent.u13_01",
@@ -4771,7 +5166,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u13_01.audio"
   },
   {
    "id": "de.b1.sent.u13_02",
@@ -4782,7 +5178,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u13_02.audio"
   },
   {
    "id": "de.b1.sent.u13_03",
@@ -4793,7 +5190,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u13_03.audio"
   },
   {
    "id": "de.b1.sent.u14_01",
@@ -4804,7 +5202,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u14_01.audio"
   },
   {
    "id": "de.b1.sent.u14_02",
@@ -4815,7 +5214,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u14_02.audio"
   },
   {
    "id": "de.b1.sent.u14_03",
@@ -4826,7 +5226,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u14_03.audio"
   },
   {
    "id": "de.b1.sent.u15_01",
@@ -4837,7 +5238,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u15_01.audio"
   },
   {
    "id": "de.b1.sent.u15_02",
@@ -4848,7 +5250,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u15_02.audio"
   },
   {
    "id": "de.b1.sent.u15_03",
@@ -4859,7 +5262,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "de.b1.sent.u15_03.audio"
   }
  ],
  "grammar": [
@@ -5690,6 +6094,998 @@
  "credits": [
   {
    "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "de.b1.gram.u01.ex01",
+   "lessonId": "de.b1.u01.l03",
+   "unitId": "de.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Die Lehrerin ___ die Grammatik. (erklären)",
+   "answer": "erklärte",
+   "base": "erklären",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u01.ex02",
+   "lessonId": "de.b1.u01.l03",
+   "unitId": "de.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Letztes Jahr ___ ich die Prüfung. (bestehen)",
+   "answer": "bestand",
+   "base": "bestehen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u01.ex03",
+   "lessonId": "de.b1.u01.l03",
+   "unitId": "de.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Wir ___ nach Hause. (gehen)",
+   "answer": "gingen",
+   "base": "gehen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u01.ex04",
+   "lessonId": "de.b1.u01.l03",
+   "unitId": "de.b1.u01",
+   "type": "fill_blank",
+   "prompt": "Ich ___ nicht kommen. (können)",
+   "answer": "konnte",
+   "base": "können",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u01.cloze.01",
+   "lessonId": "de.b1.u01.l05",
+   "unitId": "de.b1.u01",
+   "type": "cloze",
+   "prompt": "Letztes Jahr bestand ich die ____.",
+   "answer": "Prüfung",
+   "base": "Prüfung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u01.cloze.02",
+   "lessonId": "de.b1.u01.l05",
+   "unitId": "de.b1.u01",
+   "type": "cloze",
+   "prompt": "Ich möchte mein ____ verbessern.",
+   "answer": "Wissen",
+   "base": "Wissen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u02.ex01",
+   "lessonId": "de.b1.u02.l03",
+   "unitId": "de.b1.u02",
+   "type": "fill_blank",
+   "prompt": "Der Mann, ___ mich interviewt hat, war nett.",
+   "answer": "der",
+   "base": "der",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u02.ex02",
+   "lessonId": "de.b1.u02.l03",
+   "unitId": "de.b1.u02",
+   "type": "fill_blank",
+   "prompt": "Der Vertrag, ___ ich unterschrieben habe, ...",
+   "answer": "den",
+   "base": "der",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u02.ex03",
+   "lessonId": "de.b1.u02.l03",
+   "unitId": "de.b1.u02",
+   "type": "fill_blank",
+   "prompt": "Die Stelle, ___ zu mir passt, ...",
+   "answer": "die",
+   "base": "die",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u02.ex04",
+   "lessonId": "de.b1.u02.l03",
+   "unitId": "de.b1.u02",
+   "type": "fill_blank",
+   "prompt": "Das Gespräch, ___ ich hatte, war gut.",
+   "answer": "das",
+   "base": "das",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u02.cloze.01",
+   "lessonId": "de.b1.u02.l05",
+   "unitId": "de.b1.u02",
+   "type": "cloze",
+   "prompt": "Ich bewerbe mich um eine ____, die zu mir passt.",
+   "answer": "Stelle",
+   "base": "Stelle",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u02.cloze.02",
+   "lessonId": "de.b1.u02.l05",
+   "unitId": "de.b1.u02",
+   "type": "cloze",
+   "prompt": "Das ist der ____, den ich unterschrieben habe.",
+   "answer": "Vertrag",
+   "base": "Vertrag",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u03.ex01",
+   "lessonId": "de.b1.u03.l03",
+   "unitId": "de.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Der Mitbewohner, mit ___ ich wohne.",
+   "answer": "dem",
+   "base": "der",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u03.ex02",
+   "lessonId": "de.b1.u03.l03",
+   "unitId": "de.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Die Wohnung, in ___ ich wohne.",
+   "answer": "der",
+   "base": "die",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u03.ex03",
+   "lessonId": "de.b1.u03.l03",
+   "unitId": "de.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Ich ___ mein Fahrrad reparieren.",
+   "answer": "lasse",
+   "base": "lassen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u03.ex04",
+   "lessonId": "de.b1.u03.l03",
+   "unitId": "de.b1.u03",
+   "type": "fill_blank",
+   "prompt": "Die Nachbarn beschweren ___ über den Lärm.",
+   "answer": "sich",
+   "base": "sich",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u03.cloze.01",
+   "lessonId": "de.b1.u03.l05",
+   "unitId": "de.b1.u03",
+   "type": "cloze",
+   "prompt": "Das ist der ____, mit dem ich die Küche teile.",
+   "answer": "Mitbewohner",
+   "base": "Mitbewohner",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u03.cloze.02",
+   "lessonId": "de.b1.u03.l05",
+   "unitId": "de.b1.u03",
+   "type": "cloze",
+   "prompt": "Die Nachbarn beschweren sich über den ____.",
+   "answer": "Lärm",
+   "base": "Lärm",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u04.ex01",
+   "lessonId": "de.b1.u04.l03",
+   "unitId": "de.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Das Produkt kann umgetauscht ___.",
+   "answer": "werden",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u04.ex02",
+   "lessonId": "de.b1.u04.l03",
+   "unitId": "de.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Die Rechnung ___ bezahlt werden.",
+   "answer": "muss",
+   "base": "müssen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u04.ex03",
+   "lessonId": "de.b1.u04.l03",
+   "unitId": "de.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Ich spreche mit dem ___. (Kunde)",
+   "answer": "Kunden",
+   "base": "der Kunde",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u04.ex04",
+   "lessonId": "de.b1.u04.l03",
+   "unitId": "de.b1.u04",
+   "type": "fill_blank",
+   "prompt": "Ich gebe zu viel Geld ___. (ausgeben)",
+   "answer": "aus",
+   "base": "ausgeben",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u04.cloze.01",
+   "lessonId": "de.b1.u04.l05",
+   "unitId": "de.b1.u04",
+   "type": "cloze",
+   "prompt": "Der ____ möchte mit dem Chef sprechen.",
+   "answer": "Kunde",
+   "base": "Kunde",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u05.ex01",
+   "lessonId": "de.b1.u05.l03",
+   "unitId": "de.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Jedes Jahr ___ viele Bäume gefällt.",
+   "answer": "werden",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u05.ex02",
+   "lessonId": "de.b1.u05.l03",
+   "unitId": "de.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Die Bäume ___ letztes Jahr gefällt. (past)",
+   "answer": "wurden",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u05.ex03",
+   "lessonId": "de.b1.u05.l03",
+   "unitId": "de.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Die Bäume sind gefällt ___.",
+   "answer": "worden",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u05.ex04",
+   "lessonId": "de.b1.u05.l03",
+   "unitId": "de.b1.u05",
+   "type": "fill_blank",
+   "prompt": "Das Klima ___ wärmer.",
+   "answer": "wird",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u05.cloze.01",
+   "lessonId": "de.b1.u05.l05",
+   "unitId": "de.b1.u05",
+   "type": "cloze",
+   "prompt": "Das ____ wird wärmer.",
+   "answer": "Klima",
+   "base": "Klima",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u05.cloze.02",
+   "lessonId": "de.b1.u05.l05",
+   "unitId": "de.b1.u05",
+   "type": "cloze",
+   "prompt": "Wir müssen die ____ schützen.",
+   "answer": "Natur",
+   "base": "Natur",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u06.ex01",
+   "lessonId": "de.b1.u06.l03",
+   "unitId": "de.b1.u06",
+   "type": "fill_blank",
+   "prompt": "___ es spät war, las ich den Artikel.",
+   "answer": "Obwohl",
+   "base": "obwohl / trotzdem",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u06.ex02",
+   "lessonId": "de.b1.u06.l03",
+   "unitId": "de.b1.u06",
+   "type": "fill_blank",
+   "prompt": "Es regnete. ___ gingen wir hinaus.",
+   "answer": "Trotzdem",
+   "base": "obwohl / trotzdem",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u06.ex03",
+   "lessonId": "de.b1.u06.l03",
+   "unitId": "de.b1.u06",
+   "type": "fill_blank",
+   "prompt": "Er sagt, die Nachricht ___ wahr.",
+   "answer": "sei",
+   "base": "sein, Konj. I",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u06.ex04",
+   "lessonId": "de.b1.u06.l03",
+   "unitId": "de.b1.u06",
+   "type": "fill_blank",
+   "prompt": "Sie sagt, sie ___ keine Zeit.",
+   "answer": "habe",
+   "base": "haben, Konj. I",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u06.cloze.01",
+   "lessonId": "de.b1.u06.l05",
+   "unitId": "de.b1.u06",
+   "type": "cloze",
+   "prompt": "Der ____ sagt, die Nachricht sei wahr.",
+   "answer": "Journalist",
+   "base": "Journalist",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u06.cloze.02",
+   "lessonId": "de.b1.u06.l05",
+   "unitId": "de.b1.u06",
+   "type": "cloze",
+   "prompt": "Obwohl es spät war, habe ich den ____ gelesen.",
+   "answer": "Artikel",
+   "base": "Artikel",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u06.cloze.03",
+   "lessonId": "de.b1.u06.l05",
+   "unitId": "de.b1.u06",
+   "type": "cloze",
+   "prompt": "Es regnete; ____ sind wir hinausgegangen.",
+   "answer": "trotzdem",
+   "base": "trotzdem",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u07.ex01",
+   "lessonId": "de.b1.u07.l03",
+   "unitId": "de.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Es ist wichtig, eine Versicherung ___ haben.",
+   "answer": "zu",
+   "base": "zu",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u07.ex02",
+   "lessonId": "de.b1.u07.l03",
+   "unitId": "de.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Ich gehe zum Arzt, ___ ein Rezept zu bekommen.",
+   "answer": "um",
+   "base": "um ... zu",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u07.ex03",
+   "lessonId": "de.b1.u07.l03",
+   "unitId": "de.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Sie erklärt es, ___ er es versteht.",
+   "answer": "damit",
+   "base": "damit",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u07.ex04",
+   "lessonId": "de.b1.u07.l03",
+   "unitId": "de.b1.u07",
+   "type": "fill_blank",
+   "prompt": "Vergiss nicht, mich ___! (anrufen)",
+   "answer": "anzurufen",
+   "base": "anrufen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u07.cloze.01",
+   "lessonId": "de.b1.u07.l05",
+   "unitId": "de.b1.u07",
+   "type": "cloze",
+   "prompt": "Es ist wichtig, eine ____ zu haben.",
+   "answer": "Krankenversicherung",
+   "base": "Krankenversicherung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u07.cloze.02",
+   "lessonId": "de.b1.u07.l05",
+   "unitId": "de.b1.u07",
+   "type": "cloze",
+   "prompt": "Die Pflegekraft erklärt es, damit der ____ es versteht.",
+   "answer": "Patient",
+   "base": "Patient",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u08.ex01",
+   "lessonId": "de.b1.u08.l03",
+   "unitId": "de.b1.u08",
+   "type": "fill_blank",
+   "prompt": "Nachdem wir gegessen ___, gingen wir.",
+   "answer": "hatten",
+   "base": "haben",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u08.ex02",
+   "lessonId": "de.b1.u08.l03",
+   "unitId": "de.b1.u08",
+   "type": "fill_blank",
+   "prompt": "Er ___ schon gegangen. (past perfect)",
+   "answer": "war",
+   "base": "sein",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u08.ex03",
+   "lessonId": "de.b1.u08.l03",
+   "unitId": "de.b1.u08",
+   "type": "fill_blank",
+   "prompt": "___ die Ausstellung öffnete, warteten wir.",
+   "answer": "Bevor",
+   "base": "bevor / nachdem",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u08.ex04",
+   "lessonId": "de.b1.u08.l03",
+   "unitId": "de.b1.u08",
+   "type": "fill_blank",
+   "prompt": "___ er angekommen war, aßen wir.",
+   "answer": "Nachdem",
+   "base": "bevor / nachdem",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u08.cloze.01",
+   "lessonId": "de.b1.u08.l05",
+   "unitId": "de.b1.u08",
+   "type": "cloze",
+   "prompt": "Nachdem wir gegessen hatten, gingen wir ins ____.",
+   "answer": "Konzert",
+   "base": "Konzert",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u08.cloze.02",
+   "lessonId": "de.b1.u08.l05",
+   "unitId": "de.b1.u08",
+   "type": "cloze",
+   "prompt": "Bevor die ____ öffnete, warteten viele Leute.",
+   "answer": "Ausstellung",
+   "base": "Ausstellung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u08.cloze.03",
+   "lessonId": "de.b1.u08.l05",
+   "unitId": "de.b1.u08",
+   "type": "cloze",
+   "prompt": "Der ____ ist sehr berühmt.",
+   "answer": "Künstler",
+   "base": "Künstler",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u09.ex01",
+   "lessonId": "de.b1.u09.l03",
+   "unitId": "de.b1.u09",
+   "type": "fill_blank",
+   "prompt": "Wegen ___ Staus kam ich zu spät.",
+   "answer": "des",
+   "base": "der Stau",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u09.ex02",
+   "lessonId": "de.b1.u09.l03",
+   "unitId": "de.b1.u09",
+   "type": "fill_blank",
+   "prompt": "Während ___ Fahrt schlief ich.",
+   "answer": "der",
+   "base": "die Fahrt",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u09.ex03",
+   "lessonId": "de.b1.u09.l03",
+   "unitId": "de.b1.u09",
+   "type": "fill_blank",
+   "prompt": "Statt des ___ nehme ich das Fahrrad.",
+   "answer": "Autos",
+   "base": "das Auto",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u09.ex04",
+   "lessonId": "de.b1.u09.l03",
+   "unitId": "de.b1.u09",
+   "type": "fill_blank",
+   "prompt": "Trotz ___ Regens gingen wir.",
+   "answer": "des",
+   "base": "der Regen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u09.cloze.01",
+   "lessonId": "de.b1.u09.l05",
+   "unitId": "de.b1.u09",
+   "type": "cloze",
+   "prompt": "____ des Staus habe ich den Zug verpasst.",
+   "answer": "Wegen",
+   "base": "wegen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u09.cloze.02",
+   "lessonId": "de.b1.u09.l05",
+   "unitId": "de.b1.u09",
+   "type": "cloze",
+   "prompt": "Während der Fahrt hatte der Zug ____.",
+   "answer": "Verspätung",
+   "base": "Verspätung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u09.cloze.03",
+   "lessonId": "de.b1.u09.l05",
+   "unitId": "de.b1.u09",
+   "type": "cloze",
+   "prompt": "Statt des Autos nehme ich das ____.",
+   "answer": "Fahrrad",
+   "base": "Fahrrad",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u10.ex01",
+   "lessonId": "de.b1.u10.l03",
+   "unitId": "de.b1.u10",
+   "type": "fill_blank",
+   "prompt": "Wenn ich gewählt ___, ...",
+   "answer": "hätte",
+   "base": "haben",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u10.ex02",
+   "lessonId": "de.b1.u10.l03",
+   "unitId": "de.b1.u10",
+   "type": "fill_blank",
+   "prompt": "..., ___ das Ergebnis anders gewesen.",
+   "answer": "wäre",
+   "base": "sein",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u10.ex03",
+   "lessonId": "de.b1.u10.l03",
+   "unitId": "de.b1.u10",
+   "type": "fill_blank",
+   "prompt": "___ mehr Menschen wählen, desto besser.",
+   "answer": "Je",
+   "base": "je",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u10.ex04",
+   "lessonId": "de.b1.u10.l03",
+   "unitId": "de.b1.u10",
+   "type": "fill_blank",
+   "prompt": "Je früher, ___ besser.",
+   "answer": "desto",
+   "base": "desto",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u10.cloze.01",
+   "lessonId": "de.b1.u10.l05",
+   "unitId": "de.b1.u10",
+   "type": "cloze",
+   "prompt": "Je mehr Menschen ____, desto besser.",
+   "answer": "wählen",
+   "base": "wählen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u10.cloze.02",
+   "lessonId": "de.b1.u10.l05",
+   "unitId": "de.b1.u10",
+   "type": "cloze",
+   "prompt": "Alle ____ haben gleiche Rechte.",
+   "answer": "Bürger",
+   "base": "Bürger",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u11.ex01",
+   "lessonId": "de.b1.u11.l03",
+   "unitId": "de.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Ich denke oft ___ meine Familie.",
+   "answer": "an",
+   "base": "denken an",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u11.ex02",
+   "lessonId": "de.b1.u11.l03",
+   "unitId": "de.b1.u11",
+   "type": "fill_blank",
+   "prompt": "___ wartest du? (what for)",
+   "answer": "Worauf",
+   "base": "wo + auf",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u11.ex03",
+   "lessonId": "de.b1.u11.l03",
+   "unitId": "de.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Sie träumt ___ einem Haus.",
+   "answer": "von",
+   "base": "träumen von",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u11.ex04",
+   "lessonId": "de.b1.u11.l03",
+   "unitId": "de.b1.u11",
+   "type": "fill_blank",
+   "prompt": "Ich warte ___. (for it)",
+   "answer": "darauf",
+   "base": "da + auf",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u12.ex01",
+   "lessonId": "de.b1.u12.l03",
+   "unitId": "de.b1.u12",
+   "type": "fill_blank",
+   "prompt": "die ___ Menge (wachsen)",
+   "answer": "wachsende",
+   "base": "wachsen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u12.ex02",
+   "lessonId": "de.b1.u12.l03",
+   "unitId": "de.b1.u12",
+   "type": "fill_blank",
+   "prompt": "das neu ___ Gerät (entwickeln)",
+   "answer": "entwickelte",
+   "base": "entwickeln",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u12.ex03",
+   "lessonId": "de.b1.u12.l03",
+   "unitId": "de.b1.u12",
+   "type": "fill_blank",
+   "prompt": "ein ___ Kind (schlafen)",
+   "answer": "schlafendes",
+   "base": "schlafen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u12.ex04",
+   "lessonId": "de.b1.u12.l03",
+   "unitId": "de.b1.u12",
+   "type": "fill_blank",
+   "prompt": "die ___ Daten (speichern)",
+   "answer": "gespeicherten",
+   "base": "speichern",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u12.cloze.01",
+   "lessonId": "de.b1.u12.l05",
+   "unitId": "de.b1.u12",
+   "type": "cloze",
+   "prompt": "Das neu entwickelte ____ ist sehr schnell.",
+   "answer": "Gerät",
+   "base": "Gerät",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u12.cloze.02",
+   "lessonId": "de.b1.u12.l05",
+   "unitId": "de.b1.u12",
+   "type": "cloze",
+   "prompt": "Die wachsende Menge an ____ ist ein Problem.",
+   "answer": "Daten",
+   "base": "Daten",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u12.cloze.03",
+   "lessonId": "de.b1.u12.l05",
+   "unitId": "de.b1.u12",
+   "type": "cloze",
+   "prompt": "Die ____ macht jeden Tag Fortschritte.",
+   "answer": "Forschung",
+   "base": "Forschung",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u13.ex01",
+   "lessonId": "de.b1.u13.l03",
+   "unitId": "de.b1.u13",
+   "type": "fill_blank",
+   "prompt": "Ich mag sowohl Fußball ___ auch Tennis.",
+   "answer": "als",
+   "base": "sowohl ... als auch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u13.ex02",
+   "lessonId": "de.b1.u13.l03",
+   "unitId": "de.b1.u13",
+   "type": "fill_blank",
+   "prompt": "Wir haben weder gewonnen ___ verloren.",
+   "answer": "noch",
+   "base": "weder ... noch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u13.ex03",
+   "lessonId": "de.b1.u13.l03",
+   "unitId": "de.b1.u13",
+   "type": "fill_blank",
+   "prompt": "___ heute oder morgen.",
+   "answer": "Entweder",
+   "base": "entweder ... oder",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u13.ex04",
+   "lessonId": "de.b1.u13.l03",
+   "unitId": "de.b1.u13",
+   "type": "fill_blank",
+   "prompt": "nicht nur schnell, ___ auch stark",
+   "answer": "sondern",
+   "base": "nicht nur ... sondern auch",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u13.cloze.01",
+   "lessonId": "de.b1.u13.l05",
+   "unitId": "de.b1.u13",
+   "type": "cloze",
+   "prompt": "Unsere ____ hat weder gewonnen noch verloren.",
+   "answer": "Mannschaft",
+   "base": "Mannschaft",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u14.ex01",
+   "lessonId": "de.b1.u14.l03",
+   "unitId": "de.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Nächstes Jahr ___ ich nach Schweden ziehen.",
+   "answer": "werde",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u14.ex02",
+   "lessonId": "de.b1.u14.l03",
+   "unitId": "de.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Du ___ Heimweh haben.",
+   "answer": "wirst",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u14.ex03",
+   "lessonId": "de.b1.u14.l03",
+   "unitId": "de.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Man gewöhnt sich ___ eine neue Kultur.",
+   "answer": "an",
+   "base": "an",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u14.ex04",
+   "lessonId": "de.b1.u14.l03",
+   "unitId": "de.b1.u14",
+   "type": "fill_blank",
+   "prompt": "Er ___ wohl krank sein.",
+   "answer": "wird",
+   "base": "werden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u14.cloze.01",
+   "lessonId": "de.b1.u14.l05",
+   "unitId": "de.b1.u14",
+   "type": "cloze",
+   "prompt": "Ich werde wahrscheinlich ____ haben.",
+   "answer": "Heimweh",
+   "base": "Heimweh",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u14.cloze.02",
+   "lessonId": "de.b1.u14.l05",
+   "unitId": "de.b1.u14",
+   "type": "cloze",
+   "prompt": "Man gewöhnt sich an eine neue ____.",
+   "answer": "Kultur",
+   "base": "Kultur",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u15.ex01",
+   "lessonId": "de.b1.u15.l03",
+   "unitId": "de.b1.u15",
+   "type": "fill_blank",
+   "prompt": "Sehr ___ Damen und Herren,",
+   "answer": "geehrte",
+   "base": "geehrt",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u15.ex02",
+   "lessonId": "de.b1.u15.l03",
+   "unitId": "de.b1.u15",
+   "type": "fill_blank",
+   "prompt": "Mit freundlichen ___",
+   "answer": "Grüßen",
+   "base": "Gruß",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u15.ex03",
+   "lessonId": "de.b1.u15.l03",
+   "unitId": "de.b1.u15",
+   "type": "fill_blank",
+   "prompt": "___ Sie mir bitte helfen? (polite, können)",
+   "answer": "Könnten",
+   "base": "können",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.gram.u15.ex04",
+   "lessonId": "de.b1.u15.l03",
+   "unitId": "de.b1.u15",
+   "type": "fill_blank",
+   "prompt": "Ich möchte meine ___ bestätigen. (anmelden -> noun)",
+   "answer": "Anmeldung",
+   "base": "anmelden",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u15.cloze.01",
+   "lessonId": "de.b1.u15.l05",
+   "unitId": "de.b1.u15",
+   "type": "cloze",
+   "prompt": "Für eine schnelle ____ wäre ich Ihnen dankbar.",
+   "answer": "Antwort",
+   "base": "Antwort",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u15.cloze.02",
+   "lessonId": "de.b1.u15.l05",
+   "unitId": "de.b1.u15",
+   "type": "cloze",
+   "prompt": "Ich möchte meine Anmeldung ____.",
+   "answer": "bestätigen",
+   "base": "bestätigen",
+   "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   }
  ]
