@@ -28,7 +28,7 @@ sys.path.insert(0, str(ROOT / "content" / "data"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
-from levels import a1_topup  # noqa: E402
+from levels import a1_topup, c1_texts, c1_topup  # noqa: E402
 import enrich as enrich_mod  # noqa: E402
 
 LANGS = ("de", "nl", "sv")
@@ -126,25 +126,56 @@ def build_text(lang: str, level: str, key: str, spec: dict, unit_vocab: list[dic
     return tid, record
 
 
+TEXT_BY_UNIT = {}
+
+
 def build_units(lang: str, level: str, data, taken: set, start_order: int, skip: set):
     """Units, lessons, vocab, sentences, grammar and writing for one level."""
     lv = level.lower()
     p = f"{lang}.{lv}."
     col = LANG_COL[lang]
     out = {k: [] for k in ("units", "lessons", "vocab", "sentences", "grammar", "texts", "writingPrompts")}
+    THEME_OF = getattr(data, "THEME_OF", {})
     oul = outline_level(level)
     en_name, ar_name = NAMES[lang]
-    for u in data.UNITS:
+    # Units carry their own display position ("pos") and theme, so the book and
+    # the app can show a different order without renaming ids: lesson and unit
+    # ids are what an installed app keys lesson progress on.
+    for u in sorted(data.UNITS, key=lambda x: x.get("pos", int(x["key"][1:]))):
         key = u["key"]
-        order = int(key[1:])
+        key_order = int(key[1:])
+        order = u.get("pos", key_order)
         if order < start_order:
             continue
-        shared = next(x for x in oul["units"] if x["order"] == order)
+        shared = next(x for x in oul["units"] if x["order"] == key_order)
         theme = shared["theme"]
         uid = f"{p}{key}"
+        # C1 carries extra rows and sentences in c1_topup.py. A top-up row is
+        # dropped when the level already teaches that word: two cards for one
+        # lemma in the same level is the duplicate the proofread pass flags.
+        extra_w = c1_topup.TOPUP.get(key, "") if level == "C1" else ""
+        extra_s = c1_topup.SENTENCES.get(key, "") if level == "C1" else ""
+        if extra_w:
+            # Drop a top-up row when any of the three languages already teaches
+            # that word, the same rule skipped_concepts applies across levels,
+            # so the three courses keep teaching the same concepts in step.
+            have = set()
+            for other in data.UNITS:
+                for r in rows(other["words"], 7):
+                    for i in range(3):
+                        have.add(parse_word(r[4 + i], LANGS[i])[0].lower())
+
+            def fresh(row: str) -> bool:
+                cells = [c.strip() for c in row.split("|")]
+                if len(cells) < 7:
+                    return False
+                return not any(parse_word(cells[4 + i], LANGS[i])[0].lower() in have
+                               for i in range(3))
+
+            extra_w = "\n".join(r for r in extra_w.splitlines() if r.strip() and fresh(r))
         # Sentences.
         sent_ids = []
-        for i, (en, ar, *forms) in enumerate(rows(u["sentences"], 5), start=1):
+        for i, (en, ar, *forms) in enumerate(rows(u["sentences"] + extra_s, 5), start=1):
             sid = f"{p}sent.{key}_{i:02d}"
             out["sentences"].append({
                 "id": sid, "text": forms[col], "translations": {"ar": ar, "en": en},
@@ -154,10 +185,13 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         # Words.
         word_ids = []
         unit_vocab = []
-        for concept, pos, en, ar, *forms in [r for r in rows(u["words"], 7) if r[0] not in skip]:
+        for concept, pos, en, ar, *forms in [r for r in rows(u["words"] + extra_w, 7) if r[0] not in skip]:
             lemma, article, plural = parse_word(forms[col], lang)
             e = starter_v2.vocab_entry(lang, level, lemma, article, plural, POS.get(pos, pos),
                                        en, ar, concept, taken)
+            # The theme a row belongs to, so validate.py can fail a row filed
+            # under a unit whose theme it does not match.
+            e["theme"] = THEME_OF.get(concept, order)
             unit_vocab.append(e)
             word_ids.append(e["id"])
         starter_v2.link_sentences(lang, unit_vocab, out["sentences"][-len(sent_ids):])
@@ -178,8 +212,10 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         if out["grammar"][-1]["table"] is None:
             del out["grammar"][-1]["table"]
         text_id = None
-        if u.get("text"):
-            text_id, record = build_text(lang, level, key, u["text"], unit_vocab)
+        text_spec = (u.get("text") or TEXT_BY_UNIT.get(key)
+                     or (c1_texts.TEXTS.get(key) if level == "C1" else None))
+        if text_spec:
+            text_id, record = build_text(lang, level, key, text_spec, unit_vocab)
             out["texts"].append(record)
         # Split the unit's words into lists of at most 20 so a vocabulary page
         # holds a full page and the book gets one printed page per list.
@@ -376,6 +412,31 @@ def check(pack: dict) -> None:
     assert len(ids["vocab"]) == len(pack["vocab"]), "duplicate vocab id"
 
 
+def localize_themes(pack: dict) -> int:
+    """Copy the localized unit themes from the outline into a built pack.
+
+    The opener prints the theme in the volume's own language, so every pack
+    unit needs de/nl/sv on its theme dict. The starter builds A0 and A1 units
+    1-4 with its own theme table, so this runs over every pack in the app.
+    """
+    lv = pack["level"]["id"]
+    try:
+        oul = outline_level(lv)
+    except KeyError:
+        return 0
+    tr = {u["order"]: u["theme"] for u in oul["units"] if u["theme"].get("de")}
+    n = 0
+    for u in pack.get("units", []):
+        t = tr.get(u.get("order"))
+        if not t or not u.get("theme"):
+            continue
+        for k in ("de", "nl", "sv"):
+            if t.get(k):
+                u["theme"][k] = t[k]
+        n += 1
+    return n
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=LANGS, action="append")
@@ -399,7 +460,9 @@ def main() -> None:
     for lang in LANGS:
         for f in sorted((APP_CONTENT_DIR / lang).glob("*.json")):
             p = json.loads(f.read_text(encoding="utf-8"))
-            f.write_text(json.dumps(enrich_mod.enrich(p), ensure_ascii=False, indent=1), encoding="utf-8")
+            p = enrich_mod.enrich(p)
+            localize_themes(p)
+            f.write_text(json.dumps(p, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # Rebuild the contrast dictionary over every pack in the app.
     packs = {}

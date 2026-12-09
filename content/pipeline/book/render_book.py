@@ -41,6 +41,9 @@ TYPE_AR = {
     "reading": "قراءة", "review": "مراجعة", "exam": "امتحان",
 }
 LANG_AR = {"de": "الألمانية", "nl": "الهولندية", "sv": "السويدية"}
+# Runhead label in the volume's own language: the header of a Swedish volume
+# must not say DEUTSCH.
+LANG_UP = {"de": "DEUTSCH", "nl": "NEDERLANDS", "sv": "SVENSKA"}
 TARGET_AR = {"de": "الألماني", "nl": "الهولندي", "sv": "السويدي"}
 EX_LABEL = {"de": ("ÜBUNGEN", "AUFGABEN"), "nl": ("OEFENINGEN", "OPGAVEN"),
             "sv": ("ÖVNINGAR", "UPPGIFTER")}
@@ -64,7 +67,7 @@ body {
 }
 .page { position: relative; width: 196mm; height: 270mm; overflow: hidden; background: #fff; }
 .page + .page { break-before: page; }
-.trim { position: absolute; left: 10mm; top: 10mm; width: 176mm; height: 250mm; overflow: hidden; }
+.trim { position: absolute; left: 10mm; top: 10mm; width: 176mm; height: 250mm; overflow: visible; }
 .bleedbg { position: absolute; left: 7mm; top: 7mm; width: 182mm; height: 256mm; }
 .inner { position: absolute; inset: 0; padding-top: 15mm; padding-bottom: 17mm; }
 .odd .inner { padding-left: 20mm; padding-right: 15mm; }
@@ -250,6 +253,11 @@ COVER_MOTIF = MOTIF.replace('class="motif"', 'class="cover-motif"').replace(
 
 
 WORDS_LABEL = {"de": "WÖRTER", "nl": "WOORDEN", "sv": "ORD"}
+# one language per volume on the vocabulary pages: the lesson title is
+# English, so the kicker carries a localized label instead
+VOCAB_KICKER = {"de": ("WORTLISTE", "WÖRTER"), "nl": ("WOORDENLIJST", "WOORDEN"),
+                "sv": ("ORDLISTA", "ORD")}
+UNIT_WORD = {"de": "EINHEIT", "nl": "EENHEID", "sv": "ENHET"}
 
 
 def bi(text: str) -> str:
@@ -311,8 +319,7 @@ def apply_zoom(pages: list[str], zooms: dict) -> list[str]:
             # lines on shrunk pages)
             pg = pg.replace(
                 '<div class="inner">',
-                f'<div class="inner" style="transform:scale({z});transform-origin:top left;'
-                f'width:calc(100% / {z});height:calc(100% / {z})">',
+                f'<div class="inner" style="transform:scale({z});transform-origin:top left">',
                 1)
         out.append(pg)
     return out
@@ -373,6 +380,33 @@ def word_display(w: dict, lang: str = "de") -> str:
     return head
 
 
+import json as _json
+_SUM_FILE = Path(__file__).resolve().parents[2] / "data" / "levels" / "unit_summaries.json"
+try:
+    UNIT_SUMMARIES = _json.loads(_SUM_FILE.read_text(encoding="utf-8"))
+except Exception:
+    UNIT_SUMMARIES = {}
+
+
+def comparison_pairs(words, sisters, limit: int = 3):
+    """Rows where German, Dutch and Swedish all differ, drawn from this unit's
+    own words. Empty means the unit has nothing worth comparing, and the
+    comparison box is dropped rather than filled."""
+    idx = {l: {w["conceptId"]: w for w in p["vocab"]} for l, p in sisters.items()}
+    rows = []
+    for w in words:
+        cid = w.get("conceptId")
+        dew, nlw, svw = idx["de"].get(cid), idx["nl"].get(cid), idx["sv"].get(cid)
+        if not (dew and nlw and svw):
+            continue
+        d, n, sv = dew["lemma"], nlw["lemma"], svw["lemma"]
+        if len({d.lower(), n.lower(), sv.lower()}) == 3:
+            rows.append((dew, nlw, svw))
+        if len(rows) >= limit:
+            break
+    return rows
+
+
 def load(lang: str, level: str) -> dict:
     return json.loads((CONTENT / lang / f"{level.lower()}.json").read_text(encoding="utf-8"))
 
@@ -420,10 +454,16 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         rows = "".join(f'<tr><td class="cb"><span class="bx"></span></td>'
                        f'<td class="w">{(w.get("article") + " ") if w.get("article") else ""}{e(w["lemma"])}</td>'
                        f'<td class="mean">{bi(w["translations"]["ar"])}</td></tr>' for w in sample)
+        _rs = UNIT_SUMMARIES.get(f"{unit.get('level','')}.{unit['order']}", {})
+        _rband = ('<div class="band" style="margin-top:6mm">' + MOTIF +
+                  '<div class="txt"><h3 class="ar-h">الوحدة في سطر</h3>'
+                  f'<p class="lat" style="margin:0;font-size:10pt">{e(_rs.get(lang, ""))}</p>'
+                  f'<p class="ar" style="margin:1mm 0 0">{bi(_rs.get("ar", ""))}</p></div></div>') if _rs else ""
         open_pg = f"""
 <div class="kicker">{e(unit_label)} · مراجعة وامتحان</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
 <div class="rule teal"></div>
+{_rband}
 <div class="two-col">
   <div>
     <h2 class="ar-h">امتحان المستوى {level}</h2>
@@ -450,7 +490,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
   </div>
 </div>
 """
-        pages.append(page(open_pg, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd",
+        pages.append(page(open_pg, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd",
                           unitno=unit_label))
         check_pg = f"""
 <div class="kicker">{e(unit_label)} · قائمة المراجعة</div>
@@ -494,22 +534,68 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                           bleed='<div class="bleedbg"></div>'))
 
     # ---------- 2. unit opener (12) ----------
-    lesson_pages, pg = {}, 14
+    # lesson folios are absolute: the unit opener sits on first_folio, so its
+    # lessons start one page later. A hardcoded 14 made every unit's own lesson
+    # index and the glossary index point at the first unit's pages.
+    lesson_pages, pg = {}, first_folio + 1
     for l in lessons:
         lesson_pages[l["id"]] = pg
         pg += 2 if l["type"] == "grammar" else 1
-    toc_rows = ""
-    for l in lessons:
-        toc_rows += (f'<tr><td class="t-title">{bi(l["title"]["ar"])}</td>'
-                     f'<td class="t-type">{e(TYPE_AR.get(l["type"], l["type"]))}</td>'
-                     f'<td class="t-page">{lesson_pages[l["id"]]}</td></tr>')
+    # The table of contents groups consecutive vocabulary lessons into one row.
+    # A big unit has eight or nine of them, and listing each one pushed the
+    # opener past the page, which is how the comparison box used to disappear.
+    toc_rows, _i = "", 0
+    while _i < len(lessons):
+        _l = lessons[_i]
+        if _l["type"] == "vocab":
+            _j = _i
+            while _j + 1 < len(lessons) and lessons[_j + 1]["type"] == "vocab":
+                _j += 1
+            _first, _last = lesson_pages[lessons[_i]["id"]], lesson_pages[lessons[_j]["id"]]
+            _label = f'{UNIT_WORD[lang]} {_i + 1}–{_j + 1}' if _j > _i else f'{UNIT_WORD[lang]} {_i + 1}'
+            _pages = f'{_first}–{_last}' if _last != _first else f'{_first}'
+            toc_rows += (f'<tr><td class="t-title">{bi(_label)}</td>'
+                         f'<td class="t-type">{e(TYPE_AR.get("vocab", "vocab"))}</td>'
+                         f'<td class="t-page">{_pages}</td></tr>')
+            _i = _j + 1
+            continue
+        toc_rows += (f'<tr><td class="t-title">{bi(_l["title"]["ar"])}</td>'
+                     f'<td class="t-type">{e(TYPE_AR.get(_l["type"], _l["type"]))}</td>'
+                     f'<td class="t-page">{lesson_pages[_l["id"]]}</td></tr>')
+        _i += 1
     goals = "".join(f"<li>{bi(g['ar'])}</li>" for g in unit.get("goals", []))
     gram_title = bi(grammar["title"]["ar"]) if grammar else ""
+    note_title = 'ملاحظة'
+    note_body = ('الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
+                 'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
+                 'بطريقة مختلفة في الجملة.')
+    _pairs = comparison_pairs(words, sisters)
+    if _pairs:
+        _rows = "".join(
+            f'<tr><td class="lat">{article_html(d, "de")}</td>'
+            f'<td class="lat">{article_html(n, "nl")}</td>'
+            f'<td class="lat">{article_html(sv, "sv")}</td></tr>'
+            for d, n, sv in _pairs)
+        cmp_box = ('<div class="box" style="margin-top:4mm"><h3>عمود المقارنة</h3>'
+                   '<table style="width:100%;border-collapse:collapse;font-size:8.6pt">'
+                   f'<tr><th style="text-align:left">DEUTSCH</th><th style="text-align:left">NEDERLANDS</th>'
+                   f'<th style="text-align:left">SVENSKA</th></tr>{_rows}</table></div>')
+    else:
+        cmp_box = ""
+    _s = UNIT_SUMMARIES.get(f"{unit.get('level','')}.{unit['order']}", {})
+    if _s:
+        unit_band = ('<div class="band" style="margin-top:7mm">' + MOTIF +
+                     '<div class="txt"><h3 class="ar-h">الوحدة في سطر</h3>'
+                     f'<p class="lat" style="margin:0;font-size:10pt">{e(_s.get(lang, ""))}</p>'
+                     f'<p class="ar" style="margin:1mm 0 0">{bi(_s.get("ar", ""))}</p></div></div>')
+    else:
+        unit_band = ""
     opener = f"""
 <div class="kicker">{e(unit_label)}</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
-<div class="kicker-lat" style="margin-bottom:1mm">UNIT {unit['order']} · {e(unit['theme']['en'])}</div>
+<div class="kicker-lat" style="margin-bottom:1mm">{UNIT_WORD[lang]} {unit['order']} · {e(unit['theme'].get(lang) or unit['theme']['en'])}</div>
 <div class="rule teal"></div>
+{unit_band}
 <div class="two-col">
   <div>
     <h2 class="ar-h">في نهاية الوحدة هتقدر</h2>
@@ -536,21 +622,12 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
       <div class="stat"><div class="n">{len(sentences)}</div><div class="l">جملة استماع</div></div>
       <div class="stat"><div class="n">{1 if text else 0}</div><div class="l">نص قراءة</div></div>
     </div>
+    <div class="box" style="margin-top:4mm"><h3>{note_title}</h3><p style="margin:0">{bi(note_body)}</p></div>
+    {cmp_box}
   </div>
-</div>
-<div class="band" style="margin-top:7mm">
-  {MOTIF}
-  <div class="txt">
-    <h3 class="ar-h">الوحدة في سطر</h3>
-    <p class="ar" style="margin:0">{bi('الوحدة دي بتفتح باب الكلام عن نفسك: تحيّي، تعرّف نفسك، وتسأل غيرك. وكل كلمة فيها هترجع تاني في الوحدات 3 و6 و9، فمش مطلوب تحفظها من أول مرة.')}</p>
-  </div>
-</div>
-<div class="box grey" style="margin-top:4mm">
-  <h3>قبل ما تبدأ</h3>
-  <p style="margin:0">{bi('محتاج تكون خلّصت وحدة الأصوات والحروف (A0)، وتعرف تقرا الحروف الألماني بصوت عالي. لو لأ، ابدأ من هناك.')}</p>
 </div>
 """
-    pages.append(page(opener, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd", unitno=unit_label))
+    pages.append(page(opener, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd", unitno=unit_label))
 
     # ---------- 3-4. vocabulary ----------
     legend = ('<div style="margin-bottom:2.5mm">'
@@ -581,14 +658,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         out.append("</table>")
         return "".join(out)
 
-    notes = [
-        ('ملاحظة', 'الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
-                   'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
-                   'بطريقة مختلفة في الجملة.'),
-        ('عمود المقارنة', 'العمود الرمادي بيوريك نفس الكلمة بالهولندي والسويدي. استغله في المقارنة: '
-                          'كلمات كتير متشابهة (das Haus · het huis · huset)، وكلمات شكلها متشابه '
-                          'ومعناها مختلف — خد بالك منها وانت بتقارن.'),
-    ]
     contrast = json.loads((CONTENT / "contrast.json").read_text(encoding="utf-8"))
     ff = next((x for x in contrast["entries"] if x.get("level") == level and x["kind"] == "false_friend"
                and "de" in x.get("forms", {})), None)
@@ -597,7 +666,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         folio = first_folio + 1 + gi
         title = bi(vocab_lessons[gi]["title"]["ar"])
         n_title = vocab_lessons[gi]["title"]["en"]
-        note_title, note_body = notes[gi % len(notes)]
         extra = ""
         if gi == 0 and ff and len(group) <= 16:
             forms = " · ".join(f"{k.upper()} {v}" for k, v in ff["forms"].items())
@@ -606,12 +674,11 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                      f'<p style="margin:0;font-size:8.8pt;line-height:1.5">{bi(ff["note"]["ar"])}</p></div>')
         # a long list fills the type area on its own, so the tip box only goes on
         # the shorter lists rather than pushing the table into the folio
-        note_html = (f'<div class="box" style="margin-top:3mm"><h3>{note_title}</h3>'
-                     f'<p style="margin:0">{bi(note_body)}</p></div>' if len(group) <= 14 else "")
+        note_html = ""
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
-<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} {WORDS_LABEL[lang]}</div>
+<div class="kicker-lat" style="margin-bottom:2.5mm">{VOCAB_KICKER[lang][0]} {gi + 1} · {len(group)} {VOCAB_KICKER[lang][1]}</div>
 {legend}
 {vocab_table(group, sum(len(g) for g in word_groups[:gi]) + 1)}
 {note_html}
@@ -684,7 +751,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 <h2 class="ar-h" style="margin-top:5mm">مساحة الحل</h2>
 {''.join('<div class="dict"></div>' for _ in range(6))}
 """
-    pages.append(page(practice, folio=first_folio + 2 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
+    pages.append(page(practice, folio=first_folio + 2 + len(word_groups), runhead=f"3LANG · {LANG_UP[lang]} {level}",
                       side="odd", unitno=unit_label))
 
     # ---------- 6b. practice from the unit's own sentences ----------
@@ -771,7 +838,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         read_body = ('<div class="kicker">قراءة الوحدة</div><h1 class="ar-h">مساحة حرة</h1>'
                      '<div class="kicker-lat" style="margin-bottom:4mm">NOTIZEN</div>'
                      '<div class="rule"></div>' + '<div class="dict"></div>' * 18)
-    pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
+    pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · {LANG_UP[lang]} {level}",
                       side="odd", unitno=unit_label))
 
     # ---------- 9. review (19) ----------
@@ -822,9 +889,17 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     if text:
         ranswers = "".join(f'<span><i>{i}</i> {e(q["options"][q["answer"]])}</span>'
                            for i, q in enumerate(text.get("questions", []), 1))
+    # each word points at the vocabulary page it is actually printed on, not at
+    # the unit's first one: the glossary index was sending every word of a unit
+    # to the same page
+    word_page_of = {}
+    for gi, group in enumerate(word_groups):
+        pg = lesson_pages.get(vocab_lessons[gi]["id"], first_folio + 1 + gi)
+        for w in group:
+            word_page_of[w["id"]] = pg
     idx = ""
     for w in words[:8]:
-        idx += (f'<tr><td class="p">{lesson_pages.get(vocab_lessons[0]["id"], 14)}</td>'
+        idx += (f'<tr><td class="p">{word_page_of.get(w["id"], first_folio)}</td>'
                 f'<td class="w">{(w.get("article") + " ") if w.get("article") else ""}{e(w["lemma"])}</td>'
                 f'<td class="mean">{bi(w["translations"]["ar"])}</td></tr>')
     back = f"""
@@ -857,10 +932,10 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 </div>
 """
     if include_back:
-        pages.append(page(back, folio=back_folio, runhead=f"3LANG · DEUTSCH {level}", side="even"))
+        pages.append(page(back, folio=back_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="even"))
 
     meta = {"unit_folio": first_folio, "lesson_pages": lesson_pages,
-            "word_pages": {w["id"]: lesson_pages[vocab_lessons[0]["id"]] for w in words},
+            "word_pages": word_page_of,
             "last_folio": first_folio + 6 + len(word_groups)}
 
     return pages, meta

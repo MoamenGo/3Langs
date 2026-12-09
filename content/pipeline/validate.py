@@ -46,6 +46,21 @@ def validate_level(data: dict) -> list[str]:
     for t in data.get("texts", []):
         errors += [f"{t['id']}: unknown glossary word {g}" for g in t.get("glossary", []) if g not in ids["vocab"]]
 
+    # A vocabulary row carries the theme it belongs to; it must sit in the unit
+    # whose theme that is, or a unit ends up teaching another unit's words.
+    unit_of_vocab: dict[str, str] = {}
+    for l in data.get("lessons", []):
+        for i in l.get("items", []):
+            unit_of_vocab.setdefault(i, l["unitId"])
+    unit_order = {u["id"]: u["order"] for u in data.get("units", [])}
+    for w in data.get("vocab", []):
+        th = w.get("theme")
+        u = unit_of_vocab.get(w["id"])
+        if th is None or u is None:
+            continue
+        if unit_order.get(u) != th:
+            errors.append(f"{w['id']}: theme {th} filed under unit {u} (order {unit_order.get(u)})")
+
     # Practice items and the fields the printed book reads.
     ex = {e["id"]: e for e in data.get("exercises", [])}
     if len(ex) != len(data.get("exercises", [])):

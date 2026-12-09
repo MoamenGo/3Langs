@@ -20,7 +20,8 @@ def G(title, text, exercises, table=None):
 
 UNITS = [
     {
-        "key": "u01", "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
+        "key": "u01",
+        "pos": 1, "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
         "words": """
 thesis | n | thesis | رسالة علمية | die Abschlussarbeit, Abschlussarbeiten | de scriptie, scripties | en uppsats, uppsatser
 analysis | n | analysis | تحليل | die Analyse, Analysen | de analyse, analyses | en analys, analyser
@@ -58,7 +59,8 @@ The summary presents the main findings. | الملخص بيعرض أهم نتا�
         },
     },
     {
-        "key": "u02", "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
+        "key": "u02",
+        "pos": 3, "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
         "words": """
 moral | adj | moral | أخلاقي | moralisch | moreel | moralisk
 freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | en frihet, friheter
@@ -96,7 +98,8 @@ The philosopher describes a moral dilemma. | الفيلسوف بيوصف معض�
         },
     },
     {
-        "key": "u03", "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
+        "key": "u03",
+        "pos": 4, "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
         "words": """
 negotiation | n | negotiation | مفاوضة | die Verhandlung, Verhandlungen | de onderhandeling, onderhandelingen | en förhandling, förhandlingar
 client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en klient, klienter
@@ -134,7 +137,8 @@ After long negotiations we found a compromise. | بعد مفاوضات طويل�
         },
     },
     {
-        "key": "u04", "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
+        "key": "u04",
+        "pos": 5, "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
         "words": """
 parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | ett parlament, parlament
 policy | n | policy | سياسة | die Politik | het beleid | en policy, policyer
@@ -172,7 +176,8 @@ The coalition needs the opposition. | الائتلاف محتاج المعارض
         },
     },
     {
-        "key": "u05", "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
+        "key": "u05",
+        "pos": 6, "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
         "words": """
 evidence | n | evidence | دليل | der Nachweis, Nachweise | het bewijs, bewijzen | ett belägg, belägg
 method | n | method | منهج | die Methode, Methoden | de methode, methodes | en metod, metoder
@@ -210,7 +215,8 @@ This is presumably not the only cause. | ده على الأرجح مش السب�
         },
     },
     {
-        "key": "u06", "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
+        "key": "u06",
+        "pos": 7, "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
         "words": """
 scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | en scen, scener
 plot | n | plot | حبكة | die Handlung, Handlungen | de plot, plots | en handling, handlingar
@@ -248,7 +254,8 @@ The narrator is not the protagonist. | الراوي مش بطل القصة. | De
         },
     },
     {
-        "key": "u07", "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
+        "key": "u07",
+        "pos": 8, "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
         "words": """
 identity | n | identity | هوية | die Identität, Identitäten | de identiteit, identiteiten | en identitet, identiteter
 belonging | n | belonging | انتماء | die Zugehörigkeit | het erbij horen | en tillhörighet
@@ -286,7 +293,8 @@ Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfa
         },
     },
     {
-        "key": "u08", "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
+        "key": "u08",
+        "pos": 10, "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
         "words": """
 joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
 idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | ett idiomatiskt uttryck
@@ -324,7 +332,8 @@ Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht
         },
     },
     {
-        "key": "u09", "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
+        "key": "u09",
+        "pos": 9, "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
         "words": """
 artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | en artificiell intelligens
 robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | en robot, robotar
@@ -346,12 +355,12 @@ Artificial intelligence has to be regulated. | الذكاء الاصطناعي �
         "grammar": {
             "de": G(("Advanced passive and participle constructions", "المبني للمجهول والـ Partizip المتقدم"),
                     ("Advanced passive forms:\n- with modals: muss reguliert werden; hätte geprüft werden müssen\n- state passive (sein): Die Daten sind gespeichert.\n- agents: von (person/agent) vs durch (means): durch Roboter ersetzt\n- participle attributes with agent: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (must be done): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)",
-                     "صيغ مبني للمجهول متقدمة:\n- مع أفعال الوجه: muss reguliert werden؛ hätte geprüft werden müssen\n- مبني للمجهول للحالة (sein): Die Daten sind gespeichert.\n- الفاعل: von (شخص/فاعل) وdurch (وسيلة): durch Roboter ersetzt\n- صفات Partizip مع فاعل: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (لازم يتعمل): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)"),
+                     "صيغ مبني للمجهول متقدمة:\n- مع الأفعال الناقصة: muss reguliert werden؛ hätte geprüft werden müssen\n- مبني للمجهول للحالة (sein): Die Daten sind gespeichert.\n- الفاعل: von (شخص/فاعل) وdurch (وسيلة): durch Roboter ersetzt\n- صفات Partizip مع فاعل: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (لازم يتعمل): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)"),
                     [("KI muss reguliert ___.", "werden", "werden"), ("die vom Algorithmus ___ Entscheidungen (treffen)", "getroffenen", "treffen"),
                      ("Viele Jobs werden ___ Roboter ersetzt. (means)", "durch", "durch"), ("die zu ___ Daten (prüfen, must be checked)", "prüfenden", "prüfen")]),
             "nl": G(("Advanced passive constructions", "المبني للمجهول المتقدم"),
                     ("Advanced Dutch passive forms:\n- with modals: moet gereguleerd worden; had gecontroleerd moeten worden\n- worden (action) vs zijn (result): De gegevens worden opgeslagen. / zijn opgeslagen.\n- agent with door: door robots vervangen\n- participle attributes with agent: de door het algoritme genomen beslissingen\n- te + infinitive: de te controleren gegevens (= that must be checked)",
-                     "صيغ مبني للمجهول هولندية متقدمة:\n- مع أفعال الوجه: moet gereguleerd worden؛ had gecontroleerd moeten worden\n- worden (فعل) وzijn (نتيجة): De gegevens worden opgeslagen. / zijn opgeslagen.\n- الفاعل بـ door: door robots vervangen\n- صفات بالـ participle مع فاعل: de door het algoritme genomen beslissingen\n- te + مصدر: de te controleren gegevens (= اللي لازم تتراجع)"),
+                     "صيغ مبني للمجهول هولندية متقدمة:\n- مع الأفعال الناقصة: moet gereguleerd worden؛ had gecontroleerd moeten worden\n- worden (فعل) وzijn (نتيجة): De gegevens worden opgeslagen. / zijn opgeslagen.\n- الفاعل بـ door: door robots vervangen\n- صفات بالـ participle مع فاعل: de door het algoritme genomen beslissingen\n- te + مصدر: de te controleren gegevens (= اللي لازم تتراجع)"),
                     [("KI moet gereguleerd ___.", "worden", "worden"), ("de door het algoritme ___ beslissingen (nemen)", "genomen", "nemen"),
                      ("Banen worden ___ robots vervangen.", "door", "door"), ("de ___ controleren gegevens (must be checked)", "te", "te")]),
             "sv": {"title": ("Advanced passive and participle constructions", "المجهول المتقدم وتركيبات اسم المفعول"),
@@ -362,7 +371,8 @@ Artificial intelligence has to be regulated. | الذكاء الاصطناعي �
         },
     },
     {
-        "key": "u10", "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
+        "key": "u10",
+        "pos": 11, "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
         "words": """
 austria | n | Austria | النمسا | Österreich | Oostenrijk | Österrike
 switzerland | n | Switzerland | سويسرا | die Schweiz | Zwitserland | Schweiz
@@ -400,7 +410,8 @@ In Finland people speak Swedish with a different melody. | في فنلندا ب�
         },
     },
     {
-        "key": "u11", "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
+        "key": "u11",
+        "pos": 2, "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
         "words": """
 presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
 audience | n | audience | جمهور | das Publikum | het publiek | en publik

@@ -83,6 +83,45 @@ def cloze_items(words: list[dict], sentences: list[dict], limit: int = 10,
     return out
 
 
+
+ASK_WORD = {"de": "Schreibe das deutsche Wort für: ", "nl": "Schrijf het Nederlandse woord voor: ",
+            "sv": "Skriv det svenska ordet för: "}
+
+
+def exam_items(pack: dict, unit: dict, lesson: dict) -> list[dict]:
+    """Thirty mock-exam items for the level: reading, grammar and vocabulary.
+
+    Every prompt comes from the level's own content, in the level's language,
+    so the exam cannot drift away from what the units taught.
+    """
+    lang = pack.get("lang", "de")
+    level = pack.get("level", "B2")
+    items: list[tuple[str, str, str, str]] = []
+    for t in pack.get("texts", [])[:5]:
+        for q in (t.get("questions") or [])[:1]:
+            opts = q.get("options") or []
+            idx = q.get("answer")
+            if isinstance(idx, int) and 0 <= idx < len(opts):
+                items.append(("fill_blank", f'{t["title"]}: {q["question"]}', opts[idx], ""))
+    grammar = [g for g in pack.get("grammar", []) if g.get("exercises")]
+    step = max(1, len(grammar) * 2 // 13) if grammar else 1
+    picked = grammar[::step][:13]
+    for g in picked:
+        for ex in g["exercises"][:1]:
+            items.append((ex.get("type", "fill_blank"), ex["prompt"], ex["answer"], ex.get("base", "")))
+    words = [w for w in pack.get("vocab", []) if w.get("translations", {}).get("ar")]
+    n_need = 30 - len(items)
+    if words and n_need > 0:
+        step_w = max(1, len(words) // n_need)
+        for w in words[::step_w][:n_need]:
+            items.append(("fill_blank", ASK_WORD[lang] + w["translations"]["ar"], w["lemma"], ""))
+    out = []
+    for n, (typ, prompt, answer, base) in enumerate(items[:30], start=1):
+        out.append({"id": f'{unit["id"]}.exam.{n:02d}', "lessonId": lesson["id"], "unitId": unit["id"],
+                    "type": typ, "prompt": prompt, "answer": answer, "base": base,
+                    "source": SRC, "license": LIC})
+    return out
+
 def enrich(pack: dict) -> dict:
     lvl = pack.setdefault("level", {})
     lvl["book"] = {**BOOK, **(lvl.get("book") or {})}
@@ -118,6 +157,12 @@ def enrich(pack: dict) -> dict:
                                       "answer": ex["answer"], "base": ex.get("base"),
                                       "source": SRC, "license": LIC})
                     ids.append(eid)
+                lesson["exerciseIds"] = ids
+                unit_ex += ids
+            if lesson["type"] == "exam":
+                records = exam_items(pack, unit, lesson)
+                exercises.extend(records)
+                ids = [r["id"] for r in records]
                 lesson["exerciseIds"] = ids
                 unit_ex += ids
         words = [vocab_by_id[i] for l in lessons_by_unit.get(unit["id"], [])

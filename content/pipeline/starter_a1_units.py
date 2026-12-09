@@ -299,13 +299,13 @@ U04_DRINKS = [
     ("Saft", "der", "Säfte", "noun", "juice", "het sap", 'en juice', 9500),
     ("essen", None, None, "verb", "to eat", "eten", 'äta', 450),
     ("trinken", None, None, "verb", "to drink", "drinken", 'dricka', 600),
-    ("möchten", None, None, "verb", "would like", "graag willen", 'vilja', 250),
+    ("möchten", None, None, "verb", "would like", "graag willen", 'skulle vilja', 250),
     ("Frühstück", "das", None, "noun", "breakfast", "het ontbijt", 'en frukost', 3500),
     ("Mittagessen", "das", None, "noun", "lunch", "de lunch, het middageten", 'en lunch', 7000),
     ("Abendessen", "das", None, "noun", "dinner, supper", "het avondeten", 'en middag', 4500),
     ("lecker", None, None, "adjective", "tasty, delicious", "lekker", 'god', 3000),
-    ("Hunger", "der", None, "noun", "hunger", "de honger", 'hungrig', 2800),
-    ("Durst", "der", None, "noun", "thirst", "de dorst", 'törstig', 9000),
+    ("Hunger", "der", None, "noun", "hunger", "de honger", 'hunger', 2800),
+    ("Durst", "der", None, "noun", "thirst", "de dorst", 'törst', 9000),
 ]
 
 U04_SENTENCES = [

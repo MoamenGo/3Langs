@@ -54,7 +54,7 @@ tomato | n | tomato | طماطم | die Tomate, Tomaten | de tomaat, tomaten | en
 potato | n | potato | بطاطس | die Kartoffel, Kartoffeln | de aardappel, aardappelen | en potatis, potatisar
 onion | n | onion | بصل | die Zwiebel, Zwiebeln | de ui, uien | en lök, lökar
 salad | n | salad | سلطة | der Salat, Salate | de salade, salades | en sallad, sallader
-cake | n | cake | كيكة | der Kuchen, Kuchen | de taart, taarten | en kaka, kakor
+cake | n | cake | كيكة | der Kuchen, Kuchen | de taart, taarten | en tårta, tårtor 
 chocolate | n | chocolate | شوكولاتة | die Schokolade | de chocolade | choklad
 kilo | n | kilo | كيلو | das Kilo, Kilos | de kilo, kilo's | ett kilo, kilo
 litre | n | litre | لتر | der Liter, Liter | de liter, liters | en liter, liter
@@ -310,7 +310,6 @@ shower | v | to shower | يستحمى | duschen | douchen | duscha
 get_dressed | v | to get dressed | يلبس هدومه | anziehen | aankleden | klä på sig
 begin | v | to begin | يبدأ | anfangen | beginnen | börja
 stop | v | to stop | يبطّل | aufhören | ophouden | sluta
-last | v | to take (time) | ياخد وقت | dauern | duren | vara
 wait | v | to wait | يستنى | warten | wachten | vänta
 help | v | to help | يساعد | helfen | helpen | hjälpa
 call | v | to call | يتصل | anrufen | bellen | ringa
@@ -384,7 +383,7 @@ Please wait a moment. | استنى لحظة لو سمحت. | Warten Sie bitte ei
 Can you help me? | تقدر تساعدني؟ | Können Sie mir helfen? | Kunt u mij helpen? | Kan du hjälpa mig?
 I call my mother every evening. | بتصل بمامتي كل مسا. | Ich rufe jeden Abend meine Mutter an. | Ik bel elke avond mijn moeder. | Jag ringer min mamma varje kväll.
 I am tired and I want to rest. | أنا تعبان وعايز أرتاح. | Ich bin müde und möchte mich ausruhen. | Ik ben moe en wil uitrusten. | Jag är trött och vill vila.
-The appointment is on Tuesday at nine. | الميعاد يوم التلات الساعة تسعة. | Der Termin ist am Dienstag um neun. | De afspraak is dinsdag om negen uur. | Mötet är på tisdag klockan nio.
+The appointment is on Tuesday at nine. | الميعاد يوم التلات الساعة تسعة. | Der Termin ist am Dienstag um neun. | De afspraak is dinsdag om negen uur. | Jag har en tid på tisdag klockan nio. 
 I often forget the key. | بنسى المفتاح كتير. | Ich vergesse den Schlüssel oft. | Ik vergeet de sleutel vaak. | Jag glömmer nyckeln ofta.
 Do you understand the question? | فاهم السؤال؟ | Verstehen Sie die Frage? | Begrijpt u de vraag? | Förstår du frågan?
 I am busy today, sorry. | أنا مشغول النهاردة، آسف. | Ich bin heute beschäftigt, entschuldigen Sie. | Ik ben vandaag bezig, sorry. | Jag är upptagen i dag, förlåt.
@@ -652,7 +651,6 @@ never | adv | never | أبدًا | nie | nooit | aldrig
 already | adv | already | خلاص | schon | al | redan
 still | adv | still, yet | لسه | noch | nog | fortfarande
 back | adv | back | راجع | zurück | terug | tillbaka
-first | adv | first | الأول | zuerst | eerst | först
 afterwards | adv | afterwards | بعدين | danach | daarna | sedan
 """,
         "sentences": """
@@ -822,7 +820,7 @@ I bring a present for the child. | هجيب هدية للطفل. | Ich bringe ei
                 "title": ("gern and the modal verbs können, wollen", "gern والأفعال können وwollen"),
                 "text": (
                     "To say you like doing something, add gern after the verb: Ich lese gern. Ich spiele gern Fußball. Not liking it: nicht gern.\n\nModal verbs push the main verb to the end in the infinitive: Ich kann schwimmen. Wir wollen einen Film sehen.\n\nkönnen: ich kann, du kannst, er kann, wir können, ihr könnt, sie können. wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
-                    "عشان تقول بتحب تعمل حاجة، زوّد gern بعد الفعل: Ich lese gern (بحب أقرا). Ich spiele gern Fußball. ومش بتحب: nicht gern.\n\nأفعال الوجه بتزق الفعل الأساسي لآخر الجملة في المصدر: Ich kann schwimmen. Wir wollen einen Film sehen.\n\nkönnen: ich kann, du kannst, er kann, wir können, ihr könnt, sie können. وwollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
+                    "عشان تقول بتحب تعمل حاجة، زوّد gern بعد الفعل: Ich lese gern (بحب أقرا). Ich spiele gern Fußball. ومش بتحب: nicht gern.\n\nالأفعال الناقصة بتزق الفعل الأساسي لآخر الجملة في المصدر: Ich kann schwimmen. Wir wollen einen Film sehen.\n\nkönnen: ich kann, du kannst, er kann, wir können, ihr könnt, sie können. وwollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
                 ),
                 "table": [["", "können", "wollen"], ["ich", "kann", "will"], ["du", "kannst", "willst"], ["er/sie/es", "kann", "will"], ["wir", "können", "wollen"], ["ihr", "könnt", "wollt"], ["sie/Sie", "können", "wollen"]],
                 "exercises": [
@@ -836,7 +834,7 @@ I bring a present for the child. | هجيب هدية للطفل. | Ich bringe ei
                 "title": ("graag and the modal verbs kunnen, willen", "graag والأفعال kunnen وwillen"),
                 "text": (
                     "graag after the verb means you like doing it: Ik lees graag. Ik speel graag voetbal. Not: niet graag.\n\nModal verbs send the main verb to the end: Ik kan zwemmen. We willen een film zien.\n\nkunnen: ik kan, jij kunt (kun jij?), hij kan, wij kunnen. willen: ik wil, jij wilt (wil jij?), hij wil, wij willen.",
-                    "graag بعد الفعل معناها إنك بتحب تعمله: Ik lees graag. Ik speel graag voetbal. ومش بتحب: niet graag.\n\nأفعال الوجه بتبعت الفعل الأساسي للآخر: Ik kan zwemmen. We willen een film zien.\n\nkunnen: ik kan, jij kunt (kun jij?), hij kan, wij kunnen. وwillen: ik wil, jij wilt (wil jij?), hij wil, wij willen.",
+                    "graag بعد الفعل معناها إنك بتحب تعمله: Ik lees graag. Ik speel graag voetbal. ومش بتحب: niet graag.\n\nالأفعال الناقصة بتبعت الفعل الأساسي للآخر: Ik kan zwemmen. We willen een film zien.\n\nkunnen: ik kan, jij kunt (kun jij?), hij kan, wij kunnen. وwillen: ik wil, jij wilt (wil jij?), hij wil, wij willen.",
                 ),
                 "exercises": [
                     ("Ik lees ___ boeken.", "graag", "graag"),
@@ -868,8 +866,6 @@ I bring a present for the child. | هجيب هدية للطفل. | Ich bringe ei
         "words": """
 street | n | street | شارع | die Straße, Straßen | de straat, straten | en gata, gator
 station | n | station | محطة | der Bahnhof, Bahnhöfe | het station, stations | en station, stationer
-bank | n | bank | بنك | die Bank, Banken | de bank, banken | en bank, banker
-pharmacy | n | pharmacy | صيدلية | die Apotheke, Apotheken | de apotheek, apotheken | ett apotek, apotek
 museum | n | museum | متحف | das Museum, Museen | het museum, musea | ett museum, museer
 park | n | park | جنينة، حديقة | der Park, Parks | het park, parken | en park, parker
 left | adv | left | شمال | links | links | till vänster
@@ -927,7 +923,7 @@ between | prep | between | بين | zwischen | tussen | mellan
 next_to | prep | next to | جانب | neben | naast | bredvid
 in_front_of | prep | in front of | قدام | vor | voor | framför
 behind | prep | behind | ورا | hinter | achter | bakom
-opposite | prep | opposite | قبالة | gegenüber | tegenover | mittemot
+opposite | prep | opposite | قصاد | gegenüber | tegenover | mittemot
 clean_adj | adj | clean | نضيف | sauber | schoon | ren
 dirty | adj | dirty | وسخ | schmutzig | vies | smutsig
 safe | adj | safe | آمن | sicher | veilig | säker
@@ -951,7 +947,7 @@ The hospital is near the station. | المستشفى قريب من المحطة.
 Turn left at the traffic light. | خد شمال عند الإشارة. | Biegen Sie an der Ampel links ab. | Sla linksaf bij het verkeerslicht. | Sväng vänster vid trafikljuset.
 The library is on the second floor. | المكتبة في الدور التاني. | Die Bibliothek ist im zweiten Stockwerk. | De bibliotheek is op de tweede verdieping. | Biblioteket ligger på andra våningen.
 Is there a lift in the building? | في أسانسير في العمارة؟ | Gibt es einen Aufzug im Gebäude? | Is er een lift in het gebouw? | Finns det en hiss i byggnaden?
-The cafe is opposite the church. | القهوة قبالة الكنيسة. | Das Café ist gegenüber der Kirche. | Het café is tegenover de kerk. | Caféet ligger mittemot kyrkan.
+The cafe is opposite the church. | القهوة قصاد الكنيسة. | Das Café ist gegenüber der Kirche. | Het café is tegenover de kerk. | Caféet ligger mittemot kyrkan.
 The street is dirty and dangerous. | الشارع وسخ وخطر. | Die Straße ist schmutzig und gefährlich. | De straat is vies en gevaarlijk. | Gatan är smutsig och farlig.
 This quarter is very calm. | المنطقة دي هادية أوي. | Dieses Viertel ist sehr ruhig. | Deze wijk is heel rustig. | Det här området är väldigt lugnt.
 The metro is full in the morning. | المترو مليان الصبح. | Die U-Bahn ist morgens voll. | De metro is vol in de ochtend. | Tunnelbanan är full på morgonen.
@@ -1156,10 +1152,9 @@ train | n | train | قطر | der Zug, Züge | de trein, treinen | ett tåg, tåg
 bus | n | bus | أتوبيس | der Bus, Busse | de bus, bussen | en buss, bussar
 car | n | car | عربية | das Auto, Autos | de auto, auto's | en bil, bilar
 plane | n | plane | طيارة | das Flugzeug, Flugzeuge | het vliegtuig, vliegtuigen | ett flygplan, flygplan
-ticket | n | ticket | تذكرة | die Fahrkarte, Fahrkarten | het kaartje, kaartjes | en biljett, biljetter
 suitcase | n | suitcase | شنطة سفر | der Koffer, Koffer | de koffer, koffers | en resväska, resväskor
 travel | v | to travel | يسافر | reisen | reizen | resa
-drive | v | to drive; to go (by vehicle) | يسوق؛ يروح بمواصلة | fahren | rijden | köra
+drive | v | to drive; to go (by vehicle) | يسوق، يروح بعربية | fahren | rijden | köra
 fly | v | to fly | يطير، يسافر بالطيارة | fliegen | vliegen | flyga
 must | v | must, to have to | لازم | müssen | moeten | måste
 departure | n | departure | قيام، مغادرة | die Abfahrt, Abfahrten | het vertrek | en avgång, avgångar
@@ -1227,7 +1222,7 @@ I book a return ticket to Stockholm. | بحجز تذكرة رايح جاي لس�
 Where is the platform for the train? | رصيف القطر فين؟ | Wo ist der Bahnsteig für den Zug? | Waar is het perron voor de trein? | Var är perrongen för tåget?
 I have two suitcases and one bag. | معايا شنطتين وشنطة. | Ich habe zwei Koffer und eine Tasche. | Ik heb twee koffers en een tas. | Jag har två resväskor och en väska.
 Show me your passport, please. | باسبورك لو سمحت. | Ihren Pass, bitte. | Uw paspoort, alstublieft. | Ditt pass, tack.
-The weather is cold and it rains. | الجو بارد وبيشتّي. | Das Wetter ist kalt und es regnet. | Het weer is koud en het regt. | Vädret är kallt och det regnar.
+The weather is cold and it rains. | الجو بارد وبيشتّي. | Das Wetter ist kalt und es regnet. | Het weer is koud en het regent. | Vädret är kallt och det regnar.
 Take an umbrella, it will rain. | خد شمسية، هتمطر. | Nimm einen Regenschirm, es wird regnen. | Neem een paraplu, het gaat regenen. | Ta ett paraply, det ska regna.
 Today it is twenty degrees. | النهاردة عشرين درجة. | Heute sind es zwanzig Grad. | Vandaag is het twintig graden. | I dag är det tjugo grader.
 The island is in the south. | الجزيرة في الجنوب. | Die Insel liegt im Süden. | Het eiland ligt in het zuiden. | Ön ligger i söder.
@@ -1433,7 +1428,6 @@ leg | n | leg | رجل | das Bein, Beine | het been, benen | ett ben, ben
 doctor | n | doctor | دكتور | der Arzt, Ärzte | de dokter, dokters | en läkare, läkare
 medicine | n | medicine | دوا | das Medikament, Medikamente | het medicijn, medicijnen | ett läkemedel, läkemedel
 ill | adj | ill, sick | عيان | krank | ziek | sjuk
-healthy | adj | healthy | صحي، بصحة كويسة | gesund | gezond | frisk
 hurt | v | to hurt | يوجع | wehtun | pijn doen | göra ont
 pain | n | pain | وجع | der Schmerz, Schmerzen | de pijn | en smärta, smärtor
 fever | n | fever | سخونية، حرارة | das Fieber | de koorts | feber
@@ -1449,7 +1443,7 @@ back_body | n | back | ضهر | der Rücken, Rücken | de rug, ruggen | en rygg,
 neck | n | neck | رقبة | der Hals, Hälse | de nek, nekken | en hals, halsar
 heart | n | heart | قلب | das Herz, Herzen | het hart, harten | ett hjärta, hjärtan
 hair | n | hair | شعر | das Haar, Haare | het haar, haren | ett hår, hår
-foot | n | foot | رجل | der Fuß, Füße | de voet, voeten | en fot, fötter
+foot | n | foot | قدم | der Fuß, Füße | de voet, voeten | en fot, fötter
 knee | n | knee | ركبة | das Knie, Knie | de knie, knieën | ett knä, knän
 shoulder | n | shoulder | كتف | die Schulter, Schultern | de schouder, schouders | en axel, axlar
 skin | n | skin | جلد | die Haut, Häute | de huid, huiden | en hud, hudar
@@ -1468,13 +1462,13 @@ injection | n | injection | حقنة | die Spritze, Spritzen | de injectie, inje
 emergency | n | emergency room | طوارئ | die Notaufnahme, Notaufnahmen | de eerste hulp | en akutmottagning, akutmottagningar
 examination | n | examination | كشف | die Untersuchung, Untersuchungen | het onderzoek, onderzoeken | en undersökning, undersökningar
 treatment | n | treatment | علاج | die Behandlung, Behandlungen | de behandeling, behandelingen | en behandling, behandlingar
-health_insurance | n | health insurance | تأمين صحي | die Krankenkasse, Krankenkassen | de zorgverzekering, zorgverzekeringen | en försäkring, försäkringar
+health_insurance | n | health insurance | تأمين صحي | die Krankenkasse, Krankenkassen | de zorgverzekering, zorgverzekeringen | en sjukförsäkring, sjukförsäkringar 
 weak | adj | weak | ضعيف | schwach | zwak | svag
 strong | adj | strong | قوي | stark | sterk | stark
 better | adj | better | أحسن | besser | beter | bättre
 worse | adj | worse | أوحش | schlechter | slechter | sämre
 painful | adj | painful | مؤلم | schmerzhaft | pijnlijk | smärtsam
-healthy | adj | healthy | صحي | gesund_life | gezond | nyttig
+healthy | adj | healthy | صحي | gesund | gezond | nyttig
 headache | n | headache | صداع | die Kopfschmerzen | de hoofdpijn | huvudvärk
 sore_throat | n | sore throat | التهاب زور | die Halsschmerzen | de keelpijn | halsont
 stomach_ache | n | stomach ache | مغص | die Bauchschmerzen | de buikpijn | magont
@@ -1553,7 +1547,6 @@ My insurance covers the treatment. | تأميني بيغطي العلاج. | Mei
         "write_en": "what you did last week at work or school",
         "write_ar": "عملت إيه الأسبوع اللي فات في الشغل أو المدرسة",
         "words": """
-job | n | job, work | شغل | die Arbeit | het werk | ett arbete
 office | n | office | مكتب | das Büro, Büros | het kantoor, kantoren | ett kontor, kontor
 colleague | n | colleague | زميل | der Kollege, Kollegen | de collega, collega's | en kollega, kollegor
 boss | n | boss | مدير | der Chef, Chefs | de baas, bazen | en chef, chefer
