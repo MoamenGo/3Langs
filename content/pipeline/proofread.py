@@ -21,6 +21,7 @@ LANGS = ("de", "nl", "sv")
 LEVELS = ("a0", "a1", "a2", "b1", "b2", "c1")
 ARTICLES = {"de": {"der", "die", "das"}, "nl": {"de", "het"}, "sv": {"en", "ett"}}
 LATIN = re.compile(r"[A-Za-zÄÖÜäöüß]")
+LIGATURE = "\u0133\u0132"  # Dutch ij as one glyph: never matches a search
 
 
 def rows(lang: str, level: str) -> list[dict]:
@@ -41,6 +42,8 @@ def check() -> list[dict]:
                 if not t.get("en"):
                     out.append(dict(where=where, field="translations.en", issue="missing English"))
                 for f in ("lemma", "article", "plural"):
+                    if isinstance(w.get(f), str) and any(c in w[f] for c in LIGATURE):
+                        out.append(dict(where=where, field=f, issue="single-glyph ligature"))
                     v = w.get(f)
                     if isinstance(v, str) and v and v[-1].isdigit():
                         out.append(dict(where=where, field=f,

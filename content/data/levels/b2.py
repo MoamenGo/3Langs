@@ -651,7 +651,7 @@ harvest_festival | n | harvest festival | عيد حصاد | das Erntedankfest, E
 national_holiday | n | national holiday | عيد قومي | der Feiertag, Feiertage | de feestdag, feestdagen | helgdagen, helgdagar
 folk_dance | n | folk dance | رقصة شعبية | der Volkstanz, Volkstänze | de volksdans, volksdansen | folkdansen, folkdanser
 cuisine | n | cuisine | مطبخ بلدي | die Küche, Küchen | de keuken, keukens | köket, köken
-family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebĳeenkomst, familiebĳeenkomsten | familjesammankomsten, familjesammankomster
+family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebijeenkomst, familiebijeenkomsten | familjesammankomsten, familjesammankomster
 naming_ceremony | n | naming ceremony | حفل تسمية | die Namensfeier, Namensfeiern | de naamceremonie, naamceremonies | namngivningsceremonin, namngivningsceremonier
 greeting_custom | n | greeting custom | عادة سلام | die Begrüßungsform, Begrüßungsformen | de begroetingsgewoonte, begroetingsgewoonten | hälsningsseden, hälsningsseder
 dress_code_trad | n | traditional dress | زي تقليدي | die Tracht, Trachten | de klederdracht, klederdrachten | folkdräkten, folkdräkter

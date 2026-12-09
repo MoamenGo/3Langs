@@ -1556,7 +1556,7 @@ anthem | n | national anthem | نشيد وطني | die Hymne, Hymnen | het volks
 ribbon | n | ribbon | شريط | das Band, Bänder | het lint, linten | bandet, banden
 opening_ceremony | n | opening ceremony | حفل افتتاح | die Eröffnungsfeier, Eröffnungsfeiern | de openingsplechtigheid | öppningsceremonin
 silver_wedding | n | silver wedding | يوبيل فضي | die Silberhochzeit, Silberhochzeiten | het zilveren huwelijk | silverbröllopet
-family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebĳeenkomst? de familiereünie | familjesammankomsten
+family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebijeenkomst? de familiereünie | familjesammankomsten
 reunion | n | reunion | لقاء بعد غياب | das Wiedersehen, Wiedersehen | de reünie, reünies | återföreningen, återföreningarna
 photo_album | n | photo album | ألبوم صور | das Fotoalbum, Fotoalben | het fotoalbum, fotoalbums | fotoalbumet, fotoalbumen
 keepsake | n | keepsake | تذكار | das Andenken, Andenken | het aandenken, aandenkens | minnessaken, minnessakerna
