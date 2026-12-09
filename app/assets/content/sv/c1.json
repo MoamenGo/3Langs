@@ -80,7 +80,9 @@
     "sv.c1.u01.cloze.03",
     "sv.c1.u01.cloze.04",
     "sv.c1.u01.cloze.05",
-    "sv.c1.u01.cloze.06"
+    "sv.c1.u01.cloze.06",
+    "sv.c1.u01.cloze.07",
+    "sv.c1.u01.cloze.08"
    ],
    "recycleFrom": []
   },
@@ -114,7 +116,8 @@
     "sv.c1.u02.l03",
     "sv.c1.u02.l04",
     "sv.c1.u02.l05",
-    "sv.c1.u02.l06"
+    "sv.c1.u02.l06",
+    "sv.c1.u02.l07"
    ],
    "sharedUnitId": "u.c1.02",
    "exerciseIds": [
@@ -216,7 +219,8 @@
     "sv.c1.u04.l03",
     "sv.c1.u04.l04",
     "sv.c1.u04.l05",
-    "sv.c1.u04.l06"
+    "sv.c1.u04.l06",
+    "sv.c1.u04.l07"
    ],
    "sharedUnitId": "u.c1.04",
    "exerciseIds": [
@@ -283,7 +287,8 @@
     "sv.c1.u05.cloze.04",
     "sv.c1.u05.cloze.05",
     "sv.c1.u05.cloze.06",
-    "sv.c1.u05.cloze.07"
+    "sv.c1.u05.cloze.07",
+    "sv.c1.u05.cloze.08"
    ],
    "recycleFrom": [
     "sv.c1.u02",
@@ -375,7 +380,8 @@
     "sv.c1.u07.l03",
     "sv.c1.u07.l04",
     "sv.c1.u07.l05",
-    "sv.c1.u07.l06"
+    "sv.c1.u07.l06",
+    "sv.c1.u07.l07"
    ],
    "sharedUnitId": "u.c1.07",
    "exerciseIds": [
@@ -495,7 +501,8 @@
     "sv.c1.u09.cloze.05",
     "sv.c1.u09.cloze.06",
     "sv.c1.u09.cloze.07",
-    "sv.c1.u09.cloze.08"
+    "sv.c1.u09.cloze.08",
+    "sv.c1.u09.cloze.09"
    ],
    "recycleFrom": [
     "sv.c1.u06",
@@ -600,7 +607,8 @@
     "sv.c1.u11.cloze.04",
     "sv.c1.u11.cloze.05",
     "sv.c1.u11.cloze.06",
-    "sv.c1.u11.cloze.07"
+    "sv.c1.u11.cloze.07",
+    "sv.c1.u11.cloze.08"
    ],
    "recycleFrom": [
     "sv.c1.u08",
@@ -693,7 +701,11 @@
     "sv.c1.vocab.empirisk",
     "sv.c1.vocab.fynd",
     "sv.c1.vocab.kaella",
-    "sv.c1.vocab.tillvaegagangssaett"
+    "sv.c1.vocab.tillvaegagangssaett",
+    "sv.c1.vocab.enkaet",
+    "sv.c1.vocab.ramverk",
+    "sv.c1.vocab.kriterium",
+    "sv.c1.vocab.haenvisa_till"
    ]
   },
   {
@@ -706,10 +718,6 @@
     "ar": "اللغة الأكاديمية: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.enkaet",
-    "sv.c1.vocab.ramverk",
-    "sv.c1.vocab.kriterium",
-    "sv.c1.vocab.haenvisa_till",
     "sv.c1.vocab.parafrasera",
     "sv.c1.vocab.tolka",
     "sv.c1.vocab.utvaerdera",
@@ -719,7 +727,14 @@
     "sv.c1.vocab.omfattning",
     "sv.c1.vocab.abstract",
     "sv.c1.vocab.kaellhaenvisning",
-    "sv.c1.vocab.bibliografi"
+    "sv.c1.vocab.bibliografi",
+    "sv.c1.vocab.facktidskrift",
+    "sv.c1.vocab.publicering",
+    "sv.c1.vocab.datamaengd",
+    "sv.c1.vocab.variabel",
+    "sv.c1.vocab.snedvridning",
+    "sv.c1.vocab.tillfoerlitlighet",
+    "sv.c1.vocab.giltighet"
    ]
   },
   {
@@ -732,20 +747,23 @@
     "ar": "اللغة الأكاديمية: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.facktidskrift",
-    "sv.c1.vocab.publicering",
-    "sv.c1.vocab.datamaengd",
-    "sv.c1.vocab.variabel",
-    "sv.c1.vocab.snedvridning",
-    "sv.c1.vocab.tillfoerlitlighet",
-    "sv.c1.vocab.giltighet",
     "sv.c1.vocab.grundlig",
     "sv.c1.vocab.sammanhaengande",
     "sv.c1.vocab.rimlig",
     "sv.c1.vocab.tvetydig",
     "sv.c1.vocab.implicit",
     "sv.c1.vocab.explicit",
-    "sv.c1.vocab.objektiv"
+    "sv.c1.vocab.objektiv",
+    "sv.c1.vocab.subjektiv",
+    "sv.c1.vocab.signifikant",
+    "sv.c1.vocab.marginell",
+    "sv.c1.vocab.omfattande",
+    "sv.c1.vocab.icke_desto_mindre",
+    "sv.c1.vocab.foeljaktligen",
+    "sv.c1.vocab.premiss",
+    "sv.c1.vocab.implikation",
+    "sv.c1.vocab.plagiat",
+    "sv.c1.vocab.omskrivning"
    ]
   },
   {
@@ -758,20 +776,24 @@
     "ar": "اللغة الأكاديمية: كلمات 4"
    },
    "items": [
-    "sv.c1.vocab.subjektiv",
-    "sv.c1.vocab.signifikant",
-    "sv.c1.vocab.marginell",
-    "sv.c1.vocab.omfattande",
-    "sv.c1.vocab.icke_desto_mindre",
-    "sv.c1.vocab.foeljaktligen",
-    "sv.c1.vocab.premiss",
-    "sv.c1.vocab.implikation",
-    "sv.c1.vocab.plagiat",
-    "sv.c1.vocab.omskrivning",
     "sv.c1.vocab.forskningsoeversikt",
     "sv.c1.vocab.haenvisning",
     "sv.c1.vocab.djupgaende",
-    "sv.c1.vocab.avgoerande"
+    "sv.c1.vocab.avgoerande",
+    "sv.c1.vocab.doktorsavhandling",
+    "sv.c1.vocab.sakkunniggranskning",
+    "sv.c1.vocab.examinator",
+    "sv.c1.vocab.handledare",
+    "sv.c1.vocab.kollokvium",
+    "sv.c1.vocab.betygsutdrag",
+    "sv.c1.vocab.bilaga",
+    "sv.c1.vocab.ordlista",
+    "sv.c1.vocab.preprint",
+    "sv.c1.vocab.monografi",
+    "sv.c1.vocab.granska",
+    "sv.c1.vocab.errata",
+    "sv.c1.vocab.kompendium",
+    "sv.c1.vocab.avhandling"
    ]
   },
   {
@@ -808,7 +830,9 @@
     "sv.c1.sent.u01_04",
     "sv.c1.sent.u01_05",
     "sv.c1.sent.u01_06",
-    "sv.c1.sent.u01_07"
+    "sv.c1.sent.u01_07",
+    "sv.c1.sent.u01_08",
+    "sv.c1.sent.u01_09"
    ]
   },
   {
@@ -875,7 +899,21 @@
     "sv.c1.vocab.forskningsoeversikt",
     "sv.c1.vocab.haenvisning",
     "sv.c1.vocab.djupgaende",
-    "sv.c1.vocab.avgoerande"
+    "sv.c1.vocab.avgoerande",
+    "sv.c1.vocab.doktorsavhandling",
+    "sv.c1.vocab.sakkunniggranskning",
+    "sv.c1.vocab.examinator",
+    "sv.c1.vocab.handledare",
+    "sv.c1.vocab.kollokvium",
+    "sv.c1.vocab.betygsutdrag",
+    "sv.c1.vocab.bilaga",
+    "sv.c1.vocab.ordlista",
+    "sv.c1.vocab.preprint",
+    "sv.c1.vocab.monografi",
+    "sv.c1.vocab.granska",
+    "sv.c1.vocab.errata",
+    "sv.c1.vocab.kompendium",
+    "sv.c1.vocab.avhandling"
    ]
   },
   {
@@ -931,8 +969,7 @@
     "sv.c1.vocab.censur",
     "sv.c1.vocab.undantagsbefogenheter",
     "sv.c1.vocab.missbruk",
-    "sv.c1.vocab.skyddsatgaerd",
-    "sv.c1.vocab.medborgare"
+    "sv.c1.vocab.skyddsatgaerd"
    ]
   },
   {
@@ -945,6 +982,7 @@
     "ar": "الفلسفة والأخلاق: كلمات 3"
    },
    "items": [
+    "sv.c1.vocab.medborgare",
     "sv.c1.vocab.stat",
     "sv.c1.vocab.debatt",
     "sv.c1.vocab.oevertygelse",
@@ -959,15 +997,41 @@
     "sv.c1.vocab.oemsesidig",
     "sv.c1.vocab.torde",
     "sv.c1.vocab.likvael",
-    "sv.c1.vocab.daerigenom",
-    "sv.c1.vocab.incitament",
-    "sv.c1.vocab.verkstaella"
+    "sv.c1.vocab.daerigenom"
    ]
   },
   {
    "id": "sv.c1.u02.l04",
    "unitId": "sv.c1.u02",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Philosophy and ethics: words 4",
+    "ar": "الفلسفة والأخلاق: كلمات 4"
+   },
+   "items": [
+    "sv.c1.vocab.incitament",
+    "sv.c1.vocab.verkstaella",
+    "sv.c1.vocab.tvang",
+    "sv.c1.vocab.paternalism",
+    "sv.c1.vocab.autonomi",
+    "sv.c1.vocab.solidaritet",
+    "sv.c1.vocab.visselblasare",
+    "sv.c1.vocab.undantag",
+    "sv.c1.vocab.foerelaeggande",
+    "sv.c1.vocab.lag",
+    "sv.c1.vocab.raettsvetenskap",
+    "sv.c1.vocab.ge_roestraett",
+    "sv.c1.vocab.godtycklighet",
+    "sv.c1.vocab.tvingande",
+    "sv.c1.vocab.legitimitet",
+    "sv.c1.vocab.skoensmaessighet"
+   ]
+  },
+  {
+   "id": "sv.c1.u02.l05",
+   "unitId": "sv.c1.u02",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Complex subordinate clauses",
@@ -983,9 +1047,9 @@
    ]
   },
   {
-   "id": "sv.c1.u02.l05",
+   "id": "sv.c1.u02.l06",
    "unitId": "sv.c1.u02",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: philosophy and ethics",
@@ -998,13 +1062,16 @@
     "sv.c1.sent.u02_04",
     "sv.c1.sent.u02_05",
     "sv.c1.sent.u02_06",
-    "sv.c1.sent.u02_07"
+    "sv.c1.sent.u02_07",
+    "sv.c1.sent.u02_08",
+    "sv.c1.sent.u02_09",
+    "sv.c1.sent.u02_10"
    ]
   },
   {
-   "id": "sv.c1.u02.l06",
+   "id": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1060,7 +1127,21 @@
     "sv.c1.vocab.likvael",
     "sv.c1.vocab.daerigenom",
     "sv.c1.vocab.incitament",
-    "sv.c1.vocab.verkstaella"
+    "sv.c1.vocab.verkstaella",
+    "sv.c1.vocab.tvang",
+    "sv.c1.vocab.paternalism",
+    "sv.c1.vocab.autonomi",
+    "sv.c1.vocab.solidaritet",
+    "sv.c1.vocab.visselblasare",
+    "sv.c1.vocab.undantag",
+    "sv.c1.vocab.foerelaeggande",
+    "sv.c1.vocab.lag",
+    "sv.c1.vocab.raettsvetenskap",
+    "sv.c1.vocab.ge_roestraett",
+    "sv.c1.vocab.godtycklighet",
+    "sv.c1.vocab.tvingande",
+    "sv.c1.vocab.legitimitet",
+    "sv.c1.vocab.skoensmaessighet"
    ]
   },
   {
@@ -1086,7 +1167,10 @@
     "sv.c1.vocab.fel",
     "sv.c1.vocab.ersaettning",
     "sv.c1.vocab.eskalera",
-    "sv.c1.vocab.avvikelse"
+    "sv.c1.vocab.avvikelse",
+    "sv.c1.vocab.skicka_ivaeg",
+    "sv.c1.vocab.bud",
+    "sv.c1.vocab.efterslaepning"
    ]
   },
   {
@@ -1099,9 +1183,6 @@
     "ar": "لغة البيزنس: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.skicka_ivaeg",
-    "sv.c1.vocab.bud",
-    "sv.c1.vocab.efterslaepning",
     "sv.c1.vocab.klausul",
     "sv.c1.vocab.foerhandla",
     "sv.c1.vocab.eftergift",
@@ -1112,7 +1193,13 @@
     "sv.c1.vocab.straffavgift",
     "sv.c1.vocab.bindande",
     "sv.c1.vocab.foelja_reglerna",
-    "sv.c1.vocab.foerpliktelse"
+    "sv.c1.vocab.foerpliktelse",
+    "sv.c1.vocab.foersaemras",
+    "sv.c1.vocab.lugna",
+    "sv.c1.vocab.paskynda",
+    "sv.c1.vocab.delvis",
+    "sv.c1.vocab.brist",
+    "sv.c1.vocab.skadad"
    ]
   },
   {
@@ -1125,12 +1212,6 @@
     "ar": "لغة البيزنس: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.foersaemras",
-    "sv.c1.vocab.lugna",
-    "sv.c1.vocab.paskynda",
-    "sv.c1.vocab.delvis",
-    "sv.c1.vocab.brist",
-    "sv.c1.vocab.skadad",
     "sv.c1.vocab.ersaettningsvara",
     "sv.c1.vocab.artig",
     "sv.c1.vocab.oacceptabel",
@@ -1138,7 +1219,16 @@
     "sv.c1.vocab.klargoera",
     "sv.c1.vocab.uppfoeljning",
     "sv.c1.vocab.kundbehallning",
-    "sv.c1.vocab.kundansvarig"
+    "sv.c1.vocab.kundansvarig",
+    "sv.c1.vocab.upphandling",
+    "sv.c1.vocab.ansvarsskyldighet",
+    "sv.c1.vocab.foerlikning",
+    "sv.c1.vocab.goodwillgest",
+    "sv.c1.vocab.bristfaellighet",
+    "sv.c1.vocab.foersaendelse",
+    "sv.c1.vocab.foersening",
+    "sv.c1.vocab.bradskande",
+    "sv.c1.vocab.motvilja"
    ]
   },
   {
@@ -1151,20 +1241,23 @@
     "ar": "لغة البيزنس: كلمات 4"
    },
    "items": [
-    "sv.c1.vocab.upphandling",
-    "sv.c1.vocab.ansvarsskyldighet",
-    "sv.c1.vocab.foerlikning",
-    "sv.c1.vocab.goodwillgest",
-    "sv.c1.vocab.bristfaellighet",
-    "sv.c1.vocab.foersaendelse",
-    "sv.c1.vocab.foersening",
-    "sv.c1.vocab.bradskande",
-    "sv.c1.vocab.motvilja",
     "sv.c1.vocab.foereskriva",
     "sv.c1.vocab.saega_upp",
     "sv.c1.vocab.atgaerd",
     "sv.c1.vocab.avstaende",
-    "sv.c1.vocab.utkast"
+    "sv.c1.vocab.utkast",
+    "sv.c1.vocab.skadeersaettning",
+    "sv.c1.vocab.force_majeure",
+    "sv.c1.vocab.skiljefoerfarande",
+    "sv.c1.vocab.avtalsbrott",
+    "sv.c1.vocab.spaerrat_konto",
+    "sv.c1.vocab.upphandling_2",
+    "sv.c1.vocab.milstolpe",
+    "sv.c1.vocab.foerskottsarvode",
+    "sv.c1.vocab.liggavgift",
+    "sv.c1.vocab.gottgoera",
+    "sv.c1.vocab.ombildning",
+    "sv.c1.vocab.regress"
    ]
   },
   {
@@ -1201,7 +1294,10 @@
     "sv.c1.sent.u03_04",
     "sv.c1.sent.u03_05",
     "sv.c1.sent.u03_06",
-    "sv.c1.sent.u03_07"
+    "sv.c1.sent.u03_07",
+    "sv.c1.sent.u03_08",
+    "sv.c1.sent.u03_09",
+    "sv.c1.sent.u03_10"
    ]
   },
   {
@@ -1269,7 +1365,19 @@
     "sv.c1.vocab.saega_upp",
     "sv.c1.vocab.atgaerd",
     "sv.c1.vocab.avstaende",
-    "sv.c1.vocab.utkast"
+    "sv.c1.vocab.utkast",
+    "sv.c1.vocab.skadeersaettning",
+    "sv.c1.vocab.force_majeure",
+    "sv.c1.vocab.skiljefoerfarande",
+    "sv.c1.vocab.avtalsbrott",
+    "sv.c1.vocab.spaerrat_konto",
+    "sv.c1.vocab.upphandling_2",
+    "sv.c1.vocab.milstolpe",
+    "sv.c1.vocab.foerskottsarvode",
+    "sv.c1.vocab.liggavgift",
+    "sv.c1.vocab.gottgoera",
+    "sv.c1.vocab.ombildning",
+    "sv.c1.vocab.regress"
    ]
   },
   {
@@ -1298,8 +1406,7 @@
     "sv.c1.vocab.toppmoete",
     "sv.c1.vocab.sanktion",
     "sv.c1.vocab.ratificera",
-    "sv.c1.vocab.genomfoera",
-    "sv.c1.vocab.tillkaennage"
+    "sv.c1.vocab.genomfoera"
    ]
   },
   {
@@ -1312,6 +1419,7 @@
     "ar": "السياسة والاتحاد الأوروبي: كلمات 2"
    },
    "items": [
+    "sv.c1.vocab.tillkaennage",
     "sv.c1.vocab.foerdoema",
     "sv.c1.vocab.anklaga",
     "sv.c1.vocab.avga",
@@ -1327,9 +1435,7 @@
     "sv.c1.vocab.tull",
     "sv.c1.vocab.subvention",
     "sv.c1.vocab.budget",
-    "sv.c1.vocab.underskott",
-    "sv.c1.vocab.inflation",
-    "sv.c1.vocab.recession"
+    "sv.c1.vocab.underskott"
    ]
   },
   {
@@ -1342,6 +1448,8 @@
     "ar": "السياسة والاتحاد الأوروبي: كلمات 3"
    },
    "items": [
+    "sv.c1.vocab.inflation",
+    "sv.c1.vocab.recession",
     "sv.c1.vocab.arbetsloeshet",
     "sv.c1.vocab.foerordning",
     "sv.c1.vocab.direktiv",
@@ -1356,16 +1464,42 @@
     "sv.c1.vocab.enligt_uppgift",
     "sv.c1.vocab.saerskilt",
     "sv.c1.vocab.foeljaktligen_collide_with_u01_hence_sv_use_sv_i_enlighet_daermed",
-    "sv.c1.vocab.korrespondent",
-    "sv.c1.vocab.rubrik",
-    "sv.c1.vocab.laecka",
-    "sv.c1.vocab.briefing"
+    "sv.c1.vocab.korrespondent"
    ]
   },
   {
    "id": "sv.c1.u04.l04",
    "unitId": "sv.c1.u04",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Politics and the EU: words 4",
+    "ar": "السياسة والاتحاد الأوروبي: كلمات 4"
+   },
+   "items": [
+    "sv.c1.vocab.rubrik",
+    "sv.c1.vocab.laecka",
+    "sv.c1.vocab.briefing",
+    "sv.c1.vocab.byrakrati",
+    "sv.c1.vocab.teknokrat",
+    "sv.c1.vocab.vaeljarkar",
+    "sv.c1.vocab.mandat",
+    "sv.c1.vocab.beslutsmaessighet",
+    "sv.c1.vocab.kommunike",
+    "sv.c1.vocab.protokoll",
+    "sv.c1.vocab.saendebud",
+    "sv.c1.vocab.block",
+    "sv.c1.vocab.federalism",
+    "sv.c1.vocab.subsidiaritet",
+    "sv.c1.vocab.partigrupp",
+    "sv.c1.vocab.omroestning",
+    "sv.c1.vocab.sittande"
+   ]
+  },
+  {
+   "id": "sv.c1.u04.l05",
+   "unitId": "sv.c1.u04",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Reporting in the news",
@@ -1381,9 +1515,9 @@
    ]
   },
   {
-   "id": "sv.c1.u04.l05",
+   "id": "sv.c1.u04.l06",
    "unitId": "sv.c1.u04",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: politics and the eu",
@@ -1396,13 +1530,16 @@
     "sv.c1.sent.u04_04",
     "sv.c1.sent.u04_05",
     "sv.c1.sent.u04_06",
-    "sv.c1.sent.u04_07"
+    "sv.c1.sent.u04_07",
+    "sv.c1.sent.u04_08",
+    "sv.c1.sent.u04_09",
+    "sv.c1.sent.u04_10"
    ]
   },
   {
-   "id": "sv.c1.u04.l06",
+   "id": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1462,7 +1599,21 @@
     "sv.c1.vocab.korrespondent",
     "sv.c1.vocab.rubrik",
     "sv.c1.vocab.laecka",
-    "sv.c1.vocab.briefing"
+    "sv.c1.vocab.briefing",
+    "sv.c1.vocab.byrakrati",
+    "sv.c1.vocab.teknokrat",
+    "sv.c1.vocab.vaeljarkar",
+    "sv.c1.vocab.mandat",
+    "sv.c1.vocab.beslutsmaessighet",
+    "sv.c1.vocab.kommunike",
+    "sv.c1.vocab.protokoll",
+    "sv.c1.vocab.saendebud",
+    "sv.c1.vocab.block",
+    "sv.c1.vocab.federalism",
+    "sv.c1.vocab.subsidiaritet",
+    "sv.c1.vocab.partigrupp",
+    "sv.c1.vocab.omroestning",
+    "sv.c1.vocab.sittande"
    ]
   },
   {
@@ -1488,7 +1639,8 @@
     "sv.c1.vocab.dos",
     "sv.c1.vocab.behandling",
     "sv.c1.vocab.symptom",
-    "sv.c1.vocab.diagnos"
+    "sv.c1.vocab.diagnos",
+    "sv.c1.vocab.terapi"
    ]
   },
   {
@@ -1501,7 +1653,6 @@
     "ar": "تبسيط العلوم: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.terapi",
     "sv.c1.vocab.vaccin",
     "sv.c1.vocab.immun",
     "sv.c1.vocab.infektion",
@@ -1515,7 +1666,9 @@
     "sv.c1.vocab.incidens",
     "sv.c1.vocab.riskfaktor",
     "sv.c1.vocab.livsstil",
-    "sv.c1.vocab.naering"
+    "sv.c1.vocab.naering",
+    "sv.c1.vocab.fetma",
+    "sv.c1.vocab.aemnesomsaettning"
    ]
   },
   {
@@ -1528,8 +1681,6 @@
     "ar": "تبسيط العلوم: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.fetma",
-    "sv.c1.vocab.aemnesomsaettning",
     "sv.c1.vocab.genetisk",
     "sv.c1.vocab.aerftlig",
     "sv.c1.vocab.exponering",
@@ -1541,7 +1692,11 @@
     "sv.c1.vocab.stress",
     "sv.c1.vocab.utbraendhet",
     "sv.c1.vocab.soemnloeshet",
-    "sv.c1.vocab.stillasittande"
+    "sv.c1.vocab.stillasittande",
+    "sv.c1.vocab.evidensbaserad",
+    "sv.c1.vocab.replikera",
+    "sv.c1.vocab.mekanism",
+    "sv.c1.vocab.genombrott"
    ]
   },
   {
@@ -1554,10 +1709,6 @@
     "ar": "تبسيط العلوم: كلمات 4"
    },
    "items": [
-    "sv.c1.vocab.evidensbaserad",
-    "sv.c1.vocab.replikera",
-    "sv.c1.vocab.mekanism",
-    "sv.c1.vocab.genombrott",
     "sv.c1.vocab.obestaemd",
     "sv.c1.vocab.lovande",
     "sv.c1.vocab.skadlig",
@@ -1568,7 +1719,12 @@
     "sv.c1.vocab.diet",
     "sv.c1.vocab.kosttillskott",
     "sv.c1.vocab.klinisk",
-    "sv.c1.vocab.dosering"
+    "sv.c1.vocab.dosering",
+    "sv.c1.vocab.immunisering",
+    "sv.c1.vocab.patogen",
+    "sv.c1.vocab.foerekomst",
+    "sv.c1.vocab.profylax",
+    "sv.c1.vocab.triage"
    ]
   },
   {
@@ -1606,7 +1762,8 @@
     "sv.c1.sent.u05_05",
     "sv.c1.sent.u05_06",
     "sv.c1.sent.u05_07",
-    "sv.c1.sent.u05_08"
+    "sv.c1.sent.u05_08",
+    "sv.c1.sent.u05_09"
    ]
   },
   {
@@ -1676,7 +1833,12 @@
     "sv.c1.vocab.diet",
     "sv.c1.vocab.kosttillskott",
     "sv.c1.vocab.klinisk",
-    "sv.c1.vocab.dosering"
+    "sv.c1.vocab.dosering",
+    "sv.c1.vocab.immunisering",
+    "sv.c1.vocab.patogen",
+    "sv.c1.vocab.foerekomst",
+    "sv.c1.vocab.profylax",
+    "sv.c1.vocab.triage"
    ]
   },
   {
@@ -1702,7 +1864,8 @@
     "sv.c1.vocab.manus",
     "sv.c1.vocab.rollbesaettning",
     "sv.c1.vocab.tagning",
-    "sv.c1.vocab.soundtrack"
+    "sv.c1.vocab.soundtrack",
+    "sv.c1.vocab.foto"
    ]
   },
   {
@@ -1715,7 +1878,6 @@
     "ar": "الأدب والسينما: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.foto",
     "sv.c1.vocab.klippning",
     "sv.c1.vocab.beraettarroest",
     "sv.c1.vocab.dialog",
@@ -1728,7 +1890,9 @@
     "sv.c1.vocab.dubbning",
     "sv.c1.vocab.tolkning",
     "sv.c1.vocab.gestalt",
-    "sv.c1.vocab.motstandare"
+    "sv.c1.vocab.motstandare",
+    "sv.c1.vocab.nyans",
+    "sv.c1.vocab.faengslande"
    ]
   },
   {
@@ -1741,8 +1905,6 @@
     "ar": "الأدب والسينما: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.nyans",
-    "sv.c1.vocab.faengslande",
     "sv.c1.vocab.langtrakig",
     "sv.c1.vocab.oeverskattad",
     "sv.c1.vocab.kliche",
@@ -1754,7 +1916,10 @@
     "sv.c1.vocab.levande",
     "sv.c1.vocab.dyster",
     "sv.c1.vocab.staemningsfull",
-    "sv.c1.vocab.hyllad"
+    "sv.c1.vocab.hyllad",
+    "sv.c1.vocab.biljettintaekt",
+    "sv.c1.vocab.premiaer",
+    "sv.c1.vocab.festival"
    ]
   },
   {
@@ -1767,9 +1932,6 @@
     "ar": "الأدب والسينما: كلمات 4"
    },
    "items": [
-    "sv.c1.vocab.biljettintaekt",
-    "sv.c1.vocab.premiaer",
-    "sv.c1.vocab.festival",
     "sv.c1.vocab.jury",
     "sv.c1.vocab.filmatisering",
     "sv.c1.vocab.nyinspelning",
@@ -1780,7 +1942,12 @@
     "sv.c1.vocab.manusfoerfattare",
     "sv.c1.vocab.utgangspunkt",
     "sv.c1.vocab.symbolik",
-    "sv.c1.vocab.realism"
+    "sv.c1.vocab.realism",
+    "sv.c1.vocab.ledmotiv",
+    "sv.c1.vocab.iscensaettning",
+    "sv.c1.vocab.episodisk",
+    "sv.c1.vocab.neorealism",
+    "sv.c1.vocab.retrospektiv"
    ]
   },
   {
@@ -1818,7 +1985,9 @@
     "sv.c1.sent.u06_05",
     "sv.c1.sent.u06_06",
     "sv.c1.sent.u06_07",
-    "sv.c1.sent.u06_08"
+    "sv.c1.sent.u06_08",
+    "sv.c1.sent.u06_09",
+    "sv.c1.sent.u06_10"
    ]
   },
   {
@@ -1886,7 +2055,12 @@
     "sv.c1.vocab.manusfoerfattare",
     "sv.c1.vocab.utgangspunkt",
     "sv.c1.vocab.symbolik",
-    "sv.c1.vocab.realism"
+    "sv.c1.vocab.realism",
+    "sv.c1.vocab.ledmotiv",
+    "sv.c1.vocab.iscensaettning",
+    "sv.c1.vocab.episodisk",
+    "sv.c1.vocab.neorealism",
+    "sv.c1.vocab.retrospektiv"
    ]
   },
   {
@@ -1912,10 +2086,7 @@
     "sv.c1.vocab.exil",
     "sv.c1.vocab.diaspora",
     "sv.c1.vocab.nostalgi",
-    "sv.c1.vocab.roetter",
-    "sv.c1.vocab.arv",
-    "sv.c1.vocab.assimileras",
-    "sv.c1.vocab.invandrare"
+    "sv.c1.vocab.roetter"
    ]
   },
   {
@@ -1928,6 +2099,9 @@
     "ar": "الهجرة والهوية: كلمات 2"
    },
    "items": [
+    "sv.c1.vocab.arv",
+    "sv.c1.vocab.assimileras",
+    "sv.c1.vocab.invandrare",
     "sv.c1.vocab.andra_generationen",
     "sv.c1.vocab.dubbelt_medborgarskap",
     "sv.c1.vocab.laengtan",
@@ -1938,13 +2112,7 @@
     "sv.c1.vocab.sla_sig_ner",
     "sv.c1.vocab.tillfaellig",
     "sv.c1.vocab.rotad",
-    "sv.c1.vocab.tvasprakig",
-    "sv.c1.vocab.modersmalstalare",
-    "sv.c1.vocab.modersmal",
-    "sv.c1.vocab.byta_sprak",
-    "sv.c1.vocab.fraemmande",
-    "sv.c1.vocab.bekant",
-    "sv.c1.vocab.fraemmande_foer"
+    "sv.c1.vocab.tvasprakig"
    ]
   },
   {
@@ -1957,6 +2125,12 @@
     "ar": "الهجرة والهوية: كلمات 3"
    },
    "items": [
+    "sv.c1.vocab.modersmalstalare",
+    "sv.c1.vocab.modersmal",
+    "sv.c1.vocab.byta_sprak",
+    "sv.c1.vocab.fraemmande",
+    "sv.c1.vocab.bekant",
+    "sv.c1.vocab.fraemmande_foer",
     "sv.c1.vocab.anknytning",
     "sv.c1.vocab.uppryckt",
     "sv.c1.vocab.atervaendare",
@@ -1964,7 +2138,19 @@
     "sv.c1.vocab.tillstand",
     "sv.c1.vocab.medborgarskap",
     "sv.c1.vocab.naturalisera",
-    "sv.c1.vocab.utvisa",
+    "sv.c1.vocab.utvisa"
+   ]
+  },
+  {
+   "id": "sv.c1.u07.l04",
+   "unitId": "sv.c1.u07",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Migration and identity: words 4",
+    "ar": "الهجرة والهوية: كلمات 4"
+   },
+   "items": [
     "sv.c1.vocab.diskriminering",
     "sv.c1.vocab.foerdom",
     "sv.c1.vocab.stereotyp",
@@ -1974,13 +2160,18 @@
     "sv.c1.vocab.bitterljuv",
     "sv.c1.vocab.foerfader",
     "sv.c1.vocab.tradition",
-    "sv.c1.vocab.sed"
+    "sv.c1.vocab.sed",
+    "sv.c1.vocab.etnografi",
+    "sv.c1.vocab.med_bindestreck",
+    "sv.c1.vocab.assimilationsinriktad",
+    "sv.c1.vocab.transnationell",
+    "sv.c1.vocab.andra_hemland"
    ]
   },
   {
-   "id": "sv.c1.u07.l04",
+   "id": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Advanced connectors",
@@ -1996,9 +2187,9 @@
    ]
   },
   {
-   "id": "sv.c1.u07.l05",
+   "id": "sv.c1.u07.l06",
    "unitId": "sv.c1.u07",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: migration and identity",
@@ -2012,13 +2203,15 @@
     "sv.c1.sent.u07_05",
     "sv.c1.sent.u07_06",
     "sv.c1.sent.u07_07",
-    "sv.c1.sent.u07_08"
+    "sv.c1.sent.u07_08",
+    "sv.c1.sent.u07_09",
+    "sv.c1.sent.u07_10"
    ]
   },
   {
-   "id": "sv.c1.u07.l06",
+   "id": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 7 review",
@@ -2076,7 +2269,12 @@
     "sv.c1.vocab.bitterljuv",
     "sv.c1.vocab.foerfader",
     "sv.c1.vocab.tradition",
-    "sv.c1.vocab.sed"
+    "sv.c1.vocab.sed",
+    "sv.c1.vocab.etnografi",
+    "sv.c1.vocab.med_bindestreck",
+    "sv.c1.vocab.assimilationsinriktad",
+    "sv.c1.vocab.transnationell",
+    "sv.c1.vocab.andra_hemland"
    ]
   },
   {
@@ -2104,7 +2302,9 @@
     "sv.c1.vocab.smagnabb",
     "sv.c1.vocab.han",
     "sv.c1.vocab.pinsamhet",
-    "sv.c1.vocab.pinsam"
+    "sv.c1.vocab.pinsam",
+    "sv.c1.vocab.rodna",
+    "sv.c1.vocab.missfoersta"
    ]
   },
   {
@@ -2117,8 +2317,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.rodna",
-    "sv.c1.vocab.missfoersta",
     "sv.c1.vocab.feloeversaetta",
     "sv.c1.vocab.ordagrann",
     "sv.c1.vocab.bildlig",
@@ -2132,7 +2330,11 @@
     "sv.c1.vocab.sjaelvironisk",
     "sv.c1.vocab.kraenkning",
     "sv.c1.vocab.tabu",
-    "sv.c1.vocab.taktfull"
+    "sv.c1.vocab.taktfull",
+    "sv.c1.vocab.fadaes",
+    "sv.c1.vocab.anekdot",
+    "sv.c1.vocab.komisk",
+    "sv.c1.vocab.torr"
    ]
   },
   {
@@ -2145,10 +2347,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.fadaes",
-    "sv.c1.vocab.anekdot",
-    "sv.c1.vocab.komisk",
-    "sv.c1.vocab.torr",
     "sv.c1.vocab.oeverdrift",
     "sv.c1.vocab.underdrift",
     "sv.c1.vocab.haerma",
@@ -2161,7 +2359,12 @@
     "sv.c1.vocab.skratta_bort",
     "sv.c1.vocab.pinsam_tystnad",
     "sv.c1.vocab.nonsens",
-    "sv.c1.vocab.spydighet"
+    "sv.c1.vocab.spydighet",
+    "sv.c1.vocab.dubbeltydighet",
+    "sv.c1.vocab.fars",
+    "sv.c1.vocab.satir",
+    "sv.c1.vocab.smaedeskrift",
+    "sv.c1.vocab.laettsinne"
    ]
   },
   {
@@ -2199,7 +2402,9 @@
     "sv.c1.sent.u08_05",
     "sv.c1.sent.u08_06",
     "sv.c1.sent.u08_07",
-    "sv.c1.sent.u08_08"
+    "sv.c1.sent.u08_08",
+    "sv.c1.sent.u08_09",
+    "sv.c1.sent.u08_10"
    ]
   },
   {
@@ -2260,7 +2465,12 @@
     "sv.c1.vocab.skratta_bort",
     "sv.c1.vocab.pinsam_tystnad",
     "sv.c1.vocab.nonsens",
-    "sv.c1.vocab.spydighet"
+    "sv.c1.vocab.spydighet",
+    "sv.c1.vocab.dubbeltydighet",
+    "sv.c1.vocab.fars",
+    "sv.c1.vocab.satir",
+    "sv.c1.vocab.smaedeskrift",
+    "sv.c1.vocab.laettsinne"
    ]
   },
   {
@@ -2288,7 +2498,8 @@
     "sv.c1.vocab.profilering",
     "sv.c1.vocab.kreditvaerdighet",
     "sv.c1.vocab.lan",
-    "sv.c1.vocab.soekande"
+    "sv.c1.vocab.soekande",
+    "sv.c1.vocab.rekrytering"
    ]
   },
   {
@@ -2301,7 +2512,6 @@
     "ar": "التكنولوجيا والأخلاق: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.rekrytering",
     "sv.c1.vocab.slutlista",
     "sv.c1.vocab.algoritmisk_snedvridning",
     "sv.c1.vocab.redovisningsskyldighet",
@@ -2316,7 +2526,10 @@
     "sv.c1.vocab.informerat_samtycke",
     "sv.c1.vocab.avidentifiera",
     "sv.c1.vocab.ansvarslucka",
-    "sv.c1.vocab.raettviseproevning"
+    "sv.c1.vocab.raettviseproevning",
+    "sv.c1.vocab.foerklarbar",
+    "sv.c1.vocab.sparbar",
+    "sv.c1.vocab.driftsaetta_en_modell"
    ]
   },
   {
@@ -2329,9 +2542,6 @@
     "ar": "التكنولوجيا والأخلاق: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.foerklarbar",
-    "sv.c1.vocab.sparbar",
-    "sv.c1.vocab.driftsaetta_en_modell",
     "sv.c1.vocab.skalbar",
     "sv.c1.vocab.ofoerutsedd",
     "sv.c1.vocab.mildra",
@@ -2344,7 +2554,12 @@
     "sv.c1.vocab.inneboende",
     "sv.c1.vocab.systemisk",
     "sv.c1.vocab.aterkalla_samtycke",
-    "sv.c1.vocab.jobbansoekan"
+    "sv.c1.vocab.jobbansoekan",
+    "sv.c1.vocab.tolkningsbarhet",
+    "sv.c1.vocab.datamaengd_2",
+    "sv.c1.vocab.finjustera",
+    "sv.c1.vocab.riktmaerke",
+    "sv.c1.vocab.hallucination"
    ]
   },
   {
@@ -2382,7 +2597,8 @@
     "sv.c1.sent.u09_05",
     "sv.c1.sent.u09_06",
     "sv.c1.sent.u09_07",
-    "sv.c1.sent.u09_08"
+    "sv.c1.sent.u09_08",
+    "sv.c1.sent.u09_09"
    ]
   },
   {
@@ -2442,7 +2658,12 @@
     "sv.c1.vocab.inneboende",
     "sv.c1.vocab.systemisk",
     "sv.c1.vocab.aterkalla_samtycke",
-    "sv.c1.vocab.jobbansoekan"
+    "sv.c1.vocab.jobbansoekan",
+    "sv.c1.vocab.tolkningsbarhet",
+    "sv.c1.vocab.datamaengd_2",
+    "sv.c1.vocab.finjustera",
+    "sv.c1.vocab.riktmaerke",
+    "sv.c1.vocab.hallucination"
    ]
   },
   {
@@ -2468,7 +2689,8 @@
     "sv.c1.vocab.provinsiell",
     "sv.c1.vocab.urbana",
     "sv.c1.vocab.landsbygds",
-    "sv.c1.vocab.utkant"
+    "sv.c1.vocab.utkant",
+    "sv.c1.vocab.kommun"
    ]
   },
   {
@@ -2481,7 +2703,6 @@
     "ar": "اللهجات المحلية: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.kommun",
     "sv.c1.vocab.provins",
     "sv.c1.vocab.rivalitet",
     "sv.c1.vocab.lokalspecialitet",
@@ -2494,7 +2715,10 @@
     "sv.c1.vocab.infrastruktur",
     "sv.c1.vocab.transportnaet",
     "sv.c1.vocab.motorvaeg",
-    "sv.c1.vocab.biljettpris"
+    "sv.c1.vocab.biljettpris",
+    "sv.c1.vocab.tidtabell",
+    "sv.c1.vocab.punktlighet",
+    "sv.c1.vocab.mentalitet"
    ]
   },
   {
@@ -2507,9 +2731,6 @@
     "ar": "اللهجات المحلية: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.tidtabell",
-    "sv.c1.vocab.punktlighet",
-    "sv.c1.vocab.mentalitet",
     "sv.c1.vocab.gaestfrihet",
     "sv.c1.vocab.konservativ",
     "sv.c1.vocab.progressiv",
@@ -2520,7 +2741,11 @@
     "sv.c1.vocab.folkdraekt",
     "sv.c1.vocab.hantverk",
     "sv.c1.vocab.bryggeri",
-    "sv.c1.vocab.kustlinje"
+    "sv.c1.vocab.kustlinje",
+    "sv.c1.vocab.bergskedja",
+    "sv.c1.vocab.lagland",
+    "sv.c1.vocab.klimatzon",
+    "sv.c1.vocab.utpraeglad"
    ]
   },
   {
@@ -2533,10 +2758,6 @@
     "ar": "اللهجات المحلية: كلمات 4"
    },
    "items": [
-    "sv.c1.vocab.bergskedja",
-    "sv.c1.vocab.lagland",
-    "sv.c1.vocab.klimatzon",
-    "sv.c1.vocab.utpraeglad",
     "sv.c1.vocab.egendomlig",
     "sv.c1.vocab.rada",
     "sv.c1.vocab.skilja_sig",
@@ -2547,7 +2768,12 @@
     "sv.c1.vocab.ortens_dialekt",
     "sv.c1.vocab.missuppfattning",
     "sv.c1.vocab.motsvarighet",
-    "sv.c1.vocab.anpassa_sig"
+    "sv.c1.vocab.anpassa_sig",
+    "sv.c1.vocab.traktensmal",
+    "sv.c1.vocab.foersamling",
+    "sv.c1.vocab.smastad",
+    "sv.c1.vocab.hoegland",
+    "sv.c1.vocab.kustnaera"
    ]
   },
   {
@@ -2584,7 +2810,10 @@
     "sv.c1.sent.u10_04",
     "sv.c1.sent.u10_05",
     "sv.c1.sent.u10_06",
-    "sv.c1.sent.u10_07"
+    "sv.c1.sent.u10_07",
+    "sv.c1.sent.u10_08",
+    "sv.c1.sent.u10_09",
+    "sv.c1.sent.u10_10"
    ]
   },
   {
@@ -2653,7 +2882,12 @@
     "sv.c1.vocab.ortens_dialekt",
     "sv.c1.vocab.missuppfattning",
     "sv.c1.vocab.motsvarighet",
-    "sv.c1.vocab.anpassa_sig"
+    "sv.c1.vocab.anpassa_sig",
+    "sv.c1.vocab.traktensmal",
+    "sv.c1.vocab.foersamling",
+    "sv.c1.vocab.smastad",
+    "sv.c1.vocab.hoegland",
+    "sv.c1.vocab.kustnaera"
    ]
   },
   {
@@ -2681,7 +2915,8 @@
     "sv.c1.vocab.handout",
     "sv.c1.vocab.diagram",
     "sv.c1.vocab.trend",
-    "sv.c1.vocab.prognos"
+    "sv.c1.vocab.prognos",
+    "sv.c1.vocab.uppskattning"
    ]
   },
   {
@@ -2694,7 +2929,6 @@
     "ar": "العرض والمناظرة: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.uppskattning",
     "sv.c1.vocab.oevergang",
     "sv.c1.vocab.vaegleda",
     "sv.c1.vocab.engagera",
@@ -2709,7 +2943,9 @@
     "sv.c1.vocab.repetera",
     "sv.c1.vocab.tajming",
     "sv.c1.vocab.dra_oever",
-    "sv.c1.vocab.oegonkontakt"
+    "sv.c1.vocab.oegonkontakt",
+    "sv.c1.vocab.kroppssprak",
+    "sv.c1.vocab.sjaelvfoertroende"
    ]
   },
   {
@@ -2722,8 +2958,6 @@
     "ar": "العرض والمناظرة: كلمات 3"
    },
    "items": [
-    "sv.c1.vocab.kroppssprak",
-    "sv.c1.vocab.sjaelvfoertroende",
     "sv.c1.vocab.scenskraeck",
     "sv.c1.vocab.applad",
     "sv.c1.vocab.avrunda",
@@ -2737,7 +2971,11 @@
     "sv.c1.vocab.klarhet",
     "sv.c1.vocab.avslutningsbild",
     "sv.c1.vocab.fragestund",
-    "sv.c1.vocab.besvara_fragor"
+    "sv.c1.vocab.besvara_fragor",
+    "sv.c1.vocab.vederlaeggning",
+    "sv.c1.vocab.inledning",
+    "sv.c1.vocab.retorisk_fraga",
+    "sv.c1.vocab.strukturmarkoerer"
    ]
   },
   {
@@ -2774,7 +3012,8 @@
     "sv.c1.sent.u11_04",
     "sv.c1.sent.u11_05",
     "sv.c1.sent.u11_06",
-    "sv.c1.sent.u11_07"
+    "sv.c1.sent.u11_07",
+    "sv.c1.sent.u11_08"
    ]
   },
   {
@@ -2834,7 +3073,11 @@
     "sv.c1.vocab.klarhet",
     "sv.c1.vocab.avslutningsbild",
     "sv.c1.vocab.fragestund",
-    "sv.c1.vocab.besvara_fragor"
+    "sv.c1.vocab.besvara_fragor",
+    "sv.c1.vocab.vederlaeggning",
+    "sv.c1.vocab.inledning",
+    "sv.c1.vocab.retorisk_fraga",
+    "sv.c1.vocab.strukturmarkoerer"
    ]
   },
   {
@@ -2848,35 +3091,35 @@
    },
    "items": [
     "sv.c1.vocab.uppsats",
-    "sv.c1.vocab.utvaerdera",
-    "sv.c1.vocab.implicit",
-    "sv.c1.vocab.samvete",
-    "sv.c1.vocab.skydda",
-    "sv.c1.vocab.motvillig",
-    "sv.c1.vocab.garanti",
-    "sv.c1.vocab.foersaemras",
-    "sv.c1.vocab.foersaendelse",
-    "sv.c1.vocab.aendring",
-    "sv.c1.vocab.asyl",
-    "sv.c1.vocab.saerskilt",
-    "sv.c1.vocab.diagnos",
-    "sv.c1.vocab.aerftlig",
-    "sv.c1.vocab.tillsats",
-    "sv.c1.vocab.tagning",
-    "sv.c1.vocab.oeverskattad",
-    "sv.c1.vocab.montage",
-    "sv.c1.vocab.roetter",
-    "sv.c1.vocab.bekant",
-    "sv.c1.vocab.sed",
-    "sv.c1.vocab.feloeversaetta",
-    "sv.c1.vocab.underdrift",
-    "sv.c1.vocab.transparent",
-    "sv.c1.vocab.svart_lada",
-    "sv.c1.vocab.systemisk",
-    "sv.c1.vocab.rivalitet",
-    "sv.c1.vocab.from",
-    "sv.c1.vocab.missuppfattning",
-    "sv.c1.vocab.uppskattning"
+    "sv.c1.vocab.skissera",
+    "sv.c1.vocab.omfattande",
+    "sv.c1.vocab.errata",
+    "sv.c1.vocab.balans",
+    "sv.c1.vocab.oundviklig",
+    "sv.c1.vocab.skoensmaessighet",
+    "sv.c1.vocab.atgaerda",
+    "sv.c1.vocab.ansvarsskyldighet",
+    "sv.c1.vocab.gottgoera",
+    "sv.c1.vocab.anklaga",
+    "sv.c1.vocab.neutral",
+    "sv.c1.vocab.federalism",
+    "sv.c1.vocab.infektion",
+    "sv.c1.vocab.stress",
+    "sv.c1.vocab.profylax",
+    "sv.c1.vocab.genre",
+    "sv.c1.vocab.biljettintaekt",
+    "sv.c1.vocab.integration",
+    "sv.c1.vocab.tillfaellig",
+    "sv.c1.vocab.hybrid",
+    "sv.c1.vocab.smagnabb",
+    "sv.c1.vocab.komisk",
+    "sv.c1.vocab.algoritm",
+    "sv.c1.vocab.oavsiktlig",
+    "sv.c1.vocab.aterkalla_samtycke",
+    "sv.c1.vocab.provins",
+    "sv.c1.vocab.folklig",
+    "sv.c1.vocab.smastad",
+    "sv.c1.vocab.engagera"
    ]
   },
   {
@@ -3995,6 +4238,282 @@
    "audioId": "sv.c1.vocab.avgoerande.audio"
   },
   {
+   "id": "sv.c1.vocab.doktorsavhandling",
+   "lemma": "doktorsavhandling",
+   "article": "en",
+   "plural": "doktorsavhandlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسالة دكتوراه",
+    "en": "doctoral dissertation"
+   },
+   "conceptId": "c.c1.dissertation",
+   "sentenceIds": [
+    "sv.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.doktorsavhandling.audio"
+  },
+  {
+   "id": "sv.c1.vocab.sakkunniggranskning",
+   "lemma": "sakkunniggranskning",
+   "article": "en",
+   "plural": "sakkunniggranskningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحكيم علمي",
+    "en": "peer review"
+   },
+   "conceptId": "c.c1.peer_review",
+   "sentenceIds": [
+    "sv.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.sakkunniggranskning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.examinator",
+   "lemma": "examinator",
+   "article": "en",
+   "plural": "examinatorer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتحن",
+    "en": "examiner"
+   },
+   "conceptId": "c.c1.examiner",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.examinator.audio"
+  },
+  {
+   "id": "sv.c1.vocab.handledare",
+   "lemma": "handledare",
+   "article": "en",
+   "plural": "handledare",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشرف أكاديمي",
+    "en": "academic supervisor"
+   },
+   "conceptId": "c.c1.supervisor",
+   "sentenceIds": [
+    "sv.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.handledare.audio"
+  },
+  {
+   "id": "sv.c1.vocab.kollokvium",
+   "lemma": "kollokvium",
+   "article": "ett",
+   "plural": "kollokvier",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ندوة علمية",
+    "en": "colloquium"
+   },
+   "conceptId": "c.c1.colloquium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.kollokvium.audio"
+  },
+  {
+   "id": "sv.c1.vocab.betygsutdrag",
+   "lemma": "betygsutdrag",
+   "article": "en",
+   "plural": "betygsutdrag",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيان درجات",
+    "en": "academic transcript"
+   },
+   "conceptId": "c.c1.transcript",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.betygsutdrag.audio"
+  },
+  {
+   "id": "sv.c1.vocab.bilaga",
+   "lemma": "bilaga",
+   "article": "en",
+   "plural": "bilagor",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملحق",
+    "en": "appendix"
+   },
+   "conceptId": "c.c1.appendix",
+   "sentenceIds": [
+    "sv.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.bilaga.audio"
+  },
+  {
+   "id": "sv.c1.vocab.ordlista",
+   "lemma": "ordlista",
+   "article": "en",
+   "plural": "ordlistor",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة مصطلحات",
+    "en": "glossary"
+   },
+   "conceptId": "c.c1.glossary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.ordlista.audio"
+  },
+  {
+   "id": "sv.c1.vocab.preprint",
+   "lemma": "preprint",
+   "article": "en",
+   "plural": "preprints",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسخة أولية للبحث",
+    "en": "preprint"
+   },
+   "conceptId": "c.c1.preprint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.preprint.audio"
+  },
+  {
+   "id": "sv.c1.vocab.monografi",
+   "lemma": "monografi",
+   "article": "en",
+   "plural": "monografier",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة مفصلة",
+    "en": "monograph"
+   },
+   "conceptId": "c.c1.monograph",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.monografi.audio"
+  },
+  {
+   "id": "sv.c1.vocab.granska",
+   "lemma": "granska",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحكّم بحثًا",
+    "en": "to referee a paper"
+   },
+   "conceptId": "c.c1.referee_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.granska.audio"
+  },
+  {
+   "id": "sv.c1.vocab.errata",
+   "lemma": "errata",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تصحيح خطأ في بحث",
+    "en": "erratum"
+   },
+   "conceptId": "c.c1.erratum",
+   "sentenceIds": [
+    "sv.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.errata.audio"
+  },
+  {
+   "id": "sv.c1.vocab.kompendium",
+   "lemma": "kompendium",
+   "article": "en",
+   "plural": "kompendier",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجموعة مختصرة",
+    "en": "compendium"
+   },
+   "conceptId": "c.c1.compendium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.kompendium.audio"
+  },
+  {
+   "id": "sv.c1.vocab.avhandling",
+   "lemma": "avhandling",
+   "article": "en",
+   "plural": "avhandlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أطروحة مطولة",
+    "en": "treatise"
+   },
+   "conceptId": "c.c1.treatise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.c1.vocab.avhandling.audio"
+  },
+  {
    "id": "sv.c1.vocab.moralisk",
    "lemma": "moralisk",
    "article": null,
@@ -4030,7 +4549,8 @@
    "conceptId": "c.c1.freedom",
    "sentenceIds": [
     "sv.c1.sent.u02_02",
-    "sv.c1.sent.u02_04"
+    "sv.c1.sent.u02_04",
+    "sv.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4113,7 +4633,8 @@
    "conceptId": "c.c1.justify",
    "sentenceIds": [
     "sv.c1.sent.u02_01",
-    "sv.c1.sent.u02_05"
+    "sv.c1.sent.u02_05",
+    "sv.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4212,7 +4733,8 @@
    },
    "conceptId": "c.c1.security",
    "sentenceIds": [
-    "sv.c1.sent.u02_04"
+    "sv.c1.sent.u02_04",
+    "sv.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4328,7 +4850,8 @@
    },
    "conceptId": "c.c1.proportionate",
    "sentenceIds": [
-    "sv.c1.sent.u02_04"
+    "sv.c1.sent.u02_04",
+    "sv.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4349,7 +4872,8 @@
    },
    "conceptId": "c.c1.intrusive",
    "sentenceIds": [
-    "sv.c1.sent.u02_05"
+    "sv.c1.sent.u02_05",
+    "sv.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4636,7 +5160,8 @@
    },
    "conceptId": "c.c1.citizen",
    "sentenceIds": [
-    "sv.c1.sent.u02_06"
+    "sv.c1.sent.u02_06",
+    "sv.c1.sent.u02_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4657,7 +5182,8 @@
    },
    "conceptId": "c.c1.state_n",
    "sentenceIds": [
-    "sv.c1.sent.u02_05"
+    "sv.c1.sent.u02_05",
+    "sv.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4678,7 +5204,8 @@
    },
    "conceptId": "c.c1.debate",
    "sentenceIds": [
-    "sv.c1.sent.u02_07"
+    "sv.c1.sent.u02_07",
+    "sv.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4718,7 +5245,8 @@
    },
    "conceptId": "c.c1.tolerate",
    "sentenceIds": [
-    "sv.c1.sent.u02_06"
+    "sv.c1.sent.u02_06",
+    "sv.c1.sent.u02_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4815,7 +5343,8 @@
    },
    "conceptId": "c.c1.inevitable",
    "sentenceIds": [
-    "sv.c1.sent.u02_07"
+    "sv.c1.sent.u02_07",
+    "sv.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4836,7 +5365,8 @@
    },
    "conceptId": "c.c1.controversial",
    "sentenceIds": [
-    "sv.c1.sent.u02_07"
+    "sv.c1.sent.u02_07",
+    "sv.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4977,6 +5507,272 @@
    "audioId": "sv.c1.vocab.verkstaella.audio"
   },
   {
+   "id": "sv.c1.vocab.tvang",
+   "lemma": "tvång",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إكراه",
+    "en": "coercion"
+   },
+   "conceptId": "c.c1.coercion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.tvang.audio"
+  },
+  {
+   "id": "sv.c1.vocab.paternalism",
+   "lemma": "paternalism",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وصاية",
+    "en": "paternalism"
+   },
+   "conceptId": "c.c1.paternalism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.paternalism.audio"
+  },
+  {
+   "id": "sv.c1.vocab.autonomi",
+   "lemma": "autonomi",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استقلالية",
+    "en": "autonomy"
+   },
+   "conceptId": "c.c1.autonomy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.autonomi.audio"
+  },
+  {
+   "id": "sv.c1.vocab.solidaritet",
+   "lemma": "solidaritet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تضامن",
+    "en": "solidarity"
+   },
+   "conceptId": "c.c1.solidarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.solidaritet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.visselblasare",
+   "lemma": "visselblåsare",
+   "article": "en",
+   "plural": "visselblåsare",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مبلّغ عن فساد",
+    "en": "whistleblower"
+   },
+   "conceptId": "c.c1.whistleblower",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.visselblasare.audio"
+  },
+  {
+   "id": "sv.c1.vocab.undantag",
+   "lemma": "undantag",
+   "article": "en",
+   "plural": "undantag",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استثناء من قاعدة",
+    "en": "derogation"
+   },
+   "conceptId": "c.c1.derogation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.undantag.audio"
+  },
+  {
+   "id": "sv.c1.vocab.foerelaeggande",
+   "lemma": "föreläggande",
+   "article": "en",
+   "plural": "förelägganden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمر قضائي",
+    "en": "injunction"
+   },
+   "conceptId": "c.c1.injunction",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.foerelaeggande.audio"
+  },
+  {
+   "id": "sv.c1.vocab.lag",
+   "lemma": "lag",
+   "article": "en",
+   "plural": "lagar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قانون مكتوب",
+    "en": "statute"
+   },
+   "conceptId": "c.c1.statute",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.lag.audio"
+  },
+  {
+   "id": "sv.c1.vocab.raettsvetenskap",
+   "lemma": "rättsvetenskap",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فقه قضائي",
+    "en": "jurisprudence"
+   },
+   "conceptId": "c.c1.jurisprudence",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.raettsvetenskap.audio"
+  },
+  {
+   "id": "sv.c1.vocab.ge_roestraett",
+   "lemma": "ge rösträtt",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمنح حق التصويت",
+    "en": "to enfranchise"
+   },
+   "conceptId": "c.c1.enfranchise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.ge_roestraett.audio"
+  },
+  {
+   "id": "sv.c1.vocab.godtycklighet",
+   "lemma": "godtycklighet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعسّف",
+    "en": "arbitrariness"
+   },
+   "conceptId": "c.c1.arbitrariness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.godtycklighet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.tvingande",
+   "lemma": "tvingande",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قهري",
+    "en": "coercive"
+   },
+   "conceptId": "c.c1.coercive",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.tvingande.audio"
+  },
+  {
+   "id": "sv.c1.vocab.legitimitet",
+   "lemma": "legitimitet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرعية",
+    "en": "legitimacy"
+   },
+   "conceptId": "c.c1.legitimacy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.legitimitet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.skoensmaessighet",
+   "lemma": "skönsmässighet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلطة تقديرية",
+    "en": "discretion"
+   },
+   "conceptId": "c.c1.discretion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "sv.c1.vocab.skoensmaessighet.audio"
+  },
+  {
    "id": "sv.c1.vocab.foerhandling",
    "lemma": "förhandling",
    "article": "en",
@@ -5011,7 +5807,8 @@
    },
    "conceptId": "c.c1.offer_n",
    "sentenceIds": [
-    "sv.c1.sent.u03_07"
+    "sv.c1.sent.u03_07",
+    "sv.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5190,7 +5987,8 @@
    },
    "conceptId": "c.c1.defect",
    "sentenceIds": [
-    "sv.c1.sent.u03_05"
+    "sv.c1.sent.u03_05",
+    "sv.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5249,7 +6047,8 @@
    },
    "conceptId": "c.c1.discrepancy",
    "sentenceIds": [
-    "sv.c1.sent.u03_07"
+    "sv.c1.sent.u03_07",
+    "sv.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5289,7 +6088,8 @@
    },
    "conceptId": "c.c1.courier",
    "sentenceIds": [
-    "sv.c1.sent.u03_04"
+    "sv.c1.sent.u03_04",
+    "sv.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5329,7 +6129,8 @@
    },
    "conceptId": "c.c1.clause",
    "sentenceIds": [
-    "sv.c1.sent.u03_06"
+    "sv.c1.sent.u03_06",
+    "sv.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5407,7 +6208,8 @@
    },
    "conceptId": "c.c1.rectify",
    "sentenceIds": [
-    "sv.c1.sent.u03_05"
+    "sv.c1.sent.u03_05",
+    "sv.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5447,7 +6249,8 @@
    },
    "conceptId": "c.c1.in_writing",
    "sentenceIds": [
-    "sv.c1.sent.u03_07"
+    "sv.c1.sent.u03_07",
+    "sv.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5468,7 +6271,8 @@
    },
    "conceptId": "c.c1.penalty",
    "sentenceIds": [
-    "sv.c1.sent.u03_06"
+    "sv.c1.sent.u03_06",
+    "sv.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5489,7 +6293,8 @@
    },
    "conceptId": "c.c1.binding",
    "sentenceIds": [
-    "sv.c1.sent.u03_06"
+    "sv.c1.sent.u03_06",
+    "sv.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5662,7 +6467,8 @@
    },
    "conceptId": "c.c1.replacement",
    "sentenceIds": [
-    "sv.c1.sent.u03_05"
+    "sv.c1.sent.u03_05",
+    "sv.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5702,7 +6508,8 @@
    },
    "conceptId": "c.c1.unacceptable",
    "sentenceIds": [
-    "sv.c1.sent.u03_04"
+    "sv.c1.sent.u03_04",
+    "sv.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5913,7 +6720,8 @@
    },
    "conceptId": "c.c1.shipment",
    "sentenceIds": [
-    "sv.c1.sent.u03_04"
+    "sv.c1.sent.u03_04",
+    "sv.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5934,7 +6742,8 @@
    },
    "conceptId": "c.c1.delay_n",
    "sentenceIds": [
-    "sv.c1.sent.u03_04"
+    "sv.c1.sent.u03_04",
+    "sv.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6075,6 +6884,234 @@
    "audioId": "sv.c1.vocab.utkast.audio"
   },
   {
+   "id": "sv.c1.vocab.skadeersaettning",
+   "lemma": "skadeersättning",
+   "article": "en",
+   "plural": "skadeersättningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعويض عن خسارة",
+    "en": "indemnity"
+   },
+   "conceptId": "c.c1.indemnity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.skadeersaettning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.force_majeure",
+   "lemma": "force majeure",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قوة قاهرة",
+    "en": "force majeure"
+   },
+   "conceptId": "c.c1.force_majeure",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.force_majeure.audio"
+  },
+  {
+   "id": "sv.c1.vocab.skiljefoerfarande",
+   "lemma": "skiljeförfarande",
+   "article": "en",
+   "plural": "skiljeförfaranden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحكيم",
+    "en": "arbitration"
+   },
+   "conceptId": "c.c1.arbitration",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.skiljefoerfarande.audio"
+  },
+  {
+   "id": "sv.c1.vocab.avtalsbrott",
+   "lemma": "avtalsbrott",
+   "article": "en",
+   "plural": "avtalsbrott",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخلال بالعقد",
+    "en": "breach of contract"
+   },
+   "conceptId": "c.c1.breach",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.avtalsbrott.audio"
+  },
+  {
+   "id": "sv.c1.vocab.spaerrat_konto",
+   "lemma": "spärrat konto",
+   "article": "en",
+   "plural": "spärrade konton",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب ضامن",
+    "en": "escrow account"
+   },
+   "conceptId": "c.c1.escrow",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.spaerrat_konto.audio"
+  },
+  {
+   "id": "sv.c1.vocab.upphandling_2",
+   "lemma": "upphandling",
+   "article": "en",
+   "plural": "upphandlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشتريات",
+    "en": "procurement"
+   },
+   "conceptId": "c.c1.procurement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.upphandling_2.audio"
+  },
+  {
+   "id": "sv.c1.vocab.milstolpe",
+   "lemma": "milstolpe",
+   "article": "en",
+   "plural": "milstolpar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرحلة إنجاز",
+    "en": "milestone"
+   },
+   "conceptId": "c.c1.milestone",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.milstolpe.audio"
+  },
+  {
+   "id": "sv.c1.vocab.foerskottsarvode",
+   "lemma": "förskottsarvode",
+   "article": "en",
+   "plural": "förskottsarvoden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أتعاب مقدمة",
+    "en": "retainer fee"
+   },
+   "conceptId": "c.c1.retainer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.foerskottsarvode.audio"
+  },
+  {
+   "id": "sv.c1.vocab.liggavgift",
+   "lemma": "liggavgift",
+   "article": "en",
+   "plural": "liggavgifter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غرامة تأخير شحن",
+    "en": "demurrage"
+   },
+   "conceptId": "c.c1.demurrage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.liggavgift.audio"
+  },
+  {
+   "id": "sv.c1.vocab.gottgoera",
+   "lemma": "gottgöra",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعوّض",
+    "en": "to indemnify"
+   },
+   "conceptId": "c.c1.indemnify",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.gottgoera.audio"
+  },
+  {
+   "id": "sv.c1.vocab.ombildning",
+   "lemma": "ombildning",
+   "article": "en",
+   "plural": "ombildningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تجديد العقد",
+    "en": "novation"
+   },
+   "conceptId": "c.c1.novation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.ombildning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.regress",
+   "lemma": "regress",
+   "article": "en",
+   "plural": "regresser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حق الرجوع",
+    "en": "recourse"
+   },
+   "conceptId": "c.c1.recourse",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "sv.c1.vocab.regress.audio"
+  },
+  {
    "id": "sv.c1.vocab.parlament",
    "lemma": "parlament",
    "article": "ett",
@@ -6088,7 +7125,8 @@
    },
    "conceptId": "c.c1.parliament",
    "sentenceIds": [
-    "sv.c1.sent.u04_04"
+    "sv.c1.sent.u04_04",
+    "sv.c1.sent.u04_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6209,7 +7247,8 @@
    "conceptId": "c.c1.opposition",
    "sentenceIds": [
     "sv.c1.sent.u04_03",
-    "sv.c1.sent.u04_05"
+    "sv.c1.sent.u04_05",
+    "sv.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6231,7 +7270,8 @@
    "conceptId": "c.c1.majority",
    "sentenceIds": [
     "sv.c1.sent.u04_01",
-    "sv.c1.sent.u04_05"
+    "sv.c1.sent.u04_05",
+    "sv.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6253,7 +7293,8 @@
    "conceptId": "c.c1.coalition",
    "sentenceIds": [
     "sv.c1.sent.u04_03",
-    "sv.c1.sent.u04_05"
+    "sv.c1.sent.u04_05",
+    "sv.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6293,7 +7334,8 @@
    },
    "conceptId": "c.c1.amendment",
    "sentenceIds": [
-    "sv.c1.sent.u04_07"
+    "sv.c1.sent.u04_07",
+    "sv.c1.sent.u04_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6390,7 +7432,8 @@
    },
    "conceptId": "c.c1.ratify",
    "sentenceIds": [
-    "sv.c1.sent.u04_04"
+    "sv.c1.sent.u04_04",
+    "sv.c1.sent.u04_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6696,7 +7739,8 @@
    },
    "conceptId": "c.c1.subsidy",
    "sentenceIds": [
-    "sv.c1.sent.u04_06"
+    "sv.c1.sent.u04_06",
+    "sv.c1.sent.u04_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6926,7 +7970,8 @@
    },
    "conceptId": "c.c1.unanimous",
    "sentenceIds": [
-    "sv.c1.sent.u04_07"
+    "sv.c1.sent.u04_07",
+    "sv.c1.sent.u04_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -7122,6 +8167,272 @@
    "license": "CC BY-SA 4.0",
    "theme": 4,
    "audioId": "sv.c1.vocab.briefing.audio"
+  },
+  {
+   "id": "sv.c1.vocab.byrakrati",
+   "lemma": "byråkrati",
+   "article": "en",
+   "plural": "byråkratier",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيروقراطية",
+    "en": "bureaucracy"
+   },
+   "conceptId": "c.c1.bureaucracy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.byrakrati.audio"
+  },
+  {
+   "id": "sv.c1.vocab.teknokrat",
+   "lemma": "teknokrat",
+   "article": "en",
+   "plural": "teknokrater",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكنوقراطي",
+    "en": "technocrat"
+   },
+   "conceptId": "c.c1.technocrat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.teknokrat.audio"
+  },
+  {
+   "id": "sv.c1.vocab.vaeljarkar",
+   "lemma": "väljarkår",
+   "article": "en",
+   "plural": "väljarkårer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جمهور الناخبين",
+    "en": "electorate"
+   },
+   "conceptId": "c.c1.electorate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.vaeljarkar.audio"
+  },
+  {
+   "id": "sv.c1.vocab.mandat",
+   "lemma": "mandat",
+   "article": "en",
+   "plural": "mandat",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفويض",
+    "en": "political mandate"
+   },
+   "conceptId": "c.c1.mandate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.mandat.audio"
+  },
+  {
+   "id": "sv.c1.vocab.beslutsmaessighet",
+   "lemma": "beslutsmässighet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نصاب قانوني",
+    "en": "quorum"
+   },
+   "conceptId": "c.c1.quorum",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.beslutsmaessighet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.kommunike",
+   "lemma": "kommuniké",
+   "article": "en",
+   "plural": "kommunikéer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيان مشترك",
+    "en": "communiqué"
+   },
+   "conceptId": "c.c1.communique",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.kommunike.audio"
+  },
+  {
+   "id": "sv.c1.vocab.protokoll",
+   "lemma": "protokoll",
+   "article": "en",
+   "plural": "protokoll",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بروتوكول",
+    "en": "protocol"
+   },
+   "conceptId": "c.c1.protocol_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.protokoll.audio"
+  },
+  {
+   "id": "sv.c1.vocab.saendebud",
+   "lemma": "sändebud",
+   "article": "en",
+   "plural": "sändebud",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مبعوث",
+    "en": "envoy"
+   },
+   "conceptId": "c.c1.envoy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.saendebud.audio"
+  },
+  {
+   "id": "sv.c1.vocab.block",
+   "lemma": "block",
+   "article": "en",
+   "plural": "block",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكتل",
+    "en": "political bloc"
+   },
+   "conceptId": "c.c1.bloc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.block.audio"
+  },
+  {
+   "id": "sv.c1.vocab.federalism",
+   "lemma": "federalism",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيدرالية",
+    "en": "federalism"
+   },
+   "conceptId": "c.c1.federalism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.federalism.audio"
+  },
+  {
+   "id": "sv.c1.vocab.subsidiaritet",
+   "lemma": "subsidiaritet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفويض للسلطات الأدنى",
+    "en": "subsidiarity"
+   },
+   "conceptId": "c.c1.subsidiarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.subsidiaritet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.partigrupp",
+   "lemma": "partigrupp",
+   "article": "en",
+   "plural": "partigrupper",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كتلة حزبية",
+    "en": "party caucus"
+   },
+   "conceptId": "c.c1.caucus",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.partigrupp.audio"
+  },
+  {
+   "id": "sv.c1.vocab.omroestning",
+   "lemma": "omröstning",
+   "article": "en",
+   "plural": "omröstningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اقتراع",
+    "en": "ballot"
+   },
+   "conceptId": "c.c1.ballot",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.omroestning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.sittande",
+   "lemma": "sittande",
+   "article": "en",
+   "plural": "sittande",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحب المنصب",
+    "en": "incumbent"
+   },
+   "conceptId": "c.c1.incumbent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.c1.vocab.sittande.audio"
   },
   {
    "id": "sv.c1.vocab.metod",
@@ -8264,6 +9575,105 @@
    "audioId": "sv.c1.vocab.dosering.audio"
   },
   {
+   "id": "sv.c1.vocab.immunisering",
+   "lemma": "immunisering",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحصين",
+    "en": "immunisation"
+   },
+   "conceptId": "c.c1.immunisation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.c1.vocab.immunisering.audio"
+  },
+  {
+   "id": "sv.c1.vocab.patogen",
+   "lemma": "patogen",
+   "article": "en",
+   "plural": "patogener",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسبب مرض",
+    "en": "pathogen"
+   },
+   "conceptId": "c.c1.pathogen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.c1.vocab.patogen.audio"
+  },
+  {
+   "id": "sv.c1.vocab.foerekomst",
+   "lemma": "förekomst",
+   "article": "en",
+   "plural": "förekomster",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتشار المرض",
+    "en": "prevalence"
+   },
+   "conceptId": "c.c1.prevalence",
+   "sentenceIds": [
+    "sv.c1.sent.u05_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.c1.vocab.foerekomst.audio"
+  },
+  {
+   "id": "sv.c1.vocab.profylax",
+   "lemma": "profylax",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقاية دوائية",
+    "en": "prophylaxis"
+   },
+   "conceptId": "c.c1.prophylaxis",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.c1.vocab.profylax.audio"
+  },
+  {
+   "id": "sv.c1.vocab.triage",
+   "lemma": "triage",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرز الحالات",
+    "en": "triage"
+   },
+   "conceptId": "c.c1.triage",
+   "sentenceIds": [
+    "sv.c1.sent.u05_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.c1.vocab.triage.audio"
+  },
+  {
    "id": "sv.c1.vocab.scen",
    "lemma": "scen",
    "article": "en",
@@ -8298,7 +9708,8 @@
    },
    "conceptId": "c.c1.plot",
    "sentenceIds": [
-    "sv.c1.sent.u06_04"
+    "sv.c1.sent.u06_04",
+    "sv.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8402,7 +9813,8 @@
    "conceptId": "c.c1.subtle",
    "sentenceIds": [
     "sv.c1.sent.u06_01",
-    "sv.c1.sent.u06_05"
+    "sv.c1.sent.u06_05",
+    "sv.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8503,7 +9915,8 @@
    },
    "conceptId": "c.c1.cast",
    "sentenceIds": [
-    "sv.c1.sent.u06_05"
+    "sv.c1.sent.u06_05",
+    "sv.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8543,7 +9956,8 @@
    },
    "conceptId": "c.c1.soundtrack",
    "sentenceIds": [
-    "sv.c1.sent.u06_04"
+    "sv.c1.sent.u06_04",
+    "sv.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8621,7 +10035,8 @@
    },
    "conceptId": "c.c1.dialogue",
    "sentenceIds": [
-    "sv.c1.sent.u06_05"
+    "sv.c1.sent.u06_05",
+    "sv.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8661,7 +10076,8 @@
    },
    "conceptId": "c.c1.sequel",
    "sentenceIds": [
-    "sv.c1.sent.u06_08"
+    "sv.c1.sent.u06_08",
+    "sv.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8777,7 +10193,8 @@
    },
    "conceptId": "c.c1.performance",
    "sentenceIds": [
-    "sv.c1.sent.u06_05"
+    "sv.c1.sent.u06_05",
+    "sv.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8855,7 +10272,8 @@
    },
    "conceptId": "c.c1.gripping",
    "sentenceIds": [
-    "sv.c1.sent.u06_04"
+    "sv.c1.sent.u06_04",
+    "sv.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8895,7 +10313,8 @@
    },
    "conceptId": "c.c1.overrated",
    "sentenceIds": [
-    "sv.c1.sent.u06_08"
+    "sv.c1.sent.u06_08",
+    "sv.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8916,7 +10335,8 @@
    },
    "conceptId": "c.c1.cliche",
    "sentenceIds": [
-    "sv.c1.sent.u06_08"
+    "sv.c1.sent.u06_08",
+    "sv.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8975,7 +10395,8 @@
    },
    "conceptId": "c.c1.melodramatic",
    "sentenceIds": [
-    "sv.c1.sent.u06_05"
+    "sv.c1.sent.u06_05",
+    "sv.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8996,7 +10417,8 @@
    },
    "conceptId": "c.c1.slow_paced",
    "sentenceIds": [
-    "sv.c1.sent.u06_04"
+    "sv.c1.sent.u06_04",
+    "sv.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9036,7 +10458,8 @@
    },
    "conceptId": "c.c1.vivid",
    "sentenceIds": [
-    "sv.c1.sent.u06_07"
+    "sv.c1.sent.u06_07",
+    "sv.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9152,7 +10575,8 @@
    },
    "conceptId": "c.c1.festival",
    "sentenceIds": [
-    "sv.c1.sent.u06_06"
+    "sv.c1.sent.u06_06",
+    "sv.c1.sent.u06_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9192,7 +10616,8 @@
    },
    "conceptId": "c.c1.adaptation",
    "sentenceIds": [
-    "sv.c1.sent.u06_04"
+    "sv.c1.sent.u06_04",
+    "sv.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9346,7 +10771,8 @@
    },
    "conceptId": "c.c1.symbolism",
    "sentenceIds": [
-    "sv.c1.sent.u06_07"
+    "sv.c1.sent.u06_07",
+    "sv.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9373,6 +10799,101 @@
    "audioId": "sv.c1.vocab.realism.audio"
   },
   {
+   "id": "sv.c1.vocab.ledmotiv",
+   "lemma": "ledmotiv",
+   "article": "en",
+   "plural": "ledmotiv",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فكرة موسيقية متكررة",
+    "en": "leitmotif"
+   },
+   "conceptId": "c.c1.leitmotif",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "sv.c1.vocab.ledmotiv.audio"
+  },
+  {
+   "id": "sv.c1.vocab.iscensaettning",
+   "lemma": "iscensättning",
+   "article": "en",
+   "plural": "iscensättningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخراج المشهد",
+    "en": "mise en scène"
+   },
+   "conceptId": "c.c1.mise_en_scene",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "sv.c1.vocab.iscensaettning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.episodisk",
+   "lemma": "episodisk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متقطع الأحداث",
+    "en": "episodic"
+   },
+   "conceptId": "c.c1.episodic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "sv.c1.vocab.episodisk.audio"
+  },
+  {
+   "id": "sv.c1.vocab.neorealism",
+   "lemma": "neorealism",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "واقعية جديدة",
+    "en": "neorealism"
+   },
+   "conceptId": "c.c1.neo_realism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "sv.c1.vocab.neorealism.audio"
+  },
+  {
+   "id": "sv.c1.vocab.retrospektiv",
+   "lemma": "retrospektiv",
+   "article": "en",
+   "plural": "retrospektiv",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "معرض استعادي",
+    "en": "retrospective"
+   },
+   "conceptId": "c.c1.retrospective",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "sv.c1.vocab.retrospektiv.audio"
+  },
+  {
    "id": "sv.c1.vocab.identitet",
    "lemma": "identitet",
    "article": "en",
@@ -9387,7 +10908,8 @@
    "conceptId": "c.c1.identity",
    "sentenceIds": [
     "sv.c1.sent.u07_02",
-    "sv.c1.sent.u07_06"
+    "sv.c1.sent.u07_06",
+    "sv.c1.sent.u07_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9408,7 +10930,8 @@
    },
    "conceptId": "c.c1.belonging",
    "sentenceIds": [
-    "sv.c1.sent.u07_08"
+    "sv.c1.sent.u07_08",
+    "sv.c1.sent.u07_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9429,7 +10952,8 @@
    },
    "conceptId": "c.c1.homeland",
    "sentenceIds": [
-    "sv.c1.sent.u07_04"
+    "sv.c1.sent.u07_04",
+    "sv.c1.sent.u07_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9450,7 +10974,8 @@
    },
    "conceptId": "c.c1.integration",
    "sentenceIds": [
-    "sv.c1.sent.u07_07"
+    "sv.c1.sent.u07_07",
+    "sv.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9593,7 +11118,8 @@
    },
    "conceptId": "c.c1.exile",
    "sentenceIds": [
-    "sv.c1.sent.u07_04"
+    "sv.c1.sent.u07_04",
+    "sv.c1.sent.u07_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9673,7 +11199,8 @@
    },
    "conceptId": "c.c1.heritage",
    "sentenceIds": [
-    "sv.c1.sent.u07_08"
+    "sv.c1.sent.u07_08",
+    "sv.c1.sent.u07_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9713,7 +11240,8 @@
    },
    "conceptId": "c.c1.immigrant",
    "sentenceIds": [
-    "sv.c1.sent.u07_05"
+    "sv.c1.sent.u07_05",
+    "sv.c1.sent.u07_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9734,7 +11262,8 @@
    },
    "conceptId": "c.c1.second_generation",
    "sentenceIds": [
-    "sv.c1.sent.u07_06"
+    "sv.c1.sent.u07_06",
+    "sv.c1.sent.u07_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9774,7 +11303,8 @@
    },
    "conceptId": "c.c1.longing",
    "sentenceIds": [
-    "sv.c1.sent.u07_04"
+    "sv.c1.sent.u07_04",
+    "sv.c1.sent.u07_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9966,7 +11496,8 @@
    },
    "conceptId": "c.c1.mother_tongue",
    "sentenceIds": [
-    "sv.c1.sent.u07_05"
+    "sv.c1.sent.u07_05",
+    "sv.c1.sent.u07_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10215,7 +11746,8 @@
    },
    "conceptId": "c.c1.discrimination",
    "sentenceIds": [
-    "sv.c1.sent.u07_07"
+    "sv.c1.sent.u07_07",
+    "sv.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10236,7 +11768,8 @@
    },
    "conceptId": "c.c1.prejudice",
    "sentenceIds": [
-    "sv.c1.sent.u07_07"
+    "sv.c1.sent.u07_07",
+    "sv.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10371,7 +11904,8 @@
    },
    "conceptId": "c.c1.tradition",
    "sentenceIds": [
-    "sv.c1.sent.u07_08"
+    "sv.c1.sent.u07_08",
+    "sv.c1.sent.u07_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10396,6 +11930,101 @@
    "license": "CC BY-SA 4.0",
    "theme": 7,
    "audioId": "sv.c1.vocab.sed.audio"
+  },
+  {
+   "id": "sv.c1.vocab.etnografi",
+   "lemma": "etnografi",
+   "article": "en",
+   "plural": "etnografier",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة إثنوغرافية",
+    "en": "ethnography"
+   },
+   "conceptId": "c.c1.ethnography",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "sv.c1.vocab.etnografi.audio"
+  },
+  {
+   "id": "sv.c1.vocab.med_bindestreck",
+   "lemma": "med bindestreck",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هوية مركبة",
+    "en": "hyphenated identity"
+   },
+   "conceptId": "c.c1.hyphenated",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "sv.c1.vocab.med_bindestreck.audio"
+  },
+  {
+   "id": "sv.c1.vocab.assimilationsinriktad",
+   "lemma": "assimilationsinriktad",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اندماجي",
+    "en": "assimilationist"
+   },
+   "conceptId": "c.c1.assimilationist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "sv.c1.vocab.assimilationsinriktad.audio"
+  },
+  {
+   "id": "sv.c1.vocab.transnationell",
+   "lemma": "transnationell",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عابر للحدود",
+    "en": "transnational"
+   },
+   "conceptId": "c.c1.transnational",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "sv.c1.vocab.transnationell.audio"
+  },
+  {
+   "id": "sv.c1.vocab.andra_hemland",
+   "lemma": "andra hemland",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وطن تاني",
+    "en": "second home"
+   },
+   "conceptId": "c.c1.second_home",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "sv.c1.vocab.andra_hemland.audio"
   },
   {
    "id": "sv.c1.vocab.idiomatiskt_uttryck",
@@ -10525,7 +12154,8 @@
    },
    "conceptId": "c.c1.punchline",
    "sentenceIds": [
-    "sv.c1.sent.u08_08"
+    "sv.c1.sent.u08_08",
+    "sv.c1.sent.u08_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10608,7 +12238,8 @@
    "conceptId": "c.c1.humour",
    "sentenceIds": [
     "sv.c1.sent.u08_04",
-    "sv.c1.sent.u08_07"
+    "sv.c1.sent.u08_07",
+    "sv.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10629,7 +12260,8 @@
    },
    "conceptId": "c.c1.sarcasm",
    "sentenceIds": [
-    "sv.c1.sent.u08_04"
+    "sv.c1.sent.u08_04",
+    "sv.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10669,7 +12301,8 @@
    },
    "conceptId": "c.c1.mockery",
    "sentenceIds": [
-    "sv.c1.sent.u08_07"
+    "sv.c1.sent.u08_07",
+    "sv.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10728,7 +12361,8 @@
    },
    "conceptId": "c.c1.blush",
    "sentenceIds": [
-    "sv.c1.sent.u08_08"
+    "sv.c1.sent.u08_08",
+    "sv.c1.sent.u08_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10958,7 +12592,8 @@
    },
    "conceptId": "c.c1.self_deprecating",
    "sentenceIds": [
-    "sv.c1.sent.u08_07"
+    "sv.c1.sent.u08_07",
+    "sv.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11017,7 +12652,8 @@
    },
    "conceptId": "c.c1.tactful",
    "sentenceIds": [
-    "sv.c1.sent.u08_07"
+    "sv.c1.sent.u08_07",
+    "sv.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11057,7 +12693,8 @@
    },
    "conceptId": "c.c1.anecdote",
    "sentenceIds": [
-    "sv.c1.sent.u08_06"
+    "sv.c1.sent.u08_06",
+    "sv.c1.sent.u08_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11097,7 +12734,8 @@
    },
    "conceptId": "c.c1.deadpan",
    "sentenceIds": [
-    "sv.c1.sent.u08_04"
+    "sv.c1.sent.u08_04",
+    "sv.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11213,7 +12851,8 @@
    },
    "conceptId": "c.c1.double_meaning",
    "sentenceIds": [
-    "sv.c1.sent.u08_05"
+    "sv.c1.sent.u08_05",
+    "sv.c1.sent.u08_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11234,7 +12873,8 @@
    },
    "conceptId": "c.c1.misunderstanding",
    "sentenceIds": [
-    "sv.c1.sent.u08_06"
+    "sv.c1.sent.u08_06",
+    "sv.c1.sent.u08_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11354,6 +12994,101 @@
    "license": "CC BY-SA 4.0",
    "theme": 8,
    "audioId": "sv.c1.vocab.spydighet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.dubbeltydighet",
+   "lemma": "dubbeltydighet",
+   "article": "en",
+   "plural": "dubbeltydigheter",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تلميح بمعنيين",
+    "en": "double entendre"
+   },
+   "conceptId": "c.c1.double_entendre",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "sv.c1.vocab.dubbeltydighet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.fars",
+   "lemma": "fars",
+   "article": "en",
+   "plural": "farser",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مهزلة",
+    "en": "farce"
+   },
+   "conceptId": "c.c1.farce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "sv.c1.vocab.fars.audio"
+  },
+  {
+   "id": "sv.c1.vocab.satir",
+   "lemma": "satir",
+   "article": "en",
+   "plural": "satirer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هجاء ساخر",
+    "en": "satire"
+   },
+   "conceptId": "c.c1.satire",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "sv.c1.vocab.satir.audio"
+  },
+  {
+   "id": "sv.c1.vocab.smaedeskrift",
+   "lemma": "smädeskrift",
+   "article": "en",
+   "plural": "smädeskrift",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هجاء لاذع",
+    "en": "lampoon"
+   },
+   "conceptId": "c.c1.lampoon",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "sv.c1.vocab.smaedeskrift.audio"
+  },
+  {
+   "id": "sv.c1.vocab.laettsinne",
+   "lemma": "lättsinne",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خفة وعدم جدية",
+    "en": "levity"
+   },
+   "conceptId": "c.c1.levity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "sv.c1.vocab.laettsinne.audio"
   },
   {
    "id": "sv.c1.vocab.artificiell_intelligens",
@@ -11764,7 +13499,8 @@
    },
    "conceptId": "c.c1.audit",
    "sentenceIds": [
-    "sv.c1.sent.u09_07"
+    "sv.c1.sent.u09_07",
+    "sv.c1.sent.u09_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11982,7 +13718,9 @@
     "en": "fairness check"
    },
    "conceptId": "c.c1.fairness_check",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "sv.c1.sent.u09_09"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -12299,6 +14037,103 @@
    "audioId": "sv.c1.vocab.jobbansoekan.audio"
   },
   {
+   "id": "sv.c1.vocab.tolkningsbarhet",
+   "lemma": "tolkningsbarhet",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قابلية التفسير",
+    "en": "interpretability"
+   },
+   "conceptId": "c.c1.interpretability",
+   "sentenceIds": [
+    "sv.c1.sent.u09_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "sv.c1.vocab.tolkningsbarhet.audio"
+  },
+  {
+   "id": "sv.c1.vocab.datamaengd_2",
+   "lemma": "datamängd",
+   "article": "en",
+   "plural": "datamängder",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجموعة بيانات",
+    "en": "dataset"
+   },
+   "conceptId": "c.c1.dataset",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "sv.c1.vocab.datamaengd_2.audio"
+  },
+  {
+   "id": "sv.c1.vocab.finjustera",
+   "lemma": "finjustera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يضبط النموذج بدقة",
+    "en": "to fine-tune a model"
+   },
+   "conceptId": "c.c1.fine_tune",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "sv.c1.vocab.finjustera.audio"
+  },
+  {
+   "id": "sv.c1.vocab.riktmaerke",
+   "lemma": "riktmärke",
+   "article": "en",
+   "plural": "riktmärken",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اختبار مرجعي",
+    "en": "benchmark"
+   },
+   "conceptId": "c.c1.benchmark",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "sv.c1.vocab.riktmaerke.audio"
+  },
+  {
+   "id": "sv.c1.vocab.hallucination",
+   "lemma": "hallucination",
+   "article": "en",
+   "plural": "hallucinationer",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هلوسة النموذج",
+    "en": "hallucination"
+   },
+   "conceptId": "c.c1.hallucination",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "sv.c1.vocab.hallucination.audio"
+  },
+  {
    "id": "sv.c1.vocab.oesterrike",
    "lemma": "Österrike",
    "article": null,
@@ -12527,7 +14362,8 @@
    },
    "conceptId": "c.c1.urban",
    "sentenceIds": [
-    "sv.c1.sent.u10_04"
+    "sv.c1.sent.u10_04",
+    "sv.c1.sent.u10_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12586,7 +14422,8 @@
    },
    "conceptId": "c.c1.municipality",
    "sentenceIds": [
-    "sv.c1.sent.u10_07"
+    "sv.c1.sent.u10_07",
+    "sv.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12607,7 +14444,8 @@
    },
    "conceptId": "c.c1.province",
    "sentenceIds": [
-    "sv.c1.sent.u10_06"
+    "sv.c1.sent.u10_06",
+    "sv.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12628,7 +14466,8 @@
    },
    "conceptId": "c.c1.rivalry",
    "sentenceIds": [
-    "sv.c1.sent.u10_07"
+    "sv.c1.sent.u10_07",
+    "sv.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12649,7 +14488,8 @@
    },
    "conceptId": "c.c1.local_specialty",
    "sentenceIds": [
-    "sv.c1.sent.u10_06"
+    "sv.c1.sent.u10_06",
+    "sv.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12727,7 +14567,8 @@
    },
    "conceptId": "c.c1.neighbourhood",
    "sentenceIds": [
-    "sv.c1.sent.u10_04"
+    "sv.c1.sent.u10_04",
+    "sv.c1.sent.u10_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12767,7 +14608,8 @@
    },
    "conceptId": "c.c1.commute",
    "sentenceIds": [
-    "sv.c1.sent.u10_05"
+    "sv.c1.sent.u10_05",
+    "sv.c1.sent.u10_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12921,7 +14763,8 @@
    },
    "conceptId": "c.c1.hospitality",
    "sentenceIds": [
-    "sv.c1.sent.u10_07"
+    "sv.c1.sent.u10_07",
+    "sv.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -13056,7 +14899,8 @@
    },
    "conceptId": "c.c1.costume",
    "sentenceIds": [
-    "sv.c1.sent.u10_06"
+    "sv.c1.sent.u10_06",
+    "sv.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -13404,6 +15248,101 @@
    "license": "CC BY-SA 4.0",
    "theme": 10,
    "audioId": "sv.c1.vocab.anpassa_sig.audio"
+  },
+  {
+   "id": "sv.c1.vocab.traktensmal",
+   "lemma": "traktensmål",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "لهجة محلية قديمة",
+    "en": "patois"
+   },
+   "conceptId": "c.c1.patois",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "sv.c1.vocab.traktensmal.audio"
+  },
+  {
+   "id": "sv.c1.vocab.foersamling",
+   "lemma": "församling",
+   "article": "en",
+   "plural": "församlingar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أبرشية",
+    "en": "parish"
+   },
+   "conceptId": "c.c1.parish",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "sv.c1.vocab.foersamling.audio"
+  },
+  {
+   "id": "sv.c1.vocab.smastad",
+   "lemma": "småstad",
+   "article": "en",
+   "plural": "småstäder",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلدة سوق",
+    "en": "market town"
+   },
+   "conceptId": "c.c1.market_town",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "sv.c1.vocab.smastad.audio"
+  },
+  {
+   "id": "sv.c1.vocab.hoegland",
+   "lemma": "högland",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتفعات",
+    "en": "upland"
+   },
+   "conceptId": "c.c1.upland",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "sv.c1.vocab.hoegland.audio"
+  },
+  {
+   "id": "sv.c1.vocab.kustnaera",
+   "lemma": "kustnära",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساحلي",
+    "en": "coastal"
+   },
+   "conceptId": "c.c1.coastal",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "sv.c1.vocab.kustnaera.audio"
   },
   {
    "id": "sv.c1.vocab.publik",
@@ -14350,6 +16289,88 @@
    "license": "CC BY-SA 4.0",
    "theme": 11,
    "audioId": "sv.c1.vocab.besvara_fragor.audio"
+  },
+  {
+   "id": "sv.c1.vocab.vederlaeggning",
+   "lemma": "vederläggning",
+   "article": "en",
+   "plural": "vederläggningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رد على حجة",
+    "en": "rebuttal"
+   },
+   "conceptId": "c.c1.rebuttal",
+   "sentenceIds": [
+    "sv.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "sv.c1.vocab.vederlaeggning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.inledning",
+   "lemma": "inledning",
+   "article": "en",
+   "plural": "inledningar",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "افتتاحية",
+    "en": "opening (of a talk)"
+   },
+   "conceptId": "c.c1.opener_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "sv.c1.vocab.inledning.audio"
+  },
+  {
+   "id": "sv.c1.vocab.retorisk_fraga",
+   "lemma": "retorisk fråga",
+   "article": "en",
+   "plural": "retoriska frågor",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سؤال بلاغي",
+    "en": "rhetorical question"
+   },
+   "conceptId": "c.c1.rhetorical_question",
+   "sentenceIds": [
+    "sv.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "sv.c1.vocab.retorisk_fraga.audio"
+  },
+  {
+   "id": "sv.c1.vocab.strukturmarkoerer",
+   "lemma": "strukturmarkörer",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توجيه الكلام",
+    "en": "signposting"
+   },
+   "conceptId": "c.c1.signposting",
+   "sentenceIds": [
+    "sv.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "sv.c1.vocab.strukturmarkoerer.audio"
   }
  ],
  "sentences": [
@@ -14438,6 +16459,30 @@
    "audioId": "sv.c1.sent.u01_07.audio"
   },
   {
+   "id": "sv.c1.sent.u01_08",
+   "text": "Doktorsavhandlingen gick igenom sakkunniggranskningen och kom tillbaka med en errata.",
+   "translations": {
+    "ar": "الرسالة عدّت على التحكيم العلمي ورجعت بتصحيح.",
+    "en": "The dissertation went through peer review and came back with an erratum."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u01_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u01_09",
+   "text": "Examinatorn och handledaren diskuterade betygsutdraget och bilagan.",
+   "translations": {
+    "ar": "الممتحن والمشرف ناقشوا بيان الدرجات والملحق.",
+    "en": "The examiner and the supervisor discussed the transcript and the appendix."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u01_09.audio"
+  },
+  {
    "id": "sv.c1.sent.u02_01",
    "text": "Den som har ett samvete kan inte rättfärdiga det.",
    "translations": {
@@ -14520,6 +16565,54 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.c1.sent.u02_07.audio"
+  },
+  {
+   "id": "sv.c1.sent.u02_08",
+   "text": "Frihet och säkerhet står i spänning: varje inskränkning måste vara proportionerlig.",
+   "translations": {
+    "ar": "الحرية والأمان في شد بينهم: كل قيد لازم يكون متناسب.",
+    "en": "Freedom and security are in tension: every restriction must be proportionate."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u02_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u02_09",
+   "text": "Övervakning är påträngande om staten inte kan rättfärdiga den.",
+   "translations": {
+    "ar": "المراقبة متطفّلة إلا لو الدولة قدرت تبرّرها.",
+    "en": "Surveillance is intrusive unless the state can justify it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u02_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u02_10",
+   "text": "Medborgare tolererar inskränkningar bara så länge myndigheterna är transparenta.",
+   "translations": {
+    "ar": "المواطنين بيتحملوا القيود بس طول ما السلطات شفافة.",
+    "en": "Citizens tolerate restrictions only while the authorities stay transparent."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u02_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u02_11",
+   "text": "Debatten är omstridd, men kompromissen är oundviklig.",
+   "translations": {
+    "ar": "النقاش مثير للجدل، بس الحل الوسط محتوم.",
+    "en": "The debate is controversial, but the compromise is inevitable."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u02_11.audio"
   },
   {
    "id": "sv.c1.sent.u03_01",
@@ -14606,6 +16699,54 @@
    "audioId": "sv.c1.sent.u03_07.audio"
   },
   {
+   "id": "sv.c1.sent.u03_08",
+   "text": "Budet skickade iväg försändelsen sent och förseningen är oacceptabel.",
+   "translations": {
+    "ar": "شركة الشحن بعتت الشحنة متأخرة، والتأخير غير مقبول.",
+    "en": "The courier dispatched the shipment late, and the delay is unacceptable."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u03_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u03_09",
+   "text": "Vi åtgärdar felet och erbjuder en ersättningsvara som kompensation.",
+   "translations": {
+    "ar": "هنصلّح العيب وهنعرض بديل كتعويض.",
+    "en": "We will rectify the defect and offer a replacement as compensation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u03_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u03_10",
+   "text": "Klausulen är bindande, därför måste vi betala straffavgiften.",
+   "translations": {
+    "ar": "البند ملزم، فمضطرين ندفع الغرامة.",
+    "en": "The clause is binding, so we have to pay the penalty."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u03_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u03_11",
+   "text": "Vänligen klargör avvikelsen i offerten skriftligen.",
+   "translations": {
+    "ar": "من فضلك وضّح التضارب اللي في عرض السعر كتابةً.",
+    "en": "Please clarify the discrepancy in the quotation in writing."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u03_11.audio"
+  },
+  {
    "id": "sv.c1.sent.u04_01",
    "text": "Talespersonen sa att majoriteten hade förkastat lagen.",
    "translations": {
@@ -14688,6 +16829,54 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.c1.sent.u04_07.audio"
+  },
+  {
+   "id": "sv.c1.sent.u04_08",
+   "text": "Parlamentet ratificerade fördraget efter långa förhandlingar.",
+   "translations": {
+    "ar": "البرلمان صادق على المعاهدة بعد مفاوضات طويلة.",
+    "en": "Parliament ratified the treaty after a long negotiation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u04_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u04_09",
+   "text": "Koalitionen har en knapp majoritet och behöver oppositionen.",
+   "translations": {
+    "ar": "التحالف عنده أغلبية صغيرة ومحتاج المعارضة.",
+    "en": "The coalition has a small majority and needs the opposition."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u04_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u04_10",
+   "text": "Regeringen tillkännagav subventioner, men underskottet kvarstår.",
+   "translations": {
+    "ar": "الحكومة أعلنت دعم، بس العجز لسه موجود.",
+    "en": "The government announced subsidies, but the deficit remains."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u04_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u04_11",
+   "text": "Ändringen antogs enhälligt och genomfördes snabbt.",
+   "translations": {
+    "ar": "التعديل اتقبل بالإجماع واتنفّذ بسرعة.",
+    "en": "The amendment was adopted unanimously and implemented quickly."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u04_11.audio"
   },
   {
    "id": "sv.c1.sent.u05_01",
@@ -14786,6 +16975,18 @@
    "audioId": "sv.c1.sent.u05_08.audio"
   },
   {
+   "id": "sv.c1.sent.u05_09",
+   "text": "Epidemiologi studerar förekomsten och triage avgör vem som behandlas först.",
+   "translations": {
+    "ar": "علم الأوبئة بيدرس الانتشار، والفرز بيقرر مين يتعالج الأول.",
+    "en": "Epidemiology studies prevalence, and triage decides who is treated first."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u05_09.audio"
+  },
+  {
    "id": "sv.c1.sent.u06_01",
    "text": "Regissören skildrar kriget med subtil ironi.",
    "translations": {
@@ -14880,6 +17081,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.c1.sent.u06_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u06_09",
+   "text": "Regissörens filmatisering har en långsam handling men ett fängslande soundtrack.",
+   "translations": {
+    "ar": "اقتباس المخرج حبكته بطيئة، بس الموسيقى بتشد.",
+    "en": "The director's adaptation has a slow-paced plot but a gripping soundtrack."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u06_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u06_10",
+   "text": "Rollbesättningen ger en subtil tolkning; dialogen är aldrig melodramatisk.",
+   "translations": {
+    "ar": "الممثلين أداءهم دقيق؛ الحوار مش عاطفي زيادة أبدًا.",
+    "en": "The cast gives a subtle performance; the dialogue is never melodramatic."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u06_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u06_11",
+   "text": "Filmen vann juryns pris på festivalen och hyllades av kritikerna.",
+   "translations": {
+    "ar": "الفيلم خد جايزة التحكيم في المهرجان واتشاد بيه النقاد.",
+    "en": "The film won the jury prize at the festival and was acclaimed by critics."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u06_11.audio"
+  },
+  {
+   "id": "sv.c1.sent.u06_12",
+   "text": "Montaget och kameran gör symboliken levande.",
+   "translations": {
+    "ar": "المونتاج والتصوير بيخلوا الرمزية واضحة.",
+    "en": "The montage and the camera work make the symbolism vivid."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u06_12.audio"
+  },
+  {
+   "id": "sv.c1.sent.u06_13",
+   "text": "Uppföljaren är överskattad och full av klichéer.",
+   "translations": {
+    "ar": "الجزء التاني مبالغ في تقييمه ومليان أفكار مستهلكة.",
+    "en": "The sequel is overrated and full of clichés."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u06_13.audio"
   },
   {
    "id": "sv.c1.sent.u07_01",
@@ -14978,6 +17239,66 @@
    "audioId": "sv.c1.sent.u07_08.audio"
   },
   {
+   "id": "sv.c1.sent.u07_09",
+   "text": "Längtan efter hemlandet försvinner aldrig, inte ens i exil.",
+   "translations": {
+    "ar": "الحنين للوطن عمره ما بيختفي، حتى في المنفى.",
+    "en": "Nostalgia for the homeland never disappears, even in exile."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u07_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u07_10",
+   "text": "Många invandrare behåller sitt modersmål och känner sig ändå rotade.",
+   "translations": {
+    "ar": "مهاجرين كتير بيحتفظوا بلغتهم الأم وبرضه حاسين إنهم متجذرين.",
+    "en": "Many immigrants keep their mother tongue and still feel rooted."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u07_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u07_11",
+   "text": "Den andra generationen lever ofta mellan två identiteter.",
+   "translations": {
+    "ar": "الجيل التاني كتير بيعيش بين هويتين.",
+    "en": "The second generation often lives between two identities."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u07_11.audio"
+  },
+  {
+   "id": "sv.c1.sent.u07_12",
+   "text": "Fördomar och diskriminering försvårar integrationen.",
+   "translations": {
+    "ar": "التحامل والتمييز بيصعّبوا الاندماج.",
+    "en": "Prejudice and discrimination make integration harder."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u07_12.audio"
+  },
+  {
+   "id": "sv.c1.sent.u07_13",
+   "text": "Arv och tradition hör till tillhörigheten.",
+   "translations": {
+    "ar": "التراث والتقليد جزء من الإحساس بالانتماء.",
+    "en": "Heritage and tradition are part of belonging."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u07_13.audio"
+  },
+  {
    "id": "sv.c1.sent.u08_01",
    "text": "Driver du med mig?",
    "translations": {
@@ -15072,6 +17393,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.c1.sent.u08_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u08_09",
+   "text": "Hans sarkasm och torra humor gjorde den pinsamma tystnaden värre.",
+   "translations": {
+    "ar": "سخريته ودمه الخفيف زوّدوا الصمت المحرج.",
+    "en": "His sarcasm and dry wit made the awkward silence worse."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u08_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u08_10",
+   "text": "Ordvitsen fungerar bara om du förstår dubbelbetydelsen.",
+   "translations": {
+    "ar": "التلاعب اللفظي بيشتغل بس لو فهمت المعنى المزدوج.",
+    "en": "The pun only works if you understand the double meaning."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u08_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u08_11",
+   "text": "Han berättade en anekdot om ett missförstånd på ett främmande språk.",
+   "translations": {
+    "ar": "حكى طرفة عن سوء فهم في لغة أجنبية.",
+    "en": "He told an anecdote about a misunderstanding in a foreign language."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u08_11.audio"
+  },
+  {
+   "id": "sv.c1.sent.u08_12",
+   "text": "Självironisk humor är taktfull, hån är det inte.",
+   "translations": {
+    "ar": "الهزار على النفس لبق، إنما الاستهزاء لأ.",
+    "en": "Self-deprecating humour is tactful; mockery is not."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u08_12.audio"
+  },
+  {
+   "id": "sv.c1.sent.u08_13",
+   "text": "Hon rodnade vid poängen och skrattade bort det.",
+   "translations": {
+    "ar": "احمرّ وشها عند القفلة وهزّتها ضحك.",
+    "en": "She blushed at the punchline and laughed it off."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u08_13.audio"
   },
   {
    "id": "sv.c1.sent.u09_01",
@@ -15170,6 +17551,18 @@
    "audioId": "sv.c1.sent.u09_08.audio"
   },
   {
+   "id": "sv.c1.sent.u09_09",
+   "text": "Tolkningsbarhet och en rättviseprövning hör till varje revision av modellen.",
+   "translations": {
+    "ar": "قابلية التفسير وفحص العدالة لازم يكونوا في كل تدقيق للنموذج.",
+    "en": "Interpretability and a fairness check belong in every audit of the model."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u09_09.audio"
+  },
+  {
    "id": "sv.c1.sent.u10_01",
    "text": "I Österrike säger man Jänner i stället för Januar.",
    "translations": {
@@ -15254,6 +17647,54 @@
    "audioId": "sv.c1.sent.u10_07.audio"
   },
   {
+   "id": "sv.c1.sent.u10_08",
+   "text": "Den landsbygdsregionen skiljer sig kraftigt från de urbana grannskapen.",
+   "translations": {
+    "ar": "المنطقة الريفية مختلفة جدًا عن أحياء المدينة.",
+    "en": "The rural region differs sharply from the urban neighbourhoods."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u10_08.audio"
+  },
+  {
+   "id": "sv.c1.sent.u10_09",
+   "text": "Folk pendlar från utkanterna eftersom transportnätet är dåligt.",
+   "translations": {
+    "ar": "الناس بتتنقل من الضواحي لأن شبكة المواصلات ضعيفة.",
+    "en": "People commute from the outskirts because the transport network is poor."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u10_09.audio"
+  },
+  {
+   "id": "sv.c1.sent.u10_10",
+   "text": "Varje provins behåller sin egen dialekt, folkdräkt och lokalspecialitet.",
+   "translations": {
+    "ar": "كل مقاطعة بتحتفظ بلهجتها وزّيها وأكلتها البلدية.",
+    "en": "Every province keeps its own dialect, costume and local speciality."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u10_10.audio"
+  },
+  {
+   "id": "sv.c1.sent.u10_11",
+   "text": "Rivaliteten mellan de två kommunerna är gammal, men gästfriheten är äkta.",
+   "translations": {
+    "ar": "التنافس بين البلديتين قديم، بس كرم الضيافة حقيقي.",
+    "en": "The rivalry between the two municipalities is old, but the hospitality is real."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u10_11.audio"
+  },
+  {
    "id": "sv.c1.sent.u11_01",
    "text": "Först och främst vill jag tacka publiken.",
    "translations": {
@@ -15336,6 +17777,18 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.c1.sent.u11_07.audio"
+  },
+  {
+   "id": "sv.c1.sent.u11_08",
+   "text": "En vederläggning behöver en retorisk fråga, strukturmarkörer och en kort sammanfattning.",
+   "translations": {
+    "ar": "الرد على الحجة محتاج سؤال بلاغي وتوجيه كلام وتلخيص قصير.",
+    "en": "A rebuttal needs a rhetorical question, signposting and a short summation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.c1.sent.u11_08.audio"
   }
  ],
  "grammar": [
@@ -16044,8 +18497,30 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.c1.u01.cloze.07",
+   "lessonId": "sv.c1.u01.l07",
+   "unitId": "sv.c1.u01",
+   "type": "cloze",
+   "prompt": "____ gick igenom sakkunniggranskningen och kom tillbaka med en errata.",
+   "answer": "Doktorsavhandlingen",
+   "base": "doktorsavhandling",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u01.cloze.08",
+   "lessonId": "sv.c1.u01.l07",
+   "unitId": "sv.c1.u01",
+   "type": "cloze",
+   "prompt": "____ och handledaren diskuterade betygsutdraget och bilagan.",
+   "answer": "Examinatorn",
+   "base": "examinator",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.c1.gram.u02.ex01",
-   "lessonId": "sv.c1.u02.l04",
+   "lessonId": "sv.c1.u02.l05",
    "unitId": "sv.c1.u02",
    "type": "fill_blank",
    "prompt": "___ som har ett samvete kan inte rättfärdiga det.",
@@ -16056,7 +18531,7 @@
   },
   {
    "id": "sv.c1.gram.u02.ex02",
-   "lessonId": "sv.c1.u02.l04",
+   "lessonId": "sv.c1.u02.l05",
    "unitId": "sv.c1.u02",
    "type": "fill_blank",
    "prompt": "Han kom inte, ___ förvånade alla.",
@@ -16067,7 +18542,7 @@
   },
   {
    "id": "sv.c1.gram.u02.ex03",
-   "lessonId": "sv.c1.u02.l04",
+   "lessonId": "sv.c1.u02.l05",
    "unitId": "sv.c1.u02",
    "type": "fill_blank",
    "prompt": "... som ___ har ljugit. (never)",
@@ -16078,7 +18553,7 @@
   },
   {
    "id": "sv.c1.gram.u02.ex04",
-   "lessonId": "sv.c1.u02.l04",
+   "lessonId": "sv.c1.u02.l05",
    "unitId": "sv.c1.u02",
    "type": "fill_blank",
    "prompt": "Frihet utan ansvar får ___.",
@@ -16089,7 +18564,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.01",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Den som har ett ____ kan inte rättfärdiga det.",
@@ -16100,7 +18575,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.02",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ utan ansvar får konsekvenser.",
@@ -16111,7 +18586,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.03",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Filosofen beskriver ett ____ dilemma.",
@@ -16122,7 +18597,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.04",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ och säkerhet står i spänning: varje inskränkning måste vara proportionerlig.",
@@ -16133,7 +18608,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.05",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Övervakning är påträngande om staten inte kan ____ den.",
@@ -16144,7 +18619,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.06",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ tolererar inskränkningar bara så länge myndigheterna är transparenta.",
@@ -16155,7 +18630,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.07",
-   "lessonId": "sv.c1.u02.l06",
+   "lessonId": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ är omstridd, men kompromissen är oundviklig.",
@@ -16287,7 +18762,7 @@
   },
   {
    "id": "sv.c1.gram.u04.ex01",
-   "lessonId": "sv.c1.u04.l04",
+   "lessonId": "sv.c1.u04.l05",
    "unitId": "sv.c1.u04",
    "type": "fill_blank",
    "prompt": "___ talespersonen har lagen förkastats. (according to)",
@@ -16298,7 +18773,7 @@
   },
   {
    "id": "sv.c1.gram.u04.ex02",
-   "lessonId": "sv.c1.u04.l04",
+   "lessonId": "sv.c1.u04.l05",
    "unitId": "sv.c1.u04",
    "type": "fill_blank",
    "prompt": "Ministern ska ___ sagt det.",
@@ -16309,7 +18784,7 @@
   },
   {
    "id": "sv.c1.gram.u04.ex03",
-   "lessonId": "sv.c1.u04.l04",
+   "lessonId": "sv.c1.u04.l05",
    "unitId": "sv.c1.u04",
    "type": "fill_blank",
    "prompt": "Fem personer ___ vara skadade. (are reported)",
@@ -16320,7 +18795,7 @@
   },
   {
    "id": "sv.c1.gram.u04.ex04",
-   "lessonId": "sv.c1.u04.l04",
+   "lessonId": "sv.c1.u04.l05",
    "unitId": "sv.c1.u04",
    "type": "fill_blank",
    "prompt": "Varje medlemsstat måste ___ fördraget. (sign)",
@@ -16331,7 +18806,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.01",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ sa att majoriteten hade förkastat lagen.",
@@ -16342,7 +18817,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.02",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Varje ____ måste underteckna fördraget.",
@@ -16353,7 +18828,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.03",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Koalitionen behöver ____.",
@@ -16364,7 +18839,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.04",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ ratificerade fördraget efter långa förhandlingar.",
@@ -16375,7 +18850,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.05",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Koalitionen har en knapp majoritet och behöver ____.",
@@ -16386,7 +18861,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.06",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Regeringen tillkännagav ____, men underskottet kvarstår.",
@@ -16397,7 +18872,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.07",
-   "lessonId": "sv.c1.u04.l06",
+   "lessonId": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ antogs enhälligt och genomfördes snabbt.",
@@ -16524,6 +18999,17 @@
    "prompt": "Förebyggande och screening sänker ____ av sjukdomen.",
    "answer": "incidensen",
    "base": "incidens",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u05.cloze.08",
+   "lessonId": "sv.c1.u05.l07",
+   "unitId": "sv.c1.u05",
+   "type": "cloze",
+   "prompt": "Epidemiologi studerar ____ och triage avgör vem som behandlas först.",
+   "answer": "förekomsten",
+   "base": "förekomst",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -16661,7 +19147,7 @@
   },
   {
    "id": "sv.c1.gram.u07.ex01",
-   "lessonId": "sv.c1.u07.l04",
+   "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "fill_blank",
    "prompt": "Mina rötter finns i Egypten, ___ mina barn känner sig svenska. (whereas)",
@@ -16672,7 +19158,7 @@
   },
   {
    "id": "sv.c1.gram.u07.ex02",
-   "lessonId": "sv.c1.u07.l04",
+   "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "fill_blank",
    "prompt": "i den ___ det är möjligt",
@@ -16683,7 +19169,7 @@
   },
   {
    "id": "sv.c1.gram.u07.ex03",
-   "lessonId": "sv.c1.u07.l04",
+   "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "fill_blank",
    "prompt": "Mångfald ___ ett samhälle. (berika)",
@@ -16694,7 +19180,7 @@
   },
   {
    "id": "sv.c1.gram.u07.ex04",
-   "lessonId": "sv.c1.u07.l04",
+   "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "fill_blank",
    "prompt": "Vi kommer, ___ det inte regnar. (unless)",
@@ -16705,7 +19191,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.01",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Mina rötter finns i Egypten, ____ mina barn känner sig som nederländare.",
@@ -16716,7 +19202,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.02",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Hemlängtan är en del av min ____.",
@@ -16727,7 +19213,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.03",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "____ berikar ett samhälle.",
@@ -16738,7 +19224,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.04",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Längtan efter ____ försvinner aldrig, inte ens i exil.",
@@ -16749,7 +19235,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.05",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Många ____ behåller sitt modersmål och känner sig ändå rotade.",
@@ -16760,7 +19246,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.06",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Den andra generationen lever ofta mellan två ____.",
@@ -16771,7 +19257,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.07",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Fördomar och diskriminering försvårar ____.",
@@ -16782,7 +19268,7 @@
   },
   {
    "id": "sv.c1.u07.cloze.08",
-   "lessonId": "sv.c1.u07.l06",
+   "lessonId": "sv.c1.u07.l07",
    "unitId": "sv.c1.u07",
    "type": "cloze",
    "prompt": "Arv och tradition hör till ____.",
@@ -17045,6 +19531,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.c1.u09.cloze.09",
+   "lessonId": "sv.c1.u09.l06",
+   "unitId": "sv.c1.u09",
+   "type": "cloze",
+   "prompt": "Tolkningsbarhet och en rättviseprövning hör till varje ____ av modellen.",
+   "answer": "revision",
+   "base": "revision",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.c1.gram.u10.ex01",
    "lessonId": "sv.c1.u10.l05",
    "unitId": "sv.c1.u10",
@@ -17287,6 +19784,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.c1.u11.cloze.08",
+   "lessonId": "sv.c1.u11.l06",
+   "unitId": "sv.c1.u11",
+   "type": "cloze",
+   "prompt": "En ____ behöver en retorisk fråga, strukturmarkörer och en kort sammanfattning.",
+   "answer": "vederläggning",
+   "base": "vederläggning",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.c1.u12.exam.01",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
@@ -17423,8 +19931,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: متغير",
-   "answer": "variabel",
+   "prompt": "Skriv det svenska ordet för: متماسك",
+   "answer": "sammanhängande",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17434,8 +19942,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يبرر",
-   "answer": "rättfärdiga",
+   "prompt": "Skriv det svenska ordet för: حرية",
+   "answer": "frihet",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17445,8 +19953,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: قناعة",
-   "answer": "övertygelse",
+   "prompt": "Skriv det svenska ordet för: يتحمّل",
+   "answer": "tolerera",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17456,8 +19964,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: شركة شحن",
-   "answer": "bud",
+   "prompt": "Skriv det svenska ordet för: شكوى",
+   "answer": "klagomål",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17467,8 +19975,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: لفتة كرم",
-   "answer": "goodwillgest",
+   "prompt": "Skriv det svenska ordet för: مناقصة",
+   "answer": "upphandling",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17478,8 +19986,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يتهم",
-   "answer": "anklaga",
+   "prompt": "Skriv det svenska ordet för: يرفض",
+   "answer": "förkasta",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17489,8 +19997,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: وعليه",
-   "answer": "följaktligen — collide with u01 hence sv. Use sv \"i enlighet därmed\".",
+   "prompt": "Skriv det svenska ordet för: مبدئي",
+   "answer": "preliminär",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17500,8 +20008,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: معدل الحدوث",
-   "answer": "incidens",
+   "prompt": "Skriv det svenska ordet för: علاج",
+   "answer": "behandling",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17511,8 +20019,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مكمل غذائي",
-   "answer": "kosttillskott",
+   "prompt": "Skriv det svenska ordet för: اختراق علمي",
+   "answer": "genombrott",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17522,8 +20030,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: شخصية معارضة",
-   "answer": "motståndare",
+   "prompt": "Skriv det svenska ordet för: استرجاع",
+   "answer": "tillbakablick",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17533,8 +20041,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: انتماء",
-   "answer": "tillhörighet",
+   "prompt": "Skriv det svenska ordet för: فكرة أساسية",
+   "answer": "utgångspunkt",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17544,8 +20052,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: أجنبي",
-   "answer": "främmande",
+   "prompt": "Skriv det svenska ordet för: ثنائي اللغة",
+   "answer": "tvåspråkig",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17555,8 +20063,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يشتغل حد",
-   "answer": "driva med någon",
+   "prompt": "Skriv det svenska ordet för: يضحك على",
+   "answer": "skratta åt",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17566,8 +20074,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: إيماءة",
-   "answer": "gest",
+   "prompt": "Skriv det svenska ordet för: تعبير الوش",
+   "answer": "ansiktsuttryck",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17577,8 +20085,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تدقيق",
-   "answer": "revision",
+   "prompt": "Skriv det svenska ordet för: تنظيم",
+   "answer": "reglering",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17588,8 +20096,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: فلاندرز",
-   "answer": "Flandern",
+   "prompt": "Skriv det svenska ordet för: فنلندا",
+   "answer": "Finland",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17599,8 +20107,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: محافظ",
-   "answer": "konservativ",
+   "prompt": "Skriv det svenska ordet för: زيّ شعبي",
+   "answer": "folkdräkt",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17610,8 +20118,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: أولًا",
-   "answer": "först och främst",
+   "prompt": "Skriv det svenska ordet för: جدول أعمال",
+   "answer": "dagordning",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

@@ -81,7 +81,9 @@
     "nl.c1.u01.cloze.04",
     "nl.c1.u01.cloze.05",
     "nl.c1.u01.cloze.06",
-    "nl.c1.u01.cloze.07"
+    "nl.c1.u01.cloze.07",
+    "nl.c1.u01.cloze.08",
+    "nl.c1.u01.cloze.09"
    ],
    "recycleFrom": []
   },
@@ -115,7 +117,8 @@
     "nl.c1.u02.l03",
     "nl.c1.u02.l04",
     "nl.c1.u02.l05",
-    "nl.c1.u02.l06"
+    "nl.c1.u02.l06",
+    "nl.c1.u02.l07"
    ],
    "sharedUnitId": "u.c1.02",
    "exerciseIds": [
@@ -217,7 +220,8 @@
     "nl.c1.u04.l03",
     "nl.c1.u04.l04",
     "nl.c1.u04.l05",
-    "nl.c1.u04.l06"
+    "nl.c1.u04.l06",
+    "nl.c1.u04.l07"
    ],
    "sharedUnitId": "u.c1.04",
    "exerciseIds": [
@@ -284,7 +288,8 @@
     "nl.c1.u05.cloze.04",
     "nl.c1.u05.cloze.05",
     "nl.c1.u05.cloze.06",
-    "nl.c1.u05.cloze.07"
+    "nl.c1.u05.cloze.07",
+    "nl.c1.u05.cloze.08"
    ],
    "recycleFrom": [
     "nl.c1.u02",
@@ -376,7 +381,8 @@
     "nl.c1.u07.l03",
     "nl.c1.u07.l04",
     "nl.c1.u07.l05",
-    "nl.c1.u07.l06"
+    "nl.c1.u07.l06",
+    "nl.c1.u07.l07"
    ],
    "sharedUnitId": "u.c1.07",
    "exerciseIds": [
@@ -496,7 +502,8 @@
     "nl.c1.u09.cloze.05",
     "nl.c1.u09.cloze.06",
     "nl.c1.u09.cloze.07",
-    "nl.c1.u09.cloze.08"
+    "nl.c1.u09.cloze.08",
+    "nl.c1.u09.cloze.09"
    ],
    "recycleFrom": [
     "nl.c1.u06",
@@ -601,7 +608,8 @@
     "nl.c1.u11.cloze.04",
     "nl.c1.u11.cloze.05",
     "nl.c1.u11.cloze.06",
-    "nl.c1.u11.cloze.07"
+    "nl.c1.u11.cloze.07",
+    "nl.c1.u11.cloze.08"
    ],
    "recycleFrom": [
     "nl.c1.u08",
@@ -694,7 +702,11 @@
     "nl.c1.vocab.empirisch",
     "nl.c1.vocab.bevinding",
     "nl.c1.vocab.bron",
-    "nl.c1.vocab.benadering"
+    "nl.c1.vocab.benadering",
+    "nl.c1.vocab.enquete",
+    "nl.c1.vocab.kader",
+    "nl.c1.vocab.criterium",
+    "nl.c1.vocab.aanhalen"
    ]
   },
   {
@@ -707,10 +719,6 @@
     "ar": "اللغة الأكاديمية: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.enquete",
-    "nl.c1.vocab.kader",
-    "nl.c1.vocab.criterium",
-    "nl.c1.vocab.aanhalen",
     "nl.c1.vocab.parafraseren",
     "nl.c1.vocab.interpreteren",
     "nl.c1.vocab.beoordelen",
@@ -720,7 +728,14 @@
     "nl.c1.vocab.reikwijdte",
     "nl.c1.vocab.abstract",
     "nl.c1.vocab.bronvermelding",
-    "nl.c1.vocab.bibliografie"
+    "nl.c1.vocab.bibliografie",
+    "nl.c1.vocab.vaktijdschrift",
+    "nl.c1.vocab.publicatie",
+    "nl.c1.vocab.dataset",
+    "nl.c1.vocab.variabele",
+    "nl.c1.vocab.vertekening",
+    "nl.c1.vocab.betrouwbaarheid",
+    "nl.c1.vocab.geldigheid"
    ]
   },
   {
@@ -733,20 +748,23 @@
     "ar": "اللغة الأكاديمية: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.vaktijdschrift",
-    "nl.c1.vocab.publicatie",
-    "nl.c1.vocab.dataset",
-    "nl.c1.vocab.variabele",
-    "nl.c1.vocab.vertekening",
-    "nl.c1.vocab.betrouwbaarheid",
-    "nl.c1.vocab.geldigheid",
     "nl.c1.vocab.grondig",
     "nl.c1.vocab.coherent",
     "nl.c1.vocab.plausibel",
     "nl.c1.vocab.dubbelzinnig",
     "nl.c1.vocab.impliciet",
     "nl.c1.vocab.expliciet",
-    "nl.c1.vocab.objectief"
+    "nl.c1.vocab.objectief",
+    "nl.c1.vocab.subjectief",
+    "nl.c1.vocab.significant",
+    "nl.c1.vocab.marginaal",
+    "nl.c1.vocab.uitgebreid",
+    "nl.c1.vocab.desalniettemin",
+    "nl.c1.vocab.daarom",
+    "nl.c1.vocab.premisse",
+    "nl.c1.vocab.implicatie",
+    "nl.c1.vocab.plagiaat",
+    "nl.c1.vocab.parafrase"
    ]
   },
   {
@@ -759,20 +777,24 @@
     "ar": "اللغة الأكاديمية: كلمات 4"
    },
    "items": [
-    "nl.c1.vocab.subjectief",
-    "nl.c1.vocab.significant",
-    "nl.c1.vocab.marginaal",
-    "nl.c1.vocab.uitgebreid",
-    "nl.c1.vocab.desalniettemin",
-    "nl.c1.vocab.daarom",
-    "nl.c1.vocab.premisse",
-    "nl.c1.vocab.implicatie",
-    "nl.c1.vocab.plagiaat",
-    "nl.c1.vocab.parafrase",
     "nl.c1.vocab.literatuuroverzicht",
     "nl.c1.vocab.verwijzing",
     "nl.c1.vocab.diepgaand",
-    "nl.c1.vocab.sluitend"
+    "nl.c1.vocab.sluitend",
+    "nl.c1.vocab.dissertatie",
+    "nl.c1.vocab.peerreview",
+    "nl.c1.vocab.examinator",
+    "nl.c1.vocab.begeleider",
+    "nl.c1.vocab.colloquium",
+    "nl.c1.vocab.cijferlijst",
+    "nl.c1.vocab.bijlage",
+    "nl.c1.vocab.woordenlijst",
+    "nl.c1.vocab.preprint",
+    "nl.c1.vocab.monografie",
+    "nl.c1.vocab.beoordelen_2",
+    "nl.c1.vocab.errata",
+    "nl.c1.vocab.compendium",
+    "nl.c1.vocab.verhandeling"
    ]
   },
   {
@@ -809,7 +831,9 @@
     "nl.c1.sent.u01_04",
     "nl.c1.sent.u01_05",
     "nl.c1.sent.u01_06",
-    "nl.c1.sent.u01_07"
+    "nl.c1.sent.u01_07",
+    "nl.c1.sent.u01_08",
+    "nl.c1.sent.u01_09"
    ]
   },
   {
@@ -876,7 +900,21 @@
     "nl.c1.vocab.literatuuroverzicht",
     "nl.c1.vocab.verwijzing",
     "nl.c1.vocab.diepgaand",
-    "nl.c1.vocab.sluitend"
+    "nl.c1.vocab.sluitend",
+    "nl.c1.vocab.dissertatie",
+    "nl.c1.vocab.peerreview",
+    "nl.c1.vocab.examinator",
+    "nl.c1.vocab.begeleider",
+    "nl.c1.vocab.colloquium",
+    "nl.c1.vocab.cijferlijst",
+    "nl.c1.vocab.bijlage",
+    "nl.c1.vocab.woordenlijst",
+    "nl.c1.vocab.preprint",
+    "nl.c1.vocab.monografie",
+    "nl.c1.vocab.beoordelen_2",
+    "nl.c1.vocab.errata",
+    "nl.c1.vocab.compendium",
+    "nl.c1.vocab.verhandeling"
    ]
   },
   {
@@ -932,8 +970,7 @@
     "nl.c1.vocab.censuur",
     "nl.c1.vocab.noodbevoegdheden",
     "nl.c1.vocab.misbruik",
-    "nl.c1.vocab.waarborg",
-    "nl.c1.vocab.burger"
+    "nl.c1.vocab.waarborg"
    ]
   },
   {
@@ -946,6 +983,7 @@
     "ar": "الفلسفة والأخلاق: كلمات 3"
    },
    "items": [
+    "nl.c1.vocab.burger",
     "nl.c1.vocab.staat",
     "nl.c1.vocab.debat",
     "nl.c1.vocab.overtuiging",
@@ -960,15 +998,41 @@
     "nl.c1.vocab.wederzijds",
     "nl.c1.vocab.wellicht",
     "nl.c1.vocab.toch",
-    "nl.c1.vocab.daarmee",
-    "nl.c1.vocab.prikkel",
-    "nl.c1.vocab.handhaven_2"
+    "nl.c1.vocab.daarmee"
    ]
   },
   {
    "id": "nl.c1.u02.l04",
    "unitId": "nl.c1.u02",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Philosophy and ethics: words 4",
+    "ar": "الفلسفة والأخلاق: كلمات 4"
+   },
+   "items": [
+    "nl.c1.vocab.prikkel",
+    "nl.c1.vocab.handhaven_2",
+    "nl.c1.vocab.dwang",
+    "nl.c1.vocab.paternalisme",
+    "nl.c1.vocab.autonomie",
+    "nl.c1.vocab.solidariteit",
+    "nl.c1.vocab.klokkenluider",
+    "nl.c1.vocab.afwijking",
+    "nl.c1.vocab.gerechtelijk_bevel",
+    "nl.c1.vocab.wet",
+    "nl.c1.vocab.rechtsleer",
+    "nl.c1.vocab.kiesrecht_geven",
+    "nl.c1.vocab.willekeur",
+    "nl.c1.vocab.dwingend",
+    "nl.c1.vocab.legitimiteit",
+    "nl.c1.vocab.beoordelingsvrijheid"
+   ]
+  },
+  {
+   "id": "nl.c1.u02.l05",
+   "unitId": "nl.c1.u02",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Complex subordinate clauses",
@@ -984,9 +1048,9 @@
    ]
   },
   {
-   "id": "nl.c1.u02.l05",
+   "id": "nl.c1.u02.l06",
    "unitId": "nl.c1.u02",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: philosophy and ethics",
@@ -999,13 +1063,16 @@
     "nl.c1.sent.u02_04",
     "nl.c1.sent.u02_05",
     "nl.c1.sent.u02_06",
-    "nl.c1.sent.u02_07"
+    "nl.c1.sent.u02_07",
+    "nl.c1.sent.u02_08",
+    "nl.c1.sent.u02_09",
+    "nl.c1.sent.u02_10"
    ]
   },
   {
-   "id": "nl.c1.u02.l06",
+   "id": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1061,7 +1128,21 @@
     "nl.c1.vocab.toch",
     "nl.c1.vocab.daarmee",
     "nl.c1.vocab.prikkel",
-    "nl.c1.vocab.handhaven_2"
+    "nl.c1.vocab.handhaven_2",
+    "nl.c1.vocab.dwang",
+    "nl.c1.vocab.paternalisme",
+    "nl.c1.vocab.autonomie",
+    "nl.c1.vocab.solidariteit",
+    "nl.c1.vocab.klokkenluider",
+    "nl.c1.vocab.afwijking",
+    "nl.c1.vocab.gerechtelijk_bevel",
+    "nl.c1.vocab.wet",
+    "nl.c1.vocab.rechtsleer",
+    "nl.c1.vocab.kiesrecht_geven",
+    "nl.c1.vocab.willekeur",
+    "nl.c1.vocab.dwingend",
+    "nl.c1.vocab.legitimiteit",
+    "nl.c1.vocab.beoordelingsvrijheid"
    ]
   },
   {
@@ -1087,7 +1168,10 @@
     "nl.c1.vocab.gebrek",
     "nl.c1.vocab.compensatie",
     "nl.c1.vocab.escaleren",
-    "nl.c1.vocab.discrepantie"
+    "nl.c1.vocab.discrepantie",
+    "nl.c1.vocab.verzenden",
+    "nl.c1.vocab.koerier",
+    "nl.c1.vocab.achterstand"
    ]
   },
   {
@@ -1100,9 +1184,6 @@
     "ar": "لغة البيزنس: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.verzenden",
-    "nl.c1.vocab.koerier",
-    "nl.c1.vocab.achterstand",
     "nl.c1.vocab.clausule",
     "nl.c1.vocab.onderhandelen",
     "nl.c1.vocab.concessie",
@@ -1113,7 +1194,13 @@
     "nl.c1.vocab.boete",
     "nl.c1.vocab.bindend",
     "nl.c1.vocab.naleven",
-    "nl.c1.vocab.verplichting"
+    "nl.c1.vocab.verplichting",
+    "nl.c1.vocab.verslechteren",
+    "nl.c1.vocab.geruststellen",
+    "nl.c1.vocab.bespoedigen",
+    "nl.c1.vocab.gedeeltelijk",
+    "nl.c1.vocab.tekort",
+    "nl.c1.vocab.beschadigd"
    ]
   },
   {
@@ -1126,12 +1213,6 @@
     "ar": "لغة البيزنس: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.verslechteren",
-    "nl.c1.vocab.geruststellen",
-    "nl.c1.vocab.bespoedigen",
-    "nl.c1.vocab.gedeeltelijk",
-    "nl.c1.vocab.tekort",
-    "nl.c1.vocab.beschadigd",
     "nl.c1.vocab.vervanging",
     "nl.c1.vocab.voorkomend",
     "nl.c1.vocab.onaanvaardbaar",
@@ -1139,7 +1220,16 @@
     "nl.c1.vocab.verduidelijken",
     "nl.c1.vocab.navraag",
     "nl.c1.vocab.klantenbinding",
-    "nl.c1.vocab.accountmanager"
+    "nl.c1.vocab.accountmanager",
+    "nl.c1.vocab.aanbesteding",
+    "nl.c1.vocab.aansprakelijkheid",
+    "nl.c1.vocab.schikking",
+    "nl.c1.vocab.coulance",
+    "nl.c1.vocab.tekortkoming",
+    "nl.c1.vocab.zending",
+    "nl.c1.vocab.vertraging",
+    "nl.c1.vocab.dringend",
+    "nl.c1.vocab.terughoudendheid"
    ]
   },
   {
@@ -1152,20 +1242,23 @@
     "ar": "لغة البيزنس: كلمات 4"
    },
    "items": [
-    "nl.c1.vocab.aanbesteding",
-    "nl.c1.vocab.aansprakelijkheid",
-    "nl.c1.vocab.schikking",
-    "nl.c1.vocab.coulance",
-    "nl.c1.vocab.tekortkoming",
-    "nl.c1.vocab.zending",
-    "nl.c1.vocab.vertraging",
-    "nl.c1.vocab.dringend",
-    "nl.c1.vocab.terughoudendheid",
     "nl.c1.vocab.bedingen",
     "nl.c1.vocab.opzeggen",
     "nl.c1.vocab.oplossing",
     "nl.c1.vocab.kwijtschelding",
-    "nl.c1.vocab.opzet"
+    "nl.c1.vocab.opzet",
+    "nl.c1.vocab.schadeloosstelling",
+    "nl.c1.vocab.overmacht",
+    "nl.c1.vocab.arbitrage",
+    "nl.c1.vocab.contractbreuk",
+    "nl.c1.vocab.derdenrekening",
+    "nl.c1.vocab.inkoop",
+    "nl.c1.vocab.mijlpaal",
+    "nl.c1.vocab.voorafbetaling",
+    "nl.c1.vocab.opslagkosten",
+    "nl.c1.vocab.schadeloosstellen",
+    "nl.c1.vocab.novatie",
+    "nl.c1.vocab.terugvordering"
    ]
   },
   {
@@ -1202,7 +1295,10 @@
     "nl.c1.sent.u03_04",
     "nl.c1.sent.u03_05",
     "nl.c1.sent.u03_06",
-    "nl.c1.sent.u03_07"
+    "nl.c1.sent.u03_07",
+    "nl.c1.sent.u03_08",
+    "nl.c1.sent.u03_09",
+    "nl.c1.sent.u03_10"
    ]
   },
   {
@@ -1270,7 +1366,19 @@
     "nl.c1.vocab.opzeggen",
     "nl.c1.vocab.oplossing",
     "nl.c1.vocab.kwijtschelding",
-    "nl.c1.vocab.opzet"
+    "nl.c1.vocab.opzet",
+    "nl.c1.vocab.schadeloosstelling",
+    "nl.c1.vocab.overmacht",
+    "nl.c1.vocab.arbitrage",
+    "nl.c1.vocab.contractbreuk",
+    "nl.c1.vocab.derdenrekening",
+    "nl.c1.vocab.inkoop",
+    "nl.c1.vocab.mijlpaal",
+    "nl.c1.vocab.voorafbetaling",
+    "nl.c1.vocab.opslagkosten",
+    "nl.c1.vocab.schadeloosstellen",
+    "nl.c1.vocab.novatie",
+    "nl.c1.vocab.terugvordering"
    ]
   },
   {
@@ -1299,8 +1407,7 @@
     "nl.c1.vocab.top",
     "nl.c1.vocab.sanctie",
     "nl.c1.vocab.ratificeren",
-    "nl.c1.vocab.uitvoeren",
-    "nl.c1.vocab.aankondigen"
+    "nl.c1.vocab.uitvoeren"
    ]
   },
   {
@@ -1313,6 +1420,7 @@
     "ar": "السياسة والاتحاد الأوروبي: كلمات 2"
    },
    "items": [
+    "nl.c1.vocab.aankondigen",
     "nl.c1.vocab.veroordelen",
     "nl.c1.vocab.beschuldigen",
     "nl.c1.vocab.aftreden",
@@ -1328,9 +1436,7 @@
     "nl.c1.vocab.tarief",
     "nl.c1.vocab.subsidie",
     "nl.c1.vocab.begroting",
-    "nl.c1.vocab.deficit",
-    "nl.c1.vocab.inflatie",
-    "nl.c1.vocab.recessie"
+    "nl.c1.vocab.deficit"
    ]
   },
   {
@@ -1343,6 +1449,8 @@
     "ar": "السياسة والاتحاد الأوروبي: كلمات 3"
    },
    "items": [
+    "nl.c1.vocab.inflatie",
+    "nl.c1.vocab.recessie",
     "nl.c1.vocab.werkloosheid",
     "nl.c1.vocab.verordening",
     "nl.c1.vocab.richtlijn",
@@ -1357,16 +1465,42 @@
     "nl.c1.vocab.naar_verluidt",
     "nl.c1.vocab.met_name",
     "nl.c1.vocab.dienovereenkomstig",
-    "nl.c1.vocab.correspondent",
-    "nl.c1.vocab.kop",
-    "nl.c1.vocab.lek",
-    "nl.c1.vocab.briefing"
+    "nl.c1.vocab.correspondent"
    ]
   },
   {
    "id": "nl.c1.u04.l04",
    "unitId": "nl.c1.u04",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Politics and the EU: words 4",
+    "ar": "السياسة والاتحاد الأوروبي: كلمات 4"
+   },
+   "items": [
+    "nl.c1.vocab.kop",
+    "nl.c1.vocab.lek",
+    "nl.c1.vocab.briefing",
+    "nl.c1.vocab.bureaucratie",
+    "nl.c1.vocab.technocraat",
+    "nl.c1.vocab.kiezerskorps",
+    "nl.c1.vocab.mandaat",
+    "nl.c1.vocab.quorum",
+    "nl.c1.vocab.mededeling",
+    "nl.c1.vocab.protocol",
+    "nl.c1.vocab.gezant",
+    "nl.c1.vocab.blok",
+    "nl.c1.vocab.federalisme",
+    "nl.c1.vocab.subsidiariteit",
+    "nl.c1.vocab.fractie",
+    "nl.c1.vocab.stembusgang",
+    "nl.c1.vocab.zittende"
+   ]
+  },
+  {
+   "id": "nl.c1.u04.l05",
+   "unitId": "nl.c1.u04",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Reporting in the news",
@@ -1382,9 +1516,9 @@
    ]
   },
   {
-   "id": "nl.c1.u04.l05",
+   "id": "nl.c1.u04.l06",
    "unitId": "nl.c1.u04",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: politics and the eu",
@@ -1397,13 +1531,16 @@
     "nl.c1.sent.u04_04",
     "nl.c1.sent.u04_05",
     "nl.c1.sent.u04_06",
-    "nl.c1.sent.u04_07"
+    "nl.c1.sent.u04_07",
+    "nl.c1.sent.u04_08",
+    "nl.c1.sent.u04_09",
+    "nl.c1.sent.u04_10"
    ]
   },
   {
-   "id": "nl.c1.u04.l06",
+   "id": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1463,7 +1600,21 @@
     "nl.c1.vocab.correspondent",
     "nl.c1.vocab.kop",
     "nl.c1.vocab.lek",
-    "nl.c1.vocab.briefing"
+    "nl.c1.vocab.briefing",
+    "nl.c1.vocab.bureaucratie",
+    "nl.c1.vocab.technocraat",
+    "nl.c1.vocab.kiezerskorps",
+    "nl.c1.vocab.mandaat",
+    "nl.c1.vocab.quorum",
+    "nl.c1.vocab.mededeling",
+    "nl.c1.vocab.protocol",
+    "nl.c1.vocab.gezant",
+    "nl.c1.vocab.blok",
+    "nl.c1.vocab.federalisme",
+    "nl.c1.vocab.subsidiariteit",
+    "nl.c1.vocab.fractie",
+    "nl.c1.vocab.stembusgang",
+    "nl.c1.vocab.zittende"
    ]
   },
   {
@@ -1489,7 +1640,8 @@
     "nl.c1.vocab.dosis",
     "nl.c1.vocab.behandeling",
     "nl.c1.vocab.symptoom",
-    "nl.c1.vocab.diagnose"
+    "nl.c1.vocab.diagnose",
+    "nl.c1.vocab.therapie"
    ]
   },
   {
@@ -1502,7 +1654,6 @@
     "ar": "تبسيط العلوم: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.therapie",
     "nl.c1.vocab.vaccin",
     "nl.c1.vocab.immuun",
     "nl.c1.vocab.infectie",
@@ -1516,7 +1667,9 @@
     "nl.c1.vocab.incidentie",
     "nl.c1.vocab.risicofactor",
     "nl.c1.vocab.leefstijl",
-    "nl.c1.vocab.voeding"
+    "nl.c1.vocab.voeding",
+    "nl.c1.vocab.obesitas",
+    "nl.c1.vocab.stofwisseling"
    ]
   },
   {
@@ -1529,8 +1682,6 @@
     "ar": "تبسيط العلوم: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.obesitas",
-    "nl.c1.vocab.stofwisseling",
     "nl.c1.vocab.genetisch",
     "nl.c1.vocab.erfelijk",
     "nl.c1.vocab.blootstelling",
@@ -1542,7 +1693,11 @@
     "nl.c1.vocab.stress",
     "nl.c1.vocab.burn_out",
     "nl.c1.vocab.slapeloosheid",
-    "nl.c1.vocab.zittend"
+    "nl.c1.vocab.zittend",
+    "nl.c1.vocab.evidencebased",
+    "nl.c1.vocab.repliceren",
+    "nl.c1.vocab.mechanisme",
+    "nl.c1.vocab.doorbraak"
    ]
   },
   {
@@ -1555,10 +1710,6 @@
     "ar": "تبسيط العلوم: كلمات 4"
    },
    "items": [
-    "nl.c1.vocab.evidencebased",
-    "nl.c1.vocab.repliceren",
-    "nl.c1.vocab.mechanisme",
-    "nl.c1.vocab.doorbraak",
     "nl.c1.vocab.onbeslist",
     "nl.c1.vocab.veelbelovend",
     "nl.c1.vocab.schadelijk",
@@ -1569,7 +1720,12 @@
     "nl.c1.vocab.dieet",
     "nl.c1.vocab.supplement",
     "nl.c1.vocab.klinisch",
-    "nl.c1.vocab.dosering"
+    "nl.c1.vocab.dosering",
+    "nl.c1.vocab.immunisatie",
+    "nl.c1.vocab.ziekteverwekker",
+    "nl.c1.vocab.prevalentie",
+    "nl.c1.vocab.profylaxe",
+    "nl.c1.vocab.triage"
    ]
   },
   {
@@ -1607,7 +1763,8 @@
     "nl.c1.sent.u05_05",
     "nl.c1.sent.u05_06",
     "nl.c1.sent.u05_07",
-    "nl.c1.sent.u05_08"
+    "nl.c1.sent.u05_08",
+    "nl.c1.sent.u05_09"
    ]
   },
   {
@@ -1677,7 +1834,12 @@
     "nl.c1.vocab.dieet",
     "nl.c1.vocab.supplement",
     "nl.c1.vocab.klinisch",
-    "nl.c1.vocab.dosering"
+    "nl.c1.vocab.dosering",
+    "nl.c1.vocab.immunisatie",
+    "nl.c1.vocab.ziekteverwekker",
+    "nl.c1.vocab.prevalentie",
+    "nl.c1.vocab.profylaxe",
+    "nl.c1.vocab.triage"
    ]
   },
   {
@@ -1703,7 +1865,8 @@
     "nl.c1.vocab.scenario",
     "nl.c1.vocab.cast",
     "nl.c1.vocab.shot",
-    "nl.c1.vocab.soundtrack"
+    "nl.c1.vocab.soundtrack",
+    "nl.c1.vocab.camerawerk"
    ]
   },
   {
@@ -1716,7 +1879,6 @@
     "ar": "الأدب والسينما: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.camerawerk",
     "nl.c1.vocab.montage",
     "nl.c1.vocab.vertelstem",
     "nl.c1.vocab.dialoog",
@@ -1729,7 +1891,9 @@
     "nl.c1.vocab.nasynchronisatie",
     "nl.c1.vocab.vertolking",
     "nl.c1.vocab.personage",
-    "nl.c1.vocab.tegenspeler"
+    "nl.c1.vocab.tegenspeler",
+    "nl.c1.vocab.nuance",
+    "nl.c1.vocab.meeslepend"
    ]
   },
   {
@@ -1742,8 +1906,6 @@
     "ar": "الأدب والسينما: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.nuance",
-    "nl.c1.vocab.meeslepend",
     "nl.c1.vocab.langdradig",
     "nl.c1.vocab.overschat",
     "nl.c1.vocab.cliche",
@@ -1755,7 +1917,10 @@
     "nl.c1.vocab.levendig",
     "nl.c1.vocab.troosteloos",
     "nl.c1.vocab.sfeervol",
-    "nl.c1.vocab.geprezen"
+    "nl.c1.vocab.geprezen",
+    "nl.c1.vocab.bioscoopopbrengst",
+    "nl.c1.vocab.premiere",
+    "nl.c1.vocab.festival"
    ]
   },
   {
@@ -1768,9 +1933,6 @@
     "ar": "الأدب والسينما: كلمات 4"
    },
    "items": [
-    "nl.c1.vocab.bioscoopopbrengst",
-    "nl.c1.vocab.premiere",
-    "nl.c1.vocab.festival",
     "nl.c1.vocab.jury",
     "nl.c1.vocab.verfilming",
     "nl.c1.vocab.remake",
@@ -1781,7 +1943,12 @@
     "nl.c1.vocab.scenarioschrijver",
     "nl.c1.vocab.uitgangspunt",
     "nl.c1.vocab.symboliek",
-    "nl.c1.vocab.realisme"
+    "nl.c1.vocab.realisme",
+    "nl.c1.vocab.leidmotief",
+    "nl.c1.vocab.enscenering",
+    "nl.c1.vocab.episodisch",
+    "nl.c1.vocab.neorealisme",
+    "nl.c1.vocab.retrospectieve"
    ]
   },
   {
@@ -1819,7 +1986,9 @@
     "nl.c1.sent.u06_05",
     "nl.c1.sent.u06_06",
     "nl.c1.sent.u06_07",
-    "nl.c1.sent.u06_08"
+    "nl.c1.sent.u06_08",
+    "nl.c1.sent.u06_09",
+    "nl.c1.sent.u06_10"
    ]
   },
   {
@@ -1887,7 +2056,12 @@
     "nl.c1.vocab.scenarioschrijver",
     "nl.c1.vocab.uitgangspunt",
     "nl.c1.vocab.symboliek",
-    "nl.c1.vocab.realisme"
+    "nl.c1.vocab.realisme",
+    "nl.c1.vocab.leidmotief",
+    "nl.c1.vocab.enscenering",
+    "nl.c1.vocab.episodisch",
+    "nl.c1.vocab.neorealisme",
+    "nl.c1.vocab.retrospectieve"
    ]
   },
   {
@@ -1913,10 +2087,7 @@
     "nl.c1.vocab.ballingschap",
     "nl.c1.vocab.diaspora",
     "nl.c1.vocab.nostalgie",
-    "nl.c1.vocab.wortels",
-    "nl.c1.vocab.erfenis",
-    "nl.c1.vocab.assimileren",
-    "nl.c1.vocab.immigrant"
+    "nl.c1.vocab.wortels"
    ]
   },
   {
@@ -1929,6 +2100,9 @@
     "ar": "الهجرة والهوية: كلمات 2"
    },
    "items": [
+    "nl.c1.vocab.erfenis",
+    "nl.c1.vocab.assimileren",
+    "nl.c1.vocab.immigrant",
     "nl.c1.vocab.tweede_generatie",
     "nl.c1.vocab.dubbele_nationaliteit",
     "nl.c1.vocab.verlangen",
@@ -1939,13 +2113,7 @@
     "nl.c1.vocab.zich_vestigen",
     "nl.c1.vocab.tijdelijk",
     "nl.c1.vocab.geworteld",
-    "nl.c1.vocab.tweetalig",
-    "nl.c1.vocab.moedertaalspreker",
-    "nl.c1.vocab.moedertaal",
-    "nl.c1.vocab.van_taal_wisselen",
-    "nl.c1.vocab.buitenlands",
-    "nl.c1.vocab.vertrouwd",
-    "nl.c1.vocab.vervreemd"
+    "nl.c1.vocab.tweetalig"
    ]
   },
   {
@@ -1958,6 +2126,12 @@
     "ar": "الهجرة والهوية: كلمات 3"
    },
    "items": [
+    "nl.c1.vocab.moedertaalspreker",
+    "nl.c1.vocab.moedertaal",
+    "nl.c1.vocab.van_taal_wisselen",
+    "nl.c1.vocab.buitenlands",
+    "nl.c1.vocab.vertrouwd",
+    "nl.c1.vocab.vervreemd",
     "nl.c1.vocab.binding",
     "nl.c1.vocab.ontworteld",
     "nl.c1.vocab.terugkeerder",
@@ -1965,7 +2139,19 @@
     "nl.c1.vocab.vergunning",
     "nl.c1.vocab.staatsburgerschap",
     "nl.c1.vocab.naturaliseren",
-    "nl.c1.vocab.uitzetten",
+    "nl.c1.vocab.uitzetten"
+   ]
+  },
+  {
+   "id": "nl.c1.u07.l04",
+   "unitId": "nl.c1.u07",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Migration and identity: words 4",
+    "ar": "الهجرة والهوية: كلمات 4"
+   },
+   "items": [
     "nl.c1.vocab.discriminatie",
     "nl.c1.vocab.vooroordeel",
     "nl.c1.vocab.stereotype",
@@ -1975,13 +2161,18 @@
     "nl.c1.vocab.bitterzoet",
     "nl.c1.vocab.voorouder",
     "nl.c1.vocab.traditie",
-    "nl.c1.vocab.gewoonte"
+    "nl.c1.vocab.gewoonte",
+    "nl.c1.vocab.etnografie",
+    "nl.c1.vocab.met_koppelteken",
+    "nl.c1.vocab.assimilationistisch",
+    "nl.c1.vocab.transnationaal",
+    "nl.c1.vocab.tweede_thuisland"
    ]
   },
   {
-   "id": "nl.c1.u07.l04",
+   "id": "nl.c1.u07.l05",
    "unitId": "nl.c1.u07",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Advanced connectors",
@@ -1997,9 +2188,9 @@
    ]
   },
   {
-   "id": "nl.c1.u07.l05",
+   "id": "nl.c1.u07.l06",
    "unitId": "nl.c1.u07",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: migration and identity",
@@ -2013,13 +2204,15 @@
     "nl.c1.sent.u07_05",
     "nl.c1.sent.u07_06",
     "nl.c1.sent.u07_07",
-    "nl.c1.sent.u07_08"
+    "nl.c1.sent.u07_08",
+    "nl.c1.sent.u07_09",
+    "nl.c1.sent.u07_10"
    ]
   },
   {
-   "id": "nl.c1.u07.l06",
+   "id": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 7 review",
@@ -2077,7 +2270,12 @@
     "nl.c1.vocab.bitterzoet",
     "nl.c1.vocab.voorouder",
     "nl.c1.vocab.traditie",
-    "nl.c1.vocab.gewoonte"
+    "nl.c1.vocab.gewoonte",
+    "nl.c1.vocab.etnografie",
+    "nl.c1.vocab.met_koppelteken",
+    "nl.c1.vocab.assimilationistisch",
+    "nl.c1.vocab.transnationaal",
+    "nl.c1.vocab.tweede_thuisland"
    ]
   },
   {
@@ -2105,7 +2303,9 @@
     "nl.c1.vocab.geplaag",
     "nl.c1.vocab.spot",
     "nl.c1.vocab.gene",
-    "nl.c1.vocab.ongemakkelijk"
+    "nl.c1.vocab.ongemakkelijk",
+    "nl.c1.vocab.blozen",
+    "nl.c1.vocab.verkeerd_begrijpen"
    ]
   },
   {
@@ -2118,8 +2318,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.blozen",
-    "nl.c1.vocab.verkeerd_begrijpen",
     "nl.c1.vocab.verkeerd_vertalen",
     "nl.c1.vocab.letterlijk",
     "nl.c1.vocab.figuurlijk",
@@ -2133,7 +2331,11 @@
     "nl.c1.vocab.zelfspot",
     "nl.c1.vocab.belediging",
     "nl.c1.vocab.taboe",
-    "nl.c1.vocab.tactvol"
+    "nl.c1.vocab.tactvol",
+    "nl.c1.vocab.faux_pas",
+    "nl.c1.vocab.anekdote",
+    "nl.c1.vocab.komisch",
+    "nl.c1.vocab.droog"
    ]
   },
   {
@@ -2146,10 +2348,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.faux_pas",
-    "nl.c1.vocab.anekdote",
-    "nl.c1.vocab.komisch",
-    "nl.c1.vocab.droog",
     "nl.c1.vocab.overdrijving",
     "nl.c1.vocab.understatement",
     "nl.c1.vocab.nadoen",
@@ -2162,7 +2360,12 @@
     "nl.c1.vocab.weglachen",
     "nl.c1.vocab.ongemakkelijke_stilte",
     "nl.c1.vocab.onzin",
-    "nl.c1.vocab.kwinkslag"
+    "nl.c1.vocab.kwinkslag",
+    "nl.c1.vocab.dubbelzinnigheid_2",
+    "nl.c1.vocab.klucht",
+    "nl.c1.vocab.satire",
+    "nl.c1.vocab.hekeldicht",
+    "nl.c1.vocab.lichtzinnigheid"
    ]
   },
   {
@@ -2200,7 +2403,9 @@
     "nl.c1.sent.u08_05",
     "nl.c1.sent.u08_06",
     "nl.c1.sent.u08_07",
-    "nl.c1.sent.u08_08"
+    "nl.c1.sent.u08_08",
+    "nl.c1.sent.u08_09",
+    "nl.c1.sent.u08_10"
    ]
   },
   {
@@ -2261,7 +2466,12 @@
     "nl.c1.vocab.weglachen",
     "nl.c1.vocab.ongemakkelijke_stilte",
     "nl.c1.vocab.onzin",
-    "nl.c1.vocab.kwinkslag"
+    "nl.c1.vocab.kwinkslag",
+    "nl.c1.vocab.dubbelzinnigheid_2",
+    "nl.c1.vocab.klucht",
+    "nl.c1.vocab.satire",
+    "nl.c1.vocab.hekeldicht",
+    "nl.c1.vocab.lichtzinnigheid"
    ]
   },
   {
@@ -2289,7 +2499,8 @@
     "nl.c1.vocab.profilering",
     "nl.c1.vocab.kredietscore",
     "nl.c1.vocab.lening",
-    "nl.c1.vocab.sollicitant"
+    "nl.c1.vocab.sollicitant",
+    "nl.c1.vocab.werving"
    ]
   },
   {
@@ -2302,7 +2513,6 @@
     "ar": "التكنولوجيا والأخلاق: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.werving",
     "nl.c1.vocab.shortlist",
     "nl.c1.vocab.algoritmische_vertekening",
     "nl.c1.vocab.verantwoordingsplicht",
@@ -2317,7 +2527,10 @@
     "nl.c1.vocab.geinformeerde_toestemming",
     "nl.c1.vocab.anonymiseren",
     "nl.c1.vocab.verantwoordelijkheidskloof",
-    "nl.c1.vocab.fairnesscontrole"
+    "nl.c1.vocab.fairnesscontrole",
+    "nl.c1.vocab.uitlegbaar",
+    "nl.c1.vocab.traceerbaar",
+    "nl.c1.vocab.een_model_inzetten"
    ]
   },
   {
@@ -2330,9 +2543,6 @@
     "ar": "التكنولوجيا والأخلاق: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.uitlegbaar",
-    "nl.c1.vocab.traceerbaar",
-    "nl.c1.vocab.een_model_inzetten",
     "nl.c1.vocab.schaalbaar",
     "nl.c1.vocab.onvoorzien",
     "nl.c1.vocab.mitigeren",
@@ -2345,7 +2555,12 @@
     "nl.c1.vocab.inherent",
     "nl.c1.vocab.systemisch",
     "nl.c1.vocab.toestemming_intrekken",
-    "nl.c1.vocab.sollicitatie"
+    "nl.c1.vocab.sollicitatie",
+    "nl.c1.vocab.interpreteerbaarheid",
+    "nl.c1.vocab.dataset_2",
+    "nl.c1.vocab.fijn_afstellen",
+    "nl.c1.vocab.maatstaf",
+    "nl.c1.vocab.hallucinatie"
    ]
   },
   {
@@ -2383,7 +2598,8 @@
     "nl.c1.sent.u09_05",
     "nl.c1.sent.u09_06",
     "nl.c1.sent.u09_07",
-    "nl.c1.sent.u09_08"
+    "nl.c1.sent.u09_08",
+    "nl.c1.sent.u09_09"
    ]
   },
   {
@@ -2443,7 +2659,12 @@
     "nl.c1.vocab.inherent",
     "nl.c1.vocab.systemisch",
     "nl.c1.vocab.toestemming_intrekken",
-    "nl.c1.vocab.sollicitatie"
+    "nl.c1.vocab.sollicitatie",
+    "nl.c1.vocab.interpreteerbaarheid",
+    "nl.c1.vocab.dataset_2",
+    "nl.c1.vocab.fijn_afstellen",
+    "nl.c1.vocab.maatstaf",
+    "nl.c1.vocab.hallucinatie"
    ]
   },
   {
@@ -2469,7 +2690,8 @@
     "nl.c1.vocab.provinciaal",
     "nl.c1.vocab.stedelijk",
     "nl.c1.vocab.landelijk",
-    "nl.c1.vocab.buitenwijken"
+    "nl.c1.vocab.buitenwijken",
+    "nl.c1.vocab.gemeente"
    ]
   },
   {
@@ -2482,7 +2704,6 @@
     "ar": "اللهجات المحلية: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.gemeente",
     "nl.c1.vocab.provincie",
     "nl.c1.vocab.rivaliteit",
     "nl.c1.vocab.streekgerecht",
@@ -2495,7 +2716,10 @@
     "nl.c1.vocab.infrastructuur",
     "nl.c1.vocab.vervoersnetwerk",
     "nl.c1.vocab.snelweg",
-    "nl.c1.vocab.ritprijs"
+    "nl.c1.vocab.ritprijs",
+    "nl.c1.vocab.dienstregeling",
+    "nl.c1.vocab.stiptheid",
+    "nl.c1.vocab.mentaliteit"
    ]
   },
   {
@@ -2508,9 +2732,6 @@
     "ar": "اللهجات المحلية: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.dienstregeling",
-    "nl.c1.vocab.stiptheid",
-    "nl.c1.vocab.mentaliteit",
     "nl.c1.vocab.gastvrijheid",
     "nl.c1.vocab.conservatief",
     "nl.c1.vocab.vooruitstrevend",
@@ -2521,7 +2742,11 @@
     "nl.c1.vocab.klederdracht",
     "nl.c1.vocab.ambacht",
     "nl.c1.vocab.brouwerij",
-    "nl.c1.vocab.kustlijn"
+    "nl.c1.vocab.kustlijn",
+    "nl.c1.vocab.gebergte",
+    "nl.c1.vocab.laagland",
+    "nl.c1.vocab.klimaatzone",
+    "nl.c1.vocab.uitgesproken"
    ]
   },
   {
@@ -2534,10 +2759,6 @@
     "ar": "اللهجات المحلية: كلمات 4"
    },
    "items": [
-    "nl.c1.vocab.gebergte",
-    "nl.c1.vocab.laagland",
-    "nl.c1.vocab.klimaatzone",
-    "nl.c1.vocab.uitgesproken",
     "nl.c1.vocab.eigenaardig",
     "nl.c1.vocab.heersen",
     "nl.c1.vocab.verschillen",
@@ -2548,7 +2769,12 @@
     "nl.c1.vocab.streekdialect",
     "nl.c1.vocab.misvatting",
     "nl.c1.vocab.tegenhanger",
-    "nl.c1.vocab.zich_aanpassen"
+    "nl.c1.vocab.zich_aanpassen",
+    "nl.c1.vocab.dialect",
+    "nl.c1.vocab.parochie",
+    "nl.c1.vocab.marktstad",
+    "nl.c1.vocab.hoogland",
+    "nl.c1.vocab.kust"
    ]
   },
   {
@@ -2585,7 +2811,10 @@
     "nl.c1.sent.u10_04",
     "nl.c1.sent.u10_05",
     "nl.c1.sent.u10_06",
-    "nl.c1.sent.u10_07"
+    "nl.c1.sent.u10_07",
+    "nl.c1.sent.u10_08",
+    "nl.c1.sent.u10_09",
+    "nl.c1.sent.u10_10"
    ]
   },
   {
@@ -2654,7 +2883,12 @@
     "nl.c1.vocab.streekdialect",
     "nl.c1.vocab.misvatting",
     "nl.c1.vocab.tegenhanger",
-    "nl.c1.vocab.zich_aanpassen"
+    "nl.c1.vocab.zich_aanpassen",
+    "nl.c1.vocab.dialect",
+    "nl.c1.vocab.parochie",
+    "nl.c1.vocab.marktstad",
+    "nl.c1.vocab.hoogland",
+    "nl.c1.vocab.kust"
    ]
   },
   {
@@ -2682,7 +2916,8 @@
     "nl.c1.vocab.handout",
     "nl.c1.vocab.grafiek",
     "nl.c1.vocab.trend",
-    "nl.c1.vocab.prognose"
+    "nl.c1.vocab.prognose",
+    "nl.c1.vocab.schatting"
    ]
   },
   {
@@ -2695,7 +2930,6 @@
     "ar": "العرض والمناظرة: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.schatting",
     "nl.c1.vocab.overgang",
     "nl.c1.vocab.structureren",
     "nl.c1.vocab.betrekken",
@@ -2710,7 +2944,9 @@
     "nl.c1.vocab.oefenen",
     "nl.c1.vocab.timing",
     "nl.c1.vocab.uitlopen",
-    "nl.c1.vocab.oogcontact"
+    "nl.c1.vocab.oogcontact",
+    "nl.c1.vocab.lichaamstaal",
+    "nl.c1.vocab.zelfvertrouwen"
    ]
   },
   {
@@ -2723,8 +2959,6 @@
     "ar": "العرض والمناظرة: كلمات 3"
    },
    "items": [
-    "nl.c1.vocab.lichaamstaal",
-    "nl.c1.vocab.zelfvertrouwen",
     "nl.c1.vocab.plankenkoorts",
     "nl.c1.vocab.applaus",
     "nl.c1.vocab.afronden",
@@ -2738,7 +2972,11 @@
     "nl.c1.vocab.helderheid",
     "nl.c1.vocab.slotdia",
     "nl.c1.vocab.vragenronde",
-    "nl.c1.vocab.vragen_beantwoorden"
+    "nl.c1.vocab.vragen_beantwoorden",
+    "nl.c1.vocab.weerlegging",
+    "nl.c1.vocab.opening",
+    "nl.c1.vocab.retorische_vraag",
+    "nl.c1.vocab.structuurwoorden"
    ]
   },
   {
@@ -2775,7 +3013,8 @@
     "nl.c1.sent.u11_04",
     "nl.c1.sent.u11_05",
     "nl.c1.sent.u11_06",
-    "nl.c1.sent.u11_07"
+    "nl.c1.sent.u11_07",
+    "nl.c1.sent.u11_08"
    ]
   },
   {
@@ -2835,7 +3074,11 @@
     "nl.c1.vocab.helderheid",
     "nl.c1.vocab.slotdia",
     "nl.c1.vocab.vragenronde",
-    "nl.c1.vocab.vragen_beantwoorden"
+    "nl.c1.vocab.vragen_beantwoorden",
+    "nl.c1.vocab.weerlegging",
+    "nl.c1.vocab.opening",
+    "nl.c1.vocab.retorische_vraag",
+    "nl.c1.vocab.structuurwoorden"
    ]
   },
   {
@@ -2849,35 +3092,35 @@
    },
    "items": [
     "nl.c1.vocab.scriptie",
-    "nl.c1.vocab.beoordelen",
-    "nl.c1.vocab.impliciet",
-    "nl.c1.vocab.geweten",
-    "nl.c1.vocab.beschermen",
-    "nl.c1.vocab.terughoudend",
-    "nl.c1.vocab.garantie",
-    "nl.c1.vocab.verslechteren",
-    "nl.c1.vocab.zending",
-    "nl.c1.vocab.wijziging",
-    "nl.c1.vocab.asiel",
-    "nl.c1.vocab.met_name",
-    "nl.c1.vocab.diagnose",
-    "nl.c1.vocab.erfelijk",
-    "nl.c1.vocab.additief",
-    "nl.c1.vocab.shot",
-    "nl.c1.vocab.overschat",
-    "nl.c1.vocab.montage_2",
-    "nl.c1.vocab.wortels",
-    "nl.c1.vocab.vertrouwd",
-    "nl.c1.vocab.gewoonte",
-    "nl.c1.vocab.verkeerd_vertalen",
-    "nl.c1.vocab.understatement",
-    "nl.c1.vocab.transparant",
-    "nl.c1.vocab.blackbox",
-    "nl.c1.vocab.systemisch",
-    "nl.c1.vocab.rivaliteit",
-    "nl.c1.vocab.vroom",
-    "nl.c1.vocab.misvatting",
-    "nl.c1.vocab.schatting"
+    "nl.c1.vocab.schetsen",
+    "nl.c1.vocab.uitgebreid",
+    "nl.c1.vocab.errata",
+    "nl.c1.vocab.evenwicht",
+    "nl.c1.vocab.onvermijdelijk",
+    "nl.c1.vocab.beoordelingsvrijheid",
+    "nl.c1.vocab.verhelpen",
+    "nl.c1.vocab.aansprakelijkheid",
+    "nl.c1.vocab.schadeloosstellen",
+    "nl.c1.vocab.beschuldigen",
+    "nl.c1.vocab.neutraal",
+    "nl.c1.vocab.federalisme",
+    "nl.c1.vocab.infectie",
+    "nl.c1.vocab.stress",
+    "nl.c1.vocab.profylaxe",
+    "nl.c1.vocab.genre",
+    "nl.c1.vocab.bioscoopopbrengst",
+    "nl.c1.vocab.integratie",
+    "nl.c1.vocab.tijdelijk",
+    "nl.c1.vocab.hybride",
+    "nl.c1.vocab.geplaag",
+    "nl.c1.vocab.komisch",
+    "nl.c1.vocab.algoritme",
+    "nl.c1.vocab.onbedoeld",
+    "nl.c1.vocab.toestemming_intrekken",
+    "nl.c1.vocab.provincie",
+    "nl.c1.vocab.volks",
+    "nl.c1.vocab.marktstad",
+    "nl.c1.vocab.betrekken"
    ]
   },
   {
@@ -3996,6 +4239,286 @@
    "audioId": "nl.c1.vocab.sluitend.audio"
   },
   {
+   "id": "nl.c1.vocab.dissertatie",
+   "lemma": "dissertatie",
+   "article": "de",
+   "plural": "dissertaties",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسالة دكتوراه",
+    "en": "doctoral dissertation"
+   },
+   "conceptId": "c.c1.dissertation",
+   "sentenceIds": [
+    "nl.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.dissertatie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.peerreview",
+   "lemma": "peerreview",
+   "article": "de",
+   "plural": "peerreviews",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحكيم علمي",
+    "en": "peer review"
+   },
+   "conceptId": "c.c1.peer_review",
+   "sentenceIds": [
+    "nl.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.peerreview.audio"
+  },
+  {
+   "id": "nl.c1.vocab.examinator",
+   "lemma": "examinator",
+   "article": "de",
+   "plural": "examinatoren",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتحن",
+    "en": "examiner"
+   },
+   "conceptId": "c.c1.examiner",
+   "sentenceIds": [
+    "nl.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.examinator.audio"
+  },
+  {
+   "id": "nl.c1.vocab.begeleider",
+   "lemma": "begeleider",
+   "article": "de",
+   "plural": "begeleiders",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشرف أكاديمي",
+    "en": "academic supervisor"
+   },
+   "conceptId": "c.c1.supervisor",
+   "sentenceIds": [
+    "nl.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.begeleider.audio"
+  },
+  {
+   "id": "nl.c1.vocab.colloquium",
+   "lemma": "colloquium",
+   "article": "het",
+   "plural": "colloquia",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ندوة علمية",
+    "en": "colloquium"
+   },
+   "conceptId": "c.c1.colloquium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.colloquium.audio"
+  },
+  {
+   "id": "nl.c1.vocab.cijferlijst",
+   "lemma": "cijferlijst",
+   "article": "de",
+   "plural": "cijferlijsten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيان درجات",
+    "en": "academic transcript"
+   },
+   "conceptId": "c.c1.transcript",
+   "sentenceIds": [
+    "nl.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.cijferlijst.audio"
+  },
+  {
+   "id": "nl.c1.vocab.bijlage",
+   "lemma": "bijlage",
+   "article": "de",
+   "plural": "bijlagen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملحق",
+    "en": "appendix"
+   },
+   "conceptId": "c.c1.appendix",
+   "sentenceIds": [
+    "nl.c1.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.bijlage.audio"
+  },
+  {
+   "id": "nl.c1.vocab.woordenlijst",
+   "lemma": "woordenlijst",
+   "article": "de",
+   "plural": "woordenlijsten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة مصطلحات",
+    "en": "glossary"
+   },
+   "conceptId": "c.c1.glossary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.woordenlijst.audio"
+  },
+  {
+   "id": "nl.c1.vocab.preprint",
+   "lemma": "preprint",
+   "article": "de",
+   "plural": "preprints",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسخة أولية للبحث",
+    "en": "preprint"
+   },
+   "conceptId": "c.c1.preprint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.preprint.audio"
+  },
+  {
+   "id": "nl.c1.vocab.monografie",
+   "lemma": "monografie",
+   "article": "de",
+   "plural": "monografieën",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة مفصلة",
+    "en": "monograph"
+   },
+   "conceptId": "c.c1.monograph",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.monografie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.beoordelen_2",
+   "lemma": "beoordelen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحكّم بحثًا",
+    "en": "to referee a paper"
+   },
+   "conceptId": "c.c1.referee_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.beoordelen_2.audio"
+  },
+  {
+   "id": "nl.c1.vocab.errata",
+   "lemma": "errata",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تصحيح خطأ في بحث",
+    "en": "erratum"
+   },
+   "conceptId": "c.c1.erratum",
+   "sentenceIds": [
+    "nl.c1.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.errata.audio"
+  },
+  {
+   "id": "nl.c1.vocab.compendium",
+   "lemma": "compendium",
+   "article": "het",
+   "plural": "compendia",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجموعة مختصرة",
+    "en": "compendium"
+   },
+   "conceptId": "c.c1.compendium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.compendium.audio"
+  },
+  {
+   "id": "nl.c1.vocab.verhandeling",
+   "lemma": "verhandeling",
+   "article": "de",
+   "plural": "verhandelingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أطروحة مطولة",
+    "en": "treatise"
+   },
+   "conceptId": "c.c1.treatise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "nl.c1.vocab.verhandeling.audio"
+  },
+  {
    "id": "nl.c1.vocab.moreel",
    "lemma": "moreel",
    "article": null,
@@ -4031,7 +4554,8 @@
    "conceptId": "c.c1.freedom",
    "sentenceIds": [
     "nl.c1.sent.u02_02",
-    "nl.c1.sent.u02_04"
+    "nl.c1.sent.u02_04",
+    "nl.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4114,7 +4638,8 @@
    "conceptId": "c.c1.justify",
    "sentenceIds": [
     "nl.c1.sent.u02_01",
-    "nl.c1.sent.u02_05"
+    "nl.c1.sent.u02_05",
+    "nl.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4213,7 +4738,8 @@
    },
    "conceptId": "c.c1.security",
    "sentenceIds": [
-    "nl.c1.sent.u02_04"
+    "nl.c1.sent.u02_04",
+    "nl.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4329,7 +4855,8 @@
    },
    "conceptId": "c.c1.proportionate",
    "sentenceIds": [
-    "nl.c1.sent.u02_04"
+    "nl.c1.sent.u02_04",
+    "nl.c1.sent.u02_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4350,7 +4877,8 @@
    },
    "conceptId": "c.c1.intrusive",
    "sentenceIds": [
-    "nl.c1.sent.u02_05"
+    "nl.c1.sent.u02_05",
+    "nl.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4637,7 +5165,8 @@
    },
    "conceptId": "c.c1.citizen",
    "sentenceIds": [
-    "nl.c1.sent.u02_06"
+    "nl.c1.sent.u02_06",
+    "nl.c1.sent.u02_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4658,7 +5187,8 @@
    },
    "conceptId": "c.c1.state_n",
    "sentenceIds": [
-    "nl.c1.sent.u02_05"
+    "nl.c1.sent.u02_05",
+    "nl.c1.sent.u02_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4679,7 +5209,8 @@
    },
    "conceptId": "c.c1.debate",
    "sentenceIds": [
-    "nl.c1.sent.u02_07"
+    "nl.c1.sent.u02_07",
+    "nl.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4719,7 +5250,8 @@
    },
    "conceptId": "c.c1.tolerate",
    "sentenceIds": [
-    "nl.c1.sent.u02_06"
+    "nl.c1.sent.u02_06",
+    "nl.c1.sent.u02_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4816,7 +5348,8 @@
    },
    "conceptId": "c.c1.inevitable",
    "sentenceIds": [
-    "nl.c1.sent.u02_07"
+    "nl.c1.sent.u02_07",
+    "nl.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4837,7 +5370,8 @@
    },
    "conceptId": "c.c1.controversial",
    "sentenceIds": [
-    "nl.c1.sent.u02_07"
+    "nl.c1.sent.u02_07",
+    "nl.c1.sent.u02_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4978,6 +5512,272 @@
    "audioId": "nl.c1.vocab.handhaven_2.audio"
   },
   {
+   "id": "nl.c1.vocab.dwang",
+   "lemma": "dwang",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إكراه",
+    "en": "coercion"
+   },
+   "conceptId": "c.c1.coercion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.dwang.audio"
+  },
+  {
+   "id": "nl.c1.vocab.paternalisme",
+   "lemma": "paternalisme",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وصاية",
+    "en": "paternalism"
+   },
+   "conceptId": "c.c1.paternalism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.paternalisme.audio"
+  },
+  {
+   "id": "nl.c1.vocab.autonomie",
+   "lemma": "autonomie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استقلالية",
+    "en": "autonomy"
+   },
+   "conceptId": "c.c1.autonomy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.autonomie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.solidariteit",
+   "lemma": "solidariteit",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تضامن",
+    "en": "solidarity"
+   },
+   "conceptId": "c.c1.solidarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.solidariteit.audio"
+  },
+  {
+   "id": "nl.c1.vocab.klokkenluider",
+   "lemma": "klokkenluider",
+   "article": "de",
+   "plural": "klokkenluiders",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مبلّغ عن فساد",
+    "en": "whistleblower"
+   },
+   "conceptId": "c.c1.whistleblower",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.klokkenluider.audio"
+  },
+  {
+   "id": "nl.c1.vocab.afwijking",
+   "lemma": "afwijking",
+   "article": "de",
+   "plural": "afwijkingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استثناء من قاعدة",
+    "en": "derogation"
+   },
+   "conceptId": "c.c1.derogation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.afwijking.audio"
+  },
+  {
+   "id": "nl.c1.vocab.gerechtelijk_bevel",
+   "lemma": "gerechtelijk bevel",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمر قضائي",
+    "en": "injunction"
+   },
+   "conceptId": "c.c1.injunction",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.gerechtelijk_bevel.audio"
+  },
+  {
+   "id": "nl.c1.vocab.wet",
+   "lemma": "wet",
+   "article": "de",
+   "plural": "wetten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قانون مكتوب",
+    "en": "statute"
+   },
+   "conceptId": "c.c1.statute",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.wet.audio"
+  },
+  {
+   "id": "nl.c1.vocab.rechtsleer",
+   "lemma": "rechtsleer",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فقه قضائي",
+    "en": "jurisprudence"
+   },
+   "conceptId": "c.c1.jurisprudence",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.rechtsleer.audio"
+  },
+  {
+   "id": "nl.c1.vocab.kiesrecht_geven",
+   "lemma": "kiesrecht geven",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمنح حق التصويت",
+    "en": "to enfranchise"
+   },
+   "conceptId": "c.c1.enfranchise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.kiesrecht_geven.audio"
+  },
+  {
+   "id": "nl.c1.vocab.willekeur",
+   "lemma": "willekeur",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعسّف",
+    "en": "arbitrariness"
+   },
+   "conceptId": "c.c1.arbitrariness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.willekeur.audio"
+  },
+  {
+   "id": "nl.c1.vocab.dwingend",
+   "lemma": "dwingend",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قهري",
+    "en": "coercive"
+   },
+   "conceptId": "c.c1.coercive",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.dwingend.audio"
+  },
+  {
+   "id": "nl.c1.vocab.legitimiteit",
+   "lemma": "legitimiteit",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرعية",
+    "en": "legitimacy"
+   },
+   "conceptId": "c.c1.legitimacy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.legitimiteit.audio"
+  },
+  {
+   "id": "nl.c1.vocab.beoordelingsvrijheid",
+   "lemma": "beoordelingsvrijheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلطة تقديرية",
+    "en": "discretion"
+   },
+   "conceptId": "c.c1.discretion",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 2,
+   "audioId": "nl.c1.vocab.beoordelingsvrijheid.audio"
+  },
+  {
    "id": "nl.c1.vocab.onderhandeling",
    "lemma": "onderhandeling",
    "article": "de",
@@ -5012,7 +5812,8 @@
    },
    "conceptId": "c.c1.offer_n",
    "sentenceIds": [
-    "nl.c1.sent.u03_07"
+    "nl.c1.sent.u03_07",
+    "nl.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5191,7 +5992,8 @@
    },
    "conceptId": "c.c1.defect",
    "sentenceIds": [
-    "nl.c1.sent.u03_05"
+    "nl.c1.sent.u03_05",
+    "nl.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5212,7 +6014,8 @@
    },
    "conceptId": "c.c1.compensation",
    "sentenceIds": [
-    "nl.c1.sent.u03_05"
+    "nl.c1.sent.u03_05",
+    "nl.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5252,7 +6055,8 @@
    },
    "conceptId": "c.c1.discrepancy",
    "sentenceIds": [
-    "nl.c1.sent.u03_07"
+    "nl.c1.sent.u03_07",
+    "nl.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5292,7 +6096,8 @@
    },
    "conceptId": "c.c1.courier",
    "sentenceIds": [
-    "nl.c1.sent.u03_04"
+    "nl.c1.sent.u03_04",
+    "nl.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5332,7 +6137,8 @@
    },
    "conceptId": "c.c1.clause",
    "sentenceIds": [
-    "nl.c1.sent.u03_06"
+    "nl.c1.sent.u03_06",
+    "nl.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5410,7 +6216,8 @@
    },
    "conceptId": "c.c1.rectify",
    "sentenceIds": [
-    "nl.c1.sent.u03_05"
+    "nl.c1.sent.u03_05",
+    "nl.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5450,7 +6257,8 @@
    },
    "conceptId": "c.c1.in_writing",
    "sentenceIds": [
-    "nl.c1.sent.u03_07"
+    "nl.c1.sent.u03_07",
+    "nl.c1.sent.u03_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5471,7 +6279,8 @@
    },
    "conceptId": "c.c1.penalty",
    "sentenceIds": [
-    "nl.c1.sent.u03_06"
+    "nl.c1.sent.u03_06",
+    "nl.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5492,7 +6301,8 @@
    },
    "conceptId": "c.c1.binding",
    "sentenceIds": [
-    "nl.c1.sent.u03_06"
+    "nl.c1.sent.u03_06",
+    "nl.c1.sent.u03_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5665,7 +6475,8 @@
    },
    "conceptId": "c.c1.replacement",
    "sentenceIds": [
-    "nl.c1.sent.u03_05"
+    "nl.c1.sent.u03_05",
+    "nl.c1.sent.u03_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5705,7 +6516,8 @@
    },
    "conceptId": "c.c1.unacceptable",
    "sentenceIds": [
-    "nl.c1.sent.u03_04"
+    "nl.c1.sent.u03_04",
+    "nl.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5916,7 +6728,8 @@
    },
    "conceptId": "c.c1.shipment",
    "sentenceIds": [
-    "nl.c1.sent.u03_04"
+    "nl.c1.sent.u03_04",
+    "nl.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5937,7 +6750,8 @@
    },
    "conceptId": "c.c1.delay_n",
    "sentenceIds": [
-    "nl.c1.sent.u03_04"
+    "nl.c1.sent.u03_04",
+    "nl.c1.sent.u03_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6078,6 +6892,234 @@
    "audioId": "nl.c1.vocab.opzet.audio"
   },
   {
+   "id": "nl.c1.vocab.schadeloosstelling",
+   "lemma": "schadeloosstelling",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعويض عن خسارة",
+    "en": "indemnity"
+   },
+   "conceptId": "c.c1.indemnity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.schadeloosstelling.audio"
+  },
+  {
+   "id": "nl.c1.vocab.overmacht",
+   "lemma": "overmacht",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قوة قاهرة",
+    "en": "force majeure"
+   },
+   "conceptId": "c.c1.force_majeure",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.overmacht.audio"
+  },
+  {
+   "id": "nl.c1.vocab.arbitrage",
+   "lemma": "arbitrage",
+   "article": "de",
+   "plural": "arbitrages",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحكيم",
+    "en": "arbitration"
+   },
+   "conceptId": "c.c1.arbitration",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.arbitrage.audio"
+  },
+  {
+   "id": "nl.c1.vocab.contractbreuk",
+   "lemma": "contractbreuk",
+   "article": "de",
+   "plural": "contractbreuken",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخلال بالعقد",
+    "en": "breach of contract"
+   },
+   "conceptId": "c.c1.breach",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.contractbreuk.audio"
+  },
+  {
+   "id": "nl.c1.vocab.derdenrekening",
+   "lemma": "derdenrekening",
+   "article": "de",
+   "plural": "derdenrekeningen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب ضامن",
+    "en": "escrow account"
+   },
+   "conceptId": "c.c1.escrow",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.derdenrekening.audio"
+  },
+  {
+   "id": "nl.c1.vocab.inkoop",
+   "lemma": "inkoop",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشتريات",
+    "en": "procurement"
+   },
+   "conceptId": "c.c1.procurement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.inkoop.audio"
+  },
+  {
+   "id": "nl.c1.vocab.mijlpaal",
+   "lemma": "mijlpaal",
+   "article": "de",
+   "plural": "mijlpalen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرحلة إنجاز",
+    "en": "milestone"
+   },
+   "conceptId": "c.c1.milestone",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.mijlpaal.audio"
+  },
+  {
+   "id": "nl.c1.vocab.voorafbetaling",
+   "lemma": "voorafbetaling",
+   "article": "de",
+   "plural": "voorafbetalingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أتعاب مقدمة",
+    "en": "retainer fee"
+   },
+   "conceptId": "c.c1.retainer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.voorafbetaling.audio"
+  },
+  {
+   "id": "nl.c1.vocab.opslagkosten",
+   "lemma": "opslagkosten",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غرامة تأخير شحن",
+    "en": "demurrage"
+   },
+   "conceptId": "c.c1.demurrage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.opslagkosten.audio"
+  },
+  {
+   "id": "nl.c1.vocab.schadeloosstellen",
+   "lemma": "schadeloosstellen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعوّض",
+    "en": "to indemnify"
+   },
+   "conceptId": "c.c1.indemnify",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.schadeloosstellen.audio"
+  },
+  {
+   "id": "nl.c1.vocab.novatie",
+   "lemma": "novatie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تجديد العقد",
+    "en": "novation"
+   },
+   "conceptId": "c.c1.novation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.novatie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.terugvordering",
+   "lemma": "terugvordering",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حق الرجوع",
+    "en": "recourse"
+   },
+   "conceptId": "c.c1.recourse",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 3,
+   "audioId": "nl.c1.vocab.terugvordering.audio"
+  },
+  {
    "id": "nl.c1.vocab.parlement",
    "lemma": "parlement",
    "article": "het",
@@ -6091,7 +7133,8 @@
    },
    "conceptId": "c.c1.parliament",
    "sentenceIds": [
-    "nl.c1.sent.u04_04"
+    "nl.c1.sent.u04_04",
+    "nl.c1.sent.u04_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6212,7 +7255,8 @@
    "conceptId": "c.c1.opposition",
    "sentenceIds": [
     "nl.c1.sent.u04_03",
-    "nl.c1.sent.u04_05"
+    "nl.c1.sent.u04_05",
+    "nl.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6234,7 +7278,8 @@
    "conceptId": "c.c1.majority",
    "sentenceIds": [
     "nl.c1.sent.u04_01",
-    "nl.c1.sent.u04_05"
+    "nl.c1.sent.u04_05",
+    "nl.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6256,7 +7301,8 @@
    "conceptId": "c.c1.coalition",
    "sentenceIds": [
     "nl.c1.sent.u04_03",
-    "nl.c1.sent.u04_05"
+    "nl.c1.sent.u04_05",
+    "nl.c1.sent.u04_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6296,7 +7342,8 @@
    },
    "conceptId": "c.c1.amendment",
    "sentenceIds": [
-    "nl.c1.sent.u04_07"
+    "nl.c1.sent.u04_07",
+    "nl.c1.sent.u04_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6697,7 +7744,8 @@
    },
    "conceptId": "c.c1.subsidy",
    "sentenceIds": [
-    "nl.c1.sent.u04_06"
+    "nl.c1.sent.u04_06",
+    "nl.c1.sent.u04_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6737,7 +7785,8 @@
    },
    "conceptId": "c.c1.deficit",
    "sentenceIds": [
-    "nl.c1.sent.u04_06"
+    "nl.c1.sent.u04_06",
+    "nl.c1.sent.u04_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -6929,7 +7978,8 @@
    },
    "conceptId": "c.c1.unanimous",
    "sentenceIds": [
-    "nl.c1.sent.u04_07"
+    "nl.c1.sent.u04_07",
+    "nl.c1.sent.u04_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -7125,6 +8175,272 @@
    "license": "CC BY-SA 4.0",
    "theme": 4,
    "audioId": "nl.c1.vocab.briefing.audio"
+  },
+  {
+   "id": "nl.c1.vocab.bureaucratie",
+   "lemma": "bureaucratie",
+   "article": "de",
+   "plural": "bureaucratieën",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيروقراطية",
+    "en": "bureaucracy"
+   },
+   "conceptId": "c.c1.bureaucracy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.bureaucratie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.technocraat",
+   "lemma": "technocraat",
+   "article": "de",
+   "plural": "technocraten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكنوقراطي",
+    "en": "technocrat"
+   },
+   "conceptId": "c.c1.technocrat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.technocraat.audio"
+  },
+  {
+   "id": "nl.c1.vocab.kiezerskorps",
+   "lemma": "kiezerskorps",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جمهور الناخبين",
+    "en": "electorate"
+   },
+   "conceptId": "c.c1.electorate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.kiezerskorps.audio"
+  },
+  {
+   "id": "nl.c1.vocab.mandaat",
+   "lemma": "mandaat",
+   "article": "het",
+   "plural": "mandaten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفويض",
+    "en": "political mandate"
+   },
+   "conceptId": "c.c1.mandate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.mandaat.audio"
+  },
+  {
+   "id": "nl.c1.vocab.quorum",
+   "lemma": "quorum",
+   "article": "het",
+   "plural": "quorum",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نصاب قانوني",
+    "en": "quorum"
+   },
+   "conceptId": "c.c1.quorum",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.quorum.audio"
+  },
+  {
+   "id": "nl.c1.vocab.mededeling",
+   "lemma": "mededeling",
+   "article": "de",
+   "plural": "mededelingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيان مشترك",
+    "en": "communiqué"
+   },
+   "conceptId": "c.c1.communique",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.mededeling.audio"
+  },
+  {
+   "id": "nl.c1.vocab.protocol",
+   "lemma": "protocol",
+   "article": "het",
+   "plural": "protocollen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بروتوكول",
+    "en": "protocol"
+   },
+   "conceptId": "c.c1.protocol_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.protocol.audio"
+  },
+  {
+   "id": "nl.c1.vocab.gezant",
+   "lemma": "gezant",
+   "article": "de",
+   "plural": "gezanten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مبعوث",
+    "en": "envoy"
+   },
+   "conceptId": "c.c1.envoy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.gezant.audio"
+  },
+  {
+   "id": "nl.c1.vocab.blok",
+   "lemma": "blok",
+   "article": "het",
+   "plural": "blokken",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكتل",
+    "en": "political bloc"
+   },
+   "conceptId": "c.c1.bloc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.blok.audio"
+  },
+  {
+   "id": "nl.c1.vocab.federalisme",
+   "lemma": "federalisme",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيدرالية",
+    "en": "federalism"
+   },
+   "conceptId": "c.c1.federalism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.federalisme.audio"
+  },
+  {
+   "id": "nl.c1.vocab.subsidiariteit",
+   "lemma": "subsidiariteit",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفويض للسلطات الأدنى",
+    "en": "subsidiarity"
+   },
+   "conceptId": "c.c1.subsidiarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.subsidiariteit.audio"
+  },
+  {
+   "id": "nl.c1.vocab.fractie",
+   "lemma": "fractie",
+   "article": "de",
+   "plural": "fracties",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كتلة حزبية",
+    "en": "party caucus"
+   },
+   "conceptId": "c.c1.caucus",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.fractie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.stembusgang",
+   "lemma": "stembusgang",
+   "article": "de",
+   "plural": "stembusgangen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اقتراع",
+    "en": "ballot"
+   },
+   "conceptId": "c.c1.ballot",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.stembusgang.audio"
+  },
+  {
+   "id": "nl.c1.vocab.zittende",
+   "lemma": "zittende",
+   "article": "de",
+   "plural": "zittenden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحب المنصب",
+    "en": "incumbent"
+   },
+   "conceptId": "c.c1.incumbent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.c1.vocab.zittende.audio"
   },
   {
    "id": "nl.c1.vocab.methode",
@@ -8263,6 +9579,105 @@
    "audioId": "nl.c1.vocab.dosering.audio"
   },
   {
+   "id": "nl.c1.vocab.immunisatie",
+   "lemma": "immunisatie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحصين",
+    "en": "immunisation"
+   },
+   "conceptId": "c.c1.immunisation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.c1.vocab.immunisatie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.ziekteverwekker",
+   "lemma": "ziekteverwekker",
+   "article": "de",
+   "plural": "ziekteverwekkers",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسبب مرض",
+    "en": "pathogen"
+   },
+   "conceptId": "c.c1.pathogen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.c1.vocab.ziekteverwekker.audio"
+  },
+  {
+   "id": "nl.c1.vocab.prevalentie",
+   "lemma": "prevalentie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتشار المرض",
+    "en": "prevalence"
+   },
+   "conceptId": "c.c1.prevalence",
+   "sentenceIds": [
+    "nl.c1.sent.u05_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.c1.vocab.prevalentie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.profylaxe",
+   "lemma": "profylaxe",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقاية دوائية",
+    "en": "prophylaxis"
+   },
+   "conceptId": "c.c1.prophylaxis",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.c1.vocab.profylaxe.audio"
+  },
+  {
+   "id": "nl.c1.vocab.triage",
+   "lemma": "triage",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرز الحالات",
+    "en": "triage"
+   },
+   "conceptId": "c.c1.triage",
+   "sentenceIds": [
+    "nl.c1.sent.u05_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.c1.vocab.triage.audio"
+  },
+  {
    "id": "nl.c1.vocab.scene",
    "lemma": "scène",
    "article": "de",
@@ -8437,7 +9852,8 @@
    "conceptId": "c.c1.director",
    "sentenceIds": [
     "nl.c1.sent.u06_01",
-    "nl.c1.sent.u06_04"
+    "nl.c1.sent.u06_04",
+    "nl.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8496,7 +9912,8 @@
    },
    "conceptId": "c.c1.cast",
    "sentenceIds": [
-    "nl.c1.sent.u06_05"
+    "nl.c1.sent.u06_05",
+    "nl.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8536,7 +9953,8 @@
    },
    "conceptId": "c.c1.soundtrack",
    "sentenceIds": [
-    "nl.c1.sent.u06_04"
+    "nl.c1.sent.u06_04",
+    "nl.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8557,7 +9975,8 @@
    },
    "conceptId": "c.c1.cinematography",
    "sentenceIds": [
-    "nl.c1.sent.u06_07"
+    "nl.c1.sent.u06_07",
+    "nl.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8578,7 +9997,8 @@
    },
    "conceptId": "c.c1.editing",
    "sentenceIds": [
-    "nl.c1.sent.u06_07"
+    "nl.c1.sent.u06_07",
+    "nl.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8618,7 +10038,8 @@
    },
    "conceptId": "c.c1.dialogue",
    "sentenceIds": [
-    "nl.c1.sent.u06_05"
+    "nl.c1.sent.u06_05",
+    "nl.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8658,7 +10079,8 @@
    },
    "conceptId": "c.c1.sequel",
    "sentenceIds": [
-    "nl.c1.sent.u06_08"
+    "nl.c1.sent.u06_08",
+    "nl.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8774,7 +10196,8 @@
    },
    "conceptId": "c.c1.performance",
    "sentenceIds": [
-    "nl.c1.sent.u06_05"
+    "nl.c1.sent.u06_05",
+    "nl.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8890,7 +10313,8 @@
    },
    "conceptId": "c.c1.overrated",
    "sentenceIds": [
-    "nl.c1.sent.u06_08"
+    "nl.c1.sent.u06_08",
+    "nl.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8911,7 +10335,8 @@
    },
    "conceptId": "c.c1.cliche",
    "sentenceIds": [
-    "nl.c1.sent.u06_08"
+    "nl.c1.sent.u06_08",
+    "nl.c1.sent.u06_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8970,7 +10395,8 @@
    },
    "conceptId": "c.c1.melodramatic",
    "sentenceIds": [
-    "nl.c1.sent.u06_05"
+    "nl.c1.sent.u06_05",
+    "nl.c1.sent.u06_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9029,7 +10455,8 @@
    },
    "conceptId": "c.c1.vivid",
    "sentenceIds": [
-    "nl.c1.sent.u06_07"
+    "nl.c1.sent.u06_07",
+    "nl.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9088,7 +10515,8 @@
    },
    "conceptId": "c.c1.acclaimed",
    "sentenceIds": [
-    "nl.c1.sent.u06_06"
+    "nl.c1.sent.u06_06",
+    "nl.c1.sent.u06_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9147,7 +10575,8 @@
    },
    "conceptId": "c.c1.festival",
    "sentenceIds": [
-    "nl.c1.sent.u06_06"
+    "nl.c1.sent.u06_06",
+    "nl.c1.sent.u06_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9187,7 +10616,8 @@
    },
    "conceptId": "c.c1.adaptation",
    "sentenceIds": [
-    "nl.c1.sent.u06_04"
+    "nl.c1.sent.u06_04",
+    "nl.c1.sent.u06_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9265,7 +10695,8 @@
    },
    "conceptId": "c.c1.montage",
    "sentenceIds": [
-    "nl.c1.sent.u06_07"
+    "nl.c1.sent.u06_07",
+    "nl.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9343,7 +10774,8 @@
    },
    "conceptId": "c.c1.symbolism",
    "sentenceIds": [
-    "nl.c1.sent.u06_07"
+    "nl.c1.sent.u06_07",
+    "nl.c1.sent.u06_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9370,6 +10802,101 @@
    "audioId": "nl.c1.vocab.realisme.audio"
   },
   {
+   "id": "nl.c1.vocab.leidmotief",
+   "lemma": "leidmotief",
+   "article": "het",
+   "plural": "leidmotieven",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فكرة موسيقية متكررة",
+    "en": "leitmotif"
+   },
+   "conceptId": "c.c1.leitmotif",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "nl.c1.vocab.leidmotief.audio"
+  },
+  {
+   "id": "nl.c1.vocab.enscenering",
+   "lemma": "enscenering",
+   "article": "de",
+   "plural": "ensceneringen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخراج المشهد",
+    "en": "mise en scène"
+   },
+   "conceptId": "c.c1.mise_en_scene",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "nl.c1.vocab.enscenering.audio"
+  },
+  {
+   "id": "nl.c1.vocab.episodisch",
+   "lemma": "episodisch",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متقطع الأحداث",
+    "en": "episodic"
+   },
+   "conceptId": "c.c1.episodic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "nl.c1.vocab.episodisch.audio"
+  },
+  {
+   "id": "nl.c1.vocab.neorealisme",
+   "lemma": "neorealisme",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "واقعية جديدة",
+    "en": "neorealism"
+   },
+   "conceptId": "c.c1.neo_realism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "nl.c1.vocab.neorealisme.audio"
+  },
+  {
+   "id": "nl.c1.vocab.retrospectieve",
+   "lemma": "retrospectieve",
+   "article": "de",
+   "plural": "retrospectieven",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "معرض استعادي",
+    "en": "retrospective"
+   },
+   "conceptId": "c.c1.retrospective",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 6,
+   "audioId": "nl.c1.vocab.retrospectieve.audio"
+  },
+  {
    "id": "nl.c1.vocab.identiteit",
    "lemma": "identiteit",
    "article": "de",
@@ -9384,7 +10911,8 @@
    "conceptId": "c.c1.identity",
    "sentenceIds": [
     "nl.c1.sent.u07_02",
-    "nl.c1.sent.u07_06"
+    "nl.c1.sent.u07_06",
+    "nl.c1.sent.u07_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9443,7 +10971,8 @@
    },
    "conceptId": "c.c1.integration",
    "sentenceIds": [
-    "nl.c1.sent.u07_07"
+    "nl.c1.sent.u07_07",
+    "nl.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9586,7 +11115,8 @@
    },
    "conceptId": "c.c1.exile",
    "sentenceIds": [
-    "nl.c1.sent.u07_04"
+    "nl.c1.sent.u07_04",
+    "nl.c1.sent.u07_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9666,7 +11196,8 @@
    },
    "conceptId": "c.c1.heritage",
    "sentenceIds": [
-    "nl.c1.sent.u07_08"
+    "nl.c1.sent.u07_08",
+    "nl.c1.sent.u07_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9706,7 +11237,8 @@
    },
    "conceptId": "c.c1.immigrant",
    "sentenceIds": [
-    "nl.c1.sent.u07_05"
+    "nl.c1.sent.u07_05",
+    "nl.c1.sent.u07_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9727,7 +11259,8 @@
    },
    "conceptId": "c.c1.second_generation",
    "sentenceIds": [
-    "nl.c1.sent.u07_06"
+    "nl.c1.sent.u07_06",
+    "nl.c1.sent.u07_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9767,7 +11300,8 @@
    },
    "conceptId": "c.c1.longing",
    "sentenceIds": [
-    "nl.c1.sent.u07_04"
+    "nl.c1.sent.u07_04",
+    "nl.c1.sent.u07_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9902,7 +11436,8 @@
    },
    "conceptId": "c.c1.rooted",
    "sentenceIds": [
-    "nl.c1.sent.u07_05"
+    "nl.c1.sent.u07_05",
+    "nl.c1.sent.u07_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -9961,7 +11496,8 @@
    },
    "conceptId": "c.c1.mother_tongue",
    "sentenceIds": [
-    "nl.c1.sent.u07_05"
+    "nl.c1.sent.u07_05",
+    "nl.c1.sent.u07_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10210,7 +11746,8 @@
    },
    "conceptId": "c.c1.discrimination",
    "sentenceIds": [
-    "nl.c1.sent.u07_07"
+    "nl.c1.sent.u07_07",
+    "nl.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10231,7 +11768,8 @@
    },
    "conceptId": "c.c1.prejudice",
    "sentenceIds": [
-    "nl.c1.sent.u07_07"
+    "nl.c1.sent.u07_07",
+    "nl.c1.sent.u07_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10366,7 +11904,8 @@
    },
    "conceptId": "c.c1.tradition",
    "sentenceIds": [
-    "nl.c1.sent.u07_08"
+    "nl.c1.sent.u07_08",
+    "nl.c1.sent.u07_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10391,6 +11930,101 @@
    "license": "CC BY-SA 4.0",
    "theme": 7,
    "audioId": "nl.c1.vocab.gewoonte.audio"
+  },
+  {
+   "id": "nl.c1.vocab.etnografie",
+   "lemma": "etnografie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة إثنوغرافية",
+    "en": "ethnography"
+   },
+   "conceptId": "c.c1.ethnography",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "nl.c1.vocab.etnografie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.met_koppelteken",
+   "lemma": "met koppelteken",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هوية مركبة",
+    "en": "hyphenated identity"
+   },
+   "conceptId": "c.c1.hyphenated",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "nl.c1.vocab.met_koppelteken.audio"
+  },
+  {
+   "id": "nl.c1.vocab.assimilationistisch",
+   "lemma": "assimilationistisch",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اندماجي",
+    "en": "assimilationist"
+   },
+   "conceptId": "c.c1.assimilationist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "nl.c1.vocab.assimilationistisch.audio"
+  },
+  {
+   "id": "nl.c1.vocab.transnationaal",
+   "lemma": "transnationaal",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عابر للحدود",
+    "en": "transnational"
+   },
+   "conceptId": "c.c1.transnational",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "nl.c1.vocab.transnationaal.audio"
+  },
+  {
+   "id": "nl.c1.vocab.tweede_thuisland",
+   "lemma": "tweede thuisland",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وطن تاني",
+    "en": "second home"
+   },
+   "conceptId": "c.c1.second_home",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 7,
+   "audioId": "nl.c1.vocab.tweede_thuisland.audio"
   },
   {
    "id": "nl.c1.vocab.uitdrukking",
@@ -10425,7 +12059,8 @@
    },
    "conceptId": "c.c1.pun",
    "sentenceIds": [
-    "nl.c1.sent.u08_05"
+    "nl.c1.sent.u08_05",
+    "nl.c1.sent.u08_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10522,7 +12157,8 @@
    },
    "conceptId": "c.c1.punchline",
    "sentenceIds": [
-    "nl.c1.sent.u08_08"
+    "nl.c1.sent.u08_08",
+    "nl.c1.sent.u08_13"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10604,7 +12240,8 @@
    },
    "conceptId": "c.c1.humour",
    "sentenceIds": [
-    "nl.c1.sent.u08_04"
+    "nl.c1.sent.u08_04",
+    "nl.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10625,7 +12262,8 @@
    },
    "conceptId": "c.c1.sarcasm",
    "sentenceIds": [
-    "nl.c1.sent.u08_04"
+    "nl.c1.sent.u08_04",
+    "nl.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10665,7 +12303,8 @@
    },
    "conceptId": "c.c1.mockery",
    "sentenceIds": [
-    "nl.c1.sent.u08_07"
+    "nl.c1.sent.u08_07",
+    "nl.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -10952,7 +12591,8 @@
    },
    "conceptId": "c.c1.self_deprecating",
    "sentenceIds": [
-    "nl.c1.sent.u08_07"
+    "nl.c1.sent.u08_07",
+    "nl.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11011,7 +12651,8 @@
    },
    "conceptId": "c.c1.tactful",
    "sentenceIds": [
-    "nl.c1.sent.u08_07"
+    "nl.c1.sent.u08_07",
+    "nl.c1.sent.u08_12"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11051,7 +12692,8 @@
    },
    "conceptId": "c.c1.anecdote",
    "sentenceIds": [
-    "nl.c1.sent.u08_06"
+    "nl.c1.sent.u08_06",
+    "nl.c1.sent.u08_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11205,7 +12847,8 @@
    },
    "conceptId": "c.c1.double_meaning",
    "sentenceIds": [
-    "nl.c1.sent.u08_05"
+    "nl.c1.sent.u08_05",
+    "nl.c1.sent.u08_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11226,7 +12869,8 @@
    },
    "conceptId": "c.c1.misunderstanding",
    "sentenceIds": [
-    "nl.c1.sent.u08_06"
+    "nl.c1.sent.u08_06",
+    "nl.c1.sent.u08_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11304,7 +12948,8 @@
    },
    "conceptId": "c.c1.awkward_silence",
    "sentenceIds": [
-    "nl.c1.sent.u08_04"
+    "nl.c1.sent.u08_04",
+    "nl.c1.sent.u08_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11348,6 +12993,101 @@
    "license": "CC BY-SA 4.0",
    "theme": 8,
    "audioId": "nl.c1.vocab.kwinkslag.audio"
+  },
+  {
+   "id": "nl.c1.vocab.dubbelzinnigheid_2",
+   "lemma": "dubbelzinnigheid",
+   "article": "de",
+   "plural": "dubbelzinnigheden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تلميح بمعنيين",
+    "en": "double entendre"
+   },
+   "conceptId": "c.c1.double_entendre",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "nl.c1.vocab.dubbelzinnigheid_2.audio"
+  },
+  {
+   "id": "nl.c1.vocab.klucht",
+   "lemma": "klucht",
+   "article": "de",
+   "plural": "kluchten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مهزلة",
+    "en": "farce"
+   },
+   "conceptId": "c.c1.farce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "nl.c1.vocab.klucht.audio"
+  },
+  {
+   "id": "nl.c1.vocab.satire",
+   "lemma": "satire",
+   "article": "de",
+   "plural": "satires",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هجاء ساخر",
+    "en": "satire"
+   },
+   "conceptId": "c.c1.satire",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "nl.c1.vocab.satire.audio"
+  },
+  {
+   "id": "nl.c1.vocab.hekeldicht",
+   "lemma": "hekeldicht",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هجاء لاذع",
+    "en": "lampoon"
+   },
+   "conceptId": "c.c1.lampoon",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "nl.c1.vocab.hekeldicht.audio"
+  },
+  {
+   "id": "nl.c1.vocab.lichtzinnigheid",
+   "lemma": "lichtzinnigheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خفة وعدم جدية",
+    "en": "levity"
+   },
+   "conceptId": "c.c1.levity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 8,
+   "audioId": "nl.c1.vocab.lichtzinnigheid.audio"
   },
   {
    "id": "nl.c1.vocab.kunstmatige_intelligentie",
@@ -11764,7 +13504,8 @@
    },
    "conceptId": "c.c1.audit",
    "sentenceIds": [
-    "nl.c1.sent.u09_07"
+    "nl.c1.sent.u09_07",
+    "nl.c1.sent.u09_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11980,7 +13721,9 @@
     "en": "fairness check"
    },
    "conceptId": "c.c1.fairness_check",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.c1.sent.u09_09"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -12297,6 +14040,103 @@
    "audioId": "nl.c1.vocab.sollicitatie.audio"
   },
   {
+   "id": "nl.c1.vocab.interpreteerbaarheid",
+   "lemma": "interpreteerbaarheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قابلية التفسير",
+    "en": "interpretability"
+   },
+   "conceptId": "c.c1.interpretability",
+   "sentenceIds": [
+    "nl.c1.sent.u09_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "nl.c1.vocab.interpreteerbaarheid.audio"
+  },
+  {
+   "id": "nl.c1.vocab.dataset_2",
+   "lemma": "dataset",
+   "article": "de",
+   "plural": "datasets",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجموعة بيانات",
+    "en": "dataset"
+   },
+   "conceptId": "c.c1.dataset",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "nl.c1.vocab.dataset_2.audio"
+  },
+  {
+   "id": "nl.c1.vocab.fijn_afstellen",
+   "lemma": "fijn afstellen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يضبط النموذج بدقة",
+    "en": "to fine-tune a model"
+   },
+   "conceptId": "c.c1.fine_tune",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "nl.c1.vocab.fijn_afstellen.audio"
+  },
+  {
+   "id": "nl.c1.vocab.maatstaf",
+   "lemma": "maatstaf",
+   "article": "de",
+   "plural": "maatstaven",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اختبار مرجعي",
+    "en": "benchmark"
+   },
+   "conceptId": "c.c1.benchmark",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "nl.c1.vocab.maatstaf.audio"
+  },
+  {
+   "id": "nl.c1.vocab.hallucinatie",
+   "lemma": "hallucinatie",
+   "article": "de",
+   "plural": "hallucinaties",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هلوسة النموذج",
+    "en": "hallucination"
+   },
+   "conceptId": "c.c1.hallucination",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 9,
+   "audioId": "nl.c1.vocab.hallucinatie.audio"
+  },
+  {
    "id": "nl.c1.vocab.oostenrijk",
    "lemma": "Oostenrijk",
    "article": null,
@@ -12449,7 +14289,8 @@
    },
    "conceptId": "c.c1.region",
    "sentenceIds": [
-    "nl.c1.sent.u10_04"
+    "nl.c1.sent.u10_04",
+    "nl.c1.sent.u10_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12565,7 +14406,8 @@
    },
    "conceptId": "c.c1.outskirts",
    "sentenceIds": [
-    "nl.c1.sent.u10_05"
+    "nl.c1.sent.u10_05",
+    "nl.c1.sent.u10_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12586,7 +14428,8 @@
    },
    "conceptId": "c.c1.municipality",
    "sentenceIds": [
-    "nl.c1.sent.u10_07"
+    "nl.c1.sent.u10_07",
+    "nl.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12607,7 +14450,8 @@
    },
    "conceptId": "c.c1.province",
    "sentenceIds": [
-    "nl.c1.sent.u10_06"
+    "nl.c1.sent.u10_06",
+    "nl.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12628,7 +14472,8 @@
    },
    "conceptId": "c.c1.rivalry",
    "sentenceIds": [
-    "nl.c1.sent.u10_07"
+    "nl.c1.sent.u10_07",
+    "nl.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12649,7 +14494,8 @@
    },
    "conceptId": "c.c1.local_specialty",
    "sentenceIds": [
-    "nl.c1.sent.u10_06"
+    "nl.c1.sent.u10_06",
+    "nl.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12727,7 +14573,8 @@
    },
    "conceptId": "c.c1.neighbourhood",
    "sentenceIds": [
-    "nl.c1.sent.u10_04"
+    "nl.c1.sent.u10_04",
+    "nl.c1.sent.u10_08"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12767,7 +14614,8 @@
    },
    "conceptId": "c.c1.commute",
    "sentenceIds": [
-    "nl.c1.sent.u10_05"
+    "nl.c1.sent.u10_05",
+    "nl.c1.sent.u10_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12807,7 +14655,8 @@
    },
    "conceptId": "c.c1.transport_network",
    "sentenceIds": [
-    "nl.c1.sent.u10_05"
+    "nl.c1.sent.u10_05",
+    "nl.c1.sent.u10_09"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -12923,7 +14772,8 @@
    },
    "conceptId": "c.c1.hospitality",
    "sentenceIds": [
-    "nl.c1.sent.u10_07"
+    "nl.c1.sent.u10_07",
+    "nl.c1.sent.u10_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -13058,7 +14908,8 @@
    },
    "conceptId": "c.c1.costume",
    "sentenceIds": [
-    "nl.c1.sent.u10_06"
+    "nl.c1.sent.u10_06",
+    "nl.c1.sent.u10_10"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -13406,6 +15257,104 @@
    "license": "CC BY-SA 4.0",
    "theme": 10,
    "audioId": "nl.c1.vocab.zich_aanpassen.audio"
+  },
+  {
+   "id": "nl.c1.vocab.dialect",
+   "lemma": "dialect",
+   "article": "het",
+   "plural": "dialecten",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "لهجة محلية قديمة",
+    "en": "patois"
+   },
+   "conceptId": "c.c1.patois",
+   "sentenceIds": [
+    "nl.c1.sent.u10_06",
+    "nl.c1.sent.u10_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "nl.c1.vocab.dialect.audio"
+  },
+  {
+   "id": "nl.c1.vocab.parochie",
+   "lemma": "parochie",
+   "article": "de",
+   "plural": "parochies",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أبرشية",
+    "en": "parish"
+   },
+   "conceptId": "c.c1.parish",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "nl.c1.vocab.parochie.audio"
+  },
+  {
+   "id": "nl.c1.vocab.marktstad",
+   "lemma": "marktstad",
+   "article": "de",
+   "plural": "marktsteden",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلدة سوق",
+    "en": "market town"
+   },
+   "conceptId": "c.c1.market_town",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "nl.c1.vocab.marktstad.audio"
+  },
+  {
+   "id": "nl.c1.vocab.hoogland",
+   "lemma": "hoogland",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتفعات",
+    "en": "upland"
+   },
+   "conceptId": "c.c1.upland",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "nl.c1.vocab.hoogland.audio"
+  },
+  {
+   "id": "nl.c1.vocab.kust",
+   "lemma": "kust-",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساحلي",
+    "en": "coastal"
+   },
+   "conceptId": "c.c1.coastal",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 10,
+   "audioId": "nl.c1.vocab.kust.audio"
   },
   {
    "id": "nl.c1.vocab.publiek",
@@ -14342,6 +16291,88 @@
    "license": "CC BY-SA 4.0",
    "theme": 11,
    "audioId": "nl.c1.vocab.vragen_beantwoorden.audio"
+  },
+  {
+   "id": "nl.c1.vocab.weerlegging",
+   "lemma": "weerlegging",
+   "article": "de",
+   "plural": "weerleggingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رد على حجة",
+    "en": "rebuttal"
+   },
+   "conceptId": "c.c1.rebuttal",
+   "sentenceIds": [
+    "nl.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "nl.c1.vocab.weerlegging.audio"
+  },
+  {
+   "id": "nl.c1.vocab.opening",
+   "lemma": "opening",
+   "article": "de",
+   "plural": "openingen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "افتتاحية",
+    "en": "opening (of a talk)"
+   },
+   "conceptId": "c.c1.opener_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "nl.c1.vocab.opening.audio"
+  },
+  {
+   "id": "nl.c1.vocab.retorische_vraag",
+   "lemma": "retorische vraag",
+   "article": "de",
+   "plural": "retorische vragen",
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سؤال بلاغي",
+    "en": "rhetorical question"
+   },
+   "conceptId": "c.c1.rhetorical_question",
+   "sentenceIds": [
+    "nl.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "nl.c1.vocab.retorische_vraag.audio"
+  },
+  {
+   "id": "nl.c1.vocab.structuurwoorden",
+   "lemma": "structuurwoorden",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توجيه الكلام",
+    "en": "signposting"
+   },
+   "conceptId": "c.c1.signposting",
+   "sentenceIds": [
+    "nl.c1.sent.u11_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 11,
+   "audioId": "nl.c1.vocab.structuurwoorden.audio"
   }
  ],
  "sentences": [
@@ -14430,6 +16461,30 @@
    "audioId": "nl.c1.sent.u01_07.audio"
   },
   {
+   "id": "nl.c1.sent.u01_08",
+   "text": "De dissertatie doorliep de peerreview en kwam terug met een errata.",
+   "translations": {
+    "ar": "الرسالة عدّت على التحكيم العلمي ورجعت بتصحيح.",
+    "en": "The dissertation went through peer review and came back with an erratum."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u01_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u01_09",
+   "text": "De examinator en de begeleider bespraken de cijferlijst en de bijlage.",
+   "translations": {
+    "ar": "الممتحن والمشرف ناقشوا بيان الدرجات والملحق.",
+    "en": "The examiner and the supervisor discussed the transcript and the appendix."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u01_09.audio"
+  },
+  {
    "id": "nl.c1.sent.u02_01",
    "text": "Wie een geweten heeft, kan dat niet rechtvaardigen.",
    "translations": {
@@ -14512,6 +16567,54 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.c1.sent.u02_07.audio"
+  },
+  {
+   "id": "nl.c1.sent.u02_08",
+   "text": "Vrijheid en veiligheid staan op gespannen voet: elke beperking moet evenredig zijn.",
+   "translations": {
+    "ar": "الحرية والأمان في شد بينهم: كل قيد لازم يكون متناسب.",
+    "en": "Freedom and security are in tension: every restriction must be proportionate."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u02_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u02_09",
+   "text": "Toezicht is opdringerig als de staat het niet kan rechtvaardigen.",
+   "translations": {
+    "ar": "المراقبة متطفّلة إلا لو الدولة قدرت تبرّرها.",
+    "en": "Surveillance is intrusive unless the state can justify it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u02_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u02_10",
+   "text": "Burgers tolereren beperkingen alleen zolang de autoriteiten transparant blijven.",
+   "translations": {
+    "ar": "المواطنين بيتحملوا القيود بس طول ما السلطات شفافة.",
+    "en": "Citizens tolerate restrictions only while the authorities stay transparent."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u02_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u02_11",
+   "text": "Het debat is omstreden, maar het compromis is onvermijdelijk.",
+   "translations": {
+    "ar": "النقاش مثير للجدل، بس الحل الوسط محتوم.",
+    "en": "The debate is controversial, but the compromise is inevitable."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u02_11.audio"
   },
   {
    "id": "nl.c1.sent.u03_01",
@@ -14598,6 +16701,54 @@
    "audioId": "nl.c1.sent.u03_07.audio"
   },
   {
+   "id": "nl.c1.sent.u03_08",
+   "text": "De koerier heeft de zending te laat verzonden en de vertraging is onaanvaardbaar.",
+   "translations": {
+    "ar": "شركة الشحن بعتت الشحنة متأخرة، والتأخير غير مقبول.",
+    "en": "The courier dispatched the shipment late, and the delay is unacceptable."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u03_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u03_09",
+   "text": "Wij verhelpen het gebrek en bieden als compensatie een vervanging aan.",
+   "translations": {
+    "ar": "هنصلّح العيب وهنعرض بديل كتعويض.",
+    "en": "We will rectify the defect and offer a replacement as compensation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u03_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u03_10",
+   "text": "De clausule is bindend, dus moeten wij de boete betalen.",
+   "translations": {
+    "ar": "البند ملزم، فمضطرين ندفع الغرامة.",
+    "en": "The clause is binding, so we have to pay the penalty."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u03_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u03_11",
+   "text": "Klaar alstublieft de discrepantie in de offerte schriftelijk op.",
+   "translations": {
+    "ar": "من فضلك وضّح التضارب اللي في عرض السعر كتابةً.",
+    "en": "Please clarify the discrepancy in the quotation in writing."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u03_11.audio"
+  },
+  {
    "id": "nl.c1.sent.u04_01",
    "text": "De woordvoerder zei dat de meerderheid de wet had verworpen.",
    "translations": {
@@ -14680,6 +16831,54 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.c1.sent.u04_07.audio"
+  },
+  {
+   "id": "nl.c1.sent.u04_08",
+   "text": "Het parlement ratificeerde het verdrag na lange onderhandelingen.",
+   "translations": {
+    "ar": "البرلمان صادق على المعاهدة بعد مفاوضات طويلة.",
+    "en": "Parliament ratified the treaty after a long negotiation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u04_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u04_09",
+   "text": "De coalitie heeft een krappe meerderheid en heeft de oppositie nodig.",
+   "translations": {
+    "ar": "التحالف عنده أغلبية صغيرة ومحتاج المعارضة.",
+    "en": "The coalition has a small majority and needs the opposition."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u04_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u04_10",
+   "text": "De regering kondigde subsidies aan, maar het deficit blijft.",
+   "translations": {
+    "ar": "الحكومة أعلنت دعم، بس العجز لسه موجود.",
+    "en": "The government announced subsidies, but the deficit remains."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u04_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u04_11",
+   "text": "De wijziging werd unaniem aangenomen en snel uitgevoerd.",
+   "translations": {
+    "ar": "التعديل اتقبل بالإجماع واتنفّذ بسرعة.",
+    "en": "The amendment was adopted unanimously and implemented quickly."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u04_11.audio"
   },
   {
    "id": "nl.c1.sent.u05_01",
@@ -14778,6 +16977,18 @@
    "audioId": "nl.c1.sent.u05_08.audio"
   },
   {
+   "id": "nl.c1.sent.u05_09",
+   "text": "De epidemiologie bestudeert de prevalentie en de triage beslist wie eerst wordt behandeld.",
+   "translations": {
+    "ar": "علم الأوبئة بيدرس الانتشار، والفرز بيقرر مين يتعالج الأول.",
+    "en": "Epidemiology studies prevalence, and triage decides who is treated first."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u05_09.audio"
+  },
+  {
    "id": "nl.c1.sent.u06_01",
    "text": "De regisseur beeldt de oorlog uit met subtiele ironie.",
    "translations": {
@@ -14872,6 +17083,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.c1.sent.u06_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u06_09",
+   "text": "De verfilming van de regisseur heeft een trage verhaallijn, maar een meeslepende soundtrack.",
+   "translations": {
+    "ar": "اقتباس المخرج حبكته بطيئة، بس الموسيقى بتشد.",
+    "en": "The director's adaptation has a slow-paced plot but a gripping soundtrack."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u06_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u06_10",
+   "text": "De cast geeft een subtiele vertolking; de dialoog is nooit melodramatisch.",
+   "translations": {
+    "ar": "الممثلين أداءهم دقيق؛ الحوار مش عاطفي زيادة أبدًا.",
+    "en": "The cast gives a subtle performance; the dialogue is never melodramatic."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u06_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u06_11",
+   "text": "De film won de juryprijs op het festival en werd door de critici geprezen.",
+   "translations": {
+    "ar": "الفيلم خد جايزة التحكيم في المهرجان واتشاد بيه النقاد.",
+    "en": "The film won the jury prize at the festival and was acclaimed by critics."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u06_11.audio"
+  },
+  {
+   "id": "nl.c1.sent.u06_12",
+   "text": "De montage en het camerawerk maken de symboliek levendig.",
+   "translations": {
+    "ar": "المونتاج والتصوير بيخلوا الرمزية واضحة.",
+    "en": "The montage and the camera work make the symbolism vivid."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u06_12.audio"
+  },
+  {
+   "id": "nl.c1.sent.u06_13",
+   "text": "Het vervolg is overschat en vol clichés.",
+   "translations": {
+    "ar": "الجزء التاني مبالغ في تقييمه ومليان أفكار مستهلكة.",
+    "en": "The sequel is overrated and full of clichés."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u06_13.audio"
   },
   {
    "id": "nl.c1.sent.u07_01",
@@ -14970,6 +17241,66 @@
    "audioId": "nl.c1.sent.u07_08.audio"
   },
   {
+   "id": "nl.c1.sent.u07_09",
+   "text": "Het verlangen naar het thuisland verdwijnt nooit, ook niet in ballingschap.",
+   "translations": {
+    "ar": "الحنين للوطن عمره ما بيختفي، حتى في المنفى.",
+    "en": "Nostalgia for the homeland never disappears, even in exile."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u07_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u07_10",
+   "text": "Veel immigranten behouden hun moedertaal en voelen zich toch geworteld.",
+   "translations": {
+    "ar": "مهاجرين كتير بيحتفظوا بلغتهم الأم وبرضه حاسين إنهم متجذرين.",
+    "en": "Many immigrants keep their mother tongue and still feel rooted."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u07_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u07_11",
+   "text": "De tweede generatie leeft vaak tussen twee identiteiten.",
+   "translations": {
+    "ar": "الجيل التاني كتير بيعيش بين هويتين.",
+    "en": "The second generation often lives between two identities."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u07_11.audio"
+  },
+  {
+   "id": "nl.c1.sent.u07_12",
+   "text": "Vooroordelen en discriminatie bemoeilijken de integratie.",
+   "translations": {
+    "ar": "التحامل والتمييز بيصعّبوا الاندماج.",
+    "en": "Prejudice and discrimination make integration harder."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u07_12.audio"
+  },
+  {
+   "id": "nl.c1.sent.u07_13",
+   "text": "Erfenis en traditie horen bij het gevoel erbij te horen.",
+   "translations": {
+    "ar": "التراث والتقليد جزء من الإحساس بالانتماء.",
+    "en": "Heritage and tradition are part of belonging."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u07_13.audio"
+  },
+  {
    "id": "nl.c1.sent.u08_01",
    "text": "Hou je me voor de gek?",
    "translations": {
@@ -15064,6 +17395,66 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.c1.sent.u08_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u08_09",
+   "text": "Zijn sarcasme en droge humor maakten de ongemakkelijke stilte erger.",
+   "translations": {
+    "ar": "سخريته ودمه الخفيف زوّدوا الصمت المحرج.",
+    "en": "His sarcasm and dry wit made the awkward silence worse."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u08_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u08_10",
+   "text": "De woordspeling werkt alleen als je de dubbele betekenis begrijpt.",
+   "translations": {
+    "ar": "التلاعب اللفظي بيشتغل بس لو فهمت المعنى المزدوج.",
+    "en": "The pun only works if you understand the double meaning."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u08_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u08_11",
+   "text": "Hij vertelde een anekdote over een misverstand in een vreemde taal.",
+   "translations": {
+    "ar": "حكى طرفة عن سوء فهم في لغة أجنبية.",
+    "en": "He told an anecdote about a misunderstanding in a foreign language."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u08_11.audio"
+  },
+  {
+   "id": "nl.c1.sent.u08_12",
+   "text": "Zelfspot is tactvol, spot niet.",
+   "translations": {
+    "ar": "الهزار على النفس لبق، إنما الاستهزاء لأ.",
+    "en": "Self-deprecating humour is tactful; mockery is not."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u08_12.audio"
+  },
+  {
+   "id": "nl.c1.sent.u08_13",
+   "text": "Ze bloosde bij de clou en lachte het weg.",
+   "translations": {
+    "ar": "احمرّ وشها عند القفلة وهزّتها ضحك.",
+    "en": "She blushed at the punchline and laughed it off."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u08_13.audio"
   },
   {
    "id": "nl.c1.sent.u09_01",
@@ -15162,6 +17553,18 @@
    "audioId": "nl.c1.sent.u09_08.audio"
   },
   {
+   "id": "nl.c1.sent.u09_09",
+   "text": "Interpreteerbaarheid en een fairnesscontrole horen bij elke audit van het model.",
+   "translations": {
+    "ar": "قابلية التفسير وفحص العدالة لازم يكونوا في كل تدقيق للنموذج.",
+    "en": "Interpretability and a fairness check belong in every audit of the model."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u09_09.audio"
+  },
+  {
    "id": "nl.c1.sent.u10_01",
    "text": "In Oostenrijk zegt men Jänner in plaats van Januar.",
    "translations": {
@@ -15246,6 +17649,54 @@
    "audioId": "nl.c1.sent.u10_07.audio"
   },
   {
+   "id": "nl.c1.sent.u10_08",
+   "text": "De landelijke regio verschilt sterk van de stedelijke buurten.",
+   "translations": {
+    "ar": "المنطقة الريفية مختلفة جدًا عن أحياء المدينة.",
+    "en": "The rural region differs sharply from the urban neighbourhoods."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u10_08.audio"
+  },
+  {
+   "id": "nl.c1.sent.u10_09",
+   "text": "Mensen pendelen vanuit de buitenwijken omdat het vervoersnetwerk slecht is.",
+   "translations": {
+    "ar": "الناس بتتنقل من الضواحي لأن شبكة المواصلات ضعيفة.",
+    "en": "People commute from the outskirts because the transport network is poor."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u10_09.audio"
+  },
+  {
+   "id": "nl.c1.sent.u10_10",
+   "text": "Elke provincie houdt haar eigen dialect, klederdracht en streekgerecht.",
+   "translations": {
+    "ar": "كل مقاطعة بتحتفظ بلهجتها وزّيها وأكلتها البلدية.",
+    "en": "Every province keeps its own dialect, costume and local speciality."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u10_10.audio"
+  },
+  {
+   "id": "nl.c1.sent.u10_11",
+   "text": "De rivaliteit tussen de twee gemeenten is oud, maar de gastvrijheid is echt.",
+   "translations": {
+    "ar": "التنافس بين البلديتين قديم، بس كرم الضيافة حقيقي.",
+    "en": "The rivalry between the two municipalities is old, but the hospitality is real."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u10_11.audio"
+  },
+  {
    "id": "nl.c1.sent.u11_01",
    "text": "Allereerst wil ik het publiek bedanken.",
    "translations": {
@@ -15328,6 +17779,18 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.c1.sent.u11_07.audio"
+  },
+  {
+   "id": "nl.c1.sent.u11_08",
+   "text": "Een weerlegging vraagt een retorische vraag, structuurwoorden en een korte samenvatting.",
+   "translations": {
+    "ar": "الرد على الحجة محتاج سؤال بلاغي وتوجيه كلام وتلخيص قصير.",
+    "en": "A rebuttal needs a rhetorical question, signposting and a short summation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.c1.sent.u11_08.audio"
   }
  ],
  "grammar": [
@@ -16047,8 +18510,30 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.c1.u01.cloze.08",
+   "lessonId": "nl.c1.u01.l07",
+   "unitId": "nl.c1.u01",
+   "type": "cloze",
+   "prompt": "De ____ doorliep de peerreview en kwam terug met een errata.",
+   "answer": "dissertatie",
+   "base": "dissertatie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.c1.u01.cloze.09",
+   "lessonId": "nl.c1.u01.l07",
+   "unitId": "nl.c1.u01",
+   "type": "cloze",
+   "prompt": "De ____ en de begeleider bespraken de cijferlijst en de bijlage.",
+   "answer": "examinator",
+   "base": "examinator",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.c1.gram.u02.ex01",
-   "lessonId": "nl.c1.u02.l04",
+   "lessonId": "nl.c1.u02.l05",
    "unitId": "nl.c1.u02",
    "type": "fill_blank",
    "prompt": "___ een geweten heeft, kan dat niet rechtvaardigen.",
@@ -16059,7 +18544,7 @@
   },
   {
    "id": "nl.c1.gram.u02.ex02",
-   "lessonId": "nl.c1.u02.l04",
+   "lessonId": "nl.c1.u02.l05",
    "unitId": "nl.c1.u02",
    "type": "fill_blank",
    "prompt": "Alles ___ hij zegt, klopt.",
@@ -16070,7 +18555,7 @@
   },
   {
    "id": "nl.c1.gram.u02.ex03",
-   "lessonId": "nl.c1.u02.l04",
+   "lessonId": "nl.c1.u02.l05",
    "unitId": "nl.c1.u02",
    "type": "fill_blank",
    "prompt": "Hoe langer ik nadenk, ___ onzekerder ik word.",
@@ -16081,7 +18566,7 @@
   },
   {
    "id": "nl.c1.gram.u02.ex04",
-   "lessonId": "nl.c1.u02.l04",
+   "lessonId": "nl.c1.u02.l05",
    "unitId": "nl.c1.u02",
    "type": "fill_blank",
    "prompt": "Hij doet ___ hij niets weet. (as if)",
@@ -16092,7 +18577,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.01",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "Wie een ____ heeft, kan dat niet rechtvaardigen.",
@@ -16103,7 +18588,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.02",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "____ zonder verantwoordelijkheid heeft gevolgen.",
@@ -16114,7 +18599,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.03",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "De filosoof beschrijft een ____ dilemma.",
@@ -16125,7 +18610,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.04",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "____ en veiligheid staan op gespannen voet: elke beperking moet evenredig zijn.",
@@ -16136,7 +18621,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.05",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "Toezicht is opdringerig als de staat het niet kan ____.",
@@ -16147,7 +18632,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.06",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "____ tolereren beperkingen alleen zolang de autoriteiten transparant blijven.",
@@ -16158,7 +18643,7 @@
   },
   {
    "id": "nl.c1.u02.cloze.07",
-   "lessonId": "nl.c1.u02.l06",
+   "lessonId": "nl.c1.u02.l07",
    "unitId": "nl.c1.u02",
    "type": "cloze",
    "prompt": "Het ____ is omstreden, maar het compromis is onvermijdelijk.",
@@ -16290,7 +18775,7 @@
   },
   {
    "id": "nl.c1.gram.u04.ex01",
-   "lessonId": "nl.c1.u04.l04",
+   "lessonId": "nl.c1.u04.l05",
    "unitId": "nl.c1.u04",
    "type": "fill_blank",
    "prompt": "De minister ___ op de hoogte zijn geweest. (reportedly)",
@@ -16301,7 +18786,7 @@
   },
   {
    "id": "nl.c1.gram.u04.ex02",
-   "lessonId": "nl.c1.u04.l04",
+   "lessonId": "nl.c1.u04.l05",
    "unitId": "nl.c1.u04",
    "type": "fill_blank",
    "prompt": "___ de woordvoerder is dat niet waar. (according to)",
@@ -16312,7 +18797,7 @@
   },
   {
    "id": "nl.c1.gram.u04.ex03",
-   "lessonId": "nl.c1.u04.l04",
+   "lessonId": "nl.c1.u04.l05",
    "unitId": "nl.c1.u04",
    "type": "fill_blank",
    "prompt": "Hij ___ dat hij fouten had gemaakt. (admitted, toegeven)",
@@ -16323,7 +18808,7 @@
   },
   {
    "id": "nl.c1.gram.u04.ex04",
-   "lessonId": "nl.c1.u04.l04",
+   "lessonId": "nl.c1.u04.l05",
    "unitId": "nl.c1.u04",
    "type": "fill_blank",
    "prompt": "Ze ___ alles. (denied, ontkennen)",
@@ -16334,7 +18819,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.01",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "De ____ zei dat de meerderheid de wet had verworpen.",
@@ -16345,7 +18830,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.02",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "Elke ____ moet het verdrag ondertekenen.",
@@ -16356,7 +18841,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.03",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "De coalitie heeft de ____ nodig.",
@@ -16367,7 +18852,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.04",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "Het ____ ratificeerde het verdrag na lange onderhandelingen.",
@@ -16378,7 +18863,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.05",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "De coalitie heeft een krappe meerderheid en heeft de ____ nodig.",
@@ -16389,7 +18874,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.06",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "De regering kondigde ____ aan, maar het deficit blijft.",
@@ -16400,7 +18885,7 @@
   },
   {
    "id": "nl.c1.u04.cloze.07",
-   "lessonId": "nl.c1.u04.l06",
+   "lessonId": "nl.c1.u04.l07",
    "unitId": "nl.c1.u04",
    "type": "cloze",
    "prompt": "De ____ werd unaniem aangenomen en snel uitgevoerd.",
@@ -16527,6 +19012,17 @@
    "prompt": "Preventie en screening verlagen de ____ van de ziekte.",
    "answer": "incidentie",
    "base": "incidentie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.c1.u05.cloze.08",
+   "lessonId": "nl.c1.u05.l07",
+   "unitId": "nl.c1.u05",
+   "type": "cloze",
+   "prompt": "De epidemiologie bestudeert de ____ en de triage beslist wie eerst wordt behandeld.",
+   "answer": "prevalentie",
+   "base": "prevalentie",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -16664,7 +19160,7 @@
   },
   {
    "id": "nl.c1.gram.u07.ex01",
-   "lessonId": "nl.c1.u07.l04",
+   "lessonId": "nl.c1.u07.l05",
    "unitId": "nl.c1.u07",
    "type": "fill_blank",
    "prompt": "Je leert door ___ spreken.",
@@ -16675,7 +19171,7 @@
   },
   {
    "id": "nl.c1.gram.u07.ex02",
-   "lessonId": "nl.c1.u07.l04",
+   "lessonId": "nl.c1.u07.l05",
    "unitId": "nl.c1.u07",
    "type": "fill_blank",
    "prompt": "Ik blijf, ___ hij emigreert. (whereas)",
@@ -16686,7 +19182,7 @@
   },
   {
    "id": "nl.c1.gram.u07.ex03",
-   "lessonId": "nl.c1.u07.l04",
+   "lessonId": "nl.c1.u07.l05",
    "unitId": "nl.c1.u07",
    "type": "fill_blank",
    "prompt": "Ik kom, ___ het niet regent. (provided that)",
@@ -16697,7 +19193,7 @@
   },
   {
    "id": "nl.c1.gram.u07.ex04",
-   "lessonId": "nl.c1.u07.l04",
+   "lessonId": "nl.c1.u07.l05",
    "unitId": "nl.c1.u07",
    "type": "fill_blank",
    "prompt": "Hij spreekt geen Engels, laat ___ Nederlands.",
@@ -16708,7 +19204,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.01",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "Mijn ____ liggen in Egypte, terwijl mijn kinderen zich Nederlands voelen.",
@@ -16719,7 +19215,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.02",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "Heimwee hoort bij mijn ____.",
@@ -16730,7 +19226,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.03",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "____ verrijkt een samenleving.",
@@ -16741,7 +19237,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.04",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "Het verlangen naar het thuisland verdwijnt nooit, ook niet in ____.",
@@ -16752,7 +19248,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.05",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "Veel ____ behouden hun moedertaal en voelen zich toch geworteld.",
@@ -16763,7 +19259,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.06",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "De tweede generatie leeft vaak tussen twee ____.",
@@ -16774,7 +19270,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.07",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "Vooroordelen en discriminatie bemoeilijken de ____.",
@@ -16785,7 +19281,7 @@
   },
   {
    "id": "nl.c1.u07.cloze.08",
-   "lessonId": "nl.c1.u07.l06",
+   "lessonId": "nl.c1.u07.l07",
    "unitId": "nl.c1.u07",
    "type": "cloze",
    "prompt": "____ en traditie horen bij het gevoel erbij te horen.",
@@ -17048,6 +19544,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.c1.u09.cloze.09",
+   "lessonId": "nl.c1.u09.l06",
+   "unitId": "nl.c1.u09",
+   "type": "cloze",
+   "prompt": "Interpreteerbaarheid en een fairnesscontrole horen bij elke ____ van het model.",
+   "answer": "audit",
+   "base": "audit",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.c1.gram.u10.ex01",
    "lessonId": "nl.c1.u10.l05",
    "unitId": "nl.c1.u10",
@@ -17290,6 +19797,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.c1.u11.cloze.08",
+   "lessonId": "nl.c1.u11.l06",
+   "unitId": "nl.c1.u11",
+   "type": "cloze",
+   "prompt": "Een ____ vraagt een retorische vraag, structuurwoorden en een korte samenvatting.",
+   "answer": "weerlegging",
+   "base": "weerlegging",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.c1.u12.exam.01",
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
@@ -17426,8 +19944,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: متغير",
-   "answer": "variabele",
+   "prompt": "Schrijf het Nederlandse woord voor: متماسك",
+   "answer": "coherent",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17437,8 +19955,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: يبرر",
-   "answer": "rechtvaardigen",
+   "prompt": "Schrijf het Nederlandse woord voor: حرية",
+   "answer": "vrijheid",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17448,8 +19966,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: قناعة",
-   "answer": "overtuiging",
+   "prompt": "Schrijf het Nederlandse woord voor: يتحمّل",
+   "answer": "tolereren",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17459,8 +19977,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: شركة شحن",
-   "answer": "koerier",
+   "prompt": "Schrijf het Nederlandse woord voor: شكوى",
+   "answer": "klacht",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17470,8 +19988,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: لفتة كرم",
-   "answer": "coulance",
+   "prompt": "Schrijf het Nederlandse woord voor: مناقصة",
+   "answer": "aanbesteding",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17481,8 +19999,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: يتهم",
-   "answer": "beschuldigen",
+   "prompt": "Schrijf het Nederlandse woord voor: يرفض",
+   "answer": "verwerpen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17492,8 +20010,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: وعليه",
-   "answer": "dienovereenkomstig",
+   "prompt": "Schrijf het Nederlandse woord voor: مبدئي",
+   "answer": "voorlopig",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17503,8 +20021,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: معدل الحدوث",
-   "answer": "incidentie",
+   "prompt": "Schrijf het Nederlandse woord voor: علاج",
+   "answer": "behandeling",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17514,8 +20032,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: مكمل غذائي",
-   "answer": "supplement",
+   "prompt": "Schrijf het Nederlandse woord voor: اختراق علمي",
+   "answer": "doorbraak",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17525,8 +20043,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: شخصية معارضة",
-   "answer": "tegenspeler",
+   "prompt": "Schrijf het Nederlandse woord voor: استرجاع",
+   "answer": "flashback",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17536,8 +20054,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: انتماء",
-   "answer": "erbij horen",
+   "prompt": "Schrijf het Nederlandse woord voor: فكرة أساسية",
+   "answer": "uitgangspunt",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17547,8 +20065,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: أجنبي",
-   "answer": "buitenlands",
+   "prompt": "Schrijf het Nederlandse woord voor: ثنائي اللغة",
+   "answer": "tweetalig",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17558,8 +20076,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: يشتغل حد",
-   "answer": "iemand voor de gek houden",
+   "prompt": "Schrijf het Nederlandse woord voor: يضحك على",
+   "answer": "uitlachen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17569,8 +20087,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: إيماءة",
-   "answer": "gebaar",
+   "prompt": "Schrijf het Nederlandse woord voor: تعبير الوش",
+   "answer": "gezichtsuitdrukking",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17580,8 +20098,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: تدقيق",
-   "answer": "audit",
+   "prompt": "Schrijf het Nederlandse woord voor: تنظيم",
+   "answer": "regulering",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17591,8 +20109,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: فلاندرز",
-   "answer": "Vlaanderen",
+   "prompt": "Schrijf het Nederlandse woord voor: فنلندا",
+   "answer": "Finland",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17602,8 +20120,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: محافظ",
-   "answer": "conservatief",
+   "prompt": "Schrijf het Nederlandse woord voor: زيّ شعبي",
+   "answer": "klederdracht",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -17613,8 +20131,8 @@
    "lessonId": "nl.c1.u12.l02",
    "unitId": "nl.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: أولًا",
-   "answer": "allereerst",
+   "prompt": "Schrijf het Nederlandse woord voor: جدول أعمال",
+   "answer": "agenda",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

@@ -16,7 +16,9 @@ builder drops a row whose word any of the three languages has taught before.
 """
 
 TOPUP = {
-    "u01": """
+    'u01': """
+
+
 source | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | en källa, källor
 method | n | method | منهج | die Methode, Methoden | de methode, methoden | en metod, metoder
 approach | n | approach | مقاربة | der Ansatz, Ansätze | de benadering, benaderingen | ett tillvägagångssätt, tillvägagångssätt
@@ -68,8 +70,24 @@ literature_review | n | literature review | مراجعة الأدبيات | der 
 footnote_ref | n | reference (in a text) | مرجع | der Verweis, Verweise | de verwijzing, verwijzingen | en hänvisning, hänvisningar
 profound | adj | profound | عميق | tiefgreifend | diepgaand | djupgående
 conclusive | adj | conclusive | قاطع | eindeutig | sluitend | avgörande
+dissertation | n | doctoral dissertation | رسالة دكتوراه | die Dissertation, Dissertationen | de dissertatie, dissertaties | en doktorsavhandling, doktorsavhandlingar
+peer_review | n | peer review | تحكيم علمي | die Begutachtung, Begutachtungen | de peerreview, peerreviews | en sakkunniggranskning, sakkunniggranskningar
+examiner | n | examiner | ممتحن | der Prüfer, Prüfer | de examinator, examinatoren | en examinator, examinatorer
+supervisor | n | academic supervisor | مشرف أكاديمي | der Betreuer, Betreuer | de begeleider, begeleiders | en handledare, handledare
+colloquium | n | colloquium | ندوة علمية | das Kolloquium, Kolloquien | het colloquium, colloquia | ett kollokvium, kollokvier
+transcript | n | academic transcript | بيان درجات | die Studienleistungen | de cijferlijst, cijferlijsten | en betygsutdrag, betygsutdrag
+appendix | n | appendix | ملحق | der Anhang, Anhänge | de bijlage, bijlagen | en bilaga, bilagor
+glossary | n | glossary | قائمة مصطلحات | das Glossar, Glossare | de woordenlijst, woordenlijsten | en ordlista, ordlistor
+preprint | n | preprint | نسخة أولية للبحث | das Preprint, Preprints | de preprint, preprints | en preprint, preprints
+monograph | n | monograph | دراسة مفصلة | die Monografie, Monografien | de monografie, monografieën | en monografi, monografier
+referee_v | v | to referee a paper | يحكّم بحثًا | begutachten | beoordelen | granska
+erratum | n | erratum | تصحيح خطأ في بحث | das Erratum, Errata | de errata | en errata
+compendium | n | compendium | مجموعة مختصرة | das Kompendium, Kompendien | het compendium, compendia | en kompendium, kompendier
+treatise | n | treatise | أطروحة مطولة | die Abhandlung, Abhandlungen | de verhandeling, verhandelingen | en avhandling, avhandlingar
 """,
-    "u02": """
+    'u02': """
+
+
 freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | en frihet, friheter
 security | n | security | أمان | die Sicherheit | de veiligheid | en säkerhet
 right_n | n | right (entitlement) | حق | das Recht, Rechte | het recht, rechten | en rättighet, rättigheter
@@ -118,8 +136,24 @@ compromise_n | n | compromise | حل وسط | der Kompromiss, Kompromisse | het 
 incentive | n | incentive | حافز | der Anreiz, Anreize | de prikkel, prikkels | ett incitament, incitament
 enforce | v | to enforce | يفرض | durchsetzen | handhaven | verkställa
 oversight | n | oversight (supervision) | رقابة إدارية | die Aufsicht | het toezicht | en tillsyn
+coercion | n | coercion | إكراه | der Zwang | de dwang | en tvång
+paternalism | n | paternalism | وصاية | der Paternalismus | het paternalisme | en paternalism
+autonomy | n | autonomy | استقلالية | die Autonomie | de autonomie | en autonomi
+solidarity | n | solidarity | تضامن | die Solidarität | de solidariteit | en solidaritet
+whistleblower | n | whistleblower | مبلّغ عن فساد | der Whistleblower, Whistleblower | de klokkenluider, klokkenluiders | en visselblåsare, visselblåsare
+derogation | n | derogation | استثناء من قاعدة | die Abweichung, Abweichungen | de afwijking, afwijkingen | en undantag, undantag
+injunction | n | injunction | أمر قضائي | die einstweilige Verfügung | de gerechtelijk bevel | en föreläggande, förelägganden
+statute | n | statute | قانون مكتوب | das Gesetz, Gesetze | de wet, wetten | en lag, lagar
+jurisprudence | n | jurisprudence | فقه قضائي | die Rechtslehre | de rechtsleer | en rättsvetenskap
+enfranchise | v | to enfranchise | يمنح حق التصويت | das Wahlrecht geben | kiesrecht geven | ge rösträtt
+arbitrariness | n | arbitrariness | تعسّف | die Willkür | de willekeur | en godtycklighet
+coercive | adj | coercive | قهري | zwangsweise | dwingend | tvingande
+legitimacy | n | legitimacy | شرعية | die Legitimität | de legitimiteit | en legitimitet
+discretion | n | discretion | سلطة تقديرية | das Ermessen | de beoordelingsvrijheid | en skönsmässighet
 """,
-    "u03": """
+    'u03': """
+
+
 complaint | n | complaint | شكوى | die Beschwerde, Beschwerden | de klacht, klachten | ett klagomål, klagomål
 refund | n | refund | استرداد فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
 warranty | n | warranty | ضمان | die Garantie, Garantien | de garantie, garanties | en garanti, garantier
@@ -171,8 +205,24 @@ terminate | v | to terminate a contract | يفسخ العقد | kündigen | opze
 remedy | n | remedy | حل للعيب | die Abhilfe | de oplossing, oplossingen | en åtgärd, åtgärder
 waiver | n | waiver | تنازل عن حق | der Verzicht | de kwijtschelding, kwijtscheldingen | en avstående, avståenden
 draft_n | n | draft | مسودة | der Entwurf, Entwürfe | de opzet, opzetten | ett utkast, utkast
+indemnity | n | indemnity | تعويض عن خسارة | die Schadensersatzpflicht | de schadeloosstelling | en skadeersättning, skadeersättningar
+force_majeure | n | force majeure | قوة قاهرة | die höhere Gewalt | de overmacht | en force majeure
+arbitration | n | arbitration | تحكيم | das Schiedsverfahren, Schiedsverfahren | de arbitrage, arbitrages | en skiljeförfarande, skiljeförfaranden
+breach | n | breach of contract | إخلال بالعقد | die Vertragsverletzung, Vertragsverletzungen | de contractbreuk, contractbreuken | en avtalsbrott, avtalsbrott
+escrow | n | escrow account | حساب ضامن | das Treuhandkonto, Treuhandkonten | de derdenrekening, derdenrekeningen | en spärrat konto, spärrade konton
+procurement | n | procurement | مشتريات | die Beschaffung | de inkoop | en upphandling, upphandlingar
+milestone | n | milestone | مرحلة إنجاز | der Meilenstein, Meilensteine | de mijlpaal, mijlpalen | en milstolpe, milstolpar
+retainer | n | retainer fee | أتعاب مقدمة | das Pauschalhonorar, Pauschalhonorare | de voorafbetaling, voorafbetalingen | en förskottsarvode, förskottsarvoden
+deliverable | n | deliverable | مُخرَج متفق عليه | das Arbeitsergebnis, Arbeitsergebnisse | de oplevering, opleveringen | en leverans, leveranser
+consignment | n | consignment | إرسالية | die Lieferung, Lieferungen | de zending, zendingen | en sändning, sändningar
+demurrage | n | demurrage | غرامة تأخير شحن | das Standgeld | de opslagkosten | en liggavgift, liggavgifter
+indemnify | v | to indemnify | يعوّض | entschädigen | schadeloosstellen | gottgöra
+novation | n | novation | تجديد العقد | die Vertragsänderung, Vertragsänderungen | de novatie | en ombildning, ombildningar
+recourse | n | recourse | حق الرجوع | der Rückgriff, Rückgriffe | de terugvordering | en regress, regresser
 """,
-    "u04": """
+    'u04': """
+
+
 treaty | n | treaty | معاهدة | der Vertrag, Verträge | het verdrag, verdragen | ett fördrag, fördrag
 parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | en parlament, parlament
 legislation | n | legislation | تشريع | die Gesetzgebung | de wetgeving | en lagstiftning
@@ -225,14 +275,23 @@ correspondent | n | correspondent | مراسل | der Korrespondent, Korresponden
 headline_n | n | headline | عنوان خبر | die Schlagzeile, Schlagzeilen | de kop, koppen | en rubrik, rubriker
 source_leak | n | leak to the press | تسريب | die undichte Stelle | de lek, lekken | en läcka, läckor
 briefing | n | briefing | إحاطة | die Unterrichtung, Unterrichtungen | de briefing, briefings | en briefing, briefinger
+bureaucracy | n | bureaucracy | بيروقراطية | die Bürokratie, Bürokratien | de bureaucratie, bureaucratieën | en byråkrati, byråkratier
+technocrat | n | technocrat | تكنوقراطي | der Technokrat, Technokraten | de technocraat, technocraten | en teknokrat, teknokrater
+electorate | n | electorate | جمهور الناخبين | die Wählerschaft | de kiezerskorps | en väljarkår, väljarkårer
+mandate | n | political mandate | تفويض | das Mandat, Mandate | het mandaat, mandaten | en mandat, mandat
+quorum | n | quorum | نصاب قانوني | das Quorum, Quoren | het quorum, quorum | en beslutsmässighet
+communique | n | communiqué | بيان مشترك | das Kommuniqué, Kommuniqués | de mededeling, mededelingen | en kommuniké, kommunikéer
+protocol_n | n | protocol | بروتوكول | das Protokoll, Protokolle | het protocol, protocollen | en protokoll, protokoll
+envoy | n | envoy | مبعوث | der Gesandte, Gesandte | de gezant, gezanten | en sändebud, sändebud
+bloc | n | political bloc | تكتل | der Block, Blöcke | het blok, blokken | en block, block
+federalism | n | federalism | فيدرالية | der Föderalismus | het federalisme | en federalism
+subsidiarity | n | subsidiarity | تفويض للسلطات الأدنى | die Subsidiarität | de subsidiariteit | en subsidiaritet
+caucus | n | party caucus | كتلة حزبية | die Fraktion, Fraktionen | de fractie, fracties | en partigrupp, partigrupper
+ballot | n | ballot | اقتراع | der Wahlgang, Wahlgänge | de stembusgang, stembusgangen | en omröstning, omröstningar
+incumbent | n | incumbent | صاحب المنصب | der Amtsinhaber, Amtsinhaber | de zittende, zittenden | en sittande, sittande
 """,
-}
+    'u05': """
 
-
-SENTENCES = {}
-
-TOPUP.update({
-    "u05": """
 study_n | n | study | دراسة | die Studie, Studien | de studie, studies | en studie, studier
 participant | n | participant | مشارك | der Teilnehmer, Teilnehmer | de deelnemer, deelnemers | en deltagare, deltagare
 dose | n | dose | جرعة | die Dosis, Dosen | de dosis, doses | en dos, doser
@@ -283,8 +342,14 @@ diet_n | n | diet | نظام غذائي | die Diät, Diäten | het dieet, diëte
 supplement | n | food supplement | مكمل غذائي | das Nahrungsergänzungsmittel, Nahrungsergänzungsmittel | het supplement, supplementen | en kosttillskott, kosttillskott
 clinical | adj | clinical | إكلينيكي | klinisch | klinisch | klinisk
 dosage | n | dosage | مقدار الجرعة | die Dosierung, Dosierungen | de dosering, doseringen | en dosering, doseringar
+immunisation | n | immunisation | تحصين | die Immunisierung, Immunisierungen | de immunisatie | en immunisering
+pathogen | n | pathogen | مسبب مرض | der Krankheitserreger, Krankheitserreger | de ziekteverwekker, ziekteverwekkers | en patogen, patogener
+prevalence | n | prevalence | انتشار المرض | die Verbreitung | de prevalentie | en förekomst, förekomster
+prophylaxis | n | prophylaxis | وقاية دوائية | die Prophylaxe | de profylaxe | en profylax
+triage | n | triage | فرز الحالات | die Triage | de triage | en triage
 """,
-    "u06": """
+    'u06': """
+
 plot | n | plot | حبكة | die Handlung, Handlungen | de verhaallijn, verhaallijnen | en handling, handlingar
 screenplay | n | screenplay | سيناريو | das Drehbuch, Drehbücher | het scenario, scenario's | ett manus, manus
 director | n | director | مخرج | der Regisseur, Regisseure | de regisseur, regisseurs | en regissör, regissörer
@@ -335,8 +400,14 @@ scriptwriter | n | scriptwriter | كاتب السيناريو | der Drehbuchauto
 premise_story | n | premise of a story | فكرة أساسية | die Ausgangslage, Ausgangslagen | het uitgangspunt, uitgangspunten | en utgångspunkt, utgångspunkter
 symbolism | n | symbolism | رمزية | die Symbolik | de symboliek | en symbolik
 realism | n | realism | واقعية | der Realismus | het realisme | en realism
+leitmotif | n | leitmotif | فكرة موسيقية متكررة | das Leitmotiv, Leitmotive | het leidmotief, leidmotieven | en ledmotiv, ledmotiv
+mise_en_scene | n | mise en scène | إخراج المشهد | die Inszenierung, Inszenierungen | de enscenering, ensceneringen | en iscensättning, iscensättningar
+episodic | adj | episodic | متقطع الأحداث | episodisch | episodisch | episodisk
+neo_realism | n | neorealism | واقعية جديدة | der Neorealismus | het neorealisme | en neorealism
+retrospective | n | retrospective | معرض استعادي | die Retrospektive, Retrospektiven | de retrospectieve, retrospectieven | en retrospektiv, retrospektiv
 """,
-    "u07": """
+    'u07': """
+
 belonging | n | belonging | إحساس بالانتماء | die Zugehörigkeit | het gevoel erbij te horen | en tillhörighet
 homeland | n | homeland | وطن | die Heimat | het thuisland, thuislanden | en hemland, hemländer
 exile | n | exile | منفى | das Exil | de ballingschap | en exil, exiler
@@ -385,8 +456,14 @@ bittersweet | adj | bittersweet | حلو ومرّ | bittersüß | bitterzoet | b
 ancestor | n | ancestor | جدّ من الأجداد | der Vorfahre, Vorfahren | de voorouder, voorouders | en förfader, förfäder
 tradition | n | tradition | تقليد | die Tradition, Traditionen | de traditie, tradities | en tradition, traditioner
 custom_n | n | custom | عادة | die Sitte, Sitten | de gewoonte, gewoonten | en sed, seder
+ethnography | n | ethnography | دراسة إثنوغرافية | die Ethnografie, Ethnografien | de etnografie | en etnografi, etnografier
+hyphenated | adj | hyphenated identity | هوية مركبة | mit Bindestrich | met koppelteken | med bindestreck
+assimilationist | adj | assimilationist | اندماجي | assimilationistisch | assimilationistisch | assimilationsinriktad
+transnational | adj | transnational | عابر للحدود | transnational | transnationaal | transnationell
+second_home | n | second home | وطن تاني | die zweite Heimat | het tweede thuisland | en andra hemland
 """,
-    "u08": """
+    'u08': """
+
 humour | n | humour | حس دعابة | der Humor | de humor | en humor
 sarcasm | n | sarcasm | سخرية لاذعة | der Sarkasmus | het sarcasme | en sarkasm
 pun | n | pun | تلاعب لفظي | das Wortspiel, Wortspiele | de woordspeling, woordspelingen | en ordvits, ordvitsar
@@ -434,11 +511,14 @@ irony | n | irony | مفارقة ساخرة | die Ironie | de ironie | en ironi
 awkward_silence | n | awkward silence | صمت محرج | die peinliche Stille | de ongemakkelijke stilte | en pinsam tystnad
 nonsense | n | nonsense | كلام فاضي | der Unsinn | de onzin | en nonsens
 wisecrack | n | wisecrack | تعليق ساخر | der Spruch, Sprüche | de kwinkslag, kwinkslagen | en spydighet, spydigheter
+double_entendre | n | double entendre | تلميح بمعنيين | die Zweideutigkeit, Zweideutigkeiten | de dubbelzinnigheid, dubbelzinnigheden | en dubbeltydighet, dubbeltydigheter
+farce | n | farce | مهزلة | die Farce, Farcen | de klucht, kluchten | en fars, farser
+satire | n | satire | هجاء ساخر | die Satire, Satiren | de satire, satires | en satir, satirer
+lampoon | n | lampoon | هجاء لاذع | die Schmähschrift, Schmähschriften | de hekeldicht | en smädeskrift, smädeskrift
+levity | n | levity | خفة وعدم جدية | die Leichtfertigkeit | de lichtzinnigheid | en lättsinne
 """,
-})
+    'u09': """
 
-TOPUP.update({
-    "u09": """
 algorithm | n | algorithm | خوارزمية | der Algorithmus, Algorithmen | het algoritme, algoritmen | en algoritm, algoritmer
 automate | v | to automate | يؤتمت | automatisieren | automatiseren | automatisera
 opaque | adj | opaque | غير شفاف | undurchsichtig | ondoorzichtig | ogenomtränglig
@@ -481,8 +561,14 @@ inherent | adj | inherent | متأصل | inhärent | inherent | inneboende
 systemic | adj | systemic | نظامي | systemisch | systemisch | systemisk
 withdraw_consent | v | to withdraw consent | يسحب الموافقة | die Einwilligung widerrufen | de toestemming intrekken | återkalla samtycke
 job_application | n | job application | طلب توظيف | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | en jobbansökan, jobbansökningar
+interpretability | n | interpretability | قابلية التفسير | die Interpretierbarkeit | de interpreteerbaarheid | en tolkningsbarhet
+dataset | n | dataset | مجموعة بيانات | der Datensatz, Datensätze | de dataset, datasets | en datamängd, datamängder
+fine_tune | v | to fine-tune a model | يضبط النموذج بدقة | feinabstimmen | fijn afstellen | finjustera
+benchmark | n | benchmark | اختبار مرجعي | der Maßstab, Maßstäbe | de maatstaf, maatstaven | en riktmärke, riktmärken
+hallucination | n | hallucination | هلوسة النموذج | die Halluzination, Halluzinationen | de hallucinatie, hallucinaties | en hallucination, hallucinationer
 """,
-    "u10": """
+    'u10': """
+
 region | n | region | منطقة | die Region, Regionen | de regio, regio's | en region, regioner
 provincial | adj | provincial | إقليمي | provinziell | provinciaal | provinsiell
 urban | adj | urban | حضري | städtisch | stedelijk | urbana
@@ -531,8 +617,14 @@ local_dialect | n | local dialect | لهجة محلية | der Ortsdialekt, Ortsd
 misconception | n | misconception | فكرة خاطئة | die Fehlvorstellung, Fehlvorstellungen | de misvatting, misvattingen | en missuppfattning, missuppfattningar
 counterpart | n | counterpart | نظير | das Gegenüber | de tegenhanger, tegenhangers | en motsvarighet, motsvarigheter
 adapt | v | to adapt | يتأقلم | sich anpassen — | zich aanpassen | anpassa sig
+patois | n | patois | لهجة محلية قديمة | der Dialekt, Dialekte | het dialect, dialecten | en traktensmål
+parish | n | parish | أبرشية | die Pfarrei, Pfarreien | de parochie, parochies | en församling, församlingar
+market_town | n | market town | بلدة سوق | die Kleinstadt, Kleinstädte | de marktstad, marktsteden | en småstad, småstäder
+upland | n | upland | مرتفعات | das Hochland | het hoogland | en högland
+coastal | adj | coastal | ساحلي | an der Küste | kust- | kustnära
 """,
-    "u11": """
+    'u11': """
+
 summarise | v | to summarise | يلخّص | zusammenfassen | samenvatten | sammanfatta
 takeaway | n | key takeaway | الخلاصة | die Kernaussage, Kernaussagen | de kernboodschap, kernboodschappen | en huvudbudskap, huvudbudskap
 key_point | n | key point | نقطة أساسية | der Kernpunkt, Kernpunkte | het kernpunt, kernpunten | en huvudpunkt, huvudpunkter
@@ -576,79 +668,131 @@ clarity | n | clarity | وضوح | die Klarheit | de helderheid | en klarhet
 conclusion_slide | n | concluding slide | شريحة الختام | die Schlussfolie, Schlussfolien | de slotdia, slotdia's | en avslutningsbild, avslutningsbilder
 question_round | n | question round | مداخلات | die Fragerunde, Fragerunden | de vragenronde, vragenrondes | en frågestund, frågestunder
 field_question | v | to take questions | يجاوب على الأسئلة | Fragen beantworten | vragen beantwoorden | besvara frågor
+rebuttal | n | rebuttal | رد على حجة | die Widerlegung, Widerlegungen | de weerlegging, weerleggingen | en vederläggning, vederläggningar
+opener_n | n | opening (of a talk) | افتتاحية | der Einstieg, Einstiege | de opening, openingen | en inledning, inledningar
+rhetorical_question | n | rhetorical question | سؤال بلاغي | die rhetorische Frage, rhetorische Fragen | de retorische vraag, retorische vragen | en retorisk fråga, retoriska frågor
+signposting | n | signposting | توجيه الكلام | die Gliederungssignale | de structuurwoorden | en strukturmarkörer
+summation | n | summation | تلخيص ختامي | die Zusammenfassung, Zusammenfassungen | de samenvatting, samenvattingen | en sammanfattning, sammanfattningar
 """,
-})
+}
 
-SENTENCES.update({
-    "u01": """
+SENTENCES = {
+    'u01': """
+
 The method of this study is described in the abstract. | منهج الدراسة دي موصوف في ملخص البحث. | Die Methode dieser Studie wird im Abstract beschrieben. | De methode van deze studie wordt in het abstract beschreven. | Metoden för den här studien beskrivs i abstraktet.
 The source is cited in a footnote and listed in the bibliography. | المصدر مذكور في هامش وفي قائمة المراجع. | Die Quelle wird in einer Fußnote angeführt und in der Bibliografie aufgeführt. | De bron wordt in een voetnoot aangehaald en in de bibliografie vermeld. | Källan hänvisas till i en fotnot och finns med i bibliografin.
 The assumption is plausible, but the findings are ambiguous. | الافتراض معقول، بس نتايج البحث غامضة. | Die Annahme ist plausibel, aber die Befunde sind mehrdeutig. | De aanname is plausibel, maar de bevindingen zijn dubbelzinnig. | Antagandet är rimligt, men fynden är tvetydiga.
 A thorough evaluation of the data is therefore necessary. | لازم تقييم دقيق للبيانات من ثم. | Eine gründliche Bewertung der Daten ist daher notwendig. | Een grondige beoordeling van de gegevens is daarom nodig. | En grundlig utvärdering av data är därför nödvändig.
+The dissertation went through peer review and came back with an erratum. | الرسالة عدّت على التحكيم العلمي ورجعت بتصحيح. | Die Dissertation durchlief die Begutachtung und kam mit einem Erratum zurück. | De dissertatie doorliep de peerreview en kwam terug met een errata. | Doktorsavhandlingen gick igenom sakkunniggranskningen och kom tillbaka med en errata.
+The examiner and the supervisor discussed the transcript and the appendix. | الممتحن والمشرف ناقشوا بيان الدرجات والملحق. | Der Prüfer und der Betreuer besprachen die Studienleistungen und den Anhang. | De examinator en de begeleider bespraken de cijferlijst en de bijlage. | Examinatorn och handledaren diskuterade betygsutdraget och bilagan.
 """,
-    "u02": """
+    'u02': """
+
+Freedom and security are in tension: every restriction must be proportionate. | الحرية والأمان في شد بينهم: كل قيد لازم يكون متناسب. | Freiheit und Sicherheit stehen in Spannung: Jede Einschränkung muss verhältnismäßig sein. | Vrijheid en veiligheid staan op gespannen voet: elke beperking moet evenredig zijn. | Frihet och säkerhet står i spänning: varje inskränkning måste vara proportionerlig.
+Surveillance is intrusive unless the state can justify it. | المراقبة متطفّلة إلا لو الدولة قدرت تبرّرها. | Überwachung ist übergriffig, wenn der Staat sie nicht rechtfertigen kann. | Toezicht is opdringerig als de staat het niet kan rechtvaardigen. | Övervakning är påträngande om staten inte kan rättfärdiga den.
+Citizens tolerate restrictions only while the authorities stay transparent. | المواطنين بيتحملوا القيود بس طول ما السلطات شفافة. | Bürger dulden Einschränkungen nur, solange die Behörden transparent bleiben. | Burgers tolereren beperkingen alleen zolang de autoriteiten transparant blijven. | Medborgare tolererar inskränkningar bara så länge myndigheterna är transparenta.
+The debate is controversial, but the compromise is inevitable. | النقاش مثير للجدل، بس الحل الوسط محتوم. | Die Debatte ist umstritten, aber der Kompromiss ist unvermeidlich. | Het debat is omstreden, maar het compromis is onvermijdelijk. | Debatten är omstridd, men kompromissen är oundviklig.
 Freedom and security are in tension: every restriction must be proportionate. | الحرية والأمان في شد بينهم: كل قيد لازم يكون متناسب. | Freiheit und Sicherheit stehen in Spannung: Jede Einschränkung muss verhältnismäßig sein. | Vrijheid en veiligheid staan op gespannen voet: elke beperking moet evenredig zijn. | Frihet och säkerhet står i spänning: varje inskränkning måste vara proportionerlig.
 Surveillance is intrusive unless the state can justify it. | المراقبة متطفّلة إلا لو الدولة قدرت تبرّرها. | Überwachung ist übergriffig, wenn der Staat sie nicht rechtfertigen kann. | Toezicht is opdringerig als de staat het niet kan rechtvaardigen. | Övervakning är påträngande om staten inte kan rättfärdiga den.
 Citizens tolerate restrictions only while the authorities stay transparent. | المواطنين بيتحملوا القيود بس طول ما السلطات شفافة. | Bürger dulden Einschränkungen nur, solange die Behörden transparent bleiben. | Burgers tolereren beperkingen alleen zolang de autoriteiten transparant blijven. | Medborgare tolererar inskränkningar bara så länge myndigheterna är transparenta.
 The debate is controversial, but the compromise is inevitable. | النقاش مثير للجدل، بس الحل الوسط محتوم. | Die Debatte ist umstritten, aber der Kompromiss ist unvermeidlich. | Het debat is omstreden, maar het compromis is onvermijdelijk. | Debatten är omstridd, men kompromissen är oundviklig.
 """,
-    "u03": """
+    'u03': """
+
+The courier dispatched the shipment late, and the delay is unacceptable. | شركة الشحن بعتت الشحنة متأخرة، والتأخير غير مقبول. | Der Kurier hat die Sendung verspätet versandt, und die Verzögerung ist unannehmbar. | De koerier heeft de zending te laat verzonden en de vertraging is onaanvaardbaar. | Budet skickade iväg försändelsen sent och förseningen är oacceptabel.
+We will rectify the defect and offer a replacement as compensation. | هنصلّح العيب وهنعرض بديل كتعويض. | Wir beheben den Mangel und bieten als Entschädigung einen Ersatz an. | Wij verhelpen het gebrek en bieden als compensatie een vervanging aan. | Vi åtgärdar felet och erbjuder en ersättningsvara som kompensation.
+The clause is binding, so we have to pay the penalty. | البند ملزم، فمضطرين ندفع الغرامة. | Die Klausel ist verbindlich, deshalb müssen wir die Vertragsstrafe zahlen. | De clausule is bindend, dus moeten wij de boete betalen. | Klausulen är bindande, därför måste vi betala straffavgiften.
+Please clarify the discrepancy in the quotation in writing. | من فضلك وضّح التضارب اللي في عرض السعر كتابةً. | Bitte klären Sie die Unstimmigkeit im Angebot schriftlich. | Klaar alstublieft de discrepantie in de offerte schriftelijk op. | Vänligen klargör avvikelsen i offerten skriftligen.
 The courier dispatched the shipment late, and the delay is unacceptable. | شركة الشحن بعتت الشحنة متأخرة، والتأخير غير مقبول. | Der Kurier hat die Sendung verspätet versandt, und die Verzögerung ist unannehmbar. | De koerier heeft de zending te laat verzonden en de vertraging is onaanvaardbaar. | Budet skickade iväg försändelsen sent och förseningen är oacceptabel.
 We will rectify the defect and offer a replacement as compensation. | هنصلّح العيب وهنعرض بديل كتعويض. | Wir beheben den Mangel und bieten als Entschädigung einen Ersatz an. | Wij verhelpen het gebrek en bieden als compensatie een vervanging aan. | Vi åtgärdar felet och erbjuder en ersättningsvara som kompensation.
 The clause is binding, so we have to pay the penalty. | البند ملزم، فمضطرين ندفع الغرامة. | Die Klausel ist verbindlich, deshalb müssen wir die Vertragsstrafe zahlen. | De clausule is bindend, dus moeten wij de boete betalen. | Klausulen är bindande, därför måste vi betala straffavgiften.
 Please clarify the discrepancy in the quotation in writing. | من فضلك وضّح التضارب اللي في عرض السعر كتابةً. | Bitte klären Sie die Unstimmigkeit im Angebot schriftlich. | Klaar alstublieft de discrepantie in de offerte schriftelijk op. | Vänligen klargör avvikelsen i offerten skriftligen.
 """,
-    "u04": """
+    'u04': """
+
+Parliament ratified the treaty after a long negotiation. | البرلمان صادق على المعاهدة بعد مفاوضات طويلة. | Das Parlament ratifizierte den Vertrag nach langen Verhandlungen. | Het parlement ratificeerde het verdrag na lange onderhandelingen. | Parlamentet ratificerade fördraget efter långa förhandlingar.
+The coalition has a small majority and needs the opposition. | التحالف عنده أغلبية صغيرة ومحتاج المعارضة. | Die Koalition hat eine knappe Mehrheit und braucht die Opposition. | De coalitie heeft een krappe meerderheid en heeft de oppositie nodig. | Koalitionen har en knapp majoritet och behöver oppositionen.
+The government announced subsidies, but the deficit remains. | الحكومة أعلنت دعم، بس العجز لسه موجود. | Die Regierung kündigte Subventionen an, aber das Defizit bleibt. | De regering kondigde subsidies aan, maar het deficit blijft. | Regeringen tillkännagav subventioner, men underskottet kvarstår.
+The amendment was adopted unanimously and implemented quickly. | التعديل اتقبل بالإجماع واتنفّذ بسرعة. | Die Änderung wurde einstimmig angenommen und schnell umgesetzt. | De wijziging werd unaniem aangenomen en snel uitgevoerd. | Ändringen antogs enhälligt och genomfördes snabbt.
 Parliament ratified the treaty after a long negotiation. | البرلمان صادق على المعاهدة بعد مفاوضات طويلة. | Das Parlament ratifizierte den Vertrag nach langen Verhandlungen. | Het parlement ratificeerde het verdrag na lange onderhandelingen. | Parlamentet ratificerade fördraget efter långa förhandlingar.
 The coalition has a small majority and needs the opposition. | التحالف عنده أغلبية صغيرة ومحتاج المعارضة. | Die Koalition hat eine knappe Mehrheit und braucht die Opposition. | De coalitie heeft een krappe meerderheid en heeft de oppositie nodig. | Koalitionen har en knapp majoritet och behöver oppositionen.
 The government announced subsidies, but the deficit remains. | الحكومة أعلنت دعم، بس العجز لسه موجود. | Die Regierung kündigte Subventionen an, aber das Defizit bleibt. | De regering kondigde subsidies aan, maar het deficit blijft. | Regeringen tillkännagav subventioner, men underskottet kvarstår.
 The amendment was adopted unanimously and implemented quickly. | التعديل اتقبل بالإجماع واتنفّذ بسرعة. | Die Änderung wurde einstimmig angenommen und schnell umgesetzt. | De wijziging werd unaniem aangenomen en snel uitgevoerd. | Ändringen antogs enhälligt och genomfördes snabbt.
 """,
-    "u05": """
+    'u05': """
+
 The clinical trial measured the dose and recorded every side effect. | التجربة الإكلينيكية قاست الجرعة وسجلت كل عرض جانبي. | Die klinische Prüfung maß die Dosis und erfasste jede Nebenwirkung. | De klinische proef mat de dosis en registreerde elke bijwerking. | Den kliniska prövningen mätte dosen och registrerade varje biverkning.
 Participants with a chronic infection received a vaccine. | المشاركين اللي عندهم عدوى مزمنة خدوا لقاح. | Teilnehmer mit einer chronischen Infektion erhielten einen Impfstoff. | Deelnemers met een chronische infectie kregen een vaccin. | Deltagare med en kronisk infektion fick ett vaccin.
 The results are promising but inconclusive; the study must be replicated. | النتايج واعدة بس مش حاسمة؛ لازم التجربة تتكرر. | Die Ergebnisse sind vielversprechend, aber nicht eindeutig; die Studie muss wiederholt werden. | De resultaten zijn veelbelovend maar onbeslist; de studie moet worden gerepliceerd. | Resultaten är lovande men obestämda; studien måste replikeras.
 A sedentary lifestyle and poor nutrition raise the risk factor for obesity. | قلة الحركة والتغذية الوحشة بيرفعوا عامل خطر السمنة. | Ein sitzender Lebensstil und schlechte Ernährung erhöhen den Risikofaktor für Fettleibigkeit. | Een zittende leefstijl en slechte voeding verhogen de risicofactor voor obesitas. | En stillasittande livsstil och dålig näring ökar riskfaktorn för fetma.
 Prevention and screening lower the incidence of the disease. | الوقاية والفحص المبكر بيقللوا معدل حدوث المرض. | Vorbeugung und Früherkennung senken die Häufigkeit der Krankheit. | Preventie en screening verlagen de incidentie van de ziekte. | Förebyggande och screening sänker incidensen av sjukdomen.
+Epidemiology studies prevalence, and triage decides who is treated first. | علم الأوبئة بيدرس الانتشار، والفرز بيقرر مين يتعالج الأول. | Die Epidemiologie untersucht die Verbreitung, und die Triage entscheidet, wer zuerst behandelt wird. | De epidemiologie bestudeert de prevalentie en de triage beslist wie eerst wordt behandeld. | Epidemiologi studerar förekomsten och triage avgör vem som behandlas först.
 """,
-    "u06": """
+    'u06': """
+
+The director's adaptation has a slow-paced plot but a gripping soundtrack. | اقتباس المخرج حبكته بطيئة، بس الموسيقى بتشد. | Die Verfilmung des Regisseurs hat eine langsam erzählte Handlung, aber einen packenden Soundtrack. | De verfilming van de regisseur heeft een trage verhaallijn, maar een meeslepende soundtrack. | Regissörens filmatisering har en långsam handling men ett fängslande soundtrack.
+The cast gives a subtle performance; the dialogue is never melodramatic. | الممثلين أداءهم دقيق؛ الحوار مش عاطفي زيادة أبدًا. | Die Besetzung zeigt eine subtile Darbietung; der Dialog ist nie melodramatisch. | De cast geeft een subtiele vertolking; de dialoog is nooit melodramatisch. | Rollbesättningen ger en subtil tolkning; dialogen är aldrig melodramatisk.
+The film won the jury prize at the festival and was acclaimed by critics. | الفيلم خد جايزة التحكيم في المهرجان واتشاد بيه النقاد. | Der Film gewann den Jurypreis beim Festival und wurde von der Kritik gefeiert. | De film won de juryprijs op het festival en werd door de critici geprezen. | Filmen vann juryns pris på festivalen och hyllades av kritikerna.
+The montage and the camera work make the symbolism vivid. | المونتاج والتصوير بيخلوا الرمزية واضحة. | Die Montage und die Kameraarbeit machen die Symbolik lebendig. | De montage en het camerawerk maken de symboliek levendig. | Montaget och kameran gör symboliken levande.
+The sequel is overrated and full of clichés. | الجزء التاني مبالغ في تقييمه ومليان أفكار مستهلكة. | Die Fortsetzung ist überbewertet und voller Klischees. | Het vervolg is overschat en vol clichés. | Uppföljaren är överskattad och full av klichéer.
 The director's adaptation has a slow-paced plot but a gripping soundtrack. | اقتباس المخرج حبكته بطيئة، بس الموسيقى بتشد. | Die Verfilmung des Regisseurs hat eine langsam erzählte Handlung, aber einen packenden Soundtrack. | De verfilming van de regisseur heeft een trage verhaallijn, maar een meeslepende soundtrack. | Regissörens filmatisering har en långsam handling men ett fängslande soundtrack.
 The cast gives a subtle performance; the dialogue is never melodramatic. | الممثلين أداءهم دقيق؛ الحوار مش عاطفي زيادة أبدًا. | Die Besetzung zeigt eine subtile Darbietung; der Dialog ist nie melodramatisch. | De cast geeft een subtiele vertolking; de dialoog is nooit melodramatisch. | Rollbesättningen ger en subtil tolkning; dialogen är aldrig melodramatisk.
 The film won the jury prize at the festival and was acclaimed by critics. | الفيلم خد جايزة التحكيم في المهرجان واتشاد بيه النقاد. | Der Film gewann den Jurypreis beim Festival und wurde von der Kritik gefeiert. | De film won de juryprijs op het festival en werd door de critici geprezen. | Filmen vann juryns pris på festivalen och hyllades av kritikerna.
 The montage and the camera work make the symbolism vivid. | المونتاج والتصوير بيخلوا الرمزية واضحة. | Die Montage und die Kameraarbeit machen die Symbolik lebendig. | De montage en het camerawerk maken de symboliek levendig. | Montaget och kameran gör symboliken levande.
 The sequel is overrated and full of clichés. | الجزء التاني مبالغ في تقييمه ومليان أفكار مستهلكة. | Die Fortsetzung ist überbewertet und voller Klischees. | Het vervolg is overschat en vol clichés. | Uppföljaren är överskattad och full av klichéer.
 """,
-    "u07": """
+    'u07': """
+
+Nostalgia for the homeland never disappears, even in exile. | الحنين للوطن عمره ما بيختفي، حتى في المنفى. | Die Sehnsucht nach der Heimat verschwindet nie, auch nicht im Exil. | Het verlangen naar het thuisland verdwijnt nooit, ook niet in ballingschap. | Längtan efter hemlandet försvinner aldrig, inte ens i exil.
+Many immigrants keep their mother tongue and still feel rooted. | مهاجرين كتير بيحتفظوا بلغتهم الأم وبرضه حاسين إنهم متجذرين. | Viele Einwanderer behalten ihre Muttersprache und fühlen sich dennoch verwurzelt. | Veel immigranten behouden hun moedertaal en voelen zich toch geworteld. | Många invandrare behåller sitt modersmål och känner sig ändå rotade.
+The second generation often lives between two identities. | الجيل التاني كتير بيعيش بين هويتين. | Die zweite Generation lebt oft zwischen zwei Identitäten. | De tweede generatie leeft vaak tussen twee identiteiten. | Den andra generationen lever ofta mellan två identiteter.
+Prejudice and discrimination make integration harder. | التحامل والتمييز بيصعّبوا الاندماج. | Vorurteile und Diskriminierung erschweren die Integration. | Vooroordelen en discriminatie bemoeilijken de integratie. | Fördomar och diskriminering försvårar integrationen.
+Heritage and tradition are part of belonging. | التراث والتقليد جزء من الإحساس بالانتماء. | Erbe und Tradition gehören zur Zugehörigkeit. | Erfenis en traditie horen bij het gevoel erbij te horen. | Arv och tradition hör till tillhörigheten.
 Nostalgia for the homeland never disappears, even in exile. | الحنين للوطن عمره ما بيختفي، حتى في المنفى. | Die Sehnsucht nach der Heimat verschwindet nie, auch nicht im Exil. | Het verlangen naar het thuisland verdwijnt nooit, ook niet in ballingschap. | Längtan efter hemlandet försvinner aldrig, inte ens i exil.
 Many immigrants keep their mother tongue and still feel rooted. | مهاجرين كتير بيحتفظوا بلغتهم الأم وبرضه حاسين إنهم متجذرين. | Viele Einwanderer behalten ihre Muttersprache und fühlen sich dennoch verwurzelt. | Veel immigranten behouden hun moedertaal en voelen zich toch geworteld. | Många invandrare behåller sitt modersmål och känner sig ändå rotade.
 The second generation often lives between two identities. | الجيل التاني كتير بيعيش بين هويتين. | Die zweite Generation lebt oft zwischen zwei Identitäten. | De tweede generatie leeft vaak tussen twee identiteiten. | Den andra generationen lever ofta mellan två identiteter.
 Prejudice and discrimination make integration harder. | التحامل والتمييز بيصعّبوا الاندماج. | Vorurteile und Diskriminierung erschweren die Integration. | Vooroordelen en discriminatie bemoeilijken de integratie. | Fördomar och diskriminering försvårar integrationen.
 Heritage and tradition are part of belonging. | التراث والتقليد جزء من الإحساس بالانتماء. | Erbe und Tradition gehören zur Zugehörigkeit. | Erfenis en traditie horen bij het gevoel erbij te horen. | Arv och tradition hör till tillhörigheten.
 """,
-    "u08": """
+    'u08': """
+
+His sarcasm and dry wit made the awkward silence worse. | سخريته ودمه الخفيف زوّدوا الصمت المحرج. | Sein Sarkasmus und sein trockener Witz machten die peinliche Stille noch schlimmer. | Zijn sarcasme en droge humor maakten de ongemakkelijke stilte erger. | Hans sarkasm och torra humor gjorde den pinsamma tystnaden värre.
+The pun only works if you understand the double meaning. | التلاعب اللفظي بيشتغل بس لو فهمت المعنى المزدوج. | Das Wortspiel funktioniert nur, wenn man die Doppelbedeutung versteht. | De woordspeling werkt alleen als je de dubbele betekenis begrijpt. | Ordvitsen fungerar bara om du förstår dubbelbetydelsen.
+He told an anecdote about a misunderstanding in a foreign language. | حكى طرفة عن سوء فهم في لغة أجنبية. | Er erzählte eine Anekdote über ein Missverständnis in einer fremden Sprache. | Hij vertelde een anekdote over een misverstand in een vreemde taal. | Han berättade en anekdot om ett missförstånd på ett främmande språk.
+Self-deprecating humour is tactful; mockery is not. | الهزار على النفس لبق، إنما الاستهزاء لأ. | Selbstironischer Humor ist taktvoll, Spott nicht. | Zelfspot is tactvol, spot niet. | Självironisk humor är taktfull, hån är det inte.
+She blushed at the punchline and laughed it off. | احمرّ وشها عند القفلة وهزّتها ضحك. | Sie errötete bei der Pointe und lachte darüber hinweg. | Ze bloosde bij de clou en lachte het weg. | Hon rodnade vid poängen och skrattade bort det.
 His sarcasm and dry wit made the awkward silence worse. | سخريته ودمه الخفيف زوّدوا الصمت المحرج. | Sein Sarkasmus und sein trockener Witz machten die peinliche Stille noch schlimmer. | Zijn sarcasme en droge humor maakten de ongemakkelijke stilte erger. | Hans sarkasm och torra humor gjorde den pinsamma tystnaden värre.
 The pun only works if you understand the double meaning. | التلاعب اللفظي بيشتغل بس لو فهمت المعنى المزدوج. | Das Wortspiel funktioniert nur, wenn man die Doppelbedeutung versteht. | De woordspeling werkt alleen als je de dubbele betekenis begrijpt. | Ordvitsen fungerar bara om du förstår dubbelbetydelsen.
 He told an anecdote about a misunderstanding in a foreign language. | حكى طرفة عن سوء فهم في لغة أجنبية. | Er erzählte eine Anekdote über ein Missverständnis in einer fremden Sprache. | Hij vertelde een anekdote over een misverstand in een vreemde taal. | Han berättade en anekdot om ett missförstånd på ett främmande språk.
 Self-deprecating humour is tactful; mockery is not. | الهزار على النفس لبق، إنما الاستهزاء لأ. | Selbstironischer Humor ist taktvoll, Spott nicht. | Zelfspot is tactvol, spot niet. | Självironisk humor är taktfull, hån är det inte.
 She blushed at the punchline and laughed it off. | احمرّ وشها عند القفلة وهزّتها ضحك. | Sie errötete bei der Pointe und lachte darüber hinweg. | Ze bloosde bij de clou en lachte het weg. | Hon rodnade vid poängen och skrattade bort det.
 """,
-    "u09": """
+    'u09': """
+
 The algorithm is opaque, so the bank must explain the decision. | الخوارزمية غير شفافة، فلازم البنك يفسر القرار. | Der Algorithmus ist undurchsichtig, deshalb muss die Bank die Entscheidung erklären. | Het algoritme is ondoorzichtig, dus moet de bank de beslissing uitleggen. | Algoritmen är ogenomtränglig, så banken måste förklara beslutet.
 The applicant was rejected because of an unintended bias in the model. | المتقدم اترفض بسبب تحيّز غير مقصود في النموذج. | Der Bewerber wurde wegen einer unbeabsichtigten Verzerrung im Modell abgelehnt. | De sollicitant werd afgewezen door een onbedoelde vertekening in het model. | Den sökande avvisades på grund av en oavsiktlig snedvridning i modellen.
 Automating recruitment without human oversight creates an accountability gap. | أتمتة التوظيف من غير إشراف بشري بتعمل فراغ في المسؤولية. | Die Automatisierung der Personalbeschaffung ohne menschliche Aufsicht schafft eine Verantwortungslücke. | Het automatiseren van werving zonder menselijk toezicht creëert een verantwoordelijkheidskloof. | Automatisering av rekrytering utan mänsklig tillsyn skapar en ansvarslucka.
 An audit must show that the system is traceable and explainable. | التدقيق لازم يوضح إن النظام قابل للتتبع والتفسير. | Eine Prüfung muss zeigen, dass das System nachvollziehbar und erklärbar ist. | Een audit moet aantonen dat het systeem traceerbaar en uitlegbaar is. | En revision måste visa att systemet är spårbart och förklarbar.
 Sensitive data needs informed consent, and the customer can withdraw it. | البيانات الحساسة محتاجة موافقة مستنيرة، والعميل يقدر يسحبها. | Sensible Daten brauchen eine informierte Einwilligung, und der Kunde kann sie widerrufen. | Gevoelige gegevens vragen geïnformeerde toestemming, en de klant kan die intrekken. | Känsliga uppgifter kräver informerat samtycke, och kunden kan återkalla det.
+Interpretability and a fairness check belong in every audit of the model. | قابلية التفسير وفحص العدالة لازم يكونوا في كل تدقيق للنموذج. | Interpretierbarkeit und eine Fairnessprüfung gehören in jede Prüfung des Modells. | Interpreteerbaarheid en een fairnesscontrole horen bij elke audit van het model. | Tolkningsbarhet och en rättviseprövning hör till varje revision av modellen.
 """,
-    "u10": """
+    'u10': """
+
+The rural region differs sharply from the urban neighbourhoods. | المنطقة الريفية مختلفة جدًا عن أحياء المدينة. | Die ländliche Region unterscheidet sich stark von den städtischen Nachbarschaften. | De landelijke regio verschilt sterk van de stedelijke buurten. | Den landsbygdsregionen skiljer sig kraftigt från de urbana grannskapen.
+People commute from the outskirts because the transport network is poor. | الناس بتتنقل من الضواحي لأن شبكة المواصلات ضعيفة. | Die Menschen pendeln aus den Vororten, weil das Verkehrsnetz schlecht ist. | Mensen pendelen vanuit de buitenwijken omdat het vervoersnetwerk slecht is. | Folk pendlar från utkanterna eftersom transportnätet är dåligt.
+Every province keeps its own dialect, costume and local speciality. | كل مقاطعة بتحتفظ بلهجتها وزّيها وأكلتها البلدية. | Jede Provinz behält ihren eigenen Dialekt, ihre Tracht und ihre Spezialität. | Elke provincie houdt haar eigen dialect, klederdracht en streekgerecht. | Varje provins behåller sin egen dialekt, folkdräkt och lokalspecialitet.
+The rivalry between the two municipalities is old, but the hospitality is real. | التنافس بين البلديتين قديم، بس كرم الضيافة حقيقي. | Die Rivalität zwischen den beiden Gemeinden ist alt, aber die Gastfreundschaft ist echt. | De rivaliteit tussen de twee gemeenten is oud, maar de gastvrijheid is echt. | Rivaliteten mellan de två kommunerna är gammal, men gästfriheten är äkta.
 The rural region differs sharply from the urban neighbourhoods. | المنطقة الريفية مختلفة جدًا عن أحياء المدينة. | Die ländliche Region unterscheidet sich stark von den städtischen Nachbarschaften. | De landelijke regio verschilt sterk van de stedelijke buurten. | Den landsbygdsregionen skiljer sig kraftigt från de urbana grannskapen.
 People commute from the outskirts because the transport network is poor. | الناس بتتنقل من الضواحي لأن شبكة المواصلات ضعيفة. | Die Menschen pendeln aus den Vororten, weil das Verkehrsnetz schlecht ist. | Mensen pendelen vanuit de buitenwijken omdat het vervoersnetwerk slecht is. | Folk pendlar från utkanterna eftersom transportnätet är dåligt.
 Every province keeps its own dialect, costume and local speciality. | كل مقاطعة بتحتفظ بلهجتها وزّيها وأكلتها البلدية. | Jede Provinz behält ihren eigenen Dialekt, ihre Tracht und ihre Spezialität. | Elke provincie houdt haar eigen dialect, klederdracht en streekgerecht. | Varje provins behåller sin egen dialekt, folkdräkt och lokalspecialitet.
 The rivalry between the two municipalities is old, but the hospitality is real. | التنافس بين البلديتين قديم، بس كرم الضيافة حقيقي. | Die Rivalität zwischen den beiden Gemeinden ist alt, aber die Gastfreundschaft ist echt. | De rivaliteit tussen de twee gemeenten is oud, maar de gastvrijheid is echt. | Rivaliteten mellan de två kommunerna är gammal, men gästfriheten är äkta.
 """,
-    "u11": """
+    'u11': """
+
 I will summarise the key point and then give a recommendation. | هيلخّص النقطة الأساسية وبعدها هديكم توصية. | Ich fasse den Kernpunkt zusammen und gebe dann eine Empfehlung. | Ik vat het kernpunt samen en geef dan een aanbeveling. | Jag sammanfattar huvudpunkten och ger sedan en rekommendation.
 The forecast on the slide shows a clear trend. | التوقع اللي في الشريحة بيوضح اتجاه واضح. | Die Prognose auf der Folie zeigt einen klaren Trend. | De prognose op de dia toont een duidelijke trend. | Prognosen på bilden visar en tydlig trend.
 Rehearse the transition so the audience stays with you. | اتدرّب على الانتقال عشان الجمهور يفضل معاك. | Übe den Übergang, damit das Publikum bei dir bleibt. | Oefen de overgang zodat het publiek bij je blijft. | Repetera övergången så att publiken hänger med.
 A concise closing with a next step is more persuasive than a long summary. | ختام موجز بخطوة جاية أقنع من ملخص طويل. | Ein prägnanter Abschluss mit einem nächsten Schritt ist überzeugender als eine lange Zusammenfassung. | Een bondige afsluiting met een volgende stap is overtuigender dan een lange samenvatting. | En koncis avslutning med ett nästa steg är mer övertygande än en lång sammanfattning.
+A rebuttal needs a rhetorical question, signposting and a short summation. | الرد على الحجة محتاج سؤال بلاغي وتوجيه كلام وتلخيص قصير. | Eine Widerlegung braucht eine rhetorische Frage, Gliederungssignale und eine kurze Zusammenfassung. | Een weerlegging vraagt een retorische vraag, structuurwoorden en een korte samenvatting. | En vederläggning behöver en retorisk fråga, strukturmarkörer och en kort sammanfattning.
 """,
-})
+}
