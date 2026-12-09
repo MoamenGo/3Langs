@@ -574,6 +574,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 <h1 class="ar-h">{bi(theme_ar)}</h1>
 <div class="kicker-lat" style="margin-bottom:1mm">{UNIT_WORD[lang]} {unit['order']} · {e(unit['theme'].get(lang) or unit['theme']['en'])}</div>
 <div class="rule teal"></div>
+{unit_band}
 <div class="two-col">
   <div>
     <h2 class="ar-h">في نهاية الوحدة هتقدر</h2>
@@ -604,7 +605,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     {cmp_box}
   </div>
 </div>
-{unit_band}
 """
     pages.append(page(opener, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd", unitno=unit_label))
 
