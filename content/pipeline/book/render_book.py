@@ -401,7 +401,7 @@ def comparison_pairs(words, sisters, limit: int = 3):
             continue
         d, n, sv = dew["lemma"], nlw["lemma"], svw["lemma"]
         if len({d.lower(), n.lower(), sv.lower()}) == 3:
-            rows.append((article_html(dew, "de"), article_html(nlw, "nl"), article_html(svw, "sv")))
+            rows.append((dew, nlw, svw))
         if len(rows) >= limit:
             break
     return rows
@@ -566,7 +566,9 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     _pairs = comparison_pairs(words, sisters)
     if _pairs:
         _rows = "".join(
-            f'<tr><td class="lat">{e(d)}</td><td class="lat">{e(n)}</td><td class="lat">{e(sv)}</td></tr>'
+            f'<tr><td class="lat">{article_html(d, "de")}</td>'
+            f'<td class="lat">{article_html(n, "nl")}</td>'
+            f'<td class="lat">{article_html(sv, "sv")}</td></tr>'
             for d, n, sv in _pairs)
         cmp_box = ('<div class="box" style="margin-top:4mm"><h3>عمود المقارنة</h3>'
                    '<table style="width:100%;border-collapse:collapse;font-size:8.6pt">'
