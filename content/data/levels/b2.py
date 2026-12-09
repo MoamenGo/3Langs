@@ -705,6 +705,10 @@ They planted trees along the new cycle lane. | زرعوا شجر جنب حارة
 The building was renovated instead of demolished. | المبنى اتجدد بدل ما يتهد. | Das Gebäude wurde renoviert statt abgerissen. | Het gebouw werd gerenoveerd in plaats van gesloopt. | Byggnaden renoverades i stället för att rivas.
 Heatwaves are a growing risk for old districts. | موجات الحر خطر متزايد على الأحياء القديمة. | Hitzewellen sind ein wachsendes Risiko für alte Viertel. | Hittegolven zijn een groeiend risico voor oude wijken. | Värmeböljor är en växande risk för gamla stadsdelar.
 The landlord paid for the repair. | صاحب السكن دفع الإصلاح. | Der Vermieter hat die Reparatur bezahlt. | De verhuurder heeft de reparatie betaald. | Hyresvärden betalade reparationen.
+The landlord and the tenant argue about the housing shortage. | صاحب السكن والمستأجر بيتخانقوا على نقص المساكن. | Der Vermieter und der Mieter streiten über die Wohnungsnot. | De verhuurder en de huurder ruziën over het woningtekort. | Hyresvärden och hyresgästen bråkar om bostadsbristen.
+Urban planning and accessibility decide how the skyline looks. | تخطيط المدن وسهولة الوصول هما اللي بيحددوا شكل أفق المدينة. | Stadtplanung und Barrierefreiheit entscheiden, wie die Skyline aussieht. | Stadsplanning en toegankelijkheid bepalen hoe de skyline eruitziet. | Stadsplaneringen och tillgängligheten avgör hur stadssiluetten ser ut.
+Waste management is part of the transport network in every city. | إدارة المخلفات جزء من شبكة المواصلات في كل مدينة. | Die Abfallwirtschaft gehört in jeder Stadt zum Verkehrsnetz. | Afvalbeheer hoort in elke stad bij het vervoersnetwerk. | Avfallshanteringen är en del av transportnätet i varje stad.
+In rural areas they demolish the old station instead of renovating it. | في الريف بيهدوا المحطة القديمة بدل ما يجددوها. | Im ländlichen Raum reißen sie den alten Bahnhof ab, statt ihn zu sanieren. | Op het platteland slopen ze het oude station in plaats van het te renoveren. | På landsbygden river de den gamla stationen i stället för att renovera den.
 """,
         "grammar": {
             "de": G(("Future II and assumptions", "المستقبل التام والتخمين"),
@@ -817,6 +821,10 @@ Burnout is not laziness, it is exhaustion. | الاحتراق النفسي مش 
 The waiting list for a place is six months. | قائمة الانتظار لمكان ست شهور. | Die Warteliste für einen Platz ist sechs Monate lang. | De wachtlijst voor een plek is zes maanden. | Väntelistan för en plats är sex månader.
 He takes a painkiller but no prescription. | بياخد مسكن بس من غير روشتة. | Er nimmt ein Schmerzmittel, aber kein Rezept. | Hij neemt een pijnstiller, maar geen recept. | Han tar ett smärtstillande medel men inget recept.
 Tiredness is a symptom, not an illness. | التعب عرض، مش مرض. | Müdigkeit ist ein Symptom, keine Krankheit. | Vermoeidheid is een symptoom, geen ziekte. | Trötthet är ett symtom, ingen sjukdom.
+Insomnia and a panic attack are a symptom of too much pressure. | الأرق ونوبة الهلع عرض لضغط زيادة. | Schlaflosigkeit und eine Panikattacke sind ein Symptom von zu viel Druck. | Slapeloosheid en een paniekaanval zijn een symptoom van te veel druk. | Sömnlöshet och en panikattack är ett symtom på för mycket press.
+Meditation and mindfulness help her relax after work. | التأمل والانتباه للحظة بيساعدوها ترتاح بعد الشغل. | Meditation und Achtsamkeit helfen ihr, sich nach der Arbeit zu entspannen. | Meditatie en mindfulness helpen haar om na het werk te ontspannen. | Meditation och medveten närvaro hjälper henne att koppla av efter jobbet.
+Burn-out and exhaustion are hard to cope with alone. | الاحتراق النفسي والإنهاك صعب تتعامل معاهم لوحدك. | Burn-out und Überlastung sind allein schwer zu bewältigen. | Burn-out en uitputting zijn moeilijk alleen te hanteren. | Utbrändhet och utmattning är svåra att hantera ensam.
+Resilience shows in the behaviour of a depressed person. | الصلابة النفسية بتبان في تصرفات الشخص المكتئب. | Die Widerstandskraft zeigt sich im Verhalten eines deprimierten Menschen. | De veerkracht blijkt uit het gedrag van een neerslachtig mens. | Motståndskraften syns i beteendet hos en deprimerad människa.
 """,
         "grammar": {
             "de": G(("Subjective use of modal verbs", "الاستخدام التقديري لأفعال الوجه"),
@@ -928,6 +936,10 @@ Nobody commemorated the anniversary for years. | محدش كان بيحيي ال
 The census of 1900 lists her family in the village. | تعداد ١٩٠٠ بيسجل عيلتها في القرية. | Die Volkszählung von 1900 führt ihre Familie im Dorf auf. | De volkstelling van 1900 vermeldt haar familie in het dorp. | Folkräkningen 1900 listar hennes familj i byn.
 He wrote about the war from exile. | كتب عن الحرب من المنفى. | Er schrieb aus dem Exil über den Krieg. | Hij schreef vanuit ballingschap over de oorlog. | Han skrev om kriget från exilen.
 In a democracy elections decide, not families. | في الديمقراطية الانتخابات هي اللي بتقرر، مش العيلات. | In einer Demokratie entscheiden Wahlen, nicht Familien. | In een democratie beslissen verkiezingen, niet families. | I en demokrati avgör val, inte familjer.
+Dictatorship, democracy and republic are three different orders. | الديكتاتورية والديمقراطية والجمهورية تلات أنظمة مختلفة. | Diktatur, Demokratie und Republik sind drei verschiedene Ordnungen. | Dictatuur, democratie en republiek zijn drie verschillende ordes. | Diktatur, demokrati och republik är tre olika ordningar.
+The monarchy and the dynasty held the empire together. | الملكية والسلالة الحاكمة حافظوا على الإمبراطورية. | Die Monarchie und die Dynastie hielten das Reich zusammen. | De monarchie en de dynastie hielden het rijk bij elkaar. | Monarkin och dynastin höll riket samman.
+During the uprising many people had to flee the civil war. | وقت الانتفاضة ناس كتير اضطروا يهربوا من الحرب الأهلية. | Während des Aufstands mussten viele Menschen vor dem Bürgerkrieg fliehen. | Tijdens de opstand moesten veel mensen vluchten voor de burgeroorlog. | Under upproret måste många människor fly undan inbördeskriget.
+The colony was conquered, and the alliance broke. | المستعمرة اتفتحت، والتحالف اتكسر. | Die Kolonie wurde erobert, und das Bündnis zerbrach. | De kolonie werd veroverd en het bondgenootschap brak. | Kolonin erövrades och alliansen bröt samman.
 """,
         "grammar": {
             "de": G(("Präteritum in narrative texts", "الـ Präteritum في الحكي"),
@@ -1034,6 +1046,10 @@ The critic praised the imagery, not the plot. | الناقد مدح الصور �
 She read the whole book in two evenings. | قرأت الكتاب كله في ليلتين. | Sie las das ganze Buch an zwei Abenden. | Ze las het hele boek in twee avonden. | Hon läste hela boken på två kvällar.
 The theatre put on a new production of the play. | المسرح قدّم عرض جديد للمسرحية. | Das Theater brachte eine neue Aufführung des Stücks. | Het theater bracht een nieuwe voorstelling van het stuk. | Teatern satte upp en ny föreställning av pjäsen.
 The short story ends with an open question. | القصة القصيرة بتخلص بسؤال مفتوح. | Die Kurzgeschichte endet mit einer offenen Frage. | Het korte verhaal eindigt met een open vraag. | Novellen slutar med en öppen fråga.
+The short story has four stanzas and no rhyme. | القصة القصيرة فيها أربع مقاطع ومفيش قافية. | Die Kurzgeschichte hat vier Strophen und keinen Reim. | Het korte verhaal heeft vier coupletten en geen rijm. | Novellen har fyra strofer och ingen rim.
+He describes the symbolism of every verse. | بيوصف رمزية كل بيت. | Er beschreibt die Symbolik jedes Verses. | Hij beschrijft de symboliek van elk vers. | Han beskriver symboliken i varje vers.
+The autobiography reads better than the non-fiction book, and the fiction is unreadable. | السيرة الذاتية أحلى من كتاب المعرفة، والخيال مش مقروء. | Die Autobiografie liest sich besser als das Sachbuch, und die Belletristik ist unlesbar. | De autobiografie leest beter dan het non-fictieboek en de fictie is onleesbaar. | Självbiografin läser bättre än fackboken och skönlitteraturen är oläslig.
+The exhibition is imaginative, but some captions are unreadable. | المعرض خياله واسع، بس بعض التعليقات مش مقروءة. | Die Ausstellung ist fantasievoll, aber einige Bildunterschriften sind unlesbar. | De tentoonstelling is fantasierijk, maar sommige bijschriften zijn onleesbaar. | Utställningen är fantasifull men några bildtexter är oläsliga.
 """,
         "grammar": {
             "de": G(("Word formation: prefixes and suffixes", "تكوين الكلمات: سوابق ولواحق"),
@@ -1148,6 +1164,10 @@ She filed a complaint and got a refund. | عملت شكوى وخدت فلوسه�
 The terms and conditions are hard to read. | الشروط والأحكام صعب تتقري. | Die Geschäftsbedingungen sind schwer zu lesen. | De algemene voorwaarden zijn moeilijk te lezen. | Villkoren är svåra att läsa.
 An ombudsman can help before you go to court. | جهة الشكاوى بتساعد قبل ما تروح المحكمة. | Ein Ombudsmann kann helfen, bevor man vor Gericht geht. | Een ombudsman kan helpen voordat je naar de rechter gaat. | En ombudsman kan hjälpa innan man går till domstol.
 The offer is only binding for two weeks. | العرض ملزم أسبوعين بس. | Das Angebot ist nur zwei Wochen verbindlich. | Het aanbod is maar twee weken bindend. | Erbjudandet är bara bindande i två veckor.
+One clause in the contract is binding, another is void. | بند في العقد ملزم، والتاني لاغي. | Eine Klausel im Vertrag ist verbindlich, eine andere ist ungültig. | Eén clausule in het contract is bindend, een andere is ongeldig. | En klausul i avtalet är bindande, en annan är ogiltig.
+The breach led to a lawsuit, and the witness statement is the main evidence. | الإخلال بالعقد أدى لقضية، وإفادة الشاهد هي الدليل الأساسي. | Die Vertragsverletzung führte zu einer Klage, und die Zeugenaussage ist das wichtigste Beweismittel. | De contractbreuk leidde tot een rechtszaak en de getuigenverklaring is het belangrijkste bewijsstuk. | Avtalsbrottet ledde till en stämning och vittnesmålet är det viktigaste beviset.
+At the hearing the lawyer said his client was not guilty. | في الجلسة المحامي قال إن موكله مش مذنب. | Bei der Anhörung sagte der Anwalt, sein Mandant sei nicht schuldig. | Tijdens de hoorzitting zei de advocaat dat zijn cliënt niet schuldig was. | Vid förhandlingen sade advokaten att hans klient inte var skyldig.
+The cancellation policy is clear, but nobody notified us. | سياسة الإلغاء واضحة، بس محدش بلّغنا. | Die Stornobedingungen sind klar, aber niemand hat uns benachrichtigt. | Het annuleringsbeleid is duidelijk, maar niemand heeft ons ingelicht. | Avbokningsvillkoren är tydliga men ingen meddelade oss.
 """,
         "grammar": {
             "de": G(("Prepositions with the genitive", "حروف الجر مع حالة الإضافة"),
