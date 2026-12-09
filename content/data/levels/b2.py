@@ -116,6 +116,11 @@ My workload has grown since the promotion. | حجم شغلي زاد بعد ال�
 She wants to negotiate flexible hours. | هي عايزة تتفاوض على مواعيد مرنة. | Sie möchte flexible Arbeitszeiten verhandeln. | Ze wil flexibele werktijden onderhandelen. | Hon vill förhandla om flextid.
 The employer pays overtime and a bonus. | صاحب العمل بيدفع ساعات إضافية ومكافأة. | Der Arbeitgeber zahlt Überstunden und einen Bonus. | De werkgever betaalt overwerk en een bonus. | Arbetsgivaren betalar övertid och bonus.
 He resigned before the probation period ended. | استقال قبل ما فترة التجربة تخلص. | Er kündigte, bevor die Probezeit endete. | Hij nam ontslag voordat de proeftijd afliep. | Han sade upp sig innan provanställningen tog slut.
+He is responsible for the whole project. | هو مسؤول عن المشروع كله. | Er trägt die Verantwortung für das ganze Projekt. | Hij draagt de verantwoordelijkheid voor het hele project. | Han bär ansvaret för hela projektet.
+She is doing an internship at a bank. | هي بتعمل تدريب عملي في بنك. | Sie macht ein Praktikum bei einer Bank. | Ze loopt stage bij een bank. | Hon gör praktik på en bank.
+A good manager can delegate tasks. | مدير شاطر يعرف يفوّض المهام. | Ein guter Chef kann Aufgaben delegieren. | Een goede baas kan taken delegeren. | En bra chef kan delegera uppgifter.
+The hierarchy in this company is flat. | التسلسل الإداري في الشركة دي مسطح. | Die Hierarchie in dieser Firma ist flach. | De hiërarchie in dit bedrijf is plat. | Hierarkin i det här företaget är platt.
+We have flexible hours and can start later. | عندنا مواعيد مرنة ونقدر نبدأ متأخر. | Wir haben Gleitzeit und können später anfangen. | We hebben flexibele werktijden en kunnen later beginnen. | Vi har flextid och kan börja senare.
 """,
         "grammar": {
             "de": G(("Nominalisation", "تحويل الفعل لاسم"),
@@ -230,6 +235,8 @@ Inflation lowered the value of the currency. | التضخم قلّل قيمة ا
 The company made a profit for the first time. | الشركة عملت ربح لأول مرة. | Die Firma machte zum ersten Mal Gewinn. | Het bedrijf maakte voor het eerst winst. | Företaget gjorde vinst för första gången.
 They invested in the labour market and in training. | استثمروا في سوق العمل والتدريب. | Sie investierten in den Arbeitsmarkt und in Schulungen. | Ze investeerden in de arbeidsmarkt en in training. | De investerade i arbetsmarknaden och i utbildning.
 Small shops cannot compete with the big chains. | المحلات الصغيرة مش قادرة تنافس السلاسل الكبيرة. | Kleine Läden können mit den großen Ketten nicht konkurrieren. | Kleine winkels kunnen niet concurreren met de grote ketens. | Små butiker kan inte konkurrera med de stora kedjorna.
+The merger of the two banks was announced yesterday. | اندماج البنكين اتعلن امبارح. | Die Fusion der beiden Banken wurde gestern bekannt. | De fusie van de twee banken werd gisteren bekend. | Fusionen av de två bankerna blev känd i går.
+The company advertises the new product on television. | الشركة بتعمل دعاية للمنتج الجديد في التليفزيون. | Die Firma wirbt im Fernsehen für das neue Produkt. | Het bedrijf adverteert op televisie voor het nieuwe product. | Företaget annonserar i tv för den nya produkten.
 """,
         "grammar": {
             "de": G(("Extended participle attributes", "الصفة الممتدة بالـ Partizip"),
@@ -340,6 +347,7 @@ The data show a correlation, not a causation. | البيانات بتوضح ار
 The result was published after peer review. | النتيجة اتنشرت بعد المراجعة العلمية. | Das Ergebnis wurde nach der Begutachtung veröffentlicht. | Het resultaat werd na de peerreview gepubliceerd. | Resultatet publicerades efter peer review-granskning.
 The vaccine had one serious side effect. | التطعيم كان له أثر جانبي خطير واحد. | Der Impfstoff hatte eine ernste Nebenwirkung. | Het vaccin had één ernstige bijwerking. | Vaccinet hade en allvarlig biverkning.
 They replicated the experiment twice. | كرروا التجربة مرتين. | Sie wiederholten das Experiment zweimal. | Ze herhaalden het experiment twee keer. | De upprepade experimentet två gånger.
+In the lab they study the cells under the microscope. | في المعمل بيدرسوا الخلايا تحت الميكروسكوب. | Im Labor untersuchen sie die Zellen unter dem Mikroskop. | In het lab onderzoeken ze de cellen onder de microscoop. | I laboratoriet undersöker de cellerna i mikroskopet.
 """,
         "grammar": {
             "de": G(("Alternatives to the passive", "بدائل المبني للمجهول"),
@@ -450,6 +458,8 @@ The headline was misleading, so they corrected it. | العنوان كان مض�
 Anonymous sources make a story hard to verify. | المصادر المجهولة بتصعّب التأكد من الخبر. | Anonyme Quellen machen eine Geschichte schwer überprüfbar. | Anonieme bronnen maken een verhaal moeilijk te verifiëren. | Anonyma källor gör en historia svår att verifiera.
 The paper lost readers after the paywall. | الجريدة خسرت قراء بعد جدار الدفع. | Die Zeitung verlor Leser nach der Bezahlschranke. | De krant verloor lezers na de betaalmuur. | Tidningen förlorade läsare efter betalväggen.
 She works as a correspondent in Brussels. | هي بتشتغل مراسلة في بروكسل. | Sie arbeitet als Korrespondentin in Brüssel. | Ze werkt als correspondent in Brussel. | Hon arbetar som korrespondent i Bryssel.
+The witness told the truth in court. | الشاهد قال الحقيقة في المحكمة. | Der Zeuge sagte vor Gericht die Wahrheit. | De getuige vertelde de waarheid voor de rechter. | Vittnet berättade sanningen i domstolen.
+I cancelled my newspaper subscription. | ألغيت اشتراكي في الجريدة. | Ich habe mein Abonnement für die Zeitung gekündigt. | Ik heb mijn abonnement op de krant opgezegd. | Jag har sagt upp min prenumeration på tidningen.
 """,
         "grammar": {
             "de": G(("Indirect speech: Konjunktiv I", "الكلام المنقول: Konjunktiv I"),
@@ -670,6 +680,7 @@ Rent has risen faster than income. | الإيجار زاد أسرع من الد�
 They planted trees along the new cycle lane. | زرعوا شجر جنب حارة الدراجات الجديدة. | Sie pflanzten Bäume entlang des neuen Radwegs. | Ze plantten bomen langs het nieuwe fietspad. | De planterade träd längs den nya cykelbanan.
 The building was renovated instead of demolished. | المبنى اتجدد بدل ما يتهد. | Das Gebäude wurde renoviert statt abgerissen. | Het gebouw werd gerenoveerd in plaats van gesloopt. | Byggnaden renoverades i stället för att rivas.
 Heatwaves are a growing risk for old districts. | موجات الحر خطر متزايد على الأحياء القديمة. | Hitzewellen sind ein wachsendes Risiko für alte Viertel. | Hittegolven zijn een groeiend risico voor oude wijken. | Värmeböljor är en växande risk för gamla stadsdelar.
+The landlord paid for the repair. | صاحب السكن دفع الإصلاح. | Der Vermieter hat die Reparatur bezahlt. | De verhuurder heeft de reparatie betaald. | Hyresvärden betalade reparationen.
 """,
         "grammar": {
             "de": G(("Future II and assumptions", "المستقبل التام والتخمين"),
@@ -781,6 +792,7 @@ The therapy helped her cope with the pressure at work. | العلاج ساعده
 Burnout is not laziness, it is exhaustion. | الاحتراق النفسي مش كسل، ده إنهاك. | Burnout ist keine Faulheit, sondern Erschöpfung. | Burn-out is geen luiheid, maar uitputting. | Utbrändhet är inte lathet, det är utmattning.
 The waiting list for a place is six months. | قائمة الانتظار لمكان ست شهور. | Die Warteliste für einen Platz ist sechs Monate lang. | De wachtlijst voor een plek is zes maanden. | Väntelistan för en plats är sex månader.
 He takes a painkiller but no prescription. | بياخد مسكن بس من غير روشتة. | Er nimmt ein Schmerzmittel, aber kein Rezept. | Hij neemt een pijnstiller, maar geen recept. | Han tar ett smärtstillande medel men inget recept.
+Tiredness is a symptom, not an illness. | التعب عرض، مش مرض. | Müdigkeit ist ein Symptom, keine Krankheit. | Vermoeidheid is een symptoom, geen ziekte. | Trötthet är ett symtom, ingen sjukdom.
 """,
         "grammar": {
             "de": G(("Subjective use of modal verbs", "الاستخدام التقديري لأفعال الوجه"),
@@ -891,6 +903,7 @@ The exhibition shows objects from the excavation. | المعرض بيعرض قط
 Nobody commemorated the anniversary for years. | محدش كان بيحيي الذكرى لسنين. | Jahrelang gedachte niemand des Jahrestags. | Jarenlang herdacht niemand de verjaardag. | I flera år högtidlighöll ingen årsdagen.
 The census of 1900 lists her family in the village. | تعداد ١٩٠٠ بيسجل عيلتها في القرية. | Die Volkszählung von 1900 führt ihre Familie im Dorf auf. | De volkstelling van 1900 vermeldt haar familie in het dorp. | Folkräkningen 1900 listar hennes familj i byn.
 He wrote about the war from exile. | كتب عن الحرب من المنفى. | Er schrieb aus dem Exil über den Krieg. | Hij schreef vanuit ballingschap over de oorlog. | Han skrev om kriget från exilen.
+In a democracy elections decide, not families. | في الديمقراطية الانتخابات هي اللي بتقرر، مش العيلات. | In einer Demokratie entscheiden Wahlen, nicht Familien. | In een democratie beslissen verkiezingen, niet families. | I en demokrati avgör val, inte familjer.
 """,
         "grammar": {
             "de": G(("Präteritum in narrative texts", "الـ Präteritum في الحكي"),
@@ -996,6 +1009,7 @@ The translator kept the rhythm of the original. | المترجم حافظ على
 The critic praised the imagery, not the plot. | الناقد مدح الصور البلاغية مش الحبكة. | Der Kritiker lobte die Bildsprache, nicht die Handlung. | De criticus prees de beeldspraak, niet de verhaallijn. | Kritikern berömde bildspråket, inte handlingen.
 She read the whole book in two evenings. | قرأت الكتاب كله في ليلتين. | Sie las das ganze Buch an zwei Abenden. | Ze las het hele boek in twee avonden. | Hon läste hela boken på två kvällar.
 The theatre put on a new production of the play. | المسرح قدّم عرض جديد للمسرحية. | Das Theater brachte eine neue Aufführung des Stücks. | Het theater bracht een nieuwe voorstelling van het stuk. | Teatern satte upp en ny föreställning av pjäsen.
+The short story ends with an open question. | القصة القصيرة بتخلص بسؤال مفتوح. | Die Kurzgeschichte endet mit einer offenen Frage. | Het korte verhaal eindigt met een open vraag. | Novellen slutar med en öppen fråga.
 """,
         "grammar": {
             "de": G(("Word formation: prefixes and suffixes", "تكوين الكلمات: سوابق ولواحق"),
@@ -1109,6 +1123,7 @@ The contract has a notice period of three months. | العقد فيه مدة إ�
 She filed a complaint and got a refund. | عملت شكوى وخدت فلوسها. | Sie reichte eine Beschwerde ein und bekam ihr Geld zurück. | Ze diende een klacht in en kreeg haar geld terug. | Hon lämnade in ett klagomål och fick pengarna tillbaka.
 The terms and conditions are hard to read. | الشروط والأحكام صعب تتقري. | Die Geschäftsbedingungen sind schwer zu lesen. | De algemene voorwaarden zijn moeilijk te lezen. | Villkoren är svåra att läsa.
 An ombudsman can help before you go to court. | جهة الشكاوى بتساعد قبل ما تروح المحكمة. | Ein Ombudsmann kann helfen, bevor man vor Gericht geht. | Een ombudsman kan helpen voordat je naar de rechter gaat. | En ombudsman kan hjälpa innan man går till domstol.
+The offer is only binding for two weeks. | العرض ملزم أسبوعين بس. | Das Angebot ist nur zwei Wochen verbindlich. | Het aanbod is maar twee weken bindend. | Erbjudandet är bara bindande i två veckor.
 """,
         "grammar": {
             "de": G(("Prepositions with the genitive", "حروف الجر مع حالة الإضافة"),
