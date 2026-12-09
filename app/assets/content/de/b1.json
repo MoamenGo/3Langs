@@ -140,7 +140,8 @@
     "de.b1.u03.l02",
     "de.b1.u03.l03",
     "de.b1.u03.l04",
-    "de.b1.u03.l05"
+    "de.b1.u03.l05",
+    "de.b1.u03.l06"
    ],
    "sharedUnitId": "u.b1.03",
    "exerciseIds": [
@@ -180,7 +181,8 @@
     "de.b1.u04.l02",
     "de.b1.u04.l03",
     "de.b1.u04.l04",
-    "de.b1.u04.l05"
+    "de.b1.u04.l05",
+    "de.b1.u04.l06"
    ],
    "sharedUnitId": "u.b1.04",
    "exerciseIds": [
@@ -869,7 +871,13 @@
     "de.b1.vocab.arbeitsbelastung",
     "de.b1.vocab.berufserfahrung",
     "de.b1.vocab.gehaltsverhandlung",
-    "de.b1.vocab.unbefristete_vertrag"
+    "de.b1.vocab.unbefristete_vertrag",
+    "de.b1.vocab.ueberstundenverguetung",
+    "de.b1.vocab.fortbildung",
+    "de.b1.vocab.berufsziel",
+    "de.b1.vocab.bewerber",
+    "de.b1.vocab.leistungsbeurteilung",
+    "de.b1.vocab.freiberuflich"
    ]
   },
   {
@@ -882,12 +890,19 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.ueberstundenverguetung",
-    "de.b1.vocab.fortbildung",
-    "de.b1.vocab.berufsziel",
-    "de.b1.vocab.bewerber",
-    "de.b1.vocab.leistungsbeurteilung",
-    "de.b1.vocab.freiberuflich"
+    "de.b1.vocab.auswahlliste",
+    "de.b1.vocab.empfehlungsschreiben",
+    "de.b1.vocab.stellenanzeige",
+    "de.b1.vocab.teilzeitstelle",
+    "de.b1.vocab.vollzeitstelle",
+    "de.b1.vocab.vorgesetzte",
+    "de.b1.vocab.tagesordnung",
+    "de.b1.vocab.protokoll",
+    "de.b1.vocab.leistung",
+    "de.b1.vocab.streik",
+    "de.b1.vocab.urlaubsanspruch",
+    "de.b1.vocab.elternzeit",
+    "de.b1.vocab.arbeitsplatz"
    ]
   },
   {
@@ -944,7 +959,20 @@
     "de.b1.vocab.berufsziel",
     "de.b1.vocab.bewerber",
     "de.b1.vocab.leistungsbeurteilung",
-    "de.b1.vocab.freiberuflich"
+    "de.b1.vocab.freiberuflich",
+    "de.b1.vocab.auswahlliste",
+    "de.b1.vocab.empfehlungsschreiben",
+    "de.b1.vocab.stellenanzeige",
+    "de.b1.vocab.teilzeitstelle",
+    "de.b1.vocab.vollzeitstelle",
+    "de.b1.vocab.vorgesetzte",
+    "de.b1.vocab.tagesordnung",
+    "de.b1.vocab.protokoll",
+    "de.b1.vocab.leistung",
+    "de.b1.vocab.streik",
+    "de.b1.vocab.urlaubsanspruch",
+    "de.b1.vocab.elternzeit",
+    "de.b1.vocab.arbeitsplatz"
    ]
   },
   {
@@ -966,7 +994,12 @@
     "de.b1.vocab.hausordnung",
     "de.b1.vocab.ordentlich",
     "de.b1.vocab.mietanteil",
-    "de.b1.vocab.internetvertrag"
+    "de.b1.vocab.internetvertrag",
+    "de.b1.vocab.hausarbeit",
+    "de.b1.vocab.sich_streiten_ueber",
+    "de.b1.vocab.toleranz",
+    "de.b1.vocab.besuch",
+    "de.b1.vocab.ruhezeiten"
    ]
   },
   {
@@ -979,23 +1012,54 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.hausarbeit",
-    "de.b1.vocab.sich_streiten_ueber",
-    "de.b1.vocab.toleranz",
-    "de.b1.vocab.besuch",
-    "de.b1.vocab.ruhezeiten",
     "de.b1.vocab.reparaturmeldung",
     "de.b1.vocab.untervermieten",
     "de.b1.vocab.heizkostenrechnung",
     "de.b1.vocab.muelltrennung",
     "de.b1.vocab.haushalt",
-    "de.b1.vocab.gemeinsame_verantwortung"
+    "de.b1.vocab.gemeinsame_verantwortung",
+    "de.b1.vocab.nachbarschaftshilfe",
+    "de.b1.vocab.gemeinschaftskueche",
+    "de.b1.vocab.hausversammlung",
+    "de.b1.vocab.rauchverbot",
+    "de.b1.vocab.haustierregel",
+    "de.b1.vocab.schluesseluebergabe",
+    "de.b1.vocab.umzugskarton",
+    "de.b1.vocab.moebelaufbau",
+    "de.b1.vocab.waschraum"
    ]
   },
   {
    "id": "de.b1.u03.l03",
    "unitId": "de.b1.u03",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Living together: words 3",
+    "ar": "العيش مع الآخرين: كلمات 3"
+   },
+   "items": [
+    "de.b1.vocab.muellabfuhrtag",
+    "de.b1.vocab.balkonnutzung",
+    "de.b1.vocab.laermbeschwerde",
+    "de.b1.vocab.mieterhoehung",
+    "de.b1.vocab.kuendigung_der_wohnung",
+    "de.b1.vocab.uebergabeprotokoll",
+    "de.b1.vocab.schadensmeldung",
+    "de.b1.vocab.mitmieter",
+    "de.b1.vocab.gemeinsamen_kosten",
+    "de.b1.vocab.putzplan",
+    "de.b1.vocab.besuchsregel",
+    "de.b1.vocab.vermitteln",
+    "de.b1.vocab.ruecksichtsvoll",
+    "de.b1.vocab.ruecksicht",
+    "de.b1.vocab.zimmergroesse"
+   ]
+  },
+  {
+   "id": "de.b1.u03.l04",
+   "unitId": "de.b1.u03",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Relative clauses with prepositions; lassen",
@@ -1011,9 +1075,9 @@
    ]
   },
   {
-   "id": "de.b1.u03.l04",
+   "id": "de.b1.u03.l05",
    "unitId": "de.b1.u03",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: living together",
@@ -1026,9 +1090,9 @@
    ]
   },
   {
-   "id": "de.b1.u03.l05",
+   "id": "de.b1.u03.l06",
    "unitId": "de.b1.u03",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -1055,7 +1119,31 @@
     "de.b1.vocab.heizkostenrechnung",
     "de.b1.vocab.muelltrennung",
     "de.b1.vocab.haushalt",
-    "de.b1.vocab.gemeinsame_verantwortung"
+    "de.b1.vocab.gemeinsame_verantwortung",
+    "de.b1.vocab.nachbarschaftshilfe",
+    "de.b1.vocab.gemeinschaftskueche",
+    "de.b1.vocab.hausversammlung",
+    "de.b1.vocab.rauchverbot",
+    "de.b1.vocab.haustierregel",
+    "de.b1.vocab.schluesseluebergabe",
+    "de.b1.vocab.umzugskarton",
+    "de.b1.vocab.moebelaufbau",
+    "de.b1.vocab.waschraum",
+    "de.b1.vocab.muellabfuhrtag",
+    "de.b1.vocab.balkonnutzung",
+    "de.b1.vocab.laermbeschwerde",
+    "de.b1.vocab.mieterhoehung",
+    "de.b1.vocab.kuendigung_der_wohnung",
+    "de.b1.vocab.uebergabeprotokoll",
+    "de.b1.vocab.schadensmeldung",
+    "de.b1.vocab.mitmieter",
+    "de.b1.vocab.gemeinsamen_kosten",
+    "de.b1.vocab.putzplan",
+    "de.b1.vocab.besuchsregel",
+    "de.b1.vocab.vermitteln",
+    "de.b1.vocab.ruecksichtsvoll",
+    "de.b1.vocab.ruecksicht",
+    "de.b1.vocab.zimmergroesse"
    ]
   },
   {
@@ -1080,7 +1168,9 @@
     "de.b1.vocab.ueberweisen",
     "de.b1.vocab.abheben",
     "de.b1.vocab.geld_wechseln",
-    "de.b1.vocab.schnaeppchen"
+    "de.b1.vocab.schnaeppchen",
+    "de.b1.vocab.teure_gewohnheit",
+    "de.b1.vocab.schulden_haben"
    ]
   },
   {
@@ -1093,8 +1183,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.teure_gewohnheit",
-    "de.b1.vocab.schulden_haben",
     "de.b1.vocab.sich_leisten",
     "de.b1.vocab.monatsrate",
     "de.b1.vocab.steuer",
@@ -1105,13 +1193,46 @@
     "de.b1.vocab.verlust",
     "de.b1.vocab.belege_aufbewahren",
     "de.b1.vocab.geldsorgen",
-    "de.b1.vocab.preis_leistungs_verhaeltnis"
+    "de.b1.vocab.preis_leistungs_verhaeltnis",
+    "de.b1.vocab.kontoauszug",
+    "de.b1.vocab.dauerauftrag",
+    "de.b1.vocab.ueberziehung",
+    "de.b1.vocab.belegnummer",
+    "de.b1.vocab.preiserhoehung"
    ]
   },
   {
    "id": "de.b1.u04.l03",
    "unitId": "de.b1.u04",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Consumption and money: words 3",
+    "ar": "الاستهلاك والفلوس: كلمات 3"
+   },
+   "items": [
+    "de.b1.vocab.rueckgaberegelung",
+    "de.b1.vocab.ratenplan",
+    "de.b1.vocab.scheck",
+    "de.b1.vocab.muenze",
+    "de.b1.vocab.geldschein",
+    "de.b1.vocab.spende",
+    "de.b1.vocab.monatsabo",
+    "de.b1.vocab.nebenkostenabrechnung",
+    "de.b1.vocab.gehaltsabrechnung",
+    "de.b1.vocab.einen_haushalt_planen",
+    "de.b1.vocab.sparkonto",
+    "de.b1.vocab.kreditkarte",
+    "de.b1.vocab.ec_karte",
+    "de.b1.vocab.ueberweisungsgebuehr",
+    "de.b1.vocab.finanzplan",
+    "de.b1.vocab.ruecklage"
+   ]
+  },
+  {
+   "id": "de.b1.u04.l04",
+   "unitId": "de.b1.u04",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Passive with modal verbs; n-declension",
@@ -1127,9 +1248,9 @@
    ]
   },
   {
-   "id": "de.b1.u04.l04",
+   "id": "de.b1.u04.l05",
    "unitId": "de.b1.u04",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: consumption and money",
@@ -1142,9 +1263,9 @@
    ]
   },
   {
-   "id": "de.b1.u04.l05",
+   "id": "de.b1.u04.l06",
    "unitId": "de.b1.u04",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1176,7 +1297,28 @@
     "de.b1.vocab.verlust",
     "de.b1.vocab.belege_aufbewahren",
     "de.b1.vocab.geldsorgen",
-    "de.b1.vocab.preis_leistungs_verhaeltnis"
+    "de.b1.vocab.preis_leistungs_verhaeltnis",
+    "de.b1.vocab.kontoauszug",
+    "de.b1.vocab.dauerauftrag",
+    "de.b1.vocab.ueberziehung",
+    "de.b1.vocab.belegnummer",
+    "de.b1.vocab.preiserhoehung",
+    "de.b1.vocab.rueckgaberegelung",
+    "de.b1.vocab.ratenplan",
+    "de.b1.vocab.scheck",
+    "de.b1.vocab.muenze",
+    "de.b1.vocab.geldschein",
+    "de.b1.vocab.spende",
+    "de.b1.vocab.monatsabo",
+    "de.b1.vocab.nebenkostenabrechnung",
+    "de.b1.vocab.gehaltsabrechnung",
+    "de.b1.vocab.einen_haushalt_planen",
+    "de.b1.vocab.sparkonto",
+    "de.b1.vocab.kreditkarte",
+    "de.b1.vocab.ec_karte",
+    "de.b1.vocab.ueberweisungsgebuehr",
+    "de.b1.vocab.finanzplan",
+    "de.b1.vocab.ruecklage"
    ]
   },
   {
@@ -1371,7 +1513,16 @@
     "de.b1.vocab.diagnose",
     "de.b1.vocab.impfung",
     "de.b1.vocab.nebenwirkung",
-    "de.b1.vocab.chronisch"
+    "de.b1.vocab.chronisch",
+    "de.b1.vocab.ueberweisung",
+    "de.b1.vocab.sucht",
+    "de.b1.vocab.hauptfigur",
+    "de.b1.vocab.kasse",
+    "de.b1.vocab.galerie",
+    "de.b1.vocab.skulptur",
+    "de.b1.vocab.kritik",
+    "de.b1.vocab.auffuehrung",
+    "de.b1.vocab.kolumne"
    ]
   },
   {
@@ -1384,14 +1535,24 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.ueberweisung",
-    "de.b1.vocab.sucht",
-    "de.b1.vocab.hauptfigur",
-    "de.b1.vocab.kasse",
-    "de.b1.vocab.galerie",
-    "de.b1.vocab.skulptur",
-    "de.b1.vocab.kritik",
-    "de.b1.vocab.auffuehrung"
+    "de.b1.vocab.interview",
+    "de.b1.vocab.pressekonferenz",
+    "de.b1.vocab.eilmeldung",
+    "de.b1.vocab.nachrichtenagentur",
+    "de.b1.vocab.korrespondent",
+    "de.b1.vocab.titelseite",
+    "de.b1.vocab.auflage",
+    "de.b1.vocab.anzeige",
+    "de.b1.vocab.sponsor",
+    "de.b1.vocab.einschaltquote",
+    "de.b1.vocab.blog",
+    "de.b1.vocab.kommentarbereich",
+    "de.b1.vocab.geruecht",
+    "de.b1.vocab.zitat",
+    "de.b1.vocab.faktenpruefung",
+    "de.b1.vocab.irrefuehrend",
+    "de.b1.vocab.objektivitaet",
+    "de.b1.vocab.zusammenfassen"
    ]
   },
   {
@@ -1452,7 +1613,26 @@
     "de.b1.vocab.galerie",
     "de.b1.vocab.skulptur",
     "de.b1.vocab.kritik",
-    "de.b1.vocab.auffuehrung"
+    "de.b1.vocab.auffuehrung",
+    "de.b1.vocab.kolumne",
+    "de.b1.vocab.interview",
+    "de.b1.vocab.pressekonferenz",
+    "de.b1.vocab.eilmeldung",
+    "de.b1.vocab.nachrichtenagentur",
+    "de.b1.vocab.korrespondent",
+    "de.b1.vocab.titelseite",
+    "de.b1.vocab.auflage",
+    "de.b1.vocab.anzeige",
+    "de.b1.vocab.sponsor",
+    "de.b1.vocab.einschaltquote",
+    "de.b1.vocab.blog",
+    "de.b1.vocab.kommentarbereich",
+    "de.b1.vocab.geruecht",
+    "de.b1.vocab.zitat",
+    "de.b1.vocab.faktenpruefung",
+    "de.b1.vocab.irrefuehrend",
+    "de.b1.vocab.objektivitaet",
+    "de.b1.vocab.zusammenfassen"
    ]
   },
   {
@@ -1467,7 +1647,14 @@
    "items": [
     "de.b1.vocab.patient",
     "de.b1.vocab.notfall",
-    "de.b1.vocab.pflegekraft"
+    "de.b1.vocab.pflegekraft",
+    "de.b1.vocab.vermeiden",
+    "de.b1.vocab.um_zu",
+    "de.b1.vocab.damit",
+    "de.b1.vocab.kliniktermin",
+    "de.b1.vocab.gesundheitszentrum",
+    "de.b1.vocab.krankenakte",
+    "de.b1.vocab.dosis"
    ]
   },
   {
@@ -1480,9 +1667,17 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.vermeiden",
-    "de.b1.vocab.um_zu",
-    "de.b1.vocab.damit"
+    "de.b1.vocab.salbe",
+    "de.b1.vocab.bruch",
+    "de.b1.vocab.verbrennung",
+    "de.b1.vocab.infektion",
+    "de.b1.vocab.erschoepft",
+    "de.b1.vocab.schwindelig",
+    "de.b1.vocab.uebelkeit",
+    "de.b1.vocab.hautausschlag",
+    "de.b1.vocab.schwellung",
+    "de.b1.vocab.arbeitsunfaehigkeitsbescheinigung",
+    "de.b1.vocab.rehabilitation"
    ]
   },
   {
@@ -1533,7 +1728,22 @@
     "de.b1.vocab.pflegekraft",
     "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
-    "de.b1.vocab.damit"
+    "de.b1.vocab.damit",
+    "de.b1.vocab.kliniktermin",
+    "de.b1.vocab.gesundheitszentrum",
+    "de.b1.vocab.krankenakte",
+    "de.b1.vocab.dosis",
+    "de.b1.vocab.salbe",
+    "de.b1.vocab.bruch",
+    "de.b1.vocab.verbrennung",
+    "de.b1.vocab.infektion",
+    "de.b1.vocab.erschoepft",
+    "de.b1.vocab.schwindelig",
+    "de.b1.vocab.uebelkeit",
+    "de.b1.vocab.hautausschlag",
+    "de.b1.vocab.schwellung",
+    "de.b1.vocab.arbeitsunfaehigkeitsbescheinigung",
+    "de.b1.vocab.rehabilitation"
    ]
   },
   {
@@ -1547,7 +1757,14 @@
    },
    "items": [
     "de.b1.vocab.kunst",
-    "de.b1.vocab.gemaelde"
+    "de.b1.vocab.gemaelde",
+    "de.b1.vocab.kuenstler",
+    "de.b1.vocab.nachdem",
+    "de.b1.vocab.bevor",
+    "de.b1.vocab.dichter",
+    "de.b1.vocab.kapitel",
+    "de.b1.vocab.hauptrolle",
+    "de.b1.vocab.drehbuch"
    ]
   },
   {
@@ -1560,9 +1777,16 @@
     "ar": "الثقافة والفن: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.kuenstler",
-    "de.b1.vocab.nachdem",
-    "de.b1.vocab.bevor"
+    "de.b1.vocab.untertitel",
+    "de.b1.vocab.filmmusik",
+    "de.b1.vocab.biografie",
+    "de.b1.vocab.essay",
+    "de.b1.vocab.kritiker",
+    "de.b1.vocab.ausstellungsbesuch",
+    "de.b1.vocab.buehne",
+    "de.b1.vocab.orchester",
+    "de.b1.vocab.chor",
+    "de.b1.vocab.kunstkritik"
    ]
   },
   {
@@ -1612,7 +1836,21 @@
     "de.b1.vocab.gemaelde",
     "de.b1.vocab.kuenstler",
     "de.b1.vocab.nachdem",
-    "de.b1.vocab.bevor"
+    "de.b1.vocab.bevor",
+    "de.b1.vocab.dichter",
+    "de.b1.vocab.kapitel",
+    "de.b1.vocab.hauptrolle",
+    "de.b1.vocab.drehbuch",
+    "de.b1.vocab.untertitel",
+    "de.b1.vocab.filmmusik",
+    "de.b1.vocab.biografie",
+    "de.b1.vocab.essay",
+    "de.b1.vocab.kritiker",
+    "de.b1.vocab.ausstellungsbesuch",
+    "de.b1.vocab.buehne",
+    "de.b1.vocab.orchester",
+    "de.b1.vocab.chor",
+    "de.b1.vocab.kunstkritik"
    ]
   },
   {
@@ -2263,35 +2501,35 @@
    },
    "items": [
     "de.b1.vocab.bestehen",
-    "de.b1.vocab.aufmerksamkeit",
-    "de.b1.vocab.sich_konzentrieren",
-    "de.b1.vocab.lehrbuch",
-    "de.b1.vocab.gruppenarbeit",
-    "de.b1.vocab.qualifikation",
-    "de.b1.vocab.berufsziel",
-    "de.b1.vocab.konflikt",
+    "de.b1.vocab.tutor",
+    "de.b1.vocab.aufsatz",
+    "de.b1.vocab.quellenangabe",
+    "de.b1.vocab.gehaltsverhandlung",
+    "de.b1.vocab.teilzeitstelle",
+    "de.b1.vocab.teilen",
     "de.b1.vocab.toleranz",
-    "de.b1.vocab.gemeinsame_verantwortung",
-    "de.b1.vocab.rate",
-    "de.b1.vocab.sich_leisten",
-    "de.b1.vocab.belege_aufbewahren",
-    "de.b1.vocab.baum",
-    "de.b1.vocab.oekologische_fussabdruck",
-    "de.b1.vocab.zensur",
-    "de.b1.vocab.wasserknappheit",
-    "de.b1.vocab.aufraeumtag",
-    "de.b1.vocab.windpark",
-    "de.b1.vocab.nebenwirkung",
-    "de.b1.vocab.kritik",
-    "de.b1.vocab.kunst",
-    "de.b1.vocab.wegen",
-    "de.b1.vocab.buerger",
-    "de.b1.vocab.vertrauen",
-    "de.b1.vocab.angst_haben_vor",
-    "de.b1.vocab.software",
-    "de.b1.vocab.entwickeln",
-    "de.b1.vocab.ehrenamtliche_arbeit",
-    "de.b1.vocab.sowohl_als_auch"
+    "de.b1.vocab.hausversammlung",
+    "de.b1.vocab.kuendigung_der_wohnung",
+    "de.b1.vocab.ausgeben",
+    "de.b1.vocab.geld_wechseln",
+    "de.b1.vocab.verlust",
+    "de.b1.vocab.scheck",
+    "de.b1.vocab.ueberweisungsgebuehr",
+    "de.b1.vocab.erneuerbar",
+    "de.b1.vocab.senden",
+    "de.b1.vocab.abholzung",
+    "de.b1.vocab.landwirtschaft",
+    "de.b1.vocab.impfung",
+    "de.b1.vocab.kolumne",
+    "de.b1.vocab.blog",
+    "de.b1.vocab.vermeiden",
+    "de.b1.vocab.erschoepft",
+    "de.b1.vocab.bevor",
+    "de.b1.vocab.buehne",
+    "de.b1.vocab.geschwindigkeitsbegrenzung",
+    "de.b1.vocab.wahlversprechen",
+    "de.b1.vocab.einsamkeit",
+    "de.b1.vocab.aktualisierung"
    ]
   },
   {
@@ -3246,6 +3484,240 @@
    "audioId": "de.b1.vocab.freiberuflich.audio"
   },
   {
+   "id": "de.b1.vocab.auswahlliste",
+   "lemma": "Auswahlliste",
+   "article": "die",
+   "plural": "Auswahllisten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة مختصرة",
+    "en": "shortlist"
+   },
+   "conceptId": "c.b1.shortlist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auswahlliste.audio"
+  },
+  {
+   "id": "de.b1.vocab.empfehlungsschreiben",
+   "lemma": "Empfehlungsschreiben",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطاب توصية",
+    "en": "reference letter"
+   },
+   "conceptId": "c.b1.reference_letter",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.empfehlungsschreiben.audio"
+  },
+  {
+   "id": "de.b1.vocab.stellenanzeige",
+   "lemma": "Stellenanzeige",
+   "article": "die",
+   "plural": "Stellenanzeigen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان وظيفة",
+    "en": "job advert"
+   },
+   "conceptId": "c.b1.job_advert",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.stellenanzeige.audio"
+  },
+  {
+   "id": "de.b1.vocab.teilzeitstelle",
+   "lemma": "Teilzeitstelle",
+   "article": "die",
+   "plural": "Teilzeitstellen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل جزء من الوقت",
+    "en": "part-time job"
+   },
+   "conceptId": "c.b1.part_time_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.teilzeitstelle.audio"
+  },
+  {
+   "id": "de.b1.vocab.vollzeitstelle",
+   "lemma": "Vollzeitstelle",
+   "article": "die",
+   "plural": "Vollzeitstellen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل كامل الوقت",
+    "en": "full-time job"
+   },
+   "conceptId": "c.b1.full_time_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vollzeitstelle.audio"
+  },
+  {
+   "id": "de.b1.vocab.vorgesetzte",
+   "lemma": "Vorgesetzte",
+   "article": "der",
+   "plural": "Vorgesetzten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشرف",
+    "en": "supervisor"
+   },
+   "conceptId": "c.b1.supervisor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vorgesetzte.audio"
+  },
+  {
+   "id": "de.b1.vocab.tagesordnung",
+   "lemma": "Tagesordnung",
+   "article": "die",
+   "plural": "Tagesordnungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جدول أعمال",
+    "en": "agenda"
+   },
+   "conceptId": "c.b1.agenda",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.tagesordnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.protokoll",
+   "lemma": "Protokoll",
+   "article": "das",
+   "plural": "Protokolle",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محضر اجتماع",
+    "en": "minutes"
+   },
+   "conceptId": "c.b1.minute_taking",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.protokoll.audio"
+  },
+  {
+   "id": "de.b1.vocab.leistung",
+   "lemma": "Leistung",
+   "article": "die",
+   "plural": "Leistungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أداء",
+    "en": "performance"
+   },
+   "conceptId": "c.b1.performance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.leistung.audio"
+  },
+  {
+   "id": "de.b1.vocab.streik",
+   "lemma": "Streik",
+   "article": "der",
+   "plural": "Streiks",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إضراب",
+    "en": "strike"
+   },
+   "conceptId": "c.b1.strike_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.streik.audio"
+  },
+  {
+   "id": "de.b1.vocab.urlaubsanspruch",
+   "lemma": "Urlaubsanspruch",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رصيد الإجازات",
+    "en": "holiday entitlement"
+   },
+   "conceptId": "c.b1.holiday_entitlement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.urlaubsanspruch.audio"
+  },
+  {
+   "id": "de.b1.vocab.elternzeit",
+   "lemma": "Elternzeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة وضع",
+    "en": "parental leave"
+   },
+   "conceptId": "c.b1.maternity_leave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.elternzeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.arbeitsplatz",
+   "lemma": "Arbeitsplatz",
+   "article": "der",
+   "plural": "Arbeitsplätze",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكان العمل",
+    "en": "workplace"
+   },
+   "conceptId": "c.b1.workplace",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.arbeitsplatz.audio"
+  },
+  {
    "id": "de.b1.vocab.regel",
    "lemma": "Regel",
    "article": "die",
@@ -3622,6 +4094,438 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.gemeinsame_verantwortung.audio"
+  },
+  {
+   "id": "de.b1.vocab.nachbarschaftshilfe",
+   "lemma": "Nachbarschaftshilfe",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساعدة الجيران",
+    "en": "help from neighbours"
+   },
+   "conceptId": "c.b1.neighbourly_help",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nachbarschaftshilfe.audio"
+  },
+  {
+   "id": "de.b1.vocab.gemeinschaftskueche",
+   "lemma": "Gemeinschaftsküche",
+   "article": "die",
+   "plural": "Gemeinschaftsküchen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مطبخ مشترك",
+    "en": "shared kitchen"
+   },
+   "conceptId": "c.b1.shared_kitchen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gemeinschaftskueche.audio"
+  },
+  {
+   "id": "de.b1.vocab.hausversammlung",
+   "lemma": "Hausversammlung",
+   "article": "die",
+   "plural": "Hausversammlungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اجتماع سكان",
+    "en": "house meeting"
+   },
+   "conceptId": "c.b1.house_meeting",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hausversammlung.audio"
+  },
+  {
+   "id": "de.b1.vocab.rauchverbot",
+   "lemma": "Rauchverbot",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة التدخين",
+    "en": "smoking rule"
+   },
+   "conceptId": "c.b1.smoking_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.rauchverbot.audio"
+  },
+  {
+   "id": "de.b1.vocab.haustierregel",
+   "lemma": "Haustierregel",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة الحيوانات",
+    "en": "pet rule"
+   },
+   "conceptId": "c.b1.pet_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.haustierregel.audio"
+  },
+  {
+   "id": "de.b1.vocab.schluesseluebergabe",
+   "lemma": "Schlüsselübergabe",
+   "article": "die",
+   "plural": "Schlüsselübergaben",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تسليم المفاتيح",
+    "en": "key handover"
+   },
+   "conceptId": "c.b1.key_handover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schluesseluebergabe.audio"
+  },
+  {
+   "id": "de.b1.vocab.umzugskarton",
+   "lemma": "Umzugskarton",
+   "article": "der",
+   "plural": "Umzugskartons",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كرتونة نقل",
+    "en": "moving box"
+   },
+   "conceptId": "c.b1.moving_box",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.umzugskarton.audio"
+  },
+  {
+   "id": "de.b1.vocab.moebelaufbau",
+   "lemma": "Möbelaufbau",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تركيب أثاث",
+    "en": "assembling furniture"
+   },
+   "conceptId": "c.b1.furniture_assembly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.moebelaufbau.audio"
+  },
+  {
+   "id": "de.b1.vocab.waschraum",
+   "lemma": "Waschraum",
+   "article": "der",
+   "plural": "Waschräume",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غرفة غسيل",
+    "en": "laundry room"
+   },
+   "conceptId": "c.b1.laundry_room",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.waschraum.audio"
+  },
+  {
+   "id": "de.b1.vocab.muellabfuhrtag",
+   "lemma": "Müllabfuhrtag",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم الزبالة",
+    "en": "bin day"
+   },
+   "conceptId": "c.b1.bin_day",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.muellabfuhrtag.audio"
+  },
+  {
+   "id": "de.b1.vocab.balkonnutzung",
+   "lemma": "Balkonnutzung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استخدام البلكونة",
+    "en": "balcony use"
+   },
+   "conceptId": "c.b1.balcony_use",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.balkonnutzung.audio"
+  },
+  {
+   "id": "de.b1.vocab.laermbeschwerde",
+   "lemma": "Lärmbeschwerde",
+   "article": "die",
+   "plural": "Lärmbeschwerden",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شكوى ضوضاء",
+    "en": "noise complaint"
+   },
+   "conceptId": "c.b1.noise_complaint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.laermbeschwerde.audio"
+  },
+  {
+   "id": "de.b1.vocab.mieterhoehung",
+   "lemma": "Mieterhöhung",
+   "article": "die",
+   "plural": "Mieterhöhungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زيادة الإيجار",
+    "en": "rent increase"
+   },
+   "conceptId": "c.b1.rent_increase",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mieterhoehung.audio"
+  },
+  {
+   "id": "de.b1.vocab.kuendigung_der_wohnung",
+   "lemma": "Kündigung der Wohnung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخطار إخلاء",
+    "en": "notice to quit"
+   },
+   "conceptId": "c.b1.termination_notice",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kuendigung_der_wohnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.uebergabeprotokoll",
+   "lemma": "Übergabeprotokoll",
+   "article": "das",
+   "plural": "Übergabeprotokolle",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرد",
+    "en": "inventory"
+   },
+   "conceptId": "c.b1.inventory",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.uebergabeprotokoll.audio"
+  },
+  {
+   "id": "de.b1.vocab.schadensmeldung",
+   "lemma": "Schadensmeldung",
+   "article": "die",
+   "plural": "Schadensmeldungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقرير ضرر",
+    "en": "damage report"
+   },
+   "conceptId": "c.b1.damage_report",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schadensmeldung.audio"
+  },
+  {
+   "id": "de.b1.vocab.mitmieter",
+   "lemma": "Mitmieter",
+   "article": "der",
+   "plural": "Mitmieter",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساكن معاك",
+    "en": "co-tenant"
+   },
+   "conceptId": "c.b1.co_tenant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mitmieter.audio"
+  },
+  {
+   "id": "de.b1.vocab.gemeinsamen_kosten",
+   "lemma": "gemeinsamen Kosten",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكلفة مشتركة",
+    "en": "shared cost"
+   },
+   "conceptId": "c.b1.shared_cost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gemeinsamen_kosten.audio"
+  },
+  {
+   "id": "de.b1.vocab.putzplan",
+   "lemma": "Putzplan",
+   "article": "der",
+   "plural": "Putzpläne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جدول تنظيف",
+    "en": "cleaning rota"
+   },
+   "conceptId": "c.b1.clean_schedule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.putzplan.audio"
+  },
+  {
+   "id": "de.b1.vocab.besuchsregel",
+   "lemma": "Besuchsregel",
+   "article": "die",
+   "plural": "Besuchsregeln",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة الزوار",
+    "en": "visitor rule"
+   },
+   "conceptId": "c.b1.visitor_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.besuchsregel.audio"
+  },
+  {
+   "id": "de.b1.vocab.vermitteln",
+   "lemma": "vermitteln",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتوسط",
+    "en": "to mediate"
+   },
+   "conceptId": "c.b1.conflict_mediate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vermitteln.audio"
+  },
+  {
+   "id": "de.b1.vocab.ruecksichtsvoll",
+   "lemma": "rücksichtsvoll",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراعي",
+    "en": "considerate"
+   },
+   "conceptId": "c.b1.neighbourly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ruecksichtsvoll.audio"
+  },
+  {
+   "id": "de.b1.vocab.ruecksicht",
+   "lemma": "Rücksicht",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراعاة",
+    "en": "consideration"
+   },
+   "conceptId": "c.b1.consideration",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ruecksicht.audio"
+  },
+  {
+   "id": "de.b1.vocab.zimmergroesse",
+   "lemma": "Zimmergröße",
+   "article": "die",
+   "plural": "Zimmergrößen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساحة الأوضة",
+    "en": "room size"
+   },
+   "conceptId": "c.b1.room_size",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zimmergroesse.audio"
   },
   {
    "id": "de.b1.vocab.ausgeben",
@@ -4090,6 +4994,384 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.preis_leistungs_verhaeltnis.audio"
+  },
+  {
+   "id": "de.b1.vocab.kontoauszug",
+   "lemma": "Kontoauszug",
+   "article": "der",
+   "plural": "Kontoauszüge",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف حساب",
+    "en": "bank statement"
+   },
+   "conceptId": "c.b1.bank_statement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kontoauszug.audio"
+  },
+  {
+   "id": "de.b1.vocab.dauerauftrag",
+   "lemma": "Dauerauftrag",
+   "article": "der",
+   "plural": "Daueraufträge",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصم تلقائي",
+    "en": "standing order"
+   },
+   "conceptId": "c.b1.standing_order",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.dauerauftrag.audio"
+  },
+  {
+   "id": "de.b1.vocab.ueberziehung",
+   "lemma": "Überziehung",
+   "article": "die",
+   "plural": "Überziehungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سحب على المكشوف",
+    "en": "overdraft"
+   },
+   "conceptId": "c.b1.overdraft",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ueberziehung.audio"
+  },
+  {
+   "id": "de.b1.vocab.belegnummer",
+   "lemma": "Belegnummer",
+   "article": "die",
+   "plural": "Belegnummern",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقم الإيصال",
+    "en": "receipt number"
+   },
+   "conceptId": "c.b1.receipt_number",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.belegnummer.audio"
+  },
+  {
+   "id": "de.b1.vocab.preiserhoehung",
+   "lemma": "Preiserhöhung",
+   "article": "die",
+   "plural": "Preiserhöhungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غلاء",
+    "en": "price increase"
+   },
+   "conceptId": "c.b1.price_increase",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.preiserhoehung.audio"
+  },
+  {
+   "id": "de.b1.vocab.rueckgaberegelung",
+   "lemma": "Rückgaberegelung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سياسة الاسترداد",
+    "en": "refund policy"
+   },
+   "conceptId": "c.b1.refund_policy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.rueckgaberegelung.audio"
+  },
+  {
+   "id": "de.b1.vocab.ratenplan",
+   "lemma": "Ratenplan",
+   "article": "der",
+   "plural": "Ratenpläne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقسيط",
+    "en": "instalment plan"
+   },
+   "conceptId": "c.b1.instalment_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ratenplan.audio"
+  },
+  {
+   "id": "de.b1.vocab.scheck",
+   "lemma": "Scheck",
+   "article": "der",
+   "plural": "Schecks",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شيك",
+    "en": "cheque"
+   },
+   "conceptId": "c.b1.cheque",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.scheck.audio"
+  },
+  {
+   "id": "de.b1.vocab.muenze",
+   "lemma": "Münze",
+   "article": "die",
+   "plural": "Münzen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملة معدنية",
+    "en": "coin"
+   },
+   "conceptId": "c.b1.coin",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.muenze.audio"
+  },
+  {
+   "id": "de.b1.vocab.geldschein",
+   "lemma": "Geldschein",
+   "article": "der",
+   "plural": "Geldscheine",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ورقة نقدية",
+    "en": "banknote"
+   },
+   "conceptId": "c.b1.note_bank",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geldschein.audio"
+  },
+  {
+   "id": "de.b1.vocab.spende",
+   "lemma": "Spende",
+   "article": "die",
+   "plural": "Spenden",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تبرع",
+    "en": "donation"
+   },
+   "conceptId": "c.b1.charity_donation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.spende.audio"
+  },
+  {
+   "id": "de.b1.vocab.monatsabo",
+   "lemma": "Monatsabo",
+   "article": "das",
+   "plural": "Monatsabos",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اشتراك شهري",
+    "en": "monthly subscription"
+   },
+   "conceptId": "c.b1.subscription_cost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.monatsabo.audio"
+  },
+  {
+   "id": "de.b1.vocab.nebenkostenabrechnung",
+   "lemma": "Nebenkostenabrechnung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فاتورة خدمات",
+    "en": "utility invoice"
+   },
+   "conceptId": "c.b1.utility_invoice",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nebenkostenabrechnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.gehaltsabrechnung",
+   "lemma": "Gehaltsabrechnung",
+   "article": "die",
+   "plural": "Gehaltsabrechnungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قسيمة مرتب",
+    "en": "payslip"
+   },
+   "conceptId": "c.b1.salary_slip",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gehaltsabrechnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.einen_haushalt_planen",
+   "lemma": "einen Haushalt planen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعمل ميزانية",
+    "en": "to plan a budget"
+   },
+   "conceptId": "c.b1.budget_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einen_haushalt_planen.audio"
+  },
+  {
+   "id": "de.b1.vocab.sparkonto",
+   "lemma": "Sparkonto",
+   "article": "das",
+   "plural": "Sparkonten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب توفير",
+    "en": "savings account"
+   },
+   "conceptId": "c.b1.saving_account",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sparkonto.audio"
+  },
+  {
+   "id": "de.b1.vocab.kreditkarte",
+   "lemma": "Kreditkarte",
+   "article": "die",
+   "plural": "Kreditkarten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارت ائتمان",
+    "en": "credit card"
+   },
+   "conceptId": "c.b1.credit_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kreditkarte.audio"
+  },
+  {
+   "id": "de.b1.vocab.ec_karte",
+   "lemma": "EC-Karte",
+   "article": "die",
+   "plural": "EC-Karten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارت خصم",
+    "en": "debit card"
+   },
+   "conceptId": "c.b1.debit_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ec_karte.audio"
+  },
+  {
+   "id": "de.b1.vocab.ueberweisungsgebuehr",
+   "lemma": "Überweisungsgebühr",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسم تحويل",
+    "en": "transfer fee"
+   },
+   "conceptId": "c.b1.transfer_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ueberweisungsgebuehr.audio"
+  },
+  {
+   "id": "de.b1.vocab.finanzplan",
+   "lemma": "Finanzplan",
+   "article": "der",
+   "plural": "Finanzpläne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطة مالية",
+    "en": "financial plan"
+   },
+   "conceptId": "c.b1.financial_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.finanzplan.audio"
+  },
+  {
+   "id": "de.b1.vocab.ruecklage",
+   "lemma": "Rücklage",
+   "article": "die",
+   "plural": "Rücklagen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "احتياطي طوارئ",
+    "en": "emergency fund"
+   },
+   "conceptId": "c.b1.emergency_fund",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ruecklage.audio"
   },
   {
    "id": "de.b1.vocab.umwelt",
@@ -5236,6 +6518,348 @@
    "audioId": "de.b1.vocab.auffuehrung.audio"
   },
   {
+   "id": "de.b1.vocab.kolumne",
+   "lemma": "Kolumne",
+   "article": "die",
+   "plural": "Kolumnen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمود",
+    "en": "column"
+   },
+   "conceptId": "c.b1.column",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kolumne.audio"
+  },
+  {
+   "id": "de.b1.vocab.interview",
+   "lemma": "Interview",
+   "article": "das",
+   "plural": "Interviews",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقابلة",
+    "en": "interview"
+   },
+   "conceptId": "c.b1.interview_media",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.interview.audio"
+  },
+  {
+   "id": "de.b1.vocab.pressekonferenz",
+   "lemma": "Pressekonferenz",
+   "article": "die",
+   "plural": "Pressekonferenzen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤتمر صحفي",
+    "en": "press conference"
+   },
+   "conceptId": "c.b1.press_conference",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.pressekonferenz.audio"
+  },
+  {
+   "id": "de.b1.vocab.eilmeldung",
+   "lemma": "Eilmeldung",
+   "article": "die",
+   "plural": "Eilmeldungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خبر عاجل",
+    "en": "breaking news"
+   },
+   "conceptId": "c.b1.breaking_news",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.eilmeldung.audio"
+  },
+  {
+   "id": "de.b1.vocab.nachrichtenagentur",
+   "lemma": "Nachrichtenagentur",
+   "article": "die",
+   "plural": "Nachrichtenagenturen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وكالة أنباء",
+    "en": "news agency"
+   },
+   "conceptId": "c.b1.news_agency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nachrichtenagentur.audio"
+  },
+  {
+   "id": "de.b1.vocab.korrespondent",
+   "lemma": "Korrespondent",
+   "article": "der",
+   "plural": "Korrespondenten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراسل",
+    "en": "correspondent"
+   },
+   "conceptId": "c.b1.correspondent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.korrespondent.audio"
+  },
+  {
+   "id": "de.b1.vocab.titelseite",
+   "lemma": "Titelseite",
+   "article": "die",
+   "plural": "Titelseiten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الصفحة الأولى",
+    "en": "front page"
+   },
+   "conceptId": "c.b1.front_page",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.titelseite.audio"
+  },
+  {
+   "id": "de.b1.vocab.auflage",
+   "lemma": "Auflage",
+   "article": "die",
+   "plural": "Auflagen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توزيع",
+    "en": "circulation"
+   },
+   "conceptId": "c.b1.circulation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auflage.audio"
+  },
+  {
+   "id": "de.b1.vocab.anzeige",
+   "lemma": "Anzeige",
+   "article": "die",
+   "plural": "Anzeigen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان",
+    "en": "advertisement"
+   },
+   "conceptId": "c.b1.advertisement_media",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anzeige.audio"
+  },
+  {
+   "id": "de.b1.vocab.sponsor",
+   "lemma": "Sponsor",
+   "article": "der",
+   "plural": "Sponsoren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "راعي",
+    "en": "sponsor"
+   },
+   "conceptId": "c.b1.sponsor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sponsor.audio"
+  },
+  {
+   "id": "de.b1.vocab.einschaltquote",
+   "lemma": "Einschaltquote",
+   "article": "die",
+   "plural": "Einschaltquoten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسبة مشاهدة",
+    "en": "viewer rating"
+   },
+   "conceptId": "c.b1.rating",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einschaltquote.audio"
+  },
+  {
+   "id": "de.b1.vocab.blog",
+   "lemma": "Blog",
+   "article": "der",
+   "plural": "Blogs",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلوج",
+    "en": "blog"
+   },
+   "conceptId": "c.b1.blog",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.blog.audio"
+  },
+  {
+   "id": "de.b1.vocab.kommentarbereich",
+   "lemma": "Kommentarbereich",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعليقات",
+    "en": "comments section"
+   },
+   "conceptId": "c.b1.comment_section",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kommentarbereich.audio"
+  },
+  {
+   "id": "de.b1.vocab.geruecht",
+   "lemma": "Gerücht",
+   "article": "das",
+   "plural": "Gerüchte",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شائعة",
+    "en": "rumour"
+   },
+   "conceptId": "c.b1.rumour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geruecht.audio"
+  },
+  {
+   "id": "de.b1.vocab.zitat",
+   "lemma": "Zitat",
+   "article": "das",
+   "plural": "Zitate",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اقتباس",
+    "en": "quotation"
+   },
+   "conceptId": "c.b1.quotation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zitat.audio"
+  },
+  {
+   "id": "de.b1.vocab.faktenpruefung",
+   "lemma": "Faktenprüfung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تدقيق معلومات",
+    "en": "fact check"
+   },
+   "conceptId": "c.b1.fact_check",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.faktenpruefung.audio"
+  },
+  {
+   "id": "de.b1.vocab.irrefuehrend",
+   "lemma": "irreführend",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مضلل",
+    "en": "misleading"
+   },
+   "conceptId": "c.b1.misleading",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.irrefuehrend.audio"
+  },
+  {
+   "id": "de.b1.vocab.objektivitaet",
+   "lemma": "Objektivität",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موضوعية",
+    "en": "objectivity"
+   },
+   "conceptId": "c.b1.objectivity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.objektivitaet.audio"
+  },
+  {
+   "id": "de.b1.vocab.zusammenfassen",
+   "lemma": "zusammenfassen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يلخص",
+    "en": "to summarise"
+   },
+   "conceptId": "c.b1.summarise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zusammenfassen.audio"
+  },
+  {
    "id": "de.b1.vocab.patient",
    "lemma": "Patient",
    "article": "der",
@@ -5350,6 +6974,276 @@
    "audioId": "de.b1.vocab.damit.audio"
   },
   {
+   "id": "de.b1.vocab.kliniktermin",
+   "lemma": "Kliniktermin",
+   "article": "der",
+   "plural": "Kliniktermine",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميعاد في المستشفى",
+    "en": "hospital appointment"
+   },
+   "conceptId": "c.b1.appointment_hospital",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kliniktermin.audio"
+  },
+  {
+   "id": "de.b1.vocab.gesundheitszentrum",
+   "lemma": "Gesundheitszentrum",
+   "article": "das",
+   "plural": "Gesundheitszentren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مركز صحي",
+    "en": "health centre"
+   },
+   "conceptId": "c.b1.health_centre",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gesundheitszentrum.audio"
+  },
+  {
+   "id": "de.b1.vocab.krankenakte",
+   "lemma": "Krankenakte",
+   "article": "die",
+   "plural": "Krankenakten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملف طبي",
+    "en": "medical record"
+   },
+   "conceptId": "c.b1.medical_record",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.krankenakte.audio"
+  },
+  {
+   "id": "de.b1.vocab.dosis",
+   "lemma": "Dosis",
+   "article": "die",
+   "plural": "Dosen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرعة",
+    "en": "dose"
+   },
+   "conceptId": "c.b1.dose",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.dosis.audio"
+  },
+  {
+   "id": "de.b1.vocab.salbe",
+   "lemma": "Salbe",
+   "article": "die",
+   "plural": "Salben",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرهم",
+    "en": "ointment"
+   },
+   "conceptId": "c.b1.ointment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.salbe.audio"
+  },
+  {
+   "id": "de.b1.vocab.bruch",
+   "lemma": "Bruch",
+   "article": "der",
+   "plural": "Brüche",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كسر",
+    "en": "fracture"
+   },
+   "conceptId": "c.b1.fracture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bruch.audio"
+  },
+  {
+   "id": "de.b1.vocab.verbrennung",
+   "lemma": "Verbrennung",
+   "article": "die",
+   "plural": "Verbrennungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حرق",
+    "en": "burn"
+   },
+   "conceptId": "c.b1.burn_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verbrennung.audio"
+  },
+  {
+   "id": "de.b1.vocab.infektion",
+   "lemma": "Infektion",
+   "article": "die",
+   "plural": "Infektionen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عدوى",
+    "en": "infection"
+   },
+   "conceptId": "c.b1.infection",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.infektion.audio"
+  },
+  {
+   "id": "de.b1.vocab.erschoepft",
+   "lemma": "erschöpft",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرهق",
+    "en": "exhausted"
+   },
+   "conceptId": "c.b1.exhausted",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erschoepft.audio"
+  },
+  {
+   "id": "de.b1.vocab.schwindelig",
+   "lemma": "schwindelig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دايب",
+    "en": "dizzy"
+   },
+   "conceptId": "c.b1.dizzy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schwindelig.audio"
+  },
+  {
+   "id": "de.b1.vocab.uebelkeit",
+   "lemma": "Übelkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غثيان",
+    "en": "nausea"
+   },
+   "conceptId": "c.b1.nausea",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.uebelkeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.hautausschlag",
+   "lemma": "Hautausschlag",
+   "article": "der",
+   "plural": "Hautausschläge",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طفح",
+    "en": "rash"
+   },
+   "conceptId": "c.b1.rash",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hautausschlag.audio"
+  },
+  {
+   "id": "de.b1.vocab.schwellung",
+   "lemma": "Schwellung",
+   "article": "die",
+   "plural": "Schwellungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تورم",
+    "en": "swelling"
+   },
+   "conceptId": "c.b1.swelling",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schwellung.audio"
+  },
+  {
+   "id": "de.b1.vocab.arbeitsunfaehigkeitsbescheinigung",
+   "lemma": "Arbeitsunfähigkeitsbescheinigung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة مرضية",
+    "en": "sick note"
+   },
+   "conceptId": "c.b1.medical_leave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.arbeitsunfaehigkeitsbescheinigung.audio"
+  },
+  {
+   "id": "de.b1.vocab.rehabilitation",
+   "lemma": "Rehabilitation",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تأهيل",
+    "en": "rehabilitation"
+   },
+   "conceptId": "c.b1.rehabilitation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.rehabilitation.audio"
+  },
+  {
    "id": "de.b1.vocab.kunst",
    "lemma": "Kunst",
    "article": "die",
@@ -5444,6 +7338,258 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.bevor.audio"
+  },
+  {
+   "id": "de.b1.vocab.dichter",
+   "lemma": "Dichter",
+   "article": "der",
+   "plural": "Dichter",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاعر",
+    "en": "poet"
+   },
+   "conceptId": "c.b1.poet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.dichter.audio"
+  },
+  {
+   "id": "de.b1.vocab.kapitel",
+   "lemma": "Kapitel",
+   "article": "das",
+   "plural": "Kapitel",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل في كتاب",
+    "en": "chapter"
+   },
+   "conceptId": "c.b1.chapter",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kapitel.audio"
+  },
+  {
+   "id": "de.b1.vocab.hauptrolle",
+   "lemma": "Hauptrolle",
+   "article": "die",
+   "plural": "Hauptrollen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدور الرئيسي",
+    "en": "main role"
+   },
+   "conceptId": "c.b1.main_role",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hauptrolle.audio"
+  },
+  {
+   "id": "de.b1.vocab.drehbuch",
+   "lemma": "Drehbuch",
+   "article": "das",
+   "plural": "Drehbücher",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيناريو",
+    "en": "screenplay"
+   },
+   "conceptId": "c.b1.screenplay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.drehbuch.audio"
+  },
+  {
+   "id": "de.b1.vocab.untertitel",
+   "lemma": "Untertitel",
+   "article": "der",
+   "plural": "Untertitel",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترجمة فيلم",
+    "en": "subtitle"
+   },
+   "conceptId": "c.b1.subtitle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.untertitel.audio"
+  },
+  {
+   "id": "de.b1.vocab.filmmusik",
+   "lemma": "Filmmusik",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موسيقى الفيلم",
+    "en": "soundtrack"
+   },
+   "conceptId": "c.b1.soundtrack",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.filmmusik.audio"
+  },
+  {
+   "id": "de.b1.vocab.biografie",
+   "lemma": "Biografie",
+   "article": "die",
+   "plural": "Biografien",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيرة",
+    "en": "biography"
+   },
+   "conceptId": "c.b1.biography",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.biografie.audio"
+  },
+  {
+   "id": "de.b1.vocab.essay",
+   "lemma": "Essay",
+   "article": "der",
+   "plural": "Essays",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال أدبي",
+    "en": "essay"
+   },
+   "conceptId": "c.b1.essay_culture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.essay.audio"
+  },
+  {
+   "id": "de.b1.vocab.kritiker",
+   "lemma": "Kritiker",
+   "article": "der",
+   "plural": "Kritiker",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ناقد",
+    "en": "critic"
+   },
+   "conceptId": "c.b1.critic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kritiker.audio"
+  },
+  {
+   "id": "de.b1.vocab.ausstellungsbesuch",
+   "lemma": "Ausstellungsbesuch",
+   "article": "der",
+   "plural": "Ausstellungsbesuche",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زيارة معرض",
+    "en": "exhibition visit"
+   },
+   "conceptId": "c.b1.exhibition_visit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ausstellungsbesuch.audio"
+  },
+  {
+   "id": "de.b1.vocab.buehne",
+   "lemma": "Bühne",
+   "article": "die",
+   "plural": "Bühnen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خشبة المسرح",
+    "en": "stage"
+   },
+   "conceptId": "c.b1.stage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.buehne.audio"
+  },
+  {
+   "id": "de.b1.vocab.orchester",
+   "lemma": "Orchester",
+   "article": "das",
+   "plural": "Orchester",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أوركسترا",
+    "en": "orchestra"
+   },
+   "conceptId": "c.b1.orchestra",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.orchester.audio"
+  },
+  {
+   "id": "de.b1.vocab.chor",
+   "lemma": "Chor",
+   "article": "der",
+   "plural": "Chöre",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كورال",
+    "en": "choir"
+   },
+   "conceptId": "c.b1.choir",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.chor.audio"
+  },
+  {
+   "id": "de.b1.vocab.kunstkritik",
+   "lemma": "Kunstkritik",
+   "article": "die",
+   "plural": "Kunstkritiken",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقد فني",
+    "en": "art review"
+   },
+   "conceptId": "c.b1.art_critic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kunstkritik.audio"
   },
   {
    "id": "de.b1.vocab.verkehr",
@@ -8327,7 +10473,7 @@
   },
   {
    "id": "de.b1.gram.u03.ex01",
-   "lessonId": "de.b1.u03.l03",
+   "lessonId": "de.b1.u03.l04",
    "unitId": "de.b1.u03",
    "type": "fill_blank",
    "prompt": "Der Mitbewohner, mit ___ ich wohne.",
@@ -8338,7 +10484,7 @@
   },
   {
    "id": "de.b1.gram.u03.ex02",
-   "lessonId": "de.b1.u03.l03",
+   "lessonId": "de.b1.u03.l04",
    "unitId": "de.b1.u03",
    "type": "fill_blank",
    "prompt": "Die Wohnung, in ___ ich wohne.",
@@ -8349,7 +10495,7 @@
   },
   {
    "id": "de.b1.gram.u03.ex03",
-   "lessonId": "de.b1.u03.l03",
+   "lessonId": "de.b1.u03.l04",
    "unitId": "de.b1.u03",
    "type": "fill_blank",
    "prompt": "Ich ___ mein Fahrrad reparieren.",
@@ -8360,7 +10506,7 @@
   },
   {
    "id": "de.b1.gram.u03.ex04",
-   "lessonId": "de.b1.u03.l03",
+   "lessonId": "de.b1.u03.l04",
    "unitId": "de.b1.u03",
    "type": "fill_blank",
    "prompt": "Die Nachbarn beschweren ___ über den Lärm.",
@@ -8371,7 +10517,7 @@
   },
   {
    "id": "de.b1.gram.u04.ex01",
-   "lessonId": "de.b1.u04.l03",
+   "lessonId": "de.b1.u04.l04",
    "unitId": "de.b1.u04",
    "type": "fill_blank",
    "prompt": "Das Produkt kann umgetauscht ___.",
@@ -8382,7 +10528,7 @@
   },
   {
    "id": "de.b1.gram.u04.ex02",
-   "lessonId": "de.b1.u04.l03",
+   "lessonId": "de.b1.u04.l04",
    "unitId": "de.b1.u04",
    "type": "fill_blank",
    "prompt": "Die Rechnung ___ bezahlt werden.",
@@ -8393,7 +10539,7 @@
   },
   {
    "id": "de.b1.gram.u04.ex03",
-   "lessonId": "de.b1.u04.l03",
+   "lessonId": "de.b1.u04.l04",
    "unitId": "de.b1.u04",
    "type": "fill_blank",
    "prompt": "Ich spreche mit dem ___. (Kunde)",
@@ -8404,7 +10550,7 @@
   },
   {
    "id": "de.b1.gram.u04.ex04",
-   "lessonId": "de.b1.u04.l03",
+   "lessonId": "de.b1.u04.l04",
    "unitId": "de.b1.u04",
    "type": "fill_blank",
    "prompt": "Ich gebe zu viel Geld ___. (ausgeben)",

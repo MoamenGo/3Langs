@@ -89,4 +89,9 @@ Order of work, so a half-finished level is still coherent:
 3. Five or more reading texts, the same texts in de, nl and sv.
 4. Review sheets, then the three volumes with --fit and the scaled-page check.
 
-State at the last pass: 250 words per language, 45 sentences, no texts yet.
+State at this pass: 356 words per language (up from 101 at the start of the pass),
+45 sentences, no texts yet. Units u01-u08 now hold 21-24 new words each; u09-u15
+are still at the old seven or eight per unit. Remaining: about 300 words, roughly
+20 per unit across u09-u15 and a top-up on u02, u06 and u07 where the taught-lemma
+check dropped rows; sentences for every unit; five reading texts; review sheets;
+then the three volumes with --fit and the scaled-page check.

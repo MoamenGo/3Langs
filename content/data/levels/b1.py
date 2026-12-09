@@ -123,6 +123,21 @@ candidate | n | candidate | متقدم للوظيفة | der Bewerber, Bewerber |
 feedback_work | n | performance review | تقييم أداء | die Leistungsbeurteilung | de functioneringsgesprek | medarbetarsamtalet
 unemployed | adj | unemployed | عاطل | arbeitslos | werkloos | arbetslös
 freelance | adj | freelance | فريلانس | freiberuflich | freelance | frilans
+shortlist | n | shortlist | قائمة مختصرة | die Auswahlliste, Auswahllisten | de shortlist, shortlists | slutlistan
+reference_letter | n | reference letter | خطاب توصية | das Empfehlungsschreiben | de aanbevelingsbrief | rekommendationsbrevet
+job_advert | n | job advert | إعلان وظيفة | die Stellenanzeige, Stellenanzeigen | de vacature, vacatures | platsannonsen
+part_time_job | n | part-time job | شغل جزء من الوقت | die Teilzeitstelle, Teilzeitstellen | de deeltijdbaan, deeltijdbanen | deltidsjobbet
+full_time_job | n | full-time job | شغل كامل الوقت | die Vollzeitstelle, Vollzeitstellen | de fulltimebaan, fulltimebanen | heltidsjobbet
+home_office | n | working from home | شغل من البيت | das Homeoffice | het thuiswerken | distansarbetet
+supervisor | n | supervisor | مشرف | der Vorgesetzte, Vorgesetzten | de leidinggevende, leidinggevenden | chefen
+agenda | n | agenda | جدول أعمال | die Tagesordnung, Tagesordnungen | de agenda, agenda's | dagordningen
+minute_taking | n | minutes | محضر اجتماع | das Protokoll, Protokolle | de notulen | protokollet
+performance | n | performance | أداء | die Leistung, Leistungen | de prestatie, prestaties | prestationen
+strike_n | n | strike | إضراب | der Streik, Streiks | de staking, stakingen | strejken
+holiday_entitlement | n | holiday entitlement | رصيد الإجازات | der Urlaubsanspruch | de vakantiedagen | semesterdagarna
+maternity_leave | n | parental leave | إجازة وضع | die Elternzeit | het ouderschapsverlof | föräldraledigheten
+workplace | n | workplace | مكان العمل | der Arbeitsplatz, Arbeitsplätze | de werkplek, werkplekken | arbetsplatsen
+safety_at_work | n | safety at work | سلامة العمل | die Arbeitssicherheit | de veiligheid op het werk | arbetssäkerheten
 """,
         "sentences": """
 I am applying for a job that suits me. | بقدّم على شغلانة تناسبني. | Ich bewerbe mich um eine Stelle, die zu mir passt. | Ik solliciteer naar een functie die bij me past. | Jag söker en tjänst som passar mig.
@@ -178,6 +193,30 @@ heating_bill | n | heating bill | فاتورة تدفئة | die Heizkostenrechnu
 waste_separation | n | waste separation | فصل الزبالة | die Mülltrennung | de afvalscheiding | avfallssorteringen
 household | n | household | بيت وأسرة | der Haushalt, Haushalte | het huishouden, huishoudens | hushållet
 responsibility_share | n | shared responsibility | مسؤولية مشتركة | die gemeinsame Verantwortung | de gedeelde verantwoordelijkheid | det gemensamma ansvaret
+neighbourly_help | n | help from neighbours | مساعدة الجيران | die Nachbarschaftshilfe | de burenhulp | grannhjälpen
+shared_kitchen | n | shared kitchen | مطبخ مشترك | die Gemeinschaftsküche, Gemeinschaftsküchen | de gedeelde keuken | det gemensamma köket
+house_meeting | n | house meeting | اجتماع سكان | die Hausversammlung, Hausversammlungen | de bewonersvergadering | husmötet
+smoking_rule | n | smoking rule | قاعدة التدخين | das Rauchverbot | het rookverbod | rökförbudet
+pet_rule | n | pet rule | قاعدة الحيوانات | die Haustierregel | de huisdierenregel | husdjursregeln
+key_handover | n | key handover | تسليم المفاتيح | die Schlüsselübergabe, Schlüsselübergaben | de sleuteloverdracht | nyckelöverlämningen
+moving_box | n | moving box | كرتونة نقل | der Umzugskarton, Umzugskartons | de verhuisdoos, verhuisdozen | flyttkartongen
+furniture_assembly | n | assembling furniture | تركيب أثاث | der Möbelaufbau | het in elkaar zetten van meubels | möbelmonteringen
+laundry_room | n | laundry room | غرفة غسيل | der Waschraum, Waschräume | de wasruimte, wasruimtes | tvättstugan
+bin_day | n | bin day | يوم الزبالة | der Müllabfuhrtag | de ophaaldag van het afval | sophämtningsdagen
+balcony_use | n | balcony use | استخدام البلكونة | die Balkonnutzung | het gebruik van het balkon | balkonganvändningen
+noise_complaint | n | noise complaint | شكوى ضوضاء | die Lärmbeschwerde, Lärmbeschwerden | de geluidsoverlastklacht | bullerstörningen
+rent_increase | n | rent increase | زيادة الإيجار | die Mieterhöhung, Mieterhöhungen | de huurverhoging, huurverhogingen | hyreshöjningen
+termination_notice | n | notice to quit | إخطار إخلاء | die Kündigung der Wohnung | de opzegging van de huur | uppsägningen av lägenheten
+inventory | n | inventory | جرد | das Übergabeprotokoll, Übergabeprotokolle | de inspectielijst | besiktningsprotokollet
+damage_report | n | damage report | تقرير ضرر | die Schadensmeldung, Schadensmeldungen | de schademelding | skaderapporten
+co_tenant | n | co-tenant | ساكن معاك | der Mitmieter, Mitmieter | de medehuurder, medehuurders | medhyresgästen
+shared_cost | n | shared cost | تكلفة مشتركة | die gemeinsamen Kosten | de gedeelde kosten | den delade kostnaden
+clean_schedule | n | cleaning rota | جدول تنظيف | der Putzplan, Putzpläne | het schoonmaakschema | städschemat
+visitor_rule | n | visitor rule | قاعدة الزوار | die Besuchsregel, Besuchsregeln | de bezoekregel | besöksregeln
+conflict_mediate | v | to mediate | يتوسط | vermitteln | bemiddelen | medla
+neighbourly | adj | considerate | مراعي | rücksichtsvoll | attent | hänsynsfull
+consideration | n | consideration | مراعاة | die Rücksicht | de consideratie | hänsynen
+room_size | n | room size | مساحة الأوضة | die Zimmergröße, Zimmergrößen | de kamergrootte | rumsstorleken
 """,
         "sentences": """
 That is the flatmate with whom I share the kitchen. | ده الشريك اللي بقسم معاه المطبخ. | Das ist der Mitbewohner, mit dem ich die Küche teile. | Dat is de huisgenoot met wie ik de keuken deel. | Det är rumskamraten som jag delar köket med.
@@ -237,6 +276,27 @@ loss | n | loss | خسارة | der Verlust, Verluste | het verlies, verliezen | 
 receipt_keep | v | to keep receipts | يحفظ الفواتير | Belege aufbewahren | bonnen bewaren | spara kvitton
 financial_problem | n | financial problem | مشكلة مالية | die Geldsorgen | de geldzorgen | penningproblemen
 value_for_money | n | value for money | قيمة مقابل الفلوس | das Preis-Leistungs-Verhältnis | de prijs-kwaliteitverhouding | prisvärdheten
+bank_statement | n | bank statement | كشف حساب | der Kontoauszug, Kontoauszüge | het bankafschrift, bankafschriften | kontoutdraget
+standing_order | n | standing order | خصم تلقائي | der Dauerauftrag, Daueraufträge | de automatische incasso | autogirot
+overdraft | n | overdraft | سحب على المكشوف | die Überziehung, Überziehungen | het rood staan | övertrasseringen
+receipt_number | n | receipt number | رقم الإيصال | die Belegnummer, Belegnummern | het bonnummer | kvittonumret
+price_increase | n | price increase | غلاء | die Preiserhöhung, Preiserhöhungen | de prijsverhoging, prijsverhogingen | prishöjningen
+refund_policy | n | refund policy | سياسة الاسترداد | die Rückgaberegelung | de terugbetalingsregeling | återbetalningsvillkoren
+instalment_plan | n | instalment plan | تقسيط | der Ratenplan, Ratenpläne | het afbetalingsplan | avbetalningsplanen
+cheque | n | cheque | شيك | der Scheck, Schecks | de cheque, cheques | checken, checkarna
+coin | n | coin | عملة معدنية | die Münze, Münzen | de munt, munten | myntet
+note_bank | n | banknote | ورقة نقدية | der Geldschein, Geldscheine | het bankbiljet, bankbiljetten | sedeln, sedlarna
+charity_donation | n | donation | تبرع | die Spende, Spenden | de donatie, donaties | donationen
+subscription_cost | n | monthly subscription | اشتراك شهري | das Monatsabo, Monatsabos | het maandabonnement | månadsabonnemanget
+utility_invoice | n | utility invoice | فاتورة خدمات | die Nebenkostenabrechnung | de servicekostenrekening | avgiftsfakturan
+salary_slip | n | payslip | قسيمة مرتب | die Gehaltsabrechnung, Gehaltsabrechnungen | de loonstrook, loonstroken | lönespecifikationen
+budget_plan | v | to plan a budget | يعمل ميزانية | einen Haushalt planen | een budget opstellen | planera en budget
+saving_account | n | savings account | حساب توفير | das Sparkonto, Sparkonten | de spaarrekening, spaarrekeningen | sparkontot
+credit_card | n | credit card | كارت ائتمان | die Kreditkarte, Kreditkarten | de creditcard, creditcards | kreditkortet
+debit_card | n | debit card | كارت خصم | die EC-Karte, EC-Karten | de pinpas, pinpassen | betalkortet
+transfer_fee | n | transfer fee | رسم تحويل | die Überweisungsgebühr | de overschrijvingskosten | överföringsavgiften
+financial_plan | n | financial plan | خطة مالية | der Finanzplan, Finanzpläne | het financiële plan | den ekonomiska planen
+emergency_fund | n | emergency fund | احتياطي طوارئ | die Rücklage, Rücklagen | het reservepotje | bufferten
 """,
         "sentences": """
 The product can be exchanged. | المنتج ممكن يتبدّل. | Das Produkt kann umgetauscht werden. | Het product kan worden geruild. | Produkten kan bytas.
@@ -359,6 +419,25 @@ sculpture | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeldhou
 review_n | n | review | نقد | die Kritik, Kritiken | de recensie, recensies | recensionen
 performance | n | performance | أداء | die Aufführung, Aufführungen | de voorstelling, voorstellingen | föreställningen
 lane | n | lane | حارة مرور | die Spur, Spuren | de rijstrook, rijstroken | körfältet
+column | n | column | عمود | die Kolumne, Kolumnen | de column, columns | krönikan
+interview_media | n | interview | مقابلة | das Interview, Interviews | het interview, interviews | intervjun
+press_conference | n | press conference | مؤتمر صحفي | die Pressekonferenz, Pressekonferenzen | de persconferentie | presskonferensen
+breaking_news | n | breaking news | خبر عاجل | die Eilmeldung, Eilmeldungen | het laatste nieuws | den senaste nyheten
+news_agency | n | news agency | وكالة أنباء | die Nachrichtenagentur, Nachrichtenagenturen | het persbureau | nyhetsbyrån
+correspondent | n | correspondent | مراسل | der Korrespondent, Korrespondenten | de correspondent, correspondenten | korrespondenten
+front_page | n | front page | الصفحة الأولى | die Titelseite, Titelseiten | de voorpagina, voorpagina's | förstasidan
+circulation | n | circulation | توزيع | die Auflage, Auflagen | de oplage, oplagen | upplagan
+advertisement_media | n | advertisement | إعلان | die Anzeige, Anzeigen | de advertentie, advertenties | annonsen
+sponsor | n | sponsor | راعي | der Sponsor, Sponsoren | de sponsor, sponsors | sponsorn
+rating | n | viewer rating | نسبة مشاهدة | die Einschaltquote, Einschaltquoten | de kijkcijfer | tittarsiffran
+blog | n | blog | بلوج | der Blog, Blogs | de blog, blogs | bloggen
+comment_section | n | comments section | تعليقات | der Kommentarbereich | de reactiesectie | kommentarsfältet
+rumour | n | rumour | شائعة | das Gerücht, Gerüchte | het gerucht, geruchten | ryktet
+quotation | n | quotation | اقتباس | das Zitat, Zitate | het citaat, citaten | citatet
+fact_check | n | fact check | تدقيق معلومات | die Faktenprüfung | de factcheck | faktakontrollen
+misleading | adj | misleading | مضلل | irreführend | misleidend | vilseledande
+objectivity | n | objectivity | موضوعية | die Objektivität | de objectiviteit | objektiviteten
+summarise | v | to summarise | يلخص | zusammenfassen | samenvatten | sammanfatta
 """,
         "sentences": """
 The journalist says that the news is true. | الصحفي بيقول إن الخبر صح. | Der Journalist sagt, die Nachricht sei wahr. | De journalist zegt dat het nieuws waar is. | Journalisten säger att nyheten är sann.
@@ -409,6 +488,22 @@ mayor | n | mayor | محافظ | der Bürgermeister, Bürgermeister | de burgeme
 council | n | council | مجلس محلي | der Stadtrat, Stadträte | de gemeenteraad, gemeenteraden | kommunfullmäktige
 public_space | n | public space | مساحة عامة | der öffentliche Raum | de openbare ruimte | den offentliga platsen
 infrastructure | n | infrastructure | بنية تحتية | die Infrastruktur | de infrastructuur | infrastrukturen
+appointment_hospital | n | hospital appointment | ميعاد في المستشفى | der Kliniktermin, Kliniktermine | de ziekenhuisafspraak | sjukhusbesöket
+health_centre | n | health centre | مركز صحي | das Gesundheitszentrum, Gesundheitszentren | het gezondheidscentrum | vårdcentralen
+medical_record | n | medical record | ملف طبي | die Krankenakte, Krankenakten | het medisch dossier | journalen
+dose | n | dose | جرعة | die Dosis, Dosen | de dosis, doses | dosen, doserna
+ointment | n | ointment | مرهم | die Salbe, Salben | de zalf, zalven | salvan, salvorna
+fracture | n | fracture | كسر | der Bruch, Brüche | de breuk, breuken | frakturen
+burn_n | n | burn | حرق | die Verbrennung, Verbrennungen | de brandwond, brandwonden | brännskadan
+infection | n | infection | عدوى | die Infektion, Infektionen | de infectie, infecties | infektionen
+exhausted | adj | exhausted | مرهق | erschöpft | uitgeput | utmattad
+dizzy | adj | dizzy | دايب | schwindelig | duizelig | yr
+nausea | n | nausea | غثيان | die Übelkeit | de misselijkheid | illamåendet
+rash | n | rash | طفح | der Hautausschlag, Hautausschläge | de huiduitslag | hudutslaget
+swelling | n | swelling | تورم | die Schwellung, Schwellungen | de zwelling, zwellingen | svullnaden
+first_aid | n | first aid | إسعافات أولية | die Erste Hilfe | de eerste hulp | första hjälpen
+medical_leave | n | sick note | إجازة مرضية | die Arbeitsunfähigkeitsbescheinigung | de ziekmelding | sjukintyget
+rehabilitation | n | rehabilitation | تأهيل | die Rehabilitation | de revalidatie | rehabiliteringen
 """,
         "sentences": """
 I go to the doctor in order to get a prescription. | بروح للدكتور عشان آخد روشتة. | Ich gehe zum Arzt, um ein Rezept zu bekommen. | Ik ga naar de dokter om een recept te krijgen. | Jag går till läkaren för att få ett recept.
@@ -448,6 +543,22 @@ rent_control | n | rent control | تحديد الإيجار | die Mietpreisbrems
 referendum | n | referendum | استفتاء | der Volksentscheid, Volksentscheide | het referendum, referenda | folkomröstningen
 transparency | n | transparency | شفافية | die Transparenz | de transparantie | öppenheten
 corruption | n | corruption | فساد | die Korruption | de corruptie | korruptionen
+poet | n | poet | شاعر | der Dichter, Dichter | de dichter, dichters | poeten, poeterna
+chapter | n | chapter | فصل في كتاب | das Kapitel, Kapitel | het hoofdstuk, hoofdstukken | kapitlet, kapitlen
+main_role | n | main role | الدور الرئيسي | die Hauptrolle, Hauptrollen | de hoofdrol, hoofdrollen | huvudrollen
+screenplay | n | screenplay | سيناريو | das Drehbuch, Drehbücher | het scenario, scenario's | manuset
+subtitle | n | subtitle | ترجمة فيلم | der Untertitel, Untertitel | de ondertitel, ondertitels | undertexten
+soundtrack | n | soundtrack | موسيقى الفيلم | die Filmmusik | de filmmuziek | filmmusiken
+biography | n | biography | سيرة | die Biografie, Biografien | de biografie, biografieën | biografin
+essay_culture | n | essay | مقال أدبي | der Essay, Essays | het essay, essays | essän
+critic | n | critic | ناقد | der Kritiker, Kritiker | de criticus, critici | kritikern
+exhibition_visit | n | exhibition visit | زيارة معرض | der Ausstellungsbesuch, Ausstellungsbesuche | het bezoek aan de tentoonstelling | utställningsbesöket
+stage | n | stage | خشبة المسرح | die Bühne, Bühnen | het podium, podia | scenen, scenerna
+orchestra | n | orchestra | أوركسترا | das Orchester, Orchester | het orkest, orkesten | orkestern
+choir | n | choir | كورال | der Chor, Chöre | het koor, koren | kören, körerna
+sculpture_b1 | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeld, beelden | skulpturen
+gallery_b1 | n | gallery | جاليري | die Galerie, Galerien | de galerie, galeries | galleriet
+art_critic | n | art review | نقد فني | die Kunstkritik, Kunstkritiken | de kunstrecensie | konstrecensionen
 """,
         "sentences": """
 After we had eaten, we went to the concert. | بعد ما كنا أكلنا، رحنا الحفلة. | Nachdem wir gegessen hatten, gingen wir ins Konzert. | Nadat we hadden gegeten, gingen we naar het concert. | Efter att vi hade ätit gick vi på konserten.

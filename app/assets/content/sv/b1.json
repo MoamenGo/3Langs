@@ -141,7 +141,8 @@
     "sv.b1.u03.l02",
     "sv.b1.u03.l03",
     "sv.b1.u03.l04",
-    "sv.b1.u03.l05"
+    "sv.b1.u03.l05",
+    "sv.b1.u03.l06"
    ],
    "sharedUnitId": "u.b1.03",
    "exerciseIds": [
@@ -183,7 +184,8 @@
     "sv.b1.u04.l02",
     "sv.b1.u04.l03",
     "sv.b1.u04.l04",
-    "sv.b1.u04.l05"
+    "sv.b1.u04.l05",
+    "sv.b1.u04.l06"
    ],
    "sharedUnitId": "u.b1.04",
    "exerciseIds": [
@@ -877,7 +879,13 @@
     "sv.b1.vocab.arbetsbelastningen",
     "sv.b1.vocab.arbetserfarenheten",
     "sv.b1.vocab.loenefoerhandlingen",
-    "sv.b1.vocab.den_tillsvidareanstaellning"
+    "sv.b1.vocab.den_tillsvidareanstaellning",
+    "sv.b1.vocab.oevertidsersaettningen",
+    "sv.b1.vocab.vidareutbildningen",
+    "sv.b1.vocab.karriaermalet",
+    "sv.b1.vocab.kandidaten",
+    "sv.b1.vocab.medarbetarsamtalet",
+    "sv.b1.vocab.frilans"
    ]
   },
   {
@@ -890,12 +898,19 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.oevertidsersaettningen",
-    "sv.b1.vocab.vidareutbildningen",
-    "sv.b1.vocab.karriaermalet",
-    "sv.b1.vocab.kandidaten",
-    "sv.b1.vocab.medarbetarsamtalet",
-    "sv.b1.vocab.frilans"
+    "sv.b1.vocab.slutlistan",
+    "sv.b1.vocab.rekommendationsbrevet",
+    "sv.b1.vocab.platsannonsen",
+    "sv.b1.vocab.deltidsjobbet",
+    "sv.b1.vocab.heltidsjobbet",
+    "sv.b1.vocab.chefen",
+    "sv.b1.vocab.dagordningen",
+    "sv.b1.vocab.protokollet",
+    "sv.b1.vocab.prestationen",
+    "sv.b1.vocab.strejken",
+    "sv.b1.vocab.semesterdagarna",
+    "sv.b1.vocab.foeraeldraledigheten",
+    "sv.b1.vocab.arbetsplatsen"
    ]
   },
   {
@@ -952,7 +967,20 @@
     "sv.b1.vocab.karriaermalet",
     "sv.b1.vocab.kandidaten",
     "sv.b1.vocab.medarbetarsamtalet",
-    "sv.b1.vocab.frilans"
+    "sv.b1.vocab.frilans",
+    "sv.b1.vocab.slutlistan",
+    "sv.b1.vocab.rekommendationsbrevet",
+    "sv.b1.vocab.platsannonsen",
+    "sv.b1.vocab.deltidsjobbet",
+    "sv.b1.vocab.heltidsjobbet",
+    "sv.b1.vocab.chefen",
+    "sv.b1.vocab.dagordningen",
+    "sv.b1.vocab.protokollet",
+    "sv.b1.vocab.prestationen",
+    "sv.b1.vocab.strejken",
+    "sv.b1.vocab.semesterdagarna",
+    "sv.b1.vocab.foeraeldraledigheten",
+    "sv.b1.vocab.arbetsplatsen"
    ]
   },
   {
@@ -974,7 +1002,12 @@
     "sv.b1.vocab.ordningsregeln",
     "sv.b1.vocab.staedad",
     "sv.b1.vocab.hyresandelen",
-    "sv.b1.vocab.internetavtalet"
+    "sv.b1.vocab.internetavtalet",
+    "sv.b1.vocab.hushallssysslan",
+    "sv.b1.vocab.graela_om",
+    "sv.b1.vocab.toleransen",
+    "sv.b1.vocab.besoeket",
+    "sv.b1.vocab.tysta_timmarna"
    ]
   },
   {
@@ -987,23 +1020,54 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.hushallssysslan",
-    "sv.b1.vocab.graela_om",
-    "sv.b1.vocab.toleransen",
-    "sv.b1.vocab.besoeket",
-    "sv.b1.vocab.tysta_timmarna",
     "sv.b1.vocab.reparationsanmaelan",
     "sv.b1.vocab.hyra_ut_i_andra_hand",
     "sv.b1.vocab.vaermekostnaden",
     "sv.b1.vocab.avfallssorteringen",
     "sv.b1.vocab.hushallet",
-    "sv.b1.vocab.det_gemensamma_ansvaret"
+    "sv.b1.vocab.det_gemensamma_ansvaret",
+    "sv.b1.vocab.grannhjaelpen",
+    "sv.b1.vocab.det_gemensamma_koeket",
+    "sv.b1.vocab.husmoetet",
+    "sv.b1.vocab.roekfoerbudet",
+    "sv.b1.vocab.husdjursregeln",
+    "sv.b1.vocab.nyckeloeverlaemningen",
+    "sv.b1.vocab.flyttkartongen",
+    "sv.b1.vocab.moebelmonteringen",
+    "sv.b1.vocab.tvaettstugan"
    ]
   },
   {
    "id": "sv.b1.u03.l03",
    "unitId": "sv.b1.u03",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Living together: words 3",
+    "ar": "العيش مع الآخرين: كلمات 3"
+   },
+   "items": [
+    "sv.b1.vocab.sophaemtningsdagen",
+    "sv.b1.vocab.balkonganvaendningen",
+    "sv.b1.vocab.bullerstoerningen",
+    "sv.b1.vocab.hyreshoejningen",
+    "sv.b1.vocab.uppsaegningen_av_laegenheten",
+    "sv.b1.vocab.besiktningsprotokollet",
+    "sv.b1.vocab.skaderapporten",
+    "sv.b1.vocab.medhyresgaesten",
+    "sv.b1.vocab.den_delade_kostnaden",
+    "sv.b1.vocab.staedschemat",
+    "sv.b1.vocab.besoeksregeln",
+    "sv.b1.vocab.medla",
+    "sv.b1.vocab.haensynsfull",
+    "sv.b1.vocab.haensynen",
+    "sv.b1.vocab.rumsstorleken"
+   ]
+  },
+  {
+   "id": "sv.b1.u03.l04",
+   "unitId": "sv.b1.u03",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Prepositions at the end; låta",
@@ -1019,9 +1083,9 @@
    ]
   },
   {
-   "id": "sv.b1.u03.l04",
+   "id": "sv.b1.u03.l05",
    "unitId": "sv.b1.u03",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: living together",
@@ -1034,9 +1098,9 @@
    ]
   },
   {
-   "id": "sv.b1.u03.l05",
+   "id": "sv.b1.u03.l06",
    "unitId": "sv.b1.u03",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -1063,7 +1127,31 @@
     "sv.b1.vocab.vaermekostnaden",
     "sv.b1.vocab.avfallssorteringen",
     "sv.b1.vocab.hushallet",
-    "sv.b1.vocab.det_gemensamma_ansvaret"
+    "sv.b1.vocab.det_gemensamma_ansvaret",
+    "sv.b1.vocab.grannhjaelpen",
+    "sv.b1.vocab.det_gemensamma_koeket",
+    "sv.b1.vocab.husmoetet",
+    "sv.b1.vocab.roekfoerbudet",
+    "sv.b1.vocab.husdjursregeln",
+    "sv.b1.vocab.nyckeloeverlaemningen",
+    "sv.b1.vocab.flyttkartongen",
+    "sv.b1.vocab.moebelmonteringen",
+    "sv.b1.vocab.tvaettstugan",
+    "sv.b1.vocab.sophaemtningsdagen",
+    "sv.b1.vocab.balkonganvaendningen",
+    "sv.b1.vocab.bullerstoerningen",
+    "sv.b1.vocab.hyreshoejningen",
+    "sv.b1.vocab.uppsaegningen_av_laegenheten",
+    "sv.b1.vocab.besiktningsprotokollet",
+    "sv.b1.vocab.skaderapporten",
+    "sv.b1.vocab.medhyresgaesten",
+    "sv.b1.vocab.den_delade_kostnaden",
+    "sv.b1.vocab.staedschemat",
+    "sv.b1.vocab.besoeksregeln",
+    "sv.b1.vocab.medla",
+    "sv.b1.vocab.haensynsfull",
+    "sv.b1.vocab.haensynen",
+    "sv.b1.vocab.rumsstorleken"
    ]
   },
   {
@@ -1088,7 +1176,9 @@
     "sv.b1.vocab.oeverfoera",
     "sv.b1.vocab.ta_ut",
     "sv.b1.vocab.vaexla_pengar",
-    "sv.b1.vocab.fyndet"
+    "sv.b1.vocab.fyndet",
+    "sv.b1.vocab.den_dyra_vanan",
+    "sv.b1.vocab.vara_skyldig_pengar"
    ]
   },
   {
@@ -1101,8 +1191,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.den_dyra_vanan",
-    "sv.b1.vocab.vara_skyldig_pengar",
     "sv.b1.vocab.ha_rad_med",
     "sv.b1.vocab.manadsbetalningen",
     "sv.b1.vocab.skatten",
@@ -1113,13 +1201,46 @@
     "sv.b1.vocab.foerlusten",
     "sv.b1.vocab.spara_kvitton",
     "sv.b1.vocab.penningproblemen",
-    "sv.b1.vocab.prisvaerdheten"
+    "sv.b1.vocab.prisvaerdheten",
+    "sv.b1.vocab.kontoutdraget",
+    "sv.b1.vocab.autogirot",
+    "sv.b1.vocab.oevertrasseringen",
+    "sv.b1.vocab.kvittonumret",
+    "sv.b1.vocab.prishoejningen"
    ]
   },
   {
    "id": "sv.b1.u04.l03",
    "unitId": "sv.b1.u04",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Consumption and money: words 3",
+    "ar": "الاستهلاك والفلوس: كلمات 3"
+   },
+   "items": [
+    "sv.b1.vocab.aterbetalningsvillkoren",
+    "sv.b1.vocab.avbetalningsplanen",
+    "sv.b1.vocab.checken",
+    "sv.b1.vocab.myntet",
+    "sv.b1.vocab.sedeln",
+    "sv.b1.vocab.donationen",
+    "sv.b1.vocab.manadsabonnemanget",
+    "sv.b1.vocab.avgiftsfakturan",
+    "sv.b1.vocab.loenespecifikationen",
+    "sv.b1.vocab.planera_en_budget",
+    "sv.b1.vocab.sparkontot",
+    "sv.b1.vocab.kreditkortet",
+    "sv.b1.vocab.betalkortet",
+    "sv.b1.vocab.oeverfoeringsavgiften",
+    "sv.b1.vocab.den_ekonomiska_planen",
+    "sv.b1.vocab.bufferten"
+   ]
+  },
+  {
+   "id": "sv.b1.u04.l04",
+   "unitId": "sv.b1.u04",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Passive with modal verbs",
@@ -1135,9 +1256,9 @@
    ]
   },
   {
-   "id": "sv.b1.u04.l04",
+   "id": "sv.b1.u04.l05",
    "unitId": "sv.b1.u04",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: consumption and money",
@@ -1150,9 +1271,9 @@
    ]
   },
   {
-   "id": "sv.b1.u04.l05",
+   "id": "sv.b1.u04.l06",
    "unitId": "sv.b1.u04",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1184,7 +1305,28 @@
     "sv.b1.vocab.foerlusten",
     "sv.b1.vocab.spara_kvitton",
     "sv.b1.vocab.penningproblemen",
-    "sv.b1.vocab.prisvaerdheten"
+    "sv.b1.vocab.prisvaerdheten",
+    "sv.b1.vocab.kontoutdraget",
+    "sv.b1.vocab.autogirot",
+    "sv.b1.vocab.oevertrasseringen",
+    "sv.b1.vocab.kvittonumret",
+    "sv.b1.vocab.prishoejningen",
+    "sv.b1.vocab.aterbetalningsvillkoren",
+    "sv.b1.vocab.avbetalningsplanen",
+    "sv.b1.vocab.checken",
+    "sv.b1.vocab.myntet",
+    "sv.b1.vocab.sedeln",
+    "sv.b1.vocab.donationen",
+    "sv.b1.vocab.manadsabonnemanget",
+    "sv.b1.vocab.avgiftsfakturan",
+    "sv.b1.vocab.loenespecifikationen",
+    "sv.b1.vocab.planera_en_budget",
+    "sv.b1.vocab.sparkontot",
+    "sv.b1.vocab.kreditkortet",
+    "sv.b1.vocab.betalkortet",
+    "sv.b1.vocab.oeverfoeringsavgiften",
+    "sv.b1.vocab.den_ekonomiska_planen",
+    "sv.b1.vocab.bufferten"
    ]
   },
   {
@@ -1379,7 +1521,16 @@
     "sv.b1.vocab.diagnosen",
     "sv.b1.vocab.vaccineringen",
     "sv.b1.vocab.biverkningen",
-    "sv.b1.vocab.kronisk"
+    "sv.b1.vocab.kronisk",
+    "sv.b1.vocab.remissen",
+    "sv.b1.vocab.beroendet",
+    "sv.b1.vocab.huvudpersonen",
+    "sv.b1.vocab.biljettkassan",
+    "sv.b1.vocab.galleriet",
+    "sv.b1.vocab.skulpturen",
+    "sv.b1.vocab.recensionen",
+    "sv.b1.vocab.foerestaellningen",
+    "sv.b1.vocab.kroenikan"
    ]
   },
   {
@@ -1392,14 +1543,24 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.remissen",
-    "sv.b1.vocab.beroendet",
-    "sv.b1.vocab.huvudpersonen",
-    "sv.b1.vocab.biljettkassan",
-    "sv.b1.vocab.galleriet",
-    "sv.b1.vocab.skulpturen",
-    "sv.b1.vocab.recensionen",
-    "sv.b1.vocab.foerestaellningen"
+    "sv.b1.vocab.intervjun",
+    "sv.b1.vocab.presskonferensen",
+    "sv.b1.vocab.den_senaste_nyheten",
+    "sv.b1.vocab.nyhetsbyran",
+    "sv.b1.vocab.korrespondenten",
+    "sv.b1.vocab.foerstasidan",
+    "sv.b1.vocab.upplagan",
+    "sv.b1.vocab.annonsen",
+    "sv.b1.vocab.sponsorn",
+    "sv.b1.vocab.tittarsiffran",
+    "sv.b1.vocab.bloggen",
+    "sv.b1.vocab.kommentarsfaeltet",
+    "sv.b1.vocab.ryktet",
+    "sv.b1.vocab.citatet",
+    "sv.b1.vocab.faktakontrollen",
+    "sv.b1.vocab.vilseledande",
+    "sv.b1.vocab.objektiviteten",
+    "sv.b1.vocab.sammanfatta"
    ]
   },
   {
@@ -1460,7 +1621,26 @@
     "sv.b1.vocab.galleriet",
     "sv.b1.vocab.skulpturen",
     "sv.b1.vocab.recensionen",
-    "sv.b1.vocab.foerestaellningen"
+    "sv.b1.vocab.foerestaellningen",
+    "sv.b1.vocab.kroenikan",
+    "sv.b1.vocab.intervjun",
+    "sv.b1.vocab.presskonferensen",
+    "sv.b1.vocab.den_senaste_nyheten",
+    "sv.b1.vocab.nyhetsbyran",
+    "sv.b1.vocab.korrespondenten",
+    "sv.b1.vocab.foerstasidan",
+    "sv.b1.vocab.upplagan",
+    "sv.b1.vocab.annonsen",
+    "sv.b1.vocab.sponsorn",
+    "sv.b1.vocab.tittarsiffran",
+    "sv.b1.vocab.bloggen",
+    "sv.b1.vocab.kommentarsfaeltet",
+    "sv.b1.vocab.ryktet",
+    "sv.b1.vocab.citatet",
+    "sv.b1.vocab.faktakontrollen",
+    "sv.b1.vocab.vilseledande",
+    "sv.b1.vocab.objektiviteten",
+    "sv.b1.vocab.sammanfatta"
    ]
   },
   {
@@ -1475,7 +1655,14 @@
    "items": [
     "sv.b1.vocab.patient",
     "sv.b1.vocab.noedsituation",
-    "sv.b1.vocab.sjukskoeterska"
+    "sv.b1.vocab.sjukskoeterska",
+    "sv.b1.vocab.undvika",
+    "sv.b1.vocab.foer_att",
+    "sv.b1.vocab.sa_att",
+    "sv.b1.vocab.sjukhusbesoeket",
+    "sv.b1.vocab.vardcentralen",
+    "sv.b1.vocab.journalen",
+    "sv.b1.vocab.dosen"
    ]
   },
   {
@@ -1488,9 +1675,17 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.undvika",
-    "sv.b1.vocab.foer_att",
-    "sv.b1.vocab.sa_att"
+    "sv.b1.vocab.salvan",
+    "sv.b1.vocab.frakturen",
+    "sv.b1.vocab.braennskadan",
+    "sv.b1.vocab.infektionen",
+    "sv.b1.vocab.utmattad",
+    "sv.b1.vocab.yr",
+    "sv.b1.vocab.illamaendet",
+    "sv.b1.vocab.hudutslaget",
+    "sv.b1.vocab.svullnaden",
+    "sv.b1.vocab.sjukintyget",
+    "sv.b1.vocab.rehabiliteringen"
    ]
   },
   {
@@ -1541,7 +1736,22 @@
     "sv.b1.vocab.sjukskoeterska",
     "sv.b1.vocab.undvika",
     "sv.b1.vocab.foer_att",
-    "sv.b1.vocab.sa_att"
+    "sv.b1.vocab.sa_att",
+    "sv.b1.vocab.sjukhusbesoeket",
+    "sv.b1.vocab.vardcentralen",
+    "sv.b1.vocab.journalen",
+    "sv.b1.vocab.dosen",
+    "sv.b1.vocab.salvan",
+    "sv.b1.vocab.frakturen",
+    "sv.b1.vocab.braennskadan",
+    "sv.b1.vocab.infektionen",
+    "sv.b1.vocab.utmattad",
+    "sv.b1.vocab.yr",
+    "sv.b1.vocab.illamaendet",
+    "sv.b1.vocab.hudutslaget",
+    "sv.b1.vocab.svullnaden",
+    "sv.b1.vocab.sjukintyget",
+    "sv.b1.vocab.rehabiliteringen"
    ]
   },
   {
@@ -1555,7 +1765,14 @@
    },
    "items": [
     "sv.b1.vocab.konst",
-    "sv.b1.vocab.malning"
+    "sv.b1.vocab.malning",
+    "sv.b1.vocab.konstnaer",
+    "sv.b1.vocab.efter_att",
+    "sv.b1.vocab.innan",
+    "sv.b1.vocab.poeten",
+    "sv.b1.vocab.kapitlet",
+    "sv.b1.vocab.huvudrollen",
+    "sv.b1.vocab.manuset"
    ]
   },
   {
@@ -1568,9 +1785,16 @@
     "ar": "الثقافة والفن: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.konstnaer",
-    "sv.b1.vocab.efter_att",
-    "sv.b1.vocab.innan"
+    "sv.b1.vocab.undertexten",
+    "sv.b1.vocab.filmmusiken",
+    "sv.b1.vocab.biografin",
+    "sv.b1.vocab.essaen",
+    "sv.b1.vocab.kritikern",
+    "sv.b1.vocab.utstaellningsbesoeket",
+    "sv.b1.vocab.scenen",
+    "sv.b1.vocab.orkestern",
+    "sv.b1.vocab.koeren",
+    "sv.b1.vocab.konstrecensionen"
    ]
   },
   {
@@ -1620,7 +1844,21 @@
     "sv.b1.vocab.malning",
     "sv.b1.vocab.konstnaer",
     "sv.b1.vocab.efter_att",
-    "sv.b1.vocab.innan"
+    "sv.b1.vocab.innan",
+    "sv.b1.vocab.poeten",
+    "sv.b1.vocab.kapitlet",
+    "sv.b1.vocab.huvudrollen",
+    "sv.b1.vocab.manuset",
+    "sv.b1.vocab.undertexten",
+    "sv.b1.vocab.filmmusiken",
+    "sv.b1.vocab.biografin",
+    "sv.b1.vocab.essaen",
+    "sv.b1.vocab.kritikern",
+    "sv.b1.vocab.utstaellningsbesoeket",
+    "sv.b1.vocab.scenen",
+    "sv.b1.vocab.orkestern",
+    "sv.b1.vocab.koeren",
+    "sv.b1.vocab.konstrecensionen"
    ]
   },
   {
@@ -2271,35 +2509,35 @@
    },
    "items": [
     "sv.b1.vocab.klara",
-    "sv.b1.vocab.uppmaerksamheten",
-    "sv.b1.vocab.koncentrera_sig",
-    "sv.b1.vocab.laeroboken",
-    "sv.b1.vocab.grupparbetet",
-    "sv.b1.vocab.kvalifikationen",
-    "sv.b1.vocab.karriaermalet",
-    "sv.b1.vocab.konflikt",
+    "sv.b1.vocab.handledaren",
+    "sv.b1.vocab.uppsatsen",
+    "sv.b1.vocab.kaellhaenvisningen",
+    "sv.b1.vocab.loenefoerhandlingen",
+    "sv.b1.vocab.deltidsjobbet",
+    "sv.b1.vocab.dela",
     "sv.b1.vocab.toleransen",
-    "sv.b1.vocab.det_gemensamma_ansvaret",
-    "sv.b1.vocab.avbetalningen",
-    "sv.b1.vocab.ha_rad_med",
-    "sv.b1.vocab.spara_kvitton",
-    "sv.b1.vocab.traed",
-    "sv.b1.vocab.ekologiska_fotavtrycket",
-    "sv.b1.vocab.censuren",
-    "sv.b1.vocab.vattenbristen",
-    "sv.b1.vocab.staeddagen",
-    "sv.b1.vocab.vindkraftsparken",
-    "sv.b1.vocab.biverkningen",
-    "sv.b1.vocab.recensionen",
-    "sv.b1.vocab.konst",
-    "sv.b1.vocab.pa_grund_av",
-    "sv.b1.vocab.medborgare",
-    "sv.b1.vocab.foertroendet",
-    "sv.b1.vocab.vara_raedd_foer",
-    "sv.b1.vocab.programvaran",
-    "sv.b1.vocab.utveckla",
-    "sv.b1.vocab.volontaerarbetet",
-    "sv.b1.vocab.bade_och"
+    "sv.b1.vocab.husmoetet",
+    "sv.b1.vocab.uppsaegningen_av_laegenheten",
+    "sv.b1.vocab.laegga_ut",
+    "sv.b1.vocab.vaexla_pengar",
+    "sv.b1.vocab.foerlusten",
+    "sv.b1.vocab.checken",
+    "sv.b1.vocab.oeverfoeringsavgiften",
+    "sv.b1.vocab.foernybar",
+    "sv.b1.vocab.saenda",
+    "sv.b1.vocab.avskogningen",
+    "sv.b1.vocab.jordbruket",
+    "sv.b1.vocab.vaccineringen",
+    "sv.b1.vocab.kroenikan",
+    "sv.b1.vocab.bloggen",
+    "sv.b1.vocab.undvika",
+    "sv.b1.vocab.utmattad",
+    "sv.b1.vocab.innan",
+    "sv.b1.vocab.scenen",
+    "sv.b1.vocab.hastighetsgraensen",
+    "sv.b1.vocab.valloeftet",
+    "sv.b1.vocab.ensamheten",
+    "sv.b1.vocab.uppdateringen"
    ]
   },
   {
@@ -3256,6 +3494,240 @@
    "audioId": "sv.b1.vocab.frilans.audio"
   },
   {
+   "id": "sv.b1.vocab.slutlistan",
+   "lemma": "slutlistan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة مختصرة",
+    "en": "shortlist"
+   },
+   "conceptId": "c.b1.shortlist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.slutlistan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.rekommendationsbrevet",
+   "lemma": "rekommendationsbrevet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطاب توصية",
+    "en": "reference letter"
+   },
+   "conceptId": "c.b1.reference_letter",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.rekommendationsbrevet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.platsannonsen",
+   "lemma": "platsannonsen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان وظيفة",
+    "en": "job advert"
+   },
+   "conceptId": "c.b1.job_advert",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.platsannonsen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.deltidsjobbet",
+   "lemma": "deltidsjobbet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل جزء من الوقت",
+    "en": "part-time job"
+   },
+   "conceptId": "c.b1.part_time_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.deltidsjobbet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.heltidsjobbet",
+   "lemma": "heltidsjobbet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل كامل الوقت",
+    "en": "full-time job"
+   },
+   "conceptId": "c.b1.full_time_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.heltidsjobbet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.chefen",
+   "lemma": "chefen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشرف",
+    "en": "supervisor"
+   },
+   "conceptId": "c.b1.supervisor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.chefen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.dagordningen",
+   "lemma": "dagordningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جدول أعمال",
+    "en": "agenda"
+   },
+   "conceptId": "c.b1.agenda",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.dagordningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.protokollet",
+   "lemma": "protokollet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محضر اجتماع",
+    "en": "minutes"
+   },
+   "conceptId": "c.b1.minute_taking",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.protokollet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.prestationen",
+   "lemma": "prestationen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أداء",
+    "en": "performance"
+   },
+   "conceptId": "c.b1.performance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.prestationen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.strejken",
+   "lemma": "strejken",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إضراب",
+    "en": "strike"
+   },
+   "conceptId": "c.b1.strike_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.strejken.audio"
+  },
+  {
+   "id": "sv.b1.vocab.semesterdagarna",
+   "lemma": "semesterdagarna",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رصيد الإجازات",
+    "en": "holiday entitlement"
+   },
+   "conceptId": "c.b1.holiday_entitlement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.semesterdagarna.audio"
+  },
+  {
+   "id": "sv.b1.vocab.foeraeldraledigheten",
+   "lemma": "föräldraledigheten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة وضع",
+    "en": "parental leave"
+   },
+   "conceptId": "c.b1.maternity_leave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.foeraeldraledigheten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.arbetsplatsen",
+   "lemma": "arbetsplatsen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكان العمل",
+    "en": "workplace"
+   },
+   "conceptId": "c.b1.workplace",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.arbetsplatsen.audio"
+  },
+  {
    "id": "sv.b1.vocab.regel",
    "lemma": "regel",
    "article": "en",
@@ -3638,6 +4110,438 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.det_gemensamma_ansvaret.audio"
+  },
+  {
+   "id": "sv.b1.vocab.grannhjaelpen",
+   "lemma": "grannhjälpen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساعدة الجيران",
+    "en": "help from neighbours"
+   },
+   "conceptId": "c.b1.neighbourly_help",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.grannhjaelpen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.det_gemensamma_koeket",
+   "lemma": "det gemensamma köket",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مطبخ مشترك",
+    "en": "shared kitchen"
+   },
+   "conceptId": "c.b1.shared_kitchen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.det_gemensamma_koeket.audio"
+  },
+  {
+   "id": "sv.b1.vocab.husmoetet",
+   "lemma": "husmötet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اجتماع سكان",
+    "en": "house meeting"
+   },
+   "conceptId": "c.b1.house_meeting",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.husmoetet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.roekfoerbudet",
+   "lemma": "rökförbudet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة التدخين",
+    "en": "smoking rule"
+   },
+   "conceptId": "c.b1.smoking_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.roekfoerbudet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.husdjursregeln",
+   "lemma": "husdjursregeln",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة الحيوانات",
+    "en": "pet rule"
+   },
+   "conceptId": "c.b1.pet_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.husdjursregeln.audio"
+  },
+  {
+   "id": "sv.b1.vocab.nyckeloeverlaemningen",
+   "lemma": "nyckelöverlämningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تسليم المفاتيح",
+    "en": "key handover"
+   },
+   "conceptId": "c.b1.key_handover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.nyckeloeverlaemningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.flyttkartongen",
+   "lemma": "flyttkartongen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كرتونة نقل",
+    "en": "moving box"
+   },
+   "conceptId": "c.b1.moving_box",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.flyttkartongen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.moebelmonteringen",
+   "lemma": "möbelmonteringen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تركيب أثاث",
+    "en": "assembling furniture"
+   },
+   "conceptId": "c.b1.furniture_assembly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.moebelmonteringen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.tvaettstugan",
+   "lemma": "tvättstugan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غرفة غسيل",
+    "en": "laundry room"
+   },
+   "conceptId": "c.b1.laundry_room",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.tvaettstugan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sophaemtningsdagen",
+   "lemma": "sophämtningsdagen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم الزبالة",
+    "en": "bin day"
+   },
+   "conceptId": "c.b1.bin_day",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sophaemtningsdagen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.balkonganvaendningen",
+   "lemma": "balkonganvändningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استخدام البلكونة",
+    "en": "balcony use"
+   },
+   "conceptId": "c.b1.balcony_use",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.balkonganvaendningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.bullerstoerningen",
+   "lemma": "bullerstörningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شكوى ضوضاء",
+    "en": "noise complaint"
+   },
+   "conceptId": "c.b1.noise_complaint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.bullerstoerningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.hyreshoejningen",
+   "lemma": "hyreshöjningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زيادة الإيجار",
+    "en": "rent increase"
+   },
+   "conceptId": "c.b1.rent_increase",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.hyreshoejningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.uppsaegningen_av_laegenheten",
+   "lemma": "uppsägningen av lägenheten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إخطار إخلاء",
+    "en": "notice to quit"
+   },
+   "conceptId": "c.b1.termination_notice",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.uppsaegningen_av_laegenheten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.besiktningsprotokollet",
+   "lemma": "besiktningsprotokollet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرد",
+    "en": "inventory"
+   },
+   "conceptId": "c.b1.inventory",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.besiktningsprotokollet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.skaderapporten",
+   "lemma": "skaderapporten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقرير ضرر",
+    "en": "damage report"
+   },
+   "conceptId": "c.b1.damage_report",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.skaderapporten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.medhyresgaesten",
+   "lemma": "medhyresgästen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساكن معاك",
+    "en": "co-tenant"
+   },
+   "conceptId": "c.b1.co_tenant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.medhyresgaesten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.den_delade_kostnaden",
+   "lemma": "den delade kostnaden",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تكلفة مشتركة",
+    "en": "shared cost"
+   },
+   "conceptId": "c.b1.shared_cost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.den_delade_kostnaden.audio"
+  },
+  {
+   "id": "sv.b1.vocab.staedschemat",
+   "lemma": "städschemat",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جدول تنظيف",
+    "en": "cleaning rota"
+   },
+   "conceptId": "c.b1.clean_schedule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.staedschemat.audio"
+  },
+  {
+   "id": "sv.b1.vocab.besoeksregeln",
+   "lemma": "besöksregeln",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة الزوار",
+    "en": "visitor rule"
+   },
+   "conceptId": "c.b1.visitor_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.besoeksregeln.audio"
+  },
+  {
+   "id": "sv.b1.vocab.medla",
+   "lemma": "medla",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتوسط",
+    "en": "to mediate"
+   },
+   "conceptId": "c.b1.conflict_mediate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.medla.audio"
+  },
+  {
+   "id": "sv.b1.vocab.haensynsfull",
+   "lemma": "hänsynsfull",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراعي",
+    "en": "considerate"
+   },
+   "conceptId": "c.b1.neighbourly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.haensynsfull.audio"
+  },
+  {
+   "id": "sv.b1.vocab.haensynen",
+   "lemma": "hänsynen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراعاة",
+    "en": "consideration"
+   },
+   "conceptId": "c.b1.consideration",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.haensynen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.rumsstorleken",
+   "lemma": "rumsstorleken",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساحة الأوضة",
+    "en": "room size"
+   },
+   "conceptId": "c.b1.room_size",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.rumsstorleken.audio"
   },
   {
    "id": "sv.b1.vocab.laegga_ut",
@@ -4106,6 +5010,384 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.prisvaerdheten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kontoutdraget",
+   "lemma": "kontoutdraget",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف حساب",
+    "en": "bank statement"
+   },
+   "conceptId": "c.b1.bank_statement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kontoutdraget.audio"
+  },
+  {
+   "id": "sv.b1.vocab.autogirot",
+   "lemma": "autogirot",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصم تلقائي",
+    "en": "standing order"
+   },
+   "conceptId": "c.b1.standing_order",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.autogirot.audio"
+  },
+  {
+   "id": "sv.b1.vocab.oevertrasseringen",
+   "lemma": "övertrasseringen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سحب على المكشوف",
+    "en": "overdraft"
+   },
+   "conceptId": "c.b1.overdraft",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.oevertrasseringen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kvittonumret",
+   "lemma": "kvittonumret",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقم الإيصال",
+    "en": "receipt number"
+   },
+   "conceptId": "c.b1.receipt_number",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kvittonumret.audio"
+  },
+  {
+   "id": "sv.b1.vocab.prishoejningen",
+   "lemma": "prishöjningen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غلاء",
+    "en": "price increase"
+   },
+   "conceptId": "c.b1.price_increase",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.prishoejningen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.aterbetalningsvillkoren",
+   "lemma": "återbetalningsvillkoren",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سياسة الاسترداد",
+    "en": "refund policy"
+   },
+   "conceptId": "c.b1.refund_policy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.aterbetalningsvillkoren.audio"
+  },
+  {
+   "id": "sv.b1.vocab.avbetalningsplanen",
+   "lemma": "avbetalningsplanen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقسيط",
+    "en": "instalment plan"
+   },
+   "conceptId": "c.b1.instalment_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.avbetalningsplanen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.checken",
+   "lemma": "checken",
+   "article": null,
+   "plural": "checkarna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شيك",
+    "en": "cheque"
+   },
+   "conceptId": "c.b1.cheque",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.checken.audio"
+  },
+  {
+   "id": "sv.b1.vocab.myntet",
+   "lemma": "myntet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملة معدنية",
+    "en": "coin"
+   },
+   "conceptId": "c.b1.coin",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.myntet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sedeln",
+   "lemma": "sedeln",
+   "article": null,
+   "plural": "sedlarna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ورقة نقدية",
+    "en": "banknote"
+   },
+   "conceptId": "c.b1.note_bank",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sedeln.audio"
+  },
+  {
+   "id": "sv.b1.vocab.donationen",
+   "lemma": "donationen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تبرع",
+    "en": "donation"
+   },
+   "conceptId": "c.b1.charity_donation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.donationen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.manadsabonnemanget",
+   "lemma": "månadsabonnemanget",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اشتراك شهري",
+    "en": "monthly subscription"
+   },
+   "conceptId": "c.b1.subscription_cost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.manadsabonnemanget.audio"
+  },
+  {
+   "id": "sv.b1.vocab.avgiftsfakturan",
+   "lemma": "avgiftsfakturan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فاتورة خدمات",
+    "en": "utility invoice"
+   },
+   "conceptId": "c.b1.utility_invoice",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.avgiftsfakturan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.loenespecifikationen",
+   "lemma": "lönespecifikationen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قسيمة مرتب",
+    "en": "payslip"
+   },
+   "conceptId": "c.b1.salary_slip",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.loenespecifikationen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.planera_en_budget",
+   "lemma": "planera en budget",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعمل ميزانية",
+    "en": "to plan a budget"
+   },
+   "conceptId": "c.b1.budget_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.planera_en_budget.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sparkontot",
+   "lemma": "sparkontot",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب توفير",
+    "en": "savings account"
+   },
+   "conceptId": "c.b1.saving_account",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sparkontot.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kreditkortet",
+   "lemma": "kreditkortet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارت ائتمان",
+    "en": "credit card"
+   },
+   "conceptId": "c.b1.credit_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kreditkortet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.betalkortet",
+   "lemma": "betalkortet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارت خصم",
+    "en": "debit card"
+   },
+   "conceptId": "c.b1.debit_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.betalkortet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.oeverfoeringsavgiften",
+   "lemma": "överföringsavgiften",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسم تحويل",
+    "en": "transfer fee"
+   },
+   "conceptId": "c.b1.transfer_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.oeverfoeringsavgiften.audio"
+  },
+  {
+   "id": "sv.b1.vocab.den_ekonomiska_planen",
+   "lemma": "den ekonomiska planen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطة مالية",
+    "en": "financial plan"
+   },
+   "conceptId": "c.b1.financial_plan",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.den_ekonomiska_planen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.bufferten",
+   "lemma": "bufferten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "احتياطي طوارئ",
+    "en": "emergency fund"
+   },
+   "conceptId": "c.b1.emergency_fund",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.bufferten.audio"
   },
   {
    "id": "sv.b1.vocab.miljoe",
@@ -5252,6 +6534,348 @@
    "audioId": "sv.b1.vocab.foerestaellningen.audio"
   },
   {
+   "id": "sv.b1.vocab.kroenikan",
+   "lemma": "krönikan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمود",
+    "en": "column"
+   },
+   "conceptId": "c.b1.column",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kroenikan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.intervjun",
+   "lemma": "intervjun",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقابلة",
+    "en": "interview"
+   },
+   "conceptId": "c.b1.interview_media",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.intervjun.audio"
+  },
+  {
+   "id": "sv.b1.vocab.presskonferensen",
+   "lemma": "presskonferensen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤتمر صحفي",
+    "en": "press conference"
+   },
+   "conceptId": "c.b1.press_conference",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.presskonferensen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.den_senaste_nyheten",
+   "lemma": "den senaste nyheten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خبر عاجل",
+    "en": "breaking news"
+   },
+   "conceptId": "c.b1.breaking_news",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.den_senaste_nyheten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.nyhetsbyran",
+   "lemma": "nyhetsbyrån",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وكالة أنباء",
+    "en": "news agency"
+   },
+   "conceptId": "c.b1.news_agency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.nyhetsbyran.audio"
+  },
+  {
+   "id": "sv.b1.vocab.korrespondenten",
+   "lemma": "korrespondenten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراسل",
+    "en": "correspondent"
+   },
+   "conceptId": "c.b1.correspondent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.korrespondenten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.foerstasidan",
+   "lemma": "förstasidan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الصفحة الأولى",
+    "en": "front page"
+   },
+   "conceptId": "c.b1.front_page",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.foerstasidan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.upplagan",
+   "lemma": "upplagan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توزيع",
+    "en": "circulation"
+   },
+   "conceptId": "c.b1.circulation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.upplagan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.annonsen",
+   "lemma": "annonsen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان",
+    "en": "advertisement"
+   },
+   "conceptId": "c.b1.advertisement_media",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.annonsen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sponsorn",
+   "lemma": "sponsorn",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "راعي",
+    "en": "sponsor"
+   },
+   "conceptId": "c.b1.sponsor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sponsorn.audio"
+  },
+  {
+   "id": "sv.b1.vocab.tittarsiffran",
+   "lemma": "tittarsiffran",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسبة مشاهدة",
+    "en": "viewer rating"
+   },
+   "conceptId": "c.b1.rating",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.tittarsiffran.audio"
+  },
+  {
+   "id": "sv.b1.vocab.bloggen",
+   "lemma": "bloggen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلوج",
+    "en": "blog"
+   },
+   "conceptId": "c.b1.blog",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.bloggen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kommentarsfaeltet",
+   "lemma": "kommentarsfältet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعليقات",
+    "en": "comments section"
+   },
+   "conceptId": "c.b1.comment_section",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kommentarsfaeltet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.ryktet",
+   "lemma": "ryktet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شائعة",
+    "en": "rumour"
+   },
+   "conceptId": "c.b1.rumour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.ryktet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.citatet",
+   "lemma": "citatet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اقتباس",
+    "en": "quotation"
+   },
+   "conceptId": "c.b1.quotation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.citatet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.faktakontrollen",
+   "lemma": "faktakontrollen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تدقيق معلومات",
+    "en": "fact check"
+   },
+   "conceptId": "c.b1.fact_check",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.faktakontrollen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.vilseledande",
+   "lemma": "vilseledande",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مضلل",
+    "en": "misleading"
+   },
+   "conceptId": "c.b1.misleading",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.vilseledande.audio"
+  },
+  {
+   "id": "sv.b1.vocab.objektiviteten",
+   "lemma": "objektiviteten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موضوعية",
+    "en": "objectivity"
+   },
+   "conceptId": "c.b1.objectivity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.objektiviteten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sammanfatta",
+   "lemma": "sammanfatta",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يلخص",
+    "en": "to summarise"
+   },
+   "conceptId": "c.b1.summarise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sammanfatta.audio"
+  },
+  {
    "id": "sv.b1.vocab.patient",
    "lemma": "patient",
    "article": "en",
@@ -5368,6 +6992,276 @@
    "audioId": "sv.b1.vocab.sa_att.audio"
   },
   {
+   "id": "sv.b1.vocab.sjukhusbesoeket",
+   "lemma": "sjukhusbesöket",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميعاد في المستشفى",
+    "en": "hospital appointment"
+   },
+   "conceptId": "c.b1.appointment_hospital",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sjukhusbesoeket.audio"
+  },
+  {
+   "id": "sv.b1.vocab.vardcentralen",
+   "lemma": "vårdcentralen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مركز صحي",
+    "en": "health centre"
+   },
+   "conceptId": "c.b1.health_centre",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.vardcentralen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.journalen",
+   "lemma": "journalen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملف طبي",
+    "en": "medical record"
+   },
+   "conceptId": "c.b1.medical_record",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.journalen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.dosen",
+   "lemma": "dosen",
+   "article": null,
+   "plural": "doserna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرعة",
+    "en": "dose"
+   },
+   "conceptId": "c.b1.dose",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.dosen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.salvan",
+   "lemma": "salvan",
+   "article": null,
+   "plural": "salvorna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرهم",
+    "en": "ointment"
+   },
+   "conceptId": "c.b1.ointment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.salvan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.frakturen",
+   "lemma": "frakturen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كسر",
+    "en": "fracture"
+   },
+   "conceptId": "c.b1.fracture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.frakturen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.braennskadan",
+   "lemma": "brännskadan",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حرق",
+    "en": "burn"
+   },
+   "conceptId": "c.b1.burn_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.braennskadan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.infektionen",
+   "lemma": "infektionen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عدوى",
+    "en": "infection"
+   },
+   "conceptId": "c.b1.infection",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.infektionen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.utmattad",
+   "lemma": "utmattad",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرهق",
+    "en": "exhausted"
+   },
+   "conceptId": "c.b1.exhausted",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.utmattad.audio"
+  },
+  {
+   "id": "sv.b1.vocab.yr",
+   "lemma": "yr",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دايب",
+    "en": "dizzy"
+   },
+   "conceptId": "c.b1.dizzy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.yr.audio"
+  },
+  {
+   "id": "sv.b1.vocab.illamaendet",
+   "lemma": "illamåendet",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غثيان",
+    "en": "nausea"
+   },
+   "conceptId": "c.b1.nausea",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.illamaendet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.hudutslaget",
+   "lemma": "hudutslaget",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طفح",
+    "en": "rash"
+   },
+   "conceptId": "c.b1.rash",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.hudutslaget.audio"
+  },
+  {
+   "id": "sv.b1.vocab.svullnaden",
+   "lemma": "svullnaden",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تورم",
+    "en": "swelling"
+   },
+   "conceptId": "c.b1.swelling",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.svullnaden.audio"
+  },
+  {
+   "id": "sv.b1.vocab.sjukintyget",
+   "lemma": "sjukintyget",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة مرضية",
+    "en": "sick note"
+   },
+   "conceptId": "c.b1.medical_leave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.sjukintyget.audio"
+  },
+  {
+   "id": "sv.b1.vocab.rehabiliteringen",
+   "lemma": "rehabiliteringen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تأهيل",
+    "en": "rehabilitation"
+   },
+   "conceptId": "c.b1.rehabilitation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.rehabiliteringen.audio"
+  },
+  {
    "id": "sv.b1.vocab.konst",
    "lemma": "konst",
    "article": "en",
@@ -5462,6 +7356,258 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.innan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.poeten",
+   "lemma": "poeten",
+   "article": null,
+   "plural": "poeterna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاعر",
+    "en": "poet"
+   },
+   "conceptId": "c.b1.poet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.poeten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kapitlet",
+   "lemma": "kapitlet",
+   "article": null,
+   "plural": "kapitlen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل في كتاب",
+    "en": "chapter"
+   },
+   "conceptId": "c.b1.chapter",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kapitlet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.huvudrollen",
+   "lemma": "huvudrollen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدور الرئيسي",
+    "en": "main role"
+   },
+   "conceptId": "c.b1.main_role",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.huvudrollen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.manuset",
+   "lemma": "manuset",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيناريو",
+    "en": "screenplay"
+   },
+   "conceptId": "c.b1.screenplay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.manuset.audio"
+  },
+  {
+   "id": "sv.b1.vocab.undertexten",
+   "lemma": "undertexten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترجمة فيلم",
+    "en": "subtitle"
+   },
+   "conceptId": "c.b1.subtitle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.undertexten.audio"
+  },
+  {
+   "id": "sv.b1.vocab.filmmusiken",
+   "lemma": "filmmusiken",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موسيقى الفيلم",
+    "en": "soundtrack"
+   },
+   "conceptId": "c.b1.soundtrack",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.filmmusiken.audio"
+  },
+  {
+   "id": "sv.b1.vocab.biografin",
+   "lemma": "biografin",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيرة",
+    "en": "biography"
+   },
+   "conceptId": "c.b1.biography",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.biografin.audio"
+  },
+  {
+   "id": "sv.b1.vocab.essaen",
+   "lemma": "essän",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال أدبي",
+    "en": "essay"
+   },
+   "conceptId": "c.b1.essay_culture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.essaen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.kritikern",
+   "lemma": "kritikern",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ناقد",
+    "en": "critic"
+   },
+   "conceptId": "c.b1.critic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.kritikern.audio"
+  },
+  {
+   "id": "sv.b1.vocab.utstaellningsbesoeket",
+   "lemma": "utställningsbesöket",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زيارة معرض",
+    "en": "exhibition visit"
+   },
+   "conceptId": "c.b1.exhibition_visit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.utstaellningsbesoeket.audio"
+  },
+  {
+   "id": "sv.b1.vocab.scenen",
+   "lemma": "scenen",
+   "article": null,
+   "plural": "scenerna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خشبة المسرح",
+    "en": "stage"
+   },
+   "conceptId": "c.b1.stage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.scenen.audio"
+  },
+  {
+   "id": "sv.b1.vocab.orkestern",
+   "lemma": "orkestern",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أوركسترا",
+    "en": "orchestra"
+   },
+   "conceptId": "c.b1.orchestra",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.orkestern.audio"
+  },
+  {
+   "id": "sv.b1.vocab.koeren",
+   "lemma": "kören",
+   "article": null,
+   "plural": "körerna",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كورال",
+    "en": "choir"
+   },
+   "conceptId": "c.b1.choir",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.koeren.audio"
+  },
+  {
+   "id": "sv.b1.vocab.konstrecensionen",
+   "lemma": "konstrecensionen",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقد فني",
+    "en": "art review"
+   },
+   "conceptId": "c.b1.art_critic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.konstrecensionen.audio"
   },
   {
    "id": "sv.b1.vocab.trafik",
@@ -8364,7 +10510,7 @@
   },
   {
    "id": "sv.b1.gram.u03.ex01",
-   "lessonId": "sv.b1.u03.l03",
+   "lessonId": "sv.b1.u03.l04",
    "unitId": "sv.b1.u03",
    "type": "fill_blank",
    "prompt": "Det är rumskamraten som jag delar köket ___.",
@@ -8375,7 +10521,7 @@
   },
   {
    "id": "sv.b1.gram.u03.ex02",
-   "lessonId": "sv.b1.u03.l03",
+   "lessonId": "sv.b1.u03.l04",
    "unitId": "sv.b1.u03",
    "type": "fill_blank",
    "prompt": "___ mig tänka. (let)",
@@ -8386,7 +10532,7 @@
   },
   {
    "id": "sv.b1.gram.u03.ex03",
-   "lessonId": "sv.b1.u03.l03",
+   "lessonId": "sv.b1.u03.l04",
    "unitId": "sv.b1.u03",
    "type": "fill_blank",
    "prompt": "Grannarna klagar ___ oväsendet.",
@@ -8397,7 +10543,7 @@
   },
   {
    "id": "sv.b1.gram.u03.ex04",
-   "lessonId": "sv.b1.u03.l03",
+   "lessonId": "sv.b1.u03.l04",
    "unitId": "sv.b1.u03",
    "type": "fill_blank",
    "prompt": "Vem bor du ___?",
@@ -8408,7 +10554,7 @@
   },
   {
    "id": "sv.b1.u03.cloze.01",
-   "lessonId": "sv.b1.u03.l05",
+   "lessonId": "sv.b1.u03.l06",
    "unitId": "sv.b1.u03",
    "type": "cloze",
    "prompt": "Det är rumskamraten som jag ____ köket med.",
@@ -8419,7 +10565,7 @@
   },
   {
    "id": "sv.b1.u03.cloze.02",
-   "lessonId": "sv.b1.u03.l05",
+   "lessonId": "sv.b1.u03.l06",
    "unitId": "sv.b1.u03",
    "type": "cloze",
    "prompt": "Grannarna ____ på oväsendet.",
@@ -8430,7 +10576,7 @@
   },
   {
    "id": "sv.b1.gram.u04.ex01",
-   "lessonId": "sv.b1.u04.l03",
+   "lessonId": "sv.b1.u04.l04",
    "unitId": "sv.b1.u04",
    "type": "fill_blank",
    "prompt": "Produkten kan ___. (byta, passive)",
@@ -8441,7 +10587,7 @@
   },
   {
    "id": "sv.b1.gram.u04.ex02",
-   "lessonId": "sv.b1.u04.l03",
+   "lessonId": "sv.b1.u04.l04",
    "unitId": "sv.b1.u04",
    "type": "fill_blank",
    "prompt": "Det måste ___ i dag. (göra, passive)",
@@ -8452,7 +10598,7 @@
   },
   {
    "id": "sv.b1.gram.u04.ex03",
-   "lessonId": "sv.b1.u04.l03",
+   "lessonId": "sv.b1.u04.l04",
    "unitId": "sv.b1.u04",
    "type": "fill_blank",
    "prompt": "Jag lägger ut för mycket pengar ___ kläder.",
@@ -8463,7 +10609,7 @@
   },
   {
    "id": "sv.b1.gram.u04.ex04",
-   "lessonId": "sv.b1.u04.l03",
+   "lessonId": "sv.b1.u04.l04",
    "unitId": "sv.b1.u04",
    "type": "fill_blank",
    "prompt": "Kunden vill prata ___ chefen.",
@@ -8474,7 +10620,7 @@
   },
   {
    "id": "sv.b1.u04.cloze.01",
-   "lessonId": "sv.b1.u04.l05",
+   "lessonId": "sv.b1.u04.l06",
    "unitId": "sv.b1.u04",
    "type": "cloze",
    "prompt": "Produkten kan ____.",
