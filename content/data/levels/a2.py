@@ -36,12 +36,121 @@ go | v | to go | يروح | gehen | gaan | gå
 come_back | v | to come back | يرجع | zurückkommen | terugkomen | komma tillbaka
 ago | adv | ago | من (زمان) | vor | geleden | för ... sedan
 when_past | conj | when (once, in the past) | لما (في الماضي) | als | toen | då
+birth | n | birth | الميلاد | die Geburt, Geburten | de geboorte, geboorten | en födsel, födslar
+baby | n | baby | بيبي | das Baby, Babys | de baby, baby's | en bebis, bebisar
+teenager | n | teenager | مراهق | der Jugendliche, Jugendlichen | de tiener, tieners | en tonåring, tonåringar
+adult | n | adult | بالغ | der Erwachsene, Erwachsenen | de volwassene, volwassenen | en vuxen, vuxna
+age | n | age | العمر | das Alter | de leeftijd, leeftijden | en ålder, åldrar
+pension | n | pension, retirement | المعاش | die Rente, Renten | het pensioen, pensioenen | en pension, pensioner
+kindergarten | n | kindergarten | الحضانة | der Kindergarten, Kindergärten | de kleuterschool, kleuterscholen | en förskola, förskolor
+diploma | n | diploma, certificate | شهادة | das Zeugnis, Zeugnisse | het diploma, diploma's | ett diplom, diplom
+notebook | n | notebook, exercise book | كشكول | das Heft, Hefte | het schrift, schriften | ett häfte, häften
+homework | n | homework | الواجب | die Hausaufgabe, Hausaufgaben | het huiswerk | en läxa, läxor
+grade | n | grade, mark | الدرجة | die Note, Noten | het cijfer, cijfers | ett betyg, betyg
+scholarship | n | scholarship | منحة دراسية | das Stipendium, Stipendien | de beurs, beurzen | ett stipendium, stipendier
+professor | n | professor | أستاذ جامعي | der Professor, Professoren | de professor, professoren | en professor, professorer
+employee | n | employee | موظف | der Angestellte, Angestellten | de werknemer, werknemers | en anställd, anställda
+unemployed | adj | unemployed | عاطل | arbeitslos | werkloos | arbetslös
+shift | n | work shift | وردية | die Schicht, Schichten | de dienst, diensten | ett skift, skift
+engagement | n | engagement (to marry) | الخطوبة | die Verlobung, Verlobungen | de verloving, verlovingen | en förlovning, förlovningar
+divorce | n | divorce | الطلاق | die Scheidung, Scheidungen | de scheiding, scheidingen | en skilsmässa, skilsmässor
+relative | n | relative | قريب | der Verwandte, Verwandten | het familielid, familieleden | en släkting, släktingar
+invitation | n | invitation | الدعوة | die Einladung, Einladungen | de uitnodiging, uitnodigingen | en inbjudan, inbjudningar
+funeral | n | funeral | الجنازة | das Begräbnis, Begräbnisse | de begrafenis, begrafenissen | en begravning, begravningar
+pregnant | adj | pregnant | حامل | schwanger | zwanger | gravid
+raise_children | v | to raise (children) | يربي | erziehen | opvoeden | uppfostra
+village | n | village | القرية | das Dorf, Dörfer | het dorp, dorpen | en by, byar
+memory | n | memory | ذكرى | die Erinnerung, Erinnerungen | de herinnering, herinneringen | ett minne, minnen
+moment | n | moment | لحظة | der Moment, Momente | het moment, momenten | ett ögonblick, ögonblick
+proud | adj | proud | فخور | stolz | trots | stolt
+nervous | adj | nervous | متوتر | nervös | nerveus | nervös
+grateful | adj | grateful | ممتن | dankbar | dankbaar | tacksam
+lonely | adj | lonely | وحيد | einsam | eenzaam | ensam
+hope | v | to hope | يأمل | hoffen | hopen | hoppas
+regret | v | to regret | يندم | bereuen | betreuren | ångra
+miss | v | to miss (someone) | يوحشني | vermissen | missen | sakna
+forget | v | to forget | ينسى | vergessen | vergeten | glömma
+signature | n | signature | التوقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | en underskrift, underskrifter
+insurance | n | insurance | التأمين | die Versicherung, Versicherungen | de verzekering, verzekeringen | en försäkring, försäkringar
+savings | n | savings | المدخرات | die Ersparnis, Ersparnisse | het spaargeld | en besparing, besparingar
+loan | n | loan | قرض | der Kredit, Kredite | de lening, leningen | ett lån, lån
+income | n | income | الدخل | das Einkommen, Einkommen | het inkomen, inkomens | en inkomst, inkomster
+letter | n | letter (mail) | خطاب | der Brief, Briefe | de brief, brieven | ett brev, brev
+diary | n | diary | يوميات | das Tagebuch, Tagebücher | het dagboek, dagboeken | en dagbok, dagböcker
+photo_album | n | photo album | ألبوم صور | das Fotoalbum, Fotoalben | het fotoalbum, fotoalbums | ett fotoalbum, fotoalbum
+emigrate | v | to emigrate | يهاجر | auswandern | emigreren | emigrera
+milestone | n | milestone | محطة مهمة | der Meilenstein, Meilensteine | de mijlpaal, mijlpalen | en milstolpe, milstolpar
+turning_point | n | turning point | نقطة تحول | der Wendepunkt, Wendepunkte | het keerpunt, keerpunten | en vändpunkt, vändpunkter
+origin | n | origin | الأصل | die Herkunft | de afkomst | en härkomst
+inherit | v | to inherit | يورث | erben | erven | ärva
+inheritance | n | inheritance | الميراث | das Erbe | de erfenis, erfenissen | ett arv, arv
+will_testament | n | will (testament) | الوصية | das Testament, Testamente | het testament, testamenten | ett testamente, testamenten
+widow | n | widow | أرملة | die Witwe, Witwen | de weduwe, weduwen | en änka, änkor
+twins | n | twins | توأم | die Zwillinge | de tweeling, tweelingen | en tvilling, tvillingar
+grandchild | n | grandchild | حفيد | das Enkelkind, Enkelkinder | het kleinkind, kleinkinderen | ett barnbarn, barnbarn
+classmate | n | classmate | زميل دراسة | der Mitschüler, Mitschüler | de klasgenoot, klasgenoten | en klasskamrat, klasskamrater
+pupil | n | pupil | تلميذ | der Schüler, Schüler | de leerling, leerlingen | en elev, elever
+hometown | n | hometown | بلد الميلاد | die Heimatstadt, Heimatstädte | de geboortestad, geboortesteden | en hemstad, hemstäder
+change | n | change | التغيير | die Veränderung, Veränderungen | de verandering, veranderingen | en förändring, förändringar
+beginning | n | beginning | البداية | der Anfang, Anfänge | het begin | en början
+end | n | end | النهاية | das Ende, Enden | het einde, einden | ett slut, slut
+return | n | return | الرجوع | die Rückkehr | de terugkeer | en återkomst
+stay | v | to stay | يقعد | bleiben | blijven | stanna
+wish | n | wish | أمنية | der Wunsch, Wünsche | de wens, wensen | en önskan, önskningar
+dream | n | dream | حلم | der Traum, Träume | de droom, dromen | en dröm, drömmar
+opportunity | n | opportunity | فرصة | die Gelegenheit, Gelegenheiten | de kans, kansen | en möjlighet, möjligheter
+decide | v | to decide | يقرر | entscheiden | beslissen | bestämma
+retire | v | to retire | يتقاعد | in Rente gehen | met pensioen gaan | gå i pension
+grow_old | v | to grow old | يكبر في السن | altern | oud worden | åldras
+settle_down | v | to settle down | يستقر | sich niederlassen | zich vestigen | slå sig ner
+semester | n | semester | ترم دراسي | das Semester, Semester | het semester, semesters | en termin, terminer
+library | n | library | مكتبة | die Bibliothek, Bibliotheken | de bibliotheek, bibliotheken | ett bibliotek, bibliotek
 """,
         "sentences": """
 I was born in Cairo in 1998. | اتولدت في القاهرة سنة 1998. | Ich bin 1998 in Kairo geboren. | Ik ben in 1998 in Caïro geboren. | Jag föddes i Kairo 1998.
 When I was a child, we moved to Alexandria. | لما كنت صغير، عزّلنا إسكندرية. | Als ich ein Kind war, sind wir nach Alexandria umgezogen. | Toen ik een kind was, zijn we naar Alexandrië verhuisd. | När jag var barn flyttade vi till Alexandria.
 Two years ago I went to Germany. | من سنتين رحت ألمانيا. | Vor zwei Jahren bin ich nach Deutschland gegangen. | Twee jaar geleden ben ik naar Duitsland gegaan. | För två år sedan åkte jag till Tyskland.
 My parents got married in 1990. | أهلي اتجوزوا سنة 1990. | Meine Eltern haben 1990 geheiratet. | Mijn ouders zijn in 1990 getrouwd. | Mina föräldrar gifte sig 1990.
+I was born in a small village in Upper Egypt. | اتولدت في قرية صغيرة في الصعيد. | Ich bin in einem kleinen Dorf in Oberägypten geboren. | Ik ben in een klein dorp in Opper-Egypte geboren. | Jag föddes i en liten by i Övre Egypten.
+I remember my first day at kindergarten. | فاكر أول يوم ليا في الحضانة. | Ich erinnere mich an meinen ersten Tag im Kindergarten. | Ik herinner me mijn eerste dag op de kleuterschool. | Jag minns min första dag på förskolan.
+As a pupil I always got good grades. | وأنا تلميذ كنت دايمًا بجيب درجات حلوة. | Als Schüler hatte ich immer gute Noten. | Als leerling haalde ik altijd goede cijfers. | Som elev fick jag alltid bra betyg.
+I often forgot my homework at home. | كنت كتير بنسى الواجب في البيت. | Ich habe meine Hausaufgaben oft zu Hause vergessen. | Ik vergat mijn huiswerk vaak thuis. | Jag glömde ofta mina läxor hemma.
+On my first day at school I was very nervous. | أول يوم في المدرسة كنت متوتر جدًا. | Am ersten Schultag war ich sehr nervös. | Op mijn eerste schooldag was ik erg nerveus. | Min första skoldag var jag mycket nervös.
+A professor helped me get a scholarship. | أستاذ جامعي ساعدني آخد منحة دراسية. | Ein Professor hat mir geholfen, ein Stipendium zu bekommen. | Een professor heeft me geholpen om een beurs te krijgen. | En professor hjälpte mig att få ett stipendium.
+In my second semester I studied every day in the library. | في الترم التاني كنت بذاكر كل يوم في المكتبة. | In meinem zweiten Semester habe ich jeden Tag in der Bibliothek gelernt. | In mijn tweede semester studeerde ik elke dag in de bibliotheek. | Under min andra termin studerade jag varje dag på biblioteket.
+One of my classmates became my best friend. | واحد من زمايلي في الدراسة بقى أعز أصحابي. | Einer meiner Mitschüler wurde mein bester Freund. | Een van mijn klasgenoten werd mijn beste vriend. | En av mina klasskamrater blev min bästa vän.
+My parents were proud when I got my diploma. | أهلي كانوا فخورين لما أخدت الشهادة. | Meine Eltern waren stolz, als ich mein Zeugnis bekommen habe. | Mijn ouders waren trots toen ik mijn diploma haalde. | Mina föräldrar var stolta när jag fick mitt diplom.
+I worked as an employee in a factory, and my shift started at six. | اشتغلت موظف في مصنع، والوردية بتبدأ الساعة ستة. | Ich habe als Angestellter in einer Fabrik gearbeitet, und meine Schicht begann um sechs. | Ik werkte als werknemer in een fabriek, en mijn dienst begon om zes uur. | Jag arbetade som anställd på en fabrik, och mitt skift började klockan sex.
+After the factory closed I was unemployed for a year. | بعد ما المصنع قفل كنت عاطل لمدة سنة. | Nachdem die Fabrik geschlossen hatte, war ich ein Jahr arbeitslos. | Nadat de fabriek sloot, was ik een jaar werkloos. | Efter att fabriken stängde var jag arbetslös i ett år.
+I hoped for a new opportunity, and my dream came true. | كنت بأمل في فرصة جديدة، وحلمي اتحقق. | Ich habe auf eine neue Gelegenheit gehofft, und mein Traum ist wahr geworden. | Ik hoopte op een nieuwe kans, en mijn droom kwam uit. | Jag hoppades på en ny möjlighet, och min dröm gick i uppfyllelse.
+Then I decided to change my life. | وقتها قررت أغيّر حياتي. | Dann habe ich entschieden, mein Leben zu verändern. | Toen besloot ik mijn leven te veranderen. | Då bestämde jag mig för att förändra mitt liv.
+When I emigrated, everything was new. | لما هاجرت، كل حاجة كانت جديدة. | Als ich ausgewandert bin, war alles neu. | Toen ik emigreerde, was alles nieuw. | När jag emigrerade var allt nytt.
+Later I settled down in a small town near my hometown. | بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد. | Später habe ich mich in einer kleinen Stadt in der Nähe meiner Heimatstadt niedergelassen. | Later vestigde ik me in een klein stadje bij mijn geboortestad. | Senare slog jag mig ner i en liten stad nära min hemstad.
+Our engagement party was small, and we sent an invitation to every relative. | حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب. | Unsere Verlobungsfeier war klein, und wir haben jedem Verwandten eine Einladung geschickt. | Ons verlovingsfeest was klein, en we stuurden een uitnodiging naar elk familielid. | Vår förlovningsfest var liten, och vi skickade en inbjudan till varje släkting.
+My aunt went through a divorce last year. | خالتي اتطلقت السنة اللي فاتت. | Meine Tante hat sich letztes Jahr scheiden lassen. | Mijn tante is vorig jaar gescheiden. | Min faster skilde sig förra året.
+She was pregnant with twins. | كانت حامل في توأم. | Sie war mit Zwillingen schwanger. | Ze was zwanger van een tweeling. | Hon var gravid med tvillingar.
+It is not easy to raise children and work at the same time. | مش سهل تربّي عيال وتشتغل في نفس الوقت. | Es ist nicht leicht, Kinder zu erziehen und gleichzeitig zu arbeiten. | Het is niet makkelijk om kinderen op te voeden en tegelijk te werken. | Det är inte lätt att uppfostra barn och arbeta samtidigt.
+My grandmother is a widow, and she lives for her grandchildren. | جدتي أرملة، وعايشة لحفيدها. | Meine Großmutter ist Witwe, und sie lebt für ihre Enkelkinder. | Mijn grootmoeder is weduwe, en ze leeft voor haar kleinkinderen. | Min mormor är änka, och hon lever för sina barnbarn.
+My grandfather's funeral was in the village. | جنازة جدي كانت في القرية. | Das Begräbnis meines Großvaters war im Dorf. | De begrafenis van mijn grootvader was in het dorp. | Min morfars begravning var i byn.
+My father wrote a will, and I inherited the house. | أبويا كتب وصية، وأنا ورثت البيت. | Mein Vater hat ein Testament geschrieben, und ich habe das Haus geerbt. | Mijn vader schreef een testament, en ik erfde het huis. | Min pappa skrev ett testamente, och jag ärvde huset.
+The inheritance was small but important. | الميراث كان صغير بس مهم. | Das Erbe war klein, aber wichtig. | De erfenis was klein, maar belangrijk. | Arvet var litet men viktigt.
+Moving to another country was a turning point, a real milestone in my life. | السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي. | In ein anderes Land zu ziehen war ein Wendepunkt, ein echter Meilenstein in meinem Leben. | Naar een ander land verhuizen was een keerpunt, een echte mijlpaal in mijn leven. | Att flytta till ett annat land var en vändpunkt, en riktig milstolpe i mitt liv.
+People often ask about my origin. | الناس كتير بتسأل عن أصلي. | Die Leute fragen oft nach meiner Herkunft. | Mensen vragen vaak naar mijn afkomst. | Folk frågar ofta om min härkomst.
+That summer is my best memory. | الصيف ده أحلى ذكرى عندي. | Dieser Sommer ist meine schönste Erinnerung. | Die zomer is mijn mooiste herinnering. | Den sommaren är mitt bästa minne.
+I will never forget that moment. | عمري ما هنسى اللحظة دي. | Ich werde diesen Moment nie vergessen. | Ik zal dat moment nooit vergeten. | Jag kommer aldrig att glömma det ögonblicket.
+I am grateful for my family, and I miss my old friends. | أنا ممتن لعيلتي، ووحشني أصحابي القدام. | Ich bin meiner Familie dankbar, und ich vermisse meine alten Freunde. | Ik ben dankbaar voor mijn familie, en ik mis mijn oude vrienden. | Jag är tacksam för min familj, och jag saknar mina gamla vänner.
+The first months were lonely. | أول شهور كنت وحيد. | Die ersten Monate waren einsam. | De eerste maanden waren eenzaam. | De första månaderna var ensamma.
+I regret nothing. | مش نادم على حاجة. | Ich bereue nichts. | Ik betreur niets. | Jag ångrar ingenting.
+At the beginning I wanted to stay, but at the end I wanted to return. | في الأول كنت عايز أقعد، وفي الآخر عايز أرجع. | Am Anfang wollte ich bleiben, aber am Ende wollte ich zurückkehren. | In het begin wilde ik blijven, maar op het einde wilde ik terugkeren. | I början ville jag stanna, men till slut ville jag återvända.
+I signed the letter with my signature and sent it to the insurance. | وقّعت الخطاب بتوقيعي وبعته للتأمين. | Ich habe den Brief mit meiner Unterschrift unterschrieben und an die Versicherung geschickt. | Ik ondertekende de brief met mijn handtekening en stuurde hem naar de verzekering. | Jag undertecknade brevet med min underskrift och skickade det till försäkringen.
+I took a loan to pay my taxes, and now I pay it back from my income. | أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي. | Ich habe einen Kredit aufgenommen, um meine Steuern zu bezahlen, und jetzt zahle ich ihn von meinem Einkommen zurück. | Ik nam een lening om mijn belastingen te betalen, en nu betaal ik die terug van mijn inkomen. | Jag tog ett lån för att betala mina skatter, och nu betalar jag tillbaka det från min inkomst.
+I keep old photos in a photo album and write about them in my diary. | بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي. | Ich bewahre alte Fotos in einem Fotoalbum auf und schreibe darüber in meinem Tagebuch. | Ik bewaar oude foto's in een fotoalbum en schrijf erover in mijn dagboek. | Jag förvarar gamla foton i ett fotoalbum och skriver om dem i min dagbok.
+My savings are small, but they are enough for a quiet life. | مدخراتي صغيرة، بس كفاية لحياة هادية. | Meine Ersparnisse sind klein, aber sie reichen für ein ruhiges Leben. | Mijn spaargeld is klein, maar het is genoeg voor een rustig leven. | Mina besparingar är små, men de räcker till ett lugnt liv.
+As a teenager I could not wait to be an adult. | وأنا مراهق كنت مستني أبقى بالغ. | Als Jugendlicher konnte ich es kaum erwarten, Erwachsener zu sein. | Als tiener kon ik niet wachten om volwassene te zijn. | Som tonåring kunde jag inte vänta på att bli vuxen.
+My father will retire next year, and then he will live on his pension. | أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش. | Mein Vater geht nächstes Jahr in Rente, und dann lebt er von seiner Rente. | Mijn vader gaat volgend jaar met pensioen, en dan leeft hij van zijn pensioen. | Min pappa går i pension nästa år, och då lever han på sin pension.
+We all grow old, and my age does not worry me. | كلنا بنكبر في السن، وسني مش مقلقني. | Wir alle altern, und mein Alter macht mir keine Sorgen. | We worden allemaal oud, en mijn leeftijd maakt me geen zorgen. | Vi åldras alla, och min ålder oroar mig inte.
+When my son was a baby, I did not sleep much. | لما ابني كان بيبي، مكنتش بنام كتير. | Als mein Sohn ein Baby war, habe ich wenig geschlafen. | Toen mijn zoon een baby was, sliep ik weinig. | När min son var en bebis sov jag lite.
+My wish is a quiet life near my family. | أمنيتي حياة هادية قريبة من عيلتي. | Mein Wunsch ist ein ruhiges Leben in der Nähe meiner Familie. | Mijn wens is een rustig leven dicht bij mijn familie. | Min önskan är ett lugnt liv nära min familj.
 """,
         "grammar": {
             "de": G(("Perfect with sein; war and hatte", "الـ Perfekt مع sein؛ war وhatte"),
@@ -60,6 +169,39 @@ My parents got married in 1990. | أهلي اتجوزوا سنة 1990. | Meine E
  "exercises": [("När jag ___ barn flyttade vi. (vara)", "var", "vara"), ("För två år ___ åkte jag till Tyskland.", "sedan", "för ... sedan"),
                ("Mina föräldrar ___ sig 1990. (gifta)", "gifte", "gifta sig"), ("Jag ___ i Kairo. (födas)", "föddes", "födas")],
  "table": [["group", "infinitive", "past"], ["1", "flytta", "flyttade"], ["2", "åka", "åkte"], ["2", "gifta sig", "gifte sig"], ["strong", "vara", "var"], ["strong", "gå", "gick"]]},
+        },
+        "text": {
+            "slug": "biography",
+            "title": {
+                "de": "Mein Leben in einem Dorf und einer Stadt",
+                "nl": "Mijn leven in een dorp en een stad",
+                "sv": "Mitt liv i en by och en stad",
+            },
+            "body": {
+                "de": "Ich bin in einem kleinen Dorf in Oberägypten geboren. Als Kind habe ich bei meinen Großeltern gewohnt; meine Eltern hatten dort ein kleines Geschäft. Mit achtzehn bin ich in die Stadt gezogen und habe Pharmazie studiert. Das Studium war schwer: viele Prüfungen, wenig Geld und wenig Schlaf. Nach dem Studium habe ich in einem Krankenhaus gearbeitet. Vor fünf Jahren habe ich geheiratet, und heute habe ich zwei Kinder. Wenn ich zurückblicke, ist das Dorf noch immer meine Heimat.",
+                "nl": "Ik ben in een klein dorp in Opper-Egypte geboren. Als kind woonde ik bij mijn grootouders; mijn ouders hadden daar een kleine winkel. Toen ik achttien was, ben ik naar de stad verhuisd en heb ik farmacie gestudeerd. De studie was zwaar: veel examens, weinig geld en weinig slaap. Na mijn studie heb ik in een ziekenhuis gewerkt. Vijf jaar geleden ben ik getrouwd, en vandaag heb ik twee kinderen. Als ik terugkijk, is het dorp nog steeds mijn thuis.",
+                "sv": "Jag föddes i en liten by i Övre Egypten. Som barn bodde jag hos mina morföräldrar; mina föräldrar hade en liten affär där. När jag var arton flyttade jag till staden och studerade farmaci. Studierna var tunga: många examina, lite pengar och lite sömn. Efter studierna arbetade jag på ett sjukhus. För fem år sedan gifte jag mig, och i dag har jag två barn. När jag ser tillbaka är byn fortfarande mitt hem.",
+            },
+            "en": "I was born in a small village in Upper Egypt. As a child I lived with my grandparents; my parents had a small shop there. When I was eighteen I moved to the city and studied pharmacy. The studies were hard: many exams, little money and little sleep. After my studies I worked in a hospital. Five years ago I got married, and today I have two children. When I look back, the village is still my home.",
+            "ar": "اتولدت في قرية صغيرة في الصعيد. وأنا صغير كنت عايش عند جدي وجدتي؛ وأهلي كان عندهم محل صغير هناك. لما بقيت 18 سنة عزّلت المدينة ودرست صيدلة. الدراسة كانت صعبة: امتحانات كتير، وفلوس قليلة، ونوم قليل. بعد الدراسة اشتغلت في مستشفى. من خمس سنين اتجوزت، والنهاردة عندي طفلين. ولما أبصّ ورا، القرية لسه بيتي.",
+            "glossary": ["village", "be_born", "study", "marry", "childhood"],
+            "questions": {
+                "de": [
+                    ("Wo ist der Erzähler geboren?", ["In Kairo", "In einem Dorf", "In Deutschland"], 1),
+                    ("Was hat er studiert?", ["Medizin", "Jura", "Pharmazie"], 2),
+                    ("Wie viele Kinder hat er heute?", ["Ein Kind", "Zwei Kinder", "Drei Kinder"], 1),
+                ],
+                "nl": [
+                    ("Waar is de verteller geboren?", ["In Caïro", "In een dorp", "In Duitsland"], 1),
+                    ("Wat heeft hij gestudeerd?", ["Geneeskunde", "Rechten", "Farmacie"], 2),
+                    ("Hoeveel kinderen heeft hij nu?", ["Een kind", "Twee kinderen", "Drie kinderen"], 1),
+                ],
+                "sv": [
+                    ("Var föddes berättaren?", ["I Kairo", "I en by", "I Tyskland"], 1),
+                    ("Vad studerade han?", ["Medicin", "Juridik", "Farmaci"], 2),
+                    ("Hur många barn har han i dag?", ["Ett barn", "Två barn", "Tre barn"], 1),
+                ],
+            },
         },
     },
     {
