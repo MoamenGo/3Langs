@@ -67,7 +67,7 @@ body {
 }
 .page { position: relative; width: 196mm; height: 270mm; overflow: hidden; background: #fff; }
 .page + .page { break-before: page; }
-.trim { position: absolute; left: 10mm; top: 10mm; width: 176mm; height: 250mm; overflow: hidden; }
+.trim { position: absolute; left: 10mm; top: 10mm; width: 176mm; height: 250mm; overflow: visible; }
 .bleedbg { position: absolute; left: 7mm; top: 7mm; width: 182mm; height: 256mm; }
 .inner { position: absolute; inset: 0; padding-top: 15mm; padding-bottom: 17mm; }
 .odd .inner { padding-left: 20mm; padding-right: 15mm; }
@@ -397,15 +397,12 @@ def comparison_pairs(words, sisters, limit: int = 3):
     rows = []
     for w in words:
         cid = w.get("conceptId")
-        nlw = idx["nl"].get(cid)
-        svw = idx["sv"].get(cid)
-        if not (nlw and svw):
+        dew, nlw, svw = idx["de"].get(cid), idx["nl"].get(cid), idx["sv"].get(cid)
+        if not (dew and nlw and svw):
             continue
-        d = w["lemma"]
-        n = nlw["lemma"]
-        sv = svw["lemma"]
+        d, n, sv = dew["lemma"], nlw["lemma"], svw["lemma"]
         if len({d.lower(), n.lower(), sv.lower()}) == 3:
-            rows.append((article_html(w, "de"), article_html(nlw, "nl"), article_html(svw, "sv")))
+            rows.append((article_html(dew, "de"), article_html(nlw, "nl"), article_html(svw, "sv")))
         if len(rows) >= limit:
             break
     return rows
