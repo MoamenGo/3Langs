@@ -1688,6 +1688,7 @@
     "de.b2.vocab.herausgeber",
     "de.b2.vocab.leserbrief",
     "de.b2.vocab.exklusivmeldung",
+    "de.b2.vocab.authentifizieren",
     "de.b2.vocab.quellenschutz",
     "de.b2.vocab.nachrichtenzyklus",
     "de.b2.vocab.bestaetigungsfehler",
@@ -1791,6 +1792,7 @@
     "de.b2.vocab.herausgeber",
     "de.b2.vocab.leserbrief",
     "de.b2.vocab.exklusivmeldung",
+    "de.b2.vocab.authentifizieren",
     "de.b2.vocab.quellenschutz",
     "de.b2.vocab.nachrichtenzyklus",
     "de.b2.vocab.bestaetigungsfehler",
@@ -3332,24 +3334,24 @@
     "de.b2.vocab.datensatz",
     "de.b2.vocab.sensor",
     "de.b2.vocab.glaubwuerdig",
-    "de.b2.vocab.gleichberechtigung",
-    "de.b2.vocab.tabu",
-    "de.b2.vocab.erntezeit",
-    "de.b2.vocab.anhoerung",
-    "de.b2.vocab.interaktion",
-    "de.b2.vocab.verschluesselung",
-    "de.b2.vocab.bildschirmvorlesung",
-    "de.b2.vocab.ueberlastung",
-    "de.b2.vocab.selbsthilfegruppe",
-    "de.b2.vocab.abfallwirtschaft",
-    "de.b2.vocab.fahrradstaender",
-    "de.b2.vocab.aufstand",
-    "de.b2.vocab.migrationswelle",
-    "de.b2.vocab.antike_ruine",
-    "de.b2.vocab.autobiografie",
-    "de.b2.vocab.tragoedie",
-    "de.b2.vocab.fliessend",
-    "de.b2.vocab.kulturelle_norm"
+    "de.b2.vocab.wert",
+    "de.b2.vocab.etikette",
+    "de.b2.vocab.stammes",
+    "de.b2.vocab.beweismittel",
+    "de.b2.vocab.dennoch",
+    "de.b2.vocab.schadsoftware",
+    "de.b2.vocab.akkulaufzeit",
+    "de.b2.vocab.widerstandskraft",
+    "de.b2.vocab.hilfe_suchen",
+    "de.b2.vocab.barrierefreiheit",
+    "de.b2.vocab.baustelle",
+    "de.b2.vocab.dynastie",
+    "de.b2.vocab.grenzstreit",
+    "de.b2.vocab.ausgraben",
+    "de.b2.vocab.kurzgeschichte",
+    "de.b2.vocab.drama",
+    "de.b2.vocab.koerpersprache",
+    "de.b2.vocab.distanzzone"
    ]
   },
   {
@@ -8385,6 +8387,25 @@
    "license": "CC BY-SA 4.0",
    "theme": 5,
    "audioId": "de.b2.vocab.exklusivmeldung.audio"
+  },
+  {
+   "id": "de.b2.vocab.authentifizieren",
+   "lemma": "authentifizieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتحقق من صحة",
+    "en": "to authenticate"
+   },
+   "conceptId": "c.b2.verify_photo",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "de.b2.vocab.authentifizieren.audio"
   },
   {
    "id": "de.b2.vocab.quellenschutz",
@@ -16892,10 +16913,10 @@
   },
   {
    "id": "de.b2.sent.u03_11",
-   "text": "Der Beleg muss die Behauptung beweisen und erklärbar bleiben.",
+   "text": "Der Beleg muss die Behauptung beweisen. Er muss außerdem für jemanden erklärbar bleiben, der nicht dabei war.",
    "translations": {
-    "ar": "الدليل لازم يثبت الادعاء ويفضل مفهوم.",
-    "en": "The evidence must prove the claim and stay explainable."
+    "ar": "الدليل لازم يثبت الادعاء. وكمان لازم يفضل مفهوم لواحد ماكانش موجود.",
+    "en": "The evidence has to prove the claim. It also has to stay explainable to someone who was not there."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17780,10 +17801,10 @@
   },
   {
    "id": "de.b2.sent.u06_14",
-   "text": "Die Treibhausgas-Emissionen steigen, während Fernwärme und Wertstoffbehälter noch selten sind.",
+   "text": "Die Treibhausgas-Emissionen steigen weiter. Fernwärme breitet sich aus, aber ein Wertstoffbehälter ist in dieser Straße noch selten.",
    "translations": {
-    "ar": "انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة.",
-    "en": "The greenhouse gas emissions rise while the district heating and the recycling bin are still rare."
+    "ar": "انبعاثات غاز الدفيئة لسه بتزيد. التدفئة المركزية بتنتشر، لكن سلة إعادة التدوير لسه قليلة في الشارع ده.",
+    "en": "The greenhouse gas emissions keep rising. District heating is spreading, but a recycling bin is still rare on this street."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17792,10 +17813,10 @@
   },
   {
    "id": "de.b2.sent.u06_15",
-   "text": "Eine autofreie Stadt braucht Energie, und die intelligente Stadt braucht auch das Land.",
+   "text": "Eine autofreie Stadt braucht trotzdem Energie, für Straßenbahnen und Heizung. Und die intelligente Stadt braucht das Land, nicht nur Sensoren.",
    "translations": {
-    "ar": "مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان.",
-    "en": "A car-free city needs energy, and the smart city needs the countryside too."
+    "ar": "المدينة من غير عربيات محتاجة طاقة برضه، للترام والتدفئة. والمدينة الذكية محتاجة الريف، مش حساسات وبس.",
+    "en": "A car-free city still needs energy for its trams and heating. And the smart city needs the countryside, not just sensors."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18068,10 +18089,10 @@
   },
   {
    "id": "de.b2.sent.u09_10",
-   "text": "Die Kurzgeschichte hat vier Strophen und keinen Reim.",
+   "text": "Die Kurzgeschichte hat keinen Reim. Sie besteht aus vier Strophen, jede ein einziges Bild.",
    "translations": {
-    "ar": "القصة القصيرة فيها أربع مقاطع ومفيش قافية.",
-    "en": "The short story has four stanzas and no rhyme."
+    "ar": "القصة القصيرة مفيش فيها قافية. مبنية من أربع مقاطع، كل مقطع صورة واحدة.",
+    "en": "The short story has no rhyme. It is built from four stanzas, each one a single image."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18092,10 +18113,10 @@
   },
   {
    "id": "de.b2.sent.u09_12",
-   "text": "Die Autobiografie liest sich besser als das Sachbuch, und die Belletristik ist unlesbar.",
+   "text": "Die Autobiografie liest sich besser als das Sachbuch. Die Belletristik im selben Regal ist dagegen fast unlesbar.",
    "translations": {
-    "ar": "السيرة الذاتية أحلى من كتاب المعرفة، والخيال مش مقروء.",
-    "en": "The autobiography reads better than the non-fiction book, and the fiction is unreadable."
+    "ar": "السيرة الذاتية أحلى من كتاب المعرفة. أما الخيال اللي على نفس الرف فتقريبًا مش مقروء.",
+    "en": "The autobiography reads better than the non-fiction book. The fiction on the same shelf, though, is almost unreadable."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18116,10 +18137,10 @@
   },
   {
    "id": "de.b2.sent.u09_14",
-   "text": "Der Vers setzt den Ton des Themas, und der Sarkasmus ist eine Anspielung auf die Aufführung.",
+   "text": "Der erste Vers setzt den Ton des Themas. Der Sarkasmus darin ist eine Anspielung auf die Aufführung, die alle gesehen hatten.",
    "translations": {
-    "ar": "البيت بيحدد نبرة الفكرة، والتهكم تلميح للعرض.",
-    "en": "The verse sets the tone of the theme, and the sarcasm is an allusion to the performance."
+    "ar": "أول بيت بيحدد نبرة الفكرة. والتهكم اللي جواه تلميح للعرض اللي كلهم شافوه.",
+    "en": "The first verse sets the tone of the theme. The sarcasm in it is an allusion to the performance everyone had seen."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -20444,7 +20465,7 @@
    "lessonId": "de.b2.u09.l06",
    "unitId": "de.b2.u09",
    "type": "cloze",
-   "prompt": "Die Kurzgeschichte hat vier Strophen und keinen ____.",
+   "prompt": "Die Kurzgeschichte hat keinen ____. Sie besteht aus vier Strophen, jede ein einziges Bild.",
    "answer": "Reim",
    "base": "Reim",
    "source": "3lang-original",
@@ -20741,8 +20762,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يحدّث",
-   "answer": "modernisieren",
+   "prompt": "Schreibe das deutsche Wort für: شمول",
+   "answer": "Inklusion",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20752,8 +20773,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: شروط وأحكام",
-   "answer": "Geschäftsbedingungen",
+   "prompt": "Schreibe das deutsche Wort für: إخلال بالعقد",
+   "answer": "Vertragsverletzung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20763,8 +20784,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: إعداد الخصوصية",
-   "answer": "Datenschutzeinstellung",
+   "prompt": "Schreibe das deutsche Wort für: فيديو مفبرك",
+   "answer": "Deepfake",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20774,8 +20795,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: قارئ شاشة",
-   "answer": "Bildschirmvorlesung",
+   "prompt": "Schreibe das deutsche Wort für: عمر البطارية",
+   "answer": "Akkulaufzeit",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20785,8 +20806,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: عكاز",
-   "answer": "Krücke",
+   "prompt": "Schreibe das deutsche Wort für: تخدير",
+   "answer": "Narkose",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20796,8 +20817,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: كثافة سكانية",
-   "answer": "Dichte",
+   "prompt": "Schreibe das deutsche Wort für: من غير عربيات",
+   "answer": "autofrei",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20807,8 +20828,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: مستعمرة",
-   "answer": "Kolonie",
+   "prompt": "Schreibe das deutsche Wort für: ديمقراطية",
+   "answer": "Demokratie",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20818,8 +20839,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: فتح",
-   "answer": "Eroberung",
+   "prompt": "Schreibe das deutsche Wort für: مجاعة",
+   "answer": "Hungersnot",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20829,8 +20850,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: فكرة رئيسية",
-   "answer": "Thema",
+   "prompt": "Schreibe das deutsche Wort für: مترجم",
+   "answer": "Übersetzer",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20840,8 +20861,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: لغة أم",
-   "answer": "Muttersprache",
+   "prompt": "Schreibe das deutsche Wort für: سوء فهم",
+   "answer": "Missverständnis",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

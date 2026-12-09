@@ -1689,6 +1689,7 @@
     "sv.b2.vocab.utgivaren",
     "sv.b2.vocab.insaendaren",
     "sv.b2.vocab.exklusiven",
+    "sv.b2.vocab.autentisera",
     "sv.b2.vocab.kaellskyddet",
     "sv.b2.vocab.nyhetscykeln",
     "sv.b2.vocab.bekraeftelsebiasen",
@@ -1792,6 +1793,7 @@
     "sv.b2.vocab.utgivaren",
     "sv.b2.vocab.insaendaren",
     "sv.b2.vocab.exklusiven",
+    "sv.b2.vocab.autentisera",
     "sv.b2.vocab.kaellskyddet",
     "sv.b2.vocab.nyhetscykeln",
     "sv.b2.vocab.bekraeftelsebiasen",
@@ -3333,24 +3335,24 @@
     "sv.b2.vocab.datamaengden",
     "sv.b2.vocab.sensorn",
     "sv.b2.vocab.trovaerdig",
-    "sv.b2.vocab.jaemstaelldhet",
-    "sv.b2.vocab.tabut",
-    "sv.b2.vocab.skoerdetiden",
-    "sv.b2.vocab.foerhandlingen",
-    "sv.b2.vocab.engagemanget",
-    "sv.b2.vocab.krypteringen",
-    "sv.b2.vocab.skaermlaesaren",
-    "sv.b2.vocab.utmattningen",
-    "sv.b2.vocab.stoedgruppen",
-    "sv.b2.vocab.avfallshanteringen",
-    "sv.b2.vocab.cykelstaellet",
-    "sv.b2.vocab.upproret",
-    "sv.b2.vocab.migrationsvagen",
-    "sv.b2.vocab.antik_ruin",
-    "sv.b2.vocab.sjaelvbiografin",
-    "sv.b2.vocab.tragedin",
-    "sv.b2.vocab.flytande",
-    "sv.b2.vocab.den_kulturella_normen"
+    "sv.b2.vocab.vaerde",
+    "sv.b2.vocab.etiketten",
+    "sv.b2.vocab.stam",
+    "sv.b2.vocab.bevisningen",
+    "sv.b2.vocab.likvael",
+    "sv.b2.vocab.skadlig_programvara",
+    "sv.b2.vocab.batteritiden",
+    "sv.b2.vocab.motstandskraften",
+    "sv.b2.vocab.soeka_hjaelp",
+    "sv.b2.vocab.tillgaengligheten",
+    "sv.b2.vocab.byggarbetsplatsen",
+    "sv.b2.vocab.dynastin",
+    "sv.b2.vocab.graenstvisten",
+    "sv.b2.vocab.graeva_ut",
+    "sv.b2.vocab.novellen",
+    "sv.b2.vocab.dramat",
+    "sv.b2.vocab.kroppssprak",
+    "sv.b2.vocab.det_personliga_utrymmet"
    ]
   },
   {
@@ -8371,6 +8373,25 @@
    "license": "CC BY-SA 4.0",
    "theme": 5,
    "audioId": "sv.b2.vocab.exklusiven.audio"
+  },
+  {
+   "id": "sv.b2.vocab.autentisera",
+   "lemma": "autentisera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتحقق من صحة",
+    "en": "to authenticate"
+   },
+   "conceptId": "c.b2.verify_photo",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "sv.b2.vocab.autentisera.audio"
   },
   {
    "id": "sv.b2.vocab.kaellskyddet",
@@ -16871,10 +16892,10 @@
   },
   {
    "id": "sv.b2.sent.u03_11",
-   "text": "Beviset måste bevisa påståendet och förbli förklarligt.",
+   "text": "Beviset måste bevisa påståendet. Det måste också förbli förklarligt för någon som inte var där.",
    "translations": {
-    "ar": "الدليل لازم يثبت الادعاء ويفضل مفهوم.",
-    "en": "The evidence must prove the claim and stay explainable."
+    "ar": "الدليل لازم يثبت الادعاء. وكمان لازم يفضل مفهوم لواحد ماكانش موجود.",
+    "en": "The evidence has to prove the claim. It also has to stay explainable to someone who was not there."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17759,10 +17780,10 @@
   },
   {
    "id": "sv.b2.sent.u06_14",
-   "text": "Växthusgasutsläppen ökar medan fjärrvärmen och återvinningskärlet ännu är sällsynta.",
+   "text": "Växthusgasutsläppen fortsätter att öka. Fjärrvärmen sprids, men ett återvinningskärl är fortfarande sällsynt på den här gatan.",
    "translations": {
-    "ar": "انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة.",
-    "en": "The greenhouse gas emissions rise while the district heating and the recycling bin are still rare."
+    "ar": "انبعاثات غاز الدفيئة لسه بتزيد. التدفئة المركزية بتنتشر، لكن سلة إعادة التدوير لسه قليلة في الشارع ده.",
+    "en": "The greenhouse gas emissions keep rising. District heating is spreading, but a recycling bin is still rare on this street."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17771,10 +17792,10 @@
   },
   {
    "id": "sv.b2.sent.u06_15",
-   "text": "En bilfri stad behöver energi och den smarta staden behöver även landsbygden.",
+   "text": "En bilfri stad behöver ändå energi, till spårvagnar och uppvärmning. Och den smarta staden behöver landsbygden, inte bara sensorer.",
    "translations": {
-    "ar": "مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان.",
-    "en": "A car-free city needs energy, and the smart city needs the countryside too."
+    "ar": "المدينة من غير عربيات محتاجة طاقة برضه، للترام والتدفئة. والمدينة الذكية محتاجة الريف، مش حساسات وبس.",
+    "en": "A car-free city still needs energy for its trams and heating. And the smart city needs the countryside, not just sensors."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18047,10 +18068,10 @@
   },
   {
    "id": "sv.b2.sent.u09_10",
-   "text": "Novellen har fyra strofer och ingen rim.",
+   "text": "Novellen har ingen rim. Den består av fyra strofer, var och en en enda bild.",
    "translations": {
-    "ar": "القصة القصيرة فيها أربع مقاطع ومفيش قافية.",
-    "en": "The short story has four stanzas and no rhyme."
+    "ar": "القصة القصيرة مفيش فيها قافية. مبنية من أربع مقاطع، كل مقطع صورة واحدة.",
+    "en": "The short story has no rhyme. It is built from four stanzas, each one a single image."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18071,10 +18092,10 @@
   },
   {
    "id": "sv.b2.sent.u09_12",
-   "text": "Självbiografin läser bättre än fackboken och skönlitteraturen är oläslig.",
+   "text": "Självbiografin läser bättre än fackboken. Skönlitteraturen i samma hylla är däremot nästan oläslig.",
    "translations": {
-    "ar": "السيرة الذاتية أحلى من كتاب المعرفة، والخيال مش مقروء.",
-    "en": "The autobiography reads better than the non-fiction book, and the fiction is unreadable."
+    "ar": "السيرة الذاتية أحلى من كتاب المعرفة. أما الخيال اللي على نفس الرف فتقريبًا مش مقروء.",
+    "en": "The autobiography reads better than the non-fiction book. The fiction on the same shelf, though, is almost unreadable."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18095,10 +18116,10 @@
   },
   {
    "id": "sv.b2.sent.u09_14",
-   "text": "Versen sätter tonen för temat och sarkasmen är en anspelning på föreställningen.",
+   "text": "Den första versen sätter tonen för temat. Sarkasmen i den är en anspelning på föreställningen som alla hade sett.",
    "translations": {
-    "ar": "البيت بيحدد نبرة الفكرة، والتهكم تلميح للعرض.",
-    "en": "The verse sets the tone of the theme, and the sarcasm is an allusion to the performance."
+    "ar": "أول بيت بيحدد نبرة الفكرة. والتهكم اللي جواه تلميح للعرض اللي كلهم شافوه.",
+    "en": "The first verse sets the tone of the theme. The sarcasm in it is an allusion to the performance everyone had seen."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -20406,7 +20427,7 @@
    "lessonId": "sv.b2.u09.l06",
    "unitId": "sv.b2.u09",
    "type": "cloze",
-   "prompt": "____ har fyra strofer och ingen rim.",
+   "prompt": "____ har ingen rim. Den består av fyra strofer, var och en en enda bild.",
    "answer": "Novellen",
    "base": "novellen",
    "source": "3lang-original",
@@ -20703,8 +20724,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يحدّث",
-   "answer": "modernisera",
+   "prompt": "Skriv det svenska ordet för: شمول",
+   "answer": "inkluderingen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20714,8 +20735,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: شروط وأحكام",
-   "answer": "villkoren",
+   "prompt": "Skriv det svenska ordet för: إخلال بالعقد",
+   "answer": "avtalsbrottet",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20725,8 +20746,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: إعداد الخصوصية",
-   "answer": "sekretessinställningen",
+   "prompt": "Skriv det svenska ordet för: فيديو مفبرك",
+   "answer": "deepfake-videon",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20736,8 +20757,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: قارئ شاشة",
-   "answer": "skärmläsaren",
+   "prompt": "Skriv det svenska ordet för: عمر البطارية",
+   "answer": "batteritiden",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20747,8 +20768,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: عكاز",
-   "answer": "kryckan",
+   "prompt": "Skriv det svenska ordet för: تخدير",
+   "answer": "narkosen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20758,8 +20779,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: كثافة سكانية",
-   "answer": "tätheten",
+   "prompt": "Skriv det svenska ordet för: من غير عربيات",
+   "answer": "bilfri",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20769,8 +20790,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مستعمرة",
-   "answer": "kolonin",
+   "prompt": "Skriv det svenska ordet för: ديمقراطية",
+   "answer": "demokratin",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20780,8 +20801,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: فتح",
-   "answer": "erövringen",
+   "prompt": "Skriv det svenska ordet för: مجاعة",
+   "answer": "hungersnöden",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20791,8 +20812,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: فكرة رئيسية",
-   "answer": "temat",
+   "prompt": "Skriv det svenska ordet för: مترجم",
+   "answer": "översättaren",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20802,8 +20823,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: لغة أم",
-   "answer": "modersmål",
+   "prompt": "Skriv det svenska ordet för: سوء فهم",
+   "answer": "missförstånd",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

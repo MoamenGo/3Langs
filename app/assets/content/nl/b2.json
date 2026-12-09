@@ -1691,6 +1691,7 @@
     "nl.b2.vocab.uitgever",
     "nl.b2.vocab.lezersbrief",
     "nl.b2.vocab.exclusieve_bericht",
+    "nl.b2.vocab.authenticeren",
     "nl.b2.vocab.bronbescherming",
     "nl.b2.vocab.nieuwscyclus",
     "nl.b2.vocab.bevestigingsbias",
@@ -1794,6 +1795,7 @@
     "nl.b2.vocab.uitgever",
     "nl.b2.vocab.lezersbrief",
     "nl.b2.vocab.exclusieve_bericht",
+    "nl.b2.vocab.authenticeren",
     "nl.b2.vocab.bronbescherming",
     "nl.b2.vocab.nieuwscyclus",
     "nl.b2.vocab.bevestigingsbias",
@@ -3335,24 +3337,24 @@
     "nl.b2.vocab.dataset",
     "nl.b2.vocab.sensor",
     "nl.b2.vocab.geloofwaardig",
-    "nl.b2.vocab.gelijkheid",
-    "nl.b2.vocab.taboe",
-    "nl.b2.vocab.oogsttijd",
-    "nl.b2.vocab.hoorzitting",
-    "nl.b2.vocab.betrokkenheid",
-    "nl.b2.vocab.versleuteling",
-    "nl.b2.vocab.schermlezer",
-    "nl.b2.vocab.uitputting",
-    "nl.b2.vocab.praatgroep",
-    "nl.b2.vocab.afvalbeheer",
-    "nl.b2.vocab.fietsenrek",
-    "nl.b2.vocab.opstand",
-    "nl.b2.vocab.migratiegolf",
-    "nl.b2.vocab.antieke_ruine",
-    "nl.b2.vocab.autobiografie",
-    "nl.b2.vocab.tragedie",
-    "nl.b2.vocab.vloeiend",
-    "nl.b2.vocab.culturele_norm"
+    "nl.b2.vocab.waarde",
+    "nl.b2.vocab.etiquette",
+    "nl.b2.vocab.tribaal",
+    "nl.b2.vocab.bewijsstuk",
+    "nl.b2.vocab.desondanks",
+    "nl.b2.vocab.malware",
+    "nl.b2.vocab.batterijduur",
+    "nl.b2.vocab.veerkracht",
+    "nl.b2.vocab.hulp_zoeken",
+    "nl.b2.vocab.toegankelijkheid",
+    "nl.b2.vocab.bouwplaats",
+    "nl.b2.vocab.dynastie",
+    "nl.b2.vocab.grensgeschil",
+    "nl.b2.vocab.opgraven",
+    "nl.b2.vocab.kort_verhaal",
+    "nl.b2.vocab.drama",
+    "nl.b2.vocab.lichaamstaal",
+    "nl.b2.vocab.persoonlijke_ruimte"
    ]
   },
   {
@@ -8384,6 +8386,25 @@
    "license": "CC BY-SA 4.0",
    "theme": 5,
    "audioId": "nl.b2.vocab.exclusieve_bericht.audio"
+  },
+  {
+   "id": "nl.b2.vocab.authenticeren",
+   "lemma": "authenticeren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتحقق من صحة",
+    "en": "to authenticate"
+   },
+   "conceptId": "c.b2.verify_photo",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 5,
+   "audioId": "nl.b2.vocab.authenticeren.audio"
   },
   {
    "id": "nl.b2.vocab.bronbescherming",
@@ -16897,10 +16918,10 @@
   },
   {
    "id": "nl.b2.sent.u03_11",
-   "text": "Het bewijs moet de bewering bewijzen en verklaarbaar blijven.",
+   "text": "Het bewijs moet de bewering bewijzen. Het moet ook verklaarbaar blijven voor iemand die er niet bij was.",
    "translations": {
-    "ar": "الدليل لازم يثبت الادعاء ويفضل مفهوم.",
-    "en": "The evidence must prove the claim and stay explainable."
+    "ar": "الدليل لازم يثبت الادعاء. وكمان لازم يفضل مفهوم لواحد ماكانش موجود.",
+    "en": "The evidence has to prove the claim. It also has to stay explainable to someone who was not there."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17785,10 +17806,10 @@
   },
   {
    "id": "nl.b2.sent.u06_14",
-   "text": "De broeikasgasuitstoot stijgt terwijl stadsverwarming en recyclebakken nog zeldzaam zijn.",
+   "text": "De broeikasgasuitstoot blijft stijgen. Stadsverwarming rukt op, maar een recyclebak is in deze straat nog zeldzaam.",
    "translations": {
-    "ar": "انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة.",
-    "en": "The greenhouse gas emissions rise while the district heating and the recycling bin are still rare."
+    "ar": "انبعاثات غاز الدفيئة لسه بتزيد. التدفئة المركزية بتنتشر، لكن سلة إعادة التدوير لسه قليلة في الشارع ده.",
+    "en": "The greenhouse gas emissions keep rising. District heating is spreading, but a recycling bin is still rare on this street."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -17797,10 +17818,10 @@
   },
   {
    "id": "nl.b2.sent.u06_15",
-   "text": "Een autovrije stad heeft energie nodig en de slimme stad heeft ook het platteland nodig.",
+   "text": "Een autovrije stad heeft toch energie nodig, voor trams en verwarming. En de slimme stad heeft het platteland nodig, niet alleen sensoren.",
    "translations": {
-    "ar": "مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان.",
-    "en": "A car-free city needs energy, and the smart city needs the countryside too."
+    "ar": "المدينة من غير عربيات محتاجة طاقة برضه، للترام والتدفئة. والمدينة الذكية محتاجة الريف، مش حساسات وبس.",
+    "en": "A car-free city still needs energy for its trams and heating. And the smart city needs the countryside, not just sensors."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18073,10 +18094,10 @@
   },
   {
    "id": "nl.b2.sent.u09_10",
-   "text": "Het korte verhaal heeft vier coupletten en geen rijm.",
+   "text": "Het korte verhaal heeft geen rijm. Het bestaat uit vier coupletten, elk één beeld.",
    "translations": {
-    "ar": "القصة القصيرة فيها أربع مقاطع ومفيش قافية.",
-    "en": "The short story has four stanzas and no rhyme."
+    "ar": "القصة القصيرة مفيش فيها قافية. مبنية من أربع مقاطع، كل مقطع صورة واحدة.",
+    "en": "The short story has no rhyme. It is built from four stanzas, each one a single image."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18097,10 +18118,10 @@
   },
   {
    "id": "nl.b2.sent.u09_12",
-   "text": "De autobiografie leest beter dan het non-fictieboek en de fictie is onleesbaar.",
+   "text": "De autobiografie leest beter dan het non-fictieboek. De fictie in dezelfde kast is daarentegen bijna onleesbaar.",
    "translations": {
-    "ar": "السيرة الذاتية أحلى من كتاب المعرفة، والخيال مش مقروء.",
-    "en": "The autobiography reads better than the non-fiction book, and the fiction is unreadable."
+    "ar": "السيرة الذاتية أحلى من كتاب المعرفة. أما الخيال اللي على نفس الرف فتقريبًا مش مقروء.",
+    "en": "The autobiography reads better than the non-fiction book. The fiction on the same shelf, though, is almost unreadable."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -18121,10 +18142,10 @@
   },
   {
    "id": "nl.b2.sent.u09_14",
-   "text": "Het vers zet de toon van het thema en het sarcasme is een toespeling op de voorstelling.",
+   "text": "Het eerste vers zet de toon van het thema. Het sarcasme erin is een toespeling op de voorstelling die iedereen had gezien.",
    "translations": {
-    "ar": "البيت بيحدد نبرة الفكرة، والتهكم تلميح للعرض.",
-    "en": "The verse sets the tone of the theme, and the sarcasm is an allusion to the performance."
+    "ar": "أول بيت بيحدد نبرة الفكرة. والتهكم اللي جواه تلميح للعرض اللي كلهم شافوه.",
+    "en": "The first verse sets the tone of the theme. The sarcasm in it is an allusion to the performance everyone had seen."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -20454,7 +20475,7 @@
    "lessonId": "nl.b2.u09.l06",
    "unitId": "nl.b2.u09",
    "type": "cloze",
-   "prompt": "Het korte verhaal heeft vier ____ en geen rijm.",
+   "prompt": "Het korte verhaal heeft geen rijm. Het bestaat uit vier ____, elk één beeld.",
    "answer": "coupletten",
    "base": "couplet",
    "source": "3lang-original",
@@ -20751,8 +20772,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: يحدّث",
-   "answer": "modernisieren",
+   "prompt": "Schrijf het Nederlandse woord voor: شمول",
+   "answer": "inclusie",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20762,8 +20783,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: شروط وأحكام",
-   "answer": "algemene voorwaarden",
+   "prompt": "Schrijf het Nederlandse woord voor: إخلال بالعقد",
+   "answer": "contractbreuk",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20773,8 +20794,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: إعداد الخصوصية",
-   "answer": "privacy-instelling",
+   "prompt": "Schrijf het Nederlandse woord voor: فيديو مفبرك",
+   "answer": "deepfake",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20784,8 +20805,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: قارئ شاشة",
-   "answer": "schermlezer",
+   "prompt": "Schrijf het Nederlandse woord voor: عمر البطارية",
+   "answer": "batterijduur",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20795,8 +20816,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: عكاز",
-   "answer": "kruk",
+   "prompt": "Schrijf het Nederlandse woord voor: تخدير",
+   "answer": "narcose",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20806,8 +20827,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: كثافة سكانية",
-   "answer": "dichtheid",
+   "prompt": "Schrijf het Nederlandse woord voor: من غير عربيات",
+   "answer": "autovrij",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20817,8 +20838,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: مستعمرة",
-   "answer": "kolonie",
+   "prompt": "Schrijf het Nederlandse woord voor: ديمقراطية",
+   "answer": "democratie",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20828,8 +20849,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: فتح",
-   "answer": "verovering",
+   "prompt": "Schrijf het Nederlandse woord voor: مجاعة",
+   "answer": "hongersnood",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20839,8 +20860,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: فكرة رئيسية",
-   "answer": "thema",
+   "prompt": "Schrijf het Nederlandse woord voor: مترجم",
+   "answer": "vertaler",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20850,8 +20871,8 @@
    "lessonId": "nl.b2.u14.l02",
    "unitId": "nl.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: لغة أم",
-   "answer": "moedertaal",
+   "prompt": "Schrijf het Nederlandse woord voor: سوء فهم",
+   "answer": "misverstand",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

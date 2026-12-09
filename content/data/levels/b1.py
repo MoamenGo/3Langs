@@ -736,7 +736,7 @@ The waiting time at the clinic was two hours. | وقت الانتظار في ا�
 The diagnosis was chronic, and the vaccination caused a side effect. | التشخيص كان مزمن، والتطعيم عمل أثر جانبي. | Die Diagnose war chronisch, und die Impfung verursachte eine Nebenwirkung. | De diagnose was chronisch en de vaccinatie veroorzaakte een bijwerking. | Diagnosen var kronisk och vaccineringen gav en biverkning.
 The referral, the dose and the ointment are on the record. | التحويل والجرعة والمرهم في الملف. | Die Überweisung, die Dosis und die Salbe stehen in der Patientenakte. | De verwijzing, de dosis en de zalf staan in het dossier. | Remissen, dosen och salvan finns i journalen.
 In an emergency the hospital visit is free. | في حالة طارئة زيارة المستشفى مجانية. | Im Notfall ist der Krankenhausbesuch kostenlos. | In een noodgeval is het ziekenhuisbezoek gratis. | I en nödsituation är sjukhusbesöket gratis.
-Addiction is not a fracture or a burn, and it needs a buffer of time. | الإدمان مش كسر ولا حرق، ومحتاج وقت. | Abhängigkeit ist kein Bruch und keine Verbrennung, und sie braucht einen Puffer an Zeit. | Verslaving is geen breuk of brandwond en vraagt een buffer aan tijd. | Beroendet är ingen fraktur eller brännskada och det behöver en buffert av tid.
+A fracture or a burn heals in a few weeks. Addiction is different: it needs treatment and time. | الكسر أو الحرق بيطيب في كام أسبوع. الإدمان حاجة تانية: محتاج علاج ووقت. | Ein Bruch oder eine Verbrennung heilt in ein paar Wochen. Abhängigkeit ist anders: sie braucht Behandlung und Zeit. | Een breuk of een brandwond geneest in een paar weken. Verslaving is anders: ze vraagt behandeling en tijd. | En fraktur eller en brännskada läker på några veckor. Beroende är annorlunda: det behöver behandling och tid.
 """,
         "grammar": {
             "de": G(("zu + infinitive; um ... zu and damit", "zu + مصدر؛ um ... zu وdamit"),
@@ -926,8 +926,8 @@ The guidebook recommends a hiking trail along the mountain range. | الدليل
 In peak season the seaside is full of backpackers. | في موسم الذروة الساحل مليان رحالة. | In der Hochsaison ist die Küste voller Rucksacktouristen. | In het hoogseizoen staat de kust vol backpackers. | Under högsäsongen är havskusten full av ryggsäcksresenärer.
 The time zone changed by two hours during the flight. | المنطقة الزمنية اتغيرت ساعتين في الرحلة. | Die Zeitzone änderte sich während des Flugs um zwei Stunden. | De tijdzone veranderde twee uur tijdens de vlucht. | Tidszonen ändrades två timmar under flyget.
 Our host family cooked a local dish for us. | الأسرة المضيفة طبختلنا أكلة بلدية. | Unsere Gastfamilie kochte ein lokales Gericht für uns. | Ons gastgezin kookte een lokaal gerecht voor ons. | Vår värdfamilj lagade en lokal rätt åt oss.
-At the motorway the ticket office is where the cyclist buys the season ticket. | على الأوتوستراد شباك التذاكر هو اللي الراكب بيشتري منه الاشتراك. | An der Autobahn steht der Fahrkartenschalter, wo der Radfahrer die Zeitkarte kauft. | Bij de snelweg staat het loket waar de fietser het abonnement koopt. | Vid motorvägen står biljettkassan där cyklisten köper periodkortet.
-The traffic jam started at the charging station when the electric car broke down. | الزحمة بدأت عند محطة الشحن لما العربية الكهربا عطلت. | Der Stau begann an der Ladestation, als das Elektroauto liegen blieb. | De file begon bij het laadstation toen de elektrische auto pech kreeg. | Köbildningen började vid laddstationen när elbilen fick motorstopp.
+There is a ticket office next to the motorway. Cyclists stop there to buy their season ticket. | جنب الأوتوستراد فيه شباك تذاكر. الراكبين بيقفوا هناك ويشتروا اشتراكهم. | Neben der Autobahn gibt es einen Fahrkartenschalter. Radfahrer halten dort an und kaufen ihre Zeitkarte. | Naast de snelweg is er een loket. Fietsers stoppen daar om hun abonnement te kopen. | Bredvid motorvägen finns en biljettkassa. Cyklister stannar där och köper sitt periodkort.
+The electric car stopped at the charging station. The traffic jam started right there. | العربية الكهربا وقفت عند محطة الشحن. والزحمة بدأت من هناك بالظبط. | Das Elektroauto blieb an der Ladestation stehen. Genau dort begann der Stau. | De elektrische auto viel stil bij het laadstation. Precies daar begon de file. | Elbilen stannade vid laddstationen. Det var där köbildningen började.
 """,
         "text": {'slug': 'three_days_in_lisbon',
  'title': {'de': 'Drei Tage in Lissabon', 'nl': 'Drie dagen in Lissabon', 'sv': 'Tre dagar i Lissabon'},
@@ -1063,7 +1063,7 @@ The more people vote, the better. | كل ما الناس تصوّت أكتر، �
 All citizens have equal rights. | كل المواطنين ليهم حقوق متساوية. | Alle Bürger haben gleiche Rechte. | Alle burgers hebben gelijke rechten. | Alla medborgare har lika rättigheter.
 The government wants to reduce emissions by half. | الحكومة عايزة تقلل الانبعاثات للنص. | Die Regierung will die Emissionen halbieren. | De regering wil de uitstoot halveren. | Regeringen vill halvera utsläppen.
 My browser asks for the password every time I log in. | المتصفح بيطلب كلمة السر كل مرة أدخل. | Mein Browser fragt bei jeder Anmeldung nach dem Passwort. | Mijn browser vraagt bij elke inlog naar het wachtwoord. | Min webbläsare frågar efter lösenordet varje gång jag loggar in.
-The most important factor in the campaign is awareness; the counterargument came later. | أهم عامل في الحملة هو الوعي؛ الحجة المضادة جت بعدين. | Der wichtigste Faktor in der Kampagne ist das Bewusstsein; das Gegenargument kam später. | De belangrijkste factor in de campagne is het bewustzijn; het tegenargument kwam later. | Den viktigaste faktorn i kampanjen är medvetenheten; motargumentet kom senare.
+The most important factor in the campaign is awareness. The counterargument only came later. | أهم عامل في الحملة هو الوعي. والحجة المضادة جت متأخر. | Der wichtigste Faktor in der Kampagne ist das Bewusstsein. Das Gegenargument kam erst später. | De belangrijkste factor in de campagne is het bewustzijn. Het tegenargument kwam pas later. | Den viktigaste faktorn i kampanjen är medvetenheten. Motargumentet kom först senare.
 The protest and the petition made the mayor invest in infrastructure. | الاحتجاج والعريضة خلوا المحافظ يستثمر في البنية التحتية. | Der Protest und die Petition brachten den Bürgermeister dazu, in die Infrastruktur zu investieren. | Het protest en de petitie zorgden dat de burgemeester in de infrastructuur investeerde. | Protesten och namninsamlingen fick borgmästaren att satsa på infrastrukturen.
 """,
                 "text": {'slug': 'one_form_three_weeks',
@@ -1164,7 +1164,7 @@ You have to respect the quiet hours in the building. | لازم تحترم سا�
 I often think of my family. | بفكر في عيلتي كتير. | Ich denke oft an meine Familie. | Ik denk vaak aan mijn familie. | Jag tänker ofta på min familj.
 She dreams of a house by the sea. | بتحلم ببيت على البحر. | Sie träumt von einem Haus am Meer. | Ze droomt van een huis aan zee. | Hon drömmer om ett hus vid havet.
 I work overtime twice a month. | بعمل عمل إضافي مرتين في الشهر. | Ich mache zweimal im Monat Überstunden. | Ik werk twee keer per maand over. | Jag jobbar övertid två gånger i månaden.
-Tolerance and consideration matter; it is an emotional question, not loneliness. | التسامح والمراعاة مهمين؛ دي مسألة عاطفية مش وحدة. | Toleranz und Rücksicht zählen; es ist eine emotionale Frage, nicht die Einsamkeit. | Tolerantie en consideratie tellen; het is een emotionele kwestie, niet eenzaamheid. | Toleransen och hänsynen spelar roll; det är en känslomässig fråga, inte ensamheten.
+Tolerance and consideration matter more than rules here. The question is emotional, not a question of loneliness. | التسامح والمراعاة أهم من القواعد هنا. المسألة عاطفية، ومش مسألة وحدة. | Hier zählen Toleranz und Rücksicht mehr als Regeln. Die Frage ist emotional und keine Frage der Einsamkeit. | Hier tellen tolerantie en consideratie meer dan regels. De kwestie is emotioneel en gaat niet over eenzaamheid. | Här spelar tolerans och hänsyn större roll än regler. Frågan är känslomässig och handlar inte om ensamhet.
 """,
         "grammar": {
             "de": G(("Verbs with prepositions; da- and wo- words", "أفعال مع حروف جر؛ كلمات da- وwo-"),
@@ -1269,7 +1269,7 @@ The data is stored on a server and backed up every night. | البيانات م�
 The app sends a notification when the update is ready. | التطبيق بيبعت إشعار لما التحديث يبقى جاهز. | Die App schickt eine Benachrichtigung, wenn die Aktualisierung fertig ist. | De app stuurt een melding wanneer de update klaar is. | Appen skickar en avisering när uppdateringen är klar.
 The platform stores a copy of every message in its database. | المنصة بتحفظ نسخة من كل رسالة في قاعدة البيانات. | Die Plattform speichert eine Kopie jeder Nachricht in ihrer Datenbank. | Het platform bewaart een kopie van elk bericht in zijn database. | Plattformen sparar en kopia av varje meddelande i sin databas.
 Digital skills are part of media literacy. | المهارات الرقمية جزء من الوعي الإعلامي. | Digitale Fähigkeiten gehören zur Medienkompetenz. | Digitale vaardigheid hoort bij mediageletterdheid. | Digital kompetens hör till mediekunnigheten.
-The hacker changed the software, and the source citation is missing from the report on network security. | الهاكر غيّر البرنامج، والإشارة المرجعية ناقصة من تقرير أمن الشبكة. | Der Hacker veränderte die Software, und die Quellenangabe fehlt im Bericht zur Netzsicherheit. | De hacker veranderde de software en de bronvermelding ontbreekt in het rapport over netwerkveiligheid. | Hackaren ändrade programvaran och källhänvisningen saknas i rapporten om nätsäkerheten.
+The hacker changed the software, so the report on network security had to be rewritten. The source citation is still missing. | الهاكر غيّر البرنامج، فتقرير أمن الشبكة اتكتب من أول وجديد. والإشارة المرجعية لسه ناقصة. | Der Hacker veränderte die Software, deshalb musste der Bericht zur Netzsicherheit neu geschrieben werden. Die Quellenangabe fehlt noch. | De hacker veranderde de software, dus het rapport over netwerkveiligheid moest opnieuw. De bronvermelding ontbreekt nog. | Hackaren ändrade programvaran, så rapporten om nätsäkerheten måste skrivas om. Källhänvisningen saknas fortfarande.
 """,
         "grammar": {
             "de": G(("Participles as adjectives", "اسم الفاعل واسم المفعول كصفات"),
@@ -1307,7 +1307,7 @@ competition | n | competition | مسابقة | der Wettbewerb, Wettbewerbe | de 
 hobby | n | hobby | هواية | das Hobby, Hobbys | de hobby, hobby's | en hobby, hobbyer
 both_and | conj | both ... and | سواء ... أو، الاتنين | sowohl ... als auch | zowel ... als | både ... och
 neither_nor | conj | neither ... nor | لا ... ولا | weder ... noch | noch ... noch | varken ... eller
-either_or | conj | either ... or | يا ... يا | entweder ... oder | of ... of | antingen ... eller
+either_or | conj | either ... or | يا ... يا | entweder ... oder | óf ... óf | antingen ... eller
 fitness | n | fitness | لياقة | die Fitness | de conditie | konditionen
 workout | n | workout | تمرين | das Workout, Workouts | de work-out, work-outs | träningspasset
 membership | n | membership | عضوية | die Mitgliedschaft, Mitgliedschaften | het lidmaatschap, lidmaatschappen | medlemskapet
@@ -1332,7 +1332,7 @@ leisure_time | n | leisure time | وقت فراغ | die Freizeit | de vrije tijd
         "sentences": """
 I like both football and tennis. | بحب الكورة والتنس الاتنين. | Ich mag sowohl Fußball als auch Tennis. | Ik hou zowel van voetbal als van tennis. | Jag gillar både fotboll och tennis.
 Our team neither won nor lost. | فريقنا لا كسب ولا خسر. | Unsere Mannschaft hat weder gewonnen noch verloren. | Ons team heeft noch gewonnen noch verloren. | Vårt lag varken vann eller förlorade.
-Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Of we trainen vandaag, of morgen. | Antingen tränar vi i dag eller i morgon.
+Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Óf we trainen vandaag, óf morgen. | Antingen tränar vi i dag eller i morgon.
 We can assume that the figures are correct. | نقدر نفترض إن الأرقام صح. | Wir können annehmen, dass die Zahlen stimmen. | We kunnen aannemen dat de cijfers kloppen. | Vi kan anta att siffrorna stämmer.
 Please specify the exact date in your proposal. | حدد التاريخ بالظبط في اقتراحك. | Bitte gib das genaue Datum in deinem Vorschlag an. | Geef de exacte datum in je voorstel. | Ange det exakta datumet i ditt förslag.
 The referee ended the training session at the stadium before the championship. | الحكم أنهى التمرين في الاستاد قبل البطولة. | Der Schiedsrichter beendete das Training im Stadion vor der Meisterschaft. | De scheidsrechter beëindigde de training in het stadion voor het kampioenschap. | Domaren blåste av träningspasset på stadion före mästerskapet.
@@ -1344,10 +1344,10 @@ The referee ended the training session at the stadium before the championship. |
                     [("Ich mag sowohl Fußball ___ auch Tennis.", "als", "sowohl ... als auch"), ("Wir haben weder gewonnen ___ verloren.", "noch", "weder ... noch"),
                      ("___ heute oder morgen.", "Entweder", "entweder ... oder"), ("nicht nur schnell, ___ auch stark", "sondern", "nicht nur ... sondern auch")]),
             "nl": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
-                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; of ... of = either ... or (the accent separates it from of = or; it is not a stress mark); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
-                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ of ... of = يا ... يا (الشدة بيفرّقها عن of = أو، ومش علامة تشديد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
+                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; óf ... óf = either ... or (the accent separates it from of = or; it is not a stress mark); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
+                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ óf ... óf = يا ... يا (الشدة بيفرّقها عن of = أو، ومش علامة تشديد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
                     [("Ik hou zowel van voetbal ___ van tennis.", "als", "zowel ... als"), ("We hebben noch gewonnen ___ verloren.", "noch", "noch ... noch"),
-                     ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, of morgen.", "Of", "of ... of")]),
+                     ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, óf morgen.", "Óf", "óf ... óf")]),
             "sv": {"title": ("Two-part conjunctions", "أدوات الربط اللي من جزئين"),
  "text": ("både ... och = both ... and: Jag gillar både fotboll och tennis.\n\nvarken ... eller = neither ... nor: Vårt lag varken vann eller förlorade. In a main clause varken comes after the verb.\n\nantingen ... eller = either ... or: Antingen tränar vi i dag eller i morgon.",
           "både ... och = الاتنين: Jag gillar både fotboll och tennis (بحب الكورة والتنس الاتنين).\n\nvarken ... eller = لا ... ولا: Vårt lag varken vann eller förlorade (فريقنا لا كسب ولا خسر). وفي الجملة الرئيسية varken بتيجي بعد الفعل.\n\nantingen ... eller = يا ... يا: Antingen tränar vi i dag eller i morgon."),

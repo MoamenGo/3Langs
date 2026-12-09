@@ -1468,7 +1468,7 @@ strong | adj | strong | قوي | stark | sterk | stark
 better | adj | better | أحسن | besser | beter | bättre
 worse | adj | worse | أوحش | schlechter | slechter | sämre
 painful | adj | painful | مؤلم | schmerzhaft | pijnlijk | smärtsam
-healthy | adj | healthy | صحي | gesund_life | gezond | nyttig
+healthy | adj | healthy | صحي | gesund | gezond | nyttig
 headache | n | headache | صداع | die Kopfschmerzen | de hoofdpijn | huvudvärk
 sore_throat | n | sore throat | التهاب زور | die Halsschmerzen | de keelpijn | halsont
 stomach_ache | n | stomach ache | مغص | die Bauchschmerzen | de buikpijn | magont

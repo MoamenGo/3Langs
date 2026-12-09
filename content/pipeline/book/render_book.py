@@ -454,10 +454,16 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         rows = "".join(f'<tr><td class="cb"><span class="bx"></span></td>'
                        f'<td class="w">{(w.get("article") + " ") if w.get("article") else ""}{e(w["lemma"])}</td>'
                        f'<td class="mean">{bi(w["translations"]["ar"])}</td></tr>' for w in sample)
+        _rs = UNIT_SUMMARIES.get(f"{unit.get('level','')}.{unit['order']}", {})
+        _rband = ('<div class="band" style="margin-top:6mm">' + MOTIF +
+                  '<div class="txt"><h3 class="ar-h">الوحدة في سطر</h3>'
+                  f'<p class="lat" style="margin:0;font-size:10pt">{e(_rs.get(lang, ""))}</p>'
+                  f'<p class="ar" style="margin:1mm 0 0">{bi(_rs.get("ar", ""))}</p></div></div>') if _rs else ""
         open_pg = f"""
 <div class="kicker">{e(unit_label)} · مراجعة وامتحان</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
 <div class="rule teal"></div>
+{_rband}
 <div class="two-col">
   <div>
     <h2 class="ar-h">امتحان المستوى {level}</h2>
