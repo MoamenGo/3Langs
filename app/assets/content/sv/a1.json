@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "lang": "sv",
- "contentVersion": "2026.11.24-phase5",
+ "contentVersion": "2026.12.09-book-fields",
  "level": {
   "id": "A1",
   "title": {
@@ -18,7 +18,18 @@
     "ar": "تسأل وتجاوب أسئلة شخصية بسيطة",
     "en": "Ask and answer simple personal questions"
    }
-  ]
+  ],
+  "book": {
+   "imprint": "3Lang",
+   "edition": "الطبعة الأولى 2026",
+   "isbn": null,
+   "trim": "176x250",
+   "bleedMm": 3,
+   "paper": "ورق داخلي 90 جم غير مطلي",
+   "cover": "غلاف 300 جم",
+   "audioBaseUrl": null,
+   "license": "CC BY-SA 4.0"
+  }
  },
  "units": [
   {
@@ -50,7 +61,25 @@
     "sv.a1.u01.l05",
     "sv.a1.u01.l06"
    ],
-   "sharedUnitId": "u.a1.01"
+   "sharedUnitId": "u.a1.01",
+   "exerciseIds": [
+    "sv.a1.gram.vara_heta_bo.ex01",
+    "sv.a1.gram.vara_heta_bo.ex02",
+    "sv.a1.gram.vara_heta_bo.ex03",
+    "sv.a1.gram.vara_heta_bo.ex04",
+    "sv.a1.gram.vara_heta_bo.ex05",
+    "sv.a1.gram.vara_heta_bo.ex06",
+    "sv.a1.gram.vara_heta_bo.ex07",
+    "sv.a1.gram.vara_heta_bo.ex08",
+    "sv.a1.u01.cloze.01",
+    "sv.a1.u01.cloze.02",
+    "sv.a1.u01.cloze.03",
+    "sv.a1.u01.cloze.04",
+    "sv.a1.u01.cloze.05",
+    "sv.a1.u01.cloze.06",
+    "sv.a1.u01.cloze.07"
+   ],
+   "recycleFrom": []
   },
   {
    "id": "sv.a1.u02",
@@ -81,7 +110,28 @@
     "sv.a1.u02.l05",
     "sv.a1.u02.l06"
    ],
-   "sharedUnitId": "u.a1.02"
+   "sharedUnitId": "u.a1.02",
+   "exerciseIds": [
+    "sv.a1.gram.ha_min_din.ex01",
+    "sv.a1.gram.ha_min_din.ex02",
+    "sv.a1.gram.ha_min_din.ex03",
+    "sv.a1.gram.ha_min_din.ex04",
+    "sv.a1.gram.ha_min_din.ex05",
+    "sv.a1.gram.ha_min_din.ex06",
+    "sv.a1.gram.ha_min_din.ex07",
+    "sv.a1.gram.ha_min_din.ex08",
+    "sv.a1.u02.cloze.01",
+    "sv.a1.u02.cloze.02",
+    "sv.a1.u02.cloze.03",
+    "sv.a1.u02.cloze.04",
+    "sv.a1.u02.cloze.05",
+    "sv.a1.u02.cloze.06",
+    "sv.a1.u02.cloze.07",
+    "sv.a1.u02.cloze.08"
+   ],
+   "recycleFrom": [
+    "sv.a1.u01"
+   ]
   },
   {
    "id": "sv.a1.u03",
@@ -112,7 +162,25 @@
     "sv.a1.u03.l05",
     "sv.a1.u03.l06"
    ],
-   "sharedUnitId": "u.a1.03"
+   "sharedUnitId": "u.a1.03",
+   "exerciseIds": [
+    "sv.a1.gram.en_ett.ex01",
+    "sv.a1.gram.en_ett.ex02",
+    "sv.a1.gram.en_ett.ex03",
+    "sv.a1.gram.en_ett.ex04",
+    "sv.a1.gram.en_ett.ex05",
+    "sv.a1.gram.en_ett.ex06",
+    "sv.a1.gram.en_ett.ex07",
+    "sv.a1.gram.en_ett.ex08",
+    "sv.a1.u03.cloze.01",
+    "sv.a1.u03.cloze.02",
+    "sv.a1.u03.cloze.03",
+    "sv.a1.u03.cloze.04"
+   ],
+   "recycleFrom": [
+    "sv.a1.u01",
+    "sv.a1.u02"
+   ]
   },
   {
    "id": "sv.a1.u04",
@@ -143,7 +211,29 @@
     "sv.a1.u04.l05",
     "sv.a1.u04.l06"
    ],
-   "sharedUnitId": "u.a1.04"
+   "sharedUnitId": "u.a1.04",
+   "exerciseIds": [
+    "sv.a1.gram.vilja_inte.ex01",
+    "sv.a1.gram.vilja_inte.ex02",
+    "sv.a1.gram.vilja_inte.ex03",
+    "sv.a1.gram.vilja_inte.ex04",
+    "sv.a1.gram.vilja_inte.ex05",
+    "sv.a1.gram.vilja_inte.ex06",
+    "sv.a1.gram.vilja_inte.ex07",
+    "sv.a1.gram.vilja_inte.ex08",
+    "sv.a1.u04.cloze.01",
+    "sv.a1.u04.cloze.02",
+    "sv.a1.u04.cloze.03",
+    "sv.a1.u04.cloze.04",
+    "sv.a1.u04.cloze.05",
+    "sv.a1.u04.cloze.06",
+    "sv.a1.u04.cloze.07"
+   ],
+   "recycleFrom": [
+    "sv.a1.u01",
+    "sv.a1.u02",
+    "sv.a1.u03"
+   ]
   },
   {
    "id": "sv.a1.u05",
@@ -173,7 +263,21 @@
     "sv.a1.u05.l04",
     "sv.a1.u05.l05"
    ],
-   "sharedUnitId": "u.a1.05"
+   "sharedUnitId": "u.a1.05",
+   "exerciseIds": [
+    "sv.a1.gram.u05.ex01",
+    "sv.a1.gram.u05.ex02",
+    "sv.a1.gram.u05.ex03",
+    "sv.a1.gram.u05.ex04",
+    "sv.a1.u05.cloze.01",
+    "sv.a1.u05.cloze.02",
+    "sv.a1.u05.cloze.03"
+   ],
+   "recycleFrom": [
+    "sv.a1.u02",
+    "sv.a1.u03",
+    "sv.a1.u04"
+   ]
   },
   {
    "id": "sv.a1.u06",
@@ -203,7 +307,19 @@
     "sv.a1.u06.l04",
     "sv.a1.u06.l05"
    ],
-   "sharedUnitId": "u.a1.06"
+   "sharedUnitId": "u.a1.06",
+   "exerciseIds": [
+    "sv.a1.gram.u06.ex01",
+    "sv.a1.gram.u06.ex02",
+    "sv.a1.gram.u06.ex03",
+    "sv.a1.gram.u06.ex04",
+    "sv.a1.u06.cloze.01"
+   ],
+   "recycleFrom": [
+    "sv.a1.u03",
+    "sv.a1.u04",
+    "sv.a1.u05"
+   ]
   },
   {
    "id": "sv.a1.u07",
@@ -233,7 +349,22 @@
     "sv.a1.u07.l04",
     "sv.a1.u07.l05"
    ],
-   "sharedUnitId": "u.a1.07"
+   "sharedUnitId": "u.a1.07",
+   "exerciseIds": [
+    "sv.a1.gram.u07.ex01",
+    "sv.a1.gram.u07.ex02",
+    "sv.a1.gram.u07.ex03",
+    "sv.a1.gram.u07.ex04",
+    "sv.a1.u07.cloze.01",
+    "sv.a1.u07.cloze.02",
+    "sv.a1.u07.cloze.03",
+    "sv.a1.u07.cloze.04"
+   ],
+   "recycleFrom": [
+    "sv.a1.u04",
+    "sv.a1.u05",
+    "sv.a1.u06"
+   ]
   },
   {
    "id": "sv.a1.u08",
@@ -263,7 +394,20 @@
     "sv.a1.u08.l04",
     "sv.a1.u08.l05"
    ],
-   "sharedUnitId": "u.a1.08"
+   "sharedUnitId": "u.a1.08",
+   "exerciseIds": [
+    "sv.a1.gram.u08.ex01",
+    "sv.a1.gram.u08.ex02",
+    "sv.a1.gram.u08.ex03",
+    "sv.a1.gram.u08.ex04",
+    "sv.a1.u08.cloze.01",
+    "sv.a1.u08.cloze.02"
+   ],
+   "recycleFrom": [
+    "sv.a1.u05",
+    "sv.a1.u06",
+    "sv.a1.u07"
+   ]
   },
   {
    "id": "sv.a1.u09",
@@ -293,7 +437,20 @@
     "sv.a1.u09.l04",
     "sv.a1.u09.l05"
    ],
-   "sharedUnitId": "u.a1.09"
+   "sharedUnitId": "u.a1.09",
+   "exerciseIds": [
+    "sv.a1.gram.u09.ex01",
+    "sv.a1.gram.u09.ex02",
+    "sv.a1.gram.u09.ex03",
+    "sv.a1.gram.u09.ex04",
+    "sv.a1.u09.cloze.01",
+    "sv.a1.u09.cloze.02"
+   ],
+   "recycleFrom": [
+    "sv.a1.u06",
+    "sv.a1.u07",
+    "sv.a1.u08"
+   ]
   },
   {
    "id": "sv.a1.u10",
@@ -323,7 +480,19 @@
     "sv.a1.u10.l04",
     "sv.a1.u10.l05"
    ],
-   "sharedUnitId": "u.a1.10"
+   "sharedUnitId": "u.a1.10",
+   "exerciseIds": [
+    "sv.a1.gram.u10.ex01",
+    "sv.a1.gram.u10.ex02",
+    "sv.a1.gram.u10.ex03",
+    "sv.a1.gram.u10.ex04",
+    "sv.a1.u10.cloze.01"
+   ],
+   "recycleFrom": [
+    "sv.a1.u07",
+    "sv.a1.u08",
+    "sv.a1.u09"
+   ]
   },
   {
    "id": "sv.a1.u11",
@@ -353,7 +522,19 @@
     "sv.a1.u11.l04",
     "sv.a1.u11.l05"
    ],
-   "sharedUnitId": "u.a1.11"
+   "sharedUnitId": "u.a1.11",
+   "exerciseIds": [
+    "sv.a1.gram.u11.ex01",
+    "sv.a1.gram.u11.ex02",
+    "sv.a1.gram.u11.ex03",
+    "sv.a1.gram.u11.ex04",
+    "sv.a1.u11.cloze.01"
+   ],
+   "recycleFrom": [
+    "sv.a1.u08",
+    "sv.a1.u09",
+    "sv.a1.u10"
+   ]
   },
   {
    "id": "sv.a1.u12",
@@ -374,7 +555,13 @@
     "sv.a1.u12.l01",
     "sv.a1.u12.l02"
    ],
-   "sharedUnitId": "u.a1.12"
+   "sharedUnitId": "u.a1.12",
+   "exerciseIds": [],
+   "recycleFrom": [
+    "sv.a1.u09",
+    "sv.a1.u10",
+    "sv.a1.u11"
+   ]
   }
  ],
  "lessons": [
@@ -438,7 +625,17 @@
     "en": "är, heter, bor"
    },
    "grammarId": "sv.a1.gram.vara_heta_bo",
-   "items": []
+   "items": [],
+   "exerciseIds": [
+    "sv.a1.gram.vara_heta_bo.ex01",
+    "sv.a1.gram.vara_heta_bo.ex02",
+    "sv.a1.gram.vara_heta_bo.ex03",
+    "sv.a1.gram.vara_heta_bo.ex04",
+    "sv.a1.gram.vara_heta_bo.ex05",
+    "sv.a1.gram.vara_heta_bo.ex06",
+    "sv.a1.gram.vara_heta_bo.ex07",
+    "sv.a1.gram.vara_heta_bo.ex08"
+   ]
   },
   {
    "id": "sv.a1.u01.l04",
@@ -568,7 +765,17 @@
     "en": "har, min and din"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.ha_min_din"
+   "grammarId": "sv.a1.gram.ha_min_din",
+   "exerciseIds": [
+    "sv.a1.gram.ha_min_din.ex01",
+    "sv.a1.gram.ha_min_din.ex02",
+    "sv.a1.gram.ha_min_din.ex03",
+    "sv.a1.gram.ha_min_din.ex04",
+    "sv.a1.gram.ha_min_din.ex05",
+    "sv.a1.gram.ha_min_din.ex06",
+    "sv.a1.gram.ha_min_din.ex07",
+    "sv.a1.gram.ha_min_din.ex08"
+   ]
   },
   {
    "id": "sv.a1.u02.l04",
@@ -696,7 +903,17 @@
     "en": "en or ett? The definite ending"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.en_ett"
+   "grammarId": "sv.a1.gram.en_ett",
+   "exerciseIds": [
+    "sv.a1.gram.en_ett.ex01",
+    "sv.a1.gram.en_ett.ex02",
+    "sv.a1.gram.en_ett.ex03",
+    "sv.a1.gram.en_ett.ex04",
+    "sv.a1.gram.en_ett.ex05",
+    "sv.a1.gram.en_ett.ex06",
+    "sv.a1.gram.en_ett.ex07",
+    "sv.a1.gram.en_ett.ex08"
+   ]
   },
   {
    "id": "sv.a1.u03.l04",
@@ -826,7 +1043,17 @@
     "en": "vilja ha and saying no"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.vilja_inte"
+   "grammarId": "sv.a1.gram.vilja_inte",
+   "exerciseIds": [
+    "sv.a1.gram.vilja_inte.ex01",
+    "sv.a1.gram.vilja_inte.ex02",
+    "sv.a1.gram.vilja_inte.ex03",
+    "sv.a1.gram.vilja_inte.ex04",
+    "sv.a1.gram.vilja_inte.ex05",
+    "sv.a1.gram.vilja_inte.ex06",
+    "sv.a1.gram.vilja_inte.ex07",
+    "sv.a1.gram.vilja_inte.ex08"
+   ]
   },
   {
    "id": "sv.a1.u04.l04",
@@ -942,7 +1169,13 @@
     "ar": "inga ولا inte؟ والأسعار"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u05"
+   "grammarId": "sv.a1.gram.u05",
+   "exerciseIds": [
+    "sv.a1.gram.u05.ex01",
+    "sv.a1.gram.u05.ex02",
+    "sv.a1.gram.u05.ex03",
+    "sv.a1.gram.u05.ex04"
+   ]
   },
   {
    "id": "sv.a1.u05.l04",
@@ -1024,7 +1257,13 @@
     "ar": "الفعل في المكان التاني والساعة"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u06"
+   "grammarId": "sv.a1.gram.u06",
+   "exerciseIds": [
+    "sv.a1.gram.u06.ex01",
+    "sv.a1.gram.u06.ex02",
+    "sv.a1.gram.u06.ex03",
+    "sv.a1.gram.u06.ex04"
+   ]
   },
   {
    "id": "sv.a1.u06.l04",
@@ -1107,7 +1346,13 @@
     "ar": "gärna وأفعال kan وvill"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u07"
+   "grammarId": "sv.a1.gram.u07",
+   "exerciseIds": [
+    "sv.a1.gram.u07.ex01",
+    "sv.a1.gram.u07.ex02",
+    "sv.a1.gram.u07.ex03",
+    "sv.a1.gram.u07.ex04"
+   ]
   },
   {
    "id": "sv.a1.u07.l04",
@@ -1192,7 +1437,13 @@
     "ar": "الحاجة فين: ligger، وصيغة الأمر"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u08"
+   "grammarId": "sv.a1.gram.u08",
+   "exerciseIds": [
+    "sv.a1.gram.u08.ex01",
+    "sv.a1.gram.u08.ex02",
+    "sv.a1.gram.u08.ex03",
+    "sv.a1.gram.u08.ex04"
+   ]
   },
   {
    "id": "sv.a1.u08.l04",
@@ -1276,7 +1527,13 @@
     "ar": "måste وåka والمستقبل بـ ska"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u09"
+   "grammarId": "sv.a1.gram.u09",
+   "exerciseIds": [
+    "sv.a1.gram.u09.ex01",
+    "sv.a1.gram.u09.ex02",
+    "sv.a1.gram.u09.ex03",
+    "sv.a1.gram.u09.ex04"
+   ]
   },
   {
    "id": "sv.a1.u09.l04",
@@ -1361,7 +1618,13 @@
     "ar": "ha ont i وborde وضماير المفعول"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u10"
+   "grammarId": "sv.a1.gram.u10",
+   "exerciseIds": [
+    "sv.a1.gram.u10.ex01",
+    "sv.a1.gram.u10.ex02",
+    "sv.a1.gram.u10.ex03",
+    "sv.a1.gram.u10.ex04"
+   ]
   },
   {
    "id": "sv.a1.u10.l04",
@@ -1444,7 +1707,13 @@
     "ar": "الماضي والتام: arbetade وhar skrivit"
    },
    "items": [],
-   "grammarId": "sv.a1.gram.u11"
+   "grammarId": "sv.a1.gram.u11",
+   "exerciseIds": [
+    "sv.a1.gram.u11.ex01",
+    "sv.a1.gram.u11.ex02",
+    "sv.a1.gram.u11.ex03",
+    "sv.a1.gram.u11.ex04"
+   ]
   },
   {
    "id": "sv.a1.u11.l04",
@@ -1555,7 +1824,8 @@
     "sv.a1.sent.s016"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hej.audio"
   },
   {
    "id": "sv.a1.vocab.hej_da",
@@ -1574,7 +1844,8 @@
     "sv.a1.sent.s016"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hej_da.audio"
   },
   {
    "id": "sv.a1.vocab.god_morgon",
@@ -1593,7 +1864,8 @@
     "sv.a1.sent.s009"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.god_morgon.audio"
   },
   {
    "id": "sv.a1.vocab.goddag",
@@ -1612,7 +1884,8 @@
     "sv.a1.sent.s018"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.goddag.audio"
   },
   {
    "id": "sv.a1.vocab.god_kvaell",
@@ -1631,7 +1904,8 @@
     "sv.a1.sent.s019"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.god_kvaell.audio"
   },
   {
    "id": "sv.a1.vocab.adjoe",
@@ -1650,7 +1924,8 @@
     "sv.a1.sent.s010"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.adjoe.audio"
   },
   {
    "id": "sv.a1.vocab.tack",
@@ -1671,7 +1946,8 @@
     "sv.a1.sent.s057"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tack.audio"
   },
   {
    "id": "sv.a1.vocab.snaella",
@@ -1690,7 +1966,8 @@
     "sv.a1.sent.s051"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.snaella.audio"
   },
   {
    "id": "sv.a1.vocab.ja",
@@ -1710,7 +1987,8 @@
     "sv.a1.sent.s034"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ja.audio"
   },
   {
    "id": "sv.a1.vocab.nej",
@@ -1729,7 +2007,8 @@
     "sv.a1.sent.s013"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.nej.audio"
   },
   {
    "id": "sv.a1.vocab.ursaekta",
@@ -1748,7 +2027,8 @@
     "sv.a1.sent.s011"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ursaekta.audio"
   },
   {
    "id": "sv.a1.vocab.bra",
@@ -1767,7 +2047,8 @@
     "sv.a1.sent.s008"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.bra.audio"
   },
   {
    "id": "sv.a1.vocab.namn",
@@ -1786,7 +2067,8 @@
     "sv.a1.sent.s014"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.namn.audio"
   },
   {
    "id": "sv.a1.vocab.heta",
@@ -1807,7 +2089,8 @@
     "sv.a1.sent.s003"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.heta.audio"
   },
   {
    "id": "sv.a1.vocab.vara",
@@ -1828,7 +2111,8 @@
     "sv.a1.sent.s013"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vara.audio"
   },
   {
    "id": "sv.a1.vocab.komma",
@@ -1849,7 +2133,8 @@
     "sv.a1.sent.s025"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.komma.audio"
   },
   {
    "id": "sv.a1.vocab.fran",
@@ -1869,7 +2154,8 @@
     "sv.a1.sent.s025"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fran.audio"
   },
   {
    "id": "sv.a1.vocab.bo",
@@ -1889,7 +2175,8 @@
     "sv.a1.sent.s037"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.bo.audio"
   },
   {
    "id": "sv.a1.vocab.i",
@@ -1910,7 +2197,8 @@
     "sv.a1.sent.s016"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.i.audio"
   },
   {
    "id": "sv.a1.vocab.jag",
@@ -1931,7 +2219,8 @@
     "sv.a1.sent.s006"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.jag.audio"
   },
   {
    "id": "sv.a1.vocab.du",
@@ -1952,7 +2241,8 @@
     "sv.a1.sent.s008"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.du.audio"
   },
   {
    "id": "sv.a1.vocab.ni",
@@ -1973,7 +2263,8 @@
     "sv.a1.sent.s011"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ni.audio"
   },
   {
    "id": "sv.a1.vocab.hur",
@@ -1994,7 +2285,8 @@
     "sv.a1.sent.s028"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hur.audio"
   },
   {
    "id": "sv.a1.vocab.varifran",
@@ -2013,7 +2305,8 @@
     "sv.a1.sent.s005"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.varifran.audio"
   },
   {
    "id": "sv.a1.vocab.land",
@@ -2032,7 +2325,8 @@
     "sv.a1.sent.s020"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.land.audio"
   },
   {
    "id": "sv.a1.vocab.stad",
@@ -2051,7 +2345,8 @@
     "sv.a1.sent.s015"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.stad.audio"
   },
   {
    "id": "sv.a1.vocab.familj",
@@ -2070,7 +2365,8 @@
     "sv.a1.sent.s021"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.familj.audio"
   },
   {
    "id": "sv.a1.vocab.mamma",
@@ -2089,7 +2385,8 @@
     "sv.a1.sent.s023"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.mamma.audio"
   },
   {
    "id": "sv.a1.vocab.pappa",
@@ -2108,7 +2405,8 @@
     "sv.a1.sent.s025"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.pappa.audio"
   },
   {
    "id": "sv.a1.vocab.bror",
@@ -2129,7 +2427,8 @@
     "sv.a1.sent.s040"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.bror.audio"
   },
   {
    "id": "sv.a1.vocab.syster",
@@ -2148,7 +2447,8 @@
     "sv.a1.sent.s026"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.syster.audio"
   },
   {
    "id": "sv.a1.vocab.barn",
@@ -2169,7 +2469,8 @@
     "sv.a1.sent.s034"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.barn.audio"
   },
   {
    "id": "sv.a1.vocab.ha",
@@ -2190,7 +2491,8 @@
     "sv.a1.sent.s026"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ha.audio"
   },
   {
    "id": "sv.a1.vocab.ett",
@@ -2211,7 +2513,8 @@
     "sv.a1.sent.s026"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ett.audio"
   },
   {
    "id": "sv.a1.vocab.tva",
@@ -2232,7 +2535,8 @@
     "sv.a1.sent.s034"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tva.audio"
   },
   {
    "id": "sv.a1.vocab.tre",
@@ -2253,7 +2557,8 @@
     "sv.a1.sent.s045"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tre.audio"
   },
   {
    "id": "sv.a1.vocab.fyra",
@@ -2272,7 +2577,8 @@
     "sv.a1.sent.s039"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fyra.audio"
   },
   {
    "id": "sv.a1.vocab.fem",
@@ -2291,7 +2597,8 @@
     "sv.a1.sent.s032"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fem.audio"
   },
   {
    "id": "sv.a1.vocab.sex",
@@ -2310,7 +2617,8 @@
     "sv.a1.sent.s040"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sex.audio"
   },
   {
    "id": "sv.a1.vocab.sju",
@@ -2329,7 +2637,8 @@
     "sv.a1.sent.s038"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sju.audio"
   },
   {
    "id": "sv.a1.vocab.atta",
@@ -2349,7 +2658,8 @@
     "sv.a1.sent.s038"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.atta.audio"
   },
   {
    "id": "sv.a1.vocab.nio",
@@ -2368,7 +2678,8 @@
     "sv.a1.sent.s038"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.nio.audio"
   },
   {
    "id": "sv.a1.vocab.tio",
@@ -2387,7 +2698,8 @@
     "sv.a1.sent.s038"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tio.audio"
   },
   {
    "id": "sv.a1.vocab.tjugo",
@@ -2406,7 +2718,8 @@
     "sv.a1.sent.s029"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tjugo.audio"
   },
   {
    "id": "sv.a1.vocab.gammal",
@@ -2427,7 +2740,8 @@
     "sv.a1.sent.s032"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.gammal.audio"
   },
   {
    "id": "sv.a1.vocab.ar",
@@ -2448,7 +2762,8 @@
     "sv.a1.sent.s039"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ar.audio"
   },
   {
    "id": "sv.a1.vocab.son",
@@ -2467,7 +2782,8 @@
     "sv.a1.sent.s030"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.son.audio"
   },
   {
    "id": "sv.a1.vocab.dotter",
@@ -2486,7 +2802,8 @@
     "sv.a1.sent.s032"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.dotter.audio"
   },
   {
    "id": "sv.a1.vocab.gift",
@@ -2505,7 +2822,8 @@
     "sv.a1.sent.s033"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.gift.audio"
   },
   {
    "id": "sv.a1.vocab.hur_manga",
@@ -2525,7 +2843,8 @@
     "sv.a1.sent.s044"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hur_manga.audio"
   },
   {
    "id": "sv.a1.vocab.hus",
@@ -2544,7 +2863,8 @@
     "sv.a1.sent.s042"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hus.audio"
   },
   {
    "id": "sv.a1.vocab.laegenhet",
@@ -2565,7 +2885,8 @@
     "sv.a1.sent.s045"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laegenhet.audio"
   },
   {
    "id": "sv.a1.vocab.rum",
@@ -2585,7 +2906,8 @@
     "sv.a1.sent.s045"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.rum.audio"
   },
   {
    "id": "sv.a1.vocab.koek",
@@ -2604,7 +2926,8 @@
     "sv.a1.sent.s043"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.koek.audio"
   },
   {
    "id": "sv.a1.vocab.badrum",
@@ -2624,7 +2947,8 @@
     "sv.a1.sent.s054"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.badrum.audio"
   },
   {
    "id": "sv.a1.vocab.sovrum",
@@ -2643,7 +2967,8 @@
     "sv.a1.sent.s048"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sovrum.audio"
   },
   {
    "id": "sv.a1.vocab.vardagsrum",
@@ -2662,7 +2987,8 @@
     "sv.a1.sent.s053"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vardagsrum.audio"
   },
   {
    "id": "sv.a1.vocab.balkong",
@@ -2681,7 +3007,8 @@
     "sv.a1.sent.s045"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.balkong.audio"
   },
   {
    "id": "sv.a1.vocab.traedgard",
@@ -2701,7 +3028,8 @@
     "sv.a1.sent.s055"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.traedgard.audio"
   },
   {
    "id": "sv.a1.vocab.stor",
@@ -2722,7 +3050,8 @@
     "sv.a1.sent.s056"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.stor.audio"
   },
   {
    "id": "sv.a1.vocab.liten",
@@ -2742,7 +3071,8 @@
     "sv.a1.sent.s054"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.liten.audio"
   },
   {
    "id": "sv.a1.vocab.fin",
@@ -2762,7 +3092,8 @@
     "sv.a1.sent.s047"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fin.audio"
   },
   {
    "id": "sv.a1.vocab.bord",
@@ -2781,7 +3112,8 @@
     "sv.a1.sent.s047"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.bord.audio"
   },
   {
    "id": "sv.a1.vocab.stol",
@@ -2800,7 +3132,8 @@
     "sv.a1.sent.s050"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.stol.audio"
   },
   {
    "id": "sv.a1.vocab.saeng",
@@ -2819,7 +3152,8 @@
     "sv.a1.sent.s048"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.saeng.audio"
   },
   {
    "id": "sv.a1.vocab.soffa",
@@ -2838,7 +3172,8 @@
     "sv.a1.sent.s046"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.soffa.audio"
   },
   {
    "id": "sv.a1.vocab.garderob",
@@ -2858,7 +3193,8 @@
     "sv.a1.sent.s056"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.garderob.audio"
   },
   {
    "id": "sv.a1.vocab.lampa",
@@ -2877,7 +3213,8 @@
     "sv.a1.sent.s049"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.lampa.audio"
   },
   {
    "id": "sv.a1.vocab.foenster",
@@ -2896,7 +3233,8 @@
     "sv.a1.sent.s051"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.foenster.audio"
   },
   {
    "id": "sv.a1.vocab.doerr",
@@ -2915,7 +3253,8 @@
     "sv.a1.sent.s052"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.doerr.audio"
   },
   {
    "id": "sv.a1.vocab.ny",
@@ -2935,7 +3274,8 @@
     "sv.a1.sent.s056"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ny.audio"
   },
   {
    "id": "sv.a1.vocab.dyr",
@@ -2954,7 +3294,8 @@
     "sv.a1.sent.s049"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.dyr.audio"
   },
   {
    "id": "sv.a1.vocab.billig",
@@ -2973,7 +3314,8 @@
     "sv.a1.sent.s050"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.billig.audio"
   },
   {
    "id": "sv.a1.vocab.ljus",
@@ -2992,7 +3334,8 @@
     "sv.a1.sent.s043"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ljus.audio"
   },
   {
    "id": "sv.a1.vocab.broed",
@@ -3011,7 +3354,8 @@
     "sv.a1.sent.s058"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.broed.audio"
   },
   {
    "id": "sv.a1.vocab.fralla",
@@ -3030,7 +3374,8 @@
     "sv.a1.sent.s072"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fralla.audio"
   },
   {
    "id": "sv.a1.vocab.ost",
@@ -3049,7 +3394,8 @@
     "sv.a1.sent.s058"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ost.audio"
   },
   {
    "id": "sv.a1.vocab.korv",
@@ -3068,7 +3414,8 @@
     "sv.a1.sent.s068"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.korv.audio"
   },
   {
    "id": "sv.a1.vocab.aegg",
@@ -3087,7 +3434,8 @@
     "sv.a1.sent.s071"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.aegg.audio"
   },
   {
    "id": "sv.a1.vocab.aepple",
@@ -3106,7 +3454,8 @@
     "sv.a1.sent.s064"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.aepple.audio"
   },
   {
    "id": "sv.a1.vocab.koett",
@@ -3125,7 +3474,8 @@
     "sv.a1.sent.s062"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.koett.audio"
   },
   {
    "id": "sv.a1.vocab.fisk",
@@ -3144,7 +3494,8 @@
     "sv.a1.sent.s063"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fisk.audio"
   },
   {
    "id": "sv.a1.vocab.groensaker",
@@ -3163,7 +3514,8 @@
     "sv.a1.sent.s065"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.groensaker.audio"
   },
   {
    "id": "sv.a1.vocab.frukt",
@@ -3182,7 +3534,8 @@
     "sv.a1.sent.s070"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.frukt.audio"
   },
   {
    "id": "sv.a1.vocab.ris",
@@ -3201,7 +3554,8 @@
     "sv.a1.sent.s065"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ris.audio"
   },
   {
    "id": "sv.a1.vocab.potatis",
@@ -3220,7 +3574,8 @@
     "sv.a1.sent.s068"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.potatis.audio"
   },
   {
    "id": "sv.a1.vocab.vatten",
@@ -3239,7 +3594,8 @@
     "sv.a1.sent.s067"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vatten.audio"
   },
   {
    "id": "sv.a1.vocab.kaffe",
@@ -3259,7 +3615,8 @@
     "sv.a1.sent.s059"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kaffe.audio"
   },
   {
    "id": "sv.a1.vocab.te",
@@ -3278,7 +3635,8 @@
     "sv.a1.sent.s059"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.te.audio"
   },
   {
    "id": "sv.a1.vocab.mjoelk",
@@ -3297,7 +3655,8 @@
     "sv.a1.sent.s066"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.mjoelk.audio"
   },
   {
    "id": "sv.a1.vocab.juice",
@@ -3316,7 +3675,8 @@
     "sv.a1.sent.s067"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.juice.audio"
   },
   {
    "id": "sv.a1.vocab.aeta",
@@ -3337,7 +3697,8 @@
     "sv.a1.sent.s068"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.aeta.audio"
   },
   {
    "id": "sv.a1.vocab.dricka",
@@ -3357,7 +3718,8 @@
     "sv.a1.sent.s066"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.dricka.audio"
   },
   {
    "id": "sv.a1.vocab.vilja",
@@ -3378,7 +3740,8 @@
     "sv.a1.sent.s071"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vilja.audio"
   },
   {
    "id": "sv.a1.vocab.frukost",
@@ -3397,7 +3760,8 @@
     "sv.a1.sent.s058"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.frukost.audio"
   },
   {
    "id": "sv.a1.vocab.lunch",
@@ -3416,7 +3780,8 @@
     "sv.a1.sent.s065"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.lunch.audio"
   },
   {
    "id": "sv.a1.vocab.middag",
@@ -3435,7 +3800,8 @@
     "sv.a1.sent.s069"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.middag.audio"
   },
   {
    "id": "sv.a1.vocab.god",
@@ -3456,7 +3822,8 @@
     "sv.a1.sent.s063"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.god.audio"
   },
   {
    "id": "sv.a1.vocab.hungrig",
@@ -3475,7 +3842,8 @@
     "sv.a1.sent.s060"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.hungrig.audio"
   },
   {
    "id": "sv.a1.vocab.toerstig",
@@ -3494,7 +3862,8 @@
     "sv.a1.sent.s061"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.toerstig.audio"
   },
   {
    "id": "sv.a1.vocab.affaer",
@@ -3511,7 +3880,8 @@
    "conceptId": "c.a1.shop",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.affaer.audio"
   },
   {
    "id": "sv.a1.vocab.stormarknad",
@@ -3528,7 +3898,8 @@
    "conceptId": "c.a1.supermarket",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.stormarknad.audio"
   },
   {
    "id": "sv.a1.vocab.pengar",
@@ -3547,7 +3918,8 @@
     "sv.a1.sent.u05_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.pengar.audio"
   },
   {
    "id": "sv.a1.vocab.pris",
@@ -3564,7 +3936,8 @@
    "conceptId": "c.a1.price",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.pris.audio"
   },
   {
    "id": "sv.a1.vocab.euro",
@@ -3583,7 +3956,8 @@
     "sv.a1.sent.u05_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.euro.audio"
   },
   {
    "id": "sv.a1.vocab.koepa",
@@ -3600,7 +3974,8 @@
    "conceptId": "c.a1.buy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.koepa.audio"
   },
   {
    "id": "sv.a1.vocab.betala",
@@ -3619,7 +3994,8 @@
     "sv.a1.sent.u05_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.betala.audio"
   },
   {
    "id": "sv.a1.vocab.kosta",
@@ -3639,7 +4015,8 @@
     "sv.a1.sent.u05_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kosta.audio"
   },
   {
    "id": "sv.a1.vocab.skjorta",
@@ -3658,7 +4035,8 @@
     "sv.a1.sent.u05_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.skjorta.audio"
   },
   {
    "id": "sv.a1.vocab.vaeska",
@@ -3675,7 +4053,8 @@
    "conceptId": "c.a1.bag",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vaeska.audio"
   },
   {
    "id": "sv.a1.vocab.stiga_upp",
@@ -3692,7 +4071,8 @@
    "conceptId": "c.a1.get_up",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.stiga_upp.audio"
   },
   {
    "id": "sv.a1.vocab.sova",
@@ -3711,7 +4091,8 @@
     "sv.a1.sent.u06_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sova.audio"
   },
   {
    "id": "sv.a1.vocab.arbeta",
@@ -3730,7 +4111,8 @@
     "sv.a1.sent.u06_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.arbeta.audio"
   },
   {
    "id": "sv.a1.vocab.morgon",
@@ -3747,7 +4129,8 @@
    "conceptId": "c.a1.morning",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.morgon.audio"
   },
   {
    "id": "sv.a1.vocab.kvaell",
@@ -3766,7 +4149,8 @@
     "sv.a1.sent.u06_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kvaell.audio"
   },
   {
    "id": "sv.a1.vocab.alltid",
@@ -3783,7 +4167,8 @@
    "conceptId": "c.a1.always",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.alltid.audio"
   },
   {
    "id": "sv.a1.vocab.ofta",
@@ -3802,7 +4187,8 @@
     "sv.a1.sent.u06_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ofta.audio"
   },
   {
    "id": "sv.a1.vocab.sent",
@@ -3821,7 +4207,8 @@
     "sv.a1.sent.u06_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sent.audio"
   },
   {
    "id": "sv.a1.vocab.spela",
@@ -3840,7 +4227,8 @@
     "sv.a1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.spela.audio"
   },
   {
    "id": "sv.a1.vocab.laesa",
@@ -3859,7 +4247,8 @@
     "sv.a1.sent.u07_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laesa.audio"
   },
   {
    "id": "sv.a1.vocab.simma",
@@ -3878,7 +4267,8 @@
     "sv.a1.sent.u07_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.simma.audio"
   },
   {
    "id": "sv.a1.vocab.laga_mat",
@@ -3895,7 +4285,8 @@
    "conceptId": "c.a1.cook",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laga_mat.audio"
   },
   {
    "id": "sv.a1.vocab.fotboll",
@@ -3914,7 +4305,8 @@
     "sv.a1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.fotboll.audio"
   },
   {
    "id": "sv.a1.vocab.bok",
@@ -3933,7 +4325,8 @@
     "sv.a1.sent.u07_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.bok.audio"
   },
   {
    "id": "sv.a1.vocab.film",
@@ -3952,7 +4345,8 @@
     "sv.a1.sent.u07_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.film.audio"
   },
   {
    "id": "sv.a1.vocab.vaen",
@@ -3971,7 +4365,8 @@
     "sv.a1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.vaen.audio"
   },
   {
    "id": "sv.a1.vocab.helg",
@@ -3990,7 +4385,8 @@
     "sv.a1.sent.u07_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.helg.audio"
   },
   {
    "id": "sv.a1.vocab.kunna",
@@ -4007,7 +4403,8 @@
    "conceptId": "c.a1.can",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kunna.audio"
   },
   {
    "id": "sv.a1.vocab.gaerna",
@@ -4026,7 +4423,8 @@
     "sv.a1.sent.u07_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.gaerna.audio"
   },
   {
    "id": "sv.a1.vocab.gata",
@@ -4043,7 +4441,8 @@
    "conceptId": "c.a1.street",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.gata.audio"
   },
   {
    "id": "sv.a1.vocab.station",
@@ -4062,7 +4461,8 @@
     "sv.a1.sent.u08_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.station.audio"
   },
   {
    "id": "sv.a1.vocab.apotek",
@@ -4081,7 +4481,8 @@
     "sv.a1.sent.u08_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.apotek.audio"
   },
   {
    "id": "sv.a1.vocab.museum",
@@ -4098,7 +4499,8 @@
    "conceptId": "c.a1.museum",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.museum.audio"
   },
   {
    "id": "sv.a1.vocab.park",
@@ -4115,7 +4517,8 @@
    "conceptId": "c.a1.park",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.park.audio"
   },
   {
    "id": "sv.a1.vocab.till_vaenster",
@@ -4134,7 +4537,8 @@
     "sv.a1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.till_vaenster.audio"
   },
   {
    "id": "sv.a1.vocab.till_hoeger",
@@ -4151,7 +4555,8 @@
    "conceptId": "c.a1.right_dir",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.till_hoeger.audio"
   },
   {
    "id": "sv.a1.vocab.rakt_fram",
@@ -4170,7 +4575,8 @@
     "sv.a1.sent.u08_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.rakt_fram.audio"
   },
   {
    "id": "sv.a1.vocab.naera",
@@ -4189,7 +4595,8 @@
     "sv.a1.sent.u08_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.naera.audio"
   },
   {
    "id": "sv.a1.vocab.langt",
@@ -4208,7 +4615,8 @@
     "sv.a1.sent.u08_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.langt.audio"
   },
   {
    "id": "sv.a1.vocab.tag",
@@ -4227,7 +4635,8 @@
     "sv.a1.sent.u09_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.tag.audio"
   },
   {
    "id": "sv.a1.vocab.flygplan",
@@ -4244,7 +4653,8 @@
    "conceptId": "c.a1.plane",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.flygplan.audio"
   },
   {
    "id": "sv.a1.vocab.biljett",
@@ -4263,7 +4673,8 @@
     "sv.a1.sent.u09_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.biljett.audio"
   },
   {
    "id": "sv.a1.vocab.resvaeska",
@@ -4280,7 +4691,8 @@
    "conceptId": "c.a1.suitcase",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.resvaeska.audio"
   },
   {
    "id": "sv.a1.vocab.resa",
@@ -4297,7 +4709,8 @@
    "conceptId": "c.a1.travel",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.resa.audio"
   },
   {
    "id": "sv.a1.vocab.koera",
@@ -4314,7 +4727,8 @@
    "conceptId": "c.a1.drive",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.koera.audio"
   },
   {
    "id": "sv.a1.vocab.flyga",
@@ -4333,7 +4747,8 @@
     "sv.a1.sent.u09_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.flyga.audio"
   },
   {
    "id": "sv.a1.vocab.maste",
@@ -4352,7 +4767,8 @@
     "sv.a1.sent.u09_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.maste.audio"
   },
   {
    "id": "sv.a1.vocab.avgang",
@@ -4369,7 +4785,8 @@
    "conceptId": "c.a1.departure",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.avgang.audio"
   },
   {
    "id": "sv.a1.vocab.semester",
@@ -4388,7 +4805,8 @@
     "sv.a1.sent.u09_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.semester.audio"
   },
   {
    "id": "sv.a1.vocab.huvud",
@@ -4407,7 +4825,8 @@
     "sv.a1.sent.u10_01"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.huvud.audio"
   },
   {
    "id": "sv.a1.vocab.mage",
@@ -4424,7 +4843,8 @@
    "conceptId": "c.a1.belly",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.mage.audio"
   },
   {
    "id": "sv.a1.vocab.arm",
@@ -4441,7 +4861,8 @@
    "conceptId": "c.a1.arm",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.arm.audio"
   },
   {
    "id": "sv.a1.vocab.ben",
@@ -4458,7 +4879,8 @@
    "conceptId": "c.a1.leg",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.ben.audio"
   },
   {
    "id": "sv.a1.vocab.laekare",
@@ -4477,7 +4899,8 @@
     "sv.a1.sent.u10_03"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laekare.audio"
   },
   {
    "id": "sv.a1.vocab.laekemedel",
@@ -4496,7 +4919,8 @@
     "sv.a1.sent.u10_04"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laekemedel.audio"
   },
   {
    "id": "sv.a1.vocab.sjuk",
@@ -4515,7 +4939,8 @@
     "sv.a1.sent.u10_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.sjuk.audio"
   },
   {
    "id": "sv.a1.vocab.frisk",
@@ -4532,7 +4957,8 @@
    "conceptId": "c.a1.healthy",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.frisk.audio"
   },
   {
    "id": "sv.a1.vocab.goera_ont",
@@ -4549,7 +4975,8 @@
    "conceptId": "c.a1.hurt",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.goera_ont.audio"
   },
   {
    "id": "sv.a1.vocab.smaerta",
@@ -4566,7 +4993,8 @@
    "conceptId": "c.a1.pain",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.smaerta.audio"
   },
   {
    "id": "sv.a1.vocab.feber",
@@ -4585,7 +5013,8 @@
     "sv.a1.sent.u10_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.feber.audio"
   },
   {
    "id": "sv.a1.vocab.arbete",
@@ -4602,7 +5031,8 @@
    "conceptId": "c.a1.job",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.arbete.audio"
   },
   {
    "id": "sv.a1.vocab.kontor",
@@ -4619,7 +5049,8 @@
    "conceptId": "c.a1.office",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kontor.audio"
   },
   {
    "id": "sv.a1.vocab.kollega",
@@ -4638,7 +5069,8 @@
     "sv.a1.sent.u11_02"
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.kollega.audio"
   },
   {
    "id": "sv.a1.vocab.chef",
@@ -4655,7 +5087,8 @@
    "conceptId": "c.a1.boss",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.chef.audio"
   },
   {
    "id": "sv.a1.vocab.laerare",
@@ -4672,7 +5105,8 @@
    "conceptId": "c.a1.teacher",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.laerare.audio"
   },
   {
    "id": "sv.a1.vocab.student",
@@ -4689,7 +5123,8 @@
    "conceptId": "c.a1.student",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.student.audio"
   },
   {
    "id": "sv.a1.vocab.skriva",
@@ -4706,7 +5141,8 @@
    "conceptId": "c.a1.write",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.skriva.audio"
   },
   {
    "id": "sv.a1.vocab.goera",
@@ -4723,7 +5159,8 @@
    "conceptId": "c.a1.make_do",
    "sentenceIds": [],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.vocab.goera.audio"
   }
  ],
  "sentences": [
@@ -4736,7 +5173,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s001.audio"
   },
   {
    "id": "sv.a1.sent.s002",
@@ -4747,7 +5185,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s002.audio"
   },
   {
    "id": "sv.a1.sent.s003",
@@ -4758,7 +5197,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s003.audio"
   },
   {
    "id": "sv.a1.sent.s004",
@@ -4769,7 +5209,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s004.audio"
   },
   {
    "id": "sv.a1.sent.s005",
@@ -4780,7 +5221,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s005.audio"
   },
   {
    "id": "sv.a1.sent.s006",
@@ -4791,7 +5233,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s006.audio"
   },
   {
    "id": "sv.a1.sent.s007",
@@ -4802,7 +5245,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s007.audio"
   },
   {
    "id": "sv.a1.sent.s008",
@@ -4813,7 +5257,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s008.audio"
   },
   {
    "id": "sv.a1.sent.s009",
@@ -4824,7 +5269,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s009.audio"
   },
   {
    "id": "sv.a1.sent.s010",
@@ -4835,7 +5281,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s010.audio"
   },
   {
    "id": "sv.a1.sent.s011",
@@ -4846,7 +5293,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s011.audio"
   },
   {
    "id": "sv.a1.sent.s012",
@@ -4857,7 +5305,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s012.audio"
   },
   {
    "id": "sv.a1.sent.s013",
@@ -4868,7 +5317,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s013.audio"
   },
   {
    "id": "sv.a1.sent.s014",
@@ -4879,7 +5329,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s014.audio"
   },
   {
    "id": "sv.a1.sent.s015",
@@ -4890,7 +5341,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s015.audio"
   },
   {
    "id": "sv.a1.sent.s016",
@@ -4901,7 +5353,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s016.audio"
   },
   {
    "id": "sv.a1.sent.s017",
@@ -4912,7 +5365,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s017.audio"
   },
   {
    "id": "sv.a1.sent.s018",
@@ -4923,7 +5377,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s018.audio"
   },
   {
    "id": "sv.a1.sent.s019",
@@ -4934,7 +5389,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s019.audio"
   },
   {
    "id": "sv.a1.sent.s020",
@@ -4945,7 +5401,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s020.audio"
   },
   {
    "id": "sv.a1.sent.s021",
@@ -4956,7 +5413,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s021.audio"
   },
   {
    "id": "sv.a1.sent.s022",
@@ -4967,7 +5425,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s022.audio"
   },
   {
    "id": "sv.a1.sent.s023",
@@ -4978,7 +5437,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s023.audio"
   },
   {
    "id": "sv.a1.sent.s024",
@@ -4989,7 +5449,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s024.audio"
   },
   {
    "id": "sv.a1.sent.s025",
@@ -5000,7 +5461,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s025.audio"
   },
   {
    "id": "sv.a1.sent.s026",
@@ -5011,7 +5473,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s026.audio"
   },
   {
    "id": "sv.a1.sent.s027",
@@ -5022,7 +5485,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s027.audio"
   },
   {
    "id": "sv.a1.sent.s028",
@@ -5033,7 +5497,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s028.audio"
   },
   {
    "id": "sv.a1.sent.s029",
@@ -5044,7 +5509,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s029.audio"
   },
   {
    "id": "sv.a1.sent.s030",
@@ -5055,7 +5521,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s030.audio"
   },
   {
    "id": "sv.a1.sent.s031",
@@ -5066,7 +5533,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s031.audio"
   },
   {
    "id": "sv.a1.sent.s032",
@@ -5077,7 +5545,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s032.audio"
   },
   {
    "id": "sv.a1.sent.s033",
@@ -5088,7 +5557,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s033.audio"
   },
   {
    "id": "sv.a1.sent.s034",
@@ -5099,7 +5569,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s034.audio"
   },
   {
    "id": "sv.a1.sent.s035",
@@ -5110,7 +5581,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s035.audio"
   },
   {
    "id": "sv.a1.sent.s036",
@@ -5121,7 +5593,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s036.audio"
   },
   {
    "id": "sv.a1.sent.s037",
@@ -5132,7 +5605,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s037.audio"
   },
   {
    "id": "sv.a1.sent.s038",
@@ -5143,7 +5617,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s038.audio"
   },
   {
    "id": "sv.a1.sent.s039",
@@ -5154,7 +5629,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s039.audio"
   },
   {
    "id": "sv.a1.sent.s040",
@@ -5165,7 +5641,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s040.audio"
   },
   {
    "id": "sv.a1.sent.s041",
@@ -5176,7 +5653,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s041.audio"
   },
   {
    "id": "sv.a1.sent.s042",
@@ -5187,7 +5665,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s042.audio"
   },
   {
    "id": "sv.a1.sent.s043",
@@ -5198,7 +5677,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s043.audio"
   },
   {
    "id": "sv.a1.sent.s044",
@@ -5209,7 +5689,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s044.audio"
   },
   {
    "id": "sv.a1.sent.s045",
@@ -5220,7 +5701,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s045.audio"
   },
   {
    "id": "sv.a1.sent.s046",
@@ -5231,7 +5713,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s046.audio"
   },
   {
    "id": "sv.a1.sent.s047",
@@ -5242,7 +5725,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s047.audio"
   },
   {
    "id": "sv.a1.sent.s048",
@@ -5253,7 +5737,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s048.audio"
   },
   {
    "id": "sv.a1.sent.s049",
@@ -5264,7 +5749,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s049.audio"
   },
   {
    "id": "sv.a1.sent.s050",
@@ -5275,7 +5761,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s050.audio"
   },
   {
    "id": "sv.a1.sent.s051",
@@ -5286,7 +5773,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s051.audio"
   },
   {
    "id": "sv.a1.sent.s052",
@@ -5297,7 +5785,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s052.audio"
   },
   {
    "id": "sv.a1.sent.s053",
@@ -5308,7 +5797,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s053.audio"
   },
   {
    "id": "sv.a1.sent.s054",
@@ -5319,7 +5809,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s054.audio"
   },
   {
    "id": "sv.a1.sent.s055",
@@ -5330,7 +5821,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s055.audio"
   },
   {
    "id": "sv.a1.sent.s056",
@@ -5341,7 +5833,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s056.audio"
   },
   {
    "id": "sv.a1.sent.s057",
@@ -5352,7 +5845,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s057.audio"
   },
   {
    "id": "sv.a1.sent.s058",
@@ -5363,7 +5857,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s058.audio"
   },
   {
    "id": "sv.a1.sent.s059",
@@ -5374,7 +5869,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s059.audio"
   },
   {
    "id": "sv.a1.sent.s060",
@@ -5385,7 +5881,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s060.audio"
   },
   {
    "id": "sv.a1.sent.s061",
@@ -5396,7 +5893,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s061.audio"
   },
   {
    "id": "sv.a1.sent.s062",
@@ -5407,7 +5905,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s062.audio"
   },
   {
    "id": "sv.a1.sent.s063",
@@ -5418,7 +5917,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s063.audio"
   },
   {
    "id": "sv.a1.sent.s064",
@@ -5429,7 +5929,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s064.audio"
   },
   {
    "id": "sv.a1.sent.s065",
@@ -5440,7 +5941,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s065.audio"
   },
   {
    "id": "sv.a1.sent.s066",
@@ -5451,7 +5953,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s066.audio"
   },
   {
    "id": "sv.a1.sent.s067",
@@ -5462,7 +5965,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s067.audio"
   },
   {
    "id": "sv.a1.sent.s068",
@@ -5473,7 +5977,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s068.audio"
   },
   {
    "id": "sv.a1.sent.s069",
@@ -5484,7 +5989,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s069.audio"
   },
   {
    "id": "sv.a1.sent.s070",
@@ -5495,7 +6001,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s070.audio"
   },
   {
    "id": "sv.a1.sent.s071",
@@ -5506,7 +6013,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s071.audio"
   },
   {
    "id": "sv.a1.sent.s072",
@@ -5517,7 +6025,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.s072.audio"
   },
   {
    "id": "sv.a1.sent.u05_01",
@@ -5528,7 +6037,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u05_01.audio"
   },
   {
    "id": "sv.a1.sent.u05_02",
@@ -5539,7 +6049,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u05_02.audio"
   },
   {
    "id": "sv.a1.sent.u05_03",
@@ -5550,7 +6061,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u05_03.audio"
   },
   {
    "id": "sv.a1.sent.u05_04",
@@ -5561,7 +6073,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u05_04.audio"
   },
   {
    "id": "sv.a1.sent.u06_01",
@@ -5572,7 +6085,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u06_01.audio"
   },
   {
    "id": "sv.a1.sent.u06_02",
@@ -5583,7 +6097,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u06_02.audio"
   },
   {
    "id": "sv.a1.sent.u06_03",
@@ -5594,7 +6109,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u06_03.audio"
   },
   {
    "id": "sv.a1.sent.u06_04",
@@ -5605,7 +6121,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u06_04.audio"
   },
   {
    "id": "sv.a1.sent.u07_01",
@@ -5616,7 +6133,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u07_01.audio"
   },
   {
    "id": "sv.a1.sent.u07_02",
@@ -5627,7 +6145,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u07_02.audio"
   },
   {
    "id": "sv.a1.sent.u07_03",
@@ -5638,7 +6157,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u07_03.audio"
   },
   {
    "id": "sv.a1.sent.u07_04",
@@ -5649,7 +6169,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u07_04.audio"
   },
   {
    "id": "sv.a1.sent.u08_01",
@@ -5660,7 +6181,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u08_01.audio"
   },
   {
    "id": "sv.a1.sent.u08_02",
@@ -5671,7 +6193,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u08_02.audio"
   },
   {
    "id": "sv.a1.sent.u08_03",
@@ -5682,7 +6205,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u08_03.audio"
   },
   {
    "id": "sv.a1.sent.u08_04",
@@ -5693,7 +6217,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u08_04.audio"
   },
   {
    "id": "sv.a1.sent.u09_01",
@@ -5704,7 +6229,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u09_01.audio"
   },
   {
    "id": "sv.a1.sent.u09_02",
@@ -5715,7 +6241,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u09_02.audio"
   },
   {
    "id": "sv.a1.sent.u09_03",
@@ -5726,7 +6253,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u09_03.audio"
   },
   {
    "id": "sv.a1.sent.u09_04",
@@ -5737,7 +6265,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u09_04.audio"
   },
   {
    "id": "sv.a1.sent.u10_01",
@@ -5748,7 +6277,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u10_01.audio"
   },
   {
    "id": "sv.a1.sent.u10_02",
@@ -5759,7 +6289,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u10_02.audio"
   },
   {
    "id": "sv.a1.sent.u10_03",
@@ -5770,7 +6301,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u10_03.audio"
   },
   {
    "id": "sv.a1.sent.u10_04",
@@ -5781,7 +6313,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u10_04.audio"
   },
   {
    "id": "sv.a1.sent.u11_01",
@@ -5792,7 +6325,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u11_01.audio"
   },
   {
    "id": "sv.a1.sent.u11_02",
@@ -5803,7 +6337,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u11_02.audio"
   },
   {
    "id": "sv.a1.sent.u11_03",
@@ -5814,7 +6349,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u11_03.audio"
   },
   {
    "id": "sv.a1.sent.u11_04",
@@ -5825,7 +6361,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a1.sent.u11_04.audio"
   }
  ],
  "grammar": [
@@ -6749,7 +7286,9 @@
     }
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.text.sara.audio",
+   "wordCount": 39
   },
   {
    "id": "sv.a1.text.mias_familj",
@@ -6800,7 +7339,9 @@
     }
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.text.mias_familj.audio",
+   "wordCount": 44
   },
   {
    "id": "sv.a1.text.ny_lagenhet",
@@ -6852,7 +7393,9 @@
     }
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.text.ny_lagenhet.audio",
+   "wordCount": 58
   },
   {
    "id": "sv.a1.text.fika",
@@ -6904,7 +7447,9 @@
     }
    ],
    "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a1.text.fika.audio",
+   "wordCount": 61
   }
  ],
  "writingPrompts": [
@@ -7011,6 +7556,1108 @@
  "credits": [
   {
    "name": "3Lang original content",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex01",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Vad ___ du?",
+   "answer": "heter",
+   "base": "heta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex02",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Jag ___ från Egypten.",
+   "answer": "kommer",
+   "base": "komma",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex03",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Hon ___ i Stockholm.",
+   "answer": "bor",
+   "base": "bo",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex04",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Vi ___ från Sverige.",
+   "answer": "är",
+   "base": "vara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex05",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Varifrån ___ du?",
+   "answer": "kommer",
+   "base": "komma",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex06",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Jag ___ i Berlin.",
+   "answer": "bor",
+   "base": "bo",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex07",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Är ni herr Weber? – Ja, det ___ jag.",
+   "answer": "är",
+   "base": "vara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vara_heta_bo.ex08",
+   "lessonId": "sv.a1.u01.l03",
+   "unitId": "sv.a1.u01",
+   "type": "fill_blank",
+   "prompt": "Mina föräldrar ___ i Kairo.",
+   "answer": "bor",
+   "base": "bo",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.01",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "____, jag heter Anna.",
+   "answer": "Hej",
+   "base": "hej",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.02",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "Jag kommer ____ Egypten.",
+   "answer": "från",
+   "base": "från",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.03",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "____ kommer du?",
+   "answer": "Varifrån",
+   "base": "varifrån",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.04",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "____ bor i Berlin.",
+   "answer": "Jag",
+   "base": "jag",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.05",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "Bra, ____. Och du?",
+   "answer": "tack",
+   "base": "tack",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.06",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "Ja, det är ____.",
+   "answer": "jag",
+   "base": "jag",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u01.cloze.07",
+   "lessonId": "sv.a1.u01.l06",
+   "unitId": "sv.a1.u01",
+   "type": "cloze",
+   "prompt": "Mitt ____ är Lukas.",
+   "answer": "namn",
+   "base": "namn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex01",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "Jag ___ två bröder.",
+   "answer": "har",
+   "base": "ha",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex02",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "___ du barn?",
+   "answer": "Har",
+   "base": "ha",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex03",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "Hon ___ tre barn.",
+   "answer": "har",
+   "base": "ha",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex04",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "Det här är ___ familj. (my)",
+   "answer": "min",
+   "base": "min / mitt / mina",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex05",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "___ föräldrar bor i Kairo. (my)",
+   "answer": "Mina",
+   "base": "min / mitt / mina",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex06",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "Hur gammal ___ du?",
+   "answer": "är",
+   "base": "vara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex07",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "___ namn är Lukas. (my)",
+   "answer": "Mitt",
+   "base": "min / mitt / mina",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.ha_min_din.ex08",
+   "lessonId": "sv.a1.u02.l03",
+   "unitId": "sv.a1.u02",
+   "type": "fill_blank",
+   "prompt": "Det är ___ bror, eller hur? (your)",
+   "answer": "din",
+   "base": "din / ditt / dina",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.01",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Jag har ____ bröder.",
+   "answer": "två",
+   "base": "två",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.02",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Har du ____?",
+   "answer": "barn",
+   "base": "barn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.03",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Hur ____ är du?",
+   "answer": "gammal",
+   "base": "gammal",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.04",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Jag är ____ år gammal.",
+   "answer": "tjugo",
+   "base": "tjugo",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.05",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Hur många ____ har du?",
+   "answer": "barn",
+   "base": "barn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.06",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Är du ____?",
+   "answer": "gift",
+   "base": "gift",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.07",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "Hon har tre ____.",
+   "answer": "barn",
+   "base": "barn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u02.cloze.08",
+   "lessonId": "sv.a1.u02.l06",
+   "unitId": "sv.a1.u02",
+   "type": "cloze",
+   "prompt": "____, åtta, nio, tio!",
+   "answer": "Sju",
+   "base": "sju",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex01",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Det är ___ lampa.",
+   "answer": "en",
+   "base": "en / ett",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex02",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Det är ___ bord.",
+   "answer": "ett",
+   "base": "en / ett",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex03",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "___ är ny. (the sofa: en soffa)",
+   "answer": "Soffan",
+   "base": "en soffa",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex04",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "___ är stängd. (the door: en dörr)",
+   "answer": "Dörren",
+   "base": "en dörr",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex05",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Köket är ___. (stor)",
+   "answer": "stort",
+   "base": "stor",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex06",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Stolen är ___. (billig)",
+   "answer": "billig",
+   "base": "billig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex07",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Badrummet är mycket ___. (liten)",
+   "answer": "litet",
+   "base": "liten",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.en_ett.ex08",
+   "lessonId": "sv.a1.u03.l03",
+   "unitId": "sv.a1.u03",
+   "type": "fill_blank",
+   "prompt": "Lägenheten har tre ___. (rum)",
+   "answer": "rum",
+   "base": "ett rum",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.01",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "Min ____ är liten men fin.",
+   "answer": "lägenhet",
+   "base": "lägenhet",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.02",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "Huset har en ____.",
+   "answer": "trädgård",
+   "base": "trädgård",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.03",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "Lampan är ____.",
+   "answer": "dyr",
+   "base": "dyr",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u03.cloze.04",
+   "lessonId": "sv.a1.u03.l06",
+   "unitId": "sv.a1.u03",
+   "type": "cloze",
+   "prompt": "Stolen är ____.",
+   "answer": "billig",
+   "base": "billig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex01",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Jag skulle ___ ha en kaffe, tack.",
+   "answer": "vilja",
+   "base": "vilja",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex02",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "___ du ha ett äpple?",
+   "answer": "Vill",
+   "base": "vilja",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex03",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Hon ___ ha vatten.",
+   "answer": "vill",
+   "base": "vilja",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex04",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Jag äter ___ kött.",
+   "answer": "inte",
+   "base": "inte",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex05",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Jag är ___! (hungry)",
+   "answer": "hungrig",
+   "base": "hungrig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex06",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Är du ___? (thirsty)",
+   "answer": "törstig",
+   "base": "törstig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex07",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Barn ___ mycket mjölk.",
+   "answer": "dricker",
+   "base": "dricka",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.vilja_inte.ex08",
+   "lessonId": "sv.a1.u04.l03",
+   "unitId": "sv.a1.u04",
+   "type": "fill_blank",
+   "prompt": "Till frukost ___ jag bröd med ost.",
+   "answer": "äter",
+   "base": "äta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.01",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Jag skulle vilja ha en ____, tack.",
+   "answer": "kaffe",
+   "base": "kaffe",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.02",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Dricker du te eller ____?",
+   "answer": "kaffe",
+   "base": "kaffe",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.03",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Jag är ____!",
+   "answer": "hungrig",
+   "base": "hungrig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.04",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Är du ____?",
+   "answer": "törstig",
+   "base": "törstig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.05",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Jag äter inte ____.",
+   "answer": "kött",
+   "base": "kött",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.06",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Vill du ha ett ____?",
+   "answer": "äpple",
+   "base": "äpple",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u04.cloze.07",
+   "lessonId": "sv.a1.u04.l06",
+   "unitId": "sv.a1.u04",
+   "type": "cloze",
+   "prompt": "Ett ____ och en juice, tack.",
+   "answer": "vatten",
+   "base": "vatten",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u05.ex01",
+   "lessonId": "sv.a1.u05.l03",
+   "unitId": "sv.a1.u05",
+   "type": "fill_blank",
+   "prompt": "Jag har ___ pengar.",
+   "answer": "inga",
+   "base": "ingen / inget / inga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u05.ex02",
+   "lessonId": "sv.a1.u05.l03",
+   "unitId": "sv.a1.u05",
+   "type": "fill_blank",
+   "prompt": "Skjortan är ___ dyr.",
+   "answer": "inte",
+   "base": "inte / inga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u05.ex03",
+   "lessonId": "sv.a1.u05.l03",
+   "unitId": "sv.a1.u05",
+   "type": "fill_blank",
+   "prompt": "Hur mycket ___ väskan?",
+   "answer": "kostar",
+   "base": "kosta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u05.ex04",
+   "lessonId": "sv.a1.u05.l03",
+   "unitId": "sv.a1.u05",
+   "type": "fill_blank",
+   "prompt": "Det är ___ stormarknad här.",
+   "answer": "ingen",
+   "base": "ingen / inget",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u05.cloze.01",
+   "lessonId": "sv.a1.u05.l05",
+   "unitId": "sv.a1.u05",
+   "type": "cloze",
+   "prompt": "Skjortan kostar tjugo ____.",
+   "answer": "euro",
+   "base": "euro",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u05.cloze.02",
+   "lessonId": "sv.a1.u05.l05",
+   "unitId": "sv.a1.u05",
+   "type": "cloze",
+   "prompt": "Jag har inga ____.",
+   "answer": "pengar",
+   "base": "pengar",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u05.cloze.03",
+   "lessonId": "sv.a1.u05.l05",
+   "unitId": "sv.a1.u05",
+   "type": "cloze",
+   "prompt": "Kan jag ____ med kort?",
+   "answer": "betala",
+   "base": "betala",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u06.ex01",
+   "lessonId": "sv.a1.u06.l03",
+   "unitId": "sv.a1.u06",
+   "type": "fill_blank",
+   "prompt": "I dag ___ jag till fem. (arbeta)",
+   "answer": "arbetar",
+   "base": "arbeta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u06.ex02",
+   "lessonId": "sv.a1.u06.l03",
+   "unitId": "sv.a1.u06",
+   "type": "fill_blank",
+   "prompt": "Jag stiger ___ klockan sju.",
+   "answer": "upp",
+   "base": "stiga upp",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u06.ex03",
+   "lessonId": "sv.a1.u06.l03",
+   "unitId": "sv.a1.u06",
+   "type": "fill_blank",
+   "prompt": "Vad ___ klockan?",
+   "answer": "är",
+   "base": "vara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u06.ex04",
+   "lessonId": "sv.a1.u06.l03",
+   "unitId": "sv.a1.u06",
+   "type": "fill_blank",
+   "prompt": "På kvällen ___ jag ofta sent. (sova)",
+   "answer": "sover",
+   "base": "sova",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u06.cloze.01",
+   "lessonId": "sv.a1.u06.l05",
+   "unitId": "sv.a1.u06",
+   "type": "cloze",
+   "prompt": "På kvällen sover jag ____ sent.",
+   "answer": "ofta",
+   "base": "ofta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u07.ex01",
+   "lessonId": "sv.a1.u07.l03",
+   "unitId": "sv.a1.u07",
+   "type": "fill_blank",
+   "prompt": "Jag läser ___ böcker. (gladly)",
+   "answer": "gärna",
+   "base": "gärna",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u07.ex02",
+   "lessonId": "sv.a1.u07.l03",
+   "unitId": "sv.a1.u07",
+   "type": "fill_blank",
+   "prompt": "___ du simma? (can)",
+   "answer": "Kan",
+   "base": "kunna",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u07.ex03",
+   "lessonId": "sv.a1.u07.l03",
+   "unitId": "sv.a1.u07",
+   "type": "fill_blank",
+   "prompt": "Vi ___ se en film. (want)",
+   "answer": "vill",
+   "base": "vilja",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u07.ex04",
+   "lessonId": "sv.a1.u07.l03",
+   "unitId": "sv.a1.u07",
+   "type": "fill_blank",
+   "prompt": "På helgen ___ jag fotboll. (spela)",
+   "answer": "spelar",
+   "base": "spela",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.01",
+   "lessonId": "sv.a1.u07.l05",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "Jag läser ____ böcker.",
+   "answer": "gärna",
+   "base": "gärna",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.02",
+   "lessonId": "sv.a1.u07.l05",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "Kan du ____?",
+   "answer": "simma",
+   "base": "simma",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.03",
+   "lessonId": "sv.a1.u07.l05",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "På helgen spelar jag ____ med vänner.",
+   "answer": "fotboll",
+   "base": "fotboll",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u07.cloze.04",
+   "lessonId": "sv.a1.u07.l05",
+   "unitId": "sv.a1.u07",
+   "type": "cloze",
+   "prompt": "Vi vill se en ____.",
+   "answer": "film",
+   "base": "film",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u08.ex01",
+   "lessonId": "sv.a1.u08.l03",
+   "unitId": "sv.a1.u08",
+   "type": "fill_blank",
+   "prompt": "Var ___ stationen? (lie)",
+   "answer": "ligger",
+   "base": "ligga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u08.ex02",
+   "lessonId": "sv.a1.u08.l03",
+   "unitId": "sv.a1.u08",
+   "type": "fill_blank",
+   "prompt": "___ rakt fram! (go)",
+   "answer": "Gå",
+   "base": "gå",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u08.ex03",
+   "lessonId": "sv.a1.u08.l03",
+   "unitId": "sv.a1.u08",
+   "type": "fill_blank",
+   "prompt": "Apoteket ligger bredvid ___. (the bank)",
+   "answer": "banken",
+   "base": "en bank",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u08.ex04",
+   "lessonId": "sv.a1.u08.l03",
+   "unitId": "sv.a1.u08",
+   "type": "fill_blank",
+   "prompt": "Museet ligger ___ till höger. (turn: svänga)",
+   "answer": "sväng",
+   "base": "svänga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.01",
+   "lessonId": "sv.a1.u08.l05",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "Gå rakt fram och sedan ____.",
+   "answer": "till vänster",
+   "base": "till vänster",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u08.cloze.02",
+   "lessonId": "sv.a1.u08.l05",
+   "unitId": "sv.a1.u08",
+   "type": "cloze",
+   "prompt": "Ligger museet långt bort? Nej, det ligger ____.",
+   "answer": "nära",
+   "base": "nära",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u09.ex01",
+   "lessonId": "sv.a1.u09.l03",
+   "unitId": "sv.a1.u09",
+   "type": "fill_blank",
+   "prompt": "Vi ___ köpa en biljett. (must)",
+   "answer": "måste",
+   "base": "måste",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u09.ex02",
+   "lessonId": "sv.a1.u09.l03",
+   "unitId": "sv.a1.u09",
+   "type": "fill_blank",
+   "prompt": "Jag ___ tåg till jobbet.",
+   "answer": "åker",
+   "base": "åka",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u09.ex03",
+   "lessonId": "sv.a1.u09.l03",
+   "unitId": "sv.a1.u09",
+   "type": "fill_blank",
+   "prompt": "När ___ bussen?",
+   "answer": "går",
+   "base": "gå",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u09.ex04",
+   "lessonId": "sv.a1.u09.l03",
+   "unitId": "sv.a1.u09",
+   "type": "fill_blank",
+   "prompt": "I morgon ___ vi flyga. (plan)",
+   "answer": "ska",
+   "base": "ska",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.01",
+   "lessonId": "sv.a1.u09.l05",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
+   "prompt": "Jag åker ____ till jobbet.",
+   "answer": "tåg",
+   "base": "tåg",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u09.cloze.02",
+   "lessonId": "sv.a1.u09.l05",
+   "unitId": "sv.a1.u09",
+   "type": "cloze",
+   "prompt": "Vi måste köpa en ____.",
+   "answer": "biljett",
+   "base": "biljett",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u10.ex01",
+   "lessonId": "sv.a1.u10.l03",
+   "unitId": "sv.a1.u10",
+   "type": "fill_blank",
+   "prompt": "Jag har ont ___ huvudet.",
+   "answer": "i",
+   "base": "i",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u10.ex02",
+   "lessonId": "sv.a1.u10.l03",
+   "unitId": "sv.a1.u10",
+   "type": "fill_blank",
+   "prompt": "Du ___ gå till läkaren. (should)",
+   "answer": "borde",
+   "base": "borde",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u10.ex03",
+   "lessonId": "sv.a1.u10.l03",
+   "unitId": "sv.a1.u10",
+   "type": "fill_blank",
+   "prompt": "Kan du hjälpa ___? (me)",
+   "answer": "mig",
+   "base": "jag",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u10.ex04",
+   "lessonId": "sv.a1.u10.l03",
+   "unitId": "sv.a1.u10",
+   "type": "fill_blank",
+   "prompt": "Jag ser ___. (him)",
+   "answer": "honom",
+   "base": "han",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u10.cloze.01",
+   "lessonId": "sv.a1.u10.l05",
+   "unitId": "sv.a1.u10",
+   "type": "cloze",
+   "prompt": "Jag är ____ och har feber.",
+   "answer": "sjuk",
+   "base": "sjuk",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u11.ex01",
+   "lessonId": "sv.a1.u11.l03",
+   "unitId": "sv.a1.u11",
+   "type": "fill_blank",
+   "prompt": "I går ___ jag mycket. (arbeta, past)",
+   "answer": "arbetade",
+   "base": "arbeta",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u11.ex02",
+   "lessonId": "sv.a1.u11.l03",
+   "unitId": "sv.a1.u11",
+   "type": "fill_blank",
+   "prompt": "Min kollega har ___ ett mejl. (skriva)",
+   "answer": "skrivit",
+   "base": "skriva",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u11.ex03",
+   "lessonId": "sv.a1.u11.l03",
+   "unitId": "sv.a1.u11",
+   "type": "fill_blank",
+   "prompt": "Vad har du ___ i skolan? (göra)",
+   "answer": "gjort",
+   "base": "göra",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.gram.u11.ex04",
+   "lessonId": "sv.a1.u11.l03",
+   "unitId": "sv.a1.u11",
+   "type": "fill_blank",
+   "prompt": "___ lär du dig svenska? (why)",
+   "answer": "Varför",
+   "base": "varför",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a1.u11.cloze.01",
+   "lessonId": "sv.a1.u11.l05",
+   "unitId": "sv.a1.u11",
+   "type": "cloze",
+   "prompt": "Min ____ har skrivit ett mejl.",
+   "answer": "kollega",
+   "base": "kollega",
+   "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   }
  ]

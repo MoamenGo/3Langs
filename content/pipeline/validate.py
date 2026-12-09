@@ -45,6 +45,30 @@ def validate_level(data: dict) -> list[str]:
             errors.append(f"{w['id']}: missing translations {missing}")
     for t in data.get("texts", []):
         errors += [f"{t['id']}: unknown glossary word {g}" for g in t.get("glossary", []) if g not in ids["vocab"]]
+
+    # Practice items and the fields the printed book reads.
+    ex = {e["id"]: e for e in data.get("exercises", [])}
+    if len(ex) != len(data.get("exercises", [])):
+        errors.append("duplicate exercise id")
+    for e in data.get("exercises", []):
+        if e["lessonId"] not in ids["lessons"]:
+            errors.append(f"{e['id']}: unknown lesson {e['lessonId']}")
+        if not str(e.get("answer", "")).strip():
+            errors.append(f"{e['id']}: empty answer")
+    for l in data.get("lessons", []):
+        errors += [f"{l['id']}: unknown exercise {i}" for i in l.get("exerciseIds", []) if i not in ex]
+        errors += [f"{l['id']}: exercise {i} belongs to another lesson" for i in l.get("exerciseIds", [])
+                   if i in ex and ex[i]["lessonId"] != l["id"]]
+    for u in data.get("units", []):
+        errors += [f"{u['id']}: unknown exercise {i}" for i in u.get("exerciseIds", []) if i not in ex]
+        earlier = {x["id"] for x in data.get("units", []) if x["order"] < u["order"]}
+        errors += [f"{u['id']}: recycleFrom is not an earlier unit {i}" for i in u.get("recycleFrom", [])
+                   if i not in earlier]
+    audio = [a for k in ("vocab", "sentences", "texts") for r in data.get(k, []) for a in [r.get("audioId")] if a]
+    dup_audio = {a for a in audio if audio.count(a) > 1}
+    errors += [f"duplicate audioId {a}" for a in sorted(dup_audio)]
+    if not data.get("level", {}).get("book"):
+        errors.append("level.book: missing edition metadata the book prints")
     return errors
 
 
