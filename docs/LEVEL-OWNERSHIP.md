@@ -35,13 +35,16 @@ and exits non-zero when a level is under the floor.
 | level | words now | target | reading texts |
 |---|---|---|---|
 | A0 | 53 | 50 | 1 |
-| A1 | 663 | 650 | 10 (de), 9 (nl, sv) |
-| A2 | 305 | 670 | 1 |
-| B1 | 102 | 900 | 0 |
-| B2 | 100 | 900 | 0 |
-| C1 | 102 | 900 | 0 |
+| A1 | 663 | 650 | 9 |
+| A2 | 675 | 670 | 5 |
+| B1 | 676 | 660-700 | 5 |
+| B2 | 118 | 900 | 0 |
+| C1 | 107 | 900 | 0 |
 
-A1 and A2 targets come from the CEFR vocabulary lists: Goethe's Wortliste has
+The B1 target for this pass is 660-700 words per language: that is a realistic
+size for a B1 volume and it is what the three books were built to. The 900 in
+the table is the deepening target for a later pass, not a number this pass
+chased. A1 and A2 targets come from the CEFR vocabulary lists: Goethe's Wortliste has
 about 650 words for A1 and about 1300 cumulative for A2, so roughly 650 new
 words per level. The B2 and C1 targets are the project's own and provisional;
 the CEFR cumulative estimates for those levels are far higher, so they are a
@@ -70,7 +73,7 @@ them out of B1, B1 fell from 146 to 91 words, and app CI failed on the floor.
 The twenty rows were removed from A2 and B1 went back to 102. Under rule 1 those
 words are B1's, and A2 gets different words in the same fields.
 
-## B1 build plan (in progress)
+## B1 build plan (done)
 
 B1 carries 15 content units plus the review unit and has to reach 660-700 words
 per language. At the start of the B1 pass it held 101 words, about seven per
@@ -89,9 +92,41 @@ Order of work, so a half-finished level is still coherent:
 3. Five or more reading texts, the same texts in de, nl and sv.
 4. Review sheets, then the three volumes with --fit and the scaled-page check.
 
-State at this pass: 356 words per language (up from 101 at the start of the pass),
-45 sentences, no texts yet. Units u01-u08 now hold 21-24 new words each; u09-u15
-are still at the old seven or eight per unit. Remaining: about 300 words, roughly
-20 per unit across u09-u15 and a top-up on u02, u06 and u07 where the taught-lemma
-check dropped rows; sentences for every unit; five reading texts; review sheets;
-then the three volumes with --fit and the scaled-page check.
+State at the end of the pass: 676 words per language (u01-u15 hold 55, 45, 40,
+54, 60, 46, 40, 49, 48, 66, 30, 61, 25, 20, 37), 156 sentences, five reading
+texts in de, nl and sv, and 98 lessons. Each of the three volumes renders at 209
+pages; the fit pass scaled 25 pages in German, 13 in Dutch and 3 in Swedish.
+
+## Theme placement guard
+
+Every vocabulary row carries a `theme` field: the unit order it belongs to. The
+builder writes it from `THEME_OF` in `content/data/levels/b1.py`, a map from
+concept to unit order that also holds the overrides where a concept name
+misleads the theme classifier. `content/pipeline/validate.py` fails a row whose
+theme does not match the unit it sits in, the same way it already fails an
+exercise filed under the wrong lesson:
+
+    de.b1.vocab.xyz: theme 5 filed under unit de.b1.u09 (order 9)
+
+The guard is what stops the problem below from returning silently. A1 and A2
+were rebuilt after the guard existed and both pass it with no rows to fix.
+
+## Why the B1 vocabulary moved
+
+The first B1 pass wrote words unit by unit against the field map. That put
+environment words in u05 and society words in u10, but it also spread a long
+tail of words that belonged to neither into whatever unit was open. A theme
+check over the built pack found the mismatch, so every row was re-bucketed by
+theme: 122 rows that duplicated another row or overloaded their theme were
+dropped, seven more that collided with B2 or C1 lemmas were removed, and the
+sentences and the five reading texts moved with their words. Each unit now
+holds words from one theme, and each reading text sits in the unit whose words
+gloss it.
+
+## C1 at 107
+
+C1 holds 107 words, one below the 108 it held before this pass: seven rows it
+carried were also listed in B1, and B1 keeps them under rule 1. 107 is accepted
+for now and noted here rather than topped up in this pass. C1 gets its own pass
+on the same order of work as B1: vocabulary, sentences, texts, review sheets,
+then the volume with --fit.

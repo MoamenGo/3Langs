@@ -511,7 +511,7 @@ The report assesses the environmental impact of the project. | التقرير ب
        'more and more young people cycle to work. The outcome is clear: less traffic, less noise and more space for people.',
  'ar': 'في مدينتي الكلام كتير عن العربية. في رأيي معظم الناس في المدينة مش محتاجين عربية خاصة. أهم عامل هو المساحة: الجراجات بتكلف المدينة فلوس كتير، والهوا بيبقى أوحش. في حجة مضادة إن الأسر في '
        'الريف محتاجة عربية. ده صح، بس في المدينة فيه أتوبيسات وترامات وحارات دراجات. الاتجاه بيوضح إن الشباب بقوا بيروحوا الشغل بالعجلة. النتيجة واضحة: مرور أقل، دوشة أقل، ومساحة أكتر للناس.',
- 'glossary': ['waste_separation', 'damage_report', 'environment', 'nature', 'climate'],
+ 'glossary': ['environment', 'air_quality', 'pollution', 'green_area'],
  'questions': {'de': [('Was ist laut dem Text der wichtigste Faktor?', ['Der Preis', 'Der Platz', 'Die Geschwindigkeit'], 1),
                       ('Was sagt der Text über junge Leute?', ['Sie fahren mehr Auto', 'Sie fahren mit dem Rad', 'Sie fahren nur Bus'], 1),
                       ('Welches Gegenargument nennt der Text?', ['Familien auf dem Land brauchen ein Auto', 'Autos sind zu teuer', 'Busse sind zu langsam'], 0)],
@@ -1040,7 +1040,7 @@ My browser asks for the password every time I log in. | المتصفح بيطل�
        'Today I know: bureaucracy is slow, but with patience and clear copies it works.',
  'ar': 'لما عزلت الشقة الجديدة كنت محتاج إقامة. الموظف إداني استمارة وقال: آخر ميعاد تلات أسابيع. مليت الاستمارة بالليل ووديت كل الورق للجهة. بعد أسبوعين وصل جواب: ناقص مستند. اتضايقت، بس الست اللي '
        'على الشباك ساعدتني. في الآخر كله خد خمس أسابيع. النهاردة عارف إن البيروقراطية بطيئة، بس بالصبر والصور الواضحة بتشتغل.',
- 'glossary': ['bureaucracy', 'negotiation_opinion', 'tendency2', 'outcome'],
+ 'glossary': ['bureaucracy', 'entitlement', 'citizenship', 'transparency'],
  'questions': {'de': [('Was brauchte der Erzähler?', ['Eine Arbeitserlaubnis', 'Eine Aufenthaltserlaubnis', 'Ein Visum'], 1),
                       ('Wie lange war die Frist?', ['Zwei Wochen', 'Drei Wochen', 'Fünf Wochen'], 1),
                       ('Warum kam nach zwei Wochen ein Brief?', ['Ein Dokument fehlte', 'Der Antrag war zu spät', 'Das Formular war falsch'], 0)],
