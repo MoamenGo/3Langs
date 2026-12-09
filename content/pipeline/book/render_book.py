@@ -563,10 +563,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     <p class="ar" style="margin:0">{bi('الوحدة دي بتفتح باب الكلام عن نفسك: تحيّي، تعرّف نفسك، وتسأل غيرك. وكل كلمة فيها هترجع تاني في الوحدات 3 و6 و9، فمش مطلوب تحفظها من أول مرة.')}</p>
   </div>
 </div>
-<div class="box grey" style="margin-top:4mm">
-  <h3>قبل ما تبدأ</h3>
-  <p style="margin:0">{bi('محتاج تكون خلّصت وحدة الأصوات والحروف (A0)، وتعرف تقرا الحروف الألماني بصوت عالي. لو لأ، ابدأ من هناك.')}</p>
-</div>
 """
     pages.append(page(opener, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd", unitno=unit_label))
 
