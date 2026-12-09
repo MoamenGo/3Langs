@@ -38,8 +38,15 @@ and exits non-zero when a level is under the floor.
 | A1 | 663 | 650 | 9 |
 | A2 | 675 | 670 | 5 |
 | B1 | 676 | 660-700 | 5 |
-| B2 | 662 | 660-700 | 0 |
-| C1 | 107 | 900 | 0 |
+| B2 | 662 | 660-700 | 5 |
+| C1 | 104 | 900 | 0 |
+
+B2 is done for this pass at 662 words per language with five reading texts
+(units 1, 2, 3, 4 and 6) and a thirty-item mock exam in the review unit. C1
+sits at 104 after the rebuild: its own source list drops three rows to internal
+duplicates (`Fazit`, `Nachweis`, `hervorheben`), not to a collision with B2 -
+there is no B2/C1 lemma overlap in any of the three languages. It is above the
+floor of 100 and gets topped up in the C1 pass.
 
 The B1 target for this pass is 660-700 words per language: that is a realistic
 size for a B1 volume and it is what the three books were built to. The 900 in
