@@ -41,6 +41,13 @@ TYPE_AR = {
     "reading": "قراءة", "review": "مراجعة", "exam": "امتحان",
 }
 LANG_AR = {"de": "الألمانية", "nl": "الهولندية", "sv": "السويدية"}
+TARGET_AR = {"de": "الألماني", "nl": "الهولندي", "sv": "السويدي"}
+EX_LABEL = {"de": ("ÜBUNGEN", "AUFGABEN"), "nl": ("OEFENINGEN", "OPGAVEN"),
+            "sv": ("ÖVNINGAR", "UPPGIFTER")}
+CLOZE_LABEL = {"de": ("LÜCKEN", "SÄTZE"), "nl": ("GATEN", "ZINNEN"),
+               "sv": ("LUCKOR", "MENINGAR")}
+LISTEN_LABEL = {"de": ("HÖREN & DIKTAT", "SÄTZE"), "nl": ("LUISTEREN & DICTEE", "ZINNEN"),
+                "sv": ("LYSSNA & DIKTAT", "MENINGAR")}
 
 LATIN_LETTER = re.compile(r"[A-Za-z\u00C0-\u024F]")
 ARABIC_LETTER = re.compile(r"[\u0621-\u064A\u066E-\u06D3\u0671-\u06D5]")
@@ -292,15 +299,20 @@ def page(inner: str, folio: int | None = None, runhead: str = "", runhead_ar: bo
 
 def apply_zoom(pages: list[str], zooms: dict) -> list[str]:
     """Shrink the type area of individual pages that would otherwise run past the
-    bottom margin. zoom scales every length inside .inner, so the box is widened by
-    the same factor to keep the live area on the same grid."""
+    bottom margin. A transform scales every length inside .inner, so the box is
+    widened by the same factor to keep the live area on the same grid."""
     out = []
     for i, pg in enumerate(pages, 1):
         z = float(zooms.get(str(i), 1.0))
         if z != 1.0:
+            # a transform keeps the live area on the same grid without the
+            # clipping Chrome applies to a zoomed box (its clip region is
+            # computed against the unzoomed box, which cut the start of long
+            # lines on shrunk pages)
             pg = pg.replace(
                 '<div class="inner">',
-                f'<div class="inner" style="zoom:{z};width:calc(100% / {z});height:calc(100% / {z})">',
+                f'<div class="inner" style="transform:scale({z});transform-origin:top left;'
+                f'width:calc(100% / {z});height:calc(100% / {z})">',
                 1)
         out.append(pg)
     return out
@@ -527,15 +539,23 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
               '<span class="die">die</span> · <span class="das">das</span></span></div>')
 
     def vocab_table(rows, start):
-        out = ['<table class="vt"><tr><th style="width:9mm"></th><th style="width:50mm">الألماني</th>'
+        # the target column and the sister column both follow the volume's
+        # language, otherwise the Dutch and Swedish books label their own words
+        # "German" and repeat them in the sister column
+        others = [x for x in ("de", "nl", "sv") if x != lang]
+        sister_head = {"de": "بالهولندي والسويدي", "nl": "بالألماني والسويدي",
+                       "sv": "بالألماني والهولندي"}[lang]
+        out = ['<table class="vt"><tr><th style="width:9mm"></th>'
+               f'<th style="width:50mm">{TARGET_AR[lang]}</th>'
                '<th style="width:42mm">العربية</th><th style="width:13mm">النوع</th>'
-               '<th>بالهولندي والسويدي</th></tr>']
+               f'<th>{sister_head}</th></tr>']
         for n, w in enumerate(rows, start):
             sib = sister_map.get(w.get("conceptId") or "", {})
+            sis = "<br>".join(f'{x.upper()} {e(sib.get(x, "—"))}' for x in others)
             out.append(f'<tr><td class="num">{n}</td><td>{word_display(w)}</td>'
                        f'<td class="mean">{bi(w["translations"]["ar"])}</td>'
                        f'<td class="pos">{e(POS_AR.get(w["pos"], w["pos"]))}</td>'
-                       f'<td class="sister">NL {e(sib.get("nl", "—"))}<br>SV {e(sib.get("sv", "—"))}</td></tr>')
+                       f'<td class="sister">{sis}</td></tr>')
         out.append("</table>")
         return "".join(out)
 
@@ -625,7 +645,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     practice = f"""
 <div class="kicker">تمارين الوحدة</div>
 <h1 class="ar-h">جرّب بنفسك</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">ÜBUNGEN · {len(ex_items)} AUFGABEN</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{EX_LABEL[lang][0]} · {len(ex_items)} {EX_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:3mm">كمّل الفراغ بالتصريف الصح. حلّها بالقلم الأول، وبعدين
 راجع الإجابات في مفاتيح الإجابات في آخر الكتاب. التمارين دي نفسها موجودة في التطبيق وبتتصحح لوحدها.</p>
 <div class="ex">{ex}</div>
@@ -652,7 +672,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         practice2 = f"""
 <div class="kicker">تمارين الوحدة · 2</div>
 <h1 class="ar-h">كمّل الجملة</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">LÜCKEN · {len(cloze_items)} SÄTZE</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{CLOZE_LABEL[lang][0]} · {len(cloze_items)} {CLOZE_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:4mm">{bi('الجمل دي من الوحدة نفسها. كمّل الكلمة الناقصة من غير ما ترجع للصفحة اللي فاتت، وبعدين صحّح من مفاتيح الإجابات.')}</p>
 <div class="ex">{cz}</div>
 <div class="box" style="margin-top:5mm">
@@ -673,7 +693,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     listening = f"""
 <div class="kicker">استماع وإملاء</div>
 <h1 class="ar-h">اسمع واكتب</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">HÖREN &amp; DIKTAT · {len(sentences)} SÄTZE</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{LISTEN_LABEL[lang][0]} · {len(sentences)} {LISTEN_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:3mm">الجمل دي موجودة بالصوت في التطبيق. اسمع الجملة مرة كاملة،
 وبعدين مرة تانية واكتب اللي سمعته على السطر اللي تحتها. صحّح من الجدول اللي جنبك بعد ما تخلص كله،
 مش جملة بجملة.</p>
