@@ -165,7 +165,8 @@
     "nl.b2.u03.l04",
     "nl.b2.u03.l05",
     "nl.b2.u03.l06",
-    "nl.b2.u03.l07"
+    "nl.b2.u03.l07",
+    "nl.b2.u03.l08"
    ],
    "sharedUnitId": "u.b2.03",
    "exerciseIds": [
@@ -1263,6 +1264,18 @@
    "id": "nl.b2.u03.l07",
    "unitId": "nl.b2.u03",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and research",
+    "ar": "قراءة: العلوم والبحث"
+   },
+   "items": [],
+   "textId": "nl.b2.text.the_result_nobody_believed"
+  },
+  {
+   "id": "nl.b2.u03.l08",
+   "unitId": "nl.b2.u03",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -18787,6 +18800,55 @@
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.text.what_is_in_a_tshirt.audio",
    "wordCount": 77
+  },
+  {
+   "id": "nl.b2.text.the_result_nobody_believed",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Het resultaat dat niemand geloofde",
+   "body": "De studie was klein: tachtig personen, één kliniek, zes maanden. Toen het team de cijfers analyseerde, was het verschil tussen de twee groepen groter dan iemand had verwacht. De leider van de studie wilde de resultaten toch niet publiceren. De steekproef was te klein en één resultaat bewijst niets. Dus herhaalden ze het experiment in drie andere klinieken. Pas na de peerreview, twee jaar later, stond vast: het effect was echt, maar kleiner dan de eerste keer. Precies daarom toetst men resultaten voordat men ze viert.",
+   "translation": {
+    "en": "The study was small: eighty people, one clinic, six months. When the team analysed the numbers, the difference between the two groups was larger than anyone had expected. The head of the study still did not want to publish the results. The sample was too small, and a single result proves nothing. So they repeated the experiment in three more clinics. Only after peer review, two years later, was it clear: the effect was real, but smaller than the first time. That is exactly why results are checked before they are celebrated.",
+    "ar": "الدراسة كانت صغيرة: ٨٠ شخص، عيادة واحدة، ست شهور. لما الفريق حلّل الأرقام، الفرق بين المجموعتين كان أكبر من أي حد توقع. رئيس الدراسة برضه مارضيش ينشر النتائج. حجم العينة صغير أوي، ونتيجة واحدة مش بتثبت حاجة. فكرروا التجربة في تلات عيادات تانية. وبعد المراجعة العلمية، بعد سنتين، اتأكد إن التأثير حقيقي بس أصغر من أول مرة. وعشان كده بالظبط بنراجع النتائج قبل ما نحتفل بيها."
+   },
+   "glossary": [
+    "nl.b2.vocab.bewijs",
+    "nl.b2.vocab.steekproefomvang",
+    "nl.b2.vocab.peerreview"
+   ],
+   "questions": [
+    {
+     "question": "Waarom wilde de leider niet publiceren?",
+     "options": [
+      "De cijfers waren fout",
+      "De steekproef was te klein",
+      "De kliniek was te duur"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat gebeurde er na de herhaling?",
+     "options": [
+      "Het effect was groter",
+      "Het effect was kleiner",
+      "Er was geen effect"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wanneer stond het resultaat vast?",
+     "options": [
+      "Direct na de eerste studie",
+      "Na de peerreview",
+      "Voor het experiment"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.text.the_result_nobody_believed.audio",
+   "wordCount": 86
   }
  ],
  "writingPrompts": [
@@ -19181,7 +19243,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.01",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "Het resultaat is makkelijk te ____.",
@@ -19192,7 +19254,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.02",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "De ____ is nog niet bewezen.",
@@ -19203,7 +19265,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.03",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "De ____ werkt in een laboratorium.",
@@ -19214,7 +19276,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.04",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "De ____ controleerden de steekproefomvang voor de test.",
@@ -19225,7 +19287,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.05",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "De gegevens tonen een ____, geen causaliteit.",
@@ -19236,7 +19298,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.06",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "Het resultaat werd na de ____ gepubliceerd.",
@@ -19247,7 +19309,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.07",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "Ze herhaalden het ____ twee keer.",
@@ -19258,7 +19320,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.08",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "In het lab onderzoeken ze de cellen onder de ____.",
@@ -19269,7 +19331,7 @@
   },
   {
    "id": "nl.b2.u03.cloze.09",
-   "lessonId": "nl.b2.u03.l07",
+   "lessonId": "nl.b2.u03.l08",
    "unitId": "nl.b2.u03",
    "type": "cloze",
    "prompt": "Onder de ____ vonden ze een molecuul dat het gen draagt.",

@@ -165,7 +165,8 @@
     "de.b2.u03.l04",
     "de.b2.u03.l05",
     "de.b2.u03.l06",
-    "de.b2.u03.l07"
+    "de.b2.u03.l07",
+    "de.b2.u03.l08"
    ],
    "sharedUnitId": "u.b2.03",
    "exerciseIds": [
@@ -1260,6 +1261,18 @@
    "id": "de.b2.u03.l07",
    "unitId": "de.b2.u03",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and research",
+    "ar": "قراءة: العلوم والبحث"
+   },
+   "items": [],
+   "textId": "de.b2.text.the_result_nobody_believed"
+  },
+  {
+   "id": "de.b2.u03.l08",
+   "unitId": "de.b2.u03",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -18810,6 +18823,55 @@
    "license": "CC BY-SA 4.0",
    "audioId": "de.b2.text.what_is_in_a_tshirt.audio",
    "wordCount": 77
+  },
+  {
+   "id": "de.b2.text.the_result_nobody_believed",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Das Ergebnis, an das niemand glaubte",
+   "body": "Die Studie war klein: achtzig Personen, eine Klinik, sechs Monate. Als das Team die Zahlen auswertete, war der Unterschied zwischen den beiden Gruppen größer, als irgendjemand erwartet hatte. Der Leiter der Studie wollte die Ergebnisse trotzdem nicht veröffentlichen. Die Stichprobe war zu klein, und ein einzelnes Ergebnis beweist nichts. Also wiederholten sie den Versuch in drei weiteren Kliniken. Erst nach der Begutachtung durch Fachkollegen, zwei Jahre später, stand fest: Der Effekt war real, aber kleiner als beim ersten Mal. Genau deshalb prüft man Ergebnisse, bevor man sie feiert.",
+   "translation": {
+    "en": "The study was small: eighty people, one clinic, six months. When the team analysed the numbers, the difference between the two groups was larger than anyone had expected. The head of the study still did not want to publish the results. The sample was too small, and a single result proves nothing. So they repeated the experiment in three more clinics. Only after peer review, two years later, was it clear: the effect was real, but smaller than the first time. That is exactly why results are checked before they are celebrated.",
+    "ar": "الدراسة كانت صغيرة: ٨٠ شخص، عيادة واحدة، ست شهور. لما الفريق حلّل الأرقام، الفرق بين المجموعتين كان أكبر من أي حد توقع. رئيس الدراسة برضه مارضيش ينشر النتائج. حجم العينة صغير أوي، ونتيجة واحدة مش بتثبت حاجة. فكرروا التجربة في تلات عيادات تانية. وبعد المراجعة العلمية، بعد سنتين، اتأكد إن التأثير حقيقي بس أصغر من أول مرة. وعشان كده بالظبط بنراجع النتائج قبل ما نحتفل بيها."
+   },
+   "glossary": [
+    "de.b2.vocab.beleg",
+    "de.b2.vocab.stichprobengroesse",
+    "de.b2.vocab.begutachtung_durch_fachkollegen"
+   ],
+   "questions": [
+    {
+     "question": "Warum wollte der Leiter nicht veröffentlichen?",
+     "options": [
+      "Die Zahlen waren falsch",
+      "Die Stichprobe war zu klein",
+      "Die Klinik war zu teuer"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was geschah nach der Wiederholung?",
+     "options": [
+      "Der Effekt war größer",
+      "Der Effekt war kleiner",
+      "Es gab keinen Effekt"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wann stand das Ergebnis fest?",
+     "options": [
+      "Sofort nach der ersten Studie",
+      "Nach der Begutachtung durch Fachkollegen",
+      "Vor dem Versuch"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.text.the_result_nobody_believed.audio",
+   "wordCount": 88
   }
  ],
  "writingPrompts": [
@@ -19204,7 +19266,7 @@
   },
   {
    "id": "de.b2.u03.cloze.01",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Das Ergebnis lässt sich leicht ____.",
@@ -19215,7 +19277,7 @@
   },
   {
    "id": "de.b2.u03.cloze.02",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Die ____ ist noch nicht bewiesen.",
@@ -19226,7 +19288,7 @@
   },
   {
    "id": "de.b2.u03.cloze.03",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Der ____ arbeitet in einem Labor.",
@@ -19237,7 +19299,7 @@
   },
   {
    "id": "de.b2.u03.cloze.04",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Die ____ prüften die Stichprobengröße vor dem Test.",
@@ -19248,7 +19310,7 @@
   },
   {
    "id": "de.b2.u03.cloze.05",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Die Daten zeigen eine ____, keine Kausalität.",
@@ -19259,7 +19321,7 @@
   },
   {
    "id": "de.b2.u03.cloze.06",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Sie wiederholten das ____ zweimal.",
@@ -19270,7 +19332,7 @@
   },
   {
    "id": "de.b2.u03.cloze.07",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Im ____ untersuchen sie die Zellen unter dem Mikroskop.",
@@ -19281,7 +19343,7 @@
   },
   {
    "id": "de.b2.u03.cloze.08",
-   "lessonId": "de.b2.u03.l07",
+   "lessonId": "de.b2.u03.l08",
    "unitId": "de.b2.u03",
    "type": "cloze",
    "prompt": "Unter dem ____ fanden sie ein Molekül, das das Gen trägt.",

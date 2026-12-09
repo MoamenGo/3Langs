@@ -166,7 +166,8 @@
     "sv.b2.u03.l04",
     "sv.b2.u03.l05",
     "sv.b2.u03.l06",
-    "sv.b2.u03.l07"
+    "sv.b2.u03.l07",
+    "sv.b2.u03.l08"
    ],
    "sharedUnitId": "u.b2.03",
    "exerciseIds": [
@@ -1259,6 +1260,18 @@
    "id": "sv.b2.u03.l07",
    "unitId": "sv.b2.u03",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and research",
+    "ar": "قراءة: العلوم والبحث"
+   },
+   "items": [],
+   "textId": "sv.b2.text.the_result_nobody_believed"
+  },
+  {
+   "id": "sv.b2.u03.l08",
+   "unitId": "sv.b2.u03",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -18752,6 +18765,55 @@
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.text.what_is_in_a_tshirt.audio",
    "wordCount": 67
+  },
+  {
+   "id": "sv.b2.text.the_result_nobody_believed",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Resultatet som ingen trodde på",
+   "body": "Studien var liten: åttio personer, en klinik, sex månader. När teamet analyserade siffrorna var skillnaden mellan de två grupperna större än någon hade väntat sig. Ledaren för studien ville ändå inte publicera resultaten. Urvalet var för litet och ett enda resultat bevisar ingenting. Så de upprepade experimentet på tre andra kliniker. Först efter peer review-granskningen, två år senare, stod det klart: effekten var verklig men mindre än första gången. Just därför prövar man resultat innan man firar dem.",
+   "translation": {
+    "en": "The study was small: eighty people, one clinic, six months. When the team analysed the numbers, the difference between the two groups was larger than anyone had expected. The head of the study still did not want to publish the results. The sample was too small, and a single result proves nothing. So they repeated the experiment in three more clinics. Only after peer review, two years later, was it clear: the effect was real, but smaller than the first time. That is exactly why results are checked before they are celebrated.",
+    "ar": "الدراسة كانت صغيرة: ٨٠ شخص، عيادة واحدة، ست شهور. لما الفريق حلّل الأرقام، الفرق بين المجموعتين كان أكبر من أي حد توقع. رئيس الدراسة برضه مارضيش ينشر النتائج. حجم العينة صغير أوي، ونتيجة واحدة مش بتثبت حاجة. فكرروا التجربة في تلات عيادات تانية. وبعد المراجعة العلمية، بعد سنتين، اتأكد إن التأثير حقيقي بس أصغر من أول مرة. وعشان كده بالظبط بنراجع النتائج قبل ما نحتفل بيها."
+   },
+   "glossary": [
+    "sv.b2.vocab.beviset",
+    "sv.b2.vocab.urvalsstorleken",
+    "sv.b2.vocab.peer_review_granskningen"
+   ],
+   "questions": [
+    {
+     "question": "Varför ville ledaren inte publicera?",
+     "options": [
+      "Siffrorna var fel",
+      "Urvalet var för litet",
+      "Kliniken var för dyr"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad hände efter upprepningen?",
+     "options": [
+      "Effekten var större",
+      "Effekten var mindre",
+      "Det fanns ingen effekt"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "När stod resultatet klart?",
+     "options": [
+      "Direkt efter den första studien",
+      "Efter peer review-granskningen",
+      "Före experimentet"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.text.the_result_nobody_believed.audio",
+   "wordCount": 78
   }
  ],
  "writingPrompts": [
@@ -19157,7 +19219,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.01",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "Resultatet går lätt att ____.",
@@ -19168,7 +19230,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.02",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "____ har ännu inte bevisats.",
@@ -19179,7 +19241,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.03",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "____ arbetar i ett laboratorium.",
@@ -19190,7 +19252,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.04",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "Forskarna kontrollerade ____ före testet.",
@@ -19201,7 +19263,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.05",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "De upprepade ____ två gånger.",
@@ -19212,7 +19274,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.06",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "I laboratoriet undersöker de cellerna i ____.",
@@ -19223,7 +19285,7 @@
   },
   {
    "id": "sv.b2.u03.cloze.07",
-   "lessonId": "sv.b2.u03.l07",
+   "lessonId": "sv.b2.u03.l08",
    "unitId": "sv.b2.u03",
    "type": "cloze",
    "prompt": "Under ____ hittade de en molekyl som bär genen.",

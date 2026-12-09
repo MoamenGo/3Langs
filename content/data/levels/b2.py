@@ -411,6 +411,29 @@ Statistically the significance is small, and the margin of error is wide. | إح
 Careful observation led to the discovery. | الملاحظة الدقيقة وصلت للاكتشاف. | Die genaue Beobachtung führte zu der Entdeckung. | De nauwkeurige waarneming leidde tot de ontdekking. | Den noggranna observationen ledde till upptäckten.
 The correlation does not prove causation, but the clinical trial and the patent point to a real innovation. | الارتباط مش بيثبت السببية، بس التجربة الإكلينيكية وبراءة الاختراع بيشاوروا على ابتكار حقيقي. | Die Korrelation beweist keine Kausalität, aber die klinische Studie und das Patent deuten auf eine echte Innovation. | De correlatie bewijst geen causaliteit, maar de klinische proef en het patent wijzen op echte innovatie. | Korrelationen bevisar inte kausaliteten men den kliniska prövningen och patentet pekar på en verklig innovation.
 """,
+        "text": {
+            "slug": "the_result_nobody_believed",
+            "title": {"de": "Das Ergebnis, an das niemand glaubte", "nl": "Het resultaat dat niemand geloofde", "sv": "Resultatet som ingen trodde på"},
+            "body": {
+                "de": "Die Studie war klein: achtzig Personen, eine Klinik, sechs Monate. Als das Team die Zahlen auswertete, war der Unterschied zwischen den beiden Gruppen größer, als irgendjemand erwartet hatte. Der Leiter der Studie wollte die Ergebnisse trotzdem nicht veröffentlichen. Die Stichprobe war zu klein, und ein einzelnes Ergebnis beweist nichts. Also wiederholten sie den Versuch in drei weiteren Kliniken. Erst nach der Begutachtung durch Fachkollegen, zwei Jahre später, stand fest: Der Effekt war real, aber kleiner als beim ersten Mal. Genau deshalb prüft man Ergebnisse, bevor man sie feiert.",
+                "nl": "De studie was klein: tachtig personen, één kliniek, zes maanden. Toen het team de cijfers analyseerde, was het verschil tussen de twee groepen groter dan iemand had verwacht. De leider van de studie wilde de resultaten toch niet publiceren. De steekproef was te klein en één resultaat bewijst niets. Dus herhaalden ze het experiment in drie andere klinieken. Pas na de peerreview, twee jaar later, stond vast: het effect was echt, maar kleiner dan de eerste keer. Precies daarom toetst men resultaten voordat men ze viert.",
+                "sv": "Studien var liten: åttio personer, en klinik, sex månader. När teamet analyserade siffrorna var skillnaden mellan de två grupperna större än någon hade väntat sig. Ledaren för studien ville ändå inte publicera resultaten. Urvalet var för litet och ett enda resultat bevisar ingenting. Så de upprepade experimentet på tre andra kliniker. Först efter peer review-granskningen, två år senare, stod det klart: effekten var verklig men mindre än första gången. Just därför prövar man resultat innan man firar dem.",
+            },
+            "en": "The study was small: eighty people, one clinic, six months. When the team analysed the numbers, the difference between the two groups was larger than anyone had expected. The head of the study still did not want to publish the results. The sample was too small, and a single result proves nothing. So they repeated the experiment in three more clinics. Only after peer review, two years later, was it clear: the effect was real, but smaller than the first time. That is exactly why results are checked before they are celebrated.",
+            "ar": "الدراسة كانت صغيرة: ٨٠ شخص، عيادة واحدة، ست شهور. لما الفريق حلّل الأرقام، الفرق بين المجموعتين كان أكبر من أي حد توقع. رئيس الدراسة برضه مارضيش ينشر النتائج. حجم العينة صغير أوي، ونتيجة واحدة مش بتثبت حاجة. فكرروا التجربة في تلات عيادات تانية. وبعد المراجعة العلمية، بعد سنتين، اتأكد إن التأثير حقيقي بس أصغر من أول مرة. وعشان كده بالظبط بنراجع النتائج قبل ما نحتفل بيها.",
+            "glossary": ["evidence", "sample_size", "peer_review", "verify"],
+            "questions": {
+                "de": [("Warum wollte der Leiter nicht veröffentlichen?", ["Die Zahlen waren falsch", "Die Stichprobe war zu klein", "Die Klinik war zu teuer"], 1),
+                       ("Was geschah nach der Wiederholung?", ["Der Effekt war größer", "Der Effekt war kleiner", "Es gab keinen Effekt"], 1),
+                       ("Wann stand das Ergebnis fest?", ["Sofort nach der ersten Studie", "Nach der Begutachtung durch Fachkollegen", "Vor dem Versuch"], 1)],
+                "nl": [("Waarom wilde de leider niet publiceren?", ["De cijfers waren fout", "De steekproef was te klein", "De kliniek was te duur"], 1),
+                       ("Wat gebeurde er na de herhaling?", ["Het effect was groter", "Het effect was kleiner", "Er was geen effect"], 1),
+                       ("Wanneer stond het resultaat vast?", ["Direct na de eerste studie", "Na de peerreview", "Voor het experiment"], 1)],
+                "sv": [("Varför ville ledaren inte publicera?", ["Siffrorna var fel", "Urvalet var för litet", "Kliniken var för dyr"], 1),
+                       ("Vad hände efter upprepningen?", ["Effekten var större", "Effekten var mindre", "Det fanns ingen effekt"], 1),
+                       ("När stod resultatet klart?", ["Direkt efter den första studien", "Efter peer review-granskningen", "Före experimentet"], 1)],
+            },
+        },
         "grammar": {
             "de": G(("Alternatives to the passive", "بدائل المبني للمجهول"),
                     ("Instead of kann ... werden, German often says:\n- sich lassen + infinitive: Das Ergebnis lässt sich messen. (= kann gemessen werden)\n- adjective in -bar: Das ist messbar / erklärbar.\n- sein + zu + infinitive (can or must): Das Problem ist leicht zu lösen. Die Regeln sind zu beachten.\n- man: Man misst das Ergebnis.",
