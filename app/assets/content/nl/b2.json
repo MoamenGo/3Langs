@@ -5274,7 +5274,8 @@
    },
    "conceptId": "c.b2.correlation",
    "sentenceIds": [
-    "nl.b2.sent.u03_05"
+    "nl.b2.sent.u03_05",
+    "nl.b2.sent.u03_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5295,7 +5296,8 @@
    },
    "conceptId": "c.b2.causation",
    "sentenceIds": [
-    "nl.b2.sent.u03_05"
+    "nl.b2.sent.u03_05",
+    "nl.b2.sent.u03_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5544,7 +5546,9 @@
     "en": "clinical trial"
    },
    "conceptId": "c.b2.clinical_trial",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5563,7 +5567,9 @@
     "en": "patent"
    },
    "conceptId": "c.b2.patent",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5582,7 +5588,9 @@
     "en": "innovation"
    },
    "conceptId": "c.b2.innovation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -8131,7 +8139,8 @@
    },
    "conceptId": "c.b2.energy",
    "sentenceIds": [
-    "nl.b2.sent.u06_02"
+    "nl.b2.sent.u06_02",
+    "nl.b2.sent.u06_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -8543,7 +8552,9 @@
     "en": "recycling bin"
    },
    "conceptId": "c.b2.recycling_bin",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8581,7 +8592,9 @@
     "en": "district heating"
    },
    "conceptId": "c.b2.district_heating",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8600,7 +8613,9 @@
     "en": "smart city"
    },
    "conceptId": "c.b2.smart_city",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u06_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -11541,7 +11556,8 @@
    },
    "conceptId": "c.b2.verse",
    "sentenceIds": [
-    "nl.b2.sent.u09_11"
+    "nl.b2.sent.u09_11",
+    "nl.b2.sent.u09_14"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -11704,7 +11720,9 @@
     "en": "theme"
    },
    "conceptId": "c.b2.theme_lit",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11723,7 +11741,9 @@
     "en": "tone"
    },
    "conceptId": "c.b2.tone_n",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11763,7 +11783,9 @@
     "en": "sarcasm"
    },
    "conceptId": "c.b2.sarcasm",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11782,7 +11804,9 @@
     "en": "allusion"
    },
    "conceptId": "c.b2.allusion",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "nl.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11840,7 +11864,8 @@
    },
    "conceptId": "c.b2.performance",
    "sentenceIds": [
-    "nl.b2.sent.u09_08"
+    "nl.b2.sent.u09_08",
+    "nl.b2.sent.u09_14"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -16807,6 +16832,18 @@
    "audioId": "nl.b2.sent.u03_14.audio"
   },
   {
+   "id": "nl.b2.sent.u03_15",
+   "text": "De correlatie bewijst geen causaliteit, maar de klinische proef en het patent wijzen op echte innovatie.",
+   "translations": {
+    "ar": "الارتباط مش بيثبت السببية، بس التجربة الإكلينيكية وبراءة الاختراع بيشاوروا على ابتكار حقيقي.",
+    "en": "The correlation does not prove causation, but the clinical trial and the patent point to a real innovation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u03_15.audio"
+  },
+  {
    "id": "nl.b2.sent.u04_01",
    "text": "De minister beweert dat de bron betrouwbaar is.",
    "translations": {
@@ -17287,6 +17324,30 @@
    "audioId": "nl.b2.sent.u06_13.audio"
   },
   {
+   "id": "nl.b2.sent.u06_14",
+   "text": "De broeikasgasuitstoot stijgt terwijl stadsverwarming en recyclebakken nog zeldzaam zijn.",
+   "translations": {
+    "ar": "انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة.",
+    "en": "The greenhouse gas emissions rise while the district heating and the recycling bin are still rare."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u06_14.audio"
+  },
+  {
+   "id": "nl.b2.sent.u06_15",
+   "text": "Een autovrije stad heeft energie nodig en de slimme stad heeft ook het platteland nodig.",
+   "translations": {
+    "ar": "مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان.",
+    "en": "A car-free city needs energy, and the smart city needs the countryside too."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u06_15.audio"
+  },
+  {
    "id": "nl.b2.sent.u07_01",
    "text": "Hij moet erg gestrest zijn.",
    "translations": {
@@ -17753,6 +17814,18 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.b2.sent.u09_13.audio"
+  },
+  {
+   "id": "nl.b2.sent.u09_14",
+   "text": "Het vers zet de toon van het thema en het sarcasme is een toespeling op de voorstelling.",
+   "translations": {
+    "ar": "البيت بيحدد نبرة الفكرة، والتهكم تلميح للعرض.",
+    "en": "The verse sets the tone of the theme, and the sarcasm is an allusion to the performance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.b2.sent.u09_14.audio"
   },
   {
    "id": "nl.b2.sent.u10_01",

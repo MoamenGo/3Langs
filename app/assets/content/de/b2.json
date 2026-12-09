@@ -5275,7 +5275,8 @@
    },
    "conceptId": "c.b2.correlation",
    "sentenceIds": [
-    "de.b2.sent.u03_05"
+    "de.b2.sent.u03_05",
+    "de.b2.sent.u03_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5296,7 +5297,8 @@
    },
    "conceptId": "c.b2.causation",
    "sentenceIds": [
-    "de.b2.sent.u03_05"
+    "de.b2.sent.u03_05",
+    "de.b2.sent.u03_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -5544,7 +5546,9 @@
     "en": "clinical trial"
    },
    "conceptId": "c.b2.clinical_trial",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5563,7 +5567,9 @@
     "en": "patent"
    },
    "conceptId": "c.b2.patent",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -5582,7 +5588,9 @@
     "en": "innovation"
    },
    "conceptId": "c.b2.innovation",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u03_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 3,
@@ -8129,7 +8137,9 @@
     "en": "energy"
    },
    "conceptId": "c.b2.energy",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8209,7 +8219,9 @@
     "en": "emissions"
    },
    "conceptId": "c.b2.emissions",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8538,7 +8550,9 @@
     "en": "recycling bin"
    },
    "conceptId": "c.b2.recycling_bin",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8557,7 +8571,9 @@
     "en": "greenhouse gas"
    },
    "conceptId": "c.b2.greenhouse_gas",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8576,7 +8592,9 @@
     "en": "district heating"
    },
    "conceptId": "c.b2.district_heating",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -8595,7 +8613,9 @@
     "en": "smart city"
    },
    "conceptId": "c.b2.smart_city",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u06_15"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 6,
@@ -11529,7 +11549,9 @@
     "en": "verse"
    },
    "conceptId": "c.b2.verse",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11715,7 +11737,9 @@
     "en": "tone"
    },
    "conceptId": "c.b2.tone_n",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11755,7 +11779,9 @@
     "en": "sarcasm"
    },
    "conceptId": "c.b2.sarcasm",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11774,7 +11800,9 @@
     "en": "allusion"
    },
    "conceptId": "c.b2.allusion",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "de.b2.sent.u09_14"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 9,
@@ -11832,7 +11860,8 @@
    },
    "conceptId": "c.b2.performance",
    "sentenceIds": [
-    "de.b2.sent.u09_08"
+    "de.b2.sent.u09_08",
+    "de.b2.sent.u09_14"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -16798,6 +16827,18 @@
    "audioId": "de.b2.sent.u03_14.audio"
   },
   {
+   "id": "de.b2.sent.u03_15",
+   "text": "Die Korrelation beweist keine Kausalität, aber die klinische Studie und das Patent deuten auf eine echte Innovation.",
+   "translations": {
+    "ar": "الارتباط مش بيثبت السببية، بس التجربة الإكلينيكية وبراءة الاختراع بيشاوروا على ابتكار حقيقي.",
+    "en": "The correlation does not prove causation, but the clinical trial and the patent point to a real innovation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u03_15.audio"
+  },
+  {
    "id": "de.b2.sent.u04_01",
    "text": "Der Minister behauptet, die Quelle sei zuverlässig.",
    "translations": {
@@ -17278,6 +17319,30 @@
    "audioId": "de.b2.sent.u06_13.audio"
   },
   {
+   "id": "de.b2.sent.u06_14",
+   "text": "Die Treibhausgas-Emissionen steigen, während Fernwärme und Wertstoffbehälter noch selten sind.",
+   "translations": {
+    "ar": "انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة.",
+    "en": "The greenhouse gas emissions rise while the district heating and the recycling bin are still rare."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u06_14.audio"
+  },
+  {
+   "id": "de.b2.sent.u06_15",
+   "text": "Eine autofreie Stadt braucht Energie, und die intelligente Stadt braucht auch das Land.",
+   "translations": {
+    "ar": "مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان.",
+    "en": "A car-free city needs energy, and the smart city needs the countryside too."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u06_15.audio"
+  },
+  {
    "id": "de.b2.sent.u07_01",
    "text": "Er muss sehr gestresst sein.",
    "translations": {
@@ -17744,6 +17809,18 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "de.b2.sent.u09_13.audio"
+  },
+  {
+   "id": "de.b2.sent.u09_14",
+   "text": "Der Vers setzt den Ton des Themas, und der Sarkasmus ist eine Anspielung auf die Aufführung.",
+   "translations": {
+    "ar": "البيت بيحدد نبرة الفكرة، والتهكم تلميح للعرض.",
+    "en": "The verse sets the tone of the theme, and the sarcasm is an allusion to the performance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.b2.sent.u09_14.audio"
   },
   {
    "id": "de.b2.sent.u10_01",
