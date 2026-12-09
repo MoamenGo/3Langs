@@ -239,6 +239,23 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
     return out
 
 
+def _topup_forms(lang: str, v: dict) -> set:
+    """Word forms to look for when linking a top-up word to a sentence.
+
+    starter_v2._forms covers plurals and a few verb endings; the top-up adds
+    reflexives ("sich vorstellen") and verbs whose inflected forms are what a
+    sentence actually uses, so the verb part and its common endings count too."""
+    forms = set(starter_v2._forms(lang, v["lemma"], v.get("plural"), v["pos"], v.get("article")))
+    for f in list(forms):
+        if " " in f:
+            forms.update(w for w in f.split() if len(w) > 3)
+    if v.get("pos") == "verb":
+        for f in list(forms):
+            stem = f[:-2] if f.endswith("en") else (f[:-1] if f.endswith("n") else f)
+            forms.update(stem + end for end in ("e", "t", "st", "en", "et", "te", "est", "ar", "er"))
+    return forms
+
+
 def merge_topup(pack: dict, lang: str, taken: set) -> None:
     """Add the shared top-up rows to A1 units 1-4 and re-split their word lists."""
     col = LANG_COL[lang]
@@ -285,7 +302,34 @@ def merge_topup(pack: dict, lang: str, taken: set) -> None:
         review = next((l for l in rebuilt if l["type"] == "review"), None)
         if review:
             review["items"] = all_ids
-        print(f"  topup {lang} {key}: +{len(new_ids)} words")
+        # Sentences for the new words: the app links every word in units 1-4 to at
+        # least one sentence, and the printed book prints it under the word.
+        new_sents = []
+        for i, (en, ar, *forms) in enumerate(rows(a1_topup.SENTENCES.get(key, ""), 5), start=1):
+            new_sents.append({
+                "id": f'{lang}.a1.sent.{key}_t{i:02d}',
+                "text": forms[LANG_COL[lang]], "translations": {"ar": ar, "en": en},
+                "source": SRC, "license": LIC, "needsReview": False,
+            })
+        pack["sentences"].extend(new_sents)
+        for v in pack["vocab"]:
+            if v["id"] not in all_ids:
+                continue
+            forms = _topup_forms(lang, v)
+            extra = [x["id"] for x in pack["sentences"] if starter_v2.uses(x["text"], forms)]
+            if extra:
+                have = list(v.get("sentenceIds") or [])
+                v["sentenceIds"] = have + [i for i in extra if i not in have][:3]
+        # starter_v2.uses() matches whole forms, which misses the inflected form a
+        # sentence actually uses ("oljudet" for oljud); fall back to the plain
+        # stem so every top-up word still gets its example sentence.
+        for v in pack["vocab"]:
+            if v["id"] in all_ids and not v.get("sentenceIds"):
+                stem = v["lemma"].lower().split()[-1]
+                hit = next((x["id"] for x in new_sents if stem in x["text"].lower()), None)
+                if hit:
+                    v["sentenceIds"] = [hit]
+        print(f"  topup {lang} {key}: +{len(new_ids)} words, +{len(new_sents)} sentences")
 
 
 def build_pack(lang: str, level: str, skip: set) -> dict:
