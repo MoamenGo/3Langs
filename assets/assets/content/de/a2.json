@@ -51,7 +51,8 @@
     "de.a2.u01.l02",
     "de.a2.u01.l03",
     "de.a2.u01.l04",
-    "de.a2.u01.l05"
+    "de.a2.u01.l05",
+    "de.a2.u01.l06"
    ],
    "sharedUnitId": "u.a2.01"
   },
@@ -393,7 +394,41 @@
     "de.a2.vocab.aufwachsen",
     "de.a2.vocab.vergangenheit",
     "de.a2.vocab.umziehen",
-    "de.a2.vocab.heiraten"
+    "de.a2.vocab.heiraten",
+    "de.a2.vocab.studieren",
+    "de.a2.vocab.gehen",
+    "de.a2.vocab.zurueckkommen",
+    "de.a2.vocab.vor",
+    "de.a2.vocab.als",
+    "de.a2.vocab.geburt",
+    "de.a2.vocab.baby",
+    "de.a2.vocab.jugendliche",
+    "de.a2.vocab.erwachsene",
+    "de.a2.vocab.alter",
+    "de.a2.vocab.rente",
+    "de.a2.vocab.kindergarten",
+    "de.a2.vocab.zeugnis",
+    "de.a2.vocab.heft",
+    "de.a2.vocab.hausaufgabe",
+    "de.a2.vocab.note",
+    "de.a2.vocab.stipendium",
+    "de.a2.vocab.professor",
+    "de.a2.vocab.angestellte",
+    "de.a2.vocab.arbeitslos",
+    "de.a2.vocab.schicht",
+    "de.a2.vocab.verlobung",
+    "de.a2.vocab.scheidung",
+    "de.a2.vocab.verwandte",
+    "de.a2.vocab.einladung",
+    "de.a2.vocab.begraebnis",
+    "de.a2.vocab.schwanger",
+    "de.a2.vocab.erziehen",
+    "de.a2.vocab.dorf",
+    "de.a2.vocab.erinnerung",
+    "de.a2.vocab.moment",
+    "de.a2.vocab.stolz",
+    "de.a2.vocab.nervoes",
+    "de.a2.vocab.dankbar"
    ]
   },
   {
@@ -406,11 +441,46 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
-    "de.a2.vocab.studieren",
-    "de.a2.vocab.gehen",
-    "de.a2.vocab.zurueckkommen",
-    "de.a2.vocab.vor",
-    "de.a2.vocab.als"
+    "de.a2.vocab.einsam",
+    "de.a2.vocab.hoffen",
+    "de.a2.vocab.bereuen",
+    "de.a2.vocab.vermissen",
+    "de.a2.vocab.vergessen",
+    "de.a2.vocab.unterschrift",
+    "de.a2.vocab.versicherung",
+    "de.a2.vocab.ersparnis",
+    "de.a2.vocab.kredit",
+    "de.a2.vocab.einkommen",
+    "de.a2.vocab.brief",
+    "de.a2.vocab.tagebuch",
+    "de.a2.vocab.fotoalbum",
+    "de.a2.vocab.auswandern",
+    "de.a2.vocab.meilenstein",
+    "de.a2.vocab.wendepunkt",
+    "de.a2.vocab.herkunft",
+    "de.a2.vocab.erben",
+    "de.a2.vocab.erbe",
+    "de.a2.vocab.testament",
+    "de.a2.vocab.witwe",
+    "de.a2.vocab.zwillinge",
+    "de.a2.vocab.enkelkind",
+    "de.a2.vocab.mitschueler",
+    "de.a2.vocab.schueler",
+    "de.a2.vocab.heimatstadt",
+    "de.a2.vocab.veraenderung",
+    "de.a2.vocab.anfang",
+    "de.a2.vocab.ende",
+    "de.a2.vocab.rueckkehr",
+    "de.a2.vocab.bleiben",
+    "de.a2.vocab.wunsch",
+    "de.a2.vocab.traum",
+    "de.a2.vocab.gelegenheit",
+    "de.a2.vocab.entscheiden",
+    "de.a2.vocab.in_rente_gehen",
+    "de.a2.vocab.altern",
+    "de.a2.vocab.sich_niederlassen",
+    "de.a2.vocab.semester",
+    "de.a2.vocab.bibliothek"
    ]
   },
   {
@@ -438,13 +508,31 @@
     "de.a2.sent.u01_01",
     "de.a2.sent.u01_02",
     "de.a2.sent.u01_03",
-    "de.a2.sent.u01_04"
+    "de.a2.sent.u01_04",
+    "de.a2.sent.u01_05",
+    "de.a2.sent.u01_06",
+    "de.a2.sent.u01_07",
+    "de.a2.sent.u01_08",
+    "de.a2.sent.u01_09",
+    "de.a2.sent.u01_10"
    ]
   },
   {
    "id": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "order": 5,
+   "type": "reading",
+   "title": {
+    "en": "Read: My life story",
+    "ar": "قراءة: قصة حياتي"
+   },
+   "items": [],
+   "textId": "de.a2.text.biography"
+  },
+  {
+   "id": "de.a2.u01.l06",
+   "unitId": "de.a2.u01",
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -461,7 +549,76 @@
     "de.a2.vocab.gehen",
     "de.a2.vocab.zurueckkommen",
     "de.a2.vocab.vor",
-    "de.a2.vocab.als"
+    "de.a2.vocab.als",
+    "de.a2.vocab.geburt",
+    "de.a2.vocab.baby",
+    "de.a2.vocab.jugendliche",
+    "de.a2.vocab.erwachsene",
+    "de.a2.vocab.alter",
+    "de.a2.vocab.rente",
+    "de.a2.vocab.kindergarten",
+    "de.a2.vocab.zeugnis",
+    "de.a2.vocab.heft",
+    "de.a2.vocab.hausaufgabe",
+    "de.a2.vocab.note",
+    "de.a2.vocab.stipendium",
+    "de.a2.vocab.professor",
+    "de.a2.vocab.angestellte",
+    "de.a2.vocab.arbeitslos",
+    "de.a2.vocab.schicht",
+    "de.a2.vocab.verlobung",
+    "de.a2.vocab.scheidung",
+    "de.a2.vocab.verwandte",
+    "de.a2.vocab.einladung",
+    "de.a2.vocab.begraebnis",
+    "de.a2.vocab.schwanger",
+    "de.a2.vocab.erziehen",
+    "de.a2.vocab.dorf",
+    "de.a2.vocab.erinnerung",
+    "de.a2.vocab.moment",
+    "de.a2.vocab.stolz",
+    "de.a2.vocab.nervoes",
+    "de.a2.vocab.dankbar",
+    "de.a2.vocab.einsam",
+    "de.a2.vocab.hoffen",
+    "de.a2.vocab.bereuen",
+    "de.a2.vocab.vermissen",
+    "de.a2.vocab.vergessen",
+    "de.a2.vocab.unterschrift",
+    "de.a2.vocab.versicherung",
+    "de.a2.vocab.ersparnis",
+    "de.a2.vocab.kredit",
+    "de.a2.vocab.einkommen",
+    "de.a2.vocab.brief",
+    "de.a2.vocab.tagebuch",
+    "de.a2.vocab.fotoalbum",
+    "de.a2.vocab.auswandern",
+    "de.a2.vocab.meilenstein",
+    "de.a2.vocab.wendepunkt",
+    "de.a2.vocab.herkunft",
+    "de.a2.vocab.erben",
+    "de.a2.vocab.erbe",
+    "de.a2.vocab.testament",
+    "de.a2.vocab.witwe",
+    "de.a2.vocab.zwillinge",
+    "de.a2.vocab.enkelkind",
+    "de.a2.vocab.mitschueler",
+    "de.a2.vocab.schueler",
+    "de.a2.vocab.heimatstadt",
+    "de.a2.vocab.veraenderung",
+    "de.a2.vocab.anfang",
+    "de.a2.vocab.ende",
+    "de.a2.vocab.rueckkehr",
+    "de.a2.vocab.bleiben",
+    "de.a2.vocab.wunsch",
+    "de.a2.vocab.traum",
+    "de.a2.vocab.gelegenheit",
+    "de.a2.vocab.entscheiden",
+    "de.a2.vocab.in_rente_gehen",
+    "de.a2.vocab.altern",
+    "de.a2.vocab.sich_niederlassen",
+    "de.a2.vocab.semester",
+    "de.a2.vocab.bibliothek"
    ]
   },
   {
@@ -1341,35 +1498,35 @@
    },
    "items": [
     "de.a2.vocab.geboren_werden",
-    "de.a2.vocab.umziehen",
-    "de.a2.vocab.zurueckkommen",
-    "de.a2.vocab.lieben",
-    "de.a2.vocab.beziehung",
-    "de.a2.vocab.sich_streiten",
-    "de.a2.vocab.hose",
-    "de.a2.vocab.tragen",
-    "de.a2.vocab.blau",
-    "de.a2.vocab.mieten",
-    "de.a2.vocab.regal",
-    "de.a2.vocab.haengen",
-    "de.a2.vocab.firma",
-    "de.a2.vocab.computer",
-    "de.a2.vocab.dass",
-    "de.a2.vocab.internet",
-    "de.a2.vocab.bildschirm",
-    "de.a2.vocab.besser",
-    "de.a2.vocab.fitnessstudio",
-    "de.a2.vocab.waschen",
-    "de.a2.vocab.stress",
-    "de.a2.vocab.meer",
-    "de.a2.vocab.regen",
-    "de.a2.vocab.sehenswuerdigkeit",
-    "de.a2.vocab.scharf",
-    "de.a2.vocab.restaurant",
-    "de.a2.vocab.ausfuellen",
-    "de.a2.vocab.adresse",
-    "de.a2.vocab.geoeffnet",
-    "de.a2.vocab.geschenk"
+    "de.a2.vocab.studieren",
+    "de.a2.vocab.baby",
+    "de.a2.vocab.zeugnis",
+    "de.a2.vocab.angestellte",
+    "de.a2.vocab.einladung",
+    "de.a2.vocab.moment",
+    "de.a2.vocab.bereuen",
+    "de.a2.vocab.kredit",
+    "de.a2.vocab.meilenstein",
+    "de.a2.vocab.witwe",
+    "de.a2.vocab.veraenderung",
+    "de.a2.vocab.traum",
+    "de.a2.vocab.semester",
+    "de.a2.vocab.party",
+    "de.a2.vocab.sich_erinnern",
+    "de.a2.vocab.jacke",
+    "de.a2.vocab.schwarz",
+    "de.a2.vocab.boden",
+    "de.a2.vocab.vermieter",
+    "de.a2.vocab.aufgabe",
+    "de.a2.vocab.beschaeftigt",
+    "de.a2.vocab.herunterladen",
+    "de.a2.vocab.wenn",
+    "de.a2.vocab.sich_ausruhen",
+    "de.a2.vocab.genug",
+    "de.a2.vocab.sonne",
+    "de.a2.vocab.rezept",
+    "de.a2.vocab.schneiden",
+    "de.a2.vocab.unterschreiben"
    ]
   },
   {
@@ -1571,7 +1728,1286 @@
    },
    "conceptId": "c.a2.when_past",
    "sentenceIds": [
-    "de.a2.sent.u01_02"
+    "de.a2.sent.u01_02",
+    "de.a2.sent.u01_07",
+    "de.a2.sent.u01_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.geburt",
+   "lemma": "Geburt",
+   "article": "die",
+   "plural": "Geburten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الميلاد",
+    "en": "birth"
+   },
+   "conceptId": "c.a2.birth",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.baby",
+   "lemma": "Baby",
+   "article": "das",
+   "plural": "Babys",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيبي",
+    "en": "baby"
+   },
+   "conceptId": "c.a2.baby",
+   "sentenceIds": [
+    "de.a2.sent.u01_43"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.jugendliche",
+   "lemma": "Jugendliche",
+   "article": "der",
+   "plural": "Jugendlichen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراهق",
+    "en": "teenager"
+   },
+   "conceptId": "c.a2.teenager",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.erwachsene",
+   "lemma": "Erwachsene",
+   "article": "der",
+   "plural": "Erwachsenen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بالغ",
+    "en": "adult"
+   },
+   "conceptId": "c.a2.adult",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.alter",
+   "lemma": "Alter",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "العمر",
+    "en": "age"
+   },
+   "conceptId": "c.a2.age",
+   "sentenceIds": [
+    "de.a2.sent.u01_42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.rente",
+   "lemma": "Rente",
+   "article": "die",
+   "plural": "Renten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "المعاش",
+    "en": "pension, retirement"
+   },
+   "conceptId": "c.a2.pension",
+   "sentenceIds": [
+    "de.a2.sent.u01_41"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.kindergarten",
+   "lemma": "Kindergarten",
+   "article": "der",
+   "plural": "Kindergärten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الحضانة",
+    "en": "kindergarten"
+   },
+   "conceptId": "c.a2.kindergarten",
+   "sentenceIds": [
+    "de.a2.sent.u01_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.zeugnis",
+   "lemma": "Zeugnis",
+   "article": "das",
+   "plural": "Zeugnisse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شهادة",
+    "en": "diploma, certificate"
+   },
+   "conceptId": "c.a2.diploma",
+   "sentenceIds": [
+    "de.a2.sent.u01_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.heft",
+   "lemma": "Heft",
+   "article": "das",
+   "plural": "Hefte",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشكول",
+    "en": "notebook, exercise book"
+   },
+   "conceptId": "c.a2.notebook",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.hausaufgabe",
+   "lemma": "Hausaufgabe",
+   "article": "die",
+   "plural": "Hausaufgaben",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الواجب",
+    "en": "homework"
+   },
+   "conceptId": "c.a2.homework",
+   "sentenceIds": [
+    "de.a2.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.note",
+   "lemma": "Note",
+   "article": "die",
+   "plural": "Noten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدرجة",
+    "en": "grade, mark"
+   },
+   "conceptId": "c.a2.grade",
+   "sentenceIds": [
+    "de.a2.sent.u01_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.stipendium",
+   "lemma": "Stipendium",
+   "article": "das",
+   "plural": "Stipendien",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "منحة دراسية",
+    "en": "scholarship"
+   },
+   "conceptId": "c.a2.scholarship",
+   "sentenceIds": [
+    "de.a2.sent.u01_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.professor",
+   "lemma": "Professor",
+   "article": "der",
+   "plural": "Professoren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أستاذ جامعي",
+    "en": "professor"
+   },
+   "conceptId": "c.a2.professor",
+   "sentenceIds": [
+    "de.a2.sent.u01_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.angestellte",
+   "lemma": "Angestellte",
+   "article": "der",
+   "plural": "Angestellten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موظف",
+    "en": "employee"
+   },
+   "conceptId": "c.a2.employee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.arbeitslos",
+   "lemma": "arbeitslos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاطل",
+    "en": "unemployed"
+   },
+   "conceptId": "c.a2.unemployed",
+   "sentenceIds": [
+    "de.a2.sent.u01_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.schicht",
+   "lemma": "Schicht",
+   "article": "die",
+   "plural": "Schichten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وردية",
+    "en": "work shift"
+   },
+   "conceptId": "c.a2.shift",
+   "sentenceIds": [
+    "de.a2.sent.u01_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.verlobung",
+   "lemma": "Verlobung",
+   "article": "die",
+   "plural": "Verlobungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الخطوبة",
+    "en": "engagement (to marry)"
+   },
+   "conceptId": "c.a2.engagement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.scheidung",
+   "lemma": "Scheidung",
+   "article": "die",
+   "plural": "Scheidungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الطلاق",
+    "en": "divorce"
+   },
+   "conceptId": "c.a2.divorce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.verwandte",
+   "lemma": "Verwandte",
+   "article": "der",
+   "plural": "Verwandten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قريب",
+    "en": "relative"
+   },
+   "conceptId": "c.a2.relative",
+   "sentenceIds": [
+    "de.a2.sent.u01_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.einladung",
+   "lemma": "Einladung",
+   "article": "die",
+   "plural": "Einladungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدعوة",
+    "en": "invitation"
+   },
+   "conceptId": "c.a2.invitation",
+   "sentenceIds": [
+    "de.a2.sent.u01_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.begraebnis",
+   "lemma": "Begräbnis",
+   "article": "das",
+   "plural": "Begräbnisse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجنازة",
+    "en": "funeral"
+   },
+   "conceptId": "c.a2.funeral",
+   "sentenceIds": [
+    "de.a2.sent.u01_25"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.schwanger",
+   "lemma": "schwanger",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حامل",
+    "en": "pregnant"
+   },
+   "conceptId": "c.a2.pregnant",
+   "sentenceIds": [
+    "de.a2.sent.u01_22"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.erziehen",
+   "lemma": "erziehen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يربي",
+    "en": "to raise (children)"
+   },
+   "conceptId": "c.a2.raise_children",
+   "sentenceIds": [
+    "de.a2.sent.u01_23"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.dorf",
+   "lemma": "Dorf",
+   "article": "das",
+   "plural": "Dörfer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "القرية",
+    "en": "village"
+   },
+   "conceptId": "c.a2.village",
+   "sentenceIds": [
+    "de.a2.sent.u01_05",
+    "de.a2.sent.u01_25"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.erinnerung",
+   "lemma": "Erinnerung",
+   "article": "die",
+   "plural": "Erinnerungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ذكرى",
+    "en": "memory"
+   },
+   "conceptId": "c.a2.memory",
+   "sentenceIds": [
+    "de.a2.sent.u01_30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.moment",
+   "lemma": "Moment",
+   "article": "der",
+   "plural": "Momente",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لحظة",
+    "en": "moment"
+   },
+   "conceptId": "c.a2.moment",
+   "sentenceIds": [
+    "de.a2.sent.u01_31"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.stolz",
+   "lemma": "stolz",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فخور",
+    "en": "proud"
+   },
+   "conceptId": "c.a2.proud",
+   "sentenceIds": [
+    "de.a2.sent.u01_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.nervoes",
+   "lemma": "nervös",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متوتر",
+    "en": "nervous"
+   },
+   "conceptId": "c.a2.nervous",
+   "sentenceIds": [
+    "de.a2.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.dankbar",
+   "lemma": "dankbar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتن",
+    "en": "grateful"
+   },
+   "conceptId": "c.a2.grateful",
+   "sentenceIds": [
+    "de.a2.sent.u01_32"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.einsam",
+   "lemma": "einsam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وحيد",
+    "en": "lonely"
+   },
+   "conceptId": "c.a2.lonely",
+   "sentenceIds": [
+    "de.a2.sent.u01_33"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.hoffen",
+   "lemma": "hoffen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يأمل",
+    "en": "to hope"
+   },
+   "conceptId": "c.a2.hope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.bereuen",
+   "lemma": "bereuen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يندم",
+    "en": "to regret"
+   },
+   "conceptId": "c.a2.regret",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.vermissen",
+   "lemma": "vermissen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوحشني",
+    "en": "to miss (someone)"
+   },
+   "conceptId": "c.a2.miss",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.vergessen",
+   "lemma": "vergessen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينسى",
+    "en": "to forget"
+   },
+   "conceptId": "c.a2.forget",
+   "sentenceIds": [
+    "de.a2.sent.u01_08",
+    "de.a2.sent.u01_31"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.unterschrift",
+   "lemma": "Unterschrift",
+   "article": "die",
+   "plural": "Unterschriften",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التوقيع",
+    "en": "signature"
+   },
+   "conceptId": "c.a2.signature",
+   "sentenceIds": [
+    "de.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.versicherung",
+   "lemma": "Versicherung",
+   "article": "die",
+   "plural": "Versicherungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التأمين",
+    "en": "insurance"
+   },
+   "conceptId": "c.a2.insurance",
+   "sentenceIds": [
+    "de.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.ersparnis",
+   "lemma": "Ersparnis",
+   "article": "die",
+   "plural": "Ersparnisse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "المدخرات",
+    "en": "savings"
+   },
+   "conceptId": "c.a2.savings",
+   "sentenceIds": [
+    "de.a2.sent.u01_39"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.kredit",
+   "lemma": "Kredit",
+   "article": "der",
+   "plural": "Kredite",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قرض",
+    "en": "loan"
+   },
+   "conceptId": "c.a2.loan",
+   "sentenceIds": [
+    "de.a2.sent.u01_37"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.einkommen",
+   "lemma": "Einkommen",
+   "article": "das",
+   "plural": "Einkommen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدخل",
+    "en": "income"
+   },
+   "conceptId": "c.a2.income",
+   "sentenceIds": [
+    "de.a2.sent.u01_37"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.brief",
+   "lemma": "Brief",
+   "article": "der",
+   "plural": "Briefe",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطاب",
+    "en": "letter (mail)"
+   },
+   "conceptId": "c.a2.letter",
+   "sentenceIds": [
+    "de.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.tagebuch",
+   "lemma": "Tagebuch",
+   "article": "das",
+   "plural": "Tagebücher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوميات",
+    "en": "diary"
+   },
+   "conceptId": "c.a2.diary",
+   "sentenceIds": [
+    "de.a2.sent.u01_38"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.fotoalbum",
+   "lemma": "Fotoalbum",
+   "article": "das",
+   "plural": "Fotoalben",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ألبوم صور",
+    "en": "photo album"
+   },
+   "conceptId": "c.a2.photo_album",
+   "sentenceIds": [
+    "de.a2.sent.u01_38"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.auswandern",
+   "lemma": "auswandern",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهاجر",
+    "en": "to emigrate"
+   },
+   "conceptId": "c.a2.emigrate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.meilenstein",
+   "lemma": "Meilenstein",
+   "article": "der",
+   "plural": "Meilensteine",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "محطة مهمة",
+    "en": "milestone"
+   },
+   "conceptId": "c.a2.milestone",
+   "sentenceIds": [
+    "de.a2.sent.u01_28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.wendepunkt",
+   "lemma": "Wendepunkt",
+   "article": "der",
+   "plural": "Wendepunkte",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقطة تحول",
+    "en": "turning point"
+   },
+   "conceptId": "c.a2.turning_point",
+   "sentenceIds": [
+    "de.a2.sent.u01_28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.herkunft",
+   "lemma": "Herkunft",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الأصل",
+    "en": "origin"
+   },
+   "conceptId": "c.a2.origin",
+   "sentenceIds": [
+    "de.a2.sent.u01_29"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.erben",
+   "lemma": "erben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يورث",
+    "en": "to inherit"
+   },
+   "conceptId": "c.a2.inherit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.erbe",
+   "lemma": "Erbe",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الميراث",
+    "en": "inheritance"
+   },
+   "conceptId": "c.a2.inheritance",
+   "sentenceIds": [
+    "de.a2.sent.u01_27"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.testament",
+   "lemma": "Testament",
+   "article": "das",
+   "plural": "Testamente",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الوصية",
+    "en": "will (testament)"
+   },
+   "conceptId": "c.a2.will_testament",
+   "sentenceIds": [
+    "de.a2.sent.u01_26"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.witwe",
+   "lemma": "Witwe",
+   "article": "die",
+   "plural": "Witwen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أرملة",
+    "en": "widow"
+   },
+   "conceptId": "c.a2.widow",
+   "sentenceIds": [
+    "de.a2.sent.u01_24"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.zwillinge",
+   "lemma": "Zwillinge",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توأم",
+    "en": "twins"
+   },
+   "conceptId": "c.a2.twins",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.enkelkind",
+   "lemma": "Enkelkind",
+   "article": "das",
+   "plural": "Enkelkinder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حفيد",
+    "en": "grandchild"
+   },
+   "conceptId": "c.a2.grandchild",
+   "sentenceIds": [
+    "de.a2.sent.u01_24"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.mitschueler",
+   "lemma": "Mitschüler",
+   "article": "der",
+   "plural": "Mitschüler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "زميل دراسة",
+    "en": "classmate"
+   },
+   "conceptId": "c.a2.classmate",
+   "sentenceIds": [
+    "de.a2.sent.u01_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.schueler",
+   "lemma": "Schüler",
+   "article": "der",
+   "plural": "Schüler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تلميذ",
+    "en": "pupil"
+   },
+   "conceptId": "c.a2.pupil",
+   "sentenceIds": [
+    "de.a2.sent.u01_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.heimatstadt",
+   "lemma": "Heimatstadt",
+   "article": "die",
+   "plural": "Heimatstädte",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلد الميلاد",
+    "en": "hometown"
+   },
+   "conceptId": "c.a2.hometown",
+   "sentenceIds": [
+    "de.a2.sent.u01_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.veraenderung",
+   "lemma": "Veränderung",
+   "article": "die",
+   "plural": "Veränderungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التغيير",
+    "en": "change"
+   },
+   "conceptId": "c.a2.change",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.anfang",
+   "lemma": "Anfang",
+   "article": "der",
+   "plural": "Anfänge",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "البداية",
+    "en": "beginning"
+   },
+   "conceptId": "c.a2.beginning",
+   "sentenceIds": [
+    "de.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.ende",
+   "lemma": "Ende",
+   "article": "das",
+   "plural": "Enden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "النهاية",
+    "en": "end"
+   },
+   "conceptId": "c.a2.end",
+   "sentenceIds": [
+    "de.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.rueckkehr",
+   "lemma": "Rückkehr",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرجوع",
+    "en": "return"
+   },
+   "conceptId": "c.a2.return",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.bleiben",
+   "lemma": "bleiben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقعد",
+    "en": "to stay"
+   },
+   "conceptId": "c.a2.stay",
+   "sentenceIds": [
+    "de.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.wunsch",
+   "lemma": "Wunsch",
+   "article": "der",
+   "plural": "Wünsche",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمنية",
+    "en": "wish"
+   },
+   "conceptId": "c.a2.wish",
+   "sentenceIds": [
+    "de.a2.sent.u01_44"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.traum",
+   "lemma": "Traum",
+   "article": "der",
+   "plural": "Träume",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حلم",
+    "en": "dream"
+   },
+   "conceptId": "c.a2.dream",
+   "sentenceIds": [
+    "de.a2.sent.u01_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.gelegenheit",
+   "lemma": "Gelegenheit",
+   "article": "die",
+   "plural": "Gelegenheiten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرصة",
+    "en": "opportunity"
+   },
+   "conceptId": "c.a2.opportunity",
+   "sentenceIds": [
+    "de.a2.sent.u01_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.entscheiden",
+   "lemma": "entscheiden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقرر",
+    "en": "to decide"
+   },
+   "conceptId": "c.a2.decide",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.in_rente_gehen",
+   "lemma": "in Rente gehen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتقاعد",
+    "en": "to retire"
+   },
+   "conceptId": "c.a2.retire",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.altern",
+   "lemma": "altern",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكبر في السن",
+    "en": "to grow old"
+   },
+   "conceptId": "c.a2.grow_old",
+   "sentenceIds": [
+    "de.a2.sent.u01_42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.sich_niederlassen",
+   "lemma": "sich niederlassen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستقر",
+    "en": "to settle down"
+   },
+   "conceptId": "c.a2.settle_down",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.semester",
+   "lemma": "Semester",
+   "article": "das",
+   "plural": "Semester",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترم دراسي",
+    "en": "semester"
+   },
+   "conceptId": "c.a2.semester",
+   "sentenceIds": [
+    "de.a2.sent.u01_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.vocab.bibliothek",
+   "lemma": "Bibliothek",
+   "article": "die",
+   "plural": "Bibliotheken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكتبة",
+    "en": "library"
+   },
+   "conceptId": "c.a2.library",
+   "sentenceIds": [
+    "de.a2.sent.u01_11"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -3630,6 +5066,446 @@
    "needsReview": false
   },
   {
+   "id": "de.a2.sent.u01_05",
+   "text": "Ich bin in einem kleinen Dorf in Oberägypten geboren.",
+   "translations": {
+    "ar": "اتولدت في قرية صغيرة في الصعيد.",
+    "en": "I was born in a small village in Upper Egypt."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_06",
+   "text": "Ich erinnere mich an meinen ersten Tag im Kindergarten.",
+   "translations": {
+    "ar": "فاكر أول يوم ليا في الحضانة.",
+    "en": "I remember my first day at kindergarten."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_07",
+   "text": "Als Schüler hatte ich immer gute Noten.",
+   "translations": {
+    "ar": "وأنا تلميذ كنت دايمًا بجيب درجات حلوة.",
+    "en": "As a pupil I always got good grades."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_08",
+   "text": "Ich habe meine Hausaufgaben oft zu Hause vergessen.",
+   "translations": {
+    "ar": "كنت كتير بنسى الواجب في البيت.",
+    "en": "I often forgot my homework at home."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_09",
+   "text": "Am ersten Schultag war ich sehr nervös.",
+   "translations": {
+    "ar": "أول يوم في المدرسة كنت متوتر جدًا.",
+    "en": "On my first day at school I was very nervous."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_10",
+   "text": "Ein Professor hat mir geholfen, ein Stipendium zu bekommen.",
+   "translations": {
+    "ar": "أستاذ جامعي ساعدني آخد منحة دراسية.",
+    "en": "A professor helped me get a scholarship."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_11",
+   "text": "In meinem zweiten Semester habe ich jeden Tag in der Bibliothek gelernt.",
+   "translations": {
+    "ar": "في الترم التاني كنت بذاكر كل يوم في المكتبة.",
+    "en": "In my second semester I studied every day in the library."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_12",
+   "text": "Einer meiner Mitschüler wurde mein bester Freund.",
+   "translations": {
+    "ar": "واحد من زمايلي في الدراسة بقى أعز أصحابي.",
+    "en": "One of my classmates became my best friend."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_13",
+   "text": "Meine Eltern waren stolz, als ich mein Zeugnis bekommen habe.",
+   "translations": {
+    "ar": "أهلي كانوا فخورين لما أخدت الشهادة.",
+    "en": "My parents were proud when I got my diploma."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_14",
+   "text": "Ich habe als Angestellter in einer Fabrik gearbeitet, und meine Schicht begann um sechs.",
+   "translations": {
+    "ar": "اشتغلت موظف في مصنع، والوردية بتبدأ الساعة ستة.",
+    "en": "I worked as an employee in a factory, and my shift started at six."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_15",
+   "text": "Nachdem die Fabrik geschlossen hatte, war ich ein Jahr arbeitslos.",
+   "translations": {
+    "ar": "بعد ما المصنع قفل كنت عاطل لمدة سنة.",
+    "en": "After the factory closed I was unemployed for a year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_16",
+   "text": "Ich habe auf eine neue Gelegenheit gehofft, und mein Traum ist wahr geworden.",
+   "translations": {
+    "ar": "كنت بأمل في فرصة جديدة، وحلمي اتحقق.",
+    "en": "I hoped for a new opportunity, and my dream came true."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_17",
+   "text": "Dann habe ich entschieden, mein Leben zu verändern.",
+   "translations": {
+    "ar": "وقتها قررت أغيّر حياتي.",
+    "en": "Then I decided to change my life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_18",
+   "text": "Als ich ausgewandert bin, war alles neu.",
+   "translations": {
+    "ar": "لما هاجرت، كل حاجة كانت جديدة.",
+    "en": "When I emigrated, everything was new."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_19",
+   "text": "Später habe ich mich in einer kleinen Stadt in der Nähe meiner Heimatstadt niedergelassen.",
+   "translations": {
+    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
+    "en": "Later I settled down in a small town near my hometown."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_20",
+   "text": "Unsere Verlobungsfeier war klein, und wir haben jedem Verwandten eine Einladung geschickt.",
+   "translations": {
+    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
+    "en": "Our engagement party was small, and we sent an invitation to every relative."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_21",
+   "text": "Meine Tante hat sich letztes Jahr scheiden lassen.",
+   "translations": {
+    "ar": "خالتي اتطلقت السنة اللي فاتت.",
+    "en": "My aunt went through a divorce last year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_22",
+   "text": "Sie war mit Zwillingen schwanger.",
+   "translations": {
+    "ar": "كانت حامل في توأم.",
+    "en": "She was pregnant with twins."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_23",
+   "text": "Es ist nicht leicht, Kinder zu erziehen und gleichzeitig zu arbeiten.",
+   "translations": {
+    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
+    "en": "It is not easy to raise children and work at the same time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_24",
+   "text": "Meine Großmutter ist Witwe, und sie lebt für ihre Enkelkinder.",
+   "translations": {
+    "ar": "جدتي أرملة، وعايشة لحفيدها.",
+    "en": "My grandmother is a widow, and she lives for her grandchildren."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_25",
+   "text": "Das Begräbnis meines Großvaters war im Dorf.",
+   "translations": {
+    "ar": "جنازة جدي كانت في القرية.",
+    "en": "My grandfather's funeral was in the village."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_26",
+   "text": "Mein Vater hat ein Testament geschrieben, und ich habe das Haus geerbt.",
+   "translations": {
+    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
+    "en": "My father wrote a will, and I inherited the house."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_27",
+   "text": "Das Erbe war klein, aber wichtig.",
+   "translations": {
+    "ar": "الميراث كان صغير بس مهم.",
+    "en": "The inheritance was small but important."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_28",
+   "text": "In ein anderes Land zu ziehen war ein Wendepunkt, ein echter Meilenstein in meinem Leben.",
+   "translations": {
+    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
+    "en": "Moving to another country was a turning point, a real milestone in my life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_29",
+   "text": "Die Leute fragen oft nach meiner Herkunft.",
+   "translations": {
+    "ar": "الناس كتير بتسأل عن أصلي.",
+    "en": "People often ask about my origin."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_30",
+   "text": "Dieser Sommer ist meine schönste Erinnerung.",
+   "translations": {
+    "ar": "الصيف ده أحلى ذكرى عندي.",
+    "en": "That summer is my best memory."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_31",
+   "text": "Ich werde diesen Moment nie vergessen.",
+   "translations": {
+    "ar": "عمري ما هنسى اللحظة دي.",
+    "en": "I will never forget that moment."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_32",
+   "text": "Ich bin meiner Familie dankbar, und ich vermisse meine alten Freunde.",
+   "translations": {
+    "ar": "أنا ممتن لعيلتي، ووحشني أصحابي القدام.",
+    "en": "I am grateful for my family, and I miss my old friends."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_33",
+   "text": "Die ersten Monate waren einsam.",
+   "translations": {
+    "ar": "أول شهور كنت وحيد.",
+    "en": "The first months were lonely."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_34",
+   "text": "Ich bereue nichts.",
+   "translations": {
+    "ar": "مش نادم على حاجة.",
+    "en": "I regret nothing."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_35",
+   "text": "Am Anfang wollte ich bleiben, aber am Ende wollte ich zurückkehren.",
+   "translations": {
+    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
+    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_36",
+   "text": "Ich habe den Brief mit meiner Unterschrift unterschrieben und an die Versicherung geschickt.",
+   "translations": {
+    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
+    "en": "I signed the letter with my signature and sent it to the insurance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_37",
+   "text": "Ich habe einen Kredit aufgenommen, um meine Steuern zu bezahlen, und jetzt zahle ich ihn von meinem Einkommen zurück.",
+   "translations": {
+    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
+    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_38",
+   "text": "Ich bewahre alte Fotos in einem Fotoalbum auf und schreibe darüber in meinem Tagebuch.",
+   "translations": {
+    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
+    "en": "I keep old photos in a photo album and write about them in my diary."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_39",
+   "text": "Meine Ersparnisse sind klein, aber sie reichen für ein ruhiges Leben.",
+   "translations": {
+    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
+    "en": "My savings are small, but they are enough for a quiet life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_40",
+   "text": "Als Jugendlicher konnte ich es kaum erwarten, Erwachsener zu sein.",
+   "translations": {
+    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
+    "en": "As a teenager I could not wait to be an adult."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_41",
+   "text": "Mein Vater geht nächstes Jahr in Rente, und dann lebt er von seiner Rente.",
+   "translations": {
+    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
+    "en": "My father will retire next year, and then he will live on his pension."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_42",
+   "text": "Wir alle altern, und mein Alter macht mir keine Sorgen.",
+   "translations": {
+    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
+    "en": "We all grow old, and my age does not worry me."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_43",
+   "text": "Als mein Sohn ein Baby war, habe ich wenig geschlafen.",
+   "translations": {
+    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
+    "en": "When my son was a baby, I did not sleep much."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "de.a2.sent.u01_44",
+   "text": "Mein Wunsch ist ein ruhiges Leben in der Nähe meiner Familie.",
+   "translations": {
+    "ar": "أمنيتي حياة هادية قريبة من عيلتي.",
+    "en": "My wish is a quiet life near my family."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
    "id": "de.a2.sent.u02_01",
    "text": "Ich habe meinen Freund auf einer Party getroffen.",
    "translations": {
@@ -4618,7 +6494,57 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "de.a2.text.biography",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Mein Leben in einem Dorf und einer Stadt",
+   "body": "Ich bin in einem kleinen Dorf in Oberägypten geboren. Als Kind habe ich bei meinen Großeltern gewohnt; meine Eltern hatten dort ein kleines Geschäft. Mit achtzehn bin ich in die Stadt gezogen und habe Pharmazie studiert. Das Studium war schwer: viele Prüfungen, wenig Geld und wenig Schlaf. Nach dem Studium habe ich in einem Krankenhaus gearbeitet. Vor fünf Jahren habe ich geheiratet, und heute habe ich zwei Kinder. Wenn ich zurückblicke, ist das Dorf noch immer meine Heimat.",
+   "translation": {
+    "en": "I was born in a small village in Upper Egypt. As a child I lived with my grandparents; my parents had a small shop there. When I was eighteen I moved to the city and studied pharmacy. The studies were hard: many exams, little money and little sleep. After my studies I worked in a hospital. Five years ago I got married, and today I have two children. When I look back, the village is still my home.",
+    "ar": "اتولدت في قرية صغيرة في الصعيد. وأنا صغير كنت عايش عند جدي وجدتي؛ وأهلي كان عندهم محل صغير هناك. لما بقيت 18 سنة عزّلت المدينة ودرست صيدلة. الدراسة كانت صعبة: امتحانات كتير، وفلوس قليلة، ونوم قليل. بعد الدراسة اشتغلت في مستشفى. من خمس سنين اتجوزت، والنهاردة عندي طفلين. ولما أبصّ ورا، القرية لسه بيتي."
+   },
+   "glossary": [
+    "de.a2.vocab.dorf",
+    "de.a2.vocab.geboren_werden",
+    "de.a2.vocab.studieren",
+    "de.a2.vocab.heiraten",
+    "de.a2.vocab.kindheit"
+   ],
+   "questions": [
+    {
+     "question": "Wo ist der Erzähler geboren?",
+     "options": [
+      "In Kairo",
+      "In einem Dorf",
+      "In Deutschland"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was hat er studiert?",
+     "options": [
+      "Medizin",
+      "Jura",
+      "Pharmazie"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Wie viele Kinder hat er heute?",
+     "options": [
+      "Ein Kind",
+      "Zwei Kinder",
+      "Drei Kinder"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "writingPrompts": [
   {
    "id": "de.a2.write.u01",
