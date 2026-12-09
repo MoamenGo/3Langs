@@ -40,6 +40,11 @@ def check() -> list[dict]:
                     out.append(dict(where=where, field="translations.ar", issue="missing Arabic"))
                 if not t.get("en"):
                     out.append(dict(where=where, field="translations.en", issue="missing English"))
+                for f in ("lemma", "article", "plural"):
+                    v = w.get(f)
+                    if isinstance(v, str) and v and v[-1].isdigit():
+                        out.append(dict(where=where, field=f,
+                                        issue=f"value ends in a digit ({v!r})"))
                 if w.get("pos") == "n":
                     if not w.get("article"):
                         out.append(dict(where=where, field="article", issue="noun without article"))
