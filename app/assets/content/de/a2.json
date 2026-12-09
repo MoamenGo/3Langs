@@ -294,7 +294,8 @@
     "de.a2.u06.l02",
     "de.a2.u06.l03",
     "de.a2.u06.l04",
-    "de.a2.u06.l05"
+    "de.a2.u06.l05",
+    "de.a2.u06.l06"
    ],
    "sharedUnitId": "u.a2.06",
    "exerciseIds": [
@@ -302,7 +303,13 @@
     "de.a2.gram.u06.ex02",
     "de.a2.gram.u06.ex03",
     "de.a2.gram.u06.ex04",
-    "de.a2.u06.cloze.01"
+    "de.a2.u06.cloze.01",
+    "de.a2.u06.cloze.02",
+    "de.a2.u06.cloze.03",
+    "de.a2.u06.cloze.04",
+    "de.a2.u06.cloze.05",
+    "de.a2.u06.cloze.06",
+    "de.a2.u06.cloze.07"
    ],
    "recycleFrom": [
     "de.a2.u03",
@@ -344,7 +351,10 @@
     "de.a2.gram.u07.ex02",
     "de.a2.gram.u07.ex03",
     "de.a2.gram.u07.ex04",
-    "de.a2.u07.cloze.01"
+    "de.a2.u07.cloze.01",
+    "de.a2.u07.cloze.02",
+    "de.a2.u07.cloze.03",
+    "de.a2.u07.cloze.04"
    ],
    "recycleFrom": [
     "de.a2.u04",
@@ -1458,8 +1468,22 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 1"
    },
    "items": [
-    "de.a2.vocab.herunterladen",
-    "de.a2.vocab.bildschirm"
+    "de.a2.vocab.wenn",
+    "de.a2.vocab.smartphone",
+    "de.a2.vocab.laptop",
+    "de.a2.vocab.tastatur",
+    "de.a2.vocab.ladegeraet",
+    "de.a2.vocab.akku",
+    "de.a2.vocab.wlan",
+    "de.a2.vocab.konto",
+    "de.a2.vocab.app",
+    "de.a2.vocab.hochladen",
+    "de.a2.vocab.installieren",
+    "de.a2.vocab.aktualisieren",
+    "de.a2.vocab.speichern",
+    "de.a2.vocab.loeschen",
+    "de.a2.vocab.datei",
+    "de.a2.vocab.ordner"
    ]
   },
   {
@@ -1472,14 +1496,58 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 2"
    },
    "items": [
-    "de.a2.vocab.passwort",
-    "de.a2.vocab.wenn"
+    "de.a2.vocab.cloud",
+    "de.a2.vocab.sicherung",
+    "de.a2.vocab.virus",
+    "de.a2.vocab.spam",
+    "de.a2.vocab.benachrichtigung",
+    "de.a2.vocab.e_mail_adresse",
+    "de.a2.vocab.sozialen_medien",
+    "de.a2.vocab.kommentar",
+    "de.a2.vocab.liken",
+    "de.a2.vocab.follower",
+    "de.a2.vocab.influencer",
+    "de.a2.vocab.streamen",
+    "de.a2.vocab.serie",
+    "de.a2.vocab.folge",
+    "de.a2.vocab.dokumentation",
+    "de.a2.vocab.nachrichten",
+    "de.a2.vocab.artikel"
    ]
   },
   {
    "id": "de.a2.u06.l03",
    "unitId": "de.a2.u06",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Media and technology: words 3",
+    "ar": "الإعلام والتكنولوجيا: كلمات 3"
+   },
+   "items": [
+    "de.a2.vocab.journalist",
+    "de.a2.vocab.schlagzeile",
+    "de.a2.vocab.werbung",
+    "de.a2.vocab.abo",
+    "de.a2.vocab.kanal",
+    "de.a2.vocab.podcast",
+    "de.a2.vocab.kopfhoerer",
+    "de.a2.vocab.lautsprecher",
+    "de.a2.vocab.kamera",
+    "de.a2.vocab.konsole",
+    "de.a2.vocab.datenschutz",
+    "de.a2.vocab.einstellungen",
+    "de.a2.vocab.sich_anmelden",
+    "de.a2.vocab.sich_abmelden",
+    "de.a2.vocab.bildschirmzeit",
+    "de.a2.vocab.smart_home",
+    "de.a2.vocab.kabel"
+   ]
+  },
+  {
+   "id": "de.a2.u06.l04",
+   "unitId": "de.a2.u06",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Comparative, superlative and wenn",
@@ -1495,9 +1563,9 @@
    ]
   },
   {
-   "id": "de.a2.u06.l04",
+   "id": "de.a2.u06.l05",
    "unitId": "de.a2.u06",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: media and technology",
@@ -1507,23 +1575,75 @@
     "de.a2.sent.u06_01",
     "de.a2.sent.u06_02",
     "de.a2.sent.u06_03",
-    "de.a2.sent.u06_04"
+    "de.a2.sent.u06_04",
+    "de.a2.sent.u06_05",
+    "de.a2.sent.u06_06",
+    "de.a2.sent.u06_07",
+    "de.a2.sent.u06_08",
+    "de.a2.sent.u06_09",
+    "de.a2.sent.u06_10"
    ]
   },
   {
-   "id": "de.a2.u06.l05",
+   "id": "de.a2.u06.l06",
    "unitId": "de.a2.u06",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "de.a2.vocab.herunterladen",
-    "de.a2.vocab.bildschirm",
-    "de.a2.vocab.passwort",
-    "de.a2.vocab.wenn"
+    "de.a2.vocab.wenn",
+    "de.a2.vocab.smartphone",
+    "de.a2.vocab.laptop",
+    "de.a2.vocab.tastatur",
+    "de.a2.vocab.ladegeraet",
+    "de.a2.vocab.akku",
+    "de.a2.vocab.wlan",
+    "de.a2.vocab.konto",
+    "de.a2.vocab.app",
+    "de.a2.vocab.hochladen",
+    "de.a2.vocab.installieren",
+    "de.a2.vocab.aktualisieren",
+    "de.a2.vocab.speichern",
+    "de.a2.vocab.loeschen",
+    "de.a2.vocab.datei",
+    "de.a2.vocab.ordner",
+    "de.a2.vocab.cloud",
+    "de.a2.vocab.sicherung",
+    "de.a2.vocab.virus",
+    "de.a2.vocab.spam",
+    "de.a2.vocab.benachrichtigung",
+    "de.a2.vocab.e_mail_adresse",
+    "de.a2.vocab.sozialen_medien",
+    "de.a2.vocab.kommentar",
+    "de.a2.vocab.liken",
+    "de.a2.vocab.follower",
+    "de.a2.vocab.influencer",
+    "de.a2.vocab.streamen",
+    "de.a2.vocab.serie",
+    "de.a2.vocab.folge",
+    "de.a2.vocab.dokumentation",
+    "de.a2.vocab.nachrichten",
+    "de.a2.vocab.artikel",
+    "de.a2.vocab.journalist",
+    "de.a2.vocab.schlagzeile",
+    "de.a2.vocab.werbung",
+    "de.a2.vocab.abo",
+    "de.a2.vocab.kanal",
+    "de.a2.vocab.podcast",
+    "de.a2.vocab.kopfhoerer",
+    "de.a2.vocab.lautsprecher",
+    "de.a2.vocab.kamera",
+    "de.a2.vocab.konsole",
+    "de.a2.vocab.datenschutz",
+    "de.a2.vocab.einstellungen",
+    "de.a2.vocab.sich_anmelden",
+    "de.a2.vocab.sich_abmelden",
+    "de.a2.vocab.bildschirmzeit",
+    "de.a2.vocab.smart_home",
+    "de.a2.vocab.kabel"
    ]
   },
   {
@@ -1536,8 +1656,22 @@
     "ar": "الصحة واللياقة: كلمات 1"
    },
    "items": [
-    "de.a2.vocab.fitnessstudio",
-    "de.a2.vocab.ernaehrung"
+    "de.a2.vocab.genug",
+    "de.a2.vocab.gesundheit",
+    "de.a2.vocab.gesund",
+    "de.a2.vocab.krankheit",
+    "de.a2.vocab.symptom",
+    "de.a2.vocab.praxis",
+    "de.a2.vocab.notfall",
+    "de.a2.vocab.krankenwagen",
+    "de.a2.vocab.operation",
+    "de.a2.vocab.blutuntersuchung",
+    "de.a2.vocab.roentgenbild",
+    "de.a2.vocab.kalorie",
+    "de.a2.vocab.vitamin",
+    "de.a2.vocab.protein",
+    "de.a2.vocab.fett",
+    "de.a2.vocab.bewegung"
    ]
   },
   {
@@ -1550,8 +1684,22 @@
     "ar": "الصحة واللياقة: كلمات 2"
    },
    "items": [
-    "de.a2.vocab.gewicht",
-    "de.a2.vocab.genug"
+    "de.a2.vocab.trainer",
+    "de.a2.vocab.muskel",
+    "de.a2.vocab.dehnen",
+    "de.a2.vocab.yoga",
+    "de.a2.vocab.abnehmen",
+    "de.a2.vocab.fit",
+    "de.a2.vocab.verletzung",
+    "de.a2.vocab.verband",
+    "de.a2.vocab.sich_erholen",
+    "de.a2.vocab.vorbeugung",
+    "de.a2.vocab.psychische_gesundheit",
+    "de.a2.vocab.sich_entspannen",
+    "de.a2.vocab.mit_dem_rauchen_aufhoeren",
+    "de.a2.vocab.alkohol",
+    "de.a2.vocab.gut_schlafen",
+    "de.a2.vocab.vorsorgeuntersuchung"
    ]
   },
   {
@@ -1585,7 +1733,13 @@
     "de.a2.sent.u07_01",
     "de.a2.sent.u07_02",
     "de.a2.sent.u07_03",
-    "de.a2.sent.u07_04"
+    "de.a2.sent.u07_04",
+    "de.a2.sent.u07_05",
+    "de.a2.sent.u07_06",
+    "de.a2.sent.u07_07",
+    "de.a2.sent.u07_08",
+    "de.a2.sent.u07_09",
+    "de.a2.sent.u07_10"
    ]
   },
   {
@@ -1598,10 +1752,38 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
-    "de.a2.vocab.fitnessstudio",
-    "de.a2.vocab.ernaehrung",
-    "de.a2.vocab.gewicht",
-    "de.a2.vocab.genug"
+    "de.a2.vocab.genug",
+    "de.a2.vocab.gesundheit",
+    "de.a2.vocab.gesund",
+    "de.a2.vocab.krankheit",
+    "de.a2.vocab.symptom",
+    "de.a2.vocab.praxis",
+    "de.a2.vocab.notfall",
+    "de.a2.vocab.krankenwagen",
+    "de.a2.vocab.operation",
+    "de.a2.vocab.blutuntersuchung",
+    "de.a2.vocab.roentgenbild",
+    "de.a2.vocab.kalorie",
+    "de.a2.vocab.vitamin",
+    "de.a2.vocab.protein",
+    "de.a2.vocab.fett",
+    "de.a2.vocab.bewegung",
+    "de.a2.vocab.trainer",
+    "de.a2.vocab.muskel",
+    "de.a2.vocab.dehnen",
+    "de.a2.vocab.yoga",
+    "de.a2.vocab.abnehmen",
+    "de.a2.vocab.fit",
+    "de.a2.vocab.verletzung",
+    "de.a2.vocab.verband",
+    "de.a2.vocab.sich_erholen",
+    "de.a2.vocab.vorbeugung",
+    "de.a2.vocab.psychische_gesundheit",
+    "de.a2.vocab.sich_entspannen",
+    "de.a2.vocab.mit_dem_rauchen_aufhoeren",
+    "de.a2.vocab.alkohol",
+    "de.a2.vocab.gut_schlafen",
+    "de.a2.vocab.vorsorgeuntersuchung"
    ]
   },
   {
@@ -1916,35 +2098,35 @@
    },
    "items": [
     "de.a2.vocab.geboren_werden",
-    "de.a2.vocab.erwachsene",
-    "de.a2.vocab.verlobung",
-    "de.a2.vocab.stolz",
-    "de.a2.vocab.einkommen",
+    "de.a2.vocab.kindergarten",
+    "de.a2.vocab.schwanger",
+    "de.a2.vocab.ersparnis",
     "de.a2.vocab.erbe",
-    "de.a2.vocab.ende",
-    "de.a2.vocab.lieben",
-    "de.a2.vocab.mitbewohner",
-    "de.a2.vocab.uebernachten",
+    "de.a2.vocab.wunsch",
+    "de.a2.vocab.sich_streiten",
+    "de.a2.vocab.ehefrau",
     "de.a2.vocab.schuechtern",
-    "de.a2.vocab.widersprechen",
-    "de.a2.vocab.schuh",
-    "de.a2.vocab.jeans",
-    "de.a2.vocab.stiefel",
+    "de.a2.vocab.teilen",
+    "de.a2.vocab.schwarz",
+    "de.a2.vocab.hut",
     "de.a2.vocab.sonnenbrille",
-    "de.a2.vocab.muster",
-    "de.a2.vocab.gebraucht",
-    "de.a2.vocab.lockig",
-    "de.a2.vocab.mieter",
+    "de.a2.vocab.einfarbig",
+    "de.a2.vocab.verkaeufer",
+    "de.a2.vocab.haengen",
     "de.a2.vocab.einziehen",
-    "de.a2.vocab.hecke",
-    "de.a2.vocab.feucht",
-    "de.a2.vocab.ruhige_gegend",
-    "de.a2.vocab.befristet",
+    "de.a2.vocab.reparieren",
+    "de.a2.vocab.aufbauen",
+    "de.a2.vocab.lohn",
     "de.a2.vocab.fabrik",
-    "de.a2.vocab.bauer",
-    "de.a2.vocab.teamarbeit",
-    "de.a2.vocab.bildschirm",
-    "de.a2.vocab.schneiden"
+    "de.a2.vocab.befoerderung",
+    "de.a2.vocab.pendeln",
+    "de.a2.vocab.konto",
+    "de.a2.vocab.sicherung",
+    "de.a2.vocab.streamen",
+    "de.a2.vocab.kanal",
+    "de.a2.vocab.bildschirmzeit",
+    "de.a2.vocab.krankenwagen",
+    "de.a2.vocab.muskel"
    ]
   },
   {
@@ -6227,60 +6409,6 @@
    "audioId": "de.a2.vocab.krankmeldung.audio"
   },
   {
-   "id": "de.a2.vocab.herunterladen",
-   "lemma": "herunterladen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ينزّل، يحمّل",
-    "en": "to download"
-   },
-   "conceptId": "c.a2.download",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.herunterladen.audio"
-  },
-  {
-   "id": "de.a2.vocab.bildschirm",
-   "lemma": "Bildschirm",
-   "article": "der",
-   "plural": "Bildschirme",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاشة",
-    "en": "screen"
-   },
-   "conceptId": "c.a2.screen",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.bildschirm.audio"
-  },
-  {
-   "id": "de.a2.vocab.passwort",
-   "lemma": "Passwort",
-   "article": "das",
-   "plural": "Passwörter",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "باسورد",
-    "en": "password"
-   },
-   "conceptId": "c.a2.password",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.passwort.audio"
-  },
-  {
    "id": "de.a2.vocab.wenn",
    "lemma": "wenn",
    "article": null,
@@ -6301,58 +6429,964 @@
    "audioId": "de.a2.vocab.wenn.audio"
   },
   {
-   "id": "de.a2.vocab.fitnessstudio",
-   "lemma": "Fitnessstudio",
+   "id": "de.a2.vocab.smartphone",
+   "lemma": "Smartphone",
    "article": "das",
-   "plural": "Fitnessstudios",
+   "plural": "Smartphones",
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "جيم",
-    "en": "gym"
+    "ar": "موبايل",
+    "en": "smartphone"
    },
-   "conceptId": "c.a2.gym",
+   "conceptId": "c.a2.smartphone",
+   "sentenceIds": [
+    "de.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.smartphone.audio"
+  },
+  {
+   "id": "de.a2.vocab.laptop",
+   "lemma": "Laptop",
+   "article": "der",
+   "plural": "Laptops",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لابتوب",
+    "en": "laptop"
+   },
+   "conceptId": "c.a2.laptop",
+   "sentenceIds": [
+    "de.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.laptop.audio"
+  },
+  {
+   "id": "de.a2.vocab.tastatur",
+   "lemma": "Tastatur",
+   "article": "die",
+   "plural": "Tastaturen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كيبورد",
+    "en": "keyboard"
+   },
+   "conceptId": "c.a2.keyboard",
+   "sentenceIds": [
+    "de.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.tastatur.audio"
+  },
+  {
+   "id": "de.a2.vocab.ladegeraet",
+   "lemma": "Ladegerät",
+   "article": "das",
+   "plural": "Ladegeräte",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاحن",
+    "en": "charger"
+   },
+   "conceptId": "c.a2.charger",
+   "sentenceIds": [
+    "de.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ladegeraet.audio"
+  },
+  {
+   "id": "de.a2.vocab.akku",
+   "lemma": "Akku",
+   "article": "der",
+   "plural": "Akkus",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطارية",
+    "en": "battery"
+   },
+   "conceptId": "c.a2.battery",
+   "sentenceIds": [
+    "de.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.akku.audio"
+  },
+  {
+   "id": "de.a2.vocab.wlan",
+   "lemma": "WLAN",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "واي فاي",
+    "en": "wifi"
+   },
+   "conceptId": "c.a2.wifi",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.fitnessstudio.audio"
+   "audioId": "de.a2.vocab.wlan.audio"
   },
   {
-   "id": "de.a2.vocab.ernaehrung",
-   "lemma": "Ernährung",
+   "id": "de.a2.vocab.konto",
+   "lemma": "Konto",
+   "article": "das",
+   "plural": "Konten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب",
+    "en": "account"
+   },
+   "conceptId": "c.a2.account",
+   "sentenceIds": [
+    "de.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.konto.audio"
+  },
+  {
+   "id": "de.a2.vocab.app",
+   "lemma": "App",
+   "article": "die",
+   "plural": "Apps",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تطبيق",
+    "en": "app"
+   },
+   "conceptId": "c.a2.app",
+   "sentenceIds": [
+    "de.a2.sent.u06_07",
+    "de.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.app.audio"
+  },
+  {
+   "id": "de.a2.vocab.hochladen",
+   "lemma": "hochladen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرفع",
+    "en": "to upload"
+   },
+   "conceptId": "c.a2.upload",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.hochladen.audio"
+  },
+  {
+   "id": "de.a2.vocab.installieren",
+   "lemma": "installieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يثبّت",
+    "en": "to install"
+   },
+   "conceptId": "c.a2.install",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.installieren.audio"
+  },
+  {
+   "id": "de.a2.vocab.aktualisieren",
+   "lemma": "aktualisieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحدّث",
+    "en": "to update"
+   },
+   "conceptId": "c.a2.update",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.aktualisieren.audio"
+  },
+  {
+   "id": "de.a2.vocab.speichern",
+   "lemma": "speichern",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ",
+    "en": "to save (a file)"
+   },
+   "conceptId": "c.a2.save",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.speichern.audio"
+  },
+  {
+   "id": "de.a2.vocab.loeschen",
+   "lemma": "löschen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمسح",
+    "en": "to delete"
+   },
+   "conceptId": "c.a2.delete",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.loeschen.audio"
+  },
+  {
+   "id": "de.a2.vocab.datei",
+   "lemma": "Datei",
+   "article": "die",
+   "plural": "Dateien",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملف",
+    "en": "file"
+   },
+   "conceptId": "c.a2.file",
+   "sentenceIds": [
+    "de.a2.sent.u06_08",
+    "de.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.datei.audio"
+  },
+  {
+   "id": "de.a2.vocab.ordner",
+   "lemma": "Ordner",
+   "article": "der",
+   "plural": "Ordner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فولدر",
+    "en": "folder"
+   },
+   "conceptId": "c.a2.folder",
+   "sentenceIds": [
+    "de.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ordner.audio"
+  },
+  {
+   "id": "de.a2.vocab.cloud",
+   "lemma": "Cloud",
    "article": "die",
    "plural": null,
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "نظام أكل",
-    "en": "diet (food habits)"
+    "ar": "تخزين سحابي",
+    "en": "cloud storage"
    },
-   "conceptId": "c.a2.diet",
+   "conceptId": "c.a2.cloud",
+   "sentenceIds": [
+    "de.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.cloud.audio"
+  },
+  {
+   "id": "de.a2.vocab.sicherung",
+   "lemma": "Sicherung",
+   "article": "die",
+   "plural": "Sicherungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسخة احتياطية",
+    "en": "backup"
+   },
+   "conceptId": "c.a2.backup",
+   "sentenceIds": [
+    "de.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sicherung.audio"
+  },
+  {
+   "id": "de.a2.vocab.virus",
+   "lemma": "Virus",
+   "article": "der",
+   "plural": "Viren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيروس",
+    "en": "virus"
+   },
+   "conceptId": "c.a2.virus",
+   "sentenceIds": [
+    "de.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.virus.audio"
+  },
+  {
+   "id": "de.a2.vocab.spam",
+   "lemma": "Spam",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سبام",
+    "en": "spam"
+   },
+   "conceptId": "c.a2.spam",
+   "sentenceIds": [
+    "de.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.spam.audio"
+  },
+  {
+   "id": "de.a2.vocab.benachrichtigung",
+   "lemma": "Benachrichtigung",
+   "article": "die",
+   "plural": "Benachrichtigungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إشعار",
+    "en": "notification"
+   },
+   "conceptId": "c.a2.notification",
+   "sentenceIds": [
+    "de.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.benachrichtigung.audio"
+  },
+  {
+   "id": "de.a2.vocab.e_mail_adresse",
+   "lemma": "E-Mail-Adresse",
+   "article": "die",
+   "plural": "E-Mail-Adressen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيميل",
+    "en": "email address"
+   },
+   "conceptId": "c.a2.email_address",
+   "sentenceIds": [
+    "de.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.e_mail_adresse.audio"
+  },
+  {
+   "id": "de.a2.vocab.sozialen_medien",
+   "lemma": "sozialen Medien",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سوشيال ميديا",
+    "en": "social media"
+   },
+   "conceptId": "c.a2.social_media",
+   "sentenceIds": [
+    "de.a2.sent.u06_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sozialen_medien.audio"
+  },
+  {
+   "id": "de.a2.vocab.kommentar",
+   "lemma": "Kommentar",
+   "article": "der",
+   "plural": "Kommentare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كومنت",
+    "en": "comment"
+   },
+   "conceptId": "c.a2.comment",
+   "sentenceIds": [
+    "de.a2.sent.u06_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kommentar.audio"
+  },
+  {
+   "id": "de.a2.vocab.liken",
+   "lemma": "liken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعمل لايك",
+    "en": "to like (online)"
+   },
+   "conceptId": "c.a2.like_v",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.ernaehrung.audio"
+   "audioId": "de.a2.vocab.liken.audio"
   },
   {
-   "id": "de.a2.vocab.gewicht",
-   "lemma": "Gewicht",
+   "id": "de.a2.vocab.follower",
+   "lemma": "Follower",
+   "article": "der",
+   "plural": "Follower",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متابع",
+    "en": "follower"
+   },
+   "conceptId": "c.a2.follower",
+   "sentenceIds": [
+    "de.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.follower.audio"
+  },
+  {
+   "id": "de.a2.vocab.influencer",
+   "lemma": "Influencer",
+   "article": "der",
+   "plural": "Influencer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤثر",
+    "en": "influencer"
+   },
+   "conceptId": "c.a2.influencer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.influencer.audio"
+  },
+  {
+   "id": "de.a2.vocab.streamen",
+   "lemma": "streamen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشغّل أونلاين",
+    "en": "to stream"
+   },
+   "conceptId": "c.a2.stream",
+   "sentenceIds": [
+    "de.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.streamen.audio"
+  },
+  {
+   "id": "de.a2.vocab.serie",
+   "lemma": "Serie",
+   "article": "die",
+   "plural": "Serien",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسلسل",
+    "en": "series"
+   },
+   "conceptId": "c.a2.series",
+   "sentenceIds": [
+    "de.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.serie.audio"
+  },
+  {
+   "id": "de.a2.vocab.folge",
+   "lemma": "Folge",
+   "article": "die",
+   "plural": "Folgen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حلقة",
+    "en": "episode"
+   },
+   "conceptId": "c.a2.episode",
+   "sentenceIds": [
+    "de.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.folge.audio"
+  },
+  {
+   "id": "de.a2.vocab.dokumentation",
+   "lemma": "Dokumentation",
+   "article": "die",
+   "plural": "Dokumentationen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيلم وثائقي",
+    "en": "documentary"
+   },
+   "conceptId": "c.a2.documentary",
+   "sentenceIds": [
+    "de.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.dokumentation.audio"
+  },
+  {
+   "id": "de.a2.vocab.nachrichten",
+   "lemma": "Nachrichten",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار",
+    "en": "news"
+   },
+   "conceptId": "c.a2.news",
+   "sentenceIds": [
+    "de.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.nachrichten.audio"
+  },
+  {
+   "id": "de.a2.vocab.artikel",
+   "lemma": "Artikel",
+   "article": "der",
+   "plural": "Artikel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال",
+    "en": "article"
+   },
+   "conceptId": "c.a2.article",
+   "sentenceIds": [
+    "de.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.artikel.audio"
+  },
+  {
+   "id": "de.a2.vocab.journalist",
+   "lemma": "Journalist",
+   "article": "der",
+   "plural": "Journalisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحفي",
+    "en": "journalist"
+   },
+   "conceptId": "c.a2.journalist",
+   "sentenceIds": [
+    "de.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.journalist.audio"
+  },
+  {
+   "id": "de.a2.vocab.schlagzeile",
+   "lemma": "Schlagzeile",
+   "article": "die",
+   "plural": "Schlagzeilen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنوان الخبر",
+    "en": "headline"
+   },
+   "conceptId": "c.a2.headline",
+   "sentenceIds": [
+    "de.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.schlagzeile.audio"
+  },
+  {
+   "id": "de.a2.vocab.werbung",
+   "lemma": "Werbung",
+   "article": "die",
+   "plural": "Werbungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان",
+    "en": "advertisement"
+   },
+   "conceptId": "c.a2.advertisement",
+   "sentenceIds": [
+    "de.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.werbung.audio"
+  },
+  {
+   "id": "de.a2.vocab.abo",
+   "lemma": "Abo",
+   "article": "das",
+   "plural": "Abos",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اشتراك",
+    "en": "subscription"
+   },
+   "conceptId": "c.a2.subscription",
+   "sentenceIds": [
+    "de.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.abo.audio"
+  },
+  {
+   "id": "de.a2.vocab.kanal",
+   "lemma": "Kanal",
+   "article": "der",
+   "plural": "Kanäle",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قناة",
+    "en": "channel"
+   },
+   "conceptId": "c.a2.channel",
+   "sentenceIds": [
+    "de.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kanal.audio"
+  },
+  {
+   "id": "de.a2.vocab.podcast",
+   "lemma": "Podcast",
+   "article": "der",
+   "plural": "Podcasts",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بودكاست",
+    "en": "podcast"
+   },
+   "conceptId": "c.a2.podcast",
+   "sentenceIds": [
+    "de.a2.sent.u06_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.podcast.audio"
+  },
+  {
+   "id": "de.a2.vocab.kopfhoerer",
+   "lemma": "Kopfhörer",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "هيدفون",
+    "en": "headphones"
+   },
+   "conceptId": "c.a2.headphones",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kopfhoerer.audio"
+  },
+  {
+   "id": "de.a2.vocab.lautsprecher",
+   "lemma": "Lautsprecher",
+   "article": "der",
+   "plural": "Lautsprecher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سماعة",
+    "en": "speaker"
+   },
+   "conceptId": "c.a2.speaker",
+   "sentenceIds": [
+    "de.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.lautsprecher.audio"
+  },
+  {
+   "id": "de.a2.vocab.kamera",
+   "lemma": "Kamera",
+   "article": "die",
+   "plural": "Kameras",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاميرا",
+    "en": "camera"
+   },
+   "conceptId": "c.a2.camera",
+   "sentenceIds": [
+    "de.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kamera.audio"
+  },
+  {
+   "id": "de.a2.vocab.konsole",
+   "lemma": "Konsole",
+   "article": "die",
+   "plural": "Konsolen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جهاز ألعاب",
+    "en": "games console"
+   },
+   "conceptId": "c.a2.console",
+   "sentenceIds": [
+    "de.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.konsole.audio"
+  },
+  {
+   "id": "de.a2.vocab.datenschutz",
+   "lemma": "Datenschutz",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصوصية",
+    "en": "privacy"
+   },
+   "conceptId": "c.a2.privacy",
+   "sentenceIds": [
+    "de.a2.sent.u06_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.datenschutz.audio"
+  },
+  {
+   "id": "de.a2.vocab.einstellungen",
+   "lemma": "Einstellungen",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعدادات",
+    "en": "settings"
+   },
+   "conceptId": "c.a2.settings",
+   "sentenceIds": [
+    "de.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.einstellungen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_anmelden",
+   "lemma": "sich anmelden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يدخل على الحساب",
+    "en": "to log in"
+   },
+   "conceptId": "c.a2.log_in",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_anmelden.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_abmelden",
+   "lemma": "sich abmelden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يطلع من الحساب",
+    "en": "to log out"
+   },
+   "conceptId": "c.a2.log_out",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_abmelden.audio"
+  },
+  {
+   "id": "de.a2.vocab.bildschirmzeit",
+   "lemma": "Bildschirmzeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقت الشاشة",
+    "en": "screen time"
+   },
+   "conceptId": "c.a2.screen_time",
+   "sentenceIds": [
+    "de.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.bildschirmzeit.audio"
+  },
+  {
+   "id": "de.a2.vocab.smart_home",
+   "lemma": "Smart Home",
    "article": "das",
    "plural": null,
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "وزن",
-    "en": "weight"
+    "ar": "بيت ذكي",
+    "en": "smart home"
    },
-   "conceptId": "c.a2.weight",
-   "sentenceIds": [],
+   "conceptId": "c.a2.smart_home",
+   "sentenceIds": [
+    "de.a2.sent.u06_20"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.gewicht.audio"
+   "audioId": "de.a2.vocab.smart_home.audio"
+  },
+  {
+   "id": "de.a2.vocab.kabel",
+   "lemma": "Kabel",
+   "article": "das",
+   "plural": "Kabel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كابل",
+    "en": "cable"
+   },
+   "conceptId": "c.a2.cable",
+   "sentenceIds": [
+    "de.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kabel.audio"
   },
   {
    "id": "de.a2.vocab.genug",
@@ -6373,6 +7407,611 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.genug.audio"
+  },
+  {
+   "id": "de.a2.vocab.gesundheit",
+   "lemma": "Gesundheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة",
+    "en": "health"
+   },
+   "conceptId": "c.a2.health",
+   "sentenceIds": [
+    "de.a2.sent.u07_05",
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gesundheit.audio"
+  },
+  {
+   "id": "de.a2.vocab.gesund",
+   "lemma": "gesund",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحي",
+    "en": "healthy"
+   },
+   "conceptId": "c.a2.healthy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gesund.audio"
+  },
+  {
+   "id": "de.a2.vocab.krankheit",
+   "lemma": "Krankheit",
+   "article": "die",
+   "plural": "Krankheiten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرض",
+    "en": "illness"
+   },
+   "conceptId": "c.a2.illness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.krankheit.audio"
+  },
+  {
+   "id": "de.a2.vocab.symptom",
+   "lemma": "Symptom",
+   "article": "das",
+   "plural": "Symptome",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عَرَض",
+    "en": "symptom"
+   },
+   "conceptId": "c.a2.symptom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.symptom.audio"
+  },
+  {
+   "id": "de.a2.vocab.praxis",
+   "lemma": "Praxis",
+   "article": "die",
+   "plural": "Praxen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيادة",
+    "en": "clinic"
+   },
+   "conceptId": "c.a2.clinic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.praxis.audio"
+  },
+  {
+   "id": "de.a2.vocab.notfall",
+   "lemma": "Notfall",
+   "article": "der",
+   "plural": "Notfälle",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طوارئ",
+    "en": "emergency"
+   },
+   "conceptId": "c.a2.emergency",
+   "sentenceIds": [
+    "de.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.notfall.audio"
+  },
+  {
+   "id": "de.a2.vocab.krankenwagen",
+   "lemma": "Krankenwagen",
+   "article": "der",
+   "plural": "Krankenwagen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إسعاف",
+    "en": "ambulance"
+   },
+   "conceptId": "c.a2.ambulance",
+   "sentenceIds": [
+    "de.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.krankenwagen.audio"
+  },
+  {
+   "id": "de.a2.vocab.operation",
+   "lemma": "Operation",
+   "article": "die",
+   "plural": "Operationen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملية",
+    "en": "operation"
+   },
+   "conceptId": "c.a2.operation",
+   "sentenceIds": [
+    "de.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.operation.audio"
+  },
+  {
+   "id": "de.a2.vocab.blutuntersuchung",
+   "lemma": "Blutuntersuchung",
+   "article": "die",
+   "plural": "Blutuntersuchungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحليل دم",
+    "en": "blood test"
+   },
+   "conceptId": "c.a2.blood_test",
+   "sentenceIds": [
+    "de.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.blutuntersuchung.audio"
+  },
+  {
+   "id": "de.a2.vocab.roentgenbild",
+   "lemma": "Röntgenbild",
+   "article": "das",
+   "plural": "Röntgenbilder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أشعة",
+    "en": "x-ray"
+   },
+   "conceptId": "c.a2.x_ray",
+   "sentenceIds": [
+    "de.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.roentgenbild.audio"
+  },
+  {
+   "id": "de.a2.vocab.kalorie",
+   "lemma": "Kalorie",
+   "article": "die",
+   "plural": "Kalorien",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كالوري",
+    "en": "calorie"
+   },
+   "conceptId": "c.a2.calorie",
+   "sentenceIds": [
+    "de.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kalorie.audio"
+  },
+  {
+   "id": "de.a2.vocab.vitamin",
+   "lemma": "Vitamin",
+   "article": "das",
+   "plural": "Vitamine",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيتامين",
+    "en": "vitamin"
+   },
+   "conceptId": "c.a2.vitamin",
+   "sentenceIds": [
+    "de.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vitamin.audio"
+  },
+  {
+   "id": "de.a2.vocab.protein",
+   "lemma": "Protein",
+   "article": "das",
+   "plural": "Proteine",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بروتين",
+    "en": "protein"
+   },
+   "conceptId": "c.a2.protein",
+   "sentenceIds": [
+    "de.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.protein.audio"
+  },
+  {
+   "id": "de.a2.vocab.fett",
+   "lemma": "Fett",
+   "article": "das",
+   "plural": "Fette",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دهون",
+    "en": "fat"
+   },
+   "conceptId": "c.a2.fat_n",
+   "sentenceIds": [
+    "de.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.fett.audio"
+  },
+  {
+   "id": "de.a2.vocab.bewegung",
+   "lemma": "Bewegung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تمرين",
+    "en": "exercise"
+   },
+   "conceptId": "c.a2.exercise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.bewegung.audio"
+  },
+  {
+   "id": "de.a2.vocab.trainer",
+   "lemma": "Trainer",
+   "article": "der",
+   "plural": "Trainer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرب",
+    "en": "trainer"
+   },
+   "conceptId": "c.a2.trainer",
+   "sentenceIds": [
+    "de.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.trainer.audio"
+  },
+  {
+   "id": "de.a2.vocab.muskel",
+   "lemma": "Muskel",
+   "article": "der",
+   "plural": "Muskeln",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عضلة",
+    "en": "muscle"
+   },
+   "conceptId": "c.a2.muscle",
+   "sentenceIds": [
+    "de.a2.sent.u07_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.muskel.audio"
+  },
+  {
+   "id": "de.a2.vocab.dehnen",
+   "lemma": "dehnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمد",
+    "en": "to stretch"
+   },
+   "conceptId": "c.a2.stretch",
+   "sentenceIds": [
+    "de.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.dehnen.audio"
+  },
+  {
+   "id": "de.a2.vocab.yoga",
+   "lemma": "Yoga",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوجا",
+    "en": "yoga"
+   },
+   "conceptId": "c.a2.yoga",
+   "sentenceIds": [
+    "de.a2.sent.u07_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.yoga.audio"
+  },
+  {
+   "id": "de.a2.vocab.abnehmen",
+   "lemma": "abnehmen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخس",
+    "en": "to lose weight"
+   },
+   "conceptId": "c.a2.lose_weight",
+   "sentenceIds": [
+    "de.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.abnehmen.audio"
+  },
+  {
+   "id": "de.a2.vocab.fit",
+   "lemma": "fit",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ليّق",
+    "en": "fit"
+   },
+   "conceptId": "c.a2.fit_adj",
+   "sentenceIds": [
+    "de.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.fit.audio"
+  },
+  {
+   "id": "de.a2.vocab.verletzung",
+   "lemma": "Verletzung",
+   "article": "die",
+   "plural": "Verletzungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إصابة",
+    "en": "injury"
+   },
+   "conceptId": "c.a2.injury",
+   "sentenceIds": [
+    "de.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verletzung.audio"
+  },
+  {
+   "id": "de.a2.vocab.verband",
+   "lemma": "Verband",
+   "article": "der",
+   "plural": "Verbände",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رباط",
+    "en": "bandage"
+   },
+   "conceptId": "c.a2.bandage",
+   "sentenceIds": [
+    "de.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verband.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_erholen",
+   "lemma": "sich erholen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتعافى",
+    "en": "to recover"
+   },
+   "conceptId": "c.a2.recover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_erholen.audio"
+  },
+  {
+   "id": "de.a2.vocab.vorbeugung",
+   "lemma": "Vorbeugung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقاية",
+    "en": "prevention"
+   },
+   "conceptId": "c.a2.prevention",
+   "sentenceIds": [
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vorbeugung.audio"
+  },
+  {
+   "id": "de.a2.vocab.psychische_gesundheit",
+   "lemma": "psychische Gesundheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة نفسية",
+    "en": "mental health"
+   },
+   "conceptId": "c.a2.mental_health",
+   "sentenceIds": [
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.psychische_gesundheit.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_entspannen",
+   "lemma": "sich entspannen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسترخى",
+    "en": "to relax"
+   },
+   "conceptId": "c.a2.relax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_entspannen.audio"
+  },
+  {
+   "id": "de.a2.vocab.mit_dem_rauchen_aufhoeren",
+   "lemma": "mit dem Rauchen aufhören",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبطل سجاير",
+    "en": "to quit smoking"
+   },
+   "conceptId": "c.a2.quit_smoking",
+   "sentenceIds": [
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.mit_dem_rauchen_aufhoeren.audio"
+  },
+  {
+   "id": "de.a2.vocab.alkohol",
+   "lemma": "Alkohol",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كحول",
+    "en": "alcohol"
+   },
+   "conceptId": "c.a2.alcohol",
+   "sentenceIds": [
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.alkohol.audio"
+  },
+  {
+   "id": "de.a2.vocab.gut_schlafen",
+   "lemma": "gut schlafen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينام كويس",
+    "en": "to sleep well"
+   },
+   "conceptId": "c.a2.sleep_well",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gut_schlafen.audio"
+  },
+  {
+   "id": "de.a2.vocab.vorsorgeuntersuchung",
+   "lemma": "Vorsorgeuntersuchung",
+   "article": "die",
+   "plural": "Vorsorgeuntersuchungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف دوري",
+    "en": "check-up"
+   },
+   "conceptId": "c.a2.check_up",
+   "sentenceIds": [
+    "de.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vorsorgeuntersuchung.audio"
   },
   {
    "id": "de.a2.vocab.waehrend",
@@ -8132,6 +9771,198 @@
    "audioId": "de.a2.sent.u06_04.audio"
   },
   {
+   "id": "de.a2.sent.u06_05",
+   "text": "Mein Smartphone, mein Laptop und mein Tablet sind alle im selben Konto.",
+   "translations": {
+    "ar": "الموبايل واللابتوب والتابلت كلهم على نفس الحساب.",
+    "en": "My smartphone, my laptop and my tablet are all on the same account."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_05.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_06",
+   "text": "Der Akku ist leer, wo sind das Ladegerät und das Kabel?",
+   "translations": {
+    "ar": "البطارية فاضية، فين الشاحن والكابل؟",
+    "en": "The battery is empty, where is the charger and the cable?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_06.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_07",
+   "text": "Ich habe mein Passwort vergessen, deshalb kann ich mich nicht in der App anmelden.",
+   "translations": {
+    "ar": "نسيت الباسورد، فمش قادر أدخل على التطبيق.",
+    "en": "I forgot my password, so I cannot log in to the app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_07.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_08",
+   "text": "Lade die Datei herunter, speichere sie in einem Ordner und mache eine Sicherung in der Cloud.",
+   "translations": {
+    "ar": "نزّل الملف، احفظه في فولدر، واعمل نسخة احتياطية في السحابة.",
+    "en": "Download the file, save it in a folder and make a backup in the cloud."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_08.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_09",
+   "text": "Öffne diese E-Mail nicht; sie hat einen Virus und viel Spam.",
+   "translations": {
+    "ar": "متفتحش الإيميل ده؛ فيه فيروس وسبام كتير.",
+    "en": "Do not open that email; it has a virus and a lot of spam."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_09.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_10",
+   "text": "Schalte die Benachrichtigungen aus und prüfe die Einstellungen deiner E-Mail-Adresse.",
+   "translations": {
+    "ar": "اقفل الإشعارات وكشف على إعدادات الإيميل بتاعك.",
+    "en": "Turn off the notifications and check the settings of your email address."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_10.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_11",
+   "text": "In den sozialen Medien postet sie jeden Tag ein Foto und liest jeden Kommentar.",
+   "translations": {
+    "ar": "على السوشيال ميديا بتنزل صورة كل يوم وتقرا كل كومنت.",
+    "en": "On social media she posts a photo every day and reads every comment."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_11.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_12",
+   "text": "Ich like ihren Beitrag; sie hat viele Follower und ist Influencerin.",
+   "translations": {
+    "ar": "عملت لايك للبوست بتاعها؛ عندها متابعين كتير وهي مؤثرة.",
+    "en": "I like her post; she has a lot of followers and she is an influencer."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_12.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_13",
+   "text": "Wir streamen jeden Abend eine Serie, Folge für Folge.",
+   "translations": {
+    "ar": "بنشغّل مسلسل كل ليلة، حلقة كل مرة.",
+    "en": "We stream a series every evening, one episode at a time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_13.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_14",
+   "text": "Die Dokumentation läuft auf Kanal zwei nach den Nachrichten.",
+   "translations": {
+    "ar": "الفيلم الوثائقي على القناة التانية بعد الأخبار.",
+    "en": "The documentary is on channel two after the news."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_14.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_15",
+   "text": "Der Journalist hat einen Artikel mit einer starken Schlagzeile in der Zeitung geschrieben.",
+   "translations": {
+    "ar": "الصحفي كتب مقال بعنوان قوي في الجريدة.",
+    "en": "The journalist wrote an article with a strong headline in the newspaper."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_15.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_16",
+   "text": "Ich lese eine Zeitschrift auf dem Tablet und höre einen Podcast mit Kopfhörern.",
+   "translations": {
+    "ar": "بقرا مجلة على التابلت، وبسمع بودكاست بالهيدفون.",
+    "en": "I read a magazine on my tablet, and I listen to a podcast with headphones."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_16.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_17",
+   "text": "Die Werbung bietet ein günstiges Abo für den Lautsprecher und die Kamera.",
+   "translations": {
+    "ar": "الإعلان بيعرض اشتراك رخيص للسماعة والكاميرا.",
+    "en": "The advertisement offers a cheap subscription for the speaker and the camera."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_17.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_18",
+   "text": "Meine Bildschirmzeit ist zu hoch, weil ich jeden Abend an der Konsole spiele.",
+   "translations": {
+    "ar": "وقت الشاشة عندي عالي أوي عشان بلعب على جهاز الألعاب كل ليلة.",
+    "en": "My screen time is too high because I play on the console every night."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_18.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_19",
+   "text": "Datenschutz ist wichtig: Benutze ein langes Passwort und melde dich an geteilten Bildschirmen ab.",
+   "translations": {
+    "ar": "الخصوصية مهمة: استخدم باسورد طويل واطلع من الحساب على الشاشات المشتركة.",
+    "en": "Privacy matters: use a long password and log out on shared screens."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_19.audio"
+  },
+  {
+   "id": "de.a2.sent.u06_20",
+   "text": "Ich suche die Datei, stecke die Tastatur ein und aktualisiere die Smart-Home-App.",
+   "translations": {
+    "ar": "بدوّر على الملف، بوصل الكيبورد، وبحدّث تطبيق البيت الذكي.",
+    "en": "I search for the file, plug in the keyboard and update the smart home app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u06_20.audio"
+  },
+  {
    "id": "de.a2.sent.u07_01",
    "text": "Ich laufe dreimal pro Woche.",
    "translations": {
@@ -8178,6 +10009,186 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "de.a2.sent.u07_04.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_05",
+   "text": "Gesundheit ist wichtiger als das Gewicht, und gesunde Ernährung ist keine Diät.",
+   "translations": {
+    "ar": "الصحة أهم من الوزن، والأكل الصحي مش رجيم.",
+    "en": "Health is more important than weight, and a healthy diet is not a diet."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_05.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_06",
+   "text": "Ich habe Kopfschmerzen, Halsschmerzen und leichtes Fieber.",
+   "translations": {
+    "ar": "عندي صداع والتهاب زور وسخونية خفيفة.",
+    "en": "I have a headache, a sore throat and a slight fever."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_06.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_07",
+   "text": "Eine Erkältung kommt mit Husten und Niesen, die Grippe ist schlimmer.",
+   "translations": {
+    "ar": "البرد بيجي معاه كحة وعطس، والأنفلونزا أوحش.",
+    "en": "A cold comes with a cough and a sneeze, the flu is worse."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_07.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_08",
+   "text": "Der Arzt hat ein Rezept geschrieben, also bekomme ich das Medikament und die Tabletten.",
+   "translations": {
+    "ar": "الدكتور كتب روشتة، فأقدر أجيب الدوا والحبايات.",
+    "en": "The doctor wrote a prescription, so I can get the medicine and the pills."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_08.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_09",
+   "text": "Nimm den Krankenwagen ins Krankenhaus; das ist ein Notfall.",
+   "translations": {
+    "ar": "خد الإسعاف للمستشفى؛ دي حالة طوارئ.",
+    "en": "Take the ambulance to the hospital; this is an emergency."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_09.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_10",
+   "text": "Sie braucht eine Blutuntersuchung und ein Röntgenbild vor der Operation.",
+   "translations": {
+    "ar": "محتاجة تحليل دم وأشعة قبل العملية.",
+    "en": "She needs a blood test and an x-ray before the operation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_10.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_11",
+   "text": "Die Spritze hat geholfen, und die Allergie ist nicht schlimm.",
+   "translations": {
+    "ar": "الحقنة ساعدت، والحساسية مش خطيرة.",
+    "en": "The injection helped, and the allergy is not serious."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_11.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_12",
+   "text": "Ernährung heißt Vitamine und Protein, nicht nur Kalorien und Fett.",
+   "translations": {
+    "ar": "التغذية معناها فيتامينات وبروتين، مش كالوري ودهون بس.",
+    "en": "Nutrition means vitamins and protein, not only calories and fat."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_12.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_13",
+   "text": "Ich gehe zweimal pro Woche ins Fitnessstudio und mein Trainer sagt, ich soll mehr dehnen.",
+   "translations": {
+    "ar": "بروح الجيم مرتين في الأسبوع، والمدرب بيقولي لازم أمد أكتر.",
+    "en": "I go to the gym twice a week and my trainer says I should stretch more."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_13.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_14",
+   "text": "Meine Muskeln tun weh, weil ich zwei Stunden gelaufen und Rad gefahren bin.",
+   "translations": {
+    "ar": "عضلاتي بتوجعني عشان جريت وسقت عجلة ساعتين.",
+    "en": "My muscles hurt because I ran and cycled for two hours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_14.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_15",
+   "text": "Yoga hilft mir zu entspannen, und danach schlafe ich gut.",
+   "translations": {
+    "ar": "اليوجا بتساعدني أسترخي، وبنام كويس بعدها.",
+    "en": "Yoga helps me relax, and I sleep well after it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_15.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_16",
+   "text": "Ich will abnehmen, nicht zunehmen; ich will fit sein.",
+   "translations": {
+    "ar": "عايز أخس مش أزيد، وعايز أبقى ليّق.",
+    "en": "I want to lose weight, not gain weight; I want to be fit."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_16.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_17",
+   "text": "Die Verletzung ist klein: eine Wunde mit einem Verband, und sie heilt.",
+   "translations": {
+    "ar": "الإصابة صغيرة: جرح برباط، وهيتعافى.",
+    "en": "The injury is small: a wound with a bandage, and it will recover."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_17.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_18",
+   "text": "Vorbeugung und psychische Gesundheit sind wichtig: entspannen, mit dem Rauchen aufhören, weniger Alkohol und einmal im Jahr eine Vorsorgeuntersuchung.",
+   "translations": {
+    "ar": "الوقاية والصحة النفسية مهمين: استرخي، بطّل سجاير، كحول أقل، وكشف مرة في السنة.",
+    "en": "Prevention and mental health matter: relax, quit smoking, less alcohol, and a check-up once a year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_18.audio"
+  },
+  {
+   "id": "de.a2.sent.u07_19",
+   "text": "Meine Bauchschmerzen und Zahnschmerzen sind weg, aber ich habe noch Schmerzen im Rücken.",
+   "translations": {
+    "ar": "وجع بطني ووجع سناني راحوا، بس لسه عندي وجع في ضهري.",
+    "en": "My stomach ache and toothache are gone, but I still have pain in my back."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u07_19.audio"
   },
   {
    "id": "de.a2.sent.u08_01",
@@ -9608,7 +11619,7 @@
   },
   {
    "id": "de.a2.gram.u06.ex01",
-   "lessonId": "de.a2.u06.l03",
+   "lessonId": "de.a2.u06.l04",
    "unitId": "de.a2.u06",
    "type": "fill_blank",
    "prompt": "Mein Handy ist ___ als das alte. (schnell)",
@@ -9619,7 +11630,7 @@
   },
   {
    "id": "de.a2.gram.u06.ex02",
-   "lessonId": "de.a2.u06.l03",
+   "lessonId": "de.a2.u06.l04",
    "unitId": "de.a2.u06",
    "type": "fill_blank",
    "prompt": "Das ist der ___ Computer. (gut)",
@@ -9630,7 +11641,7 @@
   },
   {
    "id": "de.a2.gram.u06.ex03",
-   "lessonId": "de.a2.u06.l03",
+   "lessonId": "de.a2.u06.l04",
    "unitId": "de.a2.u06",
    "type": "fill_blank",
    "prompt": "Wenn ich Zeit ___, schreibe ich dir.",
@@ -9641,7 +11652,7 @@
   },
   {
    "id": "de.a2.gram.u06.ex04",
-   "lessonId": "de.a2.u06.l03",
+   "lessonId": "de.a2.u06.l04",
    "unitId": "de.a2.u06",
    "type": "fill_blank",
    "prompt": "Er ist ___ als ich. (alt)",
@@ -9652,12 +11663,78 @@
   },
   {
    "id": "de.a2.u06.cloze.01",
-   "lessonId": "de.a2.u06.l05",
+   "lessonId": "de.a2.u06.l06",
    "unitId": "de.a2.u06",
    "type": "cloze",
    "prompt": "____ ich Zeit habe, schicke ich dir eine Nachricht.",
    "answer": "Wenn",
    "base": "wenn",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.02",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Mein ____, mein Laptop und mein Tablet sind alle im selben Konto.",
+   "answer": "Smartphone",
+   "base": "Smartphone",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.03",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Der Akku ist leer, wo sind das ____ und das Kabel?",
+   "answer": "Ladegerät",
+   "base": "Ladegerät",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.04",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Ich habe mein Passwort vergessen, deshalb kann ich mich nicht in der ____ anmelden.",
+   "answer": "App",
+   "base": "App",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.05",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Lade die ____ herunter, speichere sie in einem Ordner und mache eine Sicherung in der Cloud.",
+   "answer": "Datei",
+   "base": "Datei",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.06",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Öffne diese E-Mail nicht; sie hat einen ____ und viel Spam.",
+   "answer": "Virus",
+   "base": "Virus",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u06.cloze.07",
+   "lessonId": "de.a2.u06.l06",
+   "unitId": "de.a2.u06",
+   "type": "cloze",
+   "prompt": "Schalte die Benachrichtigungen aus und prüfe die Einstellungen deiner ____.",
+   "answer": "E-Mail-Adresse",
+   "base": "E-Mail-Adresse",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -9713,6 +11790,39 @@
    "prompt": "Du solltest ____ schlafen.",
    "answer": "genug",
    "base": "genug",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u07.cloze.02",
+   "lessonId": "de.a2.u07.l05",
+   "unitId": "de.a2.u07",
+   "type": "cloze",
+   "prompt": "____ ist wichtiger als das Gewicht, und gesunde Ernährung ist keine Diät.",
+   "answer": "Gesundheit",
+   "base": "Gesundheit",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u07.cloze.03",
+   "lessonId": "de.a2.u07.l05",
+   "unitId": "de.a2.u07",
+   "type": "cloze",
+   "prompt": "Nimm den Krankenwagen ins Krankenhaus; das ist ein ____.",
+   "answer": "Notfall",
+   "base": "Notfall",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.a2.u07.cloze.04",
+   "lessonId": "de.a2.u07.l05",
+   "unitId": "de.a2.u07",
+   "type": "cloze",
+   "prompt": "Sie braucht eine Blutuntersuchung und ein Röntgenbild vor der ____.",
+   "answer": "Operation",
+   "base": "Operation",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

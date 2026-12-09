@@ -272,9 +272,7 @@
     "nl.b1.gram.u06.ex02",
     "nl.b1.gram.u06.ex03",
     "nl.b1.gram.u06.ex04",
-    "nl.b1.u06.cloze.01",
-    "nl.b1.u06.cloze.02",
-    "nl.b1.u06.cloze.03"
+    "nl.b1.u06.cloze.01"
    ],
    "recycleFrom": [
     "nl.b1.u03",
@@ -930,8 +928,7 @@
    },
    "items": [
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.sparen",
-    "nl.b1.vocab.rekening"
+    "nl.b1.vocab.schuld"
    ]
   },
   {
@@ -944,7 +941,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.schuld",
     "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
     "nl.b1.vocab.waardevol"
@@ -994,8 +990,6 @@
    },
    "items": [
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.sparen",
-    "nl.b1.vocab.rekening",
     "nl.b1.vocab.schuld",
     "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
@@ -1101,9 +1095,8 @@
     "ar": "الإعلام والأخبار: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.nieuws",
-    "nl.b1.vocab.artikel",
-    "nl.b1.vocab.berichten"
+    "nl.b1.vocab.berichten",
+    "nl.b1.vocab.beweren"
    ]
   },
   {
@@ -1116,8 +1109,6 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.journalist",
-    "nl.b1.vocab.beweren",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
    ]
@@ -1165,10 +1156,7 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "nl.b1.vocab.nieuws",
-    "nl.b1.vocab.artikel",
     "nl.b1.vocab.berichten",
-    "nl.b1.vocab.journalist",
     "nl.b1.vocab.beweren",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
@@ -1185,7 +1173,7 @@
    },
    "items": [
     "nl.b1.vocab.patient",
-    "nl.b1.vocab.noodgeval"
+    "nl.b1.vocab.vermijden"
    ]
   },
   {
@@ -1198,7 +1186,6 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.vermijden",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.zodat"
    ]
@@ -1247,7 +1234,6 @@
    },
    "items": [
     "nl.b1.vocab.patient",
-    "nl.b1.vocab.noodgeval",
     "nl.b1.vocab.vermijden",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.zodat"
@@ -1937,14 +1923,12 @@
     "nl.b1.vocab.werkloos",
     "nl.b1.vocab.klagen",
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.schuld",
-    "nl.b1.vocab.waardevol",
-    "nl.b1.vocab.klimaat",
-    "nl.b1.vocab.beschermen",
-    "nl.b1.vocab.verspillen",
-    "nl.b1.vocab.artikel",
-    "nl.b1.vocab.beweren",
-    "nl.b1.vocab.patient",
+    "nl.b1.vocab.consument",
+    "nl.b1.vocab.natuur",
+    "nl.b1.vocab.vervuiling",
+    "nl.b1.vocab.boom",
+    "nl.b1.vocab.berichten",
+    "nl.b1.vocab.bron",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.tentoonstelling",
     "nl.b1.vocab.publiek",
@@ -1962,7 +1946,9 @@
     "nl.b1.vocab.zowel_als",
     "nl.b1.vocab.emigreren",
     "nl.b1.vocab.heimwee",
-    "nl.b1.vocab.waarschijnlijk"
+    "nl.b1.vocab.waarschijnlijk",
+    "nl.b1.vocab.bijvoegen",
+    "nl.b1.vocab.bevestigen"
    ]
   },
   {
@@ -2161,42 +2147,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.uitgeven.audio"
-  },
-  {
-   "id": "nl.b1.vocab.sparen",
-   "lemma": "sparen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.sparen.audio"
-  },
-  {
-   "id": "nl.b1.vocab.rekening",
-   "lemma": "rekening",
-   "article": "de",
-   "plural": "rekeningen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.rekening.audio"
   },
   {
    "id": "nl.b1.vocab.schuld",
@@ -2459,46 +2409,6 @@
    "audioId": "nl.b1.vocab.toekomst.audio"
   },
   {
-   "id": "nl.b1.vocab.nieuws",
-   "lemma": "nieuws",
-   "article": "het",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "أخبار",
-    "en": "news"
-   },
-   "conceptId": "c.b1.news",
-   "sentenceIds": [
-    "nl.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.nieuws.audio"
-  },
-  {
-   "id": "nl.b1.vocab.artikel",
-   "lemma": "artikel",
-   "article": "het",
-   "plural": "artikelen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقالة",
-    "en": "article"
-   },
-   "conceptId": "c.b1.article",
-   "sentenceIds": [
-    "nl.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.artikel.audio"
-  },
-  {
    "id": "nl.b1.vocab.berichten",
    "lemma": "berichten",
    "article": null,
@@ -2515,26 +2425,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.berichten.audio"
-  },
-  {
-   "id": "nl.b1.vocab.journalist",
-   "lemma": "journalist",
-   "article": "de",
-   "plural": "journalisten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.b1.journalist",
-   "sentenceIds": [
-    "nl.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.journalist.audio"
   },
   {
    "id": "nl.b1.vocab.beweren",
@@ -2611,24 +2501,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.patient.audio"
-  },
-  {
-   "id": "nl.b1.vocab.noodgeval",
-   "lemma": "noodgeval",
-   "article": "het",
-   "plural": "noodgevallen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طوارئ",
-    "en": "emergency"
-   },
-   "conceptId": "c.b1.emergency",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.noodgeval.audio"
   },
   {
    "id": "nl.b1.vocab.vermijden",
@@ -5446,28 +5318,6 @@
   },
   {
    "id": "nl.b1.u06.cloze.01",
-   "lessonId": "nl.b1.u06.l05",
-   "unitId": "nl.b1.u06",
-   "type": "cloze",
-   "prompt": "De journalist zegt dat het ____ waar is.",
-   "answer": "nieuws",
-   "base": "nieuws",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.u06.cloze.02",
-   "lessonId": "nl.b1.u06.l05",
-   "unitId": "nl.b1.u06",
-   "type": "cloze",
-   "prompt": "Hoewel het laat was, heb ik het ____ gelezen.",
-   "answer": "artikel",
-   "base": "artikel",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.u06.cloze.03",
    "lessonId": "nl.b1.u06.l05",
    "unitId": "nl.b1.u06",
    "type": "cloze",

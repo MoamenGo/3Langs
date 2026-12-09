@@ -495,7 +495,8 @@
     "nl.b2.gram.u11.ex03",
     "nl.b2.gram.u11.ex04",
     "nl.b2.u11.cloze.01",
-    "nl.b2.u11.cloze.02"
+    "nl.b2.u11.cloze.02",
+    "nl.b2.u11.cloze.03"
    ],
    "recycleFrom": [
     "nl.b2.u08",
@@ -881,7 +882,6 @@
    },
    "items": [
     "nl.b2.vocab.nep",
-    "nl.b2.vocab.kop",
     "nl.b2.vocab.betrouwbaar"
    ]
   },
@@ -944,7 +944,6 @@
    },
    "items": [
     "nl.b2.vocab.nep",
-    "nl.b2.vocab.kop",
     "nl.b2.vocab.betrouwbaar",
     "nl.b2.vocab.invloed",
     "nl.b2.vocab.verspreiden",
@@ -1136,8 +1135,7 @@
     "nl.b2.vocab.stress",
     "nl.b2.vocab.verstand",
     "nl.b2.vocab.gedrag",
-    "nl.b2.vocab.angst",
-    "nl.b2.vocab.zelfvertrouwen"
+    "nl.b2.vocab.angst"
    ]
   },
   {
@@ -1150,9 +1148,9 @@
     "ar": "الصحة وعلم النفس: كلمات 2"
    },
    "items": [
+    "nl.b2.vocab.zelfvertrouwen",
     "nl.b2.vocab.depressief",
     "nl.b2.vocab.omgaan_met",
-    "nl.b2.vocab.ontspannen",
     "nl.b2.vocab.therapie",
     "nl.b2.vocab.burn_out"
    ]
@@ -1207,7 +1205,6 @@
     "nl.b2.vocab.zelfvertrouwen",
     "nl.b2.vocab.depressief",
     "nl.b2.vocab.omgaan_met",
-    "nl.b2.vocab.ontspannen",
     "nl.b2.vocab.therapie",
     "nl.b2.vocab.burn_out"
    ]
@@ -1475,9 +1472,9 @@
     "ar": "العالم الرقمي: كلمات 1"
    },
    "items": [
-    "nl.b2.vocab.privacy",
-    "nl.b2.vocab.gebruiker",
-    "nl.b2.vocab.netwerk"
+    "nl.b2.vocab.wachtwoord",
+    "nl.b2.vocab.downloaden",
+    "nl.b2.vocab.gebruiker"
    ]
   },
   {
@@ -1490,6 +1487,7 @@
     "ar": "العالم الرقمي: كلمات 2"
    },
    "items": [
+    "nl.b2.vocab.netwerk",
     "nl.b2.vocab.verslaafd",
     "nl.b2.vocab.bijgevolg",
     "nl.b2.vocab.desondanks"
@@ -1538,7 +1536,8 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "nl.b2.vocab.privacy",
+    "nl.b2.vocab.wachtwoord",
+    "nl.b2.vocab.downloaden",
     "nl.b2.vocab.gebruiker",
     "nl.b2.vocab.netwerk",
     "nl.b2.vocab.verslaafd",
@@ -1736,28 +1735,28 @@
     "nl.b2.vocab.theorie",
     "nl.b2.vocab.meten",
     "nl.b2.vocab.laboratorium",
-    "nl.b2.vocab.betrouwbaar",
-    "nl.b2.vocab.uitspraak",
-    "nl.b2.vocab.respect",
-    "nl.b2.vocab.religie",
-    "nl.b2.vocab.duurzaam",
-    "nl.b2.vocab.uitstoot",
-    "nl.b2.vocab.grondstof",
-    "nl.b2.vocab.stress",
-    "nl.b2.vocab.angst",
-    "nl.b2.vocab.omgaan_met",
-    "nl.b2.vocab.burn_out",
-    "nl.b2.vocab.oorlog",
-    "nl.b2.vocab.koning",
-    "nl.b2.vocab.vluchten",
-    "nl.b2.vocab.personage",
-    "nl.b2.vocab.fantasierijk",
-    "nl.b2.vocab.klacht",
-    "nl.b2.vocab.plicht",
-    "nl.b2.vocab.privacy",
-    "nl.b2.vocab.verslaafd",
-    "nl.b2.vocab.dialect",
-    "nl.b2.vocab.misverstand"
+    "nl.b2.vocab.invloed",
+    "nl.b2.vocab.waarde",
+    "nl.b2.vocab.vooroordeel",
+    "nl.b2.vocab.rechtvaardigheid",
+    "nl.b2.vocab.klimaverandering",
+    "nl.b2.vocab.verminderen",
+    "nl.b2.vocab.voorspellen",
+    "nl.b2.vocab.verstand",
+    "nl.b2.vocab.zelfvertrouwen",
+    "nl.b2.vocab.therapie",
+    "nl.b2.vocab.eeuw",
+    "nl.b2.vocab.rijk",
+    "nl.b2.vocab.veroveren",
+    "nl.b2.vocab.auteur",
+    "nl.b2.vocab.beschrijven",
+    "nl.b2.vocab.meesterwerk",
+    "nl.b2.vocab.schuldig",
+    "nl.b2.vocab.ondanks",
+    "nl.b2.vocab.gebruiker",
+    "nl.b2.vocab.bijgevolg",
+    "nl.b2.vocab.beleefd",
+    "nl.b2.vocab.moedertaal"
    ]
   },
   {
@@ -2204,24 +2203,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.vocab.nep.audio"
-  },
-  {
-   "id": "nl.b2.vocab.kop",
-   "lemma": "kop",
-   "article": "de",
-   "plural": "koppen",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "عنوان رئيسي",
-    "en": "headline"
-   },
-   "conceptId": "c.b2.headline",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.kop.audio"
   },
   {
    "id": "nl.b2.vocab.betrouwbaar",
@@ -2748,24 +2729,6 @@
    "audioId": "nl.b2.vocab.omgaan_met.audio"
   },
   {
-   "id": "nl.b2.vocab.ontspannen",
-   "lemma": "ontspannen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يسترخي",
-    "en": "to relax"
-   },
-   "conceptId": "c.b2.relax",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.ontspannen.audio"
-  },
-  {
    "id": "nl.b2.vocab.therapie",
    "lemma": "therapie",
    "article": "de",
@@ -3242,22 +3205,42 @@
    "audioId": "nl.b2.vocab.ondanks.audio"
   },
   {
-   "id": "nl.b2.vocab.privacy",
-   "lemma": "privacy",
-   "article": "de",
-   "plural": null,
+   "id": "nl.b2.vocab.wachtwoord",
+   "lemma": "wachtwoord",
+   "article": "het",
+   "plural": "wachtwoorden",
    "pos": "noun",
    "level": "B2",
    "freqRank": null,
    "translations": {
-    "ar": "خصوصية",
-    "en": "privacy"
+    "ar": "باسورد",
+    "en": "password"
    },
-   "conceptId": "c.b2.privacy",
+   "conceptId": "c.b2.password",
+   "sentenceIds": [
+    "nl.b2.sent.u11_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.vocab.wachtwoord.audio"
+  },
+  {
+   "id": "nl.b2.vocab.downloaden",
+   "lemma": "downloaden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينزّل",
+    "en": "to download"
+   },
+   "conceptId": "c.b2.download",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.privacy.audio"
+   "audioId": "nl.b2.vocab.downloaden.audio"
   },
   {
    "id": "nl.b2.vocab.gebruiker",
@@ -5583,6 +5566,17 @@
    "prompt": "De app is handig; ____ bescherm ik mijn gegevens.",
    "answer": "desondanks",
    "base": "desondanks",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u11.cloze.03",
+   "lessonId": "nl.b2.u11.l05",
+   "unitId": "nl.b2.u11",
+   "type": "cloze",
+   "prompt": "Deel nooit je ____.",
+   "answer": "wachtwoord",
+   "base": "wachtwoord",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

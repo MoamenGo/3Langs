@@ -490,7 +490,8 @@
     "sv.b2.gram.u11.ex03",
     "sv.b2.gram.u11.ex04",
     "sv.b2.u11.cloze.01",
-    "sv.b2.u11.cloze.02"
+    "sv.b2.u11.cloze.02",
+    "sv.b2.u11.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u08",
@@ -876,7 +877,6 @@
    },
    "items": [
     "sv.b2.vocab.falsk",
-    "sv.b2.vocab.rubrik",
     "sv.b2.vocab.palitlig"
    ]
   },
@@ -939,7 +939,6 @@
    },
    "items": [
     "sv.b2.vocab.falsk",
-    "sv.b2.vocab.rubrik",
     "sv.b2.vocab.palitlig",
     "sv.b2.vocab.inflytande",
     "sv.b2.vocab.sprida",
@@ -1131,8 +1130,7 @@
     "sv.b2.vocab.stress",
     "sv.b2.vocab.foerstand",
     "sv.b2.vocab.beteende",
-    "sv.b2.vocab.angest",
-    "sv.b2.vocab.sjaelvfoertroende"
+    "sv.b2.vocab.angest"
    ]
   },
   {
@@ -1145,9 +1143,9 @@
     "ar": "الصحة وعلم النفس: كلمات 2"
    },
    "items": [
+    "sv.b2.vocab.sjaelvfoertroende",
     "sv.b2.vocab.deprimerad",
     "sv.b2.vocab.hantera",
-    "sv.b2.vocab.koppla_av",
     "sv.b2.vocab.terapi",
     "sv.b2.vocab.utbraendhet"
    ]
@@ -1202,7 +1200,6 @@
     "sv.b2.vocab.sjaelvfoertroende",
     "sv.b2.vocab.deprimerad",
     "sv.b2.vocab.hantera",
-    "sv.b2.vocab.koppla_av",
     "sv.b2.vocab.terapi",
     "sv.b2.vocab.utbraendhet"
    ]
@@ -1470,9 +1467,9 @@
     "ar": "العالم الرقمي: كلمات 1"
    },
    "items": [
-    "sv.b2.vocab.privatliv",
-    "sv.b2.vocab.anvaendare",
-    "sv.b2.vocab.naetverk"
+    "sv.b2.vocab.loesenord",
+    "sv.b2.vocab.ladda_ner",
+    "sv.b2.vocab.anvaendare"
    ]
   },
   {
@@ -1485,6 +1482,7 @@
     "ar": "العالم الرقمي: كلمات 2"
    },
    "items": [
+    "sv.b2.vocab.naetverk",
     "sv.b2.vocab.beroende",
     "sv.b2.vocab.foeljaktligen",
     "sv.b2.vocab.likvael"
@@ -1533,7 +1531,8 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "sv.b2.vocab.privatliv",
+    "sv.b2.vocab.loesenord",
+    "sv.b2.vocab.ladda_ner",
     "sv.b2.vocab.anvaendare",
     "sv.b2.vocab.naetverk",
     "sv.b2.vocab.beroende",
@@ -1731,28 +1730,28 @@
     "sv.b2.vocab.teori",
     "sv.b2.vocab.maeta",
     "sv.b2.vocab.laboratorium",
-    "sv.b2.vocab.palitlig",
-    "sv.b2.vocab.uttalande",
-    "sv.b2.vocab.respekt",
-    "sv.b2.vocab.religion",
-    "sv.b2.vocab.hallbar",
-    "sv.b2.vocab.utslaepp",
-    "sv.b2.vocab.resurs",
-    "sv.b2.vocab.stress",
-    "sv.b2.vocab.angest",
-    "sv.b2.vocab.hantera",
-    "sv.b2.vocab.utbraendhet",
-    "sv.b2.vocab.krig",
-    "sv.b2.vocab.kung",
-    "sv.b2.vocab.fly",
-    "sv.b2.vocab.karaktaer",
-    "sv.b2.vocab.fantasifull",
-    "sv.b2.vocab.klagomal",
-    "sv.b2.vocab.skyldighet",
-    "sv.b2.vocab.privatliv",
-    "sv.b2.vocab.beroende",
-    "sv.b2.vocab.dialekt",
-    "sv.b2.vocab.missfoerstand"
+    "sv.b2.vocab.inflytande",
+    "sv.b2.vocab.vaerde",
+    "sv.b2.vocab.foerdom",
+    "sv.b2.vocab.raettvisa",
+    "sv.b2.vocab.klimatfoeraendring",
+    "sv.b2.vocab.minska",
+    "sv.b2.vocab.foerutsaega",
+    "sv.b2.vocab.foerstand",
+    "sv.b2.vocab.sjaelvfoertroende",
+    "sv.b2.vocab.terapi",
+    "sv.b2.vocab.arhundrade",
+    "sv.b2.vocab.rike",
+    "sv.b2.vocab.eroevra",
+    "sv.b2.vocab.foerfattare",
+    "sv.b2.vocab.beskriva",
+    "sv.b2.vocab.maesterverk",
+    "sv.b2.vocab.skyldig",
+    "sv.b2.vocab.trots",
+    "sv.b2.vocab.anvaendare",
+    "sv.b2.vocab.foeljaktligen",
+    "sv.b2.vocab.artig",
+    "sv.b2.vocab.modersmal"
    ]
   },
   {
@@ -2203,24 +2202,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.vocab.falsk.audio"
-  },
-  {
-   "id": "sv.b2.vocab.rubrik",
-   "lemma": "rubrik",
-   "article": "en",
-   "plural": "rubriker",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "عنوان رئيسي",
-    "en": "headline"
-   },
-   "conceptId": "c.b2.headline",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.rubrik.audio"
   },
   {
    "id": "sv.b2.vocab.palitlig",
@@ -2749,24 +2730,6 @@
    "audioId": "sv.b2.vocab.hantera.audio"
   },
   {
-   "id": "sv.b2.vocab.koppla_av",
-   "lemma": "koppla av",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يسترخي",
-    "en": "to relax"
-   },
-   "conceptId": "c.b2.relax",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.koppla_av.audio"
-  },
-  {
    "id": "sv.b2.vocab.terapi",
    "lemma": "terapi",
    "article": "en",
@@ -3247,22 +3210,42 @@
    "audioId": "sv.b2.vocab.trots.audio"
   },
   {
-   "id": "sv.b2.vocab.privatliv",
-   "lemma": "privatliv",
+   "id": "sv.b2.vocab.loesenord",
+   "lemma": "lösenord",
    "article": "ett",
-   "plural": null,
+   "plural": "lösenord",
    "pos": "noun",
    "level": "B2",
    "freqRank": null,
    "translations": {
-    "ar": "خصوصية",
-    "en": "privacy"
+    "ar": "باسورد",
+    "en": "password"
    },
-   "conceptId": "c.b2.privacy",
+   "conceptId": "c.b2.password",
+   "sentenceIds": [
+    "sv.b2.sent.u11_03"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.vocab.loesenord.audio"
+  },
+  {
+   "id": "sv.b2.vocab.ladda_ner",
+   "lemma": "ladda ner",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينزّل",
+    "en": "to download"
+   },
+   "conceptId": "c.b2.download",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.privatliv.audio"
+   "audioId": "sv.b2.vocab.ladda_ner.audio"
   },
   {
    "id": "sv.b2.vocab.anvaendare",
@@ -5535,6 +5518,17 @@
    "prompt": "Appen är användbar; ____ skyddar jag mina data.",
    "answer": "likväl",
    "base": "likväl",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u11.cloze.03",
+   "lessonId": "sv.b2.u11.l05",
+   "unitId": "sv.b2.u11",
+   "type": "cloze",
+   "prompt": "Dela aldrig ditt ____.",
+   "answer": "lösenord",
+   "base": "lösenord",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

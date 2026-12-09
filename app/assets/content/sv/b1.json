@@ -926,8 +926,7 @@
    },
    "items": [
     "sv.b1.vocab.laegga_ut",
-    "sv.b1.vocab.spara",
-    "sv.b1.vocab.bankkonto"
+    "sv.b1.vocab.skuld"
    ]
   },
   {
@@ -940,7 +939,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.skuld",
     "sv.b1.vocab.erbjudande",
     "sv.b1.vocab.konsument",
     "sv.b1.vocab.vaerdefull"
@@ -990,8 +988,6 @@
    },
    "items": [
     "sv.b1.vocab.laegga_ut",
-    "sv.b1.vocab.spara",
-    "sv.b1.vocab.bankkonto",
     "sv.b1.vocab.skuld",
     "sv.b1.vocab.erbjudande",
     "sv.b1.vocab.konsument",
@@ -1097,9 +1093,8 @@
     "ar": "الإعلام والأخبار: كلمات 1"
    },
    "items": [
-    "sv.b1.vocab.nyheter",
-    "sv.b1.vocab.artikel",
-    "sv.b1.vocab.rapportera"
+    "sv.b1.vocab.rapportera",
+    "sv.b1.vocab.pasta"
    ]
   },
   {
@@ -1112,8 +1107,6 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.journalist",
-    "sv.b1.vocab.pasta",
     "sv.b1.vocab.aenda",
     "sv.b1.vocab.kaella"
    ]
@@ -1161,10 +1154,7 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "sv.b1.vocab.nyheter",
-    "sv.b1.vocab.artikel",
     "sv.b1.vocab.rapportera",
-    "sv.b1.vocab.journalist",
     "sv.b1.vocab.pasta",
     "sv.b1.vocab.aenda",
     "sv.b1.vocab.kaella"
@@ -1181,7 +1171,7 @@
    },
    "items": [
     "sv.b1.vocab.patient",
-    "sv.b1.vocab.noedsituation"
+    "sv.b1.vocab.undvika"
    ]
   },
   {
@@ -1194,7 +1184,6 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.undvika",
     "sv.b1.vocab.foer_att",
     "sv.b1.vocab.sa_att"
    ]
@@ -1243,7 +1232,6 @@
    },
    "items": [
     "sv.b1.vocab.patient",
-    "sv.b1.vocab.noedsituation",
     "sv.b1.vocab.undvika",
     "sv.b1.vocab.foer_att",
     "sv.b1.vocab.sa_att"
@@ -1933,14 +1921,12 @@
     "sv.b1.vocab.arbetsloes",
     "sv.b1.vocab.klaga",
     "sv.b1.vocab.laegga_ut",
-    "sv.b1.vocab.skuld",
-    "sv.b1.vocab.vaerdefull",
-    "sv.b1.vocab.klimat",
-    "sv.b1.vocab.skydda",
-    "sv.b1.vocab.sloesa",
-    "sv.b1.vocab.artikel",
-    "sv.b1.vocab.pasta",
-    "sv.b1.vocab.patient",
+    "sv.b1.vocab.konsument",
+    "sv.b1.vocab.natur",
+    "sv.b1.vocab.foerorening",
+    "sv.b1.vocab.traed",
+    "sv.b1.vocab.rapportera",
+    "sv.b1.vocab.kaella",
     "sv.b1.vocab.foer_att",
     "sv.b1.vocab.utstaellning",
     "sv.b1.vocab.publik",
@@ -1958,7 +1944,9 @@
     "sv.b1.vocab.bade_och",
     "sv.b1.vocab.emigrera",
     "sv.b1.vocab.hemlaengtan",
-    "sv.b1.vocab.foermodligen"
+    "sv.b1.vocab.foermodligen",
+    "sv.b1.vocab.bifoga",
+    "sv.b1.vocab.bekraefta"
    ]
   },
   {
@@ -2161,42 +2149,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.laegga_ut.audio"
-  },
-  {
-   "id": "sv.b1.vocab.spara",
-   "lemma": "spara",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.spara.audio"
-  },
-  {
-   "id": "sv.b1.vocab.bankkonto",
-   "lemma": "bankkonto",
-   "article": "ett",
-   "plural": "bankkonton",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.bankkonto.audio"
   },
   {
    "id": "sv.b1.vocab.skuld",
@@ -2459,44 +2411,6 @@
    "audioId": "sv.b1.vocab.framtid.audio"
   },
   {
-   "id": "sv.b1.vocab.nyheter",
-   "lemma": "nyheter",
-   "article": null,
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "أخبار",
-    "en": "news"
-   },
-   "conceptId": "c.b1.news",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.nyheter.audio"
-  },
-  {
-   "id": "sv.b1.vocab.artikel",
-   "lemma": "artikel",
-   "article": "en",
-   "plural": "artiklar",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقالة",
-    "en": "article"
-   },
-   "conceptId": "c.b1.article",
-   "sentenceIds": [
-    "sv.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.artikel.audio"
-  },
-  {
    "id": "sv.b1.vocab.rapportera",
    "lemma": "rapportera",
    "article": null,
@@ -2513,26 +2427,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.rapportera.audio"
-  },
-  {
-   "id": "sv.b1.vocab.journalist",
-   "lemma": "journalist",
-   "article": "en",
-   "plural": "journalister",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.b1.journalist",
-   "sentenceIds": [
-    "sv.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.journalist.audio"
   },
   {
    "id": "sv.b1.vocab.pasta",
@@ -2609,24 +2503,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.patient.audio"
-  },
-  {
-   "id": "sv.b1.vocab.noedsituation",
-   "lemma": "nödsituation",
-   "article": "en",
-   "plural": "nödsituationer",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طوارئ",
-    "en": "emergency"
-   },
-   "conceptId": "c.b1.emergency",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.noedsituation.audio"
   },
   {
    "id": "sv.b1.vocab.undvika",

@@ -298,7 +298,8 @@
     "nl.a2.u06.l02",
     "nl.a2.u06.l03",
     "nl.a2.u06.l04",
-    "nl.a2.u06.l05"
+    "nl.a2.u06.l05",
+    "nl.a2.u06.l06"
    ],
    "sharedUnitId": "u.a2.06",
    "exerciseIds": [
@@ -306,7 +307,13 @@
     "nl.a2.gram.u06.ex02",
     "nl.a2.gram.u06.ex03",
     "nl.a2.gram.u06.ex04",
-    "nl.a2.u06.cloze.01"
+    "nl.a2.u06.cloze.01",
+    "nl.a2.u06.cloze.02",
+    "nl.a2.u06.cloze.03",
+    "nl.a2.u06.cloze.04",
+    "nl.a2.u06.cloze.05",
+    "nl.a2.u06.cloze.06",
+    "nl.a2.u06.cloze.07"
    ],
    "recycleFrom": [
     "nl.a2.u03",
@@ -348,7 +355,10 @@
     "nl.a2.gram.u07.ex02",
     "nl.a2.gram.u07.ex03",
     "nl.a2.gram.u07.ex04",
-    "nl.a2.u07.cloze.01"
+    "nl.a2.u07.cloze.01",
+    "nl.a2.u07.cloze.02",
+    "nl.a2.u07.cloze.03",
+    "nl.a2.u07.cloze.04"
    ],
    "recycleFrom": [
     "nl.a2.u04",
@@ -1462,8 +1472,22 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 1"
    },
    "items": [
-    "nl.a2.vocab.downloaden",
-    "nl.a2.vocab.scherm"
+    "nl.a2.vocab.als",
+    "nl.a2.vocab.smartphone",
+    "nl.a2.vocab.laptop",
+    "nl.a2.vocab.toetsenbord",
+    "nl.a2.vocab.oplader",
+    "nl.a2.vocab.batterij",
+    "nl.a2.vocab.wifi",
+    "nl.a2.vocab.account",
+    "nl.a2.vocab.app",
+    "nl.a2.vocab.uploaden",
+    "nl.a2.vocab.installeren",
+    "nl.a2.vocab.bijwerken",
+    "nl.a2.vocab.opslaan",
+    "nl.a2.vocab.verwijderen",
+    "nl.a2.vocab.bestand",
+    "nl.a2.vocab.map"
    ]
   },
   {
@@ -1476,14 +1500,58 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 2"
    },
    "items": [
-    "nl.a2.vocab.wachtwoord",
-    "nl.a2.vocab.als"
+    "nl.a2.vocab.cloud",
+    "nl.a2.vocab.back_up",
+    "nl.a2.vocab.virus",
+    "nl.a2.vocab.spam",
+    "nl.a2.vocab.melding",
+    "nl.a2.vocab.e_mailadres",
+    "nl.a2.vocab.sociale_media",
+    "nl.a2.vocab.reactie",
+    "nl.a2.vocab.liken",
+    "nl.a2.vocab.volger",
+    "nl.a2.vocab.influencer",
+    "nl.a2.vocab.streamen",
+    "nl.a2.vocab.serie",
+    "nl.a2.vocab.aflevering",
+    "nl.a2.vocab.documentaire",
+    "nl.a2.vocab.nieuws",
+    "nl.a2.vocab.artikel"
    ]
   },
   {
    "id": "nl.a2.u06.l03",
    "unitId": "nl.a2.u06",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Media and technology: words 3",
+    "ar": "الإعلام والتكنولوجيا: كلمات 3"
+   },
+   "items": [
+    "nl.a2.vocab.journalist",
+    "nl.a2.vocab.kop",
+    "nl.a2.vocab.advertentie",
+    "nl.a2.vocab.abonnement",
+    "nl.a2.vocab.kanaal",
+    "nl.a2.vocab.podcast",
+    "nl.a2.vocab.koptelefoon",
+    "nl.a2.vocab.luidspreker",
+    "nl.a2.vocab.camera",
+    "nl.a2.vocab.console",
+    "nl.a2.vocab.privacy",
+    "nl.a2.vocab.instellingen",
+    "nl.a2.vocab.inloggen",
+    "nl.a2.vocab.uitloggen",
+    "nl.a2.vocab.schermtijd",
+    "nl.a2.vocab.slimme_huis",
+    "nl.a2.vocab.kabel"
+   ]
+  },
+  {
+   "id": "nl.a2.u06.l04",
+   "unitId": "nl.a2.u06",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Comparative with dan, and als (if)",
@@ -1499,9 +1567,9 @@
    ]
   },
   {
-   "id": "nl.a2.u06.l04",
+   "id": "nl.a2.u06.l05",
    "unitId": "nl.a2.u06",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: media and technology",
@@ -1511,23 +1579,75 @@
     "nl.a2.sent.u06_01",
     "nl.a2.sent.u06_02",
     "nl.a2.sent.u06_03",
-    "nl.a2.sent.u06_04"
+    "nl.a2.sent.u06_04",
+    "nl.a2.sent.u06_05",
+    "nl.a2.sent.u06_06",
+    "nl.a2.sent.u06_07",
+    "nl.a2.sent.u06_08",
+    "nl.a2.sent.u06_09",
+    "nl.a2.sent.u06_10"
    ]
   },
   {
-   "id": "nl.a2.u06.l05",
+   "id": "nl.a2.u06.l06",
    "unitId": "nl.a2.u06",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "nl.a2.vocab.downloaden",
-    "nl.a2.vocab.scherm",
-    "nl.a2.vocab.wachtwoord",
-    "nl.a2.vocab.als"
+    "nl.a2.vocab.als",
+    "nl.a2.vocab.smartphone",
+    "nl.a2.vocab.laptop",
+    "nl.a2.vocab.toetsenbord",
+    "nl.a2.vocab.oplader",
+    "nl.a2.vocab.batterij",
+    "nl.a2.vocab.wifi",
+    "nl.a2.vocab.account",
+    "nl.a2.vocab.app",
+    "nl.a2.vocab.uploaden",
+    "nl.a2.vocab.installeren",
+    "nl.a2.vocab.bijwerken",
+    "nl.a2.vocab.opslaan",
+    "nl.a2.vocab.verwijderen",
+    "nl.a2.vocab.bestand",
+    "nl.a2.vocab.map",
+    "nl.a2.vocab.cloud",
+    "nl.a2.vocab.back_up",
+    "nl.a2.vocab.virus",
+    "nl.a2.vocab.spam",
+    "nl.a2.vocab.melding",
+    "nl.a2.vocab.e_mailadres",
+    "nl.a2.vocab.sociale_media",
+    "nl.a2.vocab.reactie",
+    "nl.a2.vocab.liken",
+    "nl.a2.vocab.volger",
+    "nl.a2.vocab.influencer",
+    "nl.a2.vocab.streamen",
+    "nl.a2.vocab.serie",
+    "nl.a2.vocab.aflevering",
+    "nl.a2.vocab.documentaire",
+    "nl.a2.vocab.nieuws",
+    "nl.a2.vocab.artikel",
+    "nl.a2.vocab.journalist",
+    "nl.a2.vocab.kop",
+    "nl.a2.vocab.advertentie",
+    "nl.a2.vocab.abonnement",
+    "nl.a2.vocab.kanaal",
+    "nl.a2.vocab.podcast",
+    "nl.a2.vocab.koptelefoon",
+    "nl.a2.vocab.luidspreker",
+    "nl.a2.vocab.camera",
+    "nl.a2.vocab.console",
+    "nl.a2.vocab.privacy",
+    "nl.a2.vocab.instellingen",
+    "nl.a2.vocab.inloggen",
+    "nl.a2.vocab.uitloggen",
+    "nl.a2.vocab.schermtijd",
+    "nl.a2.vocab.slimme_huis",
+    "nl.a2.vocab.kabel"
    ]
   },
   {
@@ -1540,8 +1660,22 @@
     "ar": "الصحة واللياقة: كلمات 1"
    },
    "items": [
-    "nl.a2.vocab.sportschool",
-    "nl.a2.vocab.voeding"
+    "nl.a2.vocab.genoeg",
+    "nl.a2.vocab.gezondheid",
+    "nl.a2.vocab.gezond",
+    "nl.a2.vocab.ziekte",
+    "nl.a2.vocab.symptoom",
+    "nl.a2.vocab.praktijk",
+    "nl.a2.vocab.noodgeval",
+    "nl.a2.vocab.ambulance",
+    "nl.a2.vocab.operatie",
+    "nl.a2.vocab.bloedonderzoek",
+    "nl.a2.vocab.roentgenfoto",
+    "nl.a2.vocab.calorie",
+    "nl.a2.vocab.vitamine",
+    "nl.a2.vocab.proteine",
+    "nl.a2.vocab.vet",
+    "nl.a2.vocab.beweging"
    ]
   },
   {
@@ -1554,8 +1688,22 @@
     "ar": "الصحة واللياقة: كلمات 2"
    },
    "items": [
-    "nl.a2.vocab.gewicht",
-    "nl.a2.vocab.genoeg"
+    "nl.a2.vocab.trainer",
+    "nl.a2.vocab.spier",
+    "nl.a2.vocab.strekken",
+    "nl.a2.vocab.yoga",
+    "nl.a2.vocab.afvallen",
+    "nl.a2.vocab.fit",
+    "nl.a2.vocab.blessure",
+    "nl.a2.vocab.verband",
+    "nl.a2.vocab.herstellen",
+    "nl.a2.vocab.preventie",
+    "nl.a2.vocab.geestelijke_gezondheid",
+    "nl.a2.vocab.ontspannen",
+    "nl.a2.vocab.stoppen_met_roken",
+    "nl.a2.vocab.alcohol",
+    "nl.a2.vocab.goed_slapen",
+    "nl.a2.vocab.controle"
    ]
   },
   {
@@ -1589,7 +1737,13 @@
     "nl.a2.sent.u07_01",
     "nl.a2.sent.u07_02",
     "nl.a2.sent.u07_03",
-    "nl.a2.sent.u07_04"
+    "nl.a2.sent.u07_04",
+    "nl.a2.sent.u07_05",
+    "nl.a2.sent.u07_06",
+    "nl.a2.sent.u07_07",
+    "nl.a2.sent.u07_08",
+    "nl.a2.sent.u07_09",
+    "nl.a2.sent.u07_10"
    ]
   },
   {
@@ -1602,10 +1756,38 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
-    "nl.a2.vocab.sportschool",
-    "nl.a2.vocab.voeding",
-    "nl.a2.vocab.gewicht",
-    "nl.a2.vocab.genoeg"
+    "nl.a2.vocab.genoeg",
+    "nl.a2.vocab.gezondheid",
+    "nl.a2.vocab.gezond",
+    "nl.a2.vocab.ziekte",
+    "nl.a2.vocab.symptoom",
+    "nl.a2.vocab.praktijk",
+    "nl.a2.vocab.noodgeval",
+    "nl.a2.vocab.ambulance",
+    "nl.a2.vocab.operatie",
+    "nl.a2.vocab.bloedonderzoek",
+    "nl.a2.vocab.roentgenfoto",
+    "nl.a2.vocab.calorie",
+    "nl.a2.vocab.vitamine",
+    "nl.a2.vocab.proteine",
+    "nl.a2.vocab.vet",
+    "nl.a2.vocab.beweging",
+    "nl.a2.vocab.trainer",
+    "nl.a2.vocab.spier",
+    "nl.a2.vocab.strekken",
+    "nl.a2.vocab.yoga",
+    "nl.a2.vocab.afvallen",
+    "nl.a2.vocab.fit",
+    "nl.a2.vocab.blessure",
+    "nl.a2.vocab.verband",
+    "nl.a2.vocab.herstellen",
+    "nl.a2.vocab.preventie",
+    "nl.a2.vocab.geestelijke_gezondheid",
+    "nl.a2.vocab.ontspannen",
+    "nl.a2.vocab.stoppen_met_roken",
+    "nl.a2.vocab.alcohol",
+    "nl.a2.vocab.goed_slapen",
+    "nl.a2.vocab.controle"
    ]
   },
   {
@@ -1920,35 +2102,35 @@
    },
    "items": [
     "nl.a2.vocab.geboren_worden",
-    "nl.a2.vocab.volwassene",
-    "nl.a2.vocab.verloving",
-    "nl.a2.vocab.trots",
-    "nl.a2.vocab.inkomen",
+    "nl.a2.vocab.kleuterschool",
+    "nl.a2.vocab.zwanger",
+    "nl.a2.vocab.spaargeld",
     "nl.a2.vocab.erfenis",
-    "nl.a2.vocab.einde",
-    "nl.a2.vocab.houden_van",
-    "nl.a2.vocab.huisgenoot",
-    "nl.a2.vocab.blijven_slapen",
+    "nl.a2.vocab.wens",
+    "nl.a2.vocab.ruzie_maken",
+    "nl.a2.vocab.echtgenote",
     "nl.a2.vocab.verlegen",
-    "nl.a2.vocab.oneens_zijn",
-    "nl.a2.vocab.schoen",
-    "nl.a2.vocab.spijkerbroek",
-    "nl.a2.vocab.laarzen",
+    "nl.a2.vocab.delen",
+    "nl.a2.vocab.zwart",
+    "nl.a2.vocab.hoed",
     "nl.a2.vocab.zonnebril",
-    "nl.a2.vocab.patroon",
-    "nl.a2.vocab.tweedehands",
-    "nl.a2.vocab.krullend",
-    "nl.a2.vocab.huurder",
+    "nl.a2.vocab.effen",
+    "nl.a2.vocab.verkoper",
+    "nl.a2.vocab.hangen",
     "nl.a2.vocab.intrekken",
-    "nl.a2.vocab.heg",
-    "nl.a2.vocab.vochtig",
-    "nl.a2.vocab.rustige_buurt",
-    "nl.a2.vocab.tijdelijk",
+    "nl.a2.vocab.repareren",
+    "nl.a2.vocab.in_elkaar_zetten",
+    "nl.a2.vocab.uurloon",
     "nl.a2.vocab.fabriek",
-    "nl.a2.vocab.boer",
-    "nl.a2.vocab.teamwork",
-    "nl.a2.vocab.scherm",
-    "nl.a2.vocab.snijden"
+    "nl.a2.vocab.promotie",
+    "nl.a2.vocab.pendelen",
+    "nl.a2.vocab.account",
+    "nl.a2.vocab.back_up",
+    "nl.a2.vocab.streamen",
+    "nl.a2.vocab.kanaal",
+    "nl.a2.vocab.schermtijd",
+    "nl.a2.vocab.ambulance",
+    "nl.a2.vocab.spier"
    ]
   },
   {
@@ -6263,60 +6445,6 @@
    "audioId": "nl.a2.vocab.ziekmelden.audio"
   },
   {
-   "id": "nl.a2.vocab.downloaden",
-   "lemma": "downloaden",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ينزّل، يحمّل",
-    "en": "to download"
-   },
-   "conceptId": "c.a2.download",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.downloaden.audio"
-  },
-  {
-   "id": "nl.a2.vocab.scherm",
-   "lemma": "scherm",
-   "article": "het",
-   "plural": "schermen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاشة",
-    "en": "screen"
-   },
-   "conceptId": "c.a2.screen",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.scherm.audio"
-  },
-  {
-   "id": "nl.a2.vocab.wachtwoord",
-   "lemma": "wachtwoord",
-   "article": "het",
-   "plural": "wachtwoorden",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "باسورد",
-    "en": "password"
-   },
-   "conceptId": "c.a2.password",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.wachtwoord.audio"
-  },
-  {
    "id": "nl.a2.vocab.als",
    "lemma": "als",
    "article": null,
@@ -6337,58 +6465,970 @@
    "audioId": "nl.a2.vocab.als.audio"
   },
   {
-   "id": "nl.a2.vocab.sportschool",
-   "lemma": "sportschool",
+   "id": "nl.a2.vocab.smartphone",
+   "lemma": "smartphone",
    "article": "de",
-   "plural": "sportscholen",
+   "plural": "smartphones",
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "جيم",
-    "en": "gym"
+    "ar": "موبايل",
+    "en": "smartphone"
    },
-   "conceptId": "c.a2.gym",
-   "sentenceIds": [],
+   "conceptId": "c.a2.smartphone",
+   "sentenceIds": [
+    "nl.a2.sent.u06_05"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.sportschool.audio"
+   "audioId": "nl.a2.vocab.smartphone.audio"
   },
   {
-   "id": "nl.a2.vocab.voeding",
-   "lemma": "voeding",
+   "id": "nl.a2.vocab.laptop",
+   "lemma": "laptop",
+   "article": "de",
+   "plural": "laptops",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لابتوب",
+    "en": "laptop"
+   },
+   "conceptId": "c.a2.laptop",
+   "sentenceIds": [
+    "nl.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.laptop.audio"
+  },
+  {
+   "id": "nl.a2.vocab.toetsenbord",
+   "lemma": "toetsenbord",
+   "article": "het",
+   "plural": "toetsenborden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كيبورد",
+    "en": "keyboard"
+   },
+   "conceptId": "c.a2.keyboard",
+   "sentenceIds": [
+    "nl.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.toetsenbord.audio"
+  },
+  {
+   "id": "nl.a2.vocab.oplader",
+   "lemma": "oplader",
+   "article": "de",
+   "plural": "opladers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاحن",
+    "en": "charger"
+   },
+   "conceptId": "c.a2.charger",
+   "sentenceIds": [
+    "nl.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.oplader.audio"
+  },
+  {
+   "id": "nl.a2.vocab.batterij",
+   "lemma": "batterij",
+   "article": "de",
+   "plural": "batterijen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطارية",
+    "en": "battery"
+   },
+   "conceptId": "c.a2.battery",
+   "sentenceIds": [
+    "nl.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.batterij.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wifi",
+   "lemma": "wifi",
    "article": "de",
    "plural": null,
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "نظام أكل",
-    "en": "diet (food habits)"
+    "ar": "واي فاي",
+    "en": "wifi"
    },
-   "conceptId": "c.a2.diet",
+   "conceptId": "c.a2.wifi",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.voeding.audio"
+   "audioId": "nl.a2.vocab.wifi.audio"
   },
   {
-   "id": "nl.a2.vocab.gewicht",
-   "lemma": "gewicht",
+   "id": "nl.a2.vocab.account",
+   "lemma": "account",
+   "article": "het",
+   "plural": "accounts",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب",
+    "en": "account"
+   },
+   "conceptId": "c.a2.account",
+   "sentenceIds": [
+    "nl.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.account.audio"
+  },
+  {
+   "id": "nl.a2.vocab.app",
+   "lemma": "app",
+   "article": "de",
+   "plural": "apps",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تطبيق",
+    "en": "app"
+   },
+   "conceptId": "c.a2.app",
+   "sentenceIds": [
+    "nl.a2.sent.u06_07",
+    "nl.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.app.audio"
+  },
+  {
+   "id": "nl.a2.vocab.uploaden",
+   "lemma": "uploaden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرفع",
+    "en": "to upload"
+   },
+   "conceptId": "c.a2.upload",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.uploaden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.installeren",
+   "lemma": "installeren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يثبّت",
+    "en": "to install"
+   },
+   "conceptId": "c.a2.install",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.installeren.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bijwerken",
+   "lemma": "bijwerken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحدّث",
+    "en": "to update"
+   },
+   "conceptId": "c.a2.update",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bijwerken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.opslaan",
+   "lemma": "opslaan",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ",
+    "en": "to save (a file)"
+   },
+   "conceptId": "c.a2.save",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.opslaan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verwijderen",
+   "lemma": "verwijderen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمسح",
+    "en": "to delete"
+   },
+   "conceptId": "c.a2.delete",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verwijderen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bestand",
+   "lemma": "bestand",
+   "article": "het",
+   "plural": "bestanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملف",
+    "en": "file"
+   },
+   "conceptId": "c.a2.file",
+   "sentenceIds": [
+    "nl.a2.sent.u06_08",
+    "nl.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bestand.audio"
+  },
+  {
+   "id": "nl.a2.vocab.map",
+   "lemma": "map",
+   "article": "de",
+   "plural": "mappen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فولدر",
+    "en": "folder"
+   },
+   "conceptId": "c.a2.folder",
+   "sentenceIds": [
+    "nl.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.map.audio"
+  },
+  {
+   "id": "nl.a2.vocab.cloud",
+   "lemma": "cloud",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تخزين سحابي",
+    "en": "cloud storage"
+   },
+   "conceptId": "c.a2.cloud",
+   "sentenceIds": [
+    "nl.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.cloud.audio"
+  },
+  {
+   "id": "nl.a2.vocab.back_up",
+   "lemma": "back-up",
+   "article": "de",
+   "plural": "back-ups",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسخة احتياطية",
+    "en": "backup"
+   },
+   "conceptId": "c.a2.backup",
+   "sentenceIds": [
+    "nl.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.back_up.audio"
+  },
+  {
+   "id": "nl.a2.vocab.virus",
+   "lemma": "virus",
+   "article": "het",
+   "plural": "virussen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيروس",
+    "en": "virus"
+   },
+   "conceptId": "c.a2.virus",
+   "sentenceIds": [
+    "nl.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.virus.audio"
+  },
+  {
+   "id": "nl.a2.vocab.spam",
+   "lemma": "spam",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سبام",
+    "en": "spam"
+   },
+   "conceptId": "c.a2.spam",
+   "sentenceIds": [
+    "nl.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.spam.audio"
+  },
+  {
+   "id": "nl.a2.vocab.melding",
+   "lemma": "melding",
+   "article": "de",
+   "plural": "meldingen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إشعار",
+    "en": "notification"
+   },
+   "conceptId": "c.a2.notification",
+   "sentenceIds": [
+    "nl.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.melding.audio"
+  },
+  {
+   "id": "nl.a2.vocab.e_mailadres",
+   "lemma": "e-mailadres",
+   "article": "het",
+   "plural": "e-mailadressen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيميل",
+    "en": "email address"
+   },
+   "conceptId": "c.a2.email_address",
+   "sentenceIds": [
+    "nl.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.e_mailadres.audio"
+  },
+  {
+   "id": "nl.a2.vocab.sociale_media",
+   "lemma": "sociale media",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سوشيال ميديا",
+    "en": "social media"
+   },
+   "conceptId": "c.a2.social_media",
+   "sentenceIds": [
+    "nl.a2.sent.u06_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.sociale_media.audio"
+  },
+  {
+   "id": "nl.a2.vocab.reactie",
+   "lemma": "reactie",
+   "article": "de",
+   "plural": "reacties",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كومنت",
+    "en": "comment"
+   },
+   "conceptId": "c.a2.comment",
+   "sentenceIds": [
+    "nl.a2.sent.u06_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.reactie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.liken",
+   "lemma": "liken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعمل لايك",
+    "en": "to like (online)"
+   },
+   "conceptId": "c.a2.like_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.liken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.volger",
+   "lemma": "volger",
+   "article": "de",
+   "plural": "volgers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متابع",
+    "en": "follower"
+   },
+   "conceptId": "c.a2.follower",
+   "sentenceIds": [
+    "nl.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.volger.audio"
+  },
+  {
+   "id": "nl.a2.vocab.influencer",
+   "lemma": "influencer",
+   "article": "de",
+   "plural": "influencers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤثر",
+    "en": "influencer"
+   },
+   "conceptId": "c.a2.influencer",
+   "sentenceIds": [
+    "nl.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.influencer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.streamen",
+   "lemma": "streamen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشغّل أونلاين",
+    "en": "to stream"
+   },
+   "conceptId": "c.a2.stream",
+   "sentenceIds": [
+    "nl.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.streamen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.serie",
+   "lemma": "serie",
+   "article": "de",
+   "plural": "series",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسلسل",
+    "en": "series"
+   },
+   "conceptId": "c.a2.series",
+   "sentenceIds": [
+    "nl.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.serie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.aflevering",
+   "lemma": "aflevering",
+   "article": "de",
+   "plural": "afleveringen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حلقة",
+    "en": "episode"
+   },
+   "conceptId": "c.a2.episode",
+   "sentenceIds": [
+    "nl.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.aflevering.audio"
+  },
+  {
+   "id": "nl.a2.vocab.documentaire",
+   "lemma": "documentaire",
+   "article": "de",
+   "plural": "documentaires",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيلم وثائقي",
+    "en": "documentary"
+   },
+   "conceptId": "c.a2.documentary",
+   "sentenceIds": [
+    "nl.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.documentaire.audio"
+  },
+  {
+   "id": "nl.a2.vocab.nieuws",
+   "lemma": "nieuws",
    "article": "het",
    "plural": null,
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "وزن",
-    "en": "weight"
+    "ar": "أخبار",
+    "en": "news"
    },
-   "conceptId": "c.a2.weight",
+   "conceptId": "c.a2.news",
+   "sentenceIds": [
+    "nl.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.nieuws.audio"
+  },
+  {
+   "id": "nl.a2.vocab.artikel",
+   "lemma": "artikel",
+   "article": "het",
+   "plural": "artikelen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال",
+    "en": "article"
+   },
+   "conceptId": "c.a2.article",
+   "sentenceIds": [
+    "nl.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.artikel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.journalist",
+   "lemma": "journalist",
+   "article": "de",
+   "plural": "journalisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحفي",
+    "en": "journalist"
+   },
+   "conceptId": "c.a2.journalist",
+   "sentenceIds": [
+    "nl.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.journalist.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kop",
+   "lemma": "kop",
+   "article": "de",
+   "plural": "koppen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنوان الخبر",
+    "en": "headline"
+   },
+   "conceptId": "c.a2.headline",
+   "sentenceIds": [
+    "nl.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kop.audio"
+  },
+  {
+   "id": "nl.a2.vocab.advertentie",
+   "lemma": "advertentie",
+   "article": "de",
+   "plural": "advertenties",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان",
+    "en": "advertisement"
+   },
+   "conceptId": "c.a2.advertisement",
+   "sentenceIds": [
+    "nl.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.advertentie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.abonnement",
+   "lemma": "abonnement",
+   "article": "het",
+   "plural": "abonnementen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اشتراك",
+    "en": "subscription"
+   },
+   "conceptId": "c.a2.subscription",
+   "sentenceIds": [
+    "nl.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.abonnement.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kanaal",
+   "lemma": "kanaal",
+   "article": "het",
+   "plural": "kanalen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قناة",
+    "en": "channel"
+   },
+   "conceptId": "c.a2.channel",
+   "sentenceIds": [
+    "nl.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kanaal.audio"
+  },
+  {
+   "id": "nl.a2.vocab.podcast",
+   "lemma": "podcast",
+   "article": "de",
+   "plural": "podcasts",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بودكاست",
+    "en": "podcast"
+   },
+   "conceptId": "c.a2.podcast",
+   "sentenceIds": [
+    "nl.a2.sent.u06_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.podcast.audio"
+  },
+  {
+   "id": "nl.a2.vocab.koptelefoon",
+   "lemma": "koptelefoon",
+   "article": "de",
+   "plural": "koptelefoons",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "هيدفون",
+    "en": "headphones"
+   },
+   "conceptId": "c.a2.headphones",
+   "sentenceIds": [
+    "nl.a2.sent.u06_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.koptelefoon.audio"
+  },
+  {
+   "id": "nl.a2.vocab.luidspreker",
+   "lemma": "luidspreker",
+   "article": "de",
+   "plural": "luidsprekers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سماعة",
+    "en": "speaker"
+   },
+   "conceptId": "c.a2.speaker",
+   "sentenceIds": [
+    "nl.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.luidspreker.audio"
+  },
+  {
+   "id": "nl.a2.vocab.camera",
+   "lemma": "camera",
+   "article": "de",
+   "plural": "camera's",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاميرا",
+    "en": "camera"
+   },
+   "conceptId": "c.a2.camera",
+   "sentenceIds": [
+    "nl.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.camera.audio"
+  },
+  {
+   "id": "nl.a2.vocab.console",
+   "lemma": "console",
+   "article": "de",
+   "plural": "consoles",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جهاز ألعاب",
+    "en": "games console"
+   },
+   "conceptId": "c.a2.console",
+   "sentenceIds": [
+    "nl.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.console.audio"
+  },
+  {
+   "id": "nl.a2.vocab.privacy",
+   "lemma": "privacy",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصوصية",
+    "en": "privacy"
+   },
+   "conceptId": "c.a2.privacy",
+   "sentenceIds": [
+    "nl.a2.sent.u06_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.privacy.audio"
+  },
+  {
+   "id": "nl.a2.vocab.instellingen",
+   "lemma": "instellingen",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعدادات",
+    "en": "settings"
+   },
+   "conceptId": "c.a2.settings",
+   "sentenceIds": [
+    "nl.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.instellingen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.inloggen",
+   "lemma": "inloggen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يدخل على الحساب",
+    "en": "to log in"
+   },
+   "conceptId": "c.a2.log_in",
+   "sentenceIds": [
+    "nl.a2.sent.u06_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.inloggen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.uitloggen",
+   "lemma": "uitloggen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يطلع من الحساب",
+    "en": "to log out"
+   },
+   "conceptId": "c.a2.log_out",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.gewicht.audio"
+   "audioId": "nl.a2.vocab.uitloggen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schermtijd",
+   "lemma": "schermtijd",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقت الشاشة",
+    "en": "screen time"
+   },
+   "conceptId": "c.a2.screen_time",
+   "sentenceIds": [
+    "nl.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.schermtijd.audio"
+  },
+  {
+   "id": "nl.a2.vocab.slimme_huis",
+   "lemma": "slimme huis",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيت ذكي",
+    "en": "smart home"
+   },
+   "conceptId": "c.a2.smart_home",
+   "sentenceIds": [
+    "nl.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.slimme_huis.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kabel",
+   "lemma": "kabel",
+   "article": "de",
+   "plural": "kabels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كابل",
+    "en": "cable"
+   },
+   "conceptId": "c.a2.cable",
+   "sentenceIds": [
+    "nl.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kabel.audio"
   },
   {
    "id": "nl.a2.vocab.genoeg",
@@ -6409,6 +7449,614 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.genoeg.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gezondheid",
+   "lemma": "gezondheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة",
+    "en": "health"
+   },
+   "conceptId": "c.a2.health",
+   "sentenceIds": [
+    "nl.a2.sent.u07_05",
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gezondheid.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gezond",
+   "lemma": "gezond",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحي",
+    "en": "healthy"
+   },
+   "conceptId": "c.a2.healthy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gezond.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ziekte",
+   "lemma": "ziekte",
+   "article": "de",
+   "plural": "ziektes",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرض",
+    "en": "illness"
+   },
+   "conceptId": "c.a2.illness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ziekte.audio"
+  },
+  {
+   "id": "nl.a2.vocab.symptoom",
+   "lemma": "symptoom",
+   "article": "het",
+   "plural": "symptomen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عَرَض",
+    "en": "symptom"
+   },
+   "conceptId": "c.a2.symptom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.symptoom.audio"
+  },
+  {
+   "id": "nl.a2.vocab.praktijk",
+   "lemma": "praktijk",
+   "article": "de",
+   "plural": "praktijken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيادة",
+    "en": "clinic"
+   },
+   "conceptId": "c.a2.clinic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.praktijk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.noodgeval",
+   "lemma": "noodgeval",
+   "article": "het",
+   "plural": "noodgevallen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طوارئ",
+    "en": "emergency"
+   },
+   "conceptId": "c.a2.emergency",
+   "sentenceIds": [
+    "nl.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.noodgeval.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ambulance",
+   "lemma": "ambulance",
+   "article": "de",
+   "plural": "ambulances",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إسعاف",
+    "en": "ambulance"
+   },
+   "conceptId": "c.a2.ambulance",
+   "sentenceIds": [
+    "nl.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ambulance.audio"
+  },
+  {
+   "id": "nl.a2.vocab.operatie",
+   "lemma": "operatie",
+   "article": "de",
+   "plural": "operaties",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملية",
+    "en": "operation"
+   },
+   "conceptId": "c.a2.operation",
+   "sentenceIds": [
+    "nl.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.operatie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bloedonderzoek",
+   "lemma": "bloedonderzoek",
+   "article": "het",
+   "plural": "bloedonderzoeken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحليل دم",
+    "en": "blood test"
+   },
+   "conceptId": "c.a2.blood_test",
+   "sentenceIds": [
+    "nl.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bloedonderzoek.audio"
+  },
+  {
+   "id": "nl.a2.vocab.roentgenfoto",
+   "lemma": "röntgenfoto",
+   "article": "de",
+   "plural": "röntgenfoto's",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أشعة",
+    "en": "x-ray"
+   },
+   "conceptId": "c.a2.x_ray",
+   "sentenceIds": [
+    "nl.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.roentgenfoto.audio"
+  },
+  {
+   "id": "nl.a2.vocab.calorie",
+   "lemma": "calorie",
+   "article": "de",
+   "plural": "calorieën",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كالوري",
+    "en": "calorie"
+   },
+   "conceptId": "c.a2.calorie",
+   "sentenceIds": [
+    "nl.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.calorie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vitamine",
+   "lemma": "vitamine",
+   "article": "de",
+   "plural": "vitaminen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيتامين",
+    "en": "vitamin"
+   },
+   "conceptId": "c.a2.vitamin",
+   "sentenceIds": [
+    "nl.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vitamine.audio"
+  },
+  {
+   "id": "nl.a2.vocab.proteine",
+   "lemma": "proteïne",
+   "article": "de",
+   "plural": "proteïnen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بروتين",
+    "en": "protein"
+   },
+   "conceptId": "c.a2.protein",
+   "sentenceIds": [
+    "nl.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.proteine.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vet",
+   "lemma": "vet",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دهون",
+    "en": "fat"
+   },
+   "conceptId": "c.a2.fat_n",
+   "sentenceIds": [
+    "nl.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vet.audio"
+  },
+  {
+   "id": "nl.a2.vocab.beweging",
+   "lemma": "beweging",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تمرين",
+    "en": "exercise"
+   },
+   "conceptId": "c.a2.exercise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.beweging.audio"
+  },
+  {
+   "id": "nl.a2.vocab.trainer",
+   "lemma": "trainer",
+   "article": "de",
+   "plural": "trainers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرب",
+    "en": "trainer"
+   },
+   "conceptId": "c.a2.trainer",
+   "sentenceIds": [
+    "nl.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.trainer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.spier",
+   "lemma": "spier",
+   "article": "de",
+   "plural": "spieren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عضلة",
+    "en": "muscle"
+   },
+   "conceptId": "c.a2.muscle",
+   "sentenceIds": [
+    "nl.a2.sent.u07_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.spier.audio"
+  },
+  {
+   "id": "nl.a2.vocab.strekken",
+   "lemma": "strekken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمد",
+    "en": "to stretch"
+   },
+   "conceptId": "c.a2.stretch",
+   "sentenceIds": [
+    "nl.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.strekken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.yoga",
+   "lemma": "yoga",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوجا",
+    "en": "yoga"
+   },
+   "conceptId": "c.a2.yoga",
+   "sentenceIds": [
+    "nl.a2.sent.u07_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.yoga.audio"
+  },
+  {
+   "id": "nl.a2.vocab.afvallen",
+   "lemma": "afvallen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخس",
+    "en": "to lose weight"
+   },
+   "conceptId": "c.a2.lose_weight",
+   "sentenceIds": [
+    "nl.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.afvallen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.fit",
+   "lemma": "fit",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ليّق",
+    "en": "fit"
+   },
+   "conceptId": "c.a2.fit_adj",
+   "sentenceIds": [
+    "nl.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.fit.audio"
+  },
+  {
+   "id": "nl.a2.vocab.blessure",
+   "lemma": "blessure",
+   "article": "de",
+   "plural": "blessures",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إصابة",
+    "en": "injury"
+   },
+   "conceptId": "c.a2.injury",
+   "sentenceIds": [
+    "nl.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.blessure.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verband",
+   "lemma": "verband",
+   "article": "het",
+   "plural": "verbanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رباط",
+    "en": "bandage"
+   },
+   "conceptId": "c.a2.bandage",
+   "sentenceIds": [
+    "nl.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verband.audio"
+  },
+  {
+   "id": "nl.a2.vocab.herstellen",
+   "lemma": "herstellen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتعافى",
+    "en": "to recover"
+   },
+   "conceptId": "c.a2.recover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.herstellen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.preventie",
+   "lemma": "preventie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقاية",
+    "en": "prevention"
+   },
+   "conceptId": "c.a2.prevention",
+   "sentenceIds": [
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.preventie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.geestelijke_gezondheid",
+   "lemma": "geestelijke gezondheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة نفسية",
+    "en": "mental health"
+   },
+   "conceptId": "c.a2.mental_health",
+   "sentenceIds": [
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.geestelijke_gezondheid.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ontspannen",
+   "lemma": "ontspannen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسترخى",
+    "en": "to relax"
+   },
+   "conceptId": "c.a2.relax",
+   "sentenceIds": [
+    "nl.a2.sent.u07_15",
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ontspannen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.stoppen_met_roken",
+   "lemma": "stoppen met roken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبطل سجاير",
+    "en": "to quit smoking"
+   },
+   "conceptId": "c.a2.quit_smoking",
+   "sentenceIds": [
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.stoppen_met_roken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.alcohol",
+   "lemma": "alcohol",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كحول",
+    "en": "alcohol"
+   },
+   "conceptId": "c.a2.alcohol",
+   "sentenceIds": [
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.alcohol.audio"
+  },
+  {
+   "id": "nl.a2.vocab.goed_slapen",
+   "lemma": "goed slapen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينام كويس",
+    "en": "to sleep well"
+   },
+   "conceptId": "c.a2.sleep_well",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.goed_slapen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.controle",
+   "lemma": "controle",
+   "article": "de",
+   "plural": "controles",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف دوري",
+    "en": "check-up"
+   },
+   "conceptId": "c.a2.check_up",
+   "sentenceIds": [
+    "nl.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.controle.audio"
   },
   {
    "id": "nl.a2.vocab.tijdens",
@@ -8168,6 +9816,198 @@
    "audioId": "nl.a2.sent.u06_04.audio"
   },
   {
+   "id": "nl.a2.sent.u06_05",
+   "text": "Mijn smartphone, mijn laptop en mijn tablet zitten allemaal op hetzelfde account.",
+   "translations": {
+    "ar": "الموبايل واللابتوب والتابلت كلهم على نفس الحساب.",
+    "en": "My smartphone, my laptop and my tablet are all on the same account."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_05.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_06",
+   "text": "De batterij is leeg, waar zijn de oplader en de kabel?",
+   "translations": {
+    "ar": "البطارية فاضية، فين الشاحن والكابل؟",
+    "en": "The battery is empty, where is the charger and the cable?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_06.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_07",
+   "text": "Ik ben mijn wachtwoord vergeten, dus ik kan niet inloggen in de app.",
+   "translations": {
+    "ar": "نسيت الباسورد، فمش قادر أدخل على التطبيق.",
+    "en": "I forgot my password, so I cannot log in to the app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_07.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_08",
+   "text": "Download het bestand, sla het op in een map en maak een back-up in de cloud.",
+   "translations": {
+    "ar": "نزّل الملف، احفظه في فولدر، واعمل نسخة احتياطية في السحابة.",
+    "en": "Download the file, save it in a folder and make a backup in the cloud."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_08.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_09",
+   "text": "Open die e-mail niet; er zit een virus en veel spam in.",
+   "translations": {
+    "ar": "متفتحش الإيميل ده؛ فيه فيروس وسبام كتير.",
+    "en": "Do not open that email; it has a virus and a lot of spam."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_09.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_10",
+   "text": "Zet de meldingen uit en controleer de instellingen van je e-mailadres.",
+   "translations": {
+    "ar": "اقفل الإشعارات وكشف على إعدادات الإيميل بتاعك.",
+    "en": "Turn off the notifications and check the settings of your email address."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_10.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_11",
+   "text": "Op sociale media plaatst ze elke dag een foto en leest ze elke reactie.",
+   "translations": {
+    "ar": "على السوشيال ميديا بتنزل صورة كل يوم وتقرا كل كومنت.",
+    "en": "On social media she posts a photo every day and reads every comment."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_11.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_12",
+   "text": "Ik like haar post; ze heeft veel volgers en ze is influencer.",
+   "translations": {
+    "ar": "عملت لايك للبوست بتاعها؛ عندها متابعين كتير وهي مؤثرة.",
+    "en": "I like her post; she has a lot of followers and she is an influencer."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_12.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_13",
+   "text": "We streamen elke avond een serie, aflevering voor aflevering.",
+   "translations": {
+    "ar": "بنشغّل مسلسل كل ليلة، حلقة كل مرة.",
+    "en": "We stream a series every evening, one episode at a time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_13.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_14",
+   "text": "De documentaire is op kanaal twee na het nieuws.",
+   "translations": {
+    "ar": "الفيلم الوثائقي على القناة التانية بعد الأخبار.",
+    "en": "The documentary is on channel two after the news."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_14.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_15",
+   "text": "De journalist schreef een artikel met een sterke kop in de krant.",
+   "translations": {
+    "ar": "الصحفي كتب مقال بعنوان قوي في الجريدة.",
+    "en": "The journalist wrote an article with a strong headline in the newspaper."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_15.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_16",
+   "text": "Ik lees een tijdschrift op mijn tablet en ik luister naar een podcast met een koptelefoon.",
+   "translations": {
+    "ar": "بقرا مجلة على التابلت، وبسمع بودكاست بالهيدفون.",
+    "en": "I read a magazine on my tablet, and I listen to a podcast with headphones."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_16.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_17",
+   "text": "De advertentie biedt een goedkoop abonnement voor de luidspreker en de camera.",
+   "translations": {
+    "ar": "الإعلان بيعرض اشتراك رخيص للسماعة والكاميرا.",
+    "en": "The advertisement offers a cheap subscription for the speaker and the camera."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_17.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_18",
+   "text": "Mijn schermtijd is te hoog omdat ik elke avond op de console speel.",
+   "translations": {
+    "ar": "وقت الشاشة عندي عالي أوي عشان بلعب على جهاز الألعاب كل ليلة.",
+    "en": "My screen time is too high because I play on the console every night."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_18.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_19",
+   "text": "Privacy is belangrijk: gebruik een lang wachtwoord en log uit op gedeelde schermen.",
+   "translations": {
+    "ar": "الخصوصية مهمة: استخدم باسورد طويل واطلع من الحساب على الشاشات المشتركة.",
+    "en": "Privacy matters: use a long password and log out on shared screens."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_19.audio"
+  },
+  {
+   "id": "nl.a2.sent.u06_20",
+   "text": "Ik zoek het bestand, sluit het toetsenbord aan en werk de slimme-huis-app bij.",
+   "translations": {
+    "ar": "بدوّر على الملف، بوصل الكيبورد، وبحدّث تطبيق البيت الذكي.",
+    "en": "I search for the file, plug in the keyboard and update the smart home app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u06_20.audio"
+  },
+  {
    "id": "nl.a2.sent.u07_01",
    "text": "Ik loop drie keer per week hard.",
    "translations": {
@@ -8214,6 +10054,186 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "nl.a2.sent.u07_04.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_05",
+   "text": "Gezondheid is belangrijker dan gewicht, en gezonde voeding is geen dieet.",
+   "translations": {
+    "ar": "الصحة أهم من الوزن، والأكل الصحي مش رجيم.",
+    "en": "Health is more important than weight, and a healthy diet is not a diet."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_05.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_06",
+   "text": "Ik heb hoofdpijn, keelpijn en lichte koorts.",
+   "translations": {
+    "ar": "عندي صداع والتهاب زور وسخونية خفيفة.",
+    "en": "I have a headache, a sore throat and a slight fever."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_06.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_07",
+   "text": "Een verkoudheid komt met hoesten en niezen, de griep is erger.",
+   "translations": {
+    "ar": "البرد بيجي معاه كحة وعطس، والأنفلونزا أوحش.",
+    "en": "A cold comes with a cough and a sneeze, the flu is worse."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_07.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_08",
+   "text": "De arts schreef een recept, dus ik kan het medicijn en de pillen halen.",
+   "translations": {
+    "ar": "الدكتور كتب روشتة، فأقدر أجيب الدوا والحبايات.",
+    "en": "The doctor wrote a prescription, so I can get the medicine and the pills."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_08.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_09",
+   "text": "Neem de ambulance naar het ziekenhuis; dit is een noodgeval.",
+   "translations": {
+    "ar": "خد الإسعاف للمستشفى؛ دي حالة طوارئ.",
+    "en": "Take the ambulance to the hospital; this is an emergency."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_09.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_10",
+   "text": "Ze heeft een bloedonderzoek en een röntgenfoto nodig voor de operatie.",
+   "translations": {
+    "ar": "محتاجة تحليل دم وأشعة قبل العملية.",
+    "en": "She needs a blood test and an x-ray before the operation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_10.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_11",
+   "text": "De injectie hielp, en de allergie is niet erg.",
+   "translations": {
+    "ar": "الحقنة ساعدت، والحساسية مش خطيرة.",
+    "en": "The injection helped, and the allergy is not serious."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_11.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_12",
+   "text": "Voeding betekent vitaminen en proteïne, niet alleen calorieën en vet.",
+   "translations": {
+    "ar": "التغذية معناها فيتامينات وبروتين، مش كالوري ودهون بس.",
+    "en": "Nutrition means vitamins and protein, not only calories and fat."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_12.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_13",
+   "text": "Ik ga twee keer per week naar de sportschool en mijn trainer zegt dat ik meer moet strekken.",
+   "translations": {
+    "ar": "بروح الجيم مرتين في الأسبوع، والمدرب بيقولي لازم أمد أكتر.",
+    "en": "I go to the gym twice a week and my trainer says I should stretch more."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_13.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_14",
+   "text": "Mijn spieren doen pijn omdat ik twee uur heb gerend en gefietst.",
+   "translations": {
+    "ar": "عضلاتي بتوجعني عشان جريت وسقت عجلة ساعتين.",
+    "en": "My muscles hurt because I ran and cycled for two hours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_14.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_15",
+   "text": "Yoga helpt me ontspannen en daarna slaap ik goed.",
+   "translations": {
+    "ar": "اليوجا بتساعدني أسترخي، وبنام كويس بعدها.",
+    "en": "Yoga helps me relax, and I sleep well after it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_15.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_16",
+   "text": "Ik wil afvallen, niet aankomen; ik wil fit zijn.",
+   "translations": {
+    "ar": "عايز أخس مش أزيد، وعايز أبقى ليّق.",
+    "en": "I want to lose weight, not gain weight; I want to be fit."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_16.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_17",
+   "text": "De blessure is klein: een wond met een verband, en het herstelt.",
+   "translations": {
+    "ar": "الإصابة صغيرة: جرح برباط، وهيتعافى.",
+    "en": "The injury is small: a wound with a bandage, and it will recover."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_17.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_18",
+   "text": "Preventie en geestelijke gezondheid zijn belangrijk: ontspannen, stoppen met roken, minder alcohol en één keer per jaar een controle.",
+   "translations": {
+    "ar": "الوقاية والصحة النفسية مهمين: استرخي، بطّل سجاير، كحول أقل، وكشف مرة في السنة.",
+    "en": "Prevention and mental health matter: relax, quit smoking, less alcohol, and a check-up once a year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_18.audio"
+  },
+  {
+   "id": "nl.a2.sent.u07_19",
+   "text": "Mijn buikpijn en tandpijn zijn weg, maar ik heb nog pijn in mijn rug.",
+   "translations": {
+    "ar": "وجع بطني ووجع سناني راحوا، بس لسه عندي وجع في ضهري.",
+    "en": "My stomach ache and toothache are gone, but I still have pain in my back."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u07_19.audio"
   },
   {
    "id": "nl.a2.sent.u08_01",
@@ -9626,7 +11646,7 @@
   },
   {
    "id": "nl.a2.gram.u06.ex01",
-   "lessonId": "nl.a2.u06.l03",
+   "lessonId": "nl.a2.u06.l04",
    "unitId": "nl.a2.u06",
    "type": "fill_blank",
    "prompt": "Mijn mobiel is sneller ___ de oude.",
@@ -9637,7 +11657,7 @@
   },
   {
    "id": "nl.a2.gram.u06.ex02",
-   "lessonId": "nl.a2.u06.l03",
+   "lessonId": "nl.a2.u06.l04",
    "unitId": "nl.a2.u06",
    "type": "fill_blank",
    "prompt": "Dit is de ___ computer. (goed)",
@@ -9648,7 +11668,7 @@
   },
   {
    "id": "nl.a2.gram.u06.ex03",
-   "lessonId": "nl.a2.u06.l03",
+   "lessonId": "nl.a2.u06.l04",
    "unitId": "nl.a2.u06",
    "type": "fill_blank",
    "prompt": "___ ik tijd heb, stuur ik je een bericht.",
@@ -9659,7 +11679,7 @@
   },
   {
    "id": "nl.a2.gram.u06.ex04",
-   "lessonId": "nl.a2.u06.l03",
+   "lessonId": "nl.a2.u06.l04",
    "unitId": "nl.a2.u06",
    "type": "fill_blank",
    "prompt": "Hij is ___ dan ik. (oud)",
@@ -9670,12 +11690,78 @@
   },
   {
    "id": "nl.a2.u06.cloze.01",
-   "lessonId": "nl.a2.u06.l05",
+   "lessonId": "nl.a2.u06.l06",
    "unitId": "nl.a2.u06",
    "type": "cloze",
    "prompt": "____ ik tijd heb, stuur ik je een bericht.",
    "answer": "Als",
    "base": "als",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.02",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "Mijn ____, mijn laptop en mijn tablet zitten allemaal op hetzelfde account.",
+   "answer": "smartphone",
+   "base": "smartphone",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.03",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "De batterij is leeg, waar zijn de ____ en de kabel?",
+   "answer": "oplader",
+   "base": "oplader",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.04",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "Ik ben mijn wachtwoord vergeten, dus ik kan niet inloggen in de ____.",
+   "answer": "app",
+   "base": "app",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.05",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "Download het ____, sla het op in een map en maak een back-up in de cloud.",
+   "answer": "bestand",
+   "base": "bestand",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.06",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "Open die e-mail niet; er zit een ____ en veel spam in.",
+   "answer": "virus",
+   "base": "virus",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u06.cloze.07",
+   "lessonId": "nl.a2.u06.l06",
+   "unitId": "nl.a2.u06",
+   "type": "cloze",
+   "prompt": "Zet de meldingen uit en controleer de instellingen van je ____.",
+   "answer": "e-mailadres",
+   "base": "e-mailadres",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -9731,6 +11817,39 @@
    "prompt": "Je zou ____ moeten slapen.",
    "answer": "genoeg",
    "base": "genoeg",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u07.cloze.02",
+   "lessonId": "nl.a2.u07.l05",
+   "unitId": "nl.a2.u07",
+   "type": "cloze",
+   "prompt": "____ is belangrijker dan gewicht, en gezonde voeding is geen dieet.",
+   "answer": "Gezondheid",
+   "base": "gezondheid",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u07.cloze.03",
+   "lessonId": "nl.a2.u07.l05",
+   "unitId": "nl.a2.u07",
+   "type": "cloze",
+   "prompt": "Neem de ambulance naar het ziekenhuis; dit is een ____.",
+   "answer": "noodgeval",
+   "base": "noodgeval",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u07.cloze.04",
+   "lessonId": "nl.a2.u07.l05",
+   "unitId": "nl.a2.u07",
+   "type": "cloze",
+   "prompt": "Ze heeft een bloedonderzoek en een röntgenfoto nodig voor de ____.",
+   "answer": "operatie",
+   "base": "operatie",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

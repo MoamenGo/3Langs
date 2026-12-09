@@ -271,9 +271,7 @@
     "de.b1.gram.u06.ex02",
     "de.b1.gram.u06.ex03",
     "de.b1.gram.u06.ex04",
-    "de.b1.u06.cloze.01",
-    "de.b1.u06.cloze.02",
-    "de.b1.u06.cloze.03"
+    "de.b1.u06.cloze.01"
    ],
    "recycleFrom": [
     "de.b1.u03",
@@ -929,8 +927,7 @@
    },
    "items": [
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.sparen",
-    "de.b1.vocab.konto"
+    "de.b1.vocab.schulden"
    ]
   },
   {
@@ -943,7 +940,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.schulden",
     "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
     "de.b1.vocab.wertvoll"
@@ -993,8 +989,6 @@
    },
    "items": [
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.sparen",
-    "de.b1.vocab.konto",
     "de.b1.vocab.schulden",
     "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
@@ -1100,9 +1094,8 @@
     "ar": "الإعلام والأخبار: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.nachrichten",
-    "de.b1.vocab.artikel",
-    "de.b1.vocab.berichten"
+    "de.b1.vocab.berichten",
+    "de.b1.vocab.behaupten"
    ]
   },
   {
@@ -1115,8 +1108,6 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.journalist",
-    "de.b1.vocab.behaupten",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
    ]
@@ -1164,10 +1155,7 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "de.b1.vocab.nachrichten",
-    "de.b1.vocab.artikel",
     "de.b1.vocab.berichten",
-    "de.b1.vocab.journalist",
     "de.b1.vocab.behaupten",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
@@ -1184,7 +1172,7 @@
    },
    "items": [
     "de.b1.vocab.patient",
-    "de.b1.vocab.notfall"
+    "de.b1.vocab.vermeiden"
    ]
   },
   {
@@ -1197,7 +1185,6 @@
     "ar": "النظام الصحي: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.damit"
    ]
@@ -1246,7 +1233,6 @@
    },
    "items": [
     "de.b1.vocab.patient",
-    "de.b1.vocab.notfall",
     "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.damit"
@@ -1936,14 +1922,12 @@
     "de.b1.vocab.arbeitslos",
     "de.b1.vocab.sich_beschweren",
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.schulden",
-    "de.b1.vocab.wertvoll",
-    "de.b1.vocab.klima",
-    "de.b1.vocab.schuetzen",
-    "de.b1.vocab.verschwenden",
-    "de.b1.vocab.artikel",
-    "de.b1.vocab.behaupten",
-    "de.b1.vocab.patient",
+    "de.b1.vocab.verbraucher",
+    "de.b1.vocab.natur",
+    "de.b1.vocab.verschmutzung",
+    "de.b1.vocab.baum",
+    "de.b1.vocab.berichten",
+    "de.b1.vocab.quelle",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.ausstellung",
     "de.b1.vocab.publikum",
@@ -1961,7 +1945,9 @@
     "de.b1.vocab.sowohl_als_auch",
     "de.b1.vocab.auswandern",
     "de.b1.vocab.heimweh",
-    "de.b1.vocab.wahrscheinlich"
+    "de.b1.vocab.wahrscheinlich",
+    "de.b1.vocab.anhaengen",
+    "de.b1.vocab.bestaetigen"
    ]
   },
   {
@@ -2158,42 +2144,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.ausgeben.audio"
-  },
-  {
-   "id": "de.b1.vocab.sparen",
-   "lemma": "sparen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.sparen.audio"
-  },
-  {
-   "id": "de.b1.vocab.konto",
-   "lemma": "Konto",
-   "article": "das",
-   "plural": "Konten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.konto.audio"
   },
   {
    "id": "de.b1.vocab.schulden",
@@ -2456,44 +2406,6 @@
    "audioId": "de.b1.vocab.zukunft.audio"
   },
   {
-   "id": "de.b1.vocab.nachrichten",
-   "lemma": "Nachrichten",
-   "article": "die",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "أخبار",
-    "en": "news"
-   },
-   "conceptId": "c.b1.news",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.nachrichten.audio"
-  },
-  {
-   "id": "de.b1.vocab.artikel",
-   "lemma": "Artikel",
-   "article": "der",
-   "plural": "Artikel",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقالة",
-    "en": "article"
-   },
-   "conceptId": "c.b1.article",
-   "sentenceIds": [
-    "de.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.artikel.audio"
-  },
-  {
    "id": "de.b1.vocab.berichten",
    "lemma": "berichten",
    "article": null,
@@ -2510,26 +2422,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.berichten.audio"
-  },
-  {
-   "id": "de.b1.vocab.journalist",
-   "lemma": "Journalist",
-   "article": "der",
-   "plural": "Journalisten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.b1.journalist",
-   "sentenceIds": [
-    "de.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.journalist.audio"
   },
   {
    "id": "de.b1.vocab.behaupten",
@@ -2606,24 +2498,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.patient.audio"
-  },
-  {
-   "id": "de.b1.vocab.notfall",
-   "lemma": "Notfall",
-   "article": "der",
-   "plural": "Notfälle",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طوارئ",
-    "en": "emergency"
-   },
-   "conceptId": "c.b1.emergency",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.notfall.audio"
   },
   {
    "id": "de.b1.vocab.vermeiden",
@@ -5455,28 +5329,6 @@
   },
   {
    "id": "de.b1.u06.cloze.01",
-   "lessonId": "de.b1.u06.l05",
-   "unitId": "de.b1.u06",
-   "type": "cloze",
-   "prompt": "Der ____ sagt, die Nachricht sei wahr.",
-   "answer": "Journalist",
-   "base": "Journalist",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.u06.cloze.02",
-   "lessonId": "de.b1.u06.l05",
-   "unitId": "de.b1.u06",
-   "type": "cloze",
-   "prompt": "Obwohl es spät war, habe ich den ____ gelesen.",
-   "answer": "Artikel",
-   "base": "Artikel",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.u06.cloze.03",
    "lessonId": "de.b1.u06.l05",
    "unitId": "de.b1.u06",
    "type": "cloze",

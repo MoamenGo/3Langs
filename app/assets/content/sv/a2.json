@@ -288,14 +288,20 @@
     "sv.a2.u06.l02",
     "sv.a2.u06.l03",
     "sv.a2.u06.l04",
-    "sv.a2.u06.l05"
+    "sv.a2.u06.l05",
+    "sv.a2.u06.l06"
    ],
    "sharedUnitId": "u.a2.06",
    "exerciseIds": [
     "sv.a2.gram.u06.ex01",
     "sv.a2.gram.u06.ex02",
     "sv.a2.gram.u06.ex03",
-    "sv.a2.gram.u06.ex04"
+    "sv.a2.gram.u06.ex04",
+    "sv.a2.u06.cloze.01",
+    "sv.a2.u06.cloze.02",
+    "sv.a2.u06.cloze.03",
+    "sv.a2.u06.cloze.04",
+    "sv.a2.u06.cloze.05"
    ],
    "recycleFrom": [
     "sv.a2.u03",
@@ -337,7 +343,10 @@
     "sv.a2.gram.u07.ex02",
     "sv.a2.gram.u07.ex03",
     "sv.a2.gram.u07.ex04",
-    "sv.a2.u07.cloze.01"
+    "sv.a2.u07.cloze.01",
+    "sv.a2.u07.cloze.02",
+    "sv.a2.u07.cloze.03",
+    "sv.a2.u07.cloze.04"
    ],
    "recycleFrom": [
     "sv.a2.u04",
@@ -1448,8 +1457,22 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.ladda_ner",
-    "sv.a2.vocab.skaerm"
+    "sv.a2.vocab.om",
+    "sv.a2.vocab.smartphone",
+    "sv.a2.vocab.laptop",
+    "sv.a2.vocab.tangentbord",
+    "sv.a2.vocab.laddare",
+    "sv.a2.vocab.batteri",
+    "sv.a2.vocab.wifi",
+    "sv.a2.vocab.konto",
+    "sv.a2.vocab.app",
+    "sv.a2.vocab.ladda_upp",
+    "sv.a2.vocab.installera",
+    "sv.a2.vocab.uppdatera",
+    "sv.a2.vocab.spara",
+    "sv.a2.vocab.radera",
+    "sv.a2.vocab.fil",
+    "sv.a2.vocab.mapp"
    ]
   },
   {
@@ -1462,14 +1485,58 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.loesenord",
-    "sv.a2.vocab.om"
+    "sv.a2.vocab.molnet",
+    "sv.a2.vocab.saekerhetskopia",
+    "sv.a2.vocab.virus",
+    "sv.a2.vocab.skraeppost",
+    "sv.a2.vocab.avisering",
+    "sv.a2.vocab.e_postadress",
+    "sv.a2.vocab.sociala_medier",
+    "sv.a2.vocab.kommentar",
+    "sv.a2.vocab.gilla",
+    "sv.a2.vocab.foeljare",
+    "sv.a2.vocab.influerare",
+    "sv.a2.vocab.streama",
+    "sv.a2.vocab.serie",
+    "sv.a2.vocab.avsnitt",
+    "sv.a2.vocab.dokumentaer",
+    "sv.a2.vocab.nyheter",
+    "sv.a2.vocab.artikel"
    ]
   },
   {
    "id": "sv.a2.u06.l03",
    "unitId": "sv.a2.u06",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Media and technology: words 3",
+    "ar": "الإعلام والتكنولوجيا: كلمات 3"
+   },
+   "items": [
+    "sv.a2.vocab.journalist",
+    "sv.a2.vocab.rubrik",
+    "sv.a2.vocab.annons",
+    "sv.a2.vocab.prenumeration",
+    "sv.a2.vocab.kanal",
+    "sv.a2.vocab.podd",
+    "sv.a2.vocab.hoerlurar",
+    "sv.a2.vocab.hoegtalare",
+    "sv.a2.vocab.kamera",
+    "sv.a2.vocab.konsol",
+    "sv.a2.vocab.integritet",
+    "sv.a2.vocab.instaellningar",
+    "sv.a2.vocab.logga_in",
+    "sv.a2.vocab.logga_ut",
+    "sv.a2.vocab.skaermtid",
+    "sv.a2.vocab.smarta_hem",
+    "sv.a2.vocab.kabel"
+   ]
+  },
+  {
+   "id": "sv.a2.u06.l04",
+   "unitId": "sv.a2.u06",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Comparative, superlative and om",
@@ -1485,9 +1552,9 @@
    ]
   },
   {
-   "id": "sv.a2.u06.l04",
+   "id": "sv.a2.u06.l05",
    "unitId": "sv.a2.u06",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: media and technology",
@@ -1497,23 +1564,75 @@
     "sv.a2.sent.u06_01",
     "sv.a2.sent.u06_02",
     "sv.a2.sent.u06_03",
-    "sv.a2.sent.u06_04"
+    "sv.a2.sent.u06_04",
+    "sv.a2.sent.u06_05",
+    "sv.a2.sent.u06_06",
+    "sv.a2.sent.u06_07",
+    "sv.a2.sent.u06_08",
+    "sv.a2.sent.u06_09",
+    "sv.a2.sent.u06_10"
    ]
   },
   {
-   "id": "sv.a2.u06.l05",
+   "id": "sv.a2.u06.l06",
    "unitId": "sv.a2.u06",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "sv.a2.vocab.ladda_ner",
-    "sv.a2.vocab.skaerm",
-    "sv.a2.vocab.loesenord",
-    "sv.a2.vocab.om"
+    "sv.a2.vocab.om",
+    "sv.a2.vocab.smartphone",
+    "sv.a2.vocab.laptop",
+    "sv.a2.vocab.tangentbord",
+    "sv.a2.vocab.laddare",
+    "sv.a2.vocab.batteri",
+    "sv.a2.vocab.wifi",
+    "sv.a2.vocab.konto",
+    "sv.a2.vocab.app",
+    "sv.a2.vocab.ladda_upp",
+    "sv.a2.vocab.installera",
+    "sv.a2.vocab.uppdatera",
+    "sv.a2.vocab.spara",
+    "sv.a2.vocab.radera",
+    "sv.a2.vocab.fil",
+    "sv.a2.vocab.mapp",
+    "sv.a2.vocab.molnet",
+    "sv.a2.vocab.saekerhetskopia",
+    "sv.a2.vocab.virus",
+    "sv.a2.vocab.skraeppost",
+    "sv.a2.vocab.avisering",
+    "sv.a2.vocab.e_postadress",
+    "sv.a2.vocab.sociala_medier",
+    "sv.a2.vocab.kommentar",
+    "sv.a2.vocab.gilla",
+    "sv.a2.vocab.foeljare",
+    "sv.a2.vocab.influerare",
+    "sv.a2.vocab.streama",
+    "sv.a2.vocab.serie",
+    "sv.a2.vocab.avsnitt",
+    "sv.a2.vocab.dokumentaer",
+    "sv.a2.vocab.nyheter",
+    "sv.a2.vocab.artikel",
+    "sv.a2.vocab.journalist",
+    "sv.a2.vocab.rubrik",
+    "sv.a2.vocab.annons",
+    "sv.a2.vocab.prenumeration",
+    "sv.a2.vocab.kanal",
+    "sv.a2.vocab.podd",
+    "sv.a2.vocab.hoerlurar",
+    "sv.a2.vocab.hoegtalare",
+    "sv.a2.vocab.kamera",
+    "sv.a2.vocab.konsol",
+    "sv.a2.vocab.integritet",
+    "sv.a2.vocab.instaellningar",
+    "sv.a2.vocab.logga_in",
+    "sv.a2.vocab.logga_ut",
+    "sv.a2.vocab.skaermtid",
+    "sv.a2.vocab.smarta_hem",
+    "sv.a2.vocab.kabel"
    ]
   },
   {
@@ -1526,8 +1645,22 @@
     "ar": "الصحة واللياقة: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.gym",
-    "sv.a2.vocab.kost"
+    "sv.a2.vocab.tillraeckligt",
+    "sv.a2.vocab.haelsa",
+    "sv.a2.vocab.haelsosam",
+    "sv.a2.vocab.sjukdom",
+    "sv.a2.vocab.symptom",
+    "sv.a2.vocab.vardcentral",
+    "sv.a2.vocab.noedlaege",
+    "sv.a2.vocab.ambulans",
+    "sv.a2.vocab.operation",
+    "sv.a2.vocab.blodprov",
+    "sv.a2.vocab.roentgenbild",
+    "sv.a2.vocab.kalori",
+    "sv.a2.vocab.vitamin",
+    "sv.a2.vocab.protein",
+    "sv.a2.vocab.fett",
+    "sv.a2.vocab.motion"
    ]
   },
   {
@@ -1540,8 +1673,22 @@
     "ar": "الصحة واللياقة: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.vikt",
-    "sv.a2.vocab.tillraeckligt"
+    "sv.a2.vocab.traenare",
+    "sv.a2.vocab.muskel",
+    "sv.a2.vocab.stretcha",
+    "sv.a2.vocab.yoga",
+    "sv.a2.vocab.ga_ner_i_vikt",
+    "sv.a2.vocab.i_form",
+    "sv.a2.vocab.skada",
+    "sv.a2.vocab.bandage",
+    "sv.a2.vocab.aterhaemta_sig",
+    "sv.a2.vocab.foerebyggande",
+    "sv.a2.vocab.psykisk_haelsa",
+    "sv.a2.vocab.koppla_av",
+    "sv.a2.vocab.sluta_roeka",
+    "sv.a2.vocab.alkohol",
+    "sv.a2.vocab.sova_gott",
+    "sv.a2.vocab.haelsokontroll"
    ]
   },
   {
@@ -1575,7 +1722,13 @@
     "sv.a2.sent.u07_01",
     "sv.a2.sent.u07_02",
     "sv.a2.sent.u07_03",
-    "sv.a2.sent.u07_04"
+    "sv.a2.sent.u07_04",
+    "sv.a2.sent.u07_05",
+    "sv.a2.sent.u07_06",
+    "sv.a2.sent.u07_07",
+    "sv.a2.sent.u07_08",
+    "sv.a2.sent.u07_09",
+    "sv.a2.sent.u07_10"
    ]
   },
   {
@@ -1588,10 +1741,38 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
-    "sv.a2.vocab.gym",
-    "sv.a2.vocab.kost",
-    "sv.a2.vocab.vikt",
-    "sv.a2.vocab.tillraeckligt"
+    "sv.a2.vocab.tillraeckligt",
+    "sv.a2.vocab.haelsa",
+    "sv.a2.vocab.haelsosam",
+    "sv.a2.vocab.sjukdom",
+    "sv.a2.vocab.symptom",
+    "sv.a2.vocab.vardcentral",
+    "sv.a2.vocab.noedlaege",
+    "sv.a2.vocab.ambulans",
+    "sv.a2.vocab.operation",
+    "sv.a2.vocab.blodprov",
+    "sv.a2.vocab.roentgenbild",
+    "sv.a2.vocab.kalori",
+    "sv.a2.vocab.vitamin",
+    "sv.a2.vocab.protein",
+    "sv.a2.vocab.fett",
+    "sv.a2.vocab.motion",
+    "sv.a2.vocab.traenare",
+    "sv.a2.vocab.muskel",
+    "sv.a2.vocab.stretcha",
+    "sv.a2.vocab.yoga",
+    "sv.a2.vocab.ga_ner_i_vikt",
+    "sv.a2.vocab.i_form",
+    "sv.a2.vocab.skada",
+    "sv.a2.vocab.bandage",
+    "sv.a2.vocab.aterhaemta_sig",
+    "sv.a2.vocab.foerebyggande",
+    "sv.a2.vocab.psykisk_haelsa",
+    "sv.a2.vocab.koppla_av",
+    "sv.a2.vocab.sluta_roeka",
+    "sv.a2.vocab.alkohol",
+    "sv.a2.vocab.sova_gott",
+    "sv.a2.vocab.haelsokontroll"
    ]
   },
   {
@@ -1906,35 +2087,35 @@
    },
    "items": [
     "sv.a2.vocab.foedas",
-    "sv.a2.vocab.vuxen",
-    "sv.a2.vocab.foerlovning",
-    "sv.a2.vocab.stolt",
-    "sv.a2.vocab.inkomst",
+    "sv.a2.vocab.foerskola",
+    "sv.a2.vocab.gravid",
+    "sv.a2.vocab.besparing",
     "sv.a2.vocab.arv",
-    "sv.a2.vocab.slut",
-    "sv.a2.vocab.aelska",
-    "sv.a2.vocab.rumskamrat",
-    "sv.a2.vocab.oevernatta",
+    "sv.a2.vocab.oenskan",
+    "sv.a2.vocab.braka",
+    "sv.a2.vocab.fru",
     "sv.a2.vocab.blyg",
-    "sv.a2.vocab.inte_halla_med",
-    "sv.a2.vocab.sko",
-    "sv.a2.vocab.jeans",
-    "sv.a2.vocab.stoevlar",
+    "sv.a2.vocab.dela",
+    "sv.a2.vocab.svart",
+    "sv.a2.vocab.hatt",
     "sv.a2.vocab.solglasoegon",
-    "sv.a2.vocab.moenster",
-    "sv.a2.vocab.begagnad",
-    "sv.a2.vocab.lockig",
-    "sv.a2.vocab.hyresgaest",
+    "sv.a2.vocab.enfaergad",
+    "sv.a2.vocab.expedit",
+    "sv.a2.vocab.haenga",
     "sv.a2.vocab.flytta_in",
-    "sv.a2.vocab.haeck",
-    "sv.a2.vocab.fuktig",
-    "sv.a2.vocab.lugnt_omrade",
-    "sv.a2.vocab.tillfaellig",
+    "sv.a2.vocab.reparera",
+    "sv.a2.vocab.montera",
+    "sv.a2.vocab.timloen",
     "sv.a2.vocab.fabrik",
-    "sv.a2.vocab.bonde",
-    "sv.a2.vocab.teamwork",
-    "sv.a2.vocab.skaerm",
-    "sv.a2.vocab.skaera"
+    "sv.a2.vocab.befordran",
+    "sv.a2.vocab.pendla",
+    "sv.a2.vocab.konto",
+    "sv.a2.vocab.saekerhetskopia",
+    "sv.a2.vocab.streama",
+    "sv.a2.vocab.kanal",
+    "sv.a2.vocab.skaermtid",
+    "sv.a2.vocab.ambulans",
+    "sv.a2.vocab.muskel"
    ]
   },
   {
@@ -6280,60 +6461,6 @@
    "audioId": "sv.a2.vocab.sjukskrivning.audio"
   },
   {
-   "id": "sv.a2.vocab.ladda_ner",
-   "lemma": "ladda ner",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ينزّل، يحمّل",
-    "en": "to download"
-   },
-   "conceptId": "c.a2.download",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ladda_ner.audio"
-  },
-  {
-   "id": "sv.a2.vocab.skaerm",
-   "lemma": "skärm",
-   "article": "en",
-   "plural": "skärmar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاشة",
-    "en": "screen"
-   },
-   "conceptId": "c.a2.screen",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.skaerm.audio"
-  },
-  {
-   "id": "sv.a2.vocab.loesenord",
-   "lemma": "lösenord",
-   "article": "ett",
-   "plural": "lösenord",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "باسورد",
-    "en": "password"
-   },
-   "conceptId": "c.a2.password",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.loesenord.audio"
-  },
-  {
    "id": "sv.a2.vocab.om",
    "lemma": "om",
    "article": null,
@@ -6354,58 +6481,976 @@
    "audioId": "sv.a2.vocab.om.audio"
   },
   {
-   "id": "sv.a2.vocab.gym",
-   "lemma": "gym",
+   "id": "sv.a2.vocab.smartphone",
+   "lemma": "smartphone",
+   "article": "en",
+   "plural": "smartphonar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موبايل",
+    "en": "smartphone"
+   },
+   "conceptId": "c.a2.smartphone",
+   "sentenceIds": [
+    "sv.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.smartphone.audio"
+  },
+  {
+   "id": "sv.a2.vocab.laptop",
+   "lemma": "laptop",
+   "article": "en",
+   "plural": "laptopar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لابتوب",
+    "en": "laptop"
+   },
+   "conceptId": "c.a2.laptop",
+   "sentenceIds": [
+    "sv.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.laptop.audio"
+  },
+  {
+   "id": "sv.a2.vocab.tangentbord",
+   "lemma": "tangentbord",
    "article": "ett",
-   "plural": "gym",
+   "plural": "tangentbord",
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "جيم",
-    "en": "gym"
+    "ar": "كيبورد",
+    "en": "keyboard"
    },
-   "conceptId": "c.a2.gym",
+   "conceptId": "c.a2.keyboard",
+   "sentenceIds": [
+    "sv.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.tangentbord.audio"
+  },
+  {
+   "id": "sv.a2.vocab.laddare",
+   "lemma": "laddare",
+   "article": "en",
+   "plural": "laddare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاحن",
+    "en": "charger"
+   },
+   "conceptId": "c.a2.charger",
+   "sentenceIds": [
+    "sv.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.laddare.audio"
+  },
+  {
+   "id": "sv.a2.vocab.batteri",
+   "lemma": "batteri",
+   "article": "ett",
+   "plural": "batterier",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطارية",
+    "en": "battery"
+   },
+   "conceptId": "c.a2.battery",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.gym.audio"
+   "audioId": "sv.a2.vocab.batteri.audio"
   },
   {
-   "id": "sv.a2.vocab.kost",
-   "lemma": "kost",
+   "id": "sv.a2.vocab.wifi",
+   "lemma": "wifi",
+   "article": null,
+   "plural": "wifi",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "واي فاي",
+    "en": "wifi"
+   },
+   "conceptId": "c.a2.wifi",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.wifi.audio"
+  },
+  {
+   "id": "sv.a2.vocab.konto",
+   "lemma": "konto",
+   "article": "ett",
+   "plural": "konton",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب",
+    "en": "account"
+   },
+   "conceptId": "c.a2.account",
+   "sentenceIds": [
+    "sv.a2.sent.u06_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.konto.audio"
+  },
+  {
+   "id": "sv.a2.vocab.app",
+   "lemma": "app",
    "article": "en",
+   "plural": "appar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تطبيق",
+    "en": "app"
+   },
+   "conceptId": "c.a2.app",
+   "sentenceIds": [
+    "sv.a2.sent.u06_07",
+    "sv.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.app.audio"
+  },
+  {
+   "id": "sv.a2.vocab.ladda_upp",
+   "lemma": "ladda upp",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يرفع",
+    "en": "to upload"
+   },
+   "conceptId": "c.a2.upload",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.ladda_upp.audio"
+  },
+  {
+   "id": "sv.a2.vocab.installera",
+   "lemma": "installera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يثبّت",
+    "en": "to install"
+   },
+   "conceptId": "c.a2.install",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.installera.audio"
+  },
+  {
+   "id": "sv.a2.vocab.uppdatera",
+   "lemma": "uppdatera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحدّث",
+    "en": "to update"
+   },
+   "conceptId": "c.a2.update",
+   "sentenceIds": [
+    "sv.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.uppdatera.audio"
+  },
+  {
+   "id": "sv.a2.vocab.spara",
+   "lemma": "spara",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ",
+    "en": "to save (a file)"
+   },
+   "conceptId": "c.a2.save",
+   "sentenceIds": [
+    "sv.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.spara.audio"
+  },
+  {
+   "id": "sv.a2.vocab.radera",
+   "lemma": "radera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمسح",
+    "en": "to delete"
+   },
+   "conceptId": "c.a2.delete",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.radera.audio"
+  },
+  {
+   "id": "sv.a2.vocab.fil",
+   "lemma": "fil",
+   "article": "en",
+   "plural": "filer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملف",
+    "en": "file"
+   },
+   "conceptId": "c.a2.file",
+   "sentenceIds": [
+    "sv.a2.sent.u06_08",
+    "sv.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.fil.audio"
+  },
+  {
+   "id": "sv.a2.vocab.mapp",
+   "lemma": "mapp",
+   "article": "en",
+   "plural": "mappar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فولدر",
+    "en": "folder"
+   },
+   "conceptId": "c.a2.folder",
+   "sentenceIds": [
+    "sv.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.mapp.audio"
+  },
+  {
+   "id": "sv.a2.vocab.molnet",
+   "lemma": "molnet",
+   "article": null,
+   "plural": "molnet",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تخزين سحابي",
+    "en": "cloud storage"
+   },
+   "conceptId": "c.a2.cloud",
+   "sentenceIds": [
+    "sv.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.molnet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.saekerhetskopia",
+   "lemma": "säkerhetskopia",
+   "article": "en",
+   "plural": "säkerhetskopior",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نسخة احتياطية",
+    "en": "backup"
+   },
+   "conceptId": "c.a2.backup",
+   "sentenceIds": [
+    "sv.a2.sent.u06_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.saekerhetskopia.audio"
+  },
+  {
+   "id": "sv.a2.vocab.virus",
+   "lemma": "virus",
+   "article": "ett",
+   "plural": "virus",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيروس",
+    "en": "virus"
+   },
+   "conceptId": "c.a2.virus",
+   "sentenceIds": [
+    "sv.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.virus.audio"
+  },
+  {
+   "id": "sv.a2.vocab.skraeppost",
+   "lemma": "skräppost",
+   "article": null,
+   "plural": "skräppost",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سبام",
+    "en": "spam"
+   },
+   "conceptId": "c.a2.spam",
+   "sentenceIds": [
+    "sv.a2.sent.u06_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.skraeppost.audio"
+  },
+  {
+   "id": "sv.a2.vocab.avisering",
+   "lemma": "avisering",
+   "article": "en",
+   "plural": "aviseringar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إشعار",
+    "en": "notification"
+   },
+   "conceptId": "c.a2.notification",
+   "sentenceIds": [
+    "sv.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.avisering.audio"
+  },
+  {
+   "id": "sv.a2.vocab.e_postadress",
+   "lemma": "e-postadress",
+   "article": "en",
+   "plural": "e-postadresser",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إيميل",
+    "en": "email address"
+   },
+   "conceptId": "c.a2.email_address",
+   "sentenceIds": [
+    "sv.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.e_postadress.audio"
+  },
+  {
+   "id": "sv.a2.vocab.sociala_medier",
+   "lemma": "sociala medier",
+   "article": null,
    "plural": null,
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "نظام أكل",
-    "en": "diet (food habits)"
+    "ar": "سوشيال ميديا",
+    "en": "social media"
    },
-   "conceptId": "c.a2.diet",
-   "sentenceIds": [],
+   "conceptId": "c.a2.social_media",
+   "sentenceIds": [
+    "sv.a2.sent.u06_11"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.kost.audio"
+   "audioId": "sv.a2.vocab.sociala_medier.audio"
   },
   {
-   "id": "sv.a2.vocab.vikt",
-   "lemma": "vikt",
+   "id": "sv.a2.vocab.kommentar",
+   "lemma": "kommentar",
    "article": "en",
-   "plural": null,
+   "plural": "kommentarer",
    "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "وزن",
-    "en": "weight"
+    "ar": "كومنت",
+    "en": "comment"
    },
-   "conceptId": "c.a2.weight",
-   "sentenceIds": [],
+   "conceptId": "c.a2.comment",
+   "sentenceIds": [
+    "sv.a2.sent.u06_11"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.vikt.audio"
+   "audioId": "sv.a2.vocab.kommentar.audio"
+  },
+  {
+   "id": "sv.a2.vocab.gilla",
+   "lemma": "gilla",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعمل لايك",
+    "en": "to like (online)"
+   },
+   "conceptId": "c.a2.like_v",
+   "sentenceIds": [
+    "sv.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.gilla.audio"
+  },
+  {
+   "id": "sv.a2.vocab.foeljare",
+   "lemma": "följare",
+   "article": "en",
+   "plural": "följare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متابع",
+    "en": "follower"
+   },
+   "conceptId": "c.a2.follower",
+   "sentenceIds": [
+    "sv.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.foeljare.audio"
+  },
+  {
+   "id": "sv.a2.vocab.influerare",
+   "lemma": "influerare",
+   "article": "en",
+   "plural": "influerare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤثر",
+    "en": "influencer"
+   },
+   "conceptId": "c.a2.influencer",
+   "sentenceIds": [
+    "sv.a2.sent.u06_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.influerare.audio"
+  },
+  {
+   "id": "sv.a2.vocab.streama",
+   "lemma": "streama",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشغّل أونلاين",
+    "en": "to stream"
+   },
+   "conceptId": "c.a2.stream",
+   "sentenceIds": [
+    "sv.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.streama.audio"
+  },
+  {
+   "id": "sv.a2.vocab.serie",
+   "lemma": "serie",
+   "article": "en",
+   "plural": "serier",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسلسل",
+    "en": "series"
+   },
+   "conceptId": "c.a2.series",
+   "sentenceIds": [
+    "sv.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.serie.audio"
+  },
+  {
+   "id": "sv.a2.vocab.avsnitt",
+   "lemma": "avsnitt",
+   "article": "ett",
+   "plural": "avsnitt",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حلقة",
+    "en": "episode"
+   },
+   "conceptId": "c.a2.episode",
+   "sentenceIds": [
+    "sv.a2.sent.u06_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.avsnitt.audio"
+  },
+  {
+   "id": "sv.a2.vocab.dokumentaer",
+   "lemma": "dokumentär",
+   "article": "en",
+   "plural": "dokumentärer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيلم وثائقي",
+    "en": "documentary"
+   },
+   "conceptId": "c.a2.documentary",
+   "sentenceIds": [
+    "sv.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.dokumentaer.audio"
+  },
+  {
+   "id": "sv.a2.vocab.nyheter",
+   "lemma": "nyheter",
+   "article": null,
+   "plural": "nyheter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار",
+    "en": "news"
+   },
+   "conceptId": "c.a2.news",
+   "sentenceIds": [
+    "sv.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.nyheter.audio"
+  },
+  {
+   "id": "sv.a2.vocab.artikel",
+   "lemma": "artikel",
+   "article": "en",
+   "plural": "artiklar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال",
+    "en": "article"
+   },
+   "conceptId": "c.a2.article",
+   "sentenceIds": [
+    "sv.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.artikel.audio"
+  },
+  {
+   "id": "sv.a2.vocab.journalist",
+   "lemma": "journalist",
+   "article": "en",
+   "plural": "journalister",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحفي",
+    "en": "journalist"
+   },
+   "conceptId": "c.a2.journalist",
+   "sentenceIds": [
+    "sv.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.journalist.audio"
+  },
+  {
+   "id": "sv.a2.vocab.rubrik",
+   "lemma": "rubrik",
+   "article": "en",
+   "plural": "rubriker",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنوان الخبر",
+    "en": "headline"
+   },
+   "conceptId": "c.a2.headline",
+   "sentenceIds": [
+    "sv.a2.sent.u06_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.rubrik.audio"
+  },
+  {
+   "id": "sv.a2.vocab.annons",
+   "lemma": "annons",
+   "article": "en",
+   "plural": "annonser",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعلان",
+    "en": "advertisement"
+   },
+   "conceptId": "c.a2.advertisement",
+   "sentenceIds": [
+    "sv.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.annons.audio"
+  },
+  {
+   "id": "sv.a2.vocab.prenumeration",
+   "lemma": "prenumeration",
+   "article": "en",
+   "plural": "prenumerationer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اشتراك",
+    "en": "subscription"
+   },
+   "conceptId": "c.a2.subscription",
+   "sentenceIds": [
+    "sv.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.prenumeration.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kanal",
+   "lemma": "kanal",
+   "article": "en",
+   "plural": "kanaler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قناة",
+    "en": "channel"
+   },
+   "conceptId": "c.a2.channel",
+   "sentenceIds": [
+    "sv.a2.sent.u06_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.kanal.audio"
+  },
+  {
+   "id": "sv.a2.vocab.podd",
+   "lemma": "podd",
+   "article": "en",
+   "plural": "poddar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بودكاست",
+    "en": "podcast"
+   },
+   "conceptId": "c.a2.podcast",
+   "sentenceIds": [
+    "sv.a2.sent.u06_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.podd.audio"
+  },
+  {
+   "id": "sv.a2.vocab.hoerlurar",
+   "lemma": "hörlurar",
+   "article": null,
+   "plural": "hörlurar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "هيدفون",
+    "en": "headphones"
+   },
+   "conceptId": "c.a2.headphones",
+   "sentenceIds": [
+    "sv.a2.sent.u06_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.hoerlurar.audio"
+  },
+  {
+   "id": "sv.a2.vocab.hoegtalare",
+   "lemma": "högtalare",
+   "article": "en",
+   "plural": "högtalare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سماعة",
+    "en": "speaker"
+   },
+   "conceptId": "c.a2.speaker",
+   "sentenceIds": [
+    "sv.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.hoegtalare.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kamera",
+   "lemma": "kamera",
+   "article": "en",
+   "plural": "kameror",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاميرا",
+    "en": "camera"
+   },
+   "conceptId": "c.a2.camera",
+   "sentenceIds": [
+    "sv.a2.sent.u06_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.kamera.audio"
+  },
+  {
+   "id": "sv.a2.vocab.konsol",
+   "lemma": "konsol",
+   "article": "en",
+   "plural": "konsoler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جهاز ألعاب",
+    "en": "games console"
+   },
+   "conceptId": "c.a2.console",
+   "sentenceIds": [
+    "sv.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.konsol.audio"
+  },
+  {
+   "id": "sv.a2.vocab.integritet",
+   "lemma": "integritet",
+   "article": null,
+   "plural": "integritet",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصوصية",
+    "en": "privacy"
+   },
+   "conceptId": "c.a2.privacy",
+   "sentenceIds": [
+    "sv.a2.sent.u06_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.integritet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.instaellningar",
+   "lemma": "inställningar",
+   "article": null,
+   "plural": "inställningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إعدادات",
+    "en": "settings"
+   },
+   "conceptId": "c.a2.settings",
+   "sentenceIds": [
+    "sv.a2.sent.u06_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.instaellningar.audio"
+  },
+  {
+   "id": "sv.a2.vocab.logga_in",
+   "lemma": "logga in",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يدخل على الحساب",
+    "en": "to log in"
+   },
+   "conceptId": "c.a2.log_in",
+   "sentenceIds": [
+    "sv.a2.sent.u06_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.logga_in.audio"
+  },
+  {
+   "id": "sv.a2.vocab.logga_ut",
+   "lemma": "logga ut",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يطلع من الحساب",
+    "en": "to log out"
+   },
+   "conceptId": "c.a2.log_out",
+   "sentenceIds": [
+    "sv.a2.sent.u06_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.logga_ut.audio"
+  },
+  {
+   "id": "sv.a2.vocab.skaermtid",
+   "lemma": "skärmtid",
+   "article": null,
+   "plural": "skärmtid",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقت الشاشة",
+    "en": "screen time"
+   },
+   "conceptId": "c.a2.screen_time",
+   "sentenceIds": [
+    "sv.a2.sent.u06_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.skaermtid.audio"
+  },
+  {
+   "id": "sv.a2.vocab.smarta_hem",
+   "lemma": "smarta hem",
+   "article": null,
+   "plural": "smarta hem",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيت ذكي",
+    "en": "smart home"
+   },
+   "conceptId": "c.a2.smart_home",
+   "sentenceIds": [
+    "sv.a2.sent.u06_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.smarta_hem.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kabel",
+   "lemma": "kabel",
+   "article": "en",
+   "plural": "kablar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كابل",
+    "en": "cable"
+   },
+   "conceptId": "c.a2.cable",
+   "sentenceIds": [
+    "sv.a2.sent.u06_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.kabel.audio"
   },
   {
    "id": "sv.a2.vocab.tillraeckligt",
@@ -6426,6 +7471,616 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.tillraeckligt.audio"
+  },
+  {
+   "id": "sv.a2.vocab.haelsa",
+   "lemma": "hälsa",
+   "article": null,
+   "plural": "hälsa",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة",
+    "en": "health"
+   },
+   "conceptId": "c.a2.health",
+   "sentenceIds": [
+    "sv.a2.sent.u07_05",
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.haelsa.audio"
+  },
+  {
+   "id": "sv.a2.vocab.haelsosam",
+   "lemma": "hälsosam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحي",
+    "en": "healthy"
+   },
+   "conceptId": "c.a2.healthy",
+   "sentenceIds": [
+    "sv.a2.sent.u07_05"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.haelsosam.audio"
+  },
+  {
+   "id": "sv.a2.vocab.sjukdom",
+   "lemma": "sjukdom",
+   "article": "en",
+   "plural": "sjukdomar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرض",
+    "en": "illness"
+   },
+   "conceptId": "c.a2.illness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.sjukdom.audio"
+  },
+  {
+   "id": "sv.a2.vocab.symptom",
+   "lemma": "symptom",
+   "article": "ett",
+   "plural": "symptom",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عَرَض",
+    "en": "symptom"
+   },
+   "conceptId": "c.a2.symptom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.symptom.audio"
+  },
+  {
+   "id": "sv.a2.vocab.vardcentral",
+   "lemma": "vårdcentral",
+   "article": "en",
+   "plural": "vårdcentraler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيادة",
+    "en": "clinic"
+   },
+   "conceptId": "c.a2.clinic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.vardcentral.audio"
+  },
+  {
+   "id": "sv.a2.vocab.noedlaege",
+   "lemma": "nödläge",
+   "article": "ett",
+   "plural": "nödlägen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طوارئ",
+    "en": "emergency"
+   },
+   "conceptId": "c.a2.emergency",
+   "sentenceIds": [
+    "sv.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.noedlaege.audio"
+  },
+  {
+   "id": "sv.a2.vocab.ambulans",
+   "lemma": "ambulans",
+   "article": "en",
+   "plural": "ambulanser",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إسعاف",
+    "en": "ambulance"
+   },
+   "conceptId": "c.a2.ambulance",
+   "sentenceIds": [
+    "sv.a2.sent.u07_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.ambulans.audio"
+  },
+  {
+   "id": "sv.a2.vocab.operation",
+   "lemma": "operation",
+   "article": "en",
+   "plural": "operationer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملية",
+    "en": "operation"
+   },
+   "conceptId": "c.a2.operation",
+   "sentenceIds": [
+    "sv.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.operation.audio"
+  },
+  {
+   "id": "sv.a2.vocab.blodprov",
+   "lemma": "blodprov",
+   "article": "ett",
+   "plural": "blodprov",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحليل دم",
+    "en": "blood test"
+   },
+   "conceptId": "c.a2.blood_test",
+   "sentenceIds": [
+    "sv.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.blodprov.audio"
+  },
+  {
+   "id": "sv.a2.vocab.roentgenbild",
+   "lemma": "röntgenbild",
+   "article": "en",
+   "plural": "röntgenbilder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أشعة",
+    "en": "x-ray"
+   },
+   "conceptId": "c.a2.x_ray",
+   "sentenceIds": [
+    "sv.a2.sent.u07_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.roentgenbild.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kalori",
+   "lemma": "kalori",
+   "article": "en",
+   "plural": "kalorier",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كالوري",
+    "en": "calorie"
+   },
+   "conceptId": "c.a2.calorie",
+   "sentenceIds": [
+    "sv.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.kalori.audio"
+  },
+  {
+   "id": "sv.a2.vocab.vitamin",
+   "lemma": "vitamin",
+   "article": "ett",
+   "plural": "vitaminer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فيتامين",
+    "en": "vitamin"
+   },
+   "conceptId": "c.a2.vitamin",
+   "sentenceIds": [
+    "sv.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.vitamin.audio"
+  },
+  {
+   "id": "sv.a2.vocab.protein",
+   "lemma": "protein",
+   "article": null,
+   "plural": "proteiner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بروتين",
+    "en": "protein"
+   },
+   "conceptId": "c.a2.protein",
+   "sentenceIds": [
+    "sv.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.protein.audio"
+  },
+  {
+   "id": "sv.a2.vocab.fett",
+   "lemma": "fett",
+   "article": null,
+   "plural": "fetter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دهون",
+    "en": "fat"
+   },
+   "conceptId": "c.a2.fat_n",
+   "sentenceIds": [
+    "sv.a2.sent.u07_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.fett.audio"
+  },
+  {
+   "id": "sv.a2.vocab.motion",
+   "lemma": "motion",
+   "article": null,
+   "plural": "motioner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تمرين",
+    "en": "exercise"
+   },
+   "conceptId": "c.a2.exercise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.motion.audio"
+  },
+  {
+   "id": "sv.a2.vocab.traenare",
+   "lemma": "tränare",
+   "article": "en",
+   "plural": "tränare",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرب",
+    "en": "trainer"
+   },
+   "conceptId": "c.a2.trainer",
+   "sentenceIds": [
+    "sv.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.traenare.audio"
+  },
+  {
+   "id": "sv.a2.vocab.muskel",
+   "lemma": "muskel",
+   "article": "en",
+   "plural": "muskler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عضلة",
+    "en": "muscle"
+   },
+   "conceptId": "c.a2.muscle",
+   "sentenceIds": [
+    "sv.a2.sent.u07_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.muskel.audio"
+  },
+  {
+   "id": "sv.a2.vocab.stretcha",
+   "lemma": "stretcha",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمد",
+    "en": "to stretch"
+   },
+   "conceptId": "c.a2.stretch",
+   "sentenceIds": [
+    "sv.a2.sent.u07_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.stretcha.audio"
+  },
+  {
+   "id": "sv.a2.vocab.yoga",
+   "lemma": "yoga",
+   "article": null,
+   "plural": "yoga",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوجا",
+    "en": "yoga"
+   },
+   "conceptId": "c.a2.yoga",
+   "sentenceIds": [
+    "sv.a2.sent.u07_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.yoga.audio"
+  },
+  {
+   "id": "sv.a2.vocab.ga_ner_i_vikt",
+   "lemma": "gå ner i vikt",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخس",
+    "en": "to lose weight"
+   },
+   "conceptId": "c.a2.lose_weight",
+   "sentenceIds": [
+    "sv.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.ga_ner_i_vikt.audio"
+  },
+  {
+   "id": "sv.a2.vocab.i_form",
+   "lemma": "i form",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ليّق",
+    "en": "fit"
+   },
+   "conceptId": "c.a2.fit_adj",
+   "sentenceIds": [
+    "sv.a2.sent.u07_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.i_form.audio"
+  },
+  {
+   "id": "sv.a2.vocab.skada",
+   "lemma": "skada",
+   "article": "en",
+   "plural": "skador",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إصابة",
+    "en": "injury"
+   },
+   "conceptId": "c.a2.injury",
+   "sentenceIds": [
+    "sv.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.skada.audio"
+  },
+  {
+   "id": "sv.a2.vocab.bandage",
+   "lemma": "bandage",
+   "article": "ett",
+   "plural": "bandage",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "رباط",
+    "en": "bandage"
+   },
+   "conceptId": "c.a2.bandage",
+   "sentenceIds": [
+    "sv.a2.sent.u07_17"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.bandage.audio"
+  },
+  {
+   "id": "sv.a2.vocab.aterhaemta_sig",
+   "lemma": "återhämta sig",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتعافى",
+    "en": "to recover"
+   },
+   "conceptId": "c.a2.recover",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.aterhaemta_sig.audio"
+  },
+  {
+   "id": "sv.a2.vocab.foerebyggande",
+   "lemma": "förebyggande",
+   "article": null,
+   "plural": "förebyggande",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وقاية",
+    "en": "prevention"
+   },
+   "conceptId": "c.a2.prevention",
+   "sentenceIds": [
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.foerebyggande.audio"
+  },
+  {
+   "id": "sv.a2.vocab.psykisk_haelsa",
+   "lemma": "psykisk hälsa",
+   "article": null,
+   "plural": "psykisk hälsa",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صحة نفسية",
+    "en": "mental health"
+   },
+   "conceptId": "c.a2.mental_health",
+   "sentenceIds": [
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.psykisk_haelsa.audio"
+  },
+  {
+   "id": "sv.a2.vocab.koppla_av",
+   "lemma": "koppla av",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسترخى",
+    "en": "to relax"
+   },
+   "conceptId": "c.a2.relax",
+   "sentenceIds": [
+    "sv.a2.sent.u07_15",
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.koppla_av.audio"
+  },
+  {
+   "id": "sv.a2.vocab.sluta_roeka",
+   "lemma": "sluta röka",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبطل سجاير",
+    "en": "to quit smoking"
+   },
+   "conceptId": "c.a2.quit_smoking",
+   "sentenceIds": [
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.sluta_roeka.audio"
+  },
+  {
+   "id": "sv.a2.vocab.alkohol",
+   "lemma": "alkohol",
+   "article": null,
+   "plural": "alkohol",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كحول",
+    "en": "alcohol"
+   },
+   "conceptId": "c.a2.alcohol",
+   "sentenceIds": [
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.alkohol.audio"
+  },
+  {
+   "id": "sv.a2.vocab.sova_gott",
+   "lemma": "sova gott",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينام كويس",
+    "en": "to sleep well"
+   },
+   "conceptId": "c.a2.sleep_well",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.sova_gott.audio"
+  },
+  {
+   "id": "sv.a2.vocab.haelsokontroll",
+   "lemma": "hälsokontroll",
+   "article": "en",
+   "plural": "hälsokontroller",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف دوري",
+    "en": "check-up"
+   },
+   "conceptId": "c.a2.check_up",
+   "sentenceIds": [
+    "sv.a2.sent.u07_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.haelsokontroll.audio"
   },
   {
    "id": "sv.a2.vocab.under",
@@ -8185,6 +9840,198 @@
    "audioId": "sv.a2.sent.u06_04.audio"
   },
   {
+   "id": "sv.a2.sent.u06_05",
+   "text": "Min smartphone, min laptop och min surfplatta är alla på samma konto.",
+   "translations": {
+    "ar": "الموبايل واللابتوب والتابلت كلهم على نفس الحساب.",
+    "en": "My smartphone, my laptop and my tablet are all on the same account."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_05.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_06",
+   "text": "Batteriet är tomt, var är laddaren och kabeln?",
+   "translations": {
+    "ar": "البطارية فاضية، فين الشاحن والكابل؟",
+    "en": "The battery is empty, where is the charger and the cable?"
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_06.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_07",
+   "text": "Jag har glömt mitt lösenord, så jag kan inte logga in i appen.",
+   "translations": {
+    "ar": "نسيت الباسورد، فمش قادر أدخل على التطبيق.",
+    "en": "I forgot my password, so I cannot log in to the app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_07.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_08",
+   "text": "Ladda ner filen, spara den i en mapp och gör en säkerhetskopia i molnet.",
+   "translations": {
+    "ar": "نزّل الملف، احفظه في فولدر، واعمل نسخة احتياطية في السحابة.",
+    "en": "Download the file, save it in a folder and make a backup in the cloud."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_08.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_09",
+   "text": "Öppna inte det mejlet, det har ett virus och mycket skräppost.",
+   "translations": {
+    "ar": "متفتحش الإيميل ده؛ فيه فيروس وسبام كتير.",
+    "en": "Do not open that email; it has a virus and a lot of spam."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_09.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_10",
+   "text": "Stäng av aviseringarna och kontrollera inställningarna för din e-postadress.",
+   "translations": {
+    "ar": "اقفل الإشعارات وكشف على إعدادات الإيميل بتاعك.",
+    "en": "Turn off the notifications and check the settings of your email address."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_10.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_11",
+   "text": "På sociala medier lägger hon upp ett foto varje dag och läser varje kommentar.",
+   "translations": {
+    "ar": "على السوشيال ميديا بتنزل صورة كل يوم وتقرا كل كومنت.",
+    "en": "On social media she posts a photo every day and reads every comment."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_11.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_12",
+   "text": "Jag gillar hennes inlägg, hon har många följare och hon är influerare.",
+   "translations": {
+    "ar": "عملت لايك للبوست بتاعها؛ عندها متابعين كتير وهي مؤثرة.",
+    "en": "I like her post; she has a lot of followers and she is an influencer."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_12.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_13",
+   "text": "Vi streamar en serie varje kväll, ett avsnitt i taget.",
+   "translations": {
+    "ar": "بنشغّل مسلسل كل ليلة، حلقة كل مرة.",
+    "en": "We stream a series every evening, one episode at a time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_13.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_14",
+   "text": "Dokumentären är på kanal två efter nyheterna.",
+   "translations": {
+    "ar": "الفيلم الوثائقي على القناة التانية بعد الأخبار.",
+    "en": "The documentary is on channel two after the news."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_14.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_15",
+   "text": "Journalisten skrev en artikel med en stark rubrik i tidningen.",
+   "translations": {
+    "ar": "الصحفي كتب مقال بعنوان قوي في الجريدة.",
+    "en": "The journalist wrote an article with a strong headline in the newspaper."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_15.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_16",
+   "text": "Jag läser en tidskrift på surfplattan och lyssnar på en podd med hörlurar.",
+   "translations": {
+    "ar": "بقرا مجلة على التابلت، وبسمع بودكاست بالهيدفون.",
+    "en": "I read a magazine on my tablet, and I listen to a podcast with headphones."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_16.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_17",
+   "text": "Annonsen erbjuder en billig prenumeration för högtalaren och kameran.",
+   "translations": {
+    "ar": "الإعلان بيعرض اشتراك رخيص للسماعة والكاميرا.",
+    "en": "The advertisement offers a cheap subscription for the speaker and the camera."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_17.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_18",
+   "text": "Min skärmtid är för hög eftersom jag spelar på konsolen varje kväll.",
+   "translations": {
+    "ar": "وقت الشاشة عندي عالي أوي عشان بلعب على جهاز الألعاب كل ليلة.",
+    "en": "My screen time is too high because I play on the console every night."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_18.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_19",
+   "text": "Integritet är viktigt: använd ett långt lösenord och logga ut på delade skärmar.",
+   "translations": {
+    "ar": "الخصوصية مهمة: استخدم باسورد طويل واطلع من الحساب على الشاشات المشتركة.",
+    "en": "Privacy matters: use a long password and log out on shared screens."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_19.audio"
+  },
+  {
+   "id": "sv.a2.sent.u06_20",
+   "text": "Jag söker filen, kopplar in tangentbordet och uppdaterar appen för smarta hem.",
+   "translations": {
+    "ar": "بدوّر على الملف، بوصل الكيبورد، وبحدّث تطبيق البيت الذكي.",
+    "en": "I search for the file, plug in the keyboard and update the smart home app."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u06_20.audio"
+  },
+  {
    "id": "sv.a2.sent.u07_01",
    "text": "Jag springer tre gånger i veckan.",
    "translations": {
@@ -8231,6 +10078,186 @@
    "license": "CC BY-SA 4.0",
    "needsReview": false,
    "audioId": "sv.a2.sent.u07_04.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_05",
+   "text": "Hälsa är viktigare än vikt, och hälsosam kost är ingen diet.",
+   "translations": {
+    "ar": "الصحة أهم من الوزن، والأكل الصحي مش رجيم.",
+    "en": "Health is more important than weight, and a healthy diet is not a diet."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_05.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_06",
+   "text": "Jag har huvudvärk, halsont och lätt feber.",
+   "translations": {
+    "ar": "عندي صداع والتهاب زور وسخونية خفيفة.",
+    "en": "I have a headache, a sore throat and a slight fever."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_06.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_07",
+   "text": "En förkylning kommer med hosta och nysningar, influensan är värre.",
+   "translations": {
+    "ar": "البرد بيجي معاه كحة وعطس، والأنفلونزا أوحش.",
+    "en": "A cold comes with a cough and a sneeze, the flu is worse."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_07.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_08",
+   "text": "Läkaren skrev ett recept, så jag kan hämta medicinen och tabletterna.",
+   "translations": {
+    "ar": "الدكتور كتب روشتة، فأقدر أجيب الدوا والحبايات.",
+    "en": "The doctor wrote a prescription, so I can get the medicine and the pills."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_08.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_09",
+   "text": "Ta ambulansen till sjukhuset, det här är ett nödläge.",
+   "translations": {
+    "ar": "خد الإسعاف للمستشفى؛ دي حالة طوارئ.",
+    "en": "Take the ambulance to the hospital; this is an emergency."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_09.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_10",
+   "text": "Hon behöver ett blodprov och en röntgenbild före operationen.",
+   "translations": {
+    "ar": "محتاجة تحليل دم وأشعة قبل العملية.",
+    "en": "She needs a blood test and an x-ray before the operation."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_10.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_11",
+   "text": "Sprutan hjälpte och allergin är inte allvarlig.",
+   "translations": {
+    "ar": "الحقنة ساعدت، والحساسية مش خطيرة.",
+    "en": "The injection helped, and the allergy is not serious."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_11.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_12",
+   "text": "Näring betyder vitaminer och protein, inte bara kalorier och fett.",
+   "translations": {
+    "ar": "التغذية معناها فيتامينات وبروتين، مش كالوري ودهون بس.",
+    "en": "Nutrition means vitamins and protein, not only calories and fat."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_12.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_13",
+   "text": "Jag går till gymmet två gånger i veckan och min tränare säger att jag borde stretcha mer.",
+   "translations": {
+    "ar": "بروح الجيم مرتين في الأسبوع، والمدرب بيقولي لازم أمد أكتر.",
+    "en": "I go to the gym twice a week and my trainer says I should stretch more."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_13.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_14",
+   "text": "Mina muskler värker för att jag sprang och cyklade i två timmar.",
+   "translations": {
+    "ar": "عضلاتي بتوجعني عشان جريت وسقت عجلة ساعتين.",
+    "en": "My muscles hurt because I ran and cycled for two hours."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_14.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_15",
+   "text": "Yoga hjälper mig att koppla av och efteråt sover jag gott.",
+   "translations": {
+    "ar": "اليوجا بتساعدني أسترخي، وبنام كويس بعدها.",
+    "en": "Yoga helps me relax, and I sleep well after it."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_15.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_16",
+   "text": "Jag vill gå ner i vikt, inte upp, jag vill vara i form.",
+   "translations": {
+    "ar": "عايز أخس مش أزيد، وعايز أبقى ليّق.",
+    "en": "I want to lose weight, not gain weight; I want to be fit."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_16.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_17",
+   "text": "Skadan är liten, ett sår med ett bandage, och det läker.",
+   "translations": {
+    "ar": "الإصابة صغيرة: جرح برباط، وهيتعافى.",
+    "en": "The injury is small: a wound with a bandage, and it will recover."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_17.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_18",
+   "text": "Förebyggande och psykisk hälsa är viktigt: koppla av, sluta röka, mindre alkohol och en hälsokontroll om året.",
+   "translations": {
+    "ar": "الوقاية والصحة النفسية مهمين: استرخي، بطّل سجاير، كحول أقل، وكشف مرة في السنة.",
+    "en": "Prevention and mental health matter: relax, quit smoking, less alcohol, and a check-up once a year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_18.audio"
+  },
+  {
+   "id": "sv.a2.sent.u07_19",
+   "text": "Mitt magont och min tandvärk är borta men jag har fortfarande ont i ryggen.",
+   "translations": {
+    "ar": "وجع بطني ووجع سناني راحوا، بس لسه عندي وجع في ضهري.",
+    "en": "My stomach ache and toothache are gone, but I still have pain in my back."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u07_19.audio"
   },
   {
    "id": "sv.a2.sent.u08_01",
@@ -9656,7 +11683,7 @@
   },
   {
    "id": "sv.a2.gram.u06.ex01",
-   "lessonId": "sv.a2.u06.l03",
+   "lessonId": "sv.a2.u06.l04",
    "unitId": "sv.a2.u06",
    "type": "fill_blank",
    "prompt": "Mobilen är ___ än den gamla. (snabb)",
@@ -9667,7 +11694,7 @@
   },
   {
    "id": "sv.a2.gram.u06.ex02",
-   "lessonId": "sv.a2.u06.l03",
+   "lessonId": "sv.a2.u06.l04",
    "unitId": "sv.a2.u06",
    "type": "fill_blank",
    "prompt": "Det här är den ___ datorn. (bra)",
@@ -9678,7 +11705,7 @@
   },
   {
    "id": "sv.a2.gram.u06.ex03",
-   "lessonId": "sv.a2.u06.l03",
+   "lessonId": "sv.a2.u06.l04",
    "unitId": "sv.a2.u06",
    "type": "fill_blank",
    "prompt": "___ jag har tid skickar jag ett meddelande. (if)",
@@ -9689,12 +11716,67 @@
   },
   {
    "id": "sv.a2.gram.u06.ex04",
-   "lessonId": "sv.a2.u06.l03",
+   "lessonId": "sv.a2.u06.l04",
    "unitId": "sv.a2.u06",
    "type": "fill_blank",
    "prompt": "Min mobil är bättre ___ din.",
    "answer": "än",
    "base": "än",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u06.cloze.01",
+   "lessonId": "sv.a2.u06.l06",
+   "unitId": "sv.a2.u06",
+   "type": "cloze",
+   "prompt": "Min ____, min laptop och min surfplatta är alla på samma konto.",
+   "answer": "smartphone",
+   "base": "smartphone",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u06.cloze.02",
+   "lessonId": "sv.a2.u06.l06",
+   "unitId": "sv.a2.u06",
+   "type": "cloze",
+   "prompt": "Jag har glömt mitt lösenord, så jag kan inte ____ i appen.",
+   "answer": "logga in",
+   "base": "logga in",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u06.cloze.03",
+   "lessonId": "sv.a2.u06.l06",
+   "unitId": "sv.a2.u06",
+   "type": "cloze",
+   "prompt": "Ladda ner filen, ____ den i en mapp och gör en säkerhetskopia i molnet.",
+   "answer": "spara",
+   "base": "spara",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u06.cloze.04",
+   "lessonId": "sv.a2.u06.l06",
+   "unitId": "sv.a2.u06",
+   "type": "cloze",
+   "prompt": "Öppna inte det mejlet, det har ett ____ och mycket skräppost.",
+   "answer": "virus",
+   "base": "virus",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u06.cloze.05",
+   "lessonId": "sv.a2.u06.l06",
+   "unitId": "sv.a2.u06",
+   "type": "cloze",
+   "prompt": "Stäng av aviseringarna och kontrollera inställningarna för din ____.",
+   "answer": "e-postadress",
+   "base": "e-postadress",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -9750,6 +11832,39 @@
    "prompt": "Du borde sova ____.",
    "answer": "tillräckligt",
    "base": "tillräckligt",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u07.cloze.02",
+   "lessonId": "sv.a2.u07.l05",
+   "unitId": "sv.a2.u07",
+   "type": "cloze",
+   "prompt": "____ är viktigare än vikt, och hälsosam kost är ingen diet.",
+   "answer": "Hälsa",
+   "base": "hälsa",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u07.cloze.03",
+   "lessonId": "sv.a2.u07.l05",
+   "unitId": "sv.a2.u07",
+   "type": "cloze",
+   "prompt": "Ta ambulansen till sjukhuset, det här är ett ____.",
+   "answer": "nödläge",
+   "base": "nödläge",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.u07.cloze.04",
+   "lessonId": "sv.a2.u07.l05",
+   "unitId": "sv.a2.u07",
+   "type": "cloze",
+   "prompt": "Hon behöver ett ____ och en röntgenbild före operationen.",
+   "answer": "blodprov",
+   "base": "blodprov",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

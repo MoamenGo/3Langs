@@ -236,8 +236,7 @@
     "sv.c1.gram.u05.ex03",
     "sv.c1.gram.u05.ex04",
     "sv.c1.u05.cloze.01",
-    "sv.c1.u05.cloze.02",
-    "sv.c1.u05.cloze.03"
+    "sv.c1.u05.cloze.02"
    ],
    "recycleFrom": [
     "sv.c1.u02",
@@ -652,7 +651,6 @@
    "items": [
     "sv.c1.vocab.raettfaerdiga",
     "sv.c1.vocab.dygd",
-    "sv.c1.vocab.konsekvens",
     "sv.c1.vocab.filosof",
     "sv.c1.vocab.borde_egentligen",
     "sv.c1.vocab.sjaelvisk"
@@ -708,7 +706,6 @@
     "sv.c1.vocab.dilemma",
     "sv.c1.vocab.raettfaerdiga",
     "sv.c1.vocab.dygd",
-    "sv.c1.vocab.konsekvens",
     "sv.c1.vocab.filosof",
     "sv.c1.vocab.borde_egentligen",
     "sv.c1.vocab.sjaelvisk"
@@ -895,8 +892,8 @@
     "sv.c1.vocab.belaegg",
     "sv.c1.vocab.metod",
     "sv.c1.vocab.urval",
-    "sv.c1.vocab.samband",
-    "sv.c1.vocab.betydande"
+    "sv.c1.vocab.betydande",
+    "sv.c1.vocab.antagligen"
    ]
   },
   {
@@ -909,7 +906,6 @@
     "ar": "تبسيط العلوم: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.antagligen",
     "sv.c1.vocab.tydligen",
     "sv.c1.vocab.tendera_att",
     "sv.c1.vocab.tyda_pa",
@@ -963,7 +959,6 @@
     "sv.c1.vocab.belaegg",
     "sv.c1.vocab.metod",
     "sv.c1.vocab.urval",
-    "sv.c1.vocab.samband",
     "sv.c1.vocab.betydande",
     "sv.c1.vocab.antagligen",
     "sv.c1.vocab.tydligen",
@@ -1515,30 +1510,30 @@
     "sv.c1.vocab.empirisk",
     "sv.c1.vocab.frihet",
     "sv.c1.vocab.dilemma",
-    "sv.c1.vocab.konsekvens",
-    "sv.c1.vocab.sjaelvisk",
-    "sv.c1.vocab.villkor",
-    "sv.c1.vocab.vidta_atgaerder",
-    "sv.c1.vocab.medlemsstat",
-    "sv.c1.vocab.opposition",
-    "sv.c1.vocab.foerkasta",
-    "sv.c1.vocab.urval",
-    "sv.c1.vocab.antagligen",
-    "sv.c1.vocab.tyda_pa",
-    "sv.c1.vocab.scen",
-    "sv.c1.vocab.huvudperson",
-    "sv.c1.vocab.spaenning",
-    "sv.c1.vocab.regissoer",
-    "sv.c1.vocab.tillhoerighet",
-    "sv.c1.vocab.rot",
-    "sv.c1.vocab.ordlek",
-    "sv.c1.vocab.retas",
-    "sv.c1.vocab.inte_min_grej",
-    "sv.c1.vocab.artificiell_intelligens",
-    "sv.c1.vocab.oevervakning",
-    "sv.c1.vocab.transparent",
-    "sv.c1.vocab.ansvarig",
-    "sv.c1.vocab.flandern"
+    "sv.c1.vocab.filosof",
+    "sv.c1.vocab.foerhandling",
+    "sv.c1.vocab.ta_haensyn_till",
+    "sv.c1.vocab.parlament",
+    "sv.c1.vocab.lagstiftning",
+    "sv.c1.vocab.majoritet",
+    "sv.c1.vocab.belaegg",
+    "sv.c1.vocab.betydande",
+    "sv.c1.vocab.tendera_att",
+    "sv.c1.vocab.begraensning",
+    "sv.c1.vocab.beraettare",
+    "sv.c1.vocab.ironi",
+    "sv.c1.vocab.skildra",
+    "sv.c1.vocab.identitet",
+    "sv.c1.vocab.mangfald",
+    "sv.c1.vocab.idiomatiskt_uttryck",
+    "sv.c1.vocab.oeverdriva",
+    "sv.c1.vocab.poaeng",
+    "sv.c1.vocab.driva_med_nagon",
+    "sv.c1.vocab.risk",
+    "sv.c1.vocab.ersaetta",
+    "sv.c1.vocab.reglera",
+    "sv.c1.vocab.schweiz",
+    "sv.c1.vocab.brytning"
    ]
   },
   {
@@ -1899,26 +1894,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.c1.vocab.dygd.audio"
-  },
-  {
-   "id": "sv.c1.vocab.konsekvens",
-   "lemma": "konsekvens",
-   "article": "en",
-   "plural": "konsekvenser",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عاقبة",
-    "en": "consequence"
-   },
-   "conceptId": "c.c1.consequence",
-   "sentenceIds": [
-    "sv.c1.sent.u02_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.c1.vocab.konsekvens.audio"
   },
   {
    "id": "sv.c1.vocab.filosof",
@@ -2319,26 +2294,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.c1.vocab.urval.audio"
-  },
-  {
-   "id": "sv.c1.vocab.samband",
-   "lemma": "samband",
-   "article": "ett",
-   "plural": "samband",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ارتباط",
-    "en": "correlation"
-   },
-   "conceptId": "c.c1.correlation",
-   "sentenceIds": [
-    "sv.c1.sent.u05_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.c1.vocab.samband.audio"
   },
   {
    "id": "sv.c1.vocab.betydande",
@@ -4833,17 +4788,6 @@
    "lessonId": "sv.c1.u05.l05",
    "unitId": "sv.c1.u05",
    "type": "cloze",
-   "prompt": "Resultaten tyder på ett ____.",
-   "answer": "samband",
-   "base": "samband",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.c1.u05.cloze.02",
-   "lessonId": "sv.c1.u05.l05",
-   "unitId": "sv.c1.u05",
-   "type": "cloze",
    "prompt": "Urvalet var ____ för litet.",
    "answer": "tydligen",
    "base": "tydligen",
@@ -4851,7 +4795,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u05.cloze.03",
+   "id": "sv.c1.u05.cloze.02",
    "lessonId": "sv.c1.u05.l05",
    "unitId": "sv.c1.u05",
    "type": "cloze",
