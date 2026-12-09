@@ -64,7 +64,8 @@
     "de.a2.u01.l04",
     "de.a2.u01.l05",
     "de.a2.u01.l06",
-    "de.a2.u01.l07"
+    "de.a2.u01.l07",
+    "de.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -106,7 +107,9 @@
     "de.a2.u02.l02",
     "de.a2.u02.l03",
     "de.a2.u02.l04",
-    "de.a2.u02.l05"
+    "de.a2.u02.l05",
+    "de.a2.u02.l06",
+    "de.a2.u02.l07"
    ],
    "sharedUnitId": "u.a2.02",
    "exerciseIds": [
@@ -383,7 +386,10 @@
     "de.a2.u08.l03",
     "de.a2.u08.l04",
     "de.a2.u08.l05",
-    "de.a2.u08.l06"
+    "de.a2.u08.l06",
+    "de.a2.u08.l07",
+    "de.a2.u08.l08",
+    "de.a2.u08.l09"
    ],
    "sharedUnitId": "u.a2.08",
    "exerciseIds": [
@@ -431,7 +437,10 @@
     "de.a2.u09.l03",
     "de.a2.u09.l04",
     "de.a2.u09.l05",
-    "de.a2.u09.l06"
+    "de.a2.u09.l06",
+    "de.a2.u09.l07",
+    "de.a2.u09.l08",
+    "de.a2.u09.l09"
    ],
    "sharedUnitId": "u.a2.09",
    "exerciseIds": [
@@ -481,7 +490,9 @@
     "de.a2.u10.l04",
     "de.a2.u10.l05",
     "de.a2.u10.l06",
-    "de.a2.u10.l07"
+    "de.a2.u10.l07",
+    "de.a2.u10.l08",
+    "de.a2.u10.l09"
    ],
    "sharedUnitId": "u.a2.10",
    "exerciseIds": [
@@ -535,7 +546,10 @@
     "de.a2.u11.l06",
     "de.a2.u11.l07",
     "de.a2.u11.l08",
-    "de.a2.u11.l09"
+    "de.a2.u11.l09",
+    "de.a2.u11.l10",
+    "de.a2.u11.l11",
+    "de.a2.u11.l12"
    ],
    "sharedUnitId": "u.a2.11",
    "exerciseIds": [
@@ -608,7 +622,9 @@
     "de.a2.vocab.professor",
     "de.a2.vocab.herausforderung",
     "de.a2.vocab.schicht",
-    "de.a2.vocab.scheidung"
+    "de.a2.vocab.scheidung",
+    "de.a2.vocab.verwandte",
+    "de.a2.vocab.schwanger"
    ]
   },
   {
@@ -621,8 +637,6 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
-    "de.a2.vocab.verwandte",
-    "de.a2.vocab.schwanger",
     "de.a2.vocab.erziehen",
     "de.a2.vocab.erinnerung",
     "de.a2.vocab.moment",
@@ -636,7 +650,11 @@
     "de.a2.vocab.einkommen",
     "de.a2.vocab.tagebuch",
     "de.a2.vocab.meilenstein",
-    "de.a2.vocab.wendepunkt"
+    "de.a2.vocab.wendepunkt",
+    "de.a2.vocab.herkunft",
+    "de.a2.vocab.erben",
+    "de.a2.vocab.testament",
+    "de.a2.vocab.witwe"
    ]
   },
   {
@@ -649,10 +667,6 @@
     "ar": "قصة حياتي: كلمات 3"
    },
    "items": [
-    "de.a2.vocab.herkunft",
-    "de.a2.vocab.erben",
-    "de.a2.vocab.testament",
-    "de.a2.vocab.witwe",
     "de.a2.vocab.zwillinge",
     "de.a2.vocab.schueler",
     "de.a2.vocab.heimatstadt",
@@ -665,13 +679,48 @@
     "de.a2.vocab.gelegenheit",
     "de.a2.vocab.altern",
     "de.a2.vocab.sich_niederlassen",
-    "de.a2.vocab.semester"
+    "de.a2.vocab.semester",
+    "de.a2.vocab.grundschule",
+    "de.a2.vocab.realschule",
+    "de.a2.vocab.spielplatz",
+    "de.a2.vocab.spielzeug",
+    "de.a2.vocab.verwandtschaft"
    ]
   },
   {
    "id": "de.a2.u01.l04",
    "unitId": "de.a2.u01",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
+    "de.a2.vocab.grosseltern",
+    "de.a2.vocab.landleben",
+    "de.a2.vocab.stadtleben",
+    "de.a2.vocab.streng",
+    "de.a2.vocab.geduldig",
+    "de.a2.vocab.mutig",
+    "de.a2.vocab.kontaktfreudig",
+    "de.a2.vocab.stur",
+    "de.a2.vocab.grosszuegig",
+    "de.a2.vocab.treu",
+    "de.a2.vocab.humor",
+    "de.a2.vocab.sich_beruhigen",
+    "de.a2.vocab.scham",
+    "de.a2.vocab.mut",
+    "de.a2.vocab.freundlichkeit",
+    "de.a2.vocab.haltung",
+    "de.a2.vocab.charakter",
+    "de.a2.vocab.gewohnheit"
+   ]
+  },
+  {
+   "id": "de.a2.u01.l05",
+   "unitId": "de.a2.u01",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect with sein; war and hatte",
@@ -687,9 +736,9 @@
    ]
   },
   {
-   "id": "de.a2.u01.l05",
+   "id": "de.a2.u01.l06",
    "unitId": "de.a2.u01",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -709,9 +758,9 @@
    ]
   },
   {
-   "id": "de.a2.u01.l06",
+   "id": "de.a2.u01.l07",
    "unitId": "de.a2.u01",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -721,9 +770,9 @@
    "textId": "de.a2.text.biography"
   },
   {
-   "id": "de.a2.u01.l07",
+   "id": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -778,7 +827,30 @@
     "de.a2.vocab.gelegenheit",
     "de.a2.vocab.altern",
     "de.a2.vocab.sich_niederlassen",
-    "de.a2.vocab.semester"
+    "de.a2.vocab.semester",
+    "de.a2.vocab.grundschule",
+    "de.a2.vocab.realschule",
+    "de.a2.vocab.spielplatz",
+    "de.a2.vocab.spielzeug",
+    "de.a2.vocab.verwandtschaft",
+    "de.a2.vocab.grosseltern",
+    "de.a2.vocab.landleben",
+    "de.a2.vocab.stadtleben",
+    "de.a2.vocab.streng",
+    "de.a2.vocab.geduldig",
+    "de.a2.vocab.mutig",
+    "de.a2.vocab.kontaktfreudig",
+    "de.a2.vocab.stur",
+    "de.a2.vocab.grosszuegig",
+    "de.a2.vocab.treu",
+    "de.a2.vocab.humor",
+    "de.a2.vocab.sich_beruhigen",
+    "de.a2.vocab.scham",
+    "de.a2.vocab.mut",
+    "de.a2.vocab.freundlichkeit",
+    "de.a2.vocab.haltung",
+    "de.a2.vocab.charakter",
+    "de.a2.vocab.gewohnheit"
    ]
   },
   {
@@ -803,8 +875,7 @@
     "de.a2.vocab.paar",
     "de.a2.vocab.partner",
     "de.a2.vocab.ehemann",
-    "de.a2.vocab.ehefrau",
-    "de.a2.vocab.uebernachten"
+    "de.a2.vocab.ehefrau"
    ]
   },
   {
@@ -817,6 +888,7 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
+    "de.a2.vocab.uebernachten",
     "de.a2.vocab.lachen",
     "de.a2.vocab.simsen",
     "de.a2.vocab.versprechen",
@@ -828,16 +900,39 @@
     "de.a2.vocab.kontakt",
     "de.a2.vocab.verabredung",
     "de.a2.vocab.streit",
-    "de.a2.vocab.unterstuetzen",
-    "de.a2.vocab.leihen",
-    "de.a2.vocab.verleihen",
-    "de.a2.vocab.sich_treffen"
+    "de.a2.vocab.unterstuetzen"
    ]
   },
   {
    "id": "de.a2.u02.l03",
    "unitId": "de.a2.u02",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Friends and relationships: words 3",
+    "ar": "الأصدقاء والعلاقات: كلمات 3"
+   },
+   "items": [
+    "de.a2.vocab.leihen",
+    "de.a2.vocab.verleihen",
+    "de.a2.vocab.sich_treffen",
+    "de.a2.vocab.sich_versoehnen",
+    "de.a2.vocab.sich_verstehen",
+    "de.a2.vocab.sich_verlieben",
+    "de.a2.vocab.sich_trennen",
+    "de.a2.vocab.in_kontakt_bleiben",
+    "de.a2.vocab.vorstellen",
+    "de.a2.vocab.clique",
+    "de.a2.vocab.entfernung",
+    "de.a2.vocab.gefallen",
+    "de.a2.vocab.sich_kuemmern",
+    "de.a2.vocab.nachbarschaftlich"
+   ]
+  },
+  {
+   "id": "de.a2.u02.l04",
+   "unitId": "de.a2.u02",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Dative verbs and reflexive verbs",
@@ -853,9 +948,9 @@
    ]
   },
   {
-   "id": "de.a2.u02.l04",
+   "id": "de.a2.u02.l05",
    "unitId": "de.a2.u02",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: friends and relationships",
@@ -875,9 +970,21 @@
    ]
   },
   {
-   "id": "de.a2.u02.l05",
+   "id": "de.a2.u02.l06",
    "unitId": "de.a2.u02",
-   "order": 5,
+   "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Friends and relationships",
+    "ar": "قراءة: الأصدقاء والعلاقات"
+   },
+   "items": [],
+   "textId": "de.a2.text.my_best_friend"
+  },
+  {
+   "id": "de.a2.u02.l07",
+   "unitId": "de.a2.u02",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -912,7 +1019,18 @@
     "de.a2.vocab.unterstuetzen",
     "de.a2.vocab.leihen",
     "de.a2.vocab.verleihen",
-    "de.a2.vocab.sich_treffen"
+    "de.a2.vocab.sich_treffen",
+    "de.a2.vocab.sich_versoehnen",
+    "de.a2.vocab.sich_verstehen",
+    "de.a2.vocab.sich_verlieben",
+    "de.a2.vocab.sich_trennen",
+    "de.a2.vocab.in_kontakt_bleiben",
+    "de.a2.vocab.vorstellen",
+    "de.a2.vocab.clique",
+    "de.a2.vocab.entfernung",
+    "de.a2.vocab.gefallen",
+    "de.a2.vocab.sich_kuemmern",
+    "de.a2.vocab.nachbarschaftlich"
    ]
   },
   {
@@ -1744,8 +1862,7 @@
     "de.a2.vocab.faehre",
     "de.a2.vocab.kreuzfahrt",
     "de.a2.vocab.sitzreihe",
-    "de.a2.vocab.einchecken",
-    "de.a2.vocab.sicherheitskontrolle"
+    "de.a2.vocab.einchecken"
    ]
   },
   {
@@ -1758,6 +1875,7 @@
     "ar": "السفر والإجازات: كلمات 3"
    },
    "items": [
+    "de.a2.vocab.sicherheitskontrolle",
     "de.a2.vocab.gate",
     "de.a2.vocab.gangplatz",
     "de.a2.vocab.fensterplatz",
@@ -1772,15 +1890,69 @@
     "de.a2.vocab.badeanzug",
     "de.a2.vocab.bademantel",
     "de.a2.vocab.reiseprogramm",
-    "de.a2.vocab.touristeninformation",
-    "de.a2.vocab.verlorene_gepaeck",
-    "de.a2.vocab.den_flug_verpassen"
+    "de.a2.vocab.touristeninformation"
    ]
   },
   {
    "id": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 4",
+    "ar": "السفر والإجازات: كلمات 4"
+   },
+   "items": [
+    "de.a2.vocab.verlorene_gepaeck",
+    "de.a2.vocab.den_flug_verpassen",
+    "de.a2.vocab.tuerklingel",
+    "de.a2.vocab.postleitzahl",
+    "de.a2.vocab.warteliste",
+    "de.a2.vocab.briefmarke",
+    "de.a2.vocab.briefumschlag",
+    "de.a2.vocab.paket",
+    "de.a2.vocab.maus",
+    "de.a2.vocab.fernbedienung",
+    "de.a2.vocab.buegeleisen",
+    "de.a2.vocab.wasserkocher",
+    "de.a2.vocab.toaster",
+    "de.a2.vocab.gefrierschrank",
+    "de.a2.vocab.geschirrspueler",
+    "de.a2.vocab.wasserhahn"
+   ]
+  },
+  {
+   "id": "de.a2.u08.l05",
+   "unitId": "de.a2.u08",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 5",
+    "ar": "السفر والإجازات: كلمات 5"
+   },
+   "items": [
+    "de.a2.vocab.spuelbecken",
+    "de.a2.vocab.buegel",
+    "de.a2.vocab.schublade",
+    "de.a2.vocab.besen",
+    "de.a2.vocab.eimer",
+    "de.a2.vocab.leiter",
+    "de.a2.vocab.nagel",
+    "de.a2.vocab.hammer",
+    "de.a2.vocab.schraubenzieher",
+    "de.a2.vocab.werkzeugkasten",
+    "de.a2.vocab.klebeband",
+    "de.a2.vocab.kleber",
+    "de.a2.vocab.seil",
+    "de.a2.vocab.tuerklinke",
+    "de.a2.vocab.gelaender",
+    "de.a2.vocab.fussmatte"
+   ]
+  },
+  {
+   "id": "de.a2.u08.l06",
+   "unitId": "de.a2.u08",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Genitive basics and während",
@@ -1796,9 +1968,9 @@
    ]
   },
   {
-   "id": "de.a2.u08.l05",
+   "id": "de.a2.u08.l07",
    "unitId": "de.a2.u08",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: travel and holidays",
@@ -1818,9 +1990,21 @@
    ]
   },
   {
-   "id": "de.a2.u08.l06",
+   "id": "de.a2.u08.l08",
    "unitId": "de.a2.u08",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Travel and holidays",
+    "ar": "قراءة: السفر والإجازات"
+   },
+   "items": [],
+   "textId": "de.a2.text.my_flat"
+  },
+  {
+   "id": "de.a2.u08.l09",
+   "unitId": "de.a2.u08",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -1876,7 +2060,37 @@
     "de.a2.vocab.reiseprogramm",
     "de.a2.vocab.touristeninformation",
     "de.a2.vocab.verlorene_gepaeck",
-    "de.a2.vocab.den_flug_verpassen"
+    "de.a2.vocab.den_flug_verpassen",
+    "de.a2.vocab.tuerklingel",
+    "de.a2.vocab.postleitzahl",
+    "de.a2.vocab.warteliste",
+    "de.a2.vocab.briefmarke",
+    "de.a2.vocab.briefumschlag",
+    "de.a2.vocab.paket",
+    "de.a2.vocab.maus",
+    "de.a2.vocab.fernbedienung",
+    "de.a2.vocab.buegeleisen",
+    "de.a2.vocab.wasserkocher",
+    "de.a2.vocab.toaster",
+    "de.a2.vocab.gefrierschrank",
+    "de.a2.vocab.geschirrspueler",
+    "de.a2.vocab.wasserhahn",
+    "de.a2.vocab.spuelbecken",
+    "de.a2.vocab.buegel",
+    "de.a2.vocab.schublade",
+    "de.a2.vocab.besen",
+    "de.a2.vocab.eimer",
+    "de.a2.vocab.leiter",
+    "de.a2.vocab.nagel",
+    "de.a2.vocab.hammer",
+    "de.a2.vocab.schraubenzieher",
+    "de.a2.vocab.werkzeugkasten",
+    "de.a2.vocab.klebeband",
+    "de.a2.vocab.kleber",
+    "de.a2.vocab.seil",
+    "de.a2.vocab.tuerklinke",
+    "de.a2.vocab.gelaender",
+    "de.a2.vocab.fussmatte"
    ]
   },
   {
@@ -1902,9 +2116,7 @@
     "de.a2.vocab.teig",
     "de.a2.vocab.kochtopf",
     "de.a2.vocab.pfanne",
-    "de.a2.vocab.sauer",
-    "de.a2.vocab.bitter",
-    "de.a2.vocab.reif"
+    "de.a2.vocab.sauer"
    ]
   },
   {
@@ -1917,6 +2129,8 @@
     "ar": "ثقافة الأكل: كلمات 2"
    },
    "items": [
+    "de.a2.vocab.bitter",
+    "de.a2.vocab.reif",
     "de.a2.vocab.roh",
     "de.a2.vocab.braten",
     "de.a2.vocab.eintopf",
@@ -1929,11 +2143,7 @@
     "de.a2.vocab.festessen",
     "de.a2.vocab.gastfreundschaft",
     "de.a2.vocab.brauch",
-    "de.a2.vocab.fasten",
-    "de.a2.vocab.geschenkpapier",
-    "de.a2.vocab.kerze",
-    "de.a2.vocab.gebaeck",
-    "de.a2.vocab.olivenoel"
+    "de.a2.vocab.fasten"
    ]
   },
   {
@@ -1946,6 +2156,10 @@
     "ar": "ثقافة الأكل: كلمات 3"
    },
    "items": [
+    "de.a2.vocab.geschenkpapier",
+    "de.a2.vocab.kerze",
+    "de.a2.vocab.gebaeck",
+    "de.a2.vocab.olivenoel",
     "de.a2.vocab.knoblauch",
     "de.a2.vocab.fruehlingszwiebel",
     "de.a2.vocab.kichererbsen",
@@ -1956,19 +2170,67 @@
     "de.a2.vocab.fladenbrot",
     "de.a2.vocab.suessspeise",
     "de.a2.vocab.appetit",
-    "de.a2.vocab.bio",
-    "de.a2.vocab.selbstgemacht",
-    "de.a2.vocab.besteck",
-    "de.a2.vocab.umruehren",
-    "de.a2.vocab.hacken",
-    "de.a2.vocab.schaelen",
-    "de.a2.vocab.gramm"
+    "de.a2.vocab.bio"
    ]
   },
   {
    "id": "de.a2.u09.l04",
    "unitId": "de.a2.u09",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 4",
+    "ar": "ثقافة الأكل: كلمات 4"
+   },
+   "items": [
+    "de.a2.vocab.selbstgemacht",
+    "de.a2.vocab.besteck",
+    "de.a2.vocab.umruehren",
+    "de.a2.vocab.hacken",
+    "de.a2.vocab.schaelen",
+    "de.a2.vocab.gramm",
+    "de.a2.vocab.grillfest",
+    "de.a2.vocab.picknick",
+    "de.a2.vocab.buefett",
+    "de.a2.vocab.tischreservierung",
+    "de.a2.vocab.essen_zum_mitnehmen",
+    "de.a2.vocab.lieferservice",
+    "de.a2.vocab.imbiss",
+    "de.a2.vocab.kantine",
+    "de.a2.vocab.leitungswasser"
+   ]
+  },
+  {
+   "id": "de.a2.u09.l05",
+   "unitId": "de.a2.u09",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 5",
+    "ar": "ثقافة الأكل: كلمات 5"
+   },
+   "items": [
+    "de.a2.vocab.erfrischungsgetraenk",
+    "de.a2.vocab.kraeuter",
+    "de.a2.vocab.mischen",
+    "de.a2.vocab.giessen",
+    "de.a2.vocab.wiegen",
+    "de.a2.vocab.wuerzen",
+    "de.a2.vocab.sieb",
+    "de.a2.vocab.schneebesen",
+    "de.a2.vocab.kelle",
+    "de.a2.vocab.deckel",
+    "de.a2.vocab.geruch",
+    "de.a2.vocab.gemeinsame_essen",
+    "de.a2.vocab.lebensmittelverschwendung",
+    "de.a2.vocab.markttag",
+    "de.a2.vocab.frische_brot"
+   ]
+  },
+  {
+   "id": "de.a2.u09.l06",
+   "unitId": "de.a2.u09",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Adjective endings in the dative; etwas, nichts",
@@ -1984,9 +2246,9 @@
    ]
   },
   {
-   "id": "de.a2.u09.l05",
+   "id": "de.a2.u09.l07",
    "unitId": "de.a2.u09",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: food culture",
@@ -2006,9 +2268,21 @@
    ]
   },
   {
-   "id": "de.a2.u09.l06",
+   "id": "de.a2.u09.l08",
    "unitId": "de.a2.u09",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Food culture",
+    "ar": "قراءة: ثقافة الأكل"
+   },
+   "items": [],
+   "textId": "de.a2.text.cooking_at_home"
+  },
+  {
+   "id": "de.a2.u09.l09",
+   "unitId": "de.a2.u09",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2064,7 +2338,31 @@
     "de.a2.vocab.umruehren",
     "de.a2.vocab.hacken",
     "de.a2.vocab.schaelen",
-    "de.a2.vocab.gramm"
+    "de.a2.vocab.gramm",
+    "de.a2.vocab.grillfest",
+    "de.a2.vocab.picknick",
+    "de.a2.vocab.buefett",
+    "de.a2.vocab.tischreservierung",
+    "de.a2.vocab.essen_zum_mitnehmen",
+    "de.a2.vocab.lieferservice",
+    "de.a2.vocab.imbiss",
+    "de.a2.vocab.kantine",
+    "de.a2.vocab.leitungswasser",
+    "de.a2.vocab.erfrischungsgetraenk",
+    "de.a2.vocab.kraeuter",
+    "de.a2.vocab.mischen",
+    "de.a2.vocab.giessen",
+    "de.a2.vocab.wiegen",
+    "de.a2.vocab.wuerzen",
+    "de.a2.vocab.sieb",
+    "de.a2.vocab.schneebesen",
+    "de.a2.vocab.kelle",
+    "de.a2.vocab.deckel",
+    "de.a2.vocab.geruch",
+    "de.a2.vocab.gemeinsame_essen",
+    "de.a2.vocab.lebensmittelverschwendung",
+    "de.a2.vocab.markttag",
+    "de.a2.vocab.frische_brot"
    ]
   },
   {
@@ -2092,8 +2390,7 @@
     "de.a2.vocab.ablehnung",
     "de.a2.vocab.bescheid",
     "de.a2.vocab.widerspruch",
-    "de.a2.vocab.bussgeld",
-    "de.a2.vocab.polizeiwache"
+    "de.a2.vocab.bussgeld"
    ]
   },
   {
@@ -2106,6 +2403,7 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 2"
    },
    "items": [
+    "de.a2.vocab.polizeiwache",
     "de.a2.vocab.beamte",
     "de.a2.vocab.anzeigen",
     "de.a2.vocab.diebstahl",
@@ -2121,8 +2419,7 @@
     "de.a2.vocab.geschwindigkeitsueberschreitung",
     "de.a2.vocab.notruf",
     "de.a2.vocab.feuerwehr",
-    "de.a2.vocab.genehmigung",
-    "de.a2.vocab.verbot"
+    "de.a2.vocab.genehmigung"
    ]
   },
   {
@@ -2135,6 +2432,7 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 3"
    },
    "items": [
+    "de.a2.vocab.verbot",
     "de.a2.vocab.vorschrift",
     "de.a2.vocab.kleingedruckte",
     "de.a2.vocab.beglaubigte_uebersetzung",
@@ -2149,9 +2447,7 @@
     "de.a2.vocab.termin_beim_amt",
     "de.a2.vocab.formularfeld",
     "de.a2.vocab.akte",
-    "de.a2.vocab.stempel",
-    "de.a2.vocab.einwohner",
-    "de.a2.vocab.beihilfe"
+    "de.a2.vocab.stempel"
    ]
   },
   {
@@ -2164,6 +2460,8 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 4"
    },
    "items": [
+    "de.a2.vocab.einwohner",
+    "de.a2.vocab.beihilfe",
     "de.a2.vocab.arbeitsamt",
     "de.a2.vocab.sozialhilfe",
     "de.a2.vocab.kindergeld",
@@ -2178,15 +2476,42 @@
     "de.a2.vocab.ombudsstelle",
     "de.a2.vocab.aktenzeichen",
     "de.a2.vocab.oeffnungszeiten_der_behoerde",
-    "de.a2.vocab.identitaetspruefung",
-    "de.a2.vocab.vollmacht",
-    "de.a2.vocab.notar"
+    "de.a2.vocab.identitaetspruefung"
    ]
   },
   {
    "id": "de.a2.u10.l05",
    "unitId": "de.a2.u10",
    "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Services and authorities: words 5",
+    "ar": "الخدمات والجهات الرسمية: كلمات 5"
+   },
+   "items": [
+    "de.a2.vocab.vollmacht",
+    "de.a2.vocab.notar",
+    "de.a2.vocab.gemeinde",
+    "de.a2.vocab.rechte",
+    "de.a2.vocab.wohltaetigkeit",
+    "de.a2.vocab.freiwillige",
+    "de.a2.vocab.oeffentlich",
+    "de.a2.vocab.privat",
+    "de.a2.vocab.sicherheit",
+    "de.a2.vocab.sicherheit_am_arbeitsplatz",
+    "de.a2.vocab.kunststoff",
+    "de.a2.vocab.webseite",
+    "de.a2.vocab.link",
+    "de.a2.vocab.online",
+    "de.a2.vocab.auslaendisch",
+    "de.a2.vocab.waehrung",
+    "de.a2.vocab.wechselkurs"
+   ]
+  },
+  {
+   "id": "de.a2.u10.l06",
+   "unitId": "de.a2.u10",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Indirect questions with ob, wo; passive (intro)",
@@ -2202,9 +2527,9 @@
    ]
   },
   {
-   "id": "de.a2.u10.l06",
+   "id": "de.a2.u10.l07",
    "unitId": "de.a2.u10",
-   "order": 6,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: services and authorities",
@@ -2224,9 +2549,21 @@
    ]
   },
   {
-   "id": "de.a2.u10.l07",
+   "id": "de.a2.u10.l08",
    "unitId": "de.a2.u10",
-   "order": 7,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Services and authorities",
+    "ar": "قراءة: الخدمات والجهات الرسمية"
+   },
+   "items": [],
+   "textId": "de.a2.text.at_the_office"
+  },
+  {
+   "id": "de.a2.u10.l09",
+   "unitId": "de.a2.u10",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 10 review",
@@ -2300,7 +2637,22 @@
     "de.a2.vocab.oeffnungszeiten_der_behoerde",
     "de.a2.vocab.identitaetspruefung",
     "de.a2.vocab.vollmacht",
-    "de.a2.vocab.notar"
+    "de.a2.vocab.notar",
+    "de.a2.vocab.gemeinde",
+    "de.a2.vocab.rechte",
+    "de.a2.vocab.wohltaetigkeit",
+    "de.a2.vocab.freiwillige",
+    "de.a2.vocab.oeffentlich",
+    "de.a2.vocab.privat",
+    "de.a2.vocab.sicherheit",
+    "de.a2.vocab.sicherheit_am_arbeitsplatz",
+    "de.a2.vocab.kunststoff",
+    "de.a2.vocab.webseite",
+    "de.a2.vocab.link",
+    "de.a2.vocab.online",
+    "de.a2.vocab.auslaendisch",
+    "de.a2.vocab.waehrung",
+    "de.a2.vocab.wechselkurs"
    ]
   },
   {
@@ -2384,8 +2736,7 @@
     "de.a2.vocab.wiedersehen",
     "de.a2.vocab.andenken",
     "de.a2.vocab.feuerwerk_am_fest",
-    "de.a2.vocab.festzug",
-    "de.a2.vocab.strassenfest"
+    "de.a2.vocab.festzug"
    ]
   },
   {
@@ -2398,6 +2749,7 @@
     "ar": "الاحتفالات والعادات: كلمات 4"
    },
    "items": [
+    "de.a2.vocab.strassenfest",
     "de.a2.vocab.eintrittskarte",
     "de.a2.vocab.ansprache",
     "de.a2.vocab.applaus",
@@ -2412,8 +2764,7 @@
     "de.a2.vocab.verwandten_besuchen",
     "de.a2.vocab.segen",
     "de.a2.vocab.glueckwunsch",
-    "de.a2.vocab.schreibtisch",
-    "de.a2.vocab.besprechungsraum"
+    "de.a2.vocab.schreibtisch"
    ]
   },
   {
@@ -2426,6 +2777,7 @@
     "ar": "الاحتفالات والعادات: كلمات 5"
    },
    "items": [
+    "de.a2.vocab.besprechungsraum",
     "de.a2.vocab.schulung",
     "de.a2.vocab.kuendigung",
     "de.a2.vocab.bestellnummer",
@@ -2455,7 +2807,6 @@
    },
    "items": [
     "de.a2.vocab.ziel",
-    "de.a2.vocab.vorschlagen",
     "de.a2.vocab.erinnern",
     "de.a2.vocab.zeitungsartikel",
     "de.a2.vocab.anhang",
@@ -2477,6 +2828,91 @@
    "id": "de.a2.u11.l07",
    "unitId": "de.a2.u11",
    "order": 7,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 7",
+    "ar": "الاحتفالات والعادات: كلمات 7"
+   },
+   "items": [
+    "de.a2.vocab.glauben",
+    "de.a2.vocab.zweifel",
+    "de.a2.vocab.sich_wuenschen",
+    "de.a2.vocab.bevorzugen",
+    "de.a2.vocab.scheinen",
+    "de.a2.vocab.moeglich",
+    "de.a2.vocab.unmoeglich",
+    "de.a2.vocab.noetig",
+    "de.a2.vocab.nuetzlich",
+    "de.a2.vocab.nutzlos",
+    "de.a2.vocab.seltsam",
+    "de.a2.vocab.ungewoehnlich",
+    "de.a2.vocab.kompliziert",
+    "de.a2.vocab.ploetzlich",
+    "de.a2.vocab.endlich",
+    "de.a2.vocab.inzwischen"
+   ]
+  },
+  {
+   "id": "de.a2.u11.l08",
+   "unitId": "de.a2.u11",
+   "order": 8,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 8",
+    "ar": "الاحتفالات والعادات: كلمات 8"
+   },
+   "items": [
+    "de.a2.vocab.zum_glueck",
+    "de.a2.vocab.leider",
+    "de.a2.vocab.stattdessen",
+    "de.a2.vocab.eigentlich",
+    "de.a2.vocab.besonders",
+    "de.a2.vocab.jedoch",
+    "de.a2.vocab.deshalb",
+    "de.a2.vocab.aufgeregt",
+    "de.a2.vocab.enttaeuscht",
+    "de.a2.vocab.ueberrascht",
+    "de.a2.vocab.besorgt",
+    "de.a2.vocab.erleichtert",
+    "de.a2.vocab.verwirrt",
+    "de.a2.vocab.veraergert",
+    "de.a2.vocab.stolz_auf",
+    "de.a2.vocab.grund"
+   ]
+  },
+  {
+   "id": "de.a2.u11.l09",
+   "unitId": "de.a2.u11",
+   "order": 9,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 9",
+    "ar": "الاحتفالات والعادات: كلمات 9"
+   },
+   "items": [
+    "de.a2.vocab.wirkung",
+    "de.a2.vocab.unterschied",
+    "de.a2.vocab.aehnlichkeit",
+    "de.a2.vocab.loesung",
+    "de.a2.vocab.loesen",
+    "de.a2.vocab.vergleichen",
+    "de.a2.vocab.annehmen",
+    "de.a2.vocab.erlauben",
+    "de.a2.vocab.verbieten",
+    "de.a2.vocab.verlangen",
+    "de.a2.vocab.bestehen_auf",
+    "de.a2.vocab.zugeben",
+    "de.a2.vocab.leugnen",
+    "de.a2.vocab.warnen",
+    "de.a2.vocab.ermutigen",
+    "de.a2.vocab.loben",
+    "de.a2.vocab.beschuldigen"
+   ]
+  },
+  {
+   "id": "de.a2.u11.l10",
+   "unitId": "de.a2.u11",
+   "order": 10,
    "type": "grammar",
    "title": {
     "en": "Dates, ordinal numbers, als vs. wenn",
@@ -2492,9 +2928,9 @@
    ]
   },
   {
-   "id": "de.a2.u11.l08",
+   "id": "de.a2.u11.l11",
    "unitId": "de.a2.u11",
-   "order": 8,
+   "order": 11,
    "type": "listening",
    "title": {
     "en": "Listen: celebrations and traditions",
@@ -2514,9 +2950,9 @@
    ]
   },
   {
-   "id": "de.a2.u11.l09",
+   "id": "de.a2.u11.l12",
    "unitId": "de.a2.u11",
-   "order": 9,
+   "order": 12,
    "type": "review",
    "title": {
     "en": "Unit 11 review",
@@ -2605,7 +3041,6 @@
     "de.a2.vocab.sich_sorgen",
     "de.a2.vocab.misserfolg",
     "de.a2.vocab.ziel",
-    "de.a2.vocab.vorschlagen",
     "de.a2.vocab.erinnern",
     "de.a2.vocab.zeitungsartikel",
     "de.a2.vocab.anhang",
@@ -2620,7 +3055,56 @@
     "de.a2.vocab.hauptverkehrszeit",
     "de.a2.vocab.umleitung",
     "de.a2.vocab.fahrpreis",
-    "de.a2.vocab.entschaedigung"
+    "de.a2.vocab.entschaedigung",
+    "de.a2.vocab.glauben",
+    "de.a2.vocab.zweifel",
+    "de.a2.vocab.sich_wuenschen",
+    "de.a2.vocab.bevorzugen",
+    "de.a2.vocab.scheinen",
+    "de.a2.vocab.moeglich",
+    "de.a2.vocab.unmoeglich",
+    "de.a2.vocab.noetig",
+    "de.a2.vocab.nuetzlich",
+    "de.a2.vocab.nutzlos",
+    "de.a2.vocab.seltsam",
+    "de.a2.vocab.ungewoehnlich",
+    "de.a2.vocab.kompliziert",
+    "de.a2.vocab.ploetzlich",
+    "de.a2.vocab.endlich",
+    "de.a2.vocab.inzwischen",
+    "de.a2.vocab.zum_glueck",
+    "de.a2.vocab.leider",
+    "de.a2.vocab.stattdessen",
+    "de.a2.vocab.eigentlich",
+    "de.a2.vocab.besonders",
+    "de.a2.vocab.jedoch",
+    "de.a2.vocab.deshalb",
+    "de.a2.vocab.aufgeregt",
+    "de.a2.vocab.enttaeuscht",
+    "de.a2.vocab.ueberrascht",
+    "de.a2.vocab.besorgt",
+    "de.a2.vocab.erleichtert",
+    "de.a2.vocab.verwirrt",
+    "de.a2.vocab.veraergert",
+    "de.a2.vocab.stolz_auf",
+    "de.a2.vocab.grund",
+    "de.a2.vocab.wirkung",
+    "de.a2.vocab.unterschied",
+    "de.a2.vocab.aehnlichkeit",
+    "de.a2.vocab.loesung",
+    "de.a2.vocab.loesen",
+    "de.a2.vocab.vergleichen",
+    "de.a2.vocab.annehmen",
+    "de.a2.vocab.erlauben",
+    "de.a2.vocab.verbieten",
+    "de.a2.vocab.verlangen",
+    "de.a2.vocab.bestehen_auf",
+    "de.a2.vocab.zugeben",
+    "de.a2.vocab.leugnen",
+    "de.a2.vocab.warnen",
+    "de.a2.vocab.ermutigen",
+    "de.a2.vocab.loben",
+    "de.a2.vocab.beschuldigen"
    ]
   },
   {
@@ -2634,35 +3118,35 @@
    },
    "items": [
     "de.a2.vocab.geboren_werden",
-    "de.a2.vocab.schwanger",
-    "de.a2.vocab.testament",
-    "de.a2.vocab.beziehung",
-    "de.a2.vocab.witz",
-    "de.a2.vocab.pullover",
-    "de.a2.vocab.brille",
-    "de.a2.vocab.gebraucht",
-    "de.a2.vocab.gasrechnung",
-    "de.a2.vocab.schimmel",
-    "de.a2.vocab.probezeit",
-    "de.a2.vocab.heimarbeit",
-    "de.a2.vocab.sicherung",
-    "de.a2.vocab.lautsprecher",
-    "de.a2.vocab.roentgenbild",
-    "de.a2.vocab.alkohol",
-    "de.a2.vocab.wegbeschreibung",
-    "de.a2.vocab.einchecken",
-    "de.a2.vocab.verlorene_gepaeck",
-    "de.a2.vocab.reif",
-    "de.a2.vocab.olivenoel",
-    "de.a2.vocab.gramm",
+    "de.a2.vocab.nervoes",
+    "de.a2.vocab.traum",
+    "de.a2.vocab.scham",
+    "de.a2.vocab.versprechen",
+    "de.a2.vocab.sich_kuemmern",
+    "de.a2.vocab.geldboerse",
+    "de.a2.vocab.schlussverkauf",
+    "de.a2.vocab.stadtrand",
+    "de.a2.vocab.stauraum",
+    "de.a2.vocab.druck",
+    "de.a2.vocab.e_mail_adresse",
+    "de.a2.vocab.kabel",
+    "de.a2.vocab.vorbeugung",
+    "de.a2.vocab.tourist",
+    "de.a2.vocab.geldautomat",
+    "de.a2.vocab.toaster",
+    "de.a2.vocab.tagesgericht",
+    "de.a2.vocab.trinkgeld",
+    "de.a2.vocab.umruehren",
+    "de.a2.vocab.deckel",
     "de.a2.vocab.polizeiwache",
-    "de.a2.vocab.verbot",
-    "de.a2.vocab.beihilfe",
-    "de.a2.vocab.notar",
-    "de.a2.vocab.trinkspruch",
-    "de.a2.vocab.gedenkstaette",
-    "de.a2.vocab.ansprache",
-    "de.a2.vocab.bestellnummer"
+    "de.a2.vocab.einreichen",
+    "de.a2.vocab.dringend",
+    "de.a2.vocab.wechselkurs",
+    "de.a2.vocab.maske",
+    "de.a2.vocab.familientreffen",
+    "de.a2.vocab.schulung",
+    "de.a2.vocab.sturm",
+    "de.a2.vocab.kompliziert"
    ]
   },
   {
@@ -3629,6 +4113,420 @@
    "audioId": "de.a2.vocab.semester.audio"
   },
   {
+   "id": "de.a2.vocab.grundschule",
+   "lemma": "Grundschule",
+   "article": "die",
+   "plural": "Grundschulen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ابتدائي",
+    "en": "primary school"
+   },
+   "conceptId": "c.a2.primary_school",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.grundschule.audio"
+  },
+  {
+   "id": "de.a2.vocab.realschule",
+   "lemma": "Realschule",
+   "article": "die",
+   "plural": "Realschulen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ثانوي",
+    "en": "secondary school"
+   },
+   "conceptId": "c.a2.secondary_school",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.realschule.audio"
+  },
+  {
+   "id": "de.a2.vocab.spielplatz",
+   "lemma": "Spielplatz",
+   "article": "der",
+   "plural": "Spielplätze",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملعب أطفال",
+    "en": "playground"
+   },
+   "conceptId": "c.a2.playground",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.spielplatz.audio"
+  },
+  {
+   "id": "de.a2.vocab.spielzeug",
+   "lemma": "Spielzeug",
+   "article": "das",
+   "plural": "Spielzeuge",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لعبة",
+    "en": "toy"
+   },
+   "conceptId": "c.a2.toy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.spielzeug.audio"
+  },
+  {
+   "id": "de.a2.vocab.verwandtschaft",
+   "lemma": "Verwandtschaft",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الأقارب",
+    "en": "relatives"
+   },
+   "conceptId": "c.a2.relatives",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verwandtschaft.audio"
+  },
+  {
+   "id": "de.a2.vocab.grosseltern",
+   "lemma": "Großeltern",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجدود",
+    "en": "grandparents"
+   },
+   "conceptId": "c.a2.grandparents",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.grosseltern.audio"
+  },
+  {
+   "id": "de.a2.vocab.landleben",
+   "lemma": "Landleben",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حياة الريف",
+    "en": "life in the countryside"
+   },
+   "conceptId": "c.a2.country_life",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.landleben.audio"
+  },
+  {
+   "id": "de.a2.vocab.stadtleben",
+   "lemma": "Stadtleben",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حياة المدينة",
+    "en": "city life"
+   },
+   "conceptId": "c.a2.city_life",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.stadtleben.audio"
+  },
+  {
+   "id": "de.a2.vocab.streng",
+   "lemma": "streng",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صارم",
+    "en": "strict"
+   },
+   "conceptId": "c.a2.strict",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.streng.audio"
+  },
+  {
+   "id": "de.a2.vocab.geduldig",
+   "lemma": "geduldig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صبور",
+    "en": "patient"
+   },
+   "conceptId": "c.a2.patient",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.geduldig.audio"
+  },
+  {
+   "id": "de.a2.vocab.mutig",
+   "lemma": "mutig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شجاع",
+    "en": "brave"
+   },
+   "conceptId": "c.a2.brave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.mutig.audio"
+  },
+  {
+   "id": "de.a2.vocab.kontaktfreudig",
+   "lemma": "kontaktfreudig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اجتماعي",
+    "en": "outgoing"
+   },
+   "conceptId": "c.a2.outgoing",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kontaktfreudig.audio"
+  },
+  {
+   "id": "de.a2.vocab.stur",
+   "lemma": "stur",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنيد",
+    "en": "stubborn"
+   },
+   "conceptId": "c.a2.stubborn",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.stur.audio"
+  },
+  {
+   "id": "de.a2.vocab.grosszuegig",
+   "lemma": "großzügig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كريم",
+    "en": "generous"
+   },
+   "conceptId": "c.a2.generous",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.grosszuegig.audio"
+  },
+  {
+   "id": "de.a2.vocab.treu",
+   "lemma": "treu",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخلص",
+    "en": "loyal"
+   },
+   "conceptId": "c.a2.loyal",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.treu.audio"
+  },
+  {
+   "id": "de.a2.vocab.humor",
+   "lemma": "Humor",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دمه خفيف",
+    "en": "sense of humour"
+   },
+   "conceptId": "c.a2.sense_of_humour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.humor.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_beruhigen",
+   "lemma": "sich beruhigen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهدى",
+    "en": "to calm down"
+   },
+   "conceptId": "c.a2.calm_down",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_beruhigen.audio"
+  },
+  {
+   "id": "de.a2.vocab.scham",
+   "lemma": "Scham",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كسوف",
+    "en": "shame"
+   },
+   "conceptId": "c.a2.shame",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.scham.audio"
+  },
+  {
+   "id": "de.a2.vocab.mut",
+   "lemma": "Mut",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شجاعة",
+    "en": "courage"
+   },
+   "conceptId": "c.a2.courage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.mut.audio"
+  },
+  {
+   "id": "de.a2.vocab.freundlichkeit",
+   "lemma": "Freundlichkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طيبة",
+    "en": "kindness"
+   },
+   "conceptId": "c.a2.kindness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.freundlichkeit.audio"
+  },
+  {
+   "id": "de.a2.vocab.haltung",
+   "lemma": "Haltung",
+   "article": "die",
+   "plural": "Haltungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موقف",
+    "en": "attitude"
+   },
+   "conceptId": "c.a2.attitude",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.haltung.audio"
+  },
+  {
+   "id": "de.a2.vocab.charakter",
+   "lemma": "Charakter",
+   "article": "der",
+   "plural": "Charaktere",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طبع",
+    "en": "character"
+   },
+   "conceptId": "c.a2.character",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.charakter.audio"
+  },
+  {
+   "id": "de.a2.vocab.gewohnheit",
+   "lemma": "Gewohnheit",
+   "article": "die",
+   "plural": "Gewohnheiten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عادة شخصية",
+    "en": "habit"
+   },
+   "conceptId": "c.a2.habit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gewohnheit.audio"
+  },
+  {
    "id": "de.a2.vocab.lieben",
    "lemma": "lieben",
    "article": null,
@@ -4166,6 +5064,204 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.sich_treffen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_versoehnen",
+   "lemma": "sich versöhnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتصالح",
+    "en": "to make up"
+   },
+   "conceptId": "c.a2.make_up",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_versoehnen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_verstehen",
+   "lemma": "sich verstehen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتفاهم",
+    "en": "to get along"
+   },
+   "conceptId": "c.a2.get_along",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_verstehen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_verlieben",
+   "lemma": "sich verlieben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحب",
+    "en": "to fall in love"
+   },
+   "conceptId": "c.a2.fall_in_love",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_verlieben.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_trennen",
+   "lemma": "sich trennen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينفصل",
+    "en": "to break up"
+   },
+   "conceptId": "c.a2.break_up",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_trennen.audio"
+  },
+  {
+   "id": "de.a2.vocab.in_kontakt_bleiben",
+   "lemma": "in Kontakt bleiben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفضل على تواصل",
+    "en": "to keep in touch"
+   },
+   "conceptId": "c.a2.keep_in_touch",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.in_kontakt_bleiben.audio"
+  },
+  {
+   "id": "de.a2.vocab.vorstellen",
+   "lemma": "vorstellen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعرّف",
+    "en": "to introduce"
+   },
+   "conceptId": "c.a2.introduce_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vorstellen.audio"
+  },
+  {
+   "id": "de.a2.vocab.clique",
+   "lemma": "Clique",
+   "article": "die",
+   "plural": "Cliquen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شلة",
+    "en": "circle of friends"
+   },
+   "conceptId": "c.a2.circle_of_friends",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.clique.audio"
+  },
+  {
+   "id": "de.a2.vocab.entfernung",
+   "lemma": "Entfernung",
+   "article": "die",
+   "plural": "Entfernungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسافة",
+    "en": "distance"
+   },
+   "conceptId": "c.a2.distance_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.entfernung.audio"
+  },
+  {
+   "id": "de.a2.vocab.gefallen",
+   "lemma": "Gefallen",
+   "article": "der",
+   "plural": "Gefallen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خدمة",
+    "en": "favour"
+   },
+   "conceptId": "c.a2.gift_for",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gefallen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_kuemmern",
+   "lemma": "sich kümmern",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهتم",
+    "en": "to care about someone"
+   },
+   "conceptId": "c.a2.care_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_kuemmern.audio"
+  },
+  {
+   "id": "de.a2.vocab.nachbarschaftlich",
+   "lemma": "nachbarschaftlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "على وفاق مع الجيران",
+    "en": "friendly with the neighbours"
+   },
+   "conceptId": "c.a2.neighbourly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.nachbarschaftlich.audio"
   },
   {
    "id": "de.a2.vocab.kleidung",
@@ -8598,6 +9694,546 @@
    "audioId": "de.a2.vocab.den_flug_verpassen.audio"
   },
   {
+   "id": "de.a2.vocab.tuerklingel",
+   "lemma": "Türklingel",
+   "article": "die",
+   "plural": "Türklingeln",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرس الباب",
+    "en": "doorbell"
+   },
+   "conceptId": "c.a2.doorbell",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.tuerklingel.audio"
+  },
+  {
+   "id": "de.a2.vocab.postleitzahl",
+   "lemma": "Postleitzahl",
+   "article": "die",
+   "plural": "Postleitzahlen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرمز البريدي",
+    "en": "postcode"
+   },
+   "conceptId": "c.a2.postcode",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.postleitzahl.audio"
+  },
+  {
+   "id": "de.a2.vocab.warteliste",
+   "lemma": "Warteliste",
+   "article": "die",
+   "plural": "Wartelisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة انتظار",
+    "en": "waiting list"
+   },
+   "conceptId": "c.a2.waiting_list",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.warteliste.audio"
+  },
+  {
+   "id": "de.a2.vocab.briefmarke",
+   "lemma": "Briefmarke",
+   "article": "die",
+   "plural": "Briefmarken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طابع بريد",
+    "en": "stamp (post)"
+   },
+   "conceptId": "c.a2.stamp_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.briefmarke.audio"
+  },
+  {
+   "id": "de.a2.vocab.briefumschlag",
+   "lemma": "Briefumschlag",
+   "article": "der",
+   "plural": "Briefumschläge",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ظرف",
+    "en": "envelope"
+   },
+   "conceptId": "c.a2.envelope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.briefumschlag.audio"
+  },
+  {
+   "id": "de.a2.vocab.paket",
+   "lemma": "Paket",
+   "article": "das",
+   "plural": "Pakete",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طرد",
+    "en": "parcel"
+   },
+   "conceptId": "c.a2.parcel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.paket.audio"
+  },
+  {
+   "id": "de.a2.vocab.maus",
+   "lemma": "Maus",
+   "article": "die",
+   "plural": "Mäuse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ماوس",
+    "en": "computer mouse"
+   },
+   "conceptId": "c.a2.mouse_pc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.maus.audio"
+  },
+  {
+   "id": "de.a2.vocab.fernbedienung",
+   "lemma": "Fernbedienung",
+   "article": "die",
+   "plural": "Fernbedienungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريموت",
+    "en": "remote control"
+   },
+   "conceptId": "c.a2.remote_control",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.fernbedienung.audio"
+  },
+  {
+   "id": "de.a2.vocab.buegeleisen",
+   "lemma": "Bügeleisen",
+   "article": "das",
+   "plural": "Bügeleisen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكواة",
+    "en": "iron"
+   },
+   "conceptId": "c.a2.iron_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.buegeleisen.audio"
+  },
+  {
+   "id": "de.a2.vocab.wasserkocher",
+   "lemma": "Wasserkocher",
+   "article": "der",
+   "plural": "Wasserkocher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاتيل",
+    "en": "kettle"
+   },
+   "conceptId": "c.a2.kettle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wasserkocher.audio"
+  },
+  {
+   "id": "de.a2.vocab.toaster",
+   "lemma": "Toaster",
+   "article": "der",
+   "plural": "Toaster",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توستر",
+    "en": "toaster"
+   },
+   "conceptId": "c.a2.toaster",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.toaster.audio"
+  },
+  {
+   "id": "de.a2.vocab.gefrierschrank",
+   "lemma": "Gefrierschrank",
+   "article": "der",
+   "plural": "Gefrierschränke",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريزر",
+    "en": "freezer"
+   },
+   "conceptId": "c.a2.freezer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gefrierschrank.audio"
+  },
+  {
+   "id": "de.a2.vocab.geschirrspueler",
+   "lemma": "Geschirrspüler",
+   "article": "der",
+   "plural": "Geschirrspüler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غسالة أطباق",
+    "en": "dishwasher"
+   },
+   "conceptId": "c.a2.dishwasher",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.geschirrspueler.audio"
+  },
+  {
+   "id": "de.a2.vocab.wasserhahn",
+   "lemma": "Wasserhahn",
+   "article": "der",
+   "plural": "Wasserhähne",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حنفية",
+    "en": "tap"
+   },
+   "conceptId": "c.a2.tap_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wasserhahn.audio"
+  },
+  {
+   "id": "de.a2.vocab.spuelbecken",
+   "lemma": "Spülbecken",
+   "article": "das",
+   "plural": "Spülbecken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حوض",
+    "en": "sink"
+   },
+   "conceptId": "c.a2.sink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.spuelbecken.audio"
+  },
+  {
+   "id": "de.a2.vocab.buegel",
+   "lemma": "Bügel",
+   "article": "der",
+   "plural": "Bügel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة هدوم",
+    "en": "hanger"
+   },
+   "conceptId": "c.a2.hanger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.buegel.audio"
+  },
+  {
+   "id": "de.a2.vocab.schublade",
+   "lemma": "Schublade",
+   "article": "die",
+   "plural": "Schubladen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "درج",
+    "en": "drawer"
+   },
+   "conceptId": "c.a2.drawer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.schublade.audio"
+  },
+  {
+   "id": "de.a2.vocab.besen",
+   "lemma": "Besen",
+   "article": "der",
+   "plural": "Besen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقشة",
+    "en": "broom"
+   },
+   "conceptId": "c.a2.broom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.besen.audio"
+  },
+  {
+   "id": "de.a2.vocab.eimer",
+   "lemma": "Eimer",
+   "article": "der",
+   "plural": "Eimer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سطل",
+    "en": "bucket"
+   },
+   "conceptId": "c.a2.bucket",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.eimer.audio"
+  },
+  {
+   "id": "de.a2.vocab.leiter",
+   "lemma": "Leiter",
+   "article": "die",
+   "plural": "Leitern",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلم",
+    "en": "ladder"
+   },
+   "conceptId": "c.a2.ladder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.leiter.audio"
+  },
+  {
+   "id": "de.a2.vocab.nagel",
+   "lemma": "Nagel",
+   "article": "der",
+   "plural": "Nägel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسمار",
+    "en": "nail (metal)"
+   },
+   "conceptId": "c.a2.nail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.nagel.audio"
+  },
+  {
+   "id": "de.a2.vocab.hammer",
+   "lemma": "Hammer",
+   "article": "der",
+   "plural": "Hämmer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاكوش",
+    "en": "hammer"
+   },
+   "conceptId": "c.a2.hammer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.hammer.audio"
+  },
+  {
+   "id": "de.a2.vocab.schraubenzieher",
+   "lemma": "Schraubenzieher",
+   "article": "der",
+   "plural": "Schraubenzieher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفك",
+    "en": "screwdriver"
+   },
+   "conceptId": "c.a2.screwdriver",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.schraubenzieher.audio"
+  },
+  {
+   "id": "de.a2.vocab.werkzeugkasten",
+   "lemma": "Werkzeugkasten",
+   "article": "der",
+   "plural": "Werkzeugkästen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شنطة عِدد",
+    "en": "toolbox"
+   },
+   "conceptId": "c.a2.toolbox",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.werkzeugkasten.audio"
+  },
+  {
+   "id": "de.a2.vocab.klebeband",
+   "lemma": "Klebeband",
+   "article": "das",
+   "plural": "Klebebänder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريط لاصق",
+    "en": "tape"
+   },
+   "conceptId": "c.a2.tape_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.klebeband.audio"
+  },
+  {
+   "id": "de.a2.vocab.kleber",
+   "lemma": "Kleber",
+   "article": "der",
+   "plural": "Kleber",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صمغ",
+    "en": "glue"
+   },
+   "conceptId": "c.a2.glue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kleber.audio"
+  },
+  {
+   "id": "de.a2.vocab.seil",
+   "lemma": "Seil",
+   "article": "das",
+   "plural": "Seile",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبل",
+    "en": "rope"
+   },
+   "conceptId": "c.a2.rope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.seil.audio"
+  },
+  {
+   "id": "de.a2.vocab.tuerklinke",
+   "lemma": "Türklinke",
+   "article": "die",
+   "plural": "Türklinken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكرة الباب",
+    "en": "door handle"
+   },
+   "conceptId": "c.a2.door_handle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.tuerklinke.audio"
+  },
+  {
+   "id": "de.a2.vocab.gelaender",
+   "lemma": "Geländer",
+   "article": "das",
+   "plural": "Geländer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سور البلكونة",
+    "en": "balcony rail"
+   },
+   "conceptId": "c.a2.balcony_rail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gelaender.audio"
+  },
+  {
+   "id": "de.a2.vocab.fussmatte",
+   "lemma": "Fußmatte",
+   "article": "die",
+   "plural": "Fußmatten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دواسة",
+    "en": "doormat"
+   },
+   "conceptId": "c.a2.doormat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.fussmatte.audio"
+  },
+  {
    "id": "de.a2.vocab.schneiden",
    "lemma": "schneiden",
    "article": null,
@@ -9564,6 +11200,438 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.gramm.audio"
+  },
+  {
+   "id": "de.a2.vocab.grillfest",
+   "lemma": "Grillfest",
+   "article": "das",
+   "plural": "Grillfeste",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شوي",
+    "en": "barbecue"
+   },
+   "conceptId": "c.a2.barbecue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.grillfest.audio"
+  },
+  {
+   "id": "de.a2.vocab.picknick",
+   "lemma": "Picknick",
+   "article": "das",
+   "plural": "Picknicks",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فسحة أكل",
+    "en": "picnic"
+   },
+   "conceptId": "c.a2.picnic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.picknick.audio"
+  },
+  {
+   "id": "de.a2.vocab.buefett",
+   "lemma": "Büfett",
+   "article": "das",
+   "plural": "Büfetts",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بوفيه",
+    "en": "buffet"
+   },
+   "conceptId": "c.a2.buffet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.buefett.audio"
+  },
+  {
+   "id": "de.a2.vocab.tischreservierung",
+   "lemma": "Tischreservierung",
+   "article": "die",
+   "plural": "Tischreservierungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حجز طرابيزة",
+    "en": "table reservation"
+   },
+   "conceptId": "c.a2.table_reservation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.tischreservierung.audio"
+  },
+  {
+   "id": "de.a2.vocab.essen_zum_mitnehmen",
+   "lemma": "Essen zum Mitnehmen",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تيك أواي",
+    "en": "takeaway"
+   },
+   "conceptId": "c.a2.takeaway",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.essen_zum_mitnehmen.audio"
+  },
+  {
+   "id": "de.a2.vocab.lieferservice",
+   "lemma": "Lieferservice",
+   "article": "der",
+   "plural": "Lieferservices",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خدمة توصيل",
+    "en": "delivery service"
+   },
+   "conceptId": "c.a2.delivery_service",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.lieferservice.audio"
+  },
+  {
+   "id": "de.a2.vocab.imbiss",
+   "lemma": "Imbiss",
+   "article": "der",
+   "plural": "Imbisse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سناكس",
+    "en": "snack"
+   },
+   "conceptId": "c.a2.snack",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.imbiss.audio"
+  },
+  {
+   "id": "de.a2.vocab.kantine",
+   "lemma": "Kantine",
+   "article": "die",
+   "plural": "Kantinen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كافيتيريا",
+    "en": "canteen"
+   },
+   "conceptId": "c.a2.canteen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kantine.audio"
+  },
+  {
+   "id": "de.a2.vocab.leitungswasser",
+   "lemma": "Leitungswasser",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مية حنفية",
+    "en": "tap water"
+   },
+   "conceptId": "c.a2.tap_water",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.leitungswasser.audio"
+  },
+  {
+   "id": "de.a2.vocab.erfrischungsgetraenk",
+   "lemma": "Erfrischungsgetränk",
+   "article": "das",
+   "plural": "Erfrischungsgetränke",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشروب غازي",
+    "en": "soft drink"
+   },
+   "conceptId": "c.a2.soft_drink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.erfrischungsgetraenk.audio"
+  },
+  {
+   "id": "de.a2.vocab.kraeuter",
+   "lemma": "Kräuter",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أعشاب",
+    "en": "herbs"
+   },
+   "conceptId": "c.a2.herbs",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kraeuter.audio"
+  },
+  {
+   "id": "de.a2.vocab.mischen",
+   "lemma": "mischen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخلط",
+    "en": "to mix"
+   },
+   "conceptId": "c.a2.mix",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.mischen.audio"
+  },
+  {
+   "id": "de.a2.vocab.giessen",
+   "lemma": "gießen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصب",
+    "en": "to pour"
+   },
+   "conceptId": "c.a2.pour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.giessen.audio"
+  },
+  {
+   "id": "de.a2.vocab.wiegen",
+   "lemma": "wiegen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوزن",
+    "en": "to weigh"
+   },
+   "conceptId": "c.a2.weigh",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wiegen.audio"
+  },
+  {
+   "id": "de.a2.vocab.wuerzen",
+   "lemma": "würzen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتبل",
+    "en": "to season"
+   },
+   "conceptId": "c.a2.season_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wuerzen.audio"
+  },
+  {
+   "id": "de.a2.vocab.sieb",
+   "lemma": "Sieb",
+   "article": "das",
+   "plural": "Siebe",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مصفاة",
+    "en": "sieve"
+   },
+   "conceptId": "c.a2.sieve",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sieb.audio"
+  },
+  {
+   "id": "de.a2.vocab.schneebesen",
+   "lemma": "Schneebesen",
+   "article": "der",
+   "plural": "Schneebesen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مضرب بيض",
+    "en": "whisk"
+   },
+   "conceptId": "c.a2.whisk",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.schneebesen.audio"
+  },
+  {
+   "id": "de.a2.vocab.kelle",
+   "lemma": "Kelle",
+   "article": "die",
+   "plural": "Kellen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مغرفة",
+    "en": "ladle"
+   },
+   "conceptId": "c.a2.ladle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kelle.audio"
+  },
+  {
+   "id": "de.a2.vocab.deckel",
+   "lemma": "Deckel",
+   "article": "der",
+   "plural": "Deckel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غطا",
+    "en": "lid"
+   },
+   "conceptId": "c.a2.frying_pan_lid",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.deckel.audio"
+  },
+  {
+   "id": "de.a2.vocab.geruch",
+   "lemma": "Geruch",
+   "article": "der",
+   "plural": "Gerüche",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريحة",
+    "en": "smell of food"
+   },
+   "conceptId": "c.a2.aroma",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.geruch.audio"
+  },
+  {
+   "id": "de.a2.vocab.gemeinsame_essen",
+   "lemma": "gemeinsame Essen",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكل مع بعض",
+    "en": "shared meal"
+   },
+   "conceptId": "c.a2.meal_together",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gemeinsame_essen.audio"
+  },
+  {
+   "id": "de.a2.vocab.lebensmittelverschwendung",
+   "lemma": "Lebensmittelverschwendung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكل مهدور",
+    "en": "food waste"
+   },
+   "conceptId": "c.a2.food_waste",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.lebensmittelverschwendung.audio"
+  },
+  {
+   "id": "de.a2.vocab.markttag",
+   "lemma": "Markttag",
+   "article": "der",
+   "plural": "Markttage",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم السوق",
+    "en": "market day"
+   },
+   "conceptId": "c.a2.market_day",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.markttag.audio"
+  },
+  {
+   "id": "de.a2.vocab.frische_brot",
+   "lemma": "frische Brot",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيش طازة",
+    "en": "fresh bread"
+   },
+   "conceptId": "c.a2.fresh_bread",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.frische_brot.audio"
   },
   {
    "id": "de.a2.vocab.formular",
@@ -10857,6 +12925,276 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.notar.audio"
+  },
+  {
+   "id": "de.a2.vocab.gemeinde",
+   "lemma": "Gemeinde",
+   "article": "die",
+   "plural": "Gemeinden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجتمع محلي",
+    "en": "community"
+   },
+   "conceptId": "c.a2.community",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.gemeinde.audio"
+  },
+  {
+   "id": "de.a2.vocab.rechte",
+   "lemma": "Rechte",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حقوق",
+    "en": "rights"
+   },
+   "conceptId": "c.a2.rights",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.rechte.audio"
+  },
+  {
+   "id": "de.a2.vocab.wohltaetigkeit",
+   "lemma": "Wohltätigkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جمعية خيرية",
+    "en": "charity"
+   },
+   "conceptId": "c.a2.charity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wohltaetigkeit.audio"
+  },
+  {
+   "id": "de.a2.vocab.freiwillige",
+   "lemma": "Freiwillige",
+   "article": "der",
+   "plural": "Freiwilligen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متطوع",
+    "en": "volunteer"
+   },
+   "conceptId": "c.a2.volunteer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.freiwillige.audio"
+  },
+  {
+   "id": "de.a2.vocab.oeffentlich",
+   "lemma": "öffentlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عام",
+    "en": "public"
+   },
+   "conceptId": "c.a2.public",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.oeffentlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.privat",
+   "lemma": "privat",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خاص",
+    "en": "private"
+   },
+   "conceptId": "c.a2.private",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.privat.audio"
+  },
+  {
+   "id": "de.a2.vocab.sicherheit",
+   "lemma": "Sicherheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمن",
+    "en": "security"
+   },
+   "conceptId": "c.a2.security",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sicherheit.audio"
+  },
+  {
+   "id": "de.a2.vocab.sicherheit_am_arbeitsplatz",
+   "lemma": "Sicherheit am Arbeitsplatz",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلامة",
+    "en": "safety"
+   },
+   "conceptId": "c.a2.safety",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sicherheit_am_arbeitsplatz.audio"
+  },
+  {
+   "id": "de.a2.vocab.kunststoff",
+   "lemma": "Kunststoff",
+   "article": "der",
+   "plural": "Kunststoffe",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلاستيك",
+    "en": "plastic"
+   },
+   "conceptId": "c.a2.plastic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kunststoff.audio"
+  },
+  {
+   "id": "de.a2.vocab.webseite",
+   "lemma": "Webseite",
+   "article": "die",
+   "plural": "Webseiten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موقع",
+    "en": "website"
+   },
+   "conceptId": "c.a2.website",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.webseite.audio"
+  },
+  {
+   "id": "de.a2.vocab.link",
+   "lemma": "Link",
+   "article": "der",
+   "plural": "Links",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لينك",
+    "en": "link"
+   },
+   "conceptId": "c.a2.link_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.link.audio"
+  },
+  {
+   "id": "de.a2.vocab.online",
+   "lemma": "online",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أونلاين",
+    "en": "online"
+   },
+   "conceptId": "c.a2.online",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.online.audio"
+  },
+  {
+   "id": "de.a2.vocab.auslaendisch",
+   "lemma": "ausländisch",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجنبي",
+    "en": "foreign"
+   },
+   "conceptId": "c.a2.foreign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.auslaendisch.audio"
+  },
+  {
+   "id": "de.a2.vocab.waehrung",
+   "lemma": "Währung",
+   "article": "die",
+   "plural": "Währungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملة",
+    "en": "currency"
+   },
+   "conceptId": "c.a2.currency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.waehrung.audio"
+  },
+  {
+   "id": "de.a2.vocab.wechselkurs",
+   "lemma": "Wechselkurs",
+   "article": "der",
+   "plural": "Wechselkurse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سعر الصرف",
+    "en": "exchange rate"
+   },
+   "conceptId": "c.a2.exchange_rate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wechselkurs.audio"
   },
   {
    "id": "de.a2.vocab.datum",
@@ -12351,24 +14689,6 @@
    "audioId": "de.a2.vocab.ziel.audio"
   },
   {
-   "id": "de.a2.vocab.vorschlagen",
-   "lemma": "vorschlagen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقترح",
-    "en": "to suggest"
-   },
-   "conceptId": "c.a2.suggest",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.vorschlagen.audio"
-  },
-  {
    "id": "de.a2.vocab.erinnern",
    "lemma": "erinnern",
    "article": null,
@@ -12662,6 +14982,892 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.entschaedigung.audio"
+  },
+  {
+   "id": "de.a2.vocab.glauben",
+   "lemma": "glauben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعتقد",
+    "en": "to believe"
+   },
+   "conceptId": "c.a2.believe",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.glauben.audio"
+  },
+  {
+   "id": "de.a2.vocab.zweifel",
+   "lemma": "Zweifel",
+   "article": "der",
+   "plural": "Zweifel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شك",
+    "en": "doubt"
+   },
+   "conceptId": "c.a2.doubt",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.zweifel.audio"
+  },
+  {
+   "id": "de.a2.vocab.sich_wuenschen",
+   "lemma": "sich wünschen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتمنى",
+    "en": "to wish"
+   },
+   "conceptId": "c.a2.wish_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.sich_wuenschen.audio"
+  },
+  {
+   "id": "de.a2.vocab.bevorzugen",
+   "lemma": "bevorzugen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفضّل",
+    "en": "to prefer"
+   },
+   "conceptId": "c.a2.prefer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.bevorzugen.audio"
+  },
+  {
+   "id": "de.a2.vocab.scheinen",
+   "lemma": "scheinen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبان",
+    "en": "to seem"
+   },
+   "conceptId": "c.a2.seem",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.scheinen.audio"
+  },
+  {
+   "id": "de.a2.vocab.moeglich",
+   "lemma": "möglich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممكن",
+    "en": "possible"
+   },
+   "conceptId": "c.a2.possible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.moeglich.audio"
+  },
+  {
+   "id": "de.a2.vocab.unmoeglich",
+   "lemma": "unmöglich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مستحيل",
+    "en": "impossible"
+   },
+   "conceptId": "c.a2.impossible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.unmoeglich.audio"
+  },
+  {
+   "id": "de.a2.vocab.noetig",
+   "lemma": "nötig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضروري",
+    "en": "necessary"
+   },
+   "conceptId": "c.a2.necessary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.noetig.audio"
+  },
+  {
+   "id": "de.a2.vocab.nuetzlich",
+   "lemma": "nützlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفيد",
+    "en": "useful"
+   },
+   "conceptId": "c.a2.useful",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.nuetzlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.nutzlos",
+   "lemma": "nutzlos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش مفيد",
+    "en": "useless"
+   },
+   "conceptId": "c.a2.useless",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.nutzlos.audio"
+  },
+  {
+   "id": "de.a2.vocab.seltsam",
+   "lemma": "seltsam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غريب",
+    "en": "strange"
+   },
+   "conceptId": "c.a2.strange",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.seltsam.audio"
+  },
+  {
+   "id": "de.a2.vocab.ungewoehnlich",
+   "lemma": "ungewöhnlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش عادي",
+    "en": "unusual"
+   },
+   "conceptId": "c.a2.unusual",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ungewoehnlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.kompliziert",
+   "lemma": "kompliziert",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "معقد",
+    "en": "complicated"
+   },
+   "conceptId": "c.a2.complicated",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.kompliziert.audio"
+  },
+  {
+   "id": "de.a2.vocab.ploetzlich",
+   "lemma": "plötzlich",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فجأة",
+    "en": "suddenly"
+   },
+   "conceptId": "c.a2.suddenly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ploetzlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.endlich",
+   "lemma": "endlich",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في الآخر",
+    "en": "finally"
+   },
+   "conceptId": "c.a2.finally",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.endlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.inzwischen",
+   "lemma": "inzwischen",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في نفس الوقت",
+    "en": "meanwhile"
+   },
+   "conceptId": "c.a2.meanwhile",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.inzwischen.audio"
+  },
+  {
+   "id": "de.a2.vocab.zum_glueck",
+   "lemma": "zum Glück",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لحسن الحظ",
+    "en": "luckily"
+   },
+   "conceptId": "c.a2.luckily",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.zum_glueck.audio"
+  },
+  {
+   "id": "de.a2.vocab.leider",
+   "lemma": "leider",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "للأسف",
+    "en": "unfortunately"
+   },
+   "conceptId": "c.a2.unfortunately",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.leider.audio"
+  },
+  {
+   "id": "de.a2.vocab.stattdessen",
+   "lemma": "stattdessen",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بدل كده",
+    "en": "instead"
+   },
+   "conceptId": "c.a2.instead",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.stattdessen.audio"
+  },
+  {
+   "id": "de.a2.vocab.eigentlich",
+   "lemma": "eigentlich",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في الحقيقة",
+    "en": "actually"
+   },
+   "conceptId": "c.a2.actually",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.eigentlich.audio"
+  },
+  {
+   "id": "de.a2.vocab.besonders",
+   "lemma": "besonders",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصوصا",
+    "en": "especially"
+   },
+   "conceptId": "c.a2.especially",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.besonders.audio"
+  },
+  {
+   "id": "de.a2.vocab.jedoch",
+   "lemma": "jedoch",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بس",
+    "en": "however"
+   },
+   "conceptId": "c.a2.however",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.jedoch.audio"
+  },
+  {
+   "id": "de.a2.vocab.deshalb",
+   "lemma": "deshalb",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عشان كده",
+    "en": "therefore"
+   },
+   "conceptId": "c.a2.therefore",
+   "sentenceIds": [
+    "de.a2.sent.u11_12",
+    "de.a2.sent.u11_13",
+    "de.a2.sent.u11_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.deshalb.audio"
+  },
+  {
+   "id": "de.a2.vocab.aufgeregt",
+   "lemma": "aufgeregt",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متحمس",
+    "en": "excited"
+   },
+   "conceptId": "c.a2.excited",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.aufgeregt.audio"
+  },
+  {
+   "id": "de.a2.vocab.enttaeuscht",
+   "lemma": "enttäuscht",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخذول",
+    "en": "disappointed"
+   },
+   "conceptId": "c.a2.disappointed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.enttaeuscht.audio"
+  },
+  {
+   "id": "de.a2.vocab.ueberrascht",
+   "lemma": "überrascht",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متفاجئ",
+    "en": "surprised"
+   },
+   "conceptId": "c.a2.surprised",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ueberrascht.audio"
+  },
+  {
+   "id": "de.a2.vocab.besorgt",
+   "lemma": "besorgt",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قلقان",
+    "en": "worried"
+   },
+   "conceptId": "c.a2.worried",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.besorgt.audio"
+  },
+  {
+   "id": "de.a2.vocab.erleichtert",
+   "lemma": "erleichtert",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتاح",
+    "en": "relieved"
+   },
+   "conceptId": "c.a2.relieved",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.erleichtert.audio"
+  },
+  {
+   "id": "de.a2.vocab.verwirrt",
+   "lemma": "verwirrt",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشوش",
+    "en": "confused"
+   },
+   "conceptId": "c.a2.confused",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verwirrt.audio"
+  },
+  {
+   "id": "de.a2.vocab.veraergert",
+   "lemma": "verärgert",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متضايق",
+    "en": "annoyed"
+   },
+   "conceptId": "c.a2.annoyed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.veraergert.audio"
+  },
+  {
+   "id": "de.a2.vocab.stolz_auf",
+   "lemma": "stolz auf",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فخور بـ",
+    "en": "proud of"
+   },
+   "conceptId": "c.a2.proud_of",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.stolz_auf.audio"
+  },
+  {
+   "id": "de.a2.vocab.grund",
+   "lemma": "Grund",
+   "article": "der",
+   "plural": "Gründe",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سبب",
+    "en": "reason"
+   },
+   "conceptId": "c.a2.reason",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.grund.audio"
+  },
+  {
+   "id": "de.a2.vocab.wirkung",
+   "lemma": "Wirkung",
+   "article": "die",
+   "plural": "Wirkungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تأثير",
+    "en": "effect"
+   },
+   "conceptId": "c.a2.effect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.wirkung.audio"
+  },
+  {
+   "id": "de.a2.vocab.unterschied",
+   "lemma": "Unterschied",
+   "article": "der",
+   "plural": "Unterschiede",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرق",
+    "en": "difference"
+   },
+   "conceptId": "c.a2.difference",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.unterschied.audio"
+  },
+  {
+   "id": "de.a2.vocab.aehnlichkeit",
+   "lemma": "Ähnlichkeit",
+   "article": "die",
+   "plural": "Ähnlichkeiten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شبه",
+    "en": "similarity"
+   },
+   "conceptId": "c.a2.similarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.aehnlichkeit.audio"
+  },
+  {
+   "id": "de.a2.vocab.loesung",
+   "lemma": "Lösung",
+   "article": "die",
+   "plural": "Lösungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حل",
+    "en": "solution"
+   },
+   "conceptId": "c.a2.solution",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.loesung.audio"
+  },
+  {
+   "id": "de.a2.vocab.loesen",
+   "lemma": "lösen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحل",
+    "en": "to solve"
+   },
+   "conceptId": "c.a2.problem_solve",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.loesen.audio"
+  },
+  {
+   "id": "de.a2.vocab.vergleichen",
+   "lemma": "vergleichen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقارن",
+    "en": "to compare"
+   },
+   "conceptId": "c.a2.compare",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vergleichen.audio"
+  },
+  {
+   "id": "de.a2.vocab.annehmen",
+   "lemma": "annehmen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقبل",
+    "en": "to accept"
+   },
+   "conceptId": "c.a2.accept",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.annehmen.audio"
+  },
+  {
+   "id": "de.a2.vocab.erlauben",
+   "lemma": "erlauben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسمح",
+    "en": "to allow"
+   },
+   "conceptId": "c.a2.allow",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.erlauben.audio"
+  },
+  {
+   "id": "de.a2.vocab.verbieten",
+   "lemma": "verbieten",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمنع",
+    "en": "to forbid"
+   },
+   "conceptId": "c.a2.forbid",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verbieten.audio"
+  },
+  {
+   "id": "de.a2.vocab.verlangen",
+   "lemma": "verlangen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يطالب",
+    "en": "to demand"
+   },
+   "conceptId": "c.a2.demand_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.verlangen.audio"
+  },
+  {
+   "id": "de.a2.vocab.bestehen_auf",
+   "lemma": "bestehen auf",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصر",
+    "en": "to insist"
+   },
+   "conceptId": "c.a2.insist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.bestehen_auf.audio"
+  },
+  {
+   "id": "de.a2.vocab.zugeben",
+   "lemma": "zugeben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعترف",
+    "en": "to admit"
+   },
+   "conceptId": "c.a2.admit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.zugeben.audio"
+  },
+  {
+   "id": "de.a2.vocab.leugnen",
+   "lemma": "leugnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينكر",
+    "en": "to deny"
+   },
+   "conceptId": "c.a2.deny",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.leugnen.audio"
+  },
+  {
+   "id": "de.a2.vocab.warnen",
+   "lemma": "warnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحذر",
+    "en": "to warn"
+   },
+   "conceptId": "c.a2.warn",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.warnen.audio"
+  },
+  {
+   "id": "de.a2.vocab.ermutigen",
+   "lemma": "ermutigen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشجع",
+    "en": "to encourage"
+   },
+   "conceptId": "c.a2.encourage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.ermutigen.audio"
+  },
+  {
+   "id": "de.a2.vocab.loben",
+   "lemma": "loben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمدح",
+    "en": "to praise"
+   },
+   "conceptId": "c.a2.praise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.loben.audio"
+  },
+  {
+   "id": "de.a2.vocab.beschuldigen",
+   "lemma": "beschuldigen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يلوم",
+    "en": "to blame"
+   },
+   "conceptId": "c.a2.blame",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.beschuldigen.audio"
   }
  ],
  "sentences": [
@@ -16334,6 +19540,186 @@
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.text.biography.audio",
    "wordCount": 78
+  },
+  {
+   "id": "de.a2.text.my_best_friend",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Mein bester Freund",
+   "body": "Mein bester Freund heißt Karim. Wir kennen uns seit der Schule, und wir haben uns damals im Bus kennengelernt. Karim ist ruhig, aber er hat einen guten Humor. Wir streiten uns manchmal, meistens über Fußball, aber wir versöhnen uns am nächsten Tag wieder. Als er zwei Jahre in Deutschland gearbeitet hat, haben wir jeden Sonntag telefoniert, damit wir in Kontakt bleiben. Er ist der einzige Mensch, dem ich alles erzähle. Wenn ich ein Problem habe, ruft er mich abends an und fragt: Hast du Zeit? Dann sitzen wir in einem Café und reden bis Mitternacht.",
+   "translation": {
+    "en": "My best friend is called Karim. We have known each other since school, and we met on the bus back then. Karim is quiet, but he has a good sense of humour. We argue sometimes, mostly about football, but the next day we make up again. When he worked in Germany for two years, we phoned every Sunday so that we kept in touch. He is the only person I tell everything to. When I have a problem, he calls me in the evening and asks: Do you have time? Then we sit in a café and talk until midnight.",
+    "ar": "أقرب صاحبي اسمه كريم. إحنا نعرف بعض من أيام المدرسة، واتعرفنا وقتها في الأتوبيس. كريم هادي، بس دمه خفيف. ساعات بنتخانق، أغلب الوقت على الكورة، بس تاني يوم بنتصالح. لما اشتغل سنتين في ألمانيا كنا بنتكلم كل يوم حد، عشان نفضل على تواصل. هو الإنسان الوحيد اللي بحكيله كل حاجة. لما يكون عندي مشكلة بيکلمني بالليل ويسألني: عندك وقت؟ وقتها بنقعد في كافيه ونتكلم لحد نص الليل."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Wo haben sich die beiden kennengelernt?",
+     "options": [
+      "In der Schule",
+      "Im Bus",
+      "In Deutschland"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Worüber streiten sie meistens?",
+     "options": [
+      "Über Geld",
+      "Über Fußball",
+      "Über die Arbeit"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wie oft haben sie telefoniert, als Karim in Deutschland war?",
+     "options": [
+      "Jeden Tag",
+      "Jeden Sonntag",
+      "Nie"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.text.my_best_friend.audio",
+   "wordCount": 95
+  },
+  {
+   "id": "de.a2.text.my_flat",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Meine Wohnung und das Wetter",
+   "body": "Ich wohne seit drei Jahren in einer kleinen Wohnung im dritten Stock. Die Wohnung hat zwei Zimmer, eine Küche und einen Balkon. Im Winter ist es hier kalt, und die Heizung funktioniert nicht immer. Letzte Woche war ein Handwerker da: Das Wasser lief aus dem Wasserhahn, und der Abfluss war voll. Jetzt ist alles wieder in Ordnung. Im Sommer ist es sehr heiß, und wir schlafen oft auf dem Balkon. Das Wetter ändert sich schnell: Am Morgen scheint die Sonne, und am Abend gibt es ein Gewitter. Deshalb habe ich immer einen Regenschirm neben der Tür.",
+   "translation": {
+    "en": "I have lived in a small flat on the third floor for three years. The flat has two rooms, a kitchen and a balcony. In winter it is cold here, and the heating does not always work. Last week a repairman came: water was running from the tap and the drain was full. Now everything is in order again. In summer it is very hot, and we often sleep on the balcony. The weather changes quickly: in the morning the sun shines, and in the evening there is a thunderstorm. That is why I always keep an umbrella next to the door.",
+    "ar": "ساكن من تلات سنين في شقة صغيرة في الدور التالت. الشقة فيها أوضتين ومطبخ وبلكونة. في الشتا الدنيا برد، والتدفئة مش شغالة على طول. الأسبوع اللي فات جه سباك: المية كانت بتنقط من الحنفية، والحوض كان مسدود. دلوقتي كل حاجة اتظبطت. في الصيف الحر شديد، وساعات بننام على البلكونة. الجو بيتغير بسرعة: الصبح الشمس طالعة، وبالليل بتبقى في عاصفة رعدية. عشان كده دايمًا عندي شمسية جنب الباب."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "In welchem Stock wohnt der Erzähler?",
+     "options": [
+      "Im ersten",
+      "Im dritten",
+      "Im fünften"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was war letzte Woche kaputt?",
+     "options": [
+      "Die Heizung und die Tür",
+      "Der Wasserhahn und der Abfluss",
+      "Das Fenster"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Warum hat er immer einen Regenschirm?",
+     "options": [
+      "Weil es oft regnet",
+      "Weil das Wetter schnell wechselt",
+      "Weil er ihn verloren hat"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.text.my_flat.audio",
+   "wordCount": 96
+  },
+  {
+   "id": "de.a2.text.cooking_at_home",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Kochen für die Familie",
+   "body": "Am Freitag koche ich für die ganze Familie. Ich kaufe auf dem Markt frische Zutaten: Tomaten, Zwiebeln, Knoblauch und ein Kilo Lammfleisch. Zu Hause wasche ich das Gemüse, schneide es klein und stelle den Topf auf den Herd. Das Fleisch muss zwei Stunden kochen, damit es weich wird. Meine Mutter sagt immer: Zu viel Salz verdirbt das Essen. Also würze ich vorsichtig und probiere oft. Zum Schluss kommt Reis dazu, und auf den Tisch stelle ich auch Joghurt und Fladenbrot. Alle essen viel, und mein kleiner Bruder nimmt die Reste mit nach Hause.",
+   "translation": {
+    "en": "On Friday I cook for the whole family. I buy fresh ingredients at the market: tomatoes, onions, garlic and a kilo of lamb. At home I wash the vegetables, chop them small and put the pot on the stove. The meat has to cook for two hours so that it gets soft. My mother always says: too much salt spoils the food. So I season carefully and taste often. At the end the rice goes in, and I also put yoghurt and flatbread on the table. Everyone eats a lot, and my little brother takes the leftovers home.",
+    "ar": "يوم الجمعة بطبخ للعيلة كلها. بشتري مكوّنات طازة من السوق: طماطم وبصل وتوم وكيلو لحمة ضاني. في البيت بغسل الخضار وأقطعه صغير وبحط الحلة على البوتاجاز. اللحمة محتاجة تتسلق ساعتين عشان تبقى طرية. أمي دايمًا بتقول: الملح الزيادة بيخرب الأكل. فبتبّل بحرص وبَدُوق كتير. في الآخر بيضاف الرز، وبحط كمان زبادي وعيش بلدي على السفرة. كلهم بياكلوا كتير، وأخويا الصغير بياخد البواقي معاه البيت."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Wann kocht der Erzähler?",
+     "options": [
+      "Am Montag",
+      "Am Freitag",
+      "Am Sonntag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wie lange muss das Fleisch kochen?",
+     "options": [
+      "Eine halbe Stunde",
+      "Zwei Stunden",
+      "Fünf Stunden"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was sagt die Mutter über Salz?",
+     "options": [
+      "Es macht das Essen besser",
+      "Zu viel Salz verdirbt das Essen",
+      "Salz ist teuer"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.text.cooking_at_home.audio",
+   "wordCount": 93
+  },
+  {
+   "id": "de.a2.text.at_the_office",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Ein Tag beim Amt",
+   "body": "Am Montag bin ich früh zum Amt gegangen, weil ich einen neuen Ausweis brauchte. Vor der Tür stand eine lange Schlange. Ich habe eine Wartenummer gezogen und im Wartezimmer eine halbe Stunde gewartet. Die Beamtin war freundlich, aber sie hat gesagt: Sie brauchen noch eine Kopie und ein Foto. Zum Glück hatte ich alles dabei. Ich habe das Formular ausgefüllt, unterschrieben und die Gebühr bezahlt. Die Bearbeitung dauert zwei Wochen. Wenn der Bescheid kommt, muss ich ihn abholen und gut aufbewahren, denn ohne diesen Nachweis kann ich nichts anderes beantragen.",
+   "translation": {
+    "en": "On Monday I went to the authority early because I needed a new identity card. There was a long queue in front of the door. I took a waiting number and waited half an hour in the waiting room. The official was friendly, but she said: you still need a copy and a photo. Luckily I had everything with me. I filled in the form, signed it and paid the fee. Processing takes two weeks. When the decision comes, I have to collect it and keep it safe, because without that proof I cannot apply for anything else.",
+    "ar": "يوم الاتنين رحت المصلحة بدري عشان كنت محتاج بطاقة هوية جديدة. كان في طابور طويل قدام الباب. خدت رقم انتظار واستنيت نص ساعة في قاعة الانتظار. الموظفة كانت لطيفة، بس قالت لي: لسه محتاج صورة ونسخة. لحسن الحظ كان معايا كل حاجة. ملايت الاستمارة ووقّعتها ودفعت الرسوم. المعالجة بتاخد أسبوعين. لما القرار يجي لازم أستلمه وأحفظه كويس، لأن من غير الإثبات ده مش هقدر أقدم على أي حاجة تانية."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Warum ist der Erzähler zum Amt gegangen?",
+     "options": [
+      "Für einen neuen Ausweis",
+      "Für einen Termin beim Arzt",
+      "Für eine Wohnung"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Wie lange hat er gewartet?",
+     "options": [
+      "Zehn Minuten",
+      "Eine halbe Stunde",
+      "Zwei Stunden"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wie lange dauert die Bearbeitung?",
+     "options": [
+      "Zwei Tage",
+      "Zwei Wochen",
+      "Zwei Monate"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.text.at_the_office.audio",
+   "wordCount": 90
   }
  ],
  "writingPrompts": [
@@ -16446,7 +19832,7 @@
  "exercises": [
   {
    "id": "de.a2.gram.u01.ex01",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Wir ___ nach Alexandria umgezogen.",
@@ -16457,7 +19843,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex02",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Ich ___ ein Kind. (past)",
@@ -16468,7 +19854,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex03",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Er ___ viel Arbeit. (past)",
@@ -16479,7 +19865,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex04",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "___ zwei Jahren bin ich gekommen.",
@@ -16490,7 +19876,7 @@
   },
   {
    "id": "de.a2.u01.cloze.01",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "____ ich ein Kind war, sind wir nach Alexandria umgezogen.",
@@ -16501,7 +19887,7 @@
   },
   {
    "id": "de.a2.u01.cloze.02",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Ich erinnere mich an meinen ersten Tag im ____.",
@@ -16512,7 +19898,7 @@
   },
   {
    "id": "de.a2.u01.cloze.03",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "____ Schüler hatte ich immer gute Noten.",
@@ -16523,7 +19909,7 @@
   },
   {
    "id": "de.a2.u01.cloze.04",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Am ersten Schultag war ich sehr ____.",
@@ -16534,7 +19920,7 @@
   },
   {
    "id": "de.a2.u01.cloze.05",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Ein Professor hat mir geholfen, ein ____ zu bekommen.",
@@ -16545,7 +19931,7 @@
   },
   {
    "id": "de.a2.gram.u02.ex01",
-   "lessonId": "de.a2.u02.l03",
+   "lessonId": "de.a2.u02.l04",
    "unitId": "de.a2.u02",
    "type": "fill_blank",
    "prompt": "Kannst du ___ helfen? (ich)",
@@ -16556,7 +19942,7 @@
   },
   {
    "id": "de.a2.gram.u02.ex02",
-   "lessonId": "de.a2.u02.l03",
+   "lessonId": "de.a2.u02.l04",
    "unitId": "de.a2.u02",
    "type": "fill_blank",
    "prompt": "Ich erinnere ___ an den Urlaub.",
@@ -16567,7 +19953,7 @@
   },
   {
    "id": "de.a2.gram.u02.ex03",
-   "lessonId": "de.a2.u02.l03",
+   "lessonId": "de.a2.u02.l04",
    "unitId": "de.a2.u02",
    "type": "fill_blank",
    "prompt": "Das Buch gehört ___. (er)",
@@ -16578,7 +19964,7 @@
   },
   {
    "id": "de.a2.gram.u02.ex04",
-   "lessonId": "de.a2.u02.l03",
+   "lessonId": "de.a2.u02.l04",
    "unitId": "de.a2.u02",
    "type": "fill_blank",
    "prompt": "Wir streiten ___ nie.",
@@ -16589,7 +19975,7 @@
   },
   {
    "id": "de.a2.u02.cloze.01",
-   "lessonId": "de.a2.u02.l05",
+   "lessonId": "de.a2.u02.l07",
    "unitId": "de.a2.u02",
    "type": "cloze",
    "prompt": "Das ____ hat die Gäste eingeladen, und der Gastgeber hat ihnen gedankt.",
@@ -16600,7 +19986,7 @@
   },
   {
    "id": "de.a2.u02.cloze.02",
-   "lessonId": "de.a2.u02.l05",
+   "lessonId": "de.a2.u02.l07",
    "unitId": "de.a2.u02",
    "type": "cloze",
    "prompt": "Meine Frau ist wütend, weil ich unsere ____ vergessen habe.",
@@ -16611,7 +19997,7 @@
   },
   {
    "id": "de.a2.u02.cloze.03",
-   "lessonId": "de.a2.u02.l05",
+   "lessonId": "de.a2.u02.l07",
    "unitId": "de.a2.u02",
    "type": "cloze",
    "prompt": "Er ist schüchtern, aber er lacht über jeden ____.",
@@ -17139,7 +20525,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex01",
-   "lessonId": "de.a2.u08.l04",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Der Pass ___ Schwester. (my)",
@@ -17150,7 +20536,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex02",
-   "lessonId": "de.a2.u08.l04",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Das Auto ___ Vaters.",
@@ -17161,7 +20547,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex03",
-   "lessonId": "de.a2.u08.l04",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Während ___ Urlaubs war es warm.",
@@ -17172,7 +20558,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex04",
-   "lessonId": "de.a2.u08.l04",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Es hat viel ___. (regnen, perfect)",
@@ -17183,7 +20569,7 @@
   },
   {
    "id": "de.a2.u08.cloze.01",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Ich habe online eine Buchung gemacht, aber die ____ ist nicht gekommen.",
@@ -17194,7 +20580,7 @@
   },
   {
    "id": "de.a2.u08.cloze.02",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Kann ich zwei Plätze in derselben Sitzreihe ____?",
@@ -17205,7 +20591,7 @@
   },
   {
    "id": "de.a2.u08.cloze.03",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Der Fahrkartenschalter ist in der ____, neben dem Fahrkartenautomaten.",
@@ -17216,7 +20602,7 @@
   },
   {
    "id": "de.a2.u08.cloze.04",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Der Abflug war pünktlich, aber die ____ war verspätet.",
@@ -17227,7 +20613,7 @@
   },
   {
    "id": "de.a2.u08.cloze.05",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Die ____ war lang, deshalb habe ich eine Umbuchung verlangt.",
@@ -17238,7 +20624,7 @@
   },
   {
    "id": "de.a2.u08.cloze.06",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l09",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Mein ____ ist klein, aber meine Reisetasche ist schwer.",
@@ -17249,7 +20635,7 @@
   },
   {
    "id": "de.a2.gram.u09.ex01",
-   "lessonId": "de.a2.u09.l04",
+   "lessonId": "de.a2.u09.l06",
    "unitId": "de.a2.u09",
    "type": "fill_blank",
    "prompt": "mit dem ___ Gemüse (frisch)",
@@ -17260,7 +20646,7 @@
   },
   {
    "id": "de.a2.gram.u09.ex02",
-   "lessonId": "de.a2.u09.l04",
+   "lessonId": "de.a2.u09.l06",
    "unitId": "de.a2.u09",
    "type": "fill_blank",
    "prompt": "in einem ___ Restaurant (klein)",
@@ -17271,7 +20657,7 @@
   },
   {
    "id": "de.a2.gram.u09.ex03",
-   "lessonId": "de.a2.u09.l04",
+   "lessonId": "de.a2.u09.l06",
    "unitId": "de.a2.u09",
    "type": "fill_blank",
    "prompt": "Möchtest du etwas ___? (süß)",
@@ -17282,7 +20668,7 @@
   },
   {
    "id": "de.a2.gram.u09.ex04",
-   "lessonId": "de.a2.u09.l04",
+   "lessonId": "de.a2.u09.l06",
    "unitId": "de.a2.u09",
    "type": "fill_blank",
    "prompt": "Ich habe ___ gegessen. (nothing)",
@@ -17293,7 +20679,7 @@
   },
   {
    "id": "de.a2.u09.cloze.01",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Möchtest du ____ Süßes?",
@@ -17304,7 +20690,7 @@
   },
   {
    "id": "de.a2.u09.cloze.02",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Das ____ kommt mit einer Beilage und einer Nachspeise.",
@@ -17315,7 +20701,7 @@
   },
   {
    "id": "de.a2.u09.cloze.03",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Ich habe das Rezept befolgt, aber eine ____ hat gefehlt.",
@@ -17326,7 +20712,7 @@
   },
   {
    "id": "de.a2.u09.cloze.04",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Der Teig braucht mehr ____, bevor er in den Backofen kommt.",
@@ -17337,7 +20723,7 @@
   },
   {
    "id": "de.a2.u09.cloze.05",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Brat die Zwiebeln in der ____ und rühr sie gut um.",
@@ -17348,7 +20734,7 @@
   },
   {
    "id": "de.a2.u09.cloze.06",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Die Suppe ist zu salzig und ein bisschen ____.",
@@ -17359,7 +20745,7 @@
   },
   {
    "id": "de.a2.u09.cloze.07",
-   "lessonId": "de.a2.u09.l06",
+   "lessonId": "de.a2.u09.l09",
    "unitId": "de.a2.u09",
    "type": "cloze",
    "prompt": "Dieses ____ ist bitter, aber der Braten ist lecker.",
@@ -17370,7 +20756,7 @@
   },
   {
    "id": "de.a2.gram.u10.ex01",
-   "lessonId": "de.a2.u10.l05",
+   "lessonId": "de.a2.u10.l06",
    "unitId": "de.a2.u10",
    "type": "fill_blank",
    "prompt": "Wissen Sie, ___ das Amt offen ist?",
@@ -17381,7 +20767,7 @@
   },
   {
    "id": "de.a2.gram.u10.ex02",
-   "lessonId": "de.a2.u10.l05",
+   "lessonId": "de.a2.u10.l06",
    "unitId": "de.a2.u10",
    "type": "fill_blank",
    "prompt": "Ich weiß nicht, wo ich warten ___.",
@@ -17392,7 +20778,7 @@
   },
   {
    "id": "de.a2.gram.u10.ex03",
-   "lessonId": "de.a2.u10.l05",
+   "lessonId": "de.a2.u10.l06",
    "unitId": "de.a2.u10",
    "type": "fill_blank",
    "prompt": "Das Formular ___ hier unterschrieben.",
@@ -17403,7 +20789,7 @@
   },
   {
    "id": "de.a2.gram.u10.ex04",
-   "lessonId": "de.a2.u10.l05",
+   "lessonId": "de.a2.u10.l06",
    "unitId": "de.a2.u10",
    "type": "fill_blank",
    "prompt": "Bitte füllen Sie das Formular ___.",
@@ -17414,7 +20800,7 @@
   },
   {
    "id": "de.a2.u10.cloze.01",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Bitte füllen Sie das ____ aus.",
@@ -17425,7 +20811,7 @@
   },
   {
    "id": "de.a2.u10.cloze.02",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Können Sie mir sagen, ob das ____ geöffnet ist?",
@@ -17436,7 +20822,7 @@
   },
   {
    "id": "de.a2.u10.cloze.03",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Das ____ wird hier unterschrieben.",
@@ -17447,7 +20833,7 @@
   },
   {
    "id": "de.a2.u10.cloze.04",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Ich bin zur ____ gegangen, habe eine Wartenummer gezogen und in der Warteschlange gewartet.",
@@ -17458,7 +20844,7 @@
   },
   {
    "id": "de.a2.u10.cloze.05",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Füll das ____ aus und unterschreib es am Schalter.",
@@ -17469,7 +20855,7 @@
   },
   {
    "id": "de.a2.u10.cloze.06",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Du musst eine Kopie deines Personalausweises als Nachweis ____.",
@@ -17480,7 +20866,7 @@
   },
   {
    "id": "de.a2.u10.cloze.07",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Meine ____ ist bis März gültig, und die Verlängerung kostet eine Gebühr.",
@@ -17491,7 +20877,7 @@
   },
   {
    "id": "de.a2.u10.cloze.08",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Die Frist ist am Freitag, und die ____ beträgt sechs Wochen.",
@@ -17502,7 +20888,7 @@
   },
   {
    "id": "de.a2.u10.cloze.09",
-   "lessonId": "de.a2.u10.l07",
+   "lessonId": "de.a2.u10.l09",
    "unitId": "de.a2.u10",
    "type": "cloze",
    "prompt": "Die ____ kam mit einem Bescheid, deshalb habe ich Widerspruch eingelegt.",
@@ -17513,7 +20899,7 @@
   },
   {
    "id": "de.a2.gram.u11.ex01",
-   "lessonId": "de.a2.u11.l07",
+   "lessonId": "de.a2.u11.l10",
    "unitId": "de.a2.u11",
    "type": "fill_blank",
    "prompt": "Mein Geburtstag ist am ___ Mai. (3.)",
@@ -17524,7 +20910,7 @@
   },
   {
    "id": "de.a2.gram.u11.ex02",
-   "lessonId": "de.a2.u11.l07",
+   "lessonId": "de.a2.u11.l10",
    "unitId": "de.a2.u11",
    "type": "fill_blank",
    "prompt": "___ ich zwanzig war, ...",
@@ -17535,7 +20921,7 @@
   },
   {
    "id": "de.a2.gram.u11.ex03",
-   "lessonId": "de.a2.u11.l07",
+   "lessonId": "de.a2.u11.l10",
    "unitId": "de.a2.u11",
    "type": "fill_blank",
    "prompt": "___ ich Geburtstag habe, feiere ich.",
@@ -17546,7 +20932,7 @@
   },
   {
    "id": "de.a2.gram.u11.ex04",
-   "lessonId": "de.a2.u11.l07",
+   "lessonId": "de.a2.u11.l10",
    "unitId": "de.a2.u11",
    "type": "fill_blank",
    "prompt": "Heute ist der ___ Juni. (1.)",
@@ -17557,7 +20943,7 @@
   },
   {
    "id": "de.a2.u11.cloze.01",
-   "lessonId": "de.a2.u11.l09",
+   "lessonId": "de.a2.u11.l12",
    "unitId": "de.a2.u11",
    "type": "cloze",
    "prompt": "Mein ____ ist im Besprechungsraum, und die Schicht beginnt um acht.",
@@ -17568,7 +20954,7 @@
   },
   {
    "id": "de.a2.u11.cloze.02",
-   "lessonId": "de.a2.u11.l09",
+   "lessonId": "de.a2.u11.l12",
    "unitId": "de.a2.u11",
    "type": "cloze",
    "prompt": "Nach der ____ habe ich eine Beförderung und einen neuen Vertrag bekommen.",
@@ -17579,7 +20965,7 @@
   },
   {
    "id": "de.a2.u11.cloze.03",
-   "lessonId": "de.a2.u11.l09",
+   "lessonId": "de.a2.u11.l12",
    "unitId": "de.a2.u11",
    "type": "cloze",
    "prompt": "Ich habe den Artikel zurückgegeben und eine Rückerstattung verlangt, aber die ____ war abgelaufen.",
@@ -17590,7 +20976,7 @@
   },
   {
    "id": "de.a2.u11.cloze.04",
-   "lessonId": "de.a2.u11.l09",
+   "lessonId": "de.a2.u11.l12",
    "unitId": "de.a2.u11",
    "type": "cloze",
    "prompt": "Ich habe einen ____ wegen Fieber, Husten und Kopfschmerzen.",

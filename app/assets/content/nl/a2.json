@@ -64,7 +64,8 @@
     "nl.a2.u01.l04",
     "nl.a2.u01.l05",
     "nl.a2.u01.l06",
-    "nl.a2.u01.l07"
+    "nl.a2.u01.l07",
+    "nl.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -106,7 +107,9 @@
     "nl.a2.u02.l02",
     "nl.a2.u02.l03",
     "nl.a2.u02.l04",
-    "nl.a2.u02.l05"
+    "nl.a2.u02.l05",
+    "nl.a2.u02.l06",
+    "nl.a2.u02.l07"
    ],
    "sharedUnitId": "u.a2.02",
    "exerciseIds": [
@@ -117,7 +120,8 @@
     "nl.a2.u02.cloze.01",
     "nl.a2.u02.cloze.02",
     "nl.a2.u02.cloze.03",
-    "nl.a2.u02.cloze.04"
+    "nl.a2.u02.cloze.04",
+    "nl.a2.u02.cloze.05"
    ],
    "recycleFrom": [
     "nl.a2.u01"
@@ -387,7 +391,10 @@
     "nl.a2.u08.l03",
     "nl.a2.u08.l04",
     "nl.a2.u08.l05",
-    "nl.a2.u08.l06"
+    "nl.a2.u08.l06",
+    "nl.a2.u08.l07",
+    "nl.a2.u08.l08",
+    "nl.a2.u08.l09"
    ],
    "sharedUnitId": "u.a2.08",
    "exerciseIds": [
@@ -435,7 +442,10 @@
     "nl.a2.u09.l03",
     "nl.a2.u09.l04",
     "nl.a2.u09.l05",
-    "nl.a2.u09.l06"
+    "nl.a2.u09.l06",
+    "nl.a2.u09.l07",
+    "nl.a2.u09.l08",
+    "nl.a2.u09.l09"
    ],
    "sharedUnitId": "u.a2.09",
    "exerciseIds": [
@@ -485,7 +495,9 @@
     "nl.a2.u10.l04",
     "nl.a2.u10.l05",
     "nl.a2.u10.l06",
-    "nl.a2.u10.l07"
+    "nl.a2.u10.l07",
+    "nl.a2.u10.l08",
+    "nl.a2.u10.l09"
    ],
    "sharedUnitId": "u.a2.10",
    "exerciseIds": [
@@ -539,7 +551,10 @@
     "nl.a2.u11.l06",
     "nl.a2.u11.l07",
     "nl.a2.u11.l08",
-    "nl.a2.u11.l09"
+    "nl.a2.u11.l09",
+    "nl.a2.u11.l10",
+    "nl.a2.u11.l11",
+    "nl.a2.u11.l12"
    ],
    "sharedUnitId": "u.a2.11",
    "exerciseIds": [
@@ -550,7 +565,8 @@
     "nl.a2.u11.cloze.01",
     "nl.a2.u11.cloze.02",
     "nl.a2.u11.cloze.03",
-    "nl.a2.u11.cloze.04"
+    "nl.a2.u11.cloze.04",
+    "nl.a2.u11.cloze.05"
    ],
    "recycleFrom": [
     "nl.a2.u08",
@@ -612,7 +628,9 @@
     "nl.a2.vocab.professor",
     "nl.a2.vocab.uitdaging",
     "nl.a2.vocab.dienst",
-    "nl.a2.vocab.scheiding"
+    "nl.a2.vocab.scheiding",
+    "nl.a2.vocab.familielid",
+    "nl.a2.vocab.zwanger"
    ]
   },
   {
@@ -625,8 +643,6 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
-    "nl.a2.vocab.familielid",
-    "nl.a2.vocab.zwanger",
     "nl.a2.vocab.opvoeden",
     "nl.a2.vocab.herinnering",
     "nl.a2.vocab.moment",
@@ -640,7 +656,11 @@
     "nl.a2.vocab.inkomen",
     "nl.a2.vocab.dagboek",
     "nl.a2.vocab.mijlpaal",
-    "nl.a2.vocab.keerpunt"
+    "nl.a2.vocab.keerpunt",
+    "nl.a2.vocab.afkomst",
+    "nl.a2.vocab.erven",
+    "nl.a2.vocab.testament",
+    "nl.a2.vocab.weduwe"
    ]
   },
   {
@@ -653,10 +673,6 @@
     "ar": "قصة حياتي: كلمات 3"
    },
    "items": [
-    "nl.a2.vocab.afkomst",
-    "nl.a2.vocab.erven",
-    "nl.a2.vocab.testament",
-    "nl.a2.vocab.weduwe",
     "nl.a2.vocab.tweeling",
     "nl.a2.vocab.leerling",
     "nl.a2.vocab.geboortestad",
@@ -669,13 +685,48 @@
     "nl.a2.vocab.kans",
     "nl.a2.vocab.oud_worden",
     "nl.a2.vocab.zich_vestigen",
-    "nl.a2.vocab.semester"
+    "nl.a2.vocab.semester",
+    "nl.a2.vocab.basisschool",
+    "nl.a2.vocab.middelbare_school",
+    "nl.a2.vocab.speeltuin",
+    "nl.a2.vocab.speelgoed",
+    "nl.a2.vocab.verwanten"
    ]
   },
   {
    "id": "nl.a2.u01.l04",
    "unitId": "nl.a2.u01",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
+    "nl.a2.vocab.grootouders",
+    "nl.a2.vocab.platteland",
+    "nl.a2.vocab.stadsleven",
+    "nl.a2.vocab.streng",
+    "nl.a2.vocab.geduldig",
+    "nl.a2.vocab.moedig",
+    "nl.a2.vocab.extravert",
+    "nl.a2.vocab.koppig",
+    "nl.a2.vocab.vrijgevig",
+    "nl.a2.vocab.loyaal",
+    "nl.a2.vocab.gevoel_voor_humor",
+    "nl.a2.vocab.kalmeren",
+    "nl.a2.vocab.schaamte",
+    "nl.a2.vocab.moed",
+    "nl.a2.vocab.vriendelijkheid",
+    "nl.a2.vocab.houding",
+    "nl.a2.vocab.karakter",
+    "nl.a2.vocab.gewoonte"
+   ]
+  },
+  {
+   "id": "nl.a2.u01.l05",
+   "unitId": "nl.a2.u01",
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect with zijn; was and had",
@@ -691,9 +742,9 @@
    ]
   },
   {
-   "id": "nl.a2.u01.l05",
+   "id": "nl.a2.u01.l06",
    "unitId": "nl.a2.u01",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -713,9 +764,9 @@
    ]
   },
   {
-   "id": "nl.a2.u01.l06",
+   "id": "nl.a2.u01.l07",
    "unitId": "nl.a2.u01",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -725,9 +776,9 @@
    "textId": "nl.a2.text.biography"
   },
   {
-   "id": "nl.a2.u01.l07",
+   "id": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -782,7 +833,30 @@
     "nl.a2.vocab.kans",
     "nl.a2.vocab.oud_worden",
     "nl.a2.vocab.zich_vestigen",
-    "nl.a2.vocab.semester"
+    "nl.a2.vocab.semester",
+    "nl.a2.vocab.basisschool",
+    "nl.a2.vocab.middelbare_school",
+    "nl.a2.vocab.speeltuin",
+    "nl.a2.vocab.speelgoed",
+    "nl.a2.vocab.verwanten",
+    "nl.a2.vocab.grootouders",
+    "nl.a2.vocab.platteland",
+    "nl.a2.vocab.stadsleven",
+    "nl.a2.vocab.streng",
+    "nl.a2.vocab.geduldig",
+    "nl.a2.vocab.moedig",
+    "nl.a2.vocab.extravert",
+    "nl.a2.vocab.koppig",
+    "nl.a2.vocab.vrijgevig",
+    "nl.a2.vocab.loyaal",
+    "nl.a2.vocab.gevoel_voor_humor",
+    "nl.a2.vocab.kalmeren",
+    "nl.a2.vocab.schaamte",
+    "nl.a2.vocab.moed",
+    "nl.a2.vocab.vriendelijkheid",
+    "nl.a2.vocab.houding",
+    "nl.a2.vocab.karakter",
+    "nl.a2.vocab.gewoonte"
    ]
   },
   {
@@ -807,8 +881,7 @@
     "nl.a2.vocab.stel",
     "nl.a2.vocab.partner",
     "nl.a2.vocab.echtgenoot",
-    "nl.a2.vocab.echtgenote",
-    "nl.a2.vocab.blijven_slapen"
+    "nl.a2.vocab.echtgenote"
    ]
   },
   {
@@ -821,6 +894,7 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.blijven_slapen",
     "nl.a2.vocab.lachen",
     "nl.a2.vocab.sms_en",
     "nl.a2.vocab.beloven",
@@ -832,16 +906,39 @@
     "nl.a2.vocab.contact",
     "nl.a2.vocab.afspraakje",
     "nl.a2.vocab.ruzie",
-    "nl.a2.vocab.steunen",
-    "nl.a2.vocab.lenen",
-    "nl.a2.vocab.uitlenen",
-    "nl.a2.vocab.afspreken"
+    "nl.a2.vocab.steunen"
    ]
   },
   {
    "id": "nl.a2.u02.l03",
    "unitId": "nl.a2.u02",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Friends and relationships: words 3",
+    "ar": "الأصدقاء والعلاقات: كلمات 3"
+   },
+   "items": [
+    "nl.a2.vocab.lenen",
+    "nl.a2.vocab.uitlenen",
+    "nl.a2.vocab.afspreken",
+    "nl.a2.vocab.goedmaken",
+    "nl.a2.vocab.goed_kunnen_vinden",
+    "nl.a2.vocab.verliefd_worden",
+    "nl.a2.vocab.uit_elkaar_gaan",
+    "nl.a2.vocab.contact_houden",
+    "nl.a2.vocab.voorstellen",
+    "nl.a2.vocab.vriendengroepje",
+    "nl.a2.vocab.afstand",
+    "nl.a2.vocab.gunst",
+    "nl.a2.vocab.om_iemand_geven",
+    "nl.a2.vocab.bevriend_met_de_buren"
+   ]
+  },
+  {
+   "id": "nl.a2.u02.l04",
+   "unitId": "nl.a2.u02",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Reflexive verbs and separable invite",
@@ -857,9 +954,9 @@
    ]
   },
   {
-   "id": "nl.a2.u02.l04",
+   "id": "nl.a2.u02.l05",
    "unitId": "nl.a2.u02",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: friends and relationships",
@@ -879,9 +976,21 @@
    ]
   },
   {
-   "id": "nl.a2.u02.l05",
+   "id": "nl.a2.u02.l06",
    "unitId": "nl.a2.u02",
-   "order": 5,
+   "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Friends and relationships",
+    "ar": "قراءة: الأصدقاء والعلاقات"
+   },
+   "items": [],
+   "textId": "nl.a2.text.my_best_friend"
+  },
+  {
+   "id": "nl.a2.u02.l07",
+   "unitId": "nl.a2.u02",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -916,7 +1025,18 @@
     "nl.a2.vocab.steunen",
     "nl.a2.vocab.lenen",
     "nl.a2.vocab.uitlenen",
-    "nl.a2.vocab.afspreken"
+    "nl.a2.vocab.afspreken",
+    "nl.a2.vocab.goedmaken",
+    "nl.a2.vocab.goed_kunnen_vinden",
+    "nl.a2.vocab.verliefd_worden",
+    "nl.a2.vocab.uit_elkaar_gaan",
+    "nl.a2.vocab.contact_houden",
+    "nl.a2.vocab.voorstellen",
+    "nl.a2.vocab.vriendengroepje",
+    "nl.a2.vocab.afstand",
+    "nl.a2.vocab.gunst",
+    "nl.a2.vocab.om_iemand_geven",
+    "nl.a2.vocab.bevriend_met_de_buren"
    ]
   },
   {
@@ -1748,8 +1868,7 @@
     "nl.a2.vocab.veerboot",
     "nl.a2.vocab.cruise",
     "nl.a2.vocab.stoelrij",
-    "nl.a2.vocab.inchecken",
-    "nl.a2.vocab.veiligheidscontrole"
+    "nl.a2.vocab.inchecken"
    ]
   },
   {
@@ -1762,6 +1881,7 @@
     "ar": "السفر والإجازات: كلمات 3"
    },
    "items": [
+    "nl.a2.vocab.veiligheidscontrole",
     "nl.a2.vocab.gate",
     "nl.a2.vocab.gangplaats",
     "nl.a2.vocab.raamplaats",
@@ -1776,15 +1896,69 @@
     "nl.a2.vocab.badpak",
     "nl.a2.vocab.badjas",
     "nl.a2.vocab.reisprogramma",
-    "nl.a2.vocab.toeristeninfo",
-    "nl.a2.vocab.vermiste_bagage",
-    "nl.a2.vocab.vliegtuig_missen"
+    "nl.a2.vocab.toeristeninfo"
    ]
   },
   {
    "id": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 4",
+    "ar": "السفر والإجازات: كلمات 4"
+   },
+   "items": [
+    "nl.a2.vocab.vermiste_bagage",
+    "nl.a2.vocab.vliegtuig_missen",
+    "nl.a2.vocab.deurbel",
+    "nl.a2.vocab.postcode",
+    "nl.a2.vocab.wachtlijst",
+    "nl.a2.vocab.postzegel",
+    "nl.a2.vocab.envelop",
+    "nl.a2.vocab.pakket",
+    "nl.a2.vocab.muis",
+    "nl.a2.vocab.afstandsbediening",
+    "nl.a2.vocab.strijkijzer",
+    "nl.a2.vocab.waterkoker",
+    "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.vriezer",
+    "nl.a2.vocab.vaatwasser",
+    "nl.a2.vocab.kraan"
+   ]
+  },
+  {
+   "id": "nl.a2.u08.l05",
+   "unitId": "nl.a2.u08",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and holidays: words 5",
+    "ar": "السفر والإجازات: كلمات 5"
+   },
+   "items": [
+    "nl.a2.vocab.gootsteen",
+    "nl.a2.vocab.kleerhanger",
+    "nl.a2.vocab.la",
+    "nl.a2.vocab.bezem",
+    "nl.a2.vocab.emmer",
+    "nl.a2.vocab.ladder",
+    "nl.a2.vocab.spijker",
+    "nl.a2.vocab.hamer",
+    "nl.a2.vocab.schroevendraaier",
+    "nl.a2.vocab.gereedschapskist",
+    "nl.a2.vocab.plakband",
+    "nl.a2.vocab.lijm",
+    "nl.a2.vocab.touw",
+    "nl.a2.vocab.deurklink",
+    "nl.a2.vocab.balustrade",
+    "nl.a2.vocab.deurmat"
+   ]
+  },
+  {
+   "id": "nl.a2.u08.l06",
+   "unitId": "nl.a2.u08",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "van for belonging and tijdens",
@@ -1800,9 +1974,9 @@
    ]
   },
   {
-   "id": "nl.a2.u08.l05",
+   "id": "nl.a2.u08.l07",
    "unitId": "nl.a2.u08",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: travel and holidays",
@@ -1822,9 +1996,21 @@
    ]
   },
   {
-   "id": "nl.a2.u08.l06",
+   "id": "nl.a2.u08.l08",
    "unitId": "nl.a2.u08",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Travel and holidays",
+    "ar": "قراءة: السفر والإجازات"
+   },
+   "items": [],
+   "textId": "nl.a2.text.my_flat"
+  },
+  {
+   "id": "nl.a2.u08.l09",
+   "unitId": "nl.a2.u08",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -1880,7 +2066,37 @@
     "nl.a2.vocab.reisprogramma",
     "nl.a2.vocab.toeristeninfo",
     "nl.a2.vocab.vermiste_bagage",
-    "nl.a2.vocab.vliegtuig_missen"
+    "nl.a2.vocab.vliegtuig_missen",
+    "nl.a2.vocab.deurbel",
+    "nl.a2.vocab.postcode",
+    "nl.a2.vocab.wachtlijst",
+    "nl.a2.vocab.postzegel",
+    "nl.a2.vocab.envelop",
+    "nl.a2.vocab.pakket",
+    "nl.a2.vocab.muis",
+    "nl.a2.vocab.afstandsbediening",
+    "nl.a2.vocab.strijkijzer",
+    "nl.a2.vocab.waterkoker",
+    "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.vriezer",
+    "nl.a2.vocab.vaatwasser",
+    "nl.a2.vocab.kraan",
+    "nl.a2.vocab.gootsteen",
+    "nl.a2.vocab.kleerhanger",
+    "nl.a2.vocab.la",
+    "nl.a2.vocab.bezem",
+    "nl.a2.vocab.emmer",
+    "nl.a2.vocab.ladder",
+    "nl.a2.vocab.spijker",
+    "nl.a2.vocab.hamer",
+    "nl.a2.vocab.schroevendraaier",
+    "nl.a2.vocab.gereedschapskist",
+    "nl.a2.vocab.plakband",
+    "nl.a2.vocab.lijm",
+    "nl.a2.vocab.touw",
+    "nl.a2.vocab.deurklink",
+    "nl.a2.vocab.balustrade",
+    "nl.a2.vocab.deurmat"
    ]
   },
   {
@@ -1906,9 +2122,7 @@
     "nl.a2.vocab.deeg",
     "nl.a2.vocab.kookpot",
     "nl.a2.vocab.koekenpan",
-    "nl.a2.vocab.zuur",
-    "nl.a2.vocab.bitter",
-    "nl.a2.vocab.rijp"
+    "nl.a2.vocab.zuur"
    ]
   },
   {
@@ -1921,6 +2135,8 @@
     "ar": "ثقافة الأكل: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.bitter",
+    "nl.a2.vocab.rijp",
     "nl.a2.vocab.rauw",
     "nl.a2.vocab.braadstuk",
     "nl.a2.vocab.eenpansmaaltijd",
@@ -1933,11 +2149,7 @@
     "nl.a2.vocab.feestmaal",
     "nl.a2.vocab.gastvrijheid",
     "nl.a2.vocab.gebruik",
-    "nl.a2.vocab.vasten",
-    "nl.a2.vocab.cadeaupapier",
-    "nl.a2.vocab.kaars",
-    "nl.a2.vocab.gebak",
-    "nl.a2.vocab.olijfolie"
+    "nl.a2.vocab.vasten"
    ]
   },
   {
@@ -1950,6 +2162,10 @@
     "ar": "ثقافة الأكل: كلمات 3"
    },
    "items": [
+    "nl.a2.vocab.cadeaupapier",
+    "nl.a2.vocab.kaars",
+    "nl.a2.vocab.gebak",
+    "nl.a2.vocab.olijfolie",
     "nl.a2.vocab.knoflook",
     "nl.a2.vocab.lente_ui",
     "nl.a2.vocab.kikkererwten",
@@ -1960,19 +2176,67 @@
     "nl.a2.vocab.platbrood",
     "nl.a2.vocab.zoet_gerecht",
     "nl.a2.vocab.eetlust",
-    "nl.a2.vocab.biologisch",
-    "nl.a2.vocab.zelfgemaakt",
-    "nl.a2.vocab.bestek",
-    "nl.a2.vocab.roeren",
-    "nl.a2.vocab.hakken",
-    "nl.a2.vocab.schillen",
-    "nl.a2.vocab.gram"
+    "nl.a2.vocab.biologisch"
    ]
   },
   {
    "id": "nl.a2.u09.l04",
    "unitId": "nl.a2.u09",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 4",
+    "ar": "ثقافة الأكل: كلمات 4"
+   },
+   "items": [
+    "nl.a2.vocab.zelfgemaakt",
+    "nl.a2.vocab.bestek",
+    "nl.a2.vocab.roeren",
+    "nl.a2.vocab.hakken",
+    "nl.a2.vocab.schillen",
+    "nl.a2.vocab.gram",
+    "nl.a2.vocab.barbecue",
+    "nl.a2.vocab.picknick",
+    "nl.a2.vocab.buffet",
+    "nl.a2.vocab.tafelreservering",
+    "nl.a2.vocab.afhaaleten",
+    "nl.a2.vocab.bezorgdienst",
+    "nl.a2.vocab.snack",
+    "nl.a2.vocab.kantine",
+    "nl.a2.vocab.kraanwater"
+   ]
+  },
+  {
+   "id": "nl.a2.u09.l05",
+   "unitId": "nl.a2.u09",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Food culture: words 5",
+    "ar": "ثقافة الأكل: كلمات 5"
+   },
+   "items": [
+    "nl.a2.vocab.frisdrank",
+    "nl.a2.vocab.kruiden",
+    "nl.a2.vocab.mengen",
+    "nl.a2.vocab.schenken",
+    "nl.a2.vocab.wegen",
+    "nl.a2.vocab.kruiden_2",
+    "nl.a2.vocab.zeef",
+    "nl.a2.vocab.garde",
+    "nl.a2.vocab.pollepel",
+    "nl.a2.vocab.deksel",
+    "nl.a2.vocab.geur",
+    "nl.a2.vocab.gezamenlijke_maaltijd",
+    "nl.a2.vocab.voedselverspilling",
+    "nl.a2.vocab.marktdag",
+    "nl.a2.vocab.verse_brood"
+   ]
+  },
+  {
+   "id": "nl.a2.u09.l06",
+   "unitId": "nl.a2.u09",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "iets + -s, niets, smaken",
@@ -1988,9 +2252,9 @@
    ]
   },
   {
-   "id": "nl.a2.u09.l05",
+   "id": "nl.a2.u09.l07",
    "unitId": "nl.a2.u09",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: food culture",
@@ -2010,9 +2274,21 @@
    ]
   },
   {
-   "id": "nl.a2.u09.l06",
+   "id": "nl.a2.u09.l08",
    "unitId": "nl.a2.u09",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Food culture",
+    "ar": "قراءة: ثقافة الأكل"
+   },
+   "items": [],
+   "textId": "nl.a2.text.cooking_at_home"
+  },
+  {
+   "id": "nl.a2.u09.l09",
+   "unitId": "nl.a2.u09",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2068,7 +2344,31 @@
     "nl.a2.vocab.roeren",
     "nl.a2.vocab.hakken",
     "nl.a2.vocab.schillen",
-    "nl.a2.vocab.gram"
+    "nl.a2.vocab.gram",
+    "nl.a2.vocab.barbecue",
+    "nl.a2.vocab.picknick",
+    "nl.a2.vocab.buffet",
+    "nl.a2.vocab.tafelreservering",
+    "nl.a2.vocab.afhaaleten",
+    "nl.a2.vocab.bezorgdienst",
+    "nl.a2.vocab.snack",
+    "nl.a2.vocab.kantine",
+    "nl.a2.vocab.kraanwater",
+    "nl.a2.vocab.frisdrank",
+    "nl.a2.vocab.kruiden",
+    "nl.a2.vocab.mengen",
+    "nl.a2.vocab.schenken",
+    "nl.a2.vocab.wegen",
+    "nl.a2.vocab.kruiden_2",
+    "nl.a2.vocab.zeef",
+    "nl.a2.vocab.garde",
+    "nl.a2.vocab.pollepel",
+    "nl.a2.vocab.deksel",
+    "nl.a2.vocab.geur",
+    "nl.a2.vocab.gezamenlijke_maaltijd",
+    "nl.a2.vocab.voedselverspilling",
+    "nl.a2.vocab.marktdag",
+    "nl.a2.vocab.verse_brood"
    ]
   },
   {
@@ -2096,8 +2396,7 @@
     "nl.a2.vocab.afwijzing",
     "nl.a2.vocab.beschikking",
     "nl.a2.vocab.bezwaar",
-    "nl.a2.vocab.boete",
-    "nl.a2.vocab.politiebureau"
+    "nl.a2.vocab.boete"
    ]
   },
   {
@@ -2110,6 +2409,7 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.politiebureau",
     "nl.a2.vocab.ambtenaar",
     "nl.a2.vocab.aangeven",
     "nl.a2.vocab.diefstal",
@@ -2125,8 +2425,7 @@
     "nl.a2.vocab.snelheidsovertreding",
     "nl.a2.vocab.alarmnummer",
     "nl.a2.vocab.brandweer",
-    "nl.a2.vocab.toestemming",
-    "nl.a2.vocab.verbod"
+    "nl.a2.vocab.toestemming"
    ]
   },
   {
@@ -2139,6 +2438,7 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 3"
    },
    "items": [
+    "nl.a2.vocab.verbod",
     "nl.a2.vocab.voorschrift",
     "nl.a2.vocab.kleine_lettertjes",
     "nl.a2.vocab.beedigde_vertaling",
@@ -2153,9 +2453,7 @@
     "nl.a2.vocab.afspraak_bij_de_instantie",
     "nl.a2.vocab.formulierveld",
     "nl.a2.vocab.dossier",
-    "nl.a2.vocab.stempel",
-    "nl.a2.vocab.inwoner",
-    "nl.a2.vocab.toeslag"
+    "nl.a2.vocab.stempel"
    ]
   },
   {
@@ -2168,6 +2466,8 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 4"
    },
    "items": [
+    "nl.a2.vocab.inwoner",
+    "nl.a2.vocab.toeslag",
     "nl.a2.vocab.arbeidsbureau",
     "nl.a2.vocab.bijstand",
     "nl.a2.vocab.kinderbijslag",
@@ -2182,15 +2482,42 @@
     "nl.a2.vocab.ombudsdienst",
     "nl.a2.vocab.dossiernummer",
     "nl.a2.vocab.openingstijden_van_de_instantie",
-    "nl.a2.vocab.identiteitscontrole",
-    "nl.a2.vocab.volmacht",
-    "nl.a2.vocab.notaris"
+    "nl.a2.vocab.identiteitscontrole"
    ]
   },
   {
    "id": "nl.a2.u10.l05",
    "unitId": "nl.a2.u10",
    "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Services and authorities: words 5",
+    "ar": "الخدمات والجهات الرسمية: كلمات 5"
+   },
+   "items": [
+    "nl.a2.vocab.volmacht",
+    "nl.a2.vocab.notaris",
+    "nl.a2.vocab.gemeenschap",
+    "nl.a2.vocab.rechten",
+    "nl.a2.vocab.goede_doel",
+    "nl.a2.vocab.vrijwilliger",
+    "nl.a2.vocab.openbaar",
+    "nl.a2.vocab.prive",
+    "nl.a2.vocab.veiligheid",
+    "nl.a2.vocab.veiligheid_op_het_werk",
+    "nl.a2.vocab.plastic",
+    "nl.a2.vocab.website",
+    "nl.a2.vocab.link",
+    "nl.a2.vocab.online",
+    "nl.a2.vocab.buitenlands",
+    "nl.a2.vocab.munteenheid",
+    "nl.a2.vocab.wisselkoers"
+   ]
+  },
+  {
+   "id": "nl.a2.u10.l06",
+   "unitId": "nl.a2.u10",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "of in indirect questions; passive with worden",
@@ -2206,9 +2533,9 @@
    ]
   },
   {
-   "id": "nl.a2.u10.l06",
+   "id": "nl.a2.u10.l07",
    "unitId": "nl.a2.u10",
-   "order": 6,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: services and authorities",
@@ -2228,9 +2555,21 @@
    ]
   },
   {
-   "id": "nl.a2.u10.l07",
+   "id": "nl.a2.u10.l08",
    "unitId": "nl.a2.u10",
-   "order": 7,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Services and authorities",
+    "ar": "قراءة: الخدمات والجهات الرسمية"
+   },
+   "items": [],
+   "textId": "nl.a2.text.at_the_office"
+  },
+  {
+   "id": "nl.a2.u10.l09",
+   "unitId": "nl.a2.u10",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 10 review",
@@ -2304,7 +2643,22 @@
     "nl.a2.vocab.openingstijden_van_de_instantie",
     "nl.a2.vocab.identiteitscontrole",
     "nl.a2.vocab.volmacht",
-    "nl.a2.vocab.notaris"
+    "nl.a2.vocab.notaris",
+    "nl.a2.vocab.gemeenschap",
+    "nl.a2.vocab.rechten",
+    "nl.a2.vocab.goede_doel",
+    "nl.a2.vocab.vrijwilliger",
+    "nl.a2.vocab.openbaar",
+    "nl.a2.vocab.prive",
+    "nl.a2.vocab.veiligheid",
+    "nl.a2.vocab.veiligheid_op_het_werk",
+    "nl.a2.vocab.plastic",
+    "nl.a2.vocab.website",
+    "nl.a2.vocab.link",
+    "nl.a2.vocab.online",
+    "nl.a2.vocab.buitenlands",
+    "nl.a2.vocab.munteenheid",
+    "nl.a2.vocab.wisselkoers"
    ]
   },
   {
@@ -2388,8 +2742,7 @@
     "nl.a2.vocab.reuenie",
     "nl.a2.vocab.aandenken",
     "nl.a2.vocab.vuurwerkshow",
-    "nl.a2.vocab.stoet",
-    "nl.a2.vocab.straatfeest"
+    "nl.a2.vocab.stoet"
    ]
   },
   {
@@ -2402,6 +2755,7 @@
     "ar": "الاحتفالات والعادات: كلمات 4"
    },
    "items": [
+    "nl.a2.vocab.straatfeest",
     "nl.a2.vocab.toegangsbewijs",
     "nl.a2.vocab.korte_toespraakje",
     "nl.a2.vocab.applaus",
@@ -2416,8 +2770,7 @@
     "nl.a2.vocab.familie_bezoeken",
     "nl.a2.vocab.zegen",
     "nl.a2.vocab.gelukwens",
-    "nl.a2.vocab.bureau",
-    "nl.a2.vocab.vergaderruimte"
+    "nl.a2.vocab.bureau"
    ]
   },
   {
@@ -2430,6 +2783,7 @@
     "ar": "الاحتفالات والعادات: كلمات 5"
    },
    "items": [
+    "nl.a2.vocab.vergaderruimte",
     "nl.a2.vocab.training",
     "nl.a2.vocab.ontslag",
     "nl.a2.vocab.bestelnummer",
@@ -2459,7 +2813,6 @@
    },
    "items": [
     "nl.a2.vocab.doel",
-    "nl.a2.vocab.voorstellen",
     "nl.a2.vocab.herinneren",
     "nl.a2.vocab.krantenartikel",
     "nl.a2.vocab.bijlage",
@@ -2481,6 +2834,91 @@
    "id": "nl.a2.u11.l07",
    "unitId": "nl.a2.u11",
    "order": 7,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 7",
+    "ar": "الاحتفالات والعادات: كلمات 7"
+   },
+   "items": [
+    "nl.a2.vocab.geloven",
+    "nl.a2.vocab.twijfel",
+    "nl.a2.vocab.wensen",
+    "nl.a2.vocab.verkiezen",
+    "nl.a2.vocab.lijken",
+    "nl.a2.vocab.mogelijk",
+    "nl.a2.vocab.onmogelijk",
+    "nl.a2.vocab.nodig",
+    "nl.a2.vocab.nuttig",
+    "nl.a2.vocab.nutteloos",
+    "nl.a2.vocab.vreemd",
+    "nl.a2.vocab.ongewoon",
+    "nl.a2.vocab.ingewikkeld",
+    "nl.a2.vocab.plotseling",
+    "nl.a2.vocab.eindelijk",
+    "nl.a2.vocab.ondertussen"
+   ]
+  },
+  {
+   "id": "nl.a2.u11.l08",
+   "unitId": "nl.a2.u11",
+   "order": 8,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 8",
+    "ar": "الاحتفالات والعادات: كلمات 8"
+   },
+   "items": [
+    "nl.a2.vocab.gelukkig",
+    "nl.a2.vocab.helaas",
+    "nl.a2.vocab.in_plaats_daarvan",
+    "nl.a2.vocab.eigenlijk",
+    "nl.a2.vocab.vooral",
+    "nl.a2.vocab.echter",
+    "nl.a2.vocab.daarom",
+    "nl.a2.vocab.opgewonden",
+    "nl.a2.vocab.teleurgesteld",
+    "nl.a2.vocab.verrast",
+    "nl.a2.vocab.bezorgd",
+    "nl.a2.vocab.opgelucht",
+    "nl.a2.vocab.in_de_war",
+    "nl.a2.vocab.geirriteerd",
+    "nl.a2.vocab.trots_op",
+    "nl.a2.vocab.reden"
+   ]
+  },
+  {
+   "id": "nl.a2.u11.l09",
+   "unitId": "nl.a2.u11",
+   "order": 9,
+   "type": "vocab",
+   "title": {
+    "en": "Celebrations and traditions: words 9",
+    "ar": "الاحتفالات والعادات: كلمات 9"
+   },
+   "items": [
+    "nl.a2.vocab.effect",
+    "nl.a2.vocab.verschil",
+    "nl.a2.vocab.gelijkenis",
+    "nl.a2.vocab.oplossing",
+    "nl.a2.vocab.oplossen",
+    "nl.a2.vocab.vergelijken",
+    "nl.a2.vocab.accepteren",
+    "nl.a2.vocab.toestaan",
+    "nl.a2.vocab.verbieden",
+    "nl.a2.vocab.eisen",
+    "nl.a2.vocab.erop_staan",
+    "nl.a2.vocab.toegeven",
+    "nl.a2.vocab.ontkennen",
+    "nl.a2.vocab.waarschuwen",
+    "nl.a2.vocab.aanmoedigen",
+    "nl.a2.vocab.prijzen",
+    "nl.a2.vocab.schuld_geven"
+   ]
+  },
+  {
+   "id": "nl.a2.u11.l10",
+   "unitId": "nl.a2.u11",
+   "order": 10,
    "type": "grammar",
    "title": {
     "en": "Dates, ordinals, toen vs. als",
@@ -2496,9 +2934,9 @@
    ]
   },
   {
-   "id": "nl.a2.u11.l08",
+   "id": "nl.a2.u11.l11",
    "unitId": "nl.a2.u11",
-   "order": 8,
+   "order": 11,
    "type": "listening",
    "title": {
     "en": "Listen: celebrations and traditions",
@@ -2518,9 +2956,9 @@
    ]
   },
   {
-   "id": "nl.a2.u11.l09",
+   "id": "nl.a2.u11.l12",
    "unitId": "nl.a2.u11",
-   "order": 9,
+   "order": 12,
    "type": "review",
    "title": {
     "en": "Unit 11 review",
@@ -2609,7 +3047,6 @@
     "nl.a2.vocab.zich_zorgen_maken",
     "nl.a2.vocab.mislukking",
     "nl.a2.vocab.doel",
-    "nl.a2.vocab.voorstellen",
     "nl.a2.vocab.herinneren",
     "nl.a2.vocab.krantenartikel",
     "nl.a2.vocab.bijlage",
@@ -2624,7 +3061,56 @@
     "nl.a2.vocab.spits",
     "nl.a2.vocab.omleiding",
     "nl.a2.vocab.ritprijs",
-    "nl.a2.vocab.compensatie"
+    "nl.a2.vocab.compensatie",
+    "nl.a2.vocab.geloven",
+    "nl.a2.vocab.twijfel",
+    "nl.a2.vocab.wensen",
+    "nl.a2.vocab.verkiezen",
+    "nl.a2.vocab.lijken",
+    "nl.a2.vocab.mogelijk",
+    "nl.a2.vocab.onmogelijk",
+    "nl.a2.vocab.nodig",
+    "nl.a2.vocab.nuttig",
+    "nl.a2.vocab.nutteloos",
+    "nl.a2.vocab.vreemd",
+    "nl.a2.vocab.ongewoon",
+    "nl.a2.vocab.ingewikkeld",
+    "nl.a2.vocab.plotseling",
+    "nl.a2.vocab.eindelijk",
+    "nl.a2.vocab.ondertussen",
+    "nl.a2.vocab.gelukkig",
+    "nl.a2.vocab.helaas",
+    "nl.a2.vocab.in_plaats_daarvan",
+    "nl.a2.vocab.eigenlijk",
+    "nl.a2.vocab.vooral",
+    "nl.a2.vocab.echter",
+    "nl.a2.vocab.daarom",
+    "nl.a2.vocab.opgewonden",
+    "nl.a2.vocab.teleurgesteld",
+    "nl.a2.vocab.verrast",
+    "nl.a2.vocab.bezorgd",
+    "nl.a2.vocab.opgelucht",
+    "nl.a2.vocab.in_de_war",
+    "nl.a2.vocab.geirriteerd",
+    "nl.a2.vocab.trots_op",
+    "nl.a2.vocab.reden",
+    "nl.a2.vocab.effect",
+    "nl.a2.vocab.verschil",
+    "nl.a2.vocab.gelijkenis",
+    "nl.a2.vocab.oplossing",
+    "nl.a2.vocab.oplossen",
+    "nl.a2.vocab.vergelijken",
+    "nl.a2.vocab.accepteren",
+    "nl.a2.vocab.toestaan",
+    "nl.a2.vocab.verbieden",
+    "nl.a2.vocab.eisen",
+    "nl.a2.vocab.erop_staan",
+    "nl.a2.vocab.toegeven",
+    "nl.a2.vocab.ontkennen",
+    "nl.a2.vocab.waarschuwen",
+    "nl.a2.vocab.aanmoedigen",
+    "nl.a2.vocab.prijzen",
+    "nl.a2.vocab.schuld_geven"
    ]
   },
   {
@@ -2638,35 +3124,35 @@
    },
    "items": [
     "nl.a2.vocab.geboren_worden",
-    "nl.a2.vocab.zwanger",
-    "nl.a2.vocab.testament",
-    "nl.a2.vocab.relatie",
-    "nl.a2.vocab.grap",
-    "nl.a2.vocab.trui",
-    "nl.a2.vocab.bril",
-    "nl.a2.vocab.tweedehands",
-    "nl.a2.vocab.gasrekening",
-    "nl.a2.vocab.schimmel",
-    "nl.a2.vocab.proeftijd",
-    "nl.a2.vocab.thuiswerken",
-    "nl.a2.vocab.back_up",
-    "nl.a2.vocab.luidspreker",
-    "nl.a2.vocab.roentgenfoto",
-    "nl.a2.vocab.alcohol",
-    "nl.a2.vocab.routebeschrijving",
-    "nl.a2.vocab.inchecken",
-    "nl.a2.vocab.vermiste_bagage",
-    "nl.a2.vocab.rijp",
-    "nl.a2.vocab.olijfolie",
-    "nl.a2.vocab.gram",
+    "nl.a2.vocab.nerveus",
+    "nl.a2.vocab.droom",
+    "nl.a2.vocab.schaamte",
+    "nl.a2.vocab.beloven",
+    "nl.a2.vocab.om_iemand_geven",
+    "nl.a2.vocab.portemonnee",
+    "nl.a2.vocab.uitverkoop",
+    "nl.a2.vocab.rand_van_de_stad",
+    "nl.a2.vocab.opslag",
+    "nl.a2.vocab.druk",
+    "nl.a2.vocab.e_mailadres",
+    "nl.a2.vocab.kabel",
+    "nl.a2.vocab.preventie",
+    "nl.a2.vocab.toerist",
+    "nl.a2.vocab.geldautomaat",
+    "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.dagmenu",
+    "nl.a2.vocab.fooi",
+    "nl.a2.vocab.roeren",
+    "nl.a2.vocab.deksel",
     "nl.a2.vocab.politiebureau",
-    "nl.a2.vocab.verbod",
-    "nl.a2.vocab.toeslag",
-    "nl.a2.vocab.notaris",
-    "nl.a2.vocab.heildronk",
-    "nl.a2.vocab.gedenkteken",
-    "nl.a2.vocab.korte_toespraakje",
-    "nl.a2.vocab.bestelnummer"
+    "nl.a2.vocab.indienen",
+    "nl.a2.vocab.dringend",
+    "nl.a2.vocab.wisselkoers",
+    "nl.a2.vocab.masker",
+    "nl.a2.vocab.familiebijeenkomst_de_familiereuenie",
+    "nl.a2.vocab.training",
+    "nl.a2.vocab.storm",
+    "nl.a2.vocab.ingewikkeld"
    ]
   },
   {
@@ -3635,6 +4121,420 @@
    "audioId": "nl.a2.vocab.semester.audio"
   },
   {
+   "id": "nl.a2.vocab.basisschool",
+   "lemma": "basisschool",
+   "article": "de",
+   "plural": "basisscholen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ابتدائي",
+    "en": "primary school"
+   },
+   "conceptId": "c.a2.primary_school",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.basisschool.audio"
+  },
+  {
+   "id": "nl.a2.vocab.middelbare_school",
+   "lemma": "middelbare school",
+   "article": "de",
+   "plural": "middelbare scholen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ثانوي",
+    "en": "secondary school"
+   },
+   "conceptId": "c.a2.secondary_school",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.middelbare_school.audio"
+  },
+  {
+   "id": "nl.a2.vocab.speeltuin",
+   "lemma": "speeltuin",
+   "article": "de",
+   "plural": "speeltuinen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملعب أطفال",
+    "en": "playground"
+   },
+   "conceptId": "c.a2.playground",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.speeltuin.audio"
+  },
+  {
+   "id": "nl.a2.vocab.speelgoed",
+   "lemma": "speelgoed",
+   "article": "het",
+   "plural": "speelgoederen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لعبة",
+    "en": "toy"
+   },
+   "conceptId": "c.a2.toy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.speelgoed.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verwanten",
+   "lemma": "verwanten",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الأقارب",
+    "en": "relatives"
+   },
+   "conceptId": "c.a2.relatives",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verwanten.audio"
+  },
+  {
+   "id": "nl.a2.vocab.grootouders",
+   "lemma": "grootouders",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجدود",
+    "en": "grandparents"
+   },
+   "conceptId": "c.a2.grandparents",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.grootouders.audio"
+  },
+  {
+   "id": "nl.a2.vocab.platteland",
+   "lemma": "platteland",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حياة الريف",
+    "en": "life in the countryside"
+   },
+   "conceptId": "c.a2.country_life",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.platteland.audio"
+  },
+  {
+   "id": "nl.a2.vocab.stadsleven",
+   "lemma": "stadsleven",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حياة المدينة",
+    "en": "city life"
+   },
+   "conceptId": "c.a2.city_life",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.stadsleven.audio"
+  },
+  {
+   "id": "nl.a2.vocab.streng",
+   "lemma": "streng",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صارم",
+    "en": "strict"
+   },
+   "conceptId": "c.a2.strict",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.streng.audio"
+  },
+  {
+   "id": "nl.a2.vocab.geduldig",
+   "lemma": "geduldig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صبور",
+    "en": "patient"
+   },
+   "conceptId": "c.a2.patient",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.geduldig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.moedig",
+   "lemma": "moedig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شجاع",
+    "en": "brave"
+   },
+   "conceptId": "c.a2.brave",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.moedig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.extravert",
+   "lemma": "extravert",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "اجتماعي",
+    "en": "outgoing"
+   },
+   "conceptId": "c.a2.outgoing",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.extravert.audio"
+  },
+  {
+   "id": "nl.a2.vocab.koppig",
+   "lemma": "koppig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عنيد",
+    "en": "stubborn"
+   },
+   "conceptId": "c.a2.stubborn",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.koppig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vrijgevig",
+   "lemma": "vrijgevig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كريم",
+    "en": "generous"
+   },
+   "conceptId": "c.a2.generous",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vrijgevig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.loyaal",
+   "lemma": "loyaal",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخلص",
+    "en": "loyal"
+   },
+   "conceptId": "c.a2.loyal",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.loyaal.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gevoel_voor_humor",
+   "lemma": "gevoel voor humor",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دمه خفيف",
+    "en": "sense of humour"
+   },
+   "conceptId": "c.a2.sense_of_humour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gevoel_voor_humor.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kalmeren",
+   "lemma": "kalmeren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهدى",
+    "en": "to calm down"
+   },
+   "conceptId": "c.a2.calm_down",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kalmeren.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schaamte",
+   "lemma": "schaamte",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كسوف",
+    "en": "shame"
+   },
+   "conceptId": "c.a2.shame",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.schaamte.audio"
+  },
+  {
+   "id": "nl.a2.vocab.moed",
+   "lemma": "moed",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شجاعة",
+    "en": "courage"
+   },
+   "conceptId": "c.a2.courage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.moed.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vriendelijkheid",
+   "lemma": "vriendelijkheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طيبة",
+    "en": "kindness"
+   },
+   "conceptId": "c.a2.kindness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vriendelijkheid.audio"
+  },
+  {
+   "id": "nl.a2.vocab.houding",
+   "lemma": "houding",
+   "article": "de",
+   "plural": "houdingen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موقف",
+    "en": "attitude"
+   },
+   "conceptId": "c.a2.attitude",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.houding.audio"
+  },
+  {
+   "id": "nl.a2.vocab.karakter",
+   "lemma": "karakter",
+   "article": "het",
+   "plural": "karakters",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طبع",
+    "en": "character"
+   },
+   "conceptId": "c.a2.character",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.karakter.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gewoonte",
+   "lemma": "gewoonte",
+   "article": "de",
+   "plural": "gewoonten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عادة شخصية",
+    "en": "habit"
+   },
+   "conceptId": "c.a2.habit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gewoonte.audio"
+  },
+  {
    "id": "nl.a2.vocab.houden_van",
    "lemma": "houden van",
    "article": null,
@@ -4183,6 +5083,204 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.afspreken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.goedmaken",
+   "lemma": "goedmaken",
+   "article": "het",
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتصالح",
+    "en": "to make up"
+   },
+   "conceptId": "c.a2.make_up",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.goedmaken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.goed_kunnen_vinden",
+   "lemma": "goed kunnen vinden",
+   "article": "het",
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتفاهم",
+    "en": "to get along"
+   },
+   "conceptId": "c.a2.get_along",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.goed_kunnen_vinden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verliefd_worden",
+   "lemma": "verliefd worden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحب",
+    "en": "to fall in love"
+   },
+   "conceptId": "c.a2.fall_in_love",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verliefd_worden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.uit_elkaar_gaan",
+   "lemma": "uit elkaar gaan",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينفصل",
+    "en": "to break up"
+   },
+   "conceptId": "c.a2.break_up",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.uit_elkaar_gaan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.contact_houden",
+   "lemma": "contact houden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفضل على تواصل",
+    "en": "to keep in touch"
+   },
+   "conceptId": "c.a2.keep_in_touch",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.contact_houden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.voorstellen",
+   "lemma": "voorstellen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعرّف",
+    "en": "to introduce"
+   },
+   "conceptId": "c.a2.introduce_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.voorstellen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vriendengroepje",
+   "lemma": "vriendengroepje",
+   "article": "het",
+   "plural": "vriendengroepjes",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شلة",
+    "en": "circle of friends"
+   },
+   "conceptId": "c.a2.circle_of_friends",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vriendengroepje.audio"
+  },
+  {
+   "id": "nl.a2.vocab.afstand",
+   "lemma": "afstand",
+   "article": "de",
+   "plural": "afstanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسافة",
+    "en": "distance"
+   },
+   "conceptId": "c.a2.distance_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.afstand.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gunst",
+   "lemma": "gunst",
+   "article": "de",
+   "plural": "gunsten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خدمة",
+    "en": "favour"
+   },
+   "conceptId": "c.a2.gift_for",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gunst.audio"
+  },
+  {
+   "id": "nl.a2.vocab.om_iemand_geven",
+   "lemma": "om iemand geven",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهتم",
+    "en": "to care about someone"
+   },
+   "conceptId": "c.a2.care_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.om_iemand_geven.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bevriend_met_de_buren",
+   "lemma": "bevriend met de buren",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "على وفاق مع الجيران",
+    "en": "friendly with the neighbours"
+   },
+   "conceptId": "c.a2.neighbourly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bevriend_met_de_buren.audio"
   },
   {
    "id": "nl.a2.vocab.kleding",
@@ -8638,6 +9736,546 @@
    "audioId": "nl.a2.vocab.vliegtuig_missen.audio"
   },
   {
+   "id": "nl.a2.vocab.deurbel",
+   "lemma": "deurbel",
+   "article": "de",
+   "plural": "deurbellen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرس الباب",
+    "en": "doorbell"
+   },
+   "conceptId": "c.a2.doorbell",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.deurbel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.postcode",
+   "lemma": "postcode",
+   "article": "de",
+   "plural": "postcodes",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرمز البريدي",
+    "en": "postcode"
+   },
+   "conceptId": "c.a2.postcode",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.postcode.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wachtlijst",
+   "lemma": "wachtlijst",
+   "article": "de",
+   "plural": "wachtlijsten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة انتظار",
+    "en": "waiting list"
+   },
+   "conceptId": "c.a2.waiting_list",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.wachtlijst.audio"
+  },
+  {
+   "id": "nl.a2.vocab.postzegel",
+   "lemma": "postzegel",
+   "article": "de",
+   "plural": "postzegels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طابع بريد",
+    "en": "stamp (post)"
+   },
+   "conceptId": "c.a2.stamp_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.postzegel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.envelop",
+   "lemma": "envelop",
+   "article": "de",
+   "plural": "enveloppen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ظرف",
+    "en": "envelope"
+   },
+   "conceptId": "c.a2.envelope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.envelop.audio"
+  },
+  {
+   "id": "nl.a2.vocab.pakket",
+   "lemma": "pakket",
+   "article": "het",
+   "plural": "pakketten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طرد",
+    "en": "parcel"
+   },
+   "conceptId": "c.a2.parcel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.pakket.audio"
+  },
+  {
+   "id": "nl.a2.vocab.muis",
+   "lemma": "muis",
+   "article": "de",
+   "plural": "muizen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ماوس",
+    "en": "computer mouse"
+   },
+   "conceptId": "c.a2.mouse_pc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.muis.audio"
+  },
+  {
+   "id": "nl.a2.vocab.afstandsbediening",
+   "lemma": "afstandsbediening",
+   "article": "de",
+   "plural": "afstandsbedieningen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريموت",
+    "en": "remote control"
+   },
+   "conceptId": "c.a2.remote_control",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.afstandsbediening.audio"
+  },
+  {
+   "id": "nl.a2.vocab.strijkijzer",
+   "lemma": "strijkijzer",
+   "article": "het",
+   "plural": "strijkijzers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكواة",
+    "en": "iron"
+   },
+   "conceptId": "c.a2.iron_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.strijkijzer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.waterkoker",
+   "lemma": "waterkoker",
+   "article": "de",
+   "plural": "waterkokers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاتيل",
+    "en": "kettle"
+   },
+   "conceptId": "c.a2.kettle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.waterkoker.audio"
+  },
+  {
+   "id": "nl.a2.vocab.broodrooster",
+   "lemma": "broodrooster",
+   "article": "de",
+   "plural": "broodroosters",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توستر",
+    "en": "toaster"
+   },
+   "conceptId": "c.a2.toaster",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.broodrooster.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vriezer",
+   "lemma": "vriezer",
+   "article": "de",
+   "plural": "vriezers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريزر",
+    "en": "freezer"
+   },
+   "conceptId": "c.a2.freezer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vriezer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vaatwasser",
+   "lemma": "vaatwasser",
+   "article": "de",
+   "plural": "vaatwassers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غسالة أطباق",
+    "en": "dishwasher"
+   },
+   "conceptId": "c.a2.dishwasher",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vaatwasser.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kraan",
+   "lemma": "kraan",
+   "article": "de",
+   "plural": "kranen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حنفية",
+    "en": "tap"
+   },
+   "conceptId": "c.a2.tap_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kraan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gootsteen",
+   "lemma": "gootsteen",
+   "article": "de",
+   "plural": "gootstenen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حوض",
+    "en": "sink"
+   },
+   "conceptId": "c.a2.sink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gootsteen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kleerhanger",
+   "lemma": "kleerhanger",
+   "article": "de",
+   "plural": "kleerhangers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة هدوم",
+    "en": "hanger"
+   },
+   "conceptId": "c.a2.hanger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kleerhanger.audio"
+  },
+  {
+   "id": "nl.a2.vocab.la",
+   "lemma": "la",
+   "article": "de",
+   "plural": "laden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "درج",
+    "en": "drawer"
+   },
+   "conceptId": "c.a2.drawer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.la.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bezem",
+   "lemma": "bezem",
+   "article": "de",
+   "plural": "bezems",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقشة",
+    "en": "broom"
+   },
+   "conceptId": "c.a2.broom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bezem.audio"
+  },
+  {
+   "id": "nl.a2.vocab.emmer",
+   "lemma": "emmer",
+   "article": "de",
+   "plural": "emmers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سطل",
+    "en": "bucket"
+   },
+   "conceptId": "c.a2.bucket",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.emmer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ladder",
+   "lemma": "ladder",
+   "article": "de",
+   "plural": "ladders",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلم",
+    "en": "ladder"
+   },
+   "conceptId": "c.a2.ladder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ladder.audio"
+  },
+  {
+   "id": "nl.a2.vocab.spijker",
+   "lemma": "spijker",
+   "article": "de",
+   "plural": "spijkers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسمار",
+    "en": "nail (metal)"
+   },
+   "conceptId": "c.a2.nail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.spijker.audio"
+  },
+  {
+   "id": "nl.a2.vocab.hamer",
+   "lemma": "hamer",
+   "article": "de",
+   "plural": "hamers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاكوش",
+    "en": "hammer"
+   },
+   "conceptId": "c.a2.hammer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.hamer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schroevendraaier",
+   "lemma": "schroevendraaier",
+   "article": "de",
+   "plural": "schroevendraaiers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفك",
+    "en": "screwdriver"
+   },
+   "conceptId": "c.a2.screwdriver",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.schroevendraaier.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gereedschapskist",
+   "lemma": "gereedschapskist",
+   "article": "de",
+   "plural": "gereedschapskisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شنطة عِدد",
+    "en": "toolbox"
+   },
+   "conceptId": "c.a2.toolbox",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gereedschapskist.audio"
+  },
+  {
+   "id": "nl.a2.vocab.plakband",
+   "lemma": "plakband",
+   "article": "het",
+   "plural": "plakbanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريط لاصق",
+    "en": "tape"
+   },
+   "conceptId": "c.a2.tape_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.plakband.audio"
+  },
+  {
+   "id": "nl.a2.vocab.lijm",
+   "lemma": "lijm",
+   "article": "de",
+   "plural": "lijmen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صمغ",
+    "en": "glue"
+   },
+   "conceptId": "c.a2.glue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.lijm.audio"
+  },
+  {
+   "id": "nl.a2.vocab.touw",
+   "lemma": "touw",
+   "article": "het",
+   "plural": "touwen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبل",
+    "en": "rope"
+   },
+   "conceptId": "c.a2.rope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.touw.audio"
+  },
+  {
+   "id": "nl.a2.vocab.deurklink",
+   "lemma": "deurklink",
+   "article": "de",
+   "plural": "deurklinken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكرة الباب",
+    "en": "door handle"
+   },
+   "conceptId": "c.a2.door_handle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.deurklink.audio"
+  },
+  {
+   "id": "nl.a2.vocab.balustrade",
+   "lemma": "balustrade",
+   "article": "de",
+   "plural": "balustrades",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سور البلكونة",
+    "en": "balcony rail"
+   },
+   "conceptId": "c.a2.balcony_rail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.balustrade.audio"
+  },
+  {
+   "id": "nl.a2.vocab.deurmat",
+   "lemma": "deurmat",
+   "article": "de",
+   "plural": "deurmatten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دواسة",
+    "en": "doormat"
+   },
+   "conceptId": "c.a2.doormat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.deurmat.audio"
+  },
+  {
    "id": "nl.a2.vocab.snijden",
    "lemma": "snijden",
    "article": null,
@@ -9601,6 +11239,438 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.gram.audio"
+  },
+  {
+   "id": "nl.a2.vocab.barbecue",
+   "lemma": "barbecue",
+   "article": "de",
+   "plural": "barbecues",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شوي",
+    "en": "barbecue"
+   },
+   "conceptId": "c.a2.barbecue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.barbecue.audio"
+  },
+  {
+   "id": "nl.a2.vocab.picknick",
+   "lemma": "picknick",
+   "article": "de",
+   "plural": "picknicks",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فسحة أكل",
+    "en": "picnic"
+   },
+   "conceptId": "c.a2.picnic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.picknick.audio"
+  },
+  {
+   "id": "nl.a2.vocab.buffet",
+   "lemma": "buffet",
+   "article": "het",
+   "plural": "buffetten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بوفيه",
+    "en": "buffet"
+   },
+   "conceptId": "c.a2.buffet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.buffet.audio"
+  },
+  {
+   "id": "nl.a2.vocab.tafelreservering",
+   "lemma": "tafelreservering",
+   "article": "de",
+   "plural": "tafelreserveringen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حجز طرابيزة",
+    "en": "table reservation"
+   },
+   "conceptId": "c.a2.table_reservation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.tafelreservering.audio"
+  },
+  {
+   "id": "nl.a2.vocab.afhaaleten",
+   "lemma": "afhaaleten",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تيك أواي",
+    "en": "takeaway"
+   },
+   "conceptId": "c.a2.takeaway",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.afhaaleten.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bezorgdienst",
+   "lemma": "bezorgdienst",
+   "article": "de",
+   "plural": "bezorgdiensten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خدمة توصيل",
+    "en": "delivery service"
+   },
+   "conceptId": "c.a2.delivery_service",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bezorgdienst.audio"
+  },
+  {
+   "id": "nl.a2.vocab.snack",
+   "lemma": "snack",
+   "article": "de",
+   "plural": "snacks",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سناكس",
+    "en": "snack"
+   },
+   "conceptId": "c.a2.snack",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.snack.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kantine",
+   "lemma": "kantine",
+   "article": "de",
+   "plural": "kantines",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كافيتيريا",
+    "en": "canteen"
+   },
+   "conceptId": "c.a2.canteen",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kantine.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kraanwater",
+   "lemma": "kraanwater",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مية حنفية",
+    "en": "tap water"
+   },
+   "conceptId": "c.a2.tap_water",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kraanwater.audio"
+  },
+  {
+   "id": "nl.a2.vocab.frisdrank",
+   "lemma": "frisdrank",
+   "article": "de",
+   "plural": "frisdranken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشروب غازي",
+    "en": "soft drink"
+   },
+   "conceptId": "c.a2.soft_drink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.frisdrank.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kruiden",
+   "lemma": "kruiden",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أعشاب",
+    "en": "herbs"
+   },
+   "conceptId": "c.a2.herbs",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kruiden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.mengen",
+   "lemma": "mengen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يخلط",
+    "en": "to mix"
+   },
+   "conceptId": "c.a2.mix",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.mengen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schenken",
+   "lemma": "schenken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصب",
+    "en": "to pour"
+   },
+   "conceptId": "c.a2.pour",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.schenken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wegen",
+   "lemma": "wegen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوزن",
+    "en": "to weigh"
+   },
+   "conceptId": "c.a2.weigh",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.wegen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kruiden_2",
+   "lemma": "kruiden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتبل",
+    "en": "to season"
+   },
+   "conceptId": "c.a2.season_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.kruiden_2.audio"
+  },
+  {
+   "id": "nl.a2.vocab.zeef",
+   "lemma": "zeef",
+   "article": "de",
+   "plural": "zeven",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مصفاة",
+    "en": "sieve"
+   },
+   "conceptId": "c.a2.sieve",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.zeef.audio"
+  },
+  {
+   "id": "nl.a2.vocab.garde",
+   "lemma": "garde",
+   "article": "de",
+   "plural": "gardes",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مضرب بيض",
+    "en": "whisk"
+   },
+   "conceptId": "c.a2.whisk",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.garde.audio"
+  },
+  {
+   "id": "nl.a2.vocab.pollepel",
+   "lemma": "pollepel",
+   "article": "de",
+   "plural": "pollepels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مغرفة",
+    "en": "ladle"
+   },
+   "conceptId": "c.a2.ladle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.pollepel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.deksel",
+   "lemma": "deksel",
+   "article": "het",
+   "plural": "deksels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غطا",
+    "en": "lid"
+   },
+   "conceptId": "c.a2.frying_pan_lid",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.deksel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.geur",
+   "lemma": "geur",
+   "article": "de",
+   "plural": "geuren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريحة",
+    "en": "smell of food"
+   },
+   "conceptId": "c.a2.aroma",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.geur.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gezamenlijke_maaltijd",
+   "lemma": "gezamenlijke maaltijd",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكل مع بعض",
+    "en": "shared meal"
+   },
+   "conceptId": "c.a2.meal_together",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gezamenlijke_maaltijd.audio"
+  },
+  {
+   "id": "nl.a2.vocab.voedselverspilling",
+   "lemma": "voedselverspilling",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكل مهدور",
+    "en": "food waste"
+   },
+   "conceptId": "c.a2.food_waste",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.voedselverspilling.audio"
+  },
+  {
+   "id": "nl.a2.vocab.marktdag",
+   "lemma": "marktdag",
+   "article": "de",
+   "plural": "marktdagen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم السوق",
+    "en": "market day"
+   },
+   "conceptId": "c.a2.market_day",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.marktdag.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verse_brood",
+   "lemma": "verse brood",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عيش طازة",
+    "en": "fresh bread"
+   },
+   "conceptId": "c.a2.fresh_bread",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verse_brood.audio"
   },
   {
    "id": "nl.a2.vocab.formulier",
@@ -10900,6 +12970,276 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.notaris.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gemeenschap",
+   "lemma": "gemeenschap",
+   "article": "de",
+   "plural": "gemeenschappen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجتمع محلي",
+    "en": "community"
+   },
+   "conceptId": "c.a2.community",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gemeenschap.audio"
+  },
+  {
+   "id": "nl.a2.vocab.rechten",
+   "lemma": "rechten",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حقوق",
+    "en": "rights"
+   },
+   "conceptId": "c.a2.rights",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.rechten.audio"
+  },
+  {
+   "id": "nl.a2.vocab.goede_doel",
+   "lemma": "goede doel",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جمعية خيرية",
+    "en": "charity"
+   },
+   "conceptId": "c.a2.charity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.goede_doel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vrijwilliger",
+   "lemma": "vrijwilliger",
+   "article": "de",
+   "plural": "vrijwilligers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متطوع",
+    "en": "volunteer"
+   },
+   "conceptId": "c.a2.volunteer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vrijwilliger.audio"
+  },
+  {
+   "id": "nl.a2.vocab.openbaar",
+   "lemma": "openbaar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عام",
+    "en": "public"
+   },
+   "conceptId": "c.a2.public",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.openbaar.audio"
+  },
+  {
+   "id": "nl.a2.vocab.prive",
+   "lemma": "privé",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خاص",
+    "en": "private"
+   },
+   "conceptId": "c.a2.private",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.prive.audio"
+  },
+  {
+   "id": "nl.a2.vocab.veiligheid",
+   "lemma": "veiligheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمن",
+    "en": "security"
+   },
+   "conceptId": "c.a2.security",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.veiligheid.audio"
+  },
+  {
+   "id": "nl.a2.vocab.veiligheid_op_het_werk",
+   "lemma": "veiligheid op het werk",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلامة",
+    "en": "safety"
+   },
+   "conceptId": "c.a2.safety",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.veiligheid_op_het_werk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.plastic",
+   "lemma": "plastic",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلاستيك",
+    "en": "plastic"
+   },
+   "conceptId": "c.a2.plastic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.plastic.audio"
+  },
+  {
+   "id": "nl.a2.vocab.website",
+   "lemma": "website",
+   "article": "de",
+   "plural": "websites",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موقع",
+    "en": "website"
+   },
+   "conceptId": "c.a2.website",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.website.audio"
+  },
+  {
+   "id": "nl.a2.vocab.link",
+   "lemma": "link",
+   "article": "de",
+   "plural": "links",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لينك",
+    "en": "link"
+   },
+   "conceptId": "c.a2.link_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.link.audio"
+  },
+  {
+   "id": "nl.a2.vocab.online",
+   "lemma": "online",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أونلاين",
+    "en": "online"
+   },
+   "conceptId": "c.a2.online",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.online.audio"
+  },
+  {
+   "id": "nl.a2.vocab.buitenlands",
+   "lemma": "buitenlands",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجنبي",
+    "en": "foreign"
+   },
+   "conceptId": "c.a2.foreign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.buitenlands.audio"
+  },
+  {
+   "id": "nl.a2.vocab.munteenheid",
+   "lemma": "munteenheid",
+   "article": "de",
+   "plural": "munteenheden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عملة",
+    "en": "currency"
+   },
+   "conceptId": "c.a2.currency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.munteenheid.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wisselkoers",
+   "lemma": "wisselkoers",
+   "article": "de",
+   "plural": "wisselkoersen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سعر الصرف",
+    "en": "exchange rate"
+   },
+   "conceptId": "c.a2.exchange_rate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.wisselkoers.audio"
   },
   {
    "id": "nl.a2.vocab.datum",
@@ -12394,24 +14734,6 @@
    "audioId": "nl.a2.vocab.doel.audio"
   },
   {
-   "id": "nl.a2.vocab.voorstellen",
-   "lemma": "voorstellen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقترح",
-    "en": "to suggest"
-   },
-   "conceptId": "c.a2.suggest",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.voorstellen.audio"
-  },
-  {
    "id": "nl.a2.vocab.herinneren",
    "lemma": "herinneren",
    "article": null,
@@ -12705,6 +15027,888 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.compensatie.audio"
+  },
+  {
+   "id": "nl.a2.vocab.geloven",
+   "lemma": "geloven",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعتقد",
+    "en": "to believe"
+   },
+   "conceptId": "c.a2.believe",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.geloven.audio"
+  },
+  {
+   "id": "nl.a2.vocab.twijfel",
+   "lemma": "twijfel",
+   "article": "de",
+   "plural": "twijfels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شك",
+    "en": "doubt"
+   },
+   "conceptId": "c.a2.doubt",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.twijfel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wensen",
+   "lemma": "wensen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتمنى",
+    "en": "to wish"
+   },
+   "conceptId": "c.a2.wish_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.wensen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verkiezen",
+   "lemma": "verkiezen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يفضّل",
+    "en": "to prefer"
+   },
+   "conceptId": "c.a2.prefer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verkiezen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.lijken",
+   "lemma": "lijken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبان",
+    "en": "to seem"
+   },
+   "conceptId": "c.a2.seem",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.lijken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.mogelijk",
+   "lemma": "mogelijk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممكن",
+    "en": "possible"
+   },
+   "conceptId": "c.a2.possible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.mogelijk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.onmogelijk",
+   "lemma": "onmogelijk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مستحيل",
+    "en": "impossible"
+   },
+   "conceptId": "c.a2.impossible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.onmogelijk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.nodig",
+   "lemma": "nodig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضروري",
+    "en": "necessary"
+   },
+   "conceptId": "c.a2.necessary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.nodig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.nuttig",
+   "lemma": "nuttig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفيد",
+    "en": "useful"
+   },
+   "conceptId": "c.a2.useful",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.nuttig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.nutteloos",
+   "lemma": "nutteloos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش مفيد",
+    "en": "useless"
+   },
+   "conceptId": "c.a2.useless",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.nutteloos.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vreemd",
+   "lemma": "vreemd",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غريب",
+    "en": "strange"
+   },
+   "conceptId": "c.a2.strange",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vreemd.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ongewoon",
+   "lemma": "ongewoon",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مش عادي",
+    "en": "unusual"
+   },
+   "conceptId": "c.a2.unusual",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ongewoon.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ingewikkeld",
+   "lemma": "ingewikkeld",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "معقد",
+    "en": "complicated"
+   },
+   "conceptId": "c.a2.complicated",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ingewikkeld.audio"
+  },
+  {
+   "id": "nl.a2.vocab.plotseling",
+   "lemma": "plotseling",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فجأة",
+    "en": "suddenly"
+   },
+   "conceptId": "c.a2.suddenly",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.plotseling.audio"
+  },
+  {
+   "id": "nl.a2.vocab.eindelijk",
+   "lemma": "eindelijk",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في الآخر",
+    "en": "finally"
+   },
+   "conceptId": "c.a2.finally",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.eindelijk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ondertussen",
+   "lemma": "ondertussen",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في نفس الوقت",
+    "en": "meanwhile"
+   },
+   "conceptId": "c.a2.meanwhile",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ondertussen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gelukkig",
+   "lemma": "gelukkig",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لحسن الحظ",
+    "en": "luckily"
+   },
+   "conceptId": "c.a2.luckily",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gelukkig.audio"
+  },
+  {
+   "id": "nl.a2.vocab.helaas",
+   "lemma": "helaas",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "للأسف",
+    "en": "unfortunately"
+   },
+   "conceptId": "c.a2.unfortunately",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.helaas.audio"
+  },
+  {
+   "id": "nl.a2.vocab.in_plaats_daarvan",
+   "lemma": "in plaats daarvan",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بدل كده",
+    "en": "instead"
+   },
+   "conceptId": "c.a2.instead",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.in_plaats_daarvan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.eigenlijk",
+   "lemma": "eigenlijk",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "في الحقيقة",
+    "en": "actually"
+   },
+   "conceptId": "c.a2.actually",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.eigenlijk.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vooral",
+   "lemma": "vooral",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خصوصا",
+    "en": "especially"
+   },
+   "conceptId": "c.a2.especially",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vooral.audio"
+  },
+  {
+   "id": "nl.a2.vocab.echter",
+   "lemma": "echter",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بس",
+    "en": "however"
+   },
+   "conceptId": "c.a2.however",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.echter.audio"
+  },
+  {
+   "id": "nl.a2.vocab.daarom",
+   "lemma": "daarom",
+   "article": null,
+   "plural": null,
+   "pos": "adverb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عشان كده",
+    "en": "therefore"
+   },
+   "conceptId": "c.a2.therefore",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.daarom.audio"
+  },
+  {
+   "id": "nl.a2.vocab.opgewonden",
+   "lemma": "opgewonden",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متحمس",
+    "en": "excited"
+   },
+   "conceptId": "c.a2.excited",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.opgewonden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.teleurgesteld",
+   "lemma": "teleurgesteld",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخذول",
+    "en": "disappointed"
+   },
+   "conceptId": "c.a2.disappointed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.teleurgesteld.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verrast",
+   "lemma": "verrast",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متفاجئ",
+    "en": "surprised"
+   },
+   "conceptId": "c.a2.surprised",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verrast.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bezorgd",
+   "lemma": "bezorgd",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قلقان",
+    "en": "worried"
+   },
+   "conceptId": "c.a2.worried",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.bezorgd.audio"
+  },
+  {
+   "id": "nl.a2.vocab.opgelucht",
+   "lemma": "opgelucht",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتاح",
+    "en": "relieved"
+   },
+   "conceptId": "c.a2.relieved",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.opgelucht.audio"
+  },
+  {
+   "id": "nl.a2.vocab.in_de_war",
+   "lemma": "in de war",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشوش",
+    "en": "confused"
+   },
+   "conceptId": "c.a2.confused",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.in_de_war.audio"
+  },
+  {
+   "id": "nl.a2.vocab.geirriteerd",
+   "lemma": "geïrriteerd",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متضايق",
+    "en": "annoyed"
+   },
+   "conceptId": "c.a2.annoyed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.geirriteerd.audio"
+  },
+  {
+   "id": "nl.a2.vocab.trots_op",
+   "lemma": "trots op",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فخور بـ",
+    "en": "proud of"
+   },
+   "conceptId": "c.a2.proud_of",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.trots_op.audio"
+  },
+  {
+   "id": "nl.a2.vocab.reden",
+   "lemma": "reden",
+   "article": "de",
+   "plural": "redenen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سبب",
+    "en": "reason"
+   },
+   "conceptId": "c.a2.reason",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.reden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.effect",
+   "lemma": "effect",
+   "article": "het",
+   "plural": "effecten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تأثير",
+    "en": "effect"
+   },
+   "conceptId": "c.a2.effect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.effect.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verschil",
+   "lemma": "verschil",
+   "article": "het",
+   "plural": "verschillen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرق",
+    "en": "difference"
+   },
+   "conceptId": "c.a2.difference",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verschil.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gelijkenis",
+   "lemma": "gelijkenis",
+   "article": "de",
+   "plural": "gelijkenissen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شبه",
+    "en": "similarity"
+   },
+   "conceptId": "c.a2.similarity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.gelijkenis.audio"
+  },
+  {
+   "id": "nl.a2.vocab.oplossing",
+   "lemma": "oplossing",
+   "article": "de",
+   "plural": "oplossingen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حل",
+    "en": "solution"
+   },
+   "conceptId": "c.a2.solution",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.oplossing.audio"
+  },
+  {
+   "id": "nl.a2.vocab.oplossen",
+   "lemma": "oplossen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحل",
+    "en": "to solve"
+   },
+   "conceptId": "c.a2.problem_solve",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.oplossen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vergelijken",
+   "lemma": "vergelijken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقارن",
+    "en": "to compare"
+   },
+   "conceptId": "c.a2.compare",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.vergelijken.audio"
+  },
+  {
+   "id": "nl.a2.vocab.accepteren",
+   "lemma": "accepteren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقبل",
+    "en": "to accept"
+   },
+   "conceptId": "c.a2.accept",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.accepteren.audio"
+  },
+  {
+   "id": "nl.a2.vocab.toestaan",
+   "lemma": "toestaan",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسمح",
+    "en": "to allow"
+   },
+   "conceptId": "c.a2.allow",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.toestaan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.verbieden",
+   "lemma": "verbieden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمنع",
+    "en": "to forbid"
+   },
+   "conceptId": "c.a2.forbid",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.verbieden.audio"
+  },
+  {
+   "id": "nl.a2.vocab.eisen",
+   "lemma": "eisen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يطالب",
+    "en": "to demand"
+   },
+   "conceptId": "c.a2.demand_v",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.eisen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.erop_staan",
+   "lemma": "erop staan",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصر",
+    "en": "to insist"
+   },
+   "conceptId": "c.a2.insist",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.erop_staan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.toegeven",
+   "lemma": "toegeven",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يعترف",
+    "en": "to admit"
+   },
+   "conceptId": "c.a2.admit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.toegeven.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ontkennen",
+   "lemma": "ontkennen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينكر",
+    "en": "to deny"
+   },
+   "conceptId": "c.a2.deny",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.ontkennen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.waarschuwen",
+   "lemma": "waarschuwen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحذر",
+    "en": "to warn"
+   },
+   "conceptId": "c.a2.warn",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.waarschuwen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.aanmoedigen",
+   "lemma": "aanmoedigen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشجع",
+    "en": "to encourage"
+   },
+   "conceptId": "c.a2.encourage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.aanmoedigen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.prijzen",
+   "lemma": "prijzen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يمدح",
+    "en": "to praise"
+   },
+   "conceptId": "c.a2.praise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.prijzen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schuld_geven",
+   "lemma": "schuld geven",
+   "article": "de",
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يلوم",
+    "en": "to blame"
+   },
+   "conceptId": "c.a2.blame",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.schuld_geven.audio"
   }
  ],
  "sentences": [
@@ -16315,6 +19519,186 @@
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.text.biography.audio",
    "wordCount": 80
+  },
+  {
+   "id": "nl.a2.text.my_best_friend",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Mijn beste vriend",
+   "body": "Mijn beste vriend heet Karim. We kennen elkaar sinds school en we hebben elkaar toen in de bus leren kennen. Karim is rustig, maar hij heeft een goed gevoel voor humor. Soms maken we ruzie, meestal over voetbal, maar de volgende dag maken we het weer goed. Toen hij twee jaar in Duitsland werkte, belden we elke zondag, zodat we contact hielden. Hij is de enige mens aan wie ik alles vertel. Als ik een probleem heb, belt hij me 's avonds op en vraagt: Heb je tijd? Dan zitten we in een café en praten tot middernacht.",
+   "translation": {
+    "en": "My best friend is called Karim. We have known each other since school, and we met on the bus back then. Karim is quiet, but he has a good sense of humour. We argue sometimes, mostly about football, but the next day we make up again. When he worked in Germany for two years, we phoned every Sunday so that we kept in touch. He is the only person I tell everything to. When I have a problem, he calls me in the evening and asks: Do you have time? Then we sit in a café and talk until midnight.",
+    "ar": "أقرب صاحبي اسمه كريم. إحنا نعرف بعض من أيام المدرسة، واتعرفنا وقتها في الأتوبيس. كريم هادي، بس دمه خفيف. ساعات بنتخانق، أغلب الوقت على الكورة، بس تاني يوم بنتصالح. لما اشتغل سنتين في ألمانيا كنا بنتكلم كل يوم حد، عشان نفضل على تواصل. هو الإنسان الوحيد اللي بحكيله كل حاجة. لما يكون عندي مشكلة بيکلمني بالليل ويسألني: عندك وقت؟ وقتها بنقعد في كافيه ونتكلم لحد نص الليل."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Waar hebben ze elkaar leren kennen?",
+     "options": [
+      "Op school",
+      "In de bus",
+      "In Duitsland"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Waar maken ze meestal ruzie over?",
+     "options": [
+      "Over geld",
+      "Over voetbal",
+      "Over werk"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Hoe vaak belden ze toen Karim in Duitsland was?",
+     "options": [
+      "Elke dag",
+      "Elke zondag",
+      "Nooit"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.text.my_best_friend.audio",
+   "wordCount": 98
+  },
+  {
+   "id": "nl.a2.text.my_flat",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Mijn woning en het weer",
+   "body": "Ik woon sinds drie jaar in een klein appartement op de derde verdieping. Het appartement heeft twee kamers, een keuken en een balkon. In de winter is het hier koud en de verwarming werkt niet altijd. Vorige week kwam er een monteur: het water liep uit de kraan en de afvoer zat vol. Nu is alles weer in orde. In de zomer is het heel heet en we slapen vaak op het balkon. Het weer verandert snel: 's ochtends schijnt de zon en 's avonds is er onweer. Daarom heb ik altijd een paraplu naast de deur.",
+   "translation": {
+    "en": "I have lived in a small flat on the third floor for three years. The flat has two rooms, a kitchen and a balcony. In winter it is cold here, and the heating does not always work. Last week a repairman came: water was running from the tap and the drain was full. Now everything is in order again. In summer it is very hot, and we often sleep on the balcony. The weather changes quickly: in the morning the sun shines, and in the evening there is a thunderstorm. That is why I always keep an umbrella next to the door.",
+    "ar": "ساكن من تلات سنين في شقة صغيرة في الدور التالت. الشقة فيها أوضتين ومطبخ وبلكونة. في الشتا الدنيا برد، والتدفئة مش شغالة على طول. الأسبوع اللي فات جه سباك: المية كانت بتنقط من الحنفية، والحوض كان مسدود. دلوقتي كل حاجة اتظبطت. في الصيف الحر شديد، وساعات بننام على البلكونة. الجو بيتغير بسرعة: الصبح الشمس طالعة، وبالليل بتبقى في عاصفة رعدية. عشان كده دايمًا عندي شمسية جنب الباب."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Op welke verdieping woont de verteller?",
+     "options": [
+      "Op de eerste",
+      "Op de derde",
+      "Op de vijfde"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat was er vorige week kapot?",
+     "options": [
+      "De verwarming en de deur",
+      "De kraan en de afvoer",
+      "Het raam"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Waarom heeft hij altijd een paraplu?",
+     "options": [
+      "Omdat het vaak regent",
+      "Omdat het weer snel verandert",
+      "Omdat hij hem kwijt was"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.text.my_flat.audio",
+   "wordCount": 97
+  },
+  {
+   "id": "nl.a2.text.cooking_at_home",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Koken voor de familie",
+   "body": "Op vrijdag kook ik voor de hele familie. Ik koop verse ingrediënten op de markt: tomaten, uien, knoflook en een kilo lamsvlees. Thuis was ik de groenten, snijd ze klein en zet de pan op het vuur. Het vlees moet twee uur koken zodat het zacht wordt. Mijn moeder zegt altijd: te veel zout bederft het eten. Dus kruid ik voorzichtig en ik proef vaak. Op het einde komt er rijst bij, en op tafel zet ik ook yoghurt en platbrood. Iedereen eet veel, en mijn kleine broer neemt de restjes mee naar huis.",
+   "translation": {
+    "en": "On Friday I cook for the whole family. I buy fresh ingredients at the market: tomatoes, onions, garlic and a kilo of lamb. At home I wash the vegetables, chop them small and put the pot on the stove. The meat has to cook for two hours so that it gets soft. My mother always says: too much salt spoils the food. So I season carefully and taste often. At the end the rice goes in, and I also put yoghurt and flatbread on the table. Everyone eats a lot, and my little brother takes the leftovers home.",
+    "ar": "يوم الجمعة بطبخ للعيلة كلها. بشتري مكوّنات طازة من السوق: طماطم وبصل وتوم وكيلو لحمة ضاني. في البيت بغسل الخضار وأقطعه صغير وبحط الحلة على البوتاجاز. اللحمة محتاجة تتسلق ساعتين عشان تبقى طرية. أمي دايمًا بتقول: الملح الزيادة بيخرب الأكل. فبتبّل بحرص وبَدُوق كتير. في الآخر بيضاف الرز، وبحط كمان زبادي وعيش بلدي على السفرة. كلهم بياكلوا كتير، وأخويا الصغير بياخد البواقي معاه البيت."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Wanneer kookt de verteller?",
+     "options": [
+      "Op maandag",
+      "Op vrijdag",
+      "Op zondag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Hoe lang moet het vlees koken?",
+     "options": [
+      "Een half uur",
+      "Twee uur",
+      "Vijf uur"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat zegt de moeder over zout?",
+     "options": [
+      "Het maakt het eten beter",
+      "Te veel zout bederft het eten",
+      "Zout is duur"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.text.cooking_at_home.audio",
+   "wordCount": 94
+  },
+  {
+   "id": "nl.a2.text.at_the_office",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Een dag bij de instantie",
+   "body": "Op maandag ben ik vroeg naar de instantie gegaan omdat ik een nieuwe identiteitskaart nodig had. Voor de deur stond een lange rij. Ik nam een wachtnummer en wachtte een half uur in de wachtkamer. De ambtenaar was vriendelijk, maar ze zei: u hebt nog een kopie en een foto nodig. Gelukkig had ik alles bij me. Ik heb het formulier ingevuld, ondertekend en de administratiekosten betaald. De verwerking duurt twee weken. Als de beschikking komt, moet ik die ophalen en goed bewaren, want zonder dat bewijs kan ik niets anders aanvragen.",
+   "translation": {
+    "en": "On Monday I went to the authority early because I needed a new identity card. There was a long queue in front of the door. I took a waiting number and waited half an hour in the waiting room. The official was friendly, but she said: you still need a copy and a photo. Luckily I had everything with me. I filled in the form, signed it and paid the fee. Processing takes two weeks. When the decision comes, I have to collect it and keep it safe, because without that proof I cannot apply for anything else.",
+    "ar": "يوم الاتنين رحت المصلحة بدري عشان كنت محتاج بطاقة هوية جديدة. كان في طابور طويل قدام الباب. خدت رقم انتظار واستنيت نص ساعة في قاعة الانتظار. الموظفة كانت لطيفة، بس قالت لي: لسه محتاج صورة ونسخة. لحسن الحظ كان معايا كل حاجة. ملايت الاستمارة ووقّعتها ودفعت الرسوم. المعالجة بتاخد أسبوعين. لما القرار يجي لازم أستلمه وأحفظه كويس، لأن من غير الإثبات ده مش هقدر أقدم على أي حاجة تانية."
+   },
+   "glossary": [],
+   "questions": [
+    {
+     "question": "Waarom ging de verteller naar de instantie?",
+     "options": [
+      "Voor een nieuwe identiteitskaart",
+      "Voor een doktersafspraak",
+      "Voor een woning"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Hoe lang heeft hij gewacht?",
+     "options": [
+      "Tien minuten",
+      "Een half uur",
+      "Twee uur"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Hoe lang duurt de verwerking?",
+     "options": [
+      "Twee dagen",
+      "Twee weken",
+      "Twee maanden"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.text.at_the_office.audio",
+   "wordCount": 92
   }
  ],
  "writingPrompts": [
@@ -16427,7 +19811,7 @@
  "exercises": [
   {
    "id": "nl.a2.gram.u01.ex01",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "We ___ naar Alexandrië verhuisd.",
@@ -16438,7 +19822,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex02",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "Ik ___ een kind. (past)",
@@ -16449,7 +19833,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex03",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "Twee jaar ___ ben ik gekomen.",
@@ -16460,7 +19844,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex04",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "___ ik klein was, woonde ik in Caïro.",
@@ -16471,7 +19855,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.01",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "____ ik een kind was, zijn we naar Alexandrië verhuisd.",
@@ -16482,7 +19866,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.02",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Ik herinner me mijn eerste dag op de ____.",
@@ -16493,7 +19877,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.03",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Als ____ haalde ik altijd goede cijfers.",
@@ -16504,7 +19888,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.04",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Op mijn eerste schooldag was ik erg ____.",
@@ -16515,7 +19899,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.05",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Een professor heeft me geholpen om een ____ te krijgen.",
@@ -16526,7 +19910,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex01",
-   "lessonId": "nl.a2.u02.l03",
+   "lessonId": "nl.a2.u02.l04",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Ik herinner ___ de vakantie.",
@@ -16537,7 +19921,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex02",
-   "lessonId": "nl.a2.u02.l03",
+   "lessonId": "nl.a2.u02.l04",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "We nodigen de buren ___.",
@@ -16548,7 +19932,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex03",
-   "lessonId": "nl.a2.u02.l03",
+   "lessonId": "nl.a2.u02.l04",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Ik hou ___ jou.",
@@ -16559,7 +19943,7 @@
   },
   {
    "id": "nl.a2.gram.u02.ex04",
-   "lessonId": "nl.a2.u02.l03",
+   "lessonId": "nl.a2.u02.l04",
    "unitId": "nl.a2.u02",
    "type": "fill_blank",
    "prompt": "Hij herinnert ___ niets.",
@@ -16570,7 +19954,7 @@
   },
   {
    "id": "nl.a2.u02.cloze.01",
-   "lessonId": "nl.a2.u02.l05",
+   "lessonId": "nl.a2.u02.l07",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Mijn ____ en ik hebben elkaar op school leren kennen.",
@@ -16581,7 +19965,18 @@
   },
   {
    "id": "nl.a2.u02.cloze.02",
-   "lessonId": "nl.a2.u02.l05",
+   "lessonId": "nl.a2.u02.l07",
+   "unitId": "nl.a2.u02",
+   "type": "cloze",
+   "prompt": "Ik vertrouw haar volledig, ze vertelt mijn ____ nooit.",
+   "answer": "geheimen",
+   "base": "geheim",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u02.cloze.03",
+   "lessonId": "nl.a2.u02.l07",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Het ____ nodigde de gasten uit en de gastheer bedankte hen.",
@@ -16591,8 +19986,8 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u02.cloze.03",
-   "lessonId": "nl.a2.u02.l05",
+   "id": "nl.a2.u02.cloze.04",
+   "lessonId": "nl.a2.u02.l07",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Mijn vrouw is boos omdat ik ons ____ vergeten ben.",
@@ -16602,8 +19997,8 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u02.cloze.04",
-   "lessonId": "nl.a2.u02.l05",
+   "id": "nl.a2.u02.cloze.05",
+   "lessonId": "nl.a2.u02.l07",
    "unitId": "nl.a2.u02",
    "type": "cloze",
    "prompt": "Hij is verlegen, maar hij lacht om elke ____.",
@@ -16661,9 +20056,9 @@
    "lessonId": "nl.a2.u03.l06",
    "unitId": "nl.a2.u03",
    "type": "cloze",
-   "prompt": "Ik draag een blauwe ____.",
-   "answer": "jas",
-   "base": "jas",
+   "prompt": "Ik draag een ____ jas.",
+   "answer": "blauwe",
+   "base": "blauw",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -16672,9 +20067,9 @@
    "lessonId": "nl.a2.u03.l06",
    "unitId": "nl.a2.u03",
    "type": "cloze",
-   "prompt": "Mag ik de zwarte broek ____?",
-   "answer": "passen",
-   "base": "passen",
+   "prompt": "Mag ik de ____ broek passen?",
+   "answer": "zwarte",
+   "base": "zwart",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -16683,9 +20078,9 @@
    "lessonId": "nl.a2.u03.l06",
    "unitId": "nl.a2.u03",
    "type": "cloze",
-   "prompt": "Ik pas het blauwe jasje in de ____.",
-   "answer": "paskamer",
-   "base": "paskamer",
+   "prompt": "Ik pas het ____ jasje in de paskamer.",
+   "answer": "blauwe",
+   "base": "blauw",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -16705,9 +20100,9 @@
    "lessonId": "nl.a2.u03.l06",
    "unitId": "nl.a2.u03",
    "type": "cloze",
-   "prompt": "Deze ____ is comfortabel en past bij mijn schoenen.",
-   "answer": "trui",
-   "base": "trui",
+   "prompt": "Deze trui is comfortabel en past bij mijn ____.",
+   "answer": "schoenen",
+   "base": "schoen",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -17079,9 +20474,9 @@
    "lessonId": "nl.a2.u06.l06",
    "unitId": "nl.a2.u06",
    "type": "cloze",
-   "prompt": "Zet de meldingen uit en controleer de instellingen van je ____.",
-   "answer": "e-mailadres",
-   "base": "e-mailadres",
+   "prompt": "Zet de ____ uit en controleer de instellingen van je e-mailadres.",
+   "answer": "meldingen",
+   "base": "melding",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -17164,7 +20559,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex01",
-   "lessonId": "nl.a2.u08.l04",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "Het paspoort ___ mijn zus.",
@@ -17175,7 +20570,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex02",
-   "lessonId": "nl.a2.u08.l04",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "___ de vakantie was het weer goed.",
@@ -17186,7 +20581,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex03",
-   "lessonId": "nl.a2.u08.l04",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "Het heeft veel ___. (regenen)",
@@ -17197,7 +20592,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex04",
-   "lessonId": "nl.a2.u08.l04",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "We hebben een hotel aan ___ geboekt.",
@@ -17208,7 +20603,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.01",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Ik heb online een boeking gedaan, maar de ____ is niet aangekomen.",
@@ -17219,7 +20614,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.02",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Kan ik twee plaatsen in dezelfde stoelrij ____?",
@@ -17230,7 +20625,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.03",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Het loket is in de ____, naast de kaartautomaat.",
@@ -17241,7 +20636,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.04",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Het vertrek was op tijd, maar de ____ was laat.",
@@ -17252,7 +20647,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.05",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "De ____ was lang, dus ik vroeg om een omboeking.",
@@ -17263,7 +20658,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.06",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l09",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Mijn ____ is klein, maar mijn reistas is zwaar.",
@@ -17274,7 +20669,7 @@
   },
   {
    "id": "nl.a2.gram.u09.ex01",
-   "lessonId": "nl.a2.u09.l04",
+   "lessonId": "nl.a2.u09.l06",
    "unitId": "nl.a2.u09",
    "type": "fill_blank",
    "prompt": "Wil je iets ___? (zoet)",
@@ -17285,7 +20680,7 @@
   },
   {
    "id": "nl.a2.gram.u09.ex02",
-   "lessonId": "nl.a2.u09.l04",
+   "lessonId": "nl.a2.u09.l06",
    "unitId": "nl.a2.u09",
    "type": "fill_blank",
    "prompt": "De soep ___ lekker.",
@@ -17296,7 +20691,7 @@
   },
   {
    "id": "nl.a2.gram.u09.ex03",
-   "lessonId": "nl.a2.u09.l04",
+   "lessonId": "nl.a2.u09.l06",
    "unitId": "nl.a2.u09",
    "type": "fill_blank",
    "prompt": "Ik snijd de ___ groenten. (vers)",
@@ -17307,7 +20702,7 @@
   },
   {
    "id": "nl.a2.gram.u09.ex04",
-   "lessonId": "nl.a2.u09.l04",
+   "lessonId": "nl.a2.u09.l06",
    "unitId": "nl.a2.u09",
    "type": "fill_blank",
    "prompt": "Er is ___ bijzonders. (nothing)",
@@ -17318,7 +20713,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.01",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Wil je ____ zoets?",
@@ -17329,7 +20724,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.02",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Het ____ komt met een bijgerecht en een nagerecht.",
@@ -17340,7 +20735,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.03",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Ik volgde het recept, maar één ____ ontbrak.",
@@ -17351,7 +20746,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.04",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Het deeg heeft meer ____ nodig voordat het de oven in gaat.",
@@ -17362,7 +20757,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.05",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Bak de uien in de ____ en roer ze goed.",
@@ -17373,7 +20768,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.06",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "De soep is te zout en een beetje ____.",
@@ -17384,7 +20779,7 @@
   },
   {
    "id": "nl.a2.u09.cloze.07",
-   "lessonId": "nl.a2.u09.l06",
+   "lessonId": "nl.a2.u09.l09",
    "unitId": "nl.a2.u09",
    "type": "cloze",
    "prompt": "Dit ____ is bitter, maar het braadstuk is lekker.",
@@ -17395,7 +20790,7 @@
   },
   {
    "id": "nl.a2.gram.u10.ex01",
-   "lessonId": "nl.a2.u10.l05",
+   "lessonId": "nl.a2.u10.l06",
    "unitId": "nl.a2.u10",
    "type": "fill_blank",
    "prompt": "Weet u ___ het open is?",
@@ -17406,7 +20801,7 @@
   },
   {
    "id": "nl.a2.gram.u10.ex02",
-   "lessonId": "nl.a2.u10.l05",
+   "lessonId": "nl.a2.u10.l06",
    "unitId": "nl.a2.u10",
    "type": "fill_blank",
    "prompt": "Het formulier ___ hier ondertekend.",
@@ -17417,7 +20812,7 @@
   },
   {
    "id": "nl.a2.gram.u10.ex03",
-   "lessonId": "nl.a2.u10.l05",
+   "lessonId": "nl.a2.u10.l06",
    "unitId": "nl.a2.u10",
    "type": "fill_blank",
    "prompt": "Vult u het formulier ___.",
@@ -17428,7 +20823,7 @@
   },
   {
    "id": "nl.a2.gram.u10.ex04",
-   "lessonId": "nl.a2.u10.l05",
+   "lessonId": "nl.a2.u10.l06",
    "unitId": "nl.a2.u10",
    "type": "fill_blank",
    "prompt": "Ik weet niet waar ik ___ wachten.",
@@ -17439,7 +20834,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.01",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Vult u alstublieft het ____ in.",
@@ -17450,7 +20845,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.02",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Kunt u me zeggen of het ____ open is?",
@@ -17461,7 +20856,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.03",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Het ____ wordt hier ondertekend.",
@@ -17472,7 +20867,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.04",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Ik ging naar de ____, nam een wachtnummer en wachtte in de wachtrij.",
@@ -17483,7 +20878,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.05",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Vul het ____ in en onderteken het bij het loket.",
@@ -17494,7 +20889,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.06",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Je moet een kopie van je identiteitskaart als bewijs ____.",
@@ -17505,7 +20900,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.07",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "Mijn ____ is geldig tot maart en de verlenging kost administratiekosten.",
@@ -17516,7 +20911,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.08",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "De termijn is vrijdag en de ____ is zes weken.",
@@ -17527,7 +20922,7 @@
   },
   {
    "id": "nl.a2.u10.cloze.09",
-   "lessonId": "nl.a2.u10.l07",
+   "lessonId": "nl.a2.u10.l09",
    "unitId": "nl.a2.u10",
    "type": "cloze",
    "prompt": "De ____ kwam met een beschikking, dus ik diende bezwaar in.",
@@ -17538,7 +20933,7 @@
   },
   {
    "id": "nl.a2.gram.u11.ex01",
-   "lessonId": "nl.a2.u11.l07",
+   "lessonId": "nl.a2.u11.l10",
    "unitId": "nl.a2.u11",
    "type": "fill_blank",
    "prompt": "___ ik twintig was, ...",
@@ -17549,7 +20944,7 @@
   },
   {
    "id": "nl.a2.gram.u11.ex02",
-   "lessonId": "nl.a2.u11.l07",
+   "lessonId": "nl.a2.u11.l10",
    "unitId": "nl.a2.u11",
    "type": "fill_blank",
    "prompt": "___ ik jarig ben, bak ik een taart.",
@@ -17560,7 +20955,7 @@
   },
   {
    "id": "nl.a2.gram.u11.ex03",
-   "lessonId": "nl.a2.u11.l07",
+   "lessonId": "nl.a2.u11.l10",
    "unitId": "nl.a2.u11",
    "type": "fill_blank",
    "prompt": "Dit is mijn ___ bruiloft. (1st)",
@@ -17571,7 +20966,7 @@
   },
   {
    "id": "nl.a2.gram.u11.ex04",
-   "lessonId": "nl.a2.u11.l07",
+   "lessonId": "nl.a2.u11.l10",
    "unitId": "nl.a2.u11",
    "type": "fill_blank",
    "prompt": "We hebben een groot feest ___. (vieren)",
@@ -17582,7 +20977,7 @@
   },
   {
    "id": "nl.a2.u11.cloze.01",
-   "lessonId": "nl.a2.u11.l09",
+   "lessonId": "nl.a2.u11.l12",
    "unitId": "nl.a2.u11",
    "type": "cloze",
    "prompt": "Mijn ____ staat in de vergaderruimte en de dienst begint om acht.",
@@ -17593,7 +20988,18 @@
   },
   {
    "id": "nl.a2.u11.cloze.02",
-   "lessonId": "nl.a2.u11.l09",
+   "lessonId": "nl.a2.u11.l12",
+   "unitId": "nl.a2.u11",
+   "type": "cloze",
+   "prompt": "De werkgever vroeg mijn cv en ____ me uit voor een sollicitatiegesprek.",
+   "answer": "nodigde",
+   "base": "nodig",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.a2.u11.cloze.03",
+   "lessonId": "nl.a2.u11.l12",
    "unitId": "nl.a2.u11",
    "type": "cloze",
    "prompt": "Na de ____ kreeg ik promotie en een nieuw contract.",
@@ -17603,8 +21009,8 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u11.cloze.03",
-   "lessonId": "nl.a2.u11.l09",
+   "id": "nl.a2.u11.cloze.04",
+   "lessonId": "nl.a2.u11.l12",
    "unitId": "nl.a2.u11",
    "type": "cloze",
    "prompt": "Ik bracht het artikel terug en vroeg een terugbetaling, maar de ____ was verlopen.",
@@ -17614,8 +21020,8 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "nl.a2.u11.cloze.04",
-   "lessonId": "nl.a2.u11.l09",
+   "id": "nl.a2.u11.cloze.05",
+   "lessonId": "nl.a2.u11.l12",
    "unitId": "nl.a2.u11",
    "type": "cloze",
    "prompt": "Ik heb een ____ vanwege koorts, hoest en hoofdpijn.",
