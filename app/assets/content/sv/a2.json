@@ -51,7 +51,8 @@
     "sv.a2.u01.l02",
     "sv.a2.u01.l03",
     "sv.a2.u01.l04",
-    "sv.a2.u01.l05"
+    "sv.a2.u01.l05",
+    "sv.a2.u01.l06"
    ],
    "sharedUnitId": "u.a2.01"
   },
@@ -393,7 +394,41 @@
     "sv.a2.vocab.vaexa_upp",
     "sv.a2.vocab.foerflutet",
     "sv.a2.vocab.flytta",
-    "sv.a2.vocab.gifta_sig"
+    "sv.a2.vocab.gifta_sig",
+    "sv.a2.vocab.studera",
+    "sv.a2.vocab.ga",
+    "sv.a2.vocab.komma_tillbaka",
+    "sv.a2.vocab.foer_sedan",
+    "sv.a2.vocab.da",
+    "sv.a2.vocab.foedsel",
+    "sv.a2.vocab.bebis",
+    "sv.a2.vocab.tonaring",
+    "sv.a2.vocab.vuxen",
+    "sv.a2.vocab.alder",
+    "sv.a2.vocab.pension",
+    "sv.a2.vocab.foerskola",
+    "sv.a2.vocab.diplom",
+    "sv.a2.vocab.haefte",
+    "sv.a2.vocab.laexa",
+    "sv.a2.vocab.betyg",
+    "sv.a2.vocab.stipendium",
+    "sv.a2.vocab.professor",
+    "sv.a2.vocab.anstaelld",
+    "sv.a2.vocab.arbetsloes",
+    "sv.a2.vocab.skift",
+    "sv.a2.vocab.foerlovning",
+    "sv.a2.vocab.skilsmaessa",
+    "sv.a2.vocab.slaekting",
+    "sv.a2.vocab.inbjudan",
+    "sv.a2.vocab.begravning",
+    "sv.a2.vocab.gravid",
+    "sv.a2.vocab.uppfostra",
+    "sv.a2.vocab.by",
+    "sv.a2.vocab.minne",
+    "sv.a2.vocab.oegonblick",
+    "sv.a2.vocab.stolt",
+    "sv.a2.vocab.nervoes",
+    "sv.a2.vocab.tacksam"
    ]
   },
   {
@@ -406,11 +441,46 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.studera",
-    "sv.a2.vocab.ga",
-    "sv.a2.vocab.komma_tillbaka",
-    "sv.a2.vocab.foer_sedan",
-    "sv.a2.vocab.da"
+    "sv.a2.vocab.ensam",
+    "sv.a2.vocab.hoppas",
+    "sv.a2.vocab.angra",
+    "sv.a2.vocab.sakna",
+    "sv.a2.vocab.gloemma",
+    "sv.a2.vocab.underskrift",
+    "sv.a2.vocab.foersaekring",
+    "sv.a2.vocab.besparing",
+    "sv.a2.vocab.lan",
+    "sv.a2.vocab.inkomst",
+    "sv.a2.vocab.brev",
+    "sv.a2.vocab.dagbok",
+    "sv.a2.vocab.fotoalbum",
+    "sv.a2.vocab.emigrera",
+    "sv.a2.vocab.milstolpe",
+    "sv.a2.vocab.vaendpunkt",
+    "sv.a2.vocab.haerkomst",
+    "sv.a2.vocab.aerva",
+    "sv.a2.vocab.arv",
+    "sv.a2.vocab.testamente",
+    "sv.a2.vocab.aenka",
+    "sv.a2.vocab.tvilling",
+    "sv.a2.vocab.barnbarn",
+    "sv.a2.vocab.klasskamrat",
+    "sv.a2.vocab.elev",
+    "sv.a2.vocab.hemstad",
+    "sv.a2.vocab.foeraendring",
+    "sv.a2.vocab.boerjan",
+    "sv.a2.vocab.slut",
+    "sv.a2.vocab.aterkomst",
+    "sv.a2.vocab.stanna",
+    "sv.a2.vocab.oenskan",
+    "sv.a2.vocab.droem",
+    "sv.a2.vocab.moejlighet",
+    "sv.a2.vocab.bestaemma",
+    "sv.a2.vocab.ga_i_pension",
+    "sv.a2.vocab.aldras",
+    "sv.a2.vocab.sla_sig_ner",
+    "sv.a2.vocab.termin",
+    "sv.a2.vocab.bibliotek"
    ]
   },
   {
@@ -438,13 +508,31 @@
     "sv.a2.sent.u01_01",
     "sv.a2.sent.u01_02",
     "sv.a2.sent.u01_03",
-    "sv.a2.sent.u01_04"
+    "sv.a2.sent.u01_04",
+    "sv.a2.sent.u01_05",
+    "sv.a2.sent.u01_06",
+    "sv.a2.sent.u01_07",
+    "sv.a2.sent.u01_08",
+    "sv.a2.sent.u01_09",
+    "sv.a2.sent.u01_10"
    ]
   },
   {
    "id": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "order": 5,
+   "type": "reading",
+   "title": {
+    "en": "Read: My life story",
+    "ar": "قراءة: قصة حياتي"
+   },
+   "items": [],
+   "textId": "sv.a2.text.biography"
+  },
+  {
+   "id": "sv.a2.u01.l06",
+   "unitId": "sv.a2.u01",
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -461,7 +549,76 @@
     "sv.a2.vocab.ga",
     "sv.a2.vocab.komma_tillbaka",
     "sv.a2.vocab.foer_sedan",
-    "sv.a2.vocab.da"
+    "sv.a2.vocab.da",
+    "sv.a2.vocab.foedsel",
+    "sv.a2.vocab.bebis",
+    "sv.a2.vocab.tonaring",
+    "sv.a2.vocab.vuxen",
+    "sv.a2.vocab.alder",
+    "sv.a2.vocab.pension",
+    "sv.a2.vocab.foerskola",
+    "sv.a2.vocab.diplom",
+    "sv.a2.vocab.haefte",
+    "sv.a2.vocab.laexa",
+    "sv.a2.vocab.betyg",
+    "sv.a2.vocab.stipendium",
+    "sv.a2.vocab.professor",
+    "sv.a2.vocab.anstaelld",
+    "sv.a2.vocab.arbetsloes",
+    "sv.a2.vocab.skift",
+    "sv.a2.vocab.foerlovning",
+    "sv.a2.vocab.skilsmaessa",
+    "sv.a2.vocab.slaekting",
+    "sv.a2.vocab.inbjudan",
+    "sv.a2.vocab.begravning",
+    "sv.a2.vocab.gravid",
+    "sv.a2.vocab.uppfostra",
+    "sv.a2.vocab.by",
+    "sv.a2.vocab.minne",
+    "sv.a2.vocab.oegonblick",
+    "sv.a2.vocab.stolt",
+    "sv.a2.vocab.nervoes",
+    "sv.a2.vocab.tacksam",
+    "sv.a2.vocab.ensam",
+    "sv.a2.vocab.hoppas",
+    "sv.a2.vocab.angra",
+    "sv.a2.vocab.sakna",
+    "sv.a2.vocab.gloemma",
+    "sv.a2.vocab.underskrift",
+    "sv.a2.vocab.foersaekring",
+    "sv.a2.vocab.besparing",
+    "sv.a2.vocab.lan",
+    "sv.a2.vocab.inkomst",
+    "sv.a2.vocab.brev",
+    "sv.a2.vocab.dagbok",
+    "sv.a2.vocab.fotoalbum",
+    "sv.a2.vocab.emigrera",
+    "sv.a2.vocab.milstolpe",
+    "sv.a2.vocab.vaendpunkt",
+    "sv.a2.vocab.haerkomst",
+    "sv.a2.vocab.aerva",
+    "sv.a2.vocab.arv",
+    "sv.a2.vocab.testamente",
+    "sv.a2.vocab.aenka",
+    "sv.a2.vocab.tvilling",
+    "sv.a2.vocab.barnbarn",
+    "sv.a2.vocab.klasskamrat",
+    "sv.a2.vocab.elev",
+    "sv.a2.vocab.hemstad",
+    "sv.a2.vocab.foeraendring",
+    "sv.a2.vocab.boerjan",
+    "sv.a2.vocab.slut",
+    "sv.a2.vocab.aterkomst",
+    "sv.a2.vocab.stanna",
+    "sv.a2.vocab.oenskan",
+    "sv.a2.vocab.droem",
+    "sv.a2.vocab.moejlighet",
+    "sv.a2.vocab.bestaemma",
+    "sv.a2.vocab.ga_i_pension",
+    "sv.a2.vocab.aldras",
+    "sv.a2.vocab.sla_sig_ner",
+    "sv.a2.vocab.termin",
+    "sv.a2.vocab.bibliotek"
    ]
   },
   {
@@ -1341,35 +1498,35 @@
    },
    "items": [
     "sv.a2.vocab.foedas",
-    "sv.a2.vocab.flytta",
-    "sv.a2.vocab.komma_tillbaka",
-    "sv.a2.vocab.aelska",
-    "sv.a2.vocab.foerhallande",
-    "sv.a2.vocab.braka",
-    "sv.a2.vocab.par_byxor",
-    "sv.a2.vocab.ha_pa_sig",
-    "sv.a2.vocab.bla",
-    "sv.a2.vocab.hyra_2",
-    "sv.a2.vocab.hylla",
-    "sv.a2.vocab.haenga",
-    "sv.a2.vocab.foeretag",
-    "sv.a2.vocab.dator",
-    "sv.a2.vocab.att",
-    "sv.a2.vocab.internet",
-    "sv.a2.vocab.skaerm",
-    "sv.a2.vocab.baettre",
-    "sv.a2.vocab.gym",
-    "sv.a2.vocab.tvaetta",
-    "sv.a2.vocab.stress",
-    "sv.a2.vocab.hav",
-    "sv.a2.vocab.regn",
-    "sv.a2.vocab.sevaerdhet",
-    "sv.a2.vocab.stark",
-    "sv.a2.vocab.restaurang",
-    "sv.a2.vocab.fylla_i",
-    "sv.a2.vocab.adress",
-    "sv.a2.vocab.oeppen",
-    "sv.a2.vocab.present"
+    "sv.a2.vocab.studera",
+    "sv.a2.vocab.bebis",
+    "sv.a2.vocab.diplom",
+    "sv.a2.vocab.anstaelld",
+    "sv.a2.vocab.inbjudan",
+    "sv.a2.vocab.oegonblick",
+    "sv.a2.vocab.angra",
+    "sv.a2.vocab.lan",
+    "sv.a2.vocab.milstolpe",
+    "sv.a2.vocab.aenka",
+    "sv.a2.vocab.foeraendring",
+    "sv.a2.vocab.droem",
+    "sv.a2.vocab.termin",
+    "sv.a2.vocab.fest",
+    "sv.a2.vocab.komma_ihag",
+    "sv.a2.vocab.jacka",
+    "sv.a2.vocab.svart",
+    "sv.a2.vocab.golv",
+    "sv.a2.vocab.hyresvaerd",
+    "sv.a2.vocab.uppgift",
+    "sv.a2.vocab.upptagen",
+    "sv.a2.vocab.ladda_ner",
+    "sv.a2.vocab.om",
+    "sv.a2.vocab.vila",
+    "sv.a2.vocab.tillraeckligt",
+    "sv.a2.vocab.sol",
+    "sv.a2.vocab.recept",
+    "sv.a2.vocab.skaera",
+    "sv.a2.vocab.skriva_under"
    ]
   },
   {
@@ -1467,7 +1624,8 @@
    },
    "conceptId": "c.a2.move_house",
    "sentenceIds": [
-    "sv.a2.sent.u01_02"
+    "sv.a2.sent.u01_02",
+    "sv.a2.sent.u01_28"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -1502,7 +1660,9 @@
     "en": "to study (at university)"
    },
    "conceptId": "c.a2.study",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "sv.a2.sent.u01_11"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -1519,7 +1679,9 @@
     "en": "to go"
    },
    "conceptId": "c.a2.go",
-   "sentenceIds": [],
+   "sentenceIds": [
+    "sv.a2.sent.u01_41"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -1570,7 +1732,1300 @@
     "en": "when (once, in the past)"
    },
    "conceptId": "c.a2.when_past",
+   "sentenceIds": [
+    "sv.a2.sent.u01_17",
+    "sv.a2.sent.u01_41"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foedsel",
+   "lemma": "födsel",
+   "article": "en",
+   "plural": "födslar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الميلاد",
+    "en": "birth"
+   },
+   "conceptId": "c.a2.birth",
    "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.bebis",
+   "lemma": "bebis",
+   "article": "en",
+   "plural": "bebisar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيبي",
+    "en": "baby"
+   },
+   "conceptId": "c.a2.baby",
+   "sentenceIds": [
+    "sv.a2.sent.u01_43"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tonaring",
+   "lemma": "tonåring",
+   "article": "en",
+   "plural": "tonåringar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراهق",
+    "en": "teenager"
+   },
+   "conceptId": "c.a2.teenager",
+   "sentenceIds": [
+    "sv.a2.sent.u01_40"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vuxen",
+   "lemma": "vuxen",
+   "article": "en",
+   "plural": "vuxna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بالغ",
+    "en": "adult"
+   },
+   "conceptId": "c.a2.adult",
+   "sentenceIds": [
+    "sv.a2.sent.u01_40"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.alder",
+   "lemma": "ålder",
+   "article": "en",
+   "plural": "åldrar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "العمر",
+    "en": "age"
+   },
+   "conceptId": "c.a2.age",
+   "sentenceIds": [
+    "sv.a2.sent.u01_42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.pension",
+   "lemma": "pension",
+   "article": "en",
+   "plural": "pensioner",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "المعاش",
+    "en": "pension, retirement"
+   },
+   "conceptId": "c.a2.pension",
+   "sentenceIds": [
+    "sv.a2.sent.u01_41"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foerskola",
+   "lemma": "förskola",
+   "article": "en",
+   "plural": "förskolor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الحضانة",
+    "en": "kindergarten"
+   },
+   "conceptId": "c.a2.kindergarten",
+   "sentenceIds": [
+    "sv.a2.sent.u01_06"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.diplom",
+   "lemma": "diplom",
+   "article": "ett",
+   "plural": "diplom",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شهادة",
+    "en": "diploma, certificate"
+   },
+   "conceptId": "c.a2.diploma",
+   "sentenceIds": [
+    "sv.a2.sent.u01_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.haefte",
+   "lemma": "häfte",
+   "article": "ett",
+   "plural": "häften",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشكول",
+    "en": "notebook, exercise book"
+   },
+   "conceptId": "c.a2.notebook",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.laexa",
+   "lemma": "läxa",
+   "article": "en",
+   "plural": "läxor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الواجب",
+    "en": "homework"
+   },
+   "conceptId": "c.a2.homework",
+   "sentenceIds": [
+    "sv.a2.sent.u01_08"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.betyg",
+   "lemma": "betyg",
+   "article": "ett",
+   "plural": "betyg",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدرجة",
+    "en": "grade, mark"
+   },
+   "conceptId": "c.a2.grade",
+   "sentenceIds": [
+    "sv.a2.sent.u01_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.stipendium",
+   "lemma": "stipendium",
+   "article": "ett",
+   "plural": "stipendier",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "منحة دراسية",
+    "en": "scholarship"
+   },
+   "conceptId": "c.a2.scholarship",
+   "sentenceIds": [
+    "sv.a2.sent.u01_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.professor",
+   "lemma": "professor",
+   "article": "en",
+   "plural": "professorer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أستاذ جامعي",
+    "en": "professor"
+   },
+   "conceptId": "c.a2.professor",
+   "sentenceIds": [
+    "sv.a2.sent.u01_10"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.anstaelld",
+   "lemma": "anställd",
+   "article": "en",
+   "plural": "anställda",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "موظف",
+    "en": "employee"
+   },
+   "conceptId": "c.a2.employee",
+   "sentenceIds": [
+    "sv.a2.sent.u01_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.arbetsloes",
+   "lemma": "arbetslös",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاطل",
+    "en": "unemployed"
+   },
+   "conceptId": "c.a2.unemployed",
+   "sentenceIds": [
+    "sv.a2.sent.u01_15"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skift",
+   "lemma": "skift",
+   "article": "ett",
+   "plural": "skift",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وردية",
+    "en": "work shift"
+   },
+   "conceptId": "c.a2.shift",
+   "sentenceIds": [
+    "sv.a2.sent.u01_14"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foerlovning",
+   "lemma": "förlovning",
+   "article": "en",
+   "plural": "förlovningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الخطوبة",
+    "en": "engagement (to marry)"
+   },
+   "conceptId": "c.a2.engagement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.skilsmaessa",
+   "lemma": "skilsmässa",
+   "article": "en",
+   "plural": "skilsmässor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الطلاق",
+    "en": "divorce"
+   },
+   "conceptId": "c.a2.divorce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.slaekting",
+   "lemma": "släkting",
+   "article": "en",
+   "plural": "släktingar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قريب",
+    "en": "relative"
+   },
+   "conceptId": "c.a2.relative",
+   "sentenceIds": [
+    "sv.a2.sent.u01_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.inbjudan",
+   "lemma": "inbjudan",
+   "article": "en",
+   "plural": "inbjudningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدعوة",
+    "en": "invitation"
+   },
+   "conceptId": "c.a2.invitation",
+   "sentenceIds": [
+    "sv.a2.sent.u01_20"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.begravning",
+   "lemma": "begravning",
+   "article": "en",
+   "plural": "begravningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجنازة",
+    "en": "funeral"
+   },
+   "conceptId": "c.a2.funeral",
+   "sentenceIds": [
+    "sv.a2.sent.u01_25"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gravid",
+   "lemma": "gravid",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حامل",
+    "en": "pregnant"
+   },
+   "conceptId": "c.a2.pregnant",
+   "sentenceIds": [
+    "sv.a2.sent.u01_22"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.uppfostra",
+   "lemma": "uppfostra",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يربي",
+    "en": "to raise (children)"
+   },
+   "conceptId": "c.a2.raise_children",
+   "sentenceIds": [
+    "sv.a2.sent.u01_23"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.by",
+   "lemma": "by",
+   "article": "en",
+   "plural": "byar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "القرية",
+    "en": "village"
+   },
+   "conceptId": "c.a2.village",
+   "sentenceIds": [
+    "sv.a2.sent.u01_05",
+    "sv.a2.sent.u01_25"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.minne",
+   "lemma": "minne",
+   "article": "ett",
+   "plural": "minnen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ذكرى",
+    "en": "memory"
+   },
+   "conceptId": "c.a2.memory",
+   "sentenceIds": [
+    "sv.a2.sent.u01_30"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.oegonblick",
+   "lemma": "ögonblick",
+   "article": "ett",
+   "plural": "ögonblick",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "لحظة",
+    "en": "moment"
+   },
+   "conceptId": "c.a2.moment",
+   "sentenceIds": [
+    "sv.a2.sent.u01_31"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.stolt",
+   "lemma": "stolt",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فخور",
+    "en": "proud"
+   },
+   "conceptId": "c.a2.proud",
+   "sentenceIds": [
+    "sv.a2.sent.u01_13"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.nervoes",
+   "lemma": "nervös",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "متوتر",
+    "en": "nervous"
+   },
+   "conceptId": "c.a2.nervous",
+   "sentenceIds": [
+    "sv.a2.sent.u01_09"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tacksam",
+   "lemma": "tacksam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتن",
+    "en": "grateful"
+   },
+   "conceptId": "c.a2.grateful",
+   "sentenceIds": [
+    "sv.a2.sent.u01_32"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ensam",
+   "lemma": "ensam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "وحيد",
+    "en": "lonely"
+   },
+   "conceptId": "c.a2.lonely",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hoppas",
+   "lemma": "hoppas",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يأمل",
+    "en": "to hope"
+   },
+   "conceptId": "c.a2.hope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.angra",
+   "lemma": "ångra",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يندم",
+    "en": "to regret"
+   },
+   "conceptId": "c.a2.regret",
+   "sentenceIds": [
+    "sv.a2.sent.u01_34"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sakna",
+   "lemma": "sakna",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوحشني",
+    "en": "to miss (someone)"
+   },
+   "conceptId": "c.a2.miss",
+   "sentenceIds": [
+    "sv.a2.sent.u01_32"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.gloemma",
+   "lemma": "glömma",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ينسى",
+    "en": "to forget"
+   },
+   "conceptId": "c.a2.forget",
+   "sentenceIds": [
+    "sv.a2.sent.u01_31"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.underskrift",
+   "lemma": "underskrift",
+   "article": "en",
+   "plural": "underskrifter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التوقيع",
+    "en": "signature"
+   },
+   "conceptId": "c.a2.signature",
+   "sentenceIds": [
+    "sv.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foersaekring",
+   "lemma": "försäkring",
+   "article": "en",
+   "plural": "försäkringar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التأمين",
+    "en": "insurance"
+   },
+   "conceptId": "c.a2.insurance",
+   "sentenceIds": [
+    "sv.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.besparing",
+   "lemma": "besparing",
+   "article": "en",
+   "plural": "besparingar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "المدخرات",
+    "en": "savings"
+   },
+   "conceptId": "c.a2.savings",
+   "sentenceIds": [
+    "sv.a2.sent.u01_39"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.lan",
+   "lemma": "lån",
+   "article": "ett",
+   "plural": "lån",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قرض",
+    "en": "loan"
+   },
+   "conceptId": "c.a2.loan",
+   "sentenceIds": [
+    "sv.a2.sent.u01_37"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.inkomst",
+   "lemma": "inkomst",
+   "article": "en",
+   "plural": "inkomster",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الدخل",
+    "en": "income"
+   },
+   "conceptId": "c.a2.income",
+   "sentenceIds": [
+    "sv.a2.sent.u01_37"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.brev",
+   "lemma": "brev",
+   "article": "ett",
+   "plural": "brev",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "خطاب",
+    "en": "letter (mail)"
+   },
+   "conceptId": "c.a2.letter",
+   "sentenceIds": [
+    "sv.a2.sent.u01_36"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.dagbok",
+   "lemma": "dagbok",
+   "article": "en",
+   "plural": "dagböcker",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوميات",
+    "en": "diary"
+   },
+   "conceptId": "c.a2.diary",
+   "sentenceIds": [
+    "sv.a2.sent.u01_38"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.fotoalbum",
+   "lemma": "fotoalbum",
+   "article": "ett",
+   "plural": "fotoalbum",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ألبوم صور",
+    "en": "photo album"
+   },
+   "conceptId": "c.a2.photo_album",
+   "sentenceIds": [
+    "sv.a2.sent.u01_38"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.emigrera",
+   "lemma": "emigrera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهاجر",
+    "en": "to emigrate"
+   },
+   "conceptId": "c.a2.emigrate",
+   "sentenceIds": [
+    "sv.a2.sent.u01_18"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.milstolpe",
+   "lemma": "milstolpe",
+   "article": "en",
+   "plural": "milstolpar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "محطة مهمة",
+    "en": "milestone"
+   },
+   "conceptId": "c.a2.milestone",
+   "sentenceIds": [
+    "sv.a2.sent.u01_28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.vaendpunkt",
+   "lemma": "vändpunkt",
+   "article": "en",
+   "plural": "vändpunkter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقطة تحول",
+    "en": "turning point"
+   },
+   "conceptId": "c.a2.turning_point",
+   "sentenceIds": [
+    "sv.a2.sent.u01_28"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.haerkomst",
+   "lemma": "härkomst",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الأصل",
+    "en": "origin"
+   },
+   "conceptId": "c.a2.origin",
+   "sentenceIds": [
+    "sv.a2.sent.u01_29"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.aerva",
+   "lemma": "ärva",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يورث",
+    "en": "to inherit"
+   },
+   "conceptId": "c.a2.inherit",
+   "sentenceIds": [
+    "sv.a2.sent.u01_26"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.arv",
+   "lemma": "arv",
+   "article": "ett",
+   "plural": "arv",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الميراث",
+    "en": "inheritance"
+   },
+   "conceptId": "c.a2.inheritance",
+   "sentenceIds": [
+    "sv.a2.sent.u01_27"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.testamente",
+   "lemma": "testamente",
+   "article": "ett",
+   "plural": "testamenten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الوصية",
+    "en": "will (testament)"
+   },
+   "conceptId": "c.a2.will_testament",
+   "sentenceIds": [
+    "sv.a2.sent.u01_26"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.aenka",
+   "lemma": "änka",
+   "article": "en",
+   "plural": "änkor",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أرملة",
+    "en": "widow"
+   },
+   "conceptId": "c.a2.widow",
+   "sentenceIds": [
+    "sv.a2.sent.u01_24"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.tvilling",
+   "lemma": "tvilling",
+   "article": "en",
+   "plural": "tvillingar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توأم",
+    "en": "twins"
+   },
+   "conceptId": "c.a2.twins",
+   "sentenceIds": [
+    "sv.a2.sent.u01_22"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.barnbarn",
+   "lemma": "barnbarn",
+   "article": "ett",
+   "plural": "barnbarn",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حفيد",
+    "en": "grandchild"
+   },
+   "conceptId": "c.a2.grandchild",
+   "sentenceIds": [
+    "sv.a2.sent.u01_24"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.klasskamrat",
+   "lemma": "klasskamrat",
+   "article": "en",
+   "plural": "klasskamrater",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "زميل دراسة",
+    "en": "classmate"
+   },
+   "conceptId": "c.a2.classmate",
+   "sentenceIds": [
+    "sv.a2.sent.u01_12"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.elev",
+   "lemma": "elev",
+   "article": "en",
+   "plural": "elever",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تلميذ",
+    "en": "pupil"
+   },
+   "conceptId": "c.a2.pupil",
+   "sentenceIds": [
+    "sv.a2.sent.u01_07"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.hemstad",
+   "lemma": "hemstad",
+   "article": "en",
+   "plural": "hemstäder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "بلد الميلاد",
+    "en": "hometown"
+   },
+   "conceptId": "c.a2.hometown",
+   "sentenceIds": [
+    "sv.a2.sent.u01_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.foeraendring",
+   "lemma": "förändring",
+   "article": "en",
+   "plural": "förändringar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "التغيير",
+    "en": "change"
+   },
+   "conceptId": "c.a2.change",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.boerjan",
+   "lemma": "början",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "البداية",
+    "en": "beginning"
+   },
+   "conceptId": "c.a2.beginning",
+   "sentenceIds": [
+    "sv.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.slut",
+   "lemma": "slut",
+   "article": "ett",
+   "plural": "slut",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "النهاية",
+    "en": "end"
+   },
+   "conceptId": "c.a2.end",
+   "sentenceIds": [
+    "sv.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.aterkomst",
+   "lemma": "återkomst",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرجوع",
+    "en": "return"
+   },
+   "conceptId": "c.a2.return",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.stanna",
+   "lemma": "stanna",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقعد",
+    "en": "to stay"
+   },
+   "conceptId": "c.a2.stay",
+   "sentenceIds": [
+    "sv.a2.sent.u01_35"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.oenskan",
+   "lemma": "önskan",
+   "article": "en",
+   "plural": "önskningar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمنية",
+    "en": "wish"
+   },
+   "conceptId": "c.a2.wish",
+   "sentenceIds": [
+    "sv.a2.sent.u01_44"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.droem",
+   "lemma": "dröm",
+   "article": "en",
+   "plural": "drömmar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حلم",
+    "en": "dream"
+   },
+   "conceptId": "c.a2.dream",
+   "sentenceIds": [
+    "sv.a2.sent.u01_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.moejlighet",
+   "lemma": "möjlighet",
+   "article": "en",
+   "plural": "möjligheter",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فرصة",
+    "en": "opportunity"
+   },
+   "conceptId": "c.a2.opportunity",
+   "sentenceIds": [
+    "sv.a2.sent.u01_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.bestaemma",
+   "lemma": "bestämma",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقرر",
+    "en": "to decide"
+   },
+   "conceptId": "c.a2.decide",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.ga_i_pension",
+   "lemma": "gå i pension",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتقاعد",
+    "en": "to retire"
+   },
+   "conceptId": "c.a2.retire",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.aldras",
+   "lemma": "åldras",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يكبر في السن",
+    "en": "to grow old"
+   },
+   "conceptId": "c.a2.grow_old",
+   "sentenceIds": [
+    "sv.a2.sent.u01_42"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.sla_sig_ner",
+   "lemma": "slå sig ner",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "يستقر",
+    "en": "to settle down"
+   },
+   "conceptId": "c.a2.settle_down",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.termin",
+   "lemma": "termin",
+   "article": "en",
+   "plural": "terminer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترم دراسي",
+    "en": "semester"
+   },
+   "conceptId": "c.a2.semester",
+   "sentenceIds": [
+    "sv.a2.sent.u01_11"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.a2.vocab.bibliotek",
+   "lemma": "bibliotek",
+   "article": "ett",
+   "plural": "bibliotek",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكتبة",
+    "en": "library"
+   },
+   "conceptId": "c.a2.library",
+   "sentenceIds": [
+    "sv.a2.sent.u01_11"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -3652,6 +5107,446 @@
    "needsReview": false
   },
   {
+   "id": "sv.a2.sent.u01_05",
+   "text": "Jag föddes i en liten by i Övre Egypten.",
+   "translations": {
+    "ar": "اتولدت في قرية صغيرة في الصعيد.",
+    "en": "I was born in a small village in Upper Egypt."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_06",
+   "text": "Jag minns min första dag på förskolan.",
+   "translations": {
+    "ar": "فاكر أول يوم ليا في الحضانة.",
+    "en": "I remember my first day at kindergarten."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_07",
+   "text": "Som elev fick jag alltid bra betyg.",
+   "translations": {
+    "ar": "وأنا تلميذ كنت دايمًا بجيب درجات حلوة.",
+    "en": "As a pupil I always got good grades."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_08",
+   "text": "Jag glömde ofta mina läxor hemma.",
+   "translations": {
+    "ar": "كنت كتير بنسى الواجب في البيت.",
+    "en": "I often forgot my homework at home."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_09",
+   "text": "Min första skoldag var jag mycket nervös.",
+   "translations": {
+    "ar": "أول يوم في المدرسة كنت متوتر جدًا.",
+    "en": "On my first day at school I was very nervous."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_10",
+   "text": "En professor hjälpte mig att få ett stipendium.",
+   "translations": {
+    "ar": "أستاذ جامعي ساعدني آخد منحة دراسية.",
+    "en": "A professor helped me get a scholarship."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_11",
+   "text": "Under min andra termin studerade jag varje dag på biblioteket.",
+   "translations": {
+    "ar": "في الترم التاني كنت بذاكر كل يوم في المكتبة.",
+    "en": "In my second semester I studied every day in the library."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_12",
+   "text": "En av mina klasskamrater blev min bästa vän.",
+   "translations": {
+    "ar": "واحد من زمايلي في الدراسة بقى أعز أصحابي.",
+    "en": "One of my classmates became my best friend."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_13",
+   "text": "Mina föräldrar var stolta när jag fick mitt diplom.",
+   "translations": {
+    "ar": "أهلي كانوا فخورين لما أخدت الشهادة.",
+    "en": "My parents were proud when I got my diploma."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_14",
+   "text": "Jag arbetade som anställd på en fabrik, och mitt skift började klockan sex.",
+   "translations": {
+    "ar": "اشتغلت موظف في مصنع، والوردية بتبدأ الساعة ستة.",
+    "en": "I worked as an employee in a factory, and my shift started at six."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_15",
+   "text": "Efter att fabriken stängde var jag arbetslös i ett år.",
+   "translations": {
+    "ar": "بعد ما المصنع قفل كنت عاطل لمدة سنة.",
+    "en": "After the factory closed I was unemployed for a year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_16",
+   "text": "Jag hoppades på en ny möjlighet, och min dröm gick i uppfyllelse.",
+   "translations": {
+    "ar": "كنت بأمل في فرصة جديدة، وحلمي اتحقق.",
+    "en": "I hoped for a new opportunity, and my dream came true."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_17",
+   "text": "Då bestämde jag mig för att förändra mitt liv.",
+   "translations": {
+    "ar": "وقتها قررت أغيّر حياتي.",
+    "en": "Then I decided to change my life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_18",
+   "text": "När jag emigrerade var allt nytt.",
+   "translations": {
+    "ar": "لما هاجرت، كل حاجة كانت جديدة.",
+    "en": "When I emigrated, everything was new."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_19",
+   "text": "Senare slog jag mig ner i en liten stad nära min hemstad.",
+   "translations": {
+    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
+    "en": "Later I settled down in a small town near my hometown."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_20",
+   "text": "Vår förlovningsfest var liten, och vi skickade en inbjudan till varje släkting.",
+   "translations": {
+    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
+    "en": "Our engagement party was small, and we sent an invitation to every relative."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_21",
+   "text": "Min faster skilde sig förra året.",
+   "translations": {
+    "ar": "خالتي اتطلقت السنة اللي فاتت.",
+    "en": "My aunt went through a divorce last year."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_22",
+   "text": "Hon var gravid med tvillingar.",
+   "translations": {
+    "ar": "كانت حامل في توأم.",
+    "en": "She was pregnant with twins."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_23",
+   "text": "Det är inte lätt att uppfostra barn och arbeta samtidigt.",
+   "translations": {
+    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
+    "en": "It is not easy to raise children and work at the same time."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_24",
+   "text": "Min mormor är änka, och hon lever för sina barnbarn.",
+   "translations": {
+    "ar": "جدتي أرملة، وعايشة لحفيدها.",
+    "en": "My grandmother is a widow, and she lives for her grandchildren."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_25",
+   "text": "Min morfars begravning var i byn.",
+   "translations": {
+    "ar": "جنازة جدي كانت في القرية.",
+    "en": "My grandfather's funeral was in the village."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_26",
+   "text": "Min pappa skrev ett testamente, och jag ärvde huset.",
+   "translations": {
+    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
+    "en": "My father wrote a will, and I inherited the house."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_27",
+   "text": "Arvet var litet men viktigt.",
+   "translations": {
+    "ar": "الميراث كان صغير بس مهم.",
+    "en": "The inheritance was small but important."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_28",
+   "text": "Att flytta till ett annat land var en vändpunkt, en riktig milstolpe i mitt liv.",
+   "translations": {
+    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
+    "en": "Moving to another country was a turning point, a real milestone in my life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_29",
+   "text": "Folk frågar ofta om min härkomst.",
+   "translations": {
+    "ar": "الناس كتير بتسأل عن أصلي.",
+    "en": "People often ask about my origin."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_30",
+   "text": "Den sommaren är mitt bästa minne.",
+   "translations": {
+    "ar": "الصيف ده أحلى ذكرى عندي.",
+    "en": "That summer is my best memory."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_31",
+   "text": "Jag kommer aldrig att glömma det ögonblicket.",
+   "translations": {
+    "ar": "عمري ما هنسى اللحظة دي.",
+    "en": "I will never forget that moment."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_32",
+   "text": "Jag är tacksam för min familj, och jag saknar mina gamla vänner.",
+   "translations": {
+    "ar": "أنا ممتن لعيلتي، ووحشني أصحابي القدام.",
+    "en": "I am grateful for my family, and I miss my old friends."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_33",
+   "text": "De första månaderna var ensamma.",
+   "translations": {
+    "ar": "أول شهور كنت وحيد.",
+    "en": "The first months were lonely."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_34",
+   "text": "Jag ångrar ingenting.",
+   "translations": {
+    "ar": "مش نادم على حاجة.",
+    "en": "I regret nothing."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_35",
+   "text": "I början ville jag stanna, men till slut ville jag återvända.",
+   "translations": {
+    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
+    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_36",
+   "text": "Jag undertecknade brevet med min underskrift och skickade det till försäkringen.",
+   "translations": {
+    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
+    "en": "I signed the letter with my signature and sent it to the insurance."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_37",
+   "text": "Jag tog ett lån för att betala mina skatter, och nu betalar jag tillbaka det från min inkomst.",
+   "translations": {
+    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
+    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_38",
+   "text": "Jag förvarar gamla foton i ett fotoalbum och skriver om dem i min dagbok.",
+   "translations": {
+    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
+    "en": "I keep old photos in a photo album and write about them in my diary."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_39",
+   "text": "Mina besparingar är små, men de räcker till ett lugnt liv.",
+   "translations": {
+    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
+    "en": "My savings are small, but they are enough for a quiet life."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_40",
+   "text": "Som tonåring kunde jag inte vänta på att bli vuxen.",
+   "translations": {
+    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
+    "en": "As a teenager I could not wait to be an adult."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_41",
+   "text": "Min pappa går i pension nästa år, och då lever han på sin pension.",
+   "translations": {
+    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
+    "en": "My father will retire next year, and then he will live on his pension."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_42",
+   "text": "Vi åldras alla, och min ålder oroar mig inte.",
+   "translations": {
+    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
+    "en": "We all grow old, and my age does not worry me."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_43",
+   "text": "När min son var en bebis sov jag lite.",
+   "translations": {
+    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
+    "en": "When my son was a baby, I did not sleep much."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
+   "id": "sv.a2.sent.u01_44",
+   "text": "Min önskan är ett lugnt liv nära min familj.",
+   "translations": {
+    "ar": "أمنيتي حياة هادية قريبة من عيلتي.",
+    "en": "My wish is a quiet life near my family."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false
+  },
+  {
    "id": "sv.a2.sent.u02_01",
    "text": "Jag träffade min vän på en fest.",
    "translations": {
@@ -4701,7 +6596,57 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "sv.a2.text.biography",
+   "level": "A2",
+   "kind": "reading",
+   "title": "Mitt liv i en by och en stad",
+   "body": "Jag föddes i en liten by i Övre Egypten. Som barn bodde jag hos mina morföräldrar; mina föräldrar hade en liten affär där. När jag var arton flyttade jag till staden och studerade farmaci. Studierna var tunga: många examina, lite pengar och lite sömn. Efter studierna arbetade jag på ett sjukhus. För fem år sedan gifte jag mig, och i dag har jag två barn. När jag ser tillbaka är byn fortfarande mitt hem.",
+   "translation": {
+    "en": "I was born in a small village in Upper Egypt. As a child I lived with my grandparents; my parents had a small shop there. When I was eighteen I moved to the city and studied pharmacy. The studies were hard: many exams, little money and little sleep. After my studies I worked in a hospital. Five years ago I got married, and today I have two children. When I look back, the village is still my home.",
+    "ar": "اتولدت في قرية صغيرة في الصعيد. وأنا صغير كنت عايش عند جدي وجدتي؛ وأهلي كان عندهم محل صغير هناك. لما بقيت 18 سنة عزّلت المدينة ودرست صيدلة. الدراسة كانت صعبة: امتحانات كتير، وفلوس قليلة، ونوم قليل. بعد الدراسة اشتغلت في مستشفى. من خمس سنين اتجوزت، والنهاردة عندي طفلين. ولما أبصّ ورا، القرية لسه بيتي."
+   },
+   "glossary": [
+    "sv.a2.vocab.by",
+    "sv.a2.vocab.foedas",
+    "sv.a2.vocab.studera",
+    "sv.a2.vocab.gifta_sig",
+    "sv.a2.vocab.barndom"
+   ],
+   "questions": [
+    {
+     "question": "Var föddes berättaren?",
+     "options": [
+      "I Kairo",
+      "I en by",
+      "I Tyskland"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad studerade han?",
+     "options": [
+      "Medicin",
+      "Juridik",
+      "Farmaci"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Hur många barn har han i dag?",
+     "options": [
+      "Ett barn",
+      "Två barn",
+      "Tre barn"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "writingPrompts": [
   {
    "id": "sv.a2.write.u01",

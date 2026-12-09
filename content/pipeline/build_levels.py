@@ -32,6 +32,7 @@ import starter_v2  # noqa: E402
 LANGS = ("de", "nl", "sv")
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 VERSION = "2026.11.24-phase5"
+LISTENING_MAX = 10  # dictation items per listening lesson; the unit's other sentences still exist
 SRC, LIC = "3lang-original", "CC BY-SA 4.0"
 OUTLINE = json.loads((ROOT / "content" / "outline" / "course_outline.json").read_text(encoding="utf-8"))
 ARTICLES = {"de": {"der", "die", "das"}, "nl": {"de", "het"}, "sv": {"en", "ett"}}
@@ -104,12 +105,29 @@ def skipped_concepts(level: str, data) -> set[str]:
     return skip
 
 
+def build_text(lang: str, level: str, key: str, spec: dict, unit_vocab: list[dict]):
+    """One reading text for a unit, in this language, with English and Arabic."""
+    tid = f"{lang}.{level.lower()}.text.{spec.get('slug', key)}"
+    by_concept = {v["conceptId"].rsplit(".", 1)[-1]: v["id"] for v in unit_vocab}
+    glossary = [by_concept[c] for c in spec.get("glossary", []) if c in by_concept]
+    record = {
+        "id": tid, "level": level, "kind": "reading",
+        "title": spec["title"][lang], "body": spec["body"][lang],
+        "translation": {"en": spec["en"], "ar": spec["ar"]},
+        "glossary": glossary,
+        "questions": [{"question": q, "options": list(opts), "answer": ans}
+                      for q, opts, ans in spec["questions"][lang]],
+        "source": SRC, "license": LIC,
+    }
+    return tid, record
+
+
 def build_units(lang: str, level: str, data, taken: set, start_order: int, skip: set):
     """Units, lessons, vocab, sentences, grammar and writing for one level."""
     lv = level.lower()
     p = f"{lang}.{lv}."
     col = LANG_COL[lang]
-    out = {k: [] for k in ("units", "lessons", "vocab", "sentences", "grammar", "writingPrompts")}
+    out = {k: [] for k in ("units", "lessons", "vocab", "sentences", "grammar", "texts", "writingPrompts")}
     oul = outline_level(level)
     en_name, ar_name = NAMES[lang]
     for u in data.UNITS:
@@ -156,19 +174,28 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         if out["grammar"][-1]["table"] is None:
             del out["grammar"][-1]["table"]
         half = (len(word_ids) + 1) // 2
+        text_id = None
+        if u.get("text"):
+            text_id, record = build_text(lang, level, key, u["text"], unit_vocab)
+            out["texts"].append(record)
         lessons = [
             ("vocab", {"en": f"{theme['en']}: words 1", "ar": f"{theme['ar']}: كلمات 1"}, word_ids[:half]),
             ("vocab", {"en": f"{theme['en']}: words 2", "ar": f"{theme['ar']}: كلمات 2"}, word_ids[half:]),
             ("grammar", {"en": g["title"][0], "ar": g["title"][1]}, []),
-            ("listening", {"en": f"Listen: {theme['en'].lower()}", "ar": f"استماع: {theme['ar']}"}, sent_ids),
-            ("review", {"en": f"Unit {order} review", "ar": f"مراجعة الوحدة {order}"}, word_ids),
+            ("listening", {"en": f"Listen: {theme['en'].lower()}", "ar": f"استماع: {theme['ar']}"},
+             sent_ids[:LISTENING_MAX]),
         ]
+        if text_id:
+            lessons.append(("reading", {"en": f"Read: {theme['en']}", "ar": f"قراءة: {theme['ar']}"}, []))
+        lessons.append(("review", {"en": f"Unit {order} review", "ar": f"مراجعة الوحدة {order}"}, word_ids))
         lesson_ids = []
         for n, (ltype, title, items) in enumerate(lessons, start=1):
             lid = f"{uid}.l{n:02d}"
             lesson = {"id": lid, "unitId": uid, "order": n, "type": ltype, "title": title, "items": items}
             if ltype == "grammar":
                 lesson["grammarId"] = gid
+            if ltype == "reading":
+                lesson["textId"] = text_id
             out["lessons"].append(lesson)
             lesson_ids.append(lid)
         out["units"].append({
