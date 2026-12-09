@@ -203,7 +203,7 @@ asylum | n | asylum | لجوء | das Asyl | het asiel | en asyl
 tariff | n | tariff | تعريفة جمركية | der Zoll, Zölle | het tarief, tarieven | en tull, tullar
 subsidy | n | subsidy | دعم حكومي | die Subvention, Subventionen | de subsidie, subsidies | en subvention, subventioner
 budget_n | n | budget | موازنة | der Haushalt, Haushalte | de begroting, begrotingen | en budget, budgetar
-deficit | n | deficit | عجز | das Defizit, Defizite | het tekort, tekorten — collide with shortage nl tekort. Use "het deficit, deficits" | en underskott, underskott
+deficit | n | deficit | عجز في الموازنة | das Defizit, Defizite | het deficit, deficits | en underskott, underskott
 inflation | n | inflation | تضخم | die Inflation | de inflatie | en inflation
 recession | n | recession | كساد | die Rezession, Rezessionen | de recessie, recessies | en recession, recessioner
 unemployment | n | unemployment | بطالة | die Arbeitslosigkeit | de werkloosheid | en arbetslöshet
