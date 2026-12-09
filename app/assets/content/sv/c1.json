@@ -725,8 +725,8 @@
    },
    "items": [
     "sv.c1.vocab.foerhandling",
-    "sv.c1.vocab.leverans",
-    "sv.c1.vocab.kompromiss"
+    "sv.c1.vocab.kompromiss",
+    "sv.c1.vocab.villkor"
    ]
   },
   {
@@ -739,7 +739,6 @@
     "ar": "لغة البيزنس: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.villkor",
     "sv.c1.vocab.ta_haensyn_till",
     "sv.c1.vocab.fatta_ett_beslut",
     "sv.c1.vocab.vidta_atgaerder"
@@ -789,7 +788,6 @@
    },
    "items": [
     "sv.c1.vocab.foerhandling",
-    "sv.c1.vocab.leverans",
     "sv.c1.vocab.kompromiss",
     "sv.c1.vocab.villkor",
     "sv.c1.vocab.ta_haensyn_till",
@@ -1157,11 +1155,11 @@
     "ar": "الفكاهة والتعبيرات: كلمات 1"
    },
    "items": [
-    "sv.c1.vocab.skaemt",
     "sv.c1.vocab.idiomatiskt_uttryck",
     "sv.c1.vocab.ordlek",
     "sv.c1.vocab.sarkastisk",
-    "sv.c1.vocab.oeverdriva"
+    "sv.c1.vocab.oeverdriva",
+    "sv.c1.vocab.retas"
    ]
   },
   {
@@ -1174,7 +1172,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 2"
    },
    "items": [
-    "sv.c1.vocab.retas",
     "sv.c1.vocab.skratta_at",
     "sv.c1.vocab.poaeng",
     "sv.c1.vocab.inte_min_grej",
@@ -1225,7 +1222,6 @@
     "ar": "مراجعة الوحدة 8"
    },
    "items": [
-    "sv.c1.vocab.skaemt",
     "sv.c1.vocab.idiomatiskt_uttryck",
     "sv.c1.vocab.ordlek",
     "sv.c1.vocab.sarkastisk",
@@ -1426,7 +1422,6 @@
     "ar": "العرض والمناظرة: كلمات 1"
    },
    "items": [
-    "sv.c1.vocab.presentation",
     "sv.c1.vocab.slutsats",
     "sv.c1.vocab.bild",
     "sv.c1.vocab.betona",
@@ -1493,7 +1488,6 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "sv.c1.vocab.presentation",
     "sv.c1.vocab.slutsats",
     "sv.c1.vocab.bild",
     "sv.c1.vocab.betona",
@@ -1523,28 +1517,28 @@
     "sv.c1.vocab.dilemma",
     "sv.c1.vocab.konsekvens",
     "sv.c1.vocab.sjaelvisk",
-    "sv.c1.vocab.kompromiss",
-    "sv.c1.vocab.fatta_ett_beslut",
-    "sv.c1.vocab.union",
-    "sv.c1.vocab.talesperson",
-    "sv.c1.vocab.koalition",
-    "sv.c1.vocab.metod",
-    "sv.c1.vocab.betydande",
-    "sv.c1.vocab.tendera_att",
-    "sv.c1.vocab.begraensning",
-    "sv.c1.vocab.beraettare",
-    "sv.c1.vocab.ironi",
-    "sv.c1.vocab.skildra",
-    "sv.c1.vocab.identitet",
-    "sv.c1.vocab.mangfald",
-    "sv.c1.vocab.skaemt",
-    "sv.c1.vocab.sarkastisk",
-    "sv.c1.vocab.skratta_at",
-    "sv.c1.vocab.barnlek",
-    "sv.c1.vocab.algoritm",
-    "sv.c1.vocab.automatisera",
-    "sv.c1.vocab.partiskhet",
-    "sv.c1.vocab.oesterrike"
+    "sv.c1.vocab.villkor",
+    "sv.c1.vocab.vidta_atgaerder",
+    "sv.c1.vocab.medlemsstat",
+    "sv.c1.vocab.opposition",
+    "sv.c1.vocab.foerkasta",
+    "sv.c1.vocab.urval",
+    "sv.c1.vocab.antagligen",
+    "sv.c1.vocab.tyda_pa",
+    "sv.c1.vocab.scen",
+    "sv.c1.vocab.huvudperson",
+    "sv.c1.vocab.spaenning",
+    "sv.c1.vocab.regissoer",
+    "sv.c1.vocab.tillhoerighet",
+    "sv.c1.vocab.rot",
+    "sv.c1.vocab.ordlek",
+    "sv.c1.vocab.retas",
+    "sv.c1.vocab.inte_min_grej",
+    "sv.c1.vocab.artificiell_intelligens",
+    "sv.c1.vocab.oevervakning",
+    "sv.c1.vocab.transparent",
+    "sv.c1.vocab.ansvarig",
+    "sv.c1.vocab.flandern"
    ]
   },
   {
@@ -2001,24 +1995,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.c1.vocab.foerhandling.audio"
-  },
-  {
-   "id": "sv.c1.vocab.leverans",
-   "lemma": "leverans",
-   "article": "en",
-   "plural": "leveranser",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "توصيل",
-    "en": "delivery"
-   },
-   "conceptId": "c.c1.delivery",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.c1.vocab.leverans.audio"
   },
   {
    "id": "sv.c1.vocab.kompromiss",
@@ -2823,24 +2799,6 @@
    "audioId": "sv.c1.vocab.i_den_man.audio"
   },
   {
-   "id": "sv.c1.vocab.skaemt",
-   "lemma": "skämt",
-   "article": "ett",
-   "plural": "skämt",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "نكتة",
-    "en": "joke"
-   },
-   "conceptId": "c.c1.joke",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.c1.vocab.skaemt.audio"
-  },
-  {
    "id": "sv.c1.vocab.idiomatiskt_uttryck",
    "lemma": "idiomatiskt uttryck",
    "article": "ett",
@@ -3395,24 +3353,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.c1.vocab.lokal.audio"
-  },
-  {
-   "id": "sv.c1.vocab.presentation",
-   "lemma": "presentation",
-   "article": "en",
-   "plural": "presentationer",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عرض تقديمي",
-    "en": "presentation"
-   },
-   "conceptId": "c.c1.presentation",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.c1.vocab.presentation.audio"
   },
   {
    "id": "sv.c1.vocab.slutsats",

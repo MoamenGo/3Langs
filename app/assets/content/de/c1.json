@@ -732,8 +732,8 @@
    },
    "items": [
     "de.c1.vocab.verhandlung",
-    "de.c1.vocab.lieferung",
-    "de.c1.vocab.kompromiss"
+    "de.c1.vocab.kompromiss",
+    "de.c1.vocab.bedingung"
    ]
   },
   {
@@ -746,7 +746,6 @@
     "ar": "لغة البيزنس: كلمات 2"
    },
    "items": [
-    "de.c1.vocab.bedingung",
     "de.c1.vocab.beruecksichtigen",
     "de.c1.vocab.eine_entscheidung_treffen",
     "de.c1.vocab.massnahmen_ergreifen"
@@ -796,7 +795,6 @@
    },
    "items": [
     "de.c1.vocab.verhandlung",
-    "de.c1.vocab.lieferung",
     "de.c1.vocab.kompromiss",
     "de.c1.vocab.bedingung",
     "de.c1.vocab.beruecksichtigen",
@@ -1164,11 +1162,11 @@
     "ar": "الفكاهة والتعبيرات: كلمات 1"
    },
    "items": [
-    "de.c1.vocab.witz",
     "de.c1.vocab.redewendung",
     "de.c1.vocab.wortspiel",
     "de.c1.vocab.sarkastisch",
-    "de.c1.vocab.uebertreiben"
+    "de.c1.vocab.uebertreiben",
+    "de.c1.vocab.necken"
    ]
   },
   {
@@ -1181,7 +1179,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 2"
    },
    "items": [
-    "de.c1.vocab.necken",
     "de.c1.vocab.auslachen",
     "de.c1.vocab.pointe",
     "de.c1.vocab.nicht_mein_ding",
@@ -1232,7 +1229,6 @@
     "ar": "مراجعة الوحدة 8"
    },
    "items": [
-    "de.c1.vocab.witz",
     "de.c1.vocab.redewendung",
     "de.c1.vocab.wortspiel",
     "de.c1.vocab.sarkastisch",
@@ -1433,7 +1429,6 @@
     "ar": "العرض والمناظرة: كلمات 1"
    },
    "items": [
-    "de.c1.vocab.praesentation",
     "de.c1.vocab.fazit",
     "de.c1.vocab.folie",
     "de.c1.vocab.hervorheben",
@@ -1500,7 +1495,6 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "de.c1.vocab.praesentation",
     "de.c1.vocab.fazit",
     "de.c1.vocab.folie",
     "de.c1.vocab.hervorheben",
@@ -1530,28 +1524,28 @@
     "de.c1.vocab.dilemma",
     "de.c1.vocab.folge",
     "de.c1.vocab.egoistisch",
-    "de.c1.vocab.kompromiss",
-    "de.c1.vocab.eine_entscheidung_treffen",
-    "de.c1.vocab.union",
-    "de.c1.vocab.sprecher",
-    "de.c1.vocab.koalition",
-    "de.c1.vocab.methode",
-    "de.c1.vocab.erheblich",
-    "de.c1.vocab.dazu_neigen",
-    "de.c1.vocab.einschraenkung",
-    "de.c1.vocab.erzaehler",
-    "de.c1.vocab.ironie",
-    "de.c1.vocab.darstellen",
-    "de.c1.vocab.identitaet",
-    "de.c1.vocab.vielfalt",
-    "de.c1.vocab.witz",
-    "de.c1.vocab.sarkastisch",
-    "de.c1.vocab.auslachen",
-    "de.c1.vocab.ein_kinderspiel",
-    "de.c1.vocab.algorithmus",
-    "de.c1.vocab.automatisieren",
-    "de.c1.vocab.voreingenommenheit",
-    "de.c1.vocab.oesterreich"
+    "de.c1.vocab.bedingung",
+    "de.c1.vocab.massnahmen_ergreifen",
+    "de.c1.vocab.mitgliedstaat",
+    "de.c1.vocab.opposition",
+    "de.c1.vocab.ablehnen",
+    "de.c1.vocab.stichprobe",
+    "de.c1.vocab.vermutlich",
+    "de.c1.vocab.darauf_hindeuten",
+    "de.c1.vocab.szene",
+    "de.c1.vocab.protagonist",
+    "de.c1.vocab.spannung",
+    "de.c1.vocab.regisseur",
+    "de.c1.vocab.zugehoerigkeit",
+    "de.c1.vocab.wurzel",
+    "de.c1.vocab.wortspiel",
+    "de.c1.vocab.necken",
+    "de.c1.vocab.nicht_mein_ding",
+    "de.c1.vocab.kuenstliche_intelligenz",
+    "de.c1.vocab.ueberwachung",
+    "de.c1.vocab.transparent",
+    "de.c1.vocab.rechenschaftspflichtig",
+    "de.c1.vocab.flandern"
    ]
   },
   {
@@ -2004,24 +1998,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.c1.vocab.verhandlung.audio"
-  },
-  {
-   "id": "de.c1.vocab.lieferung",
-   "lemma": "Lieferung",
-   "article": "die",
-   "plural": "Lieferungen",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "توصيل",
-    "en": "delivery"
-   },
-   "conceptId": "c.c1.delivery",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.c1.vocab.lieferung.audio"
   },
   {
    "id": "de.c1.vocab.kompromiss",
@@ -2822,24 +2798,6 @@
    "audioId": "de.c1.vocab.insofern.audio"
   },
   {
-   "id": "de.c1.vocab.witz",
-   "lemma": "Witz",
-   "article": "der",
-   "plural": "Witze",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "نكتة",
-    "en": "joke"
-   },
-   "conceptId": "c.c1.joke",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.c1.vocab.witz.audio"
-  },
-  {
    "id": "de.c1.vocab.redewendung",
    "lemma": "Redewendung",
    "article": "die",
@@ -3394,24 +3352,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.c1.vocab.einheimisch.audio"
-  },
-  {
-   "id": "de.c1.vocab.praesentation",
-   "lemma": "Präsentation",
-   "article": "die",
-   "plural": "Präsentationen",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عرض تقديمي",
-    "en": "presentation"
-   },
-   "conceptId": "c.c1.presentation",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.c1.vocab.praesentation.audio"
   },
   {
    "id": "de.c1.vocab.fazit",

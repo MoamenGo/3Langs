@@ -222,12 +222,82 @@ together | adv | together | مع بعض | zusammen | samen | tillsammans
 argue | v | to argue | يتخانق | sich streiten | ruzie maken | bråka
 remember | v | to remember | يفتكر | sich erinnern | zich herinneren | komma ihåg
 invite | v | to invite | يعزم | einladen | uitnodigen | bjuda in
+friend_male | n | (male) friend | صاحب | der Freund, Freunde | de vriend, vrienden | en vän, vänner
+friendship | n | friendship | صداقة | die Freundschaft, Freundschaften | de vriendschap, vriendschappen | en vänskap, vänskaper
+best_friend | n | best friend | أعز صاحب | der beste Freund, besten Freunde | de beste vriend, beste vrienden | en bästa vän, bästa vänner
+colleague | n | colleague | زميل شغل | der Kollege, Kollegen | de collega, collega's | en kollega, kollegor
+classmate | n | classmate | زميل دراسة | der Mitschüler, Mitschüler | de klasgenoot, klasgenoten | en klasskamrat, klasskamrater
+flatmate | n | flatmate | شريك في الشقة | der Mitbewohner, Mitbewohner | de huisgenoot, huisgenoten | en rumskamrat, rumskamrater
+acquaintance | n | acquaintance | معرفة | der Bekannte, Bekannten | de kennis, kennissen | en bekant, bekanta
+guest | n | guest | ضيف | der Gast, Gäste | de gast, gasten | en gäst, gäster
+host | n | host | المضيف | der Gastgeber, Gastgeber | de gastheer, gastheren | en värd, värdar
+couple | n | couple | اتنين مع بعض | das Paar, Paare | het stel, stellen | ett par, par
+partner | n | partner | شريك | der Partner, Partner | de partner, partners | en partner, partner
+husband | n | husband | جوز | der Ehemann, Ehemänner | de echtgenoot, echtgenoten | en make, makar
+wife | n | wife | مرات | die Ehefrau, Ehefrauen | de echtgenote, echtgenotes | en fru, fruar
+boyfriend | n | boyfriend | حبيب | der Freund, Freunde | de vriend, vrienden | en pojkvän, pojkvänner
+trust | v | to trust | يثق في | vertrauen | vertrouwen | lita på
+miss_person | v | to miss (someone) | يوحشك حد | vermissen | missen | sakna
+visit | v | to visit | يزور | besuchen | bezoeken | besöka
+stay_overnight | v | to stay overnight | يبات | übernachten | blijven slapen | övernatta
+laugh | v | to laugh | يضحك | lachen | lachen | skratta
+talk_v | v | to talk | يتكلم | reden | praten | prata
+call_v | v | to call (by phone) | يتصل | anrufen | bellen | ringa
+text_v | v | to text | يبعت رسالة | simsen | sms'en | messa
+promise | v | to promise | يوعد | versprechen | beloven | lova
+forgive | v | to forgive | يسامح | verzeihen | vergeven | förlåta
+secret | n | secret | سر | das Geheimnis, Geheimnisse | het geheim, geheimen | en hemlighet, hemligheter
+joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
+funny | adj | funny | مسلي | lustig | grappig | rolig
+honest | adj | honest | صادق | ehrlich | eerlijk | ärlig
+nice_person | adj | kind, nice | طيب | nett | aardig | snäll
+shy | adj | shy | خجول | schüchtern | verlegen | blyg
+jealous | adj | jealous | غيران | eifersüchtig | jaloers | svartsjuk
+angry | adj | angry | زعلان | wütend | boos | arg
+upset | adj | upset | متضايق | verärgert | verdrietig | ledsen
+lonely | adj | lonely | لوحده | einsam | eenzaam | ensam
+close_adj | adj | close (of a relationship) | قريب | eng | hecht | nära
+contact | n | contact | تواصل | der Kontakt, Kontakte | het contact, contacten | en kontakt, kontakter
+message | n | message | رسالة | die Nachricht, Nachrichten | het bericht, berichten | ett meddelande, meddelanden
+phone_call | n | phone call | مكالمة | der Anruf, Anrufe | het telefoontje, telefoontjes | ett telefonsamtal, telefonsamtal
+date_n | n | date (romantic) | موعد | die Verabredung, Verabredungen | het afspraakje, afspraakjes | en dejt, dejter
+quarrel | n | quarrel | خناقة | der Streit, Streite | de ruzie, ruzies | ett gräl, gräl
+advice | n | advice | نصيحة | der Rat, Ratschläge | het advies, adviezen | ett råd, råd
+opinion | n | opinion | رأي | die Meinung, Meinungen | de mening, meningen | en åsikt, åsikter
+agree | v | to agree | يوافق | zustimmen | het eens zijn | hålla med
+disagree | v | to disagree | يختلف | widersprechen | het oneens zijn | inte hålla med
+support | v | to support | يدعم | unterstützen | steunen | stötta
+share | v | to share | يشارك | teilen | delen | dela
+borrow | v | to borrow | يستلف | leihen | lenen | låna
+lend | v | to lend | يسلف | verleihen | uitlenen | låna ut
+gift | n | gift | هدية | das Geschenk, Geschenke | het cadeau, cadeaus | en present, presenter
+surprise | n | surprise | مفاجأة | die Überraschung, Überraschungen | de verrassing, verrassingen | en överraskning, överraskningar
+celebrate | v | to celebrate | يحتفل | feiern | vieren | fira
+meet_up | v | to meet up | يتجمعوا | sich treffen | afspreken | träffas
 """,
         "sentences": """
 I met my friend at a party. | قابلت صاحبي في حفلة. | Ich habe meinen Freund auf einer Party getroffen. | Ik heb mijn vriend op een feest ontmoet. | Jag träffade min vän på en fest.
 Can you help me? | ممكن تساعدني؟ | Kannst du mir helfen? | Kun je me helpen? | Kan du hjälpa mig?
 I remember our first holiday together. | فاكر أول إجازة لينا مع بعض. | Ich erinnere mich an unseren ersten Urlaub zusammen. | Ik herinner me onze eerste vakantie samen. | Jag kommer ihåg vår första semester tillsammans.
 We are inviting the neighbours. | هنعزم الجيران. | Wir laden die Nachbarn ein. | We nodigen de buren uit. | Vi bjuder in grannarna.
+My best friend and I met at school. | أنا وأعز صاحبي اتعرفنا في المدرسة. | Mein bester Freund und ich haben uns in der Schule kennengelernt. | Mijn beste vriend en ik hebben elkaar op school leren kennen. | Min bästa vän och jag lärde känna varandra i skolan.
+I trust her completely, she never tells my secrets. | بثق فيها تمامًا، عمرها ما تقول أسراري. | Ich vertraue ihr völlig, sie erzählt meine Geheimnisse nie. | Ik vertrouw haar volledig, ze vertelt mijn geheimen nooit. | Jag litar helt på henne, hon berättar aldrig mina hemligheter.
+My colleague and my flatmate are coming to the party. | زميلي في الشغل وشريكي في الشقة جايين الحفلة. | Mein Kollege und mein Mitbewohner kommen zur Party. | Mijn collega en mijn huisgenoot komen naar het feest. | Min kollega och min rumskamrat kommer på festen.
+The couple invited the guests and the host thanked them. | الاتنين عزو الضيوف، والمضيف شكرهم. | Das Paar hat die Gäste eingeladen, und der Gastgeber hat ihnen gedankt. | Het stel nodigde de gasten uit en de gastheer bedankte hen. | Paret bjöd in gästerna och värden tackade dem.
+My wife is angry because I forgot our date. | مراتي زعلانة عشان نسيت ميعادنا. | Meine Frau ist wütend, weil ich unsere Verabredung vergessen habe. | Mijn vrouw is boos omdat ik ons afspraakje vergeten ben. | Min fru är arg för att jag glömde vår dejt.
+He is shy, but he laughs at every joke. | هو خجول، بس بيضحك على كل نكتة. | Er ist schüchtern, aber er lacht über jeden Witz. | Hij is verlegen, maar hij lacht om elke grap. | Han är blyg men skrattar åt varje skämt.
+We argued, then I apologised and he forgave me. | اتخانقنا، وبعدين اعتذرت وهو سامحني. | Wir haben uns gestritten, dann habe ich mich entschuldigt und er hat mir verziehen. | We hebben ruzie gehad, toen heb ik mijn excuses aangeboden en hij heeft me vergeven. | Vi grälade, sedan bad jag om ursäkt och han förlät mig.
+I miss my old classmates, so I call them and we talk for hours. | وحشوني زمايلي القدام، فبتصل بيهم ونتكلم ساعات. | Ich vermisse meine alten Mitschüler, deshalb rufe ich sie an und wir reden stundenlang. | Ik mis mijn oude klasgenoten, dus ik bel ze en we praten uren. | Jag saknar mina gamla klasskamrater, så jag ringer dem och vi pratar i timmar.
+Can you lend me your car? I will bring it back tomorrow, I promise. | ممكن تسلفني عربيتك؟ هرجّعها بكرة، بوعدك. | Kannst du mir dein Auto leihen? Ich bringe es morgen zurück, verspreche ich. | Kun je me je auto lenen? Ik breng hem morgen terug, beloof ik. | Kan du låna mig din bil? Jag lämnar tillbaka den i morgon, jag lovar.
+She is honest and nice, and her opinion matters to me. | هي صادقة وطيبة، ورأيها مهم عندي. | Sie ist ehrlich und nett, und ihre Meinung ist mir wichtig. | Ze is eerlijk en aardig, en haar mening is belangrijk voor mij. | Hon är ärlig och snäll och hennes åsikt betyder mycket för mig.
+We disagree about the gift, so we share the cost. | إحنا مختلفين على الهدية، فبنتقاسم التكلفة. | Wir sind uns über das Geschenk nicht einig, also teilen wir die Kosten. | We zijn het oneens over het cadeau, dus we delen de kosten. | Vi är inte överens om presenten, så vi delar på kostnaden.
+The surprise party is on Saturday; we celebrate at my flat. | حفلة المفاجأة يوم السبت، وهنحتفل في شقتي. | Die Überraschungsparty ist am Samstag; wir feiern in meiner Wohnung. | Het verrassingsfeest is zaterdag; we vieren het in mijn appartement. | Överraskningsfesten är på lördag, vi firar i min lägenhet.
+My neighbour is only an acquaintance, but we meet up every week. | جاري مجرد معرفة، بس بنتقابل كل أسبوع. | Mein Nachbar ist nur ein Bekannter, aber wir treffen uns jede Woche. | Mijn buurman is alleen een kennis, maar we spreken elke week af. | Min granne är bara en bekant, men vi träffas varje vecka.
+She stays overnight when she visits me, and we talk until midnight. | بتنام عندي لما تزورني، ونتكلم لحد نص الليل. | Sie übernachtet bei mir, wenn sie mich besucht, und wir reden bis Mitternacht. | Ze blijft slapen als ze me bezoekt, en we praten tot middernacht. | Hon övernattar när hon besöker mig och vi pratar till midnatt.
+He is lonely and upset, so I support him and send him a message. | هو لوحده ومتضايق، فبدعمه وببعته رسالة. | Er ist einsam und verärgert, deshalb unterstütze ich ihn und schicke ihm eine Nachricht. | Hij is eenzaam en verdrietig, dus ik steun hem en stuur hem een bericht. | Han är ensam och ledsen, så jag stöttar honom och skickar ett meddelande.
+We are a close couple; my partner is also my best friend. | إحنا اتنين قريبين من بعض؛ شريكي كمان أعز صاحبي. | Wir sind ein enges Paar; mein Partner ist auch mein bester Freund. | Wij zijn een hecht stel; mijn partner is ook mijn beste vriend. | Vi är ett nära par, min partner är också min bästa vän.
+I need your advice about my boyfriend. | محتاج نصيحتك بخصوص حبيبي. | Ich brauche deinen Rat wegen meines Freundes. | Ik heb je advies nodig over mijn vriend. | Jag behöver ditt råd om min pojkvän.
+The phone call was short; she promised to text me later. | المكالمة كانت قصيرة؛ وعدت إنها تبعتيلي رسالة بعدين. | Der Anruf war kurz; sie hat versprochen, mir später zu schreiben. | Het telefoontje was kort; ze beloofde me later te sms'en. | Telefonsamtalet var kort, hon lovade att messa mig senare.
 """,
         "grammar": {
             "de": G(("Dative verbs and reflexive verbs", "أفعال الداتيف والأفعال الانعكاسية"),
@@ -265,12 +335,86 @@ red | adj | red | أحمر | rot | rood | röd
 blue | adj | blue | أزرق | blau | blauw | blå
 black | adj | black | أسود | schwarz | zwart | svart
 size | n | size | مقاس | die Größe, Größen | de maat, maten | en storlek, storlekar
+blouse | n | blouse | بلوزة | die Bluse, Blusen | de blouse, blouses | en blus, blusar
+sweater | n | sweater | بلوفر | der Pullover, Pullover | de trui, truien | en tröja, tröjor
+jacket | n | jacket | جاكيت | die Jacke, Jacken | het jasje, jasjes | en jacka, jackor
+coat | n | coat | بالطو | der Mantel, Mäntel | de jas, jassen | en rock, rockar
+trousers | n | trousers | بنطلون | die Hose, Hosen | de broek, broeken | en byxa, byxor
+jeans | n | jeans | جينز | die Jeans, Jeans | de spijkerbroek, spijkerbroeken | en jeans, jeans
+skirt | n | skirt | جيبة | der Rock, Röcke | de rok, rokken | en kjol, kjolar
+dress | n | dress | فستان | das Kleid, Kleider | de jurk, jurken | en klänning, klänningar
+suit | n | suit | بدلة | der Anzug, Anzüge | het pak, pakken | en kostym, kostymer
+tie | n | tie | كرافة | die Krawatte, Krawatten | de stropdas, stropdassen | en slips, slipsar
+scarf | n | scarf | سكارف | der Schal, Schals | de sjaal, sjaals | en halsduk, halsdukar
+gloves | n | gloves | جوانتي | die Handschuhe | de handschoenen | en handskar, handskar
+hat | n | hat | قبعة | der Hut, Hüte | de hoed, hoeden | en hatt, hattar
+cap | n | cap | كاب | die Mütze, Mützen | de pet, petten | en keps, kepsar
+boots | n | boots | بوت | die Stiefel | de laarzen | en stövlar, stövlar
+shoes | n | shoes | جزمة | die Schuhe | de schoenen | en skor, skor
+socks | n | socks | شراب | die Socken | de sokken | en strumpor, strumpor
+belt | n | belt | حزام | der Gürtel, Gürtel | de riem, riemen | en bälte, bälten
+bag | n | bag | شنطة | die Tasche, Taschen | de tas, tassen | en väska, väskor
+wallet | n | wallet | محفظة | die Geldbörse, Geldbörsen | de portemonnee, portemonnees | en plånbok, plånböcker
+watch | n | watch | ساعة يد | die Armbanduhr, Armbanduhren | het horloge, horloges | en klocka, klockor
+ring | n | ring | خاتم | der Ring, Ringe | de ring, ringen | en ring, ringar
+earring | n | earring | حلق | der Ohrring, Ohrringe | de oorbel, oorbellen | en örhänge, örhängen
+necklace | n | necklace | عقد | die Halskette, Halsketten | de ketting, kettingen | en halsband, halsband
+glasses | n | glasses | نضارة | die Brille, Brillen | de bril, brillen | en glasögon, glasögon
+sunglasses | n | sunglasses | نضارة شمس | die Sonnenbrille, Sonnenbrillen | de zonnebril, zonnebrillen | en solglasögon, solglasögon
+size | n | size | مقاس | die Größe, Größen | de maat, maten | en storlek, storlekar
+fitting_room | n | fitting room | غرفة القياس | die Umkleidekabine, Umkleidekabinen | de paskamer, paskamers | en provhytt, provhytter
+try_on | v | to try on | يقيس | anprobieren | passen | prova
+wear | v | to wear | يلبس | tragen | dragen | ha på sig
+put_on | v | to put on | يلبس (حاجة) | anziehen | aantrekken | ta på sig
+take_off | v | to take off | يقلع | ausziehen | uittrekken | ta av sig
+fit_v | v | to fit | على مقاسه | passen | passen | passa
+match_v | v | to match | يمشي مع | passen zu | bijpassen | passa ihop
+fashion | n | fashion | موضة | die Mode | de mode | mode, mode
+style | n | style | ستايل | der Stil, Stile | de stijl, stijlen | en stil, stilar
+trendy | adj | trendy | مودرن | modisch | modieus | modern
+old_fashioned | adj | old-fashioned | قديم | altmodisch | ouderwets | gammaldags
+pattern | n | pattern | نقشة | das Muster, Muster | het patroon, patronen | ett mönster, mönster
+striped | adj | striped | مقلّم | gestreift | gestreept | randig
+plain | adj | plain (no pattern) | سادة | einfarbig | effen | enfärgad
+tight | adj | tight | ضيق | eng | strak | trång
+loose | adj | loose | واسع | weit | los | vid
+comfortable | adj | comfortable | مريح | bequem | comfortabel | bekväm
+cotton | n | cotton | قطن | die Baumwolle | het katoen | bomull, bomull
+wool | n | wool | صوف | die Wolle | de wol | ull, ull
+leather | n | leather | جلد | das Leder | het leer | läder, läder
+second_hand | adj | second-hand | مستعمل | gebraucht | tweedehands | begagnad
+sale | n | sale | تخفيضات | der Schlussverkauf, Schlussverkäufe | de uitverkoop, uitverkopen | en rea, reor
+discount | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | en rabatt, rabatter
+refund | n | refund | استرجاع فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
+exchange | v | to exchange | يستبدل | umtauschen | omruilen | byta
+receipt | n | receipt | فاتورة | der Kassenzettel, Kassenzettel | de bon, bonnen | ett kvitto, kvitton
+shop_assistant | n | shop assistant | البياع | der Verkäufer, Verkäufer | de verkoper, verkopers | en expedit, expediter
+wardrobe | n | wardrobe | دولاب هدوم | der Kleiderschrank, Kleiderschränke | de kledingkast, kledingkasten | en garderob, garderober
+mirror | n | mirror | مراية | der Spiegel, Spiegel | de spiegel, spiegels | en spegel, speglar
+haircut | n | haircut | قصة شعر | der Haarschnitt, Haarschnitte | het kapsel, kapsels | en frisyr, frisyrer
+beard | n | beard | دقن | der Bart, Bärte | de baard, baarden | ett skägg, skägg
+curly | adj | curly | مجعد | lockig | krullend | lockig
+bald | adj | bald | أصلع | kahl | kaal | flintskallig
+slim | adj | slim | رفيع | schlank | slank | smal
 """,
         "sentences": """
 I am wearing a blue jacket. | لابس جاكيت أزرق. | Ich trage eine blaue Jacke. | Ik draag een blauwe jas. | Jag har på mig en blå jacka.
 Can I try on the black trousers? | ممكن أقيس البنطلون الأسود؟ | Kann ich die schwarze Hose anprobieren? | Mag ik de zwarte broek passen? | Kan jag prova de svarta byxorna?
 Which size do you need? | محتاج مقاس كام؟ | Welche Größe brauchen Sie? | Welke maat heeft u nodig? | Vilken storlek behöver ni?
 This red dress is very nice. | الفستان الأحمر ده حلو جدًا. | Dieses rote Kleid ist sehr schön. | Deze rode jurk is heel mooi. | Den här röda klänningen är mycket fin.
+I am trying on the blue jacket in the fitting room. | بجرب الجاكيت الأزرق في غرفة القياس. | Ich probiere die blaue Jacke in der Umkleidekabine an. | Ik pas het blauwe jasje in de paskamer. | Jag provar den blå jackan i provhytten.
+The trousers are too tight; do you have them in a bigger size? | البنطلون ضيق أوي؛ عندكم مقاس أكبر؟ | Die Hose ist zu eng; haben Sie sie in einer größeren Größe? | De broek is te strak; hebt u hem in een grotere maat? | Byxorna är för trånga, har ni dem i en större storlek?
+This sweater is comfortable and it matches my shoes. | البلوفر ده مريح ويمشي مع جزمتي. | Dieser Pullover ist bequem und passt zu meinen Schuhen. | Deze trui is comfortabel en past bij mijn schoenen. | Den här tröjan är bekväm och passar ihop med mina skor.
+She wears a scarf, gloves and a hat in winter. | بتلبس سكارف وجوانتي وقبعة في الشتا. | Sie trägt im Winter einen Schal, Handschuhe und eine Mütze. | Ze draagt in de winter een sjaal, handschoenen en een pet. | Hon har halsduk, handskar och en keps på vintern.
+I would like to exchange this shirt, here is the receipt. | عايز أستبدل القميص ده، ودي الفاتورة. | Ich möchte dieses Hemd umtauschen, hier ist der Kassenzettel. | Ik wil dit overhemd omruilen, hier is de bon. | Jag vill byta den här skjortan, här är kvittot.
+The wool coat is in the sale with a big discount. | البالطو الصوف في التخفيضات بخصم كبير. | Der Wollmantel ist im Schlussverkauf mit großem Rabatt. | De wollen jas is in de uitverkoop met veel korting. | Yllekappan är på rea med stor rabatt.
+He is bald and has a beard, so he looks older. | هو أصلع وعنده دقن، فشكله أكبر. | Er ist kahl und hat einen Bart, deshalb sieht er älter aus. | Hij is kaal en heeft een baard, dus hij ziet er ouder uit. | Han är flintskallig och har skägg, så han ser äldre ut.
+I like plain clothes, but my sister likes striped patterns. | أنا بحب الهدوم السادة، بس أختي بتحب النقشات المقلّمة. | Ich mag einfarbige Kleidung, aber meine Schwester mag gestreifte Muster. | Ik houd van effen kleding, maar mijn zus houdt van gestreepte patronen. | Jag gillar enfärgade kläder men min syster gillar randiga mönster.
+Second-hand clothes are cheaper, but they do not always fit. | الهدوم المستعملة أرخص، بس مش دايمًا على المقاس. | Gebrauchte Kleidung ist billiger, aber sie passt nicht immer. | Tweedehandskleding is goedkoper, maar het past niet altijd. | Begagnade kläder är billigare men de passar inte alltid.
+The shop assistant showed me a leather bag and a necklace. | البياع وراني شنطة جلد وعقد. | Der Verkäufer hat mir eine Ledertasche und eine Halskette gezeigt. | De verkoper liet me een leren tas en een ketting zien. | Expediten visade mig en läderväska och ett halsband.
+My wardrobe is full, so I put the old shoes in a bag. | الدولاب مليان، فبحط الجزم القديمة في شنطة. | Mein Kleiderschrank ist voll, deshalb lege ich die alten Schuhe in eine Tasche. | Mijn kledingkast is vol, dus ik doe de oude schoenen in een tas. | Min garderob är full, så jag lägger de gamla skorna i en väska.
+She looked in the mirror and took off her sunglasses. | بصّت في المراية وقلعت النضارة الشمس. | Sie hat in den Spiegel geschaut und die Sonnenbrille abgenommen. | Ze keek in de spiegel en zette haar zonnebril af. | Hon tittade i spegeln och tog av sig solglasögonen.
+That suit is old-fashioned, but the style suits you. | البدلة دي قديمة، بس الستايل جايب معاك. | Der Anzug ist altmodisch, aber der Stil steht dir. | Dat pak is ouderwets, maar de stijl staat je goed. | Den kostymen är gammaldags men stilen passar dig.
 """,
         "grammar": {
             "de": G(("Adjective endings and welch-, dies-", "نهايات الصفات وwelch- وdies-"),
@@ -309,12 +453,83 @@ put_lay | v | to put (lying) | يحط (نايم) | legen | leggen | lägga
 hang | v | to hang | يعلّق | hängen | hangen | hänga
 landlord | n | landlord | صاحب البيت | der Vermieter, Vermieter | de verhuurder, verhuurders | en hyresvärd, hyresvärdar
 neighbourhood | n | neighbourhood | حي، منطقة | die Gegend, Gegenden | de buurt, buurten | ett område, områden
+flat | n | flat, apartment | شقة | die Wohnung, Wohnungen | het appartement, appartementen | en lägenhet, lägenheter
+landlord | n | landlord | صاحب الشقة | der Vermieter, Vermieter | de verhuurder, verhuurders | en hyresvärd, hyresvärdar
+tenant | n | tenant | المستأجر | der Mieter, Mieter | de huurder, huurders | en hyresgäst, hyresgäster
+lease | n | lease, tenancy agreement | عقد الإيجار | der Mietvertrag, Mietverträge | het huurcontract, huurcontracten | ett hyreskontrakt, hyreskontrakt
+deposit | n | deposit | تأمين | die Kaution, Kautionen | de borg, borgen | en deposition, depositioner
+rent_v | v | to rent | يأجر | mieten | huren | hyra
+utilities | n | utilities | فواتير المرافق | die Nebenkosten | de energiekosten | el, vatten och värme
+electricity | n | electricity | كهربا | der Strom | de stroom | el, el
+gas_bill | n | gas bill | فاتورة الغاز | die Gasrechnung, Gasrechnungen | de gasrekening, gasrekeningen | en gasräkning, gasräkningar
+water_bill | n | water bill | فاتورة المياه | die Wasserrechnung, Wasserrechnungen | de waterrekening, waterrekeningen | en vattenräkning, vattenräkningar
+furnished | adj | furnished | مفروش | möbliert | gemeubileerd | möblerad
+unfurnished | adj | unfurnished | من غير فرش | unmöbliert | gemeubileerd? | omöblerad
+move_in | v | to move in | يسكن | einziehen | intrekken | flytta in
+move_out | v | to move out | يطلع من الشقة | ausziehen | uittrekken | flytta ut
+notice_period | n | notice period | مدة الإخطار | die Kündigungsfrist, Kündigungsfristen | de opzegtermijn, opzegtermijnen | en uppsägningstid, uppsägningstider
+suburb | n | suburb | ضاحية | der Vorort, Vororte | de buitenwijk, buitenwijken | en förort, förorter
+city_centre | n | city centre | وسط البلد | die Innenstadt | het centrum | centrum, centrum
+outskirts | n | outskirts | أطراف المدينة | der Stadtrand | de rand van de stad | utkanten, utkanterna
+countryside | n | countryside | الريف | das Land | het platteland | landsbygden, landsbygden
+block_of_flats | n | block of flats | عمارة | das Mehrfamilienhaus, Mehrfamilienhäuser | het flatgebouw, flatgebouwen | ett hyreshus, hyreshus
+ground_floor | n | ground floor | الدور الأرضي | das Erdgeschoss | de begane grond | bottenvåningen, bottenvåningen
+top_floor | n | top floor | الدور الأخير | das Obergeschoss | de bovenste verdieping | översta våningen
+lift | n | lift | أسانسير | der Aufzug, Aufzüge | de lift, liften | en hiss, hissar
+stairs | n | stairs | سلم | die Treppe, Treppen | de trap, trappen | en trappa, trappor
+attic | n | attic | علّية | der Dachboden, Dachböden | de zolder, zolders | en vind, vindar
+storage_room | n | storage room | مخزن | der Abstellraum, Abstellräume | de berging, bergingen | ett förråd, förråd
+parking_space | n | parking space | مكان ركنة | der Parkplatz, Parkplätze | de parkeerplaats, parkeerplaatsen | en parkeringsplats, parkeringsplatser
+fence | n | fence | سور | der Zaun, Zäune | het hek, hekken | ett staket, staket
+hedge | n | hedge | سور شجر | die Hecke, Hecken | de heg, heggen | en häck, häckar
+lawn | n | lawn | نجيلة | der Rasen | het gazon, gazons | en gräsmatta, gräsmattor
+repair | v | to repair | يصلّح | reparieren | repareren | reparera
+plumber | n | plumber | سباك | der Klempner, Klempner | de loodgieter, loodgieters | en rörmokare, rörmokare
+electrician | n | electrician | كهربائي | der Elektriker, Elektriker | de elektricien, elektriciens | en elektriker, elektriker
+handyman | n | handyman | صنايعي | der Handwerker, Handwerker | de klusjesman, klusjesmannen | en hantverkare, hantverkare
+leak | n | leak | تسريب | das Leck, Lecks | de lekkage, lekkages | ett läckage, läckage
+mould | n | mould | عفن | der Schimmel | de schimmel | mögel, mögel
+damp | adj | damp | رطب | feucht | vochtig | fuktig
+paint_v | v | to paint | يدهن | streichen | schilderen | måla
+wallpaper | n | wallpaper | ورق حيطة | die Tapete, Tapeten | het behang | en tapet, tapeter
+renovate | v | to renovate | يجدد | renovieren | renoveren | renovera
+furniture | n | furniture | عفش | die Möbel | de meubels | möbler, möbler
+delivery | n | delivery | توصيل | die Lieferung, Lieferungen | de bezorging, bezorgingen | en leverans, leveranser
+assemble | v | to assemble | يركّب | aufbauen | in elkaar zetten | montera
+bin | n | bin | زبالة (سلة) | der Mülleimer, Mülleimer | de vuilnisbak, vuilnisbakken | en soptunna, soptunnor
+recycling | n | recycling | إعادة تدوير | das Recycling | het recyclen | återvinning, återvinning
+contract | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | ett kontrakt, kontrakt
+sign_v | v | to sign | يوقّع | unterschreiben | ondertekenen | skriva under
+quiet_area | n | quiet area | منطقة هادية | die ruhige Gegend | de rustige buurt | ett lugnt område
+noisy_street | n | noisy street | شارع فيه دوشة | die laute Straße | de lawaaiige straat | en bullrig gata
+move_boxes | n | moving boxes | كراتين النقل | die Umzugskartons | de verhuisdozen | flyttlådor, flyttlådor
+storage | n | storage | تخزين | der Stauraum | de opslag | förvaring, förvaring
+space | n | space, room | مساحة | der Platz | de ruimte | plats, plats
+view | n | view | منظر | die Aussicht, Aussichten | het uitzicht, uitzichten | en utsikt, utsikter
+floor | n | floor (storey) | دور | die Etage, Etagen | de verdieping, verdiepingen | en våning, våningar
+roof | n | roof | سطح | das Dach, Dächer | het dak, daken | ett tak, tak
+garage | n | garage | جراج | die Garage, Garagen | de garage, garages | ett garage, garage
 """,
         "sentences": """
 The rent is too expensive. | الإيجار غالي أوي. | Die Miete ist zu teuer. | De huur is te duur. | Hyran är för dyr.
 I put the shelf against the wall. | حطيت الرف على الحيطة. | Ich stelle das Regal an die Wand. | Ik zet de plank tegen de muur. | Jag ställer hyllan mot väggen.
 The picture is hanging on the wall. | الصورة متعلقة على الحيطة. | Das Bild hängt an der Wand. | Het schilderij hangt aan de muur. | Tavlan hänger på väggen.
 We live in a quiet neighbourhood. | ساكنين في منطقة هادية. | Wir wohnen in einer ruhigen Gegend. | We wonen in een rustige buurt. | Vi bor i ett lugnt område.
+We are renting a furnished flat on the top floor. | بنأجر شقة مفروشة في الدور الأخير. | Wir mieten eine möblierte Wohnung im Obergeschoss. | We huren een gemeubileerd appartement op de bovenste verdieping. | Vi hyr en möblerad lägenhet på översta våningen.
+The landlord wants a deposit and a one-year lease. | صاحب الشقة عايز تأمين وعقد إيجار لسنة. | Der Vermieter will eine Kaution und einen Mietvertrag für ein Jahr. | De verhuurder wil een borg en een huurcontract voor een jaar. | Hyresvärden vill ha en deposition och ett hyreskontrakt på ett år.
+Rent, electricity and the gas bill are expensive this winter. | الإيجار والكهربا وفاتورة الغاز غاليين الشتا دي. | Miete, Strom und die Gasrechnung sind diesen Winter teuer. | Huur, stroom en de gasrekening zijn deze winter duur. | Hyran, elen och gasräkningen är dyra i vinter.
+We moved in on the first of May and the tenant before us moved out in April. | سكنا أول مايو، والمستأجر اللي قبلنا طلع في أبريل. | Wir sind am ersten Mai eingezogen, und der Mieter vor uns ist im April ausgezogen. | We zijn op één mei ingetrokken en de huurder voor ons is in april uitgetrokken. | Vi flyttade in den första maj och hyresgästen före oss flyttade ut i april.
+The flat is in a quiet area on the outskirts, not in the city centre. | الشقة في منطقة هادية على أطراف المدينة، مش وسط البلد. | Die Wohnung liegt in einer ruhigen Gegend am Stadtrand, nicht in der Innenstadt. | Het appartement ligt in een rustige buurt aan de rand van de stad, niet in het centrum. | Lägenheten ligger i ett lugnt område i utkanten, inte i centrum.
+There is a lift in the block of flats, but the stairs are faster. | فيه أسانسير في العمارة، بس السلم أسرع. | Im Mehrfamilienhaus gibt es einen Aufzug, aber die Treppe ist schneller. | Er is een lift in het flatgebouw, maar de trap is sneller. | Det finns en hiss i hyreshuset men trappan är snabbare.
+We use the attic and the storage room for moving boxes. | بنستخدم العلّية والمخزن لكراتين النقل. | Wir nutzen den Dachboden und den Abstellraum für Umzugskartons. | We gebruiken de zolder en de berging voor verhuisdozen. | Vi använder vinden och förrådet för flyttlådor.
+The fence and the hedge around the lawn need repair. | السور والشجر حوالين النجيلة محتاجين تصليح. | Der Zaun und die Hecke um den Rasen brauchen eine Reparatur. | Het hek en de heg om het gazon moeten gerepareerd worden. | Staketet och häcken runt gräsmattan behöver repareras.
+The plumber came because of a leak, and the electrician checked the electricity. | السباك جه عشان تسريب، والكهربائي كشف على الكهربا. | Der Klempner kam wegen eines Lecks, und der Elektriker hat den Strom geprüft. | De loodgieter kwam voor een lekkage en de elektricien controleerde de stroom. | Rörmokaren kom för ett läckage och elektrikern kontrollerade elen.
+There is mould on the wall and the room feels damp. | فيه عفن على الحيطة، والأوضة حاسة إنها رطبة. | An der Wand ist Schimmel und das Zimmer fühlt sich feucht an. | Er zit schimmel op de muur en de kamer voelt vochtig aan. | Det finns mögel på väggen och rummet känns fuktigt.
+We want to paint the walls and put up new wallpaper. | عايزين ندهن الحيطة ونحط ورق حيطة جديد. | Wir wollen die Wände streichen und neue Tapeten anbringen. | We willen de muren schilderen en nieuw behang aanbrengen. | Vi vill måla väggarna och sätta upp ny tapet.
+The furniture delivery comes on Monday, then we assemble the shelves. | توصيل العفش يوم الاثنين، وبعدين نركّب الرفوف. | Die Möbellieferung kommt am Montag, dann bauen wir die Regale auf. | De meubelbezorging komt maandag, dan zetten we de rekken in elkaar. | Möbelleveransen kommer på måndag, sedan monterar vi hyllorna.
+We put the old things in the bin and the recycling is in the garage. | بنحط الحاجات القديمة في الزبالة، وإعادة التدوير في الجراج. | Wir tun die alten Sachen in den Mülleimer, und das Recycling steht in der Garage. | We doen de oude spullen in de vuilnisbak en het recyclen staat in de garage. | Vi lägger de gamla sakerna i soptunnan och återvinningen står i garaget.
+Before you sign the contract, read the notice period. | قبل ما توقّع العقد، اقرا مدة الإخطار. | Bevor du den Vertrag unterschreibst, lies die Kündigungsfrist. | Voordat je het contract ondertekent, lees de opzegtermijn. | Innan du skriver under kontraktet, läs uppsägningstiden.
+The view from the top floor is beautiful, and there is a parking space. | المنظر من الدور الأخير حلو، وفيه مكان ركنة. | Die Aussicht aus dem Obergeschoss ist schön, und es gibt einen Parkplatz. | Het uitzicht vanaf de bovenste verdieping is mooi en er is een parkeerplaats. | Utsikten från översta våningen är vacker och det finns en parkeringsplats.
 """,
         "grammar": {
             "de": G(("Two-way prepositions: wohin? and wo?", "حروف الجر ذات الوجهين: wohin؟ وwo؟"),
@@ -351,12 +566,93 @@ because | conj | because | عشان | weil | omdat | eftersom
 that_conj | conj | that | إن | dass | dat | att
 busy | adj | busy | مشغول | beschäftigt | druk | upptagen
 interesting | adj | interesting | ممتع، مثير للاهتمام | interessant | interessant | intressant
+employer | n | employer | صاحب العمل | der Arbeitgeber, Arbeitgeber | de werkgever, werkgevers | en arbetsgivare, arbetsgivare
+boss | n | boss | المدير | der Chef, Chefs | de baas, bazen | en chef, chefer
+manager | n | manager | مدير الإدارة | der Manager, Manager | de manager, managers | en chef, chefer
+department | n | department | قسم | die Abteilung, Abteilungen | de afdeling, afdelingen | en avdelning, avdelningar
+staff | n | staff | الموظفين | die Belegschaft | het personeel | personal, personal
+salary | n | salary | راتب | das Gehalt, Gehälter | het salaris, salarissen | en lön, löner
+wage | n | hourly wage | أجر بالساعة | der Lohn, Löhne | het uurloon, uurloonen | en timlön, timlöner
+bonus | n | bonus | بونص | der Bonus, Boni | de bonus, bonussen | en bonus, bonusar
+overtime | n | overtime | عمل إضافي | die Überstunden | de overuren | övertid, övertid
+part_time | adj | part-time | دوام جزئي | in Teilzeit | in deeltijd | deltid, deltid
+full_time | adj | full-time | دوام كامل | in Vollzeit | fulltime | heltid, heltid
+temporary | adj | temporary | مؤقت | befristet | tijdelijk | tillfällig
+permanent | adj | permanent | دائم | unbefristet | vast | fast
+probation | n | probation period | فترة تجربة | die Probezeit, Probezeiten | de proeftijd, proeftijden | en provanställning, provanställningar
+apply_job | v | to apply for a job | يقدم على شغل | sich bewerben | solliciteren | söka jobb
+application | n | application | طلب توظيف | die Bewerbung, Bewerbungen | de sollicitatie, sollicitaties | en ansökan, ansökningar
+cv | n | CV, résumé | السيرة الذاتية | der Lebenslauf, Lebensläufe | het cv, cv's | ett cv, cv
+interview | n | job interview | مقابلة | das Vorstellungsgespräch, Vorstellungsgespräche | het sollicitatiegesprek, sollicitatiegesprekken | en intervju, intervjuer
+hire | v | to hire | يوظّف | einstellen | aannemen | anställa
+fire | v | to fire, to dismiss | يفصل من الشغل | kündigen | ontslaan | säga upp
+resign | v | to resign | يستقيل | kündigen | ontslag nemen | säga upp sig
+unemployment | n | unemployment | بطالة | die Arbeitslosigkeit | de werkloosheid | arbetslöshet, arbetslöshet
+union | n | trade union | نقابة | die Gewerkschaft, Gewerkschaften | de vakbond, vakbonden | ett fackförbund, fackförbund
+meeting | n | meeting | اجتماع | die Besprechung, Besprechungen | de vergadering, vergaderingen | ett möte, möten
+deadline | n | deadline | آخر موعد | die Frist, Fristen | de deadline, deadlines | en deadline, deadlines
+project | n | project | مشروع | das Projekt, Projekte | het project, projecten | ett projekt, projekt
+client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en kund, kunder
+task | n | task | مهمة | die Aufgabe, Aufgaben | de taak, taken | en uppgift, uppgifter
+report | n | report | تقرير | der Bericht, Berichte | het verslag, verslagen | en rapport, rapporter
+presentation | n | presentation | عرض تقديمي | der Vortrag, Vorträge | de presentatie, presentaties | en presentation, presentationer
+printer | n | printer | طابعة | der Drucker, Drucker | de printer, printers | en skrivare, skrivare
+photocopy | v | to photocopy | يصوّر | kopieren | kopiëren | kopiera
+stationery | n | stationery | أدوات مكتبية | die Schreibwaren | de kantoorartikelen | kontorsmaterial, kontorsmaterial
+office | n | office | مكتب | das Büro, Büros | het kantoor, kantoren | ett kontor, kontor
+factory | n | factory | مصنع | die Fabrik, Fabriken | de fabriek, fabrieken | en fabrik, fabriker
+warehouse | n | warehouse | مخزن بضائع | das Lager, Lager | het magazijn, magazijnen | ett lager, lager
+driver | n | driver | سواق | der Fahrer, Fahrer | de chauffeur, chauffeurs | en chaufför, chaufförer
+nurse | n | nurse | ممرضة | die Krankenschwester, Krankenschwestern | de verpleegkundige, verpleegkundigen | en sjuksköterska, sjuksköterskor
+engineer | n | engineer | مهندس | der Ingenieur, Ingenieure | de ingenieur, ingenieurs | en ingenjör, ingenjörer
+lawyer | n | lawyer | محامي | der Anwalt, Anwälte | de advocaat, advocaten | en advokat, advokater
+accountant | n | accountant | محاسب | der Buchhalter, Buchhalter | de accountant, accountants | en revisor, revisorer
+chef | n | chef | شيف | der Koch, Köche | de kok, koks | en kock, kockar
+mechanic | n | mechanic | ميكانيكي | der Mechaniker, Mechaniker | de monteur, monteurs | en mekaniker, mekaniker
+farmer | n | farmer | فلاح | der Bauer, Bauern | de boer, boeren | en bonde, bönder
+raise | n | pay rise | زيادة | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | en löneförhöjning, löneförhöjningar
+promotion | n | promotion | ترقية | die Beförderung, Beförderungen | de promotie, promoties | en befordran, befordringar
+career | n | career | مسار مهني | die Karriere, Karrieren | de carrière, carrières | en karriär, karriärer
+experience | n | experience | خبرة | die Erfahrung, Erfahrungen | de ervaring, ervaringen | en erfarenhet, erfarenheter
+skills | n | skills | مهارات | die Fähigkeiten | de vaardigheden | färdigheter, färdigheter
+training | n | training | تدريب | die Schulung, Schulungen | de training, trainingen | en utbildning, utbildningar
+course | n | course | كورس | der Kurs, Kurse | de cursus, cursussen | en kurs, kurser
+certificate | n | certificate | شهادة معتمدة | das Zertifikat, Zertifikate | het certificaat, certificaten | ett certifikat, certifikat
+internship | n | internship | تدريب عملي | das Praktikum, Praktika | de stage, stages | en praktik, praktiker
+volunteer | v | to volunteer | يتطوع | sich ehrenamtlich engagieren | vrijwilligerswerk doen | volontärarbeta
+teamwork | n | teamwork | عمل جماعي | die Teamarbeit | het teamwork | teamwork, teamwork
+responsibility | n | responsibility | مسؤولية | die Verantwortung, Verantwortungen | de verantwoordelijkheid, verantwoordelijkheden | ett ansvar, ansvar
+pressure | n | pressure | ضغط | der Druck | de druk | press, press
+stress | n | stress | توتر | der Stress | de stress | stress, stress
+remote_work | n | remote work | شغل من البيت | die Heimarbeit | het thuiswerken | distansarbete, distansarbete
+commute | v | to commute | يروح وييجي للشغل | pendeln | pendelen | pendla
+lunch_break | n | lunch break | بريك الغدا | die Mittagspause, Mittagspausen | de lunchpauze, lunchpauzes | en lunchrast, lunchraster
+sick_leave | n | sick leave | أجازة مرضية | die Krankmeldung, Krankmeldungen | het ziekmelden | en sjukskrivning, sjukskrivningar
+holiday_days | n | holidays, annual leave | أيام الأجازة | der Urlaub | de vakantiedagen | semesterdagar, semesterdagar
 """,
         "sentences": """
 I like my job because it is interesting. | بحب شغلي عشان ممتع. | Ich mag meine Arbeit, weil sie interessant ist. | Ik vind mijn werk leuk, omdat het interessant is. | Jag gillar mitt jobb eftersom det är intressant.
 I think that the meeting is at ten. | أعتقد إن الاجتماع الساعة عشرة. | Ich glaube, dass die Besprechung um zehn ist. | Ik denk dat de vergadering om tien uur is. | Jag tror att mötet är klockan tio.
 I would like to earn more. | نفسي أكسب أكتر. | Ich würde gern mehr verdienen. | Ik zou graag meer verdienen. | Jag skulle vilja tjäna mer.
 Today I am very busy. | النهاردة أنا مشغول جدًا. | Heute bin ich sehr beschäftigt. | Vandaag heb ik het heel druk. | I dag är jag mycket upptagen.
+My employer gave me a permanent contract after the probation period. | صاحب العمل أداني عقد دائم بعد فترة التجربة. | Mein Arbeitgeber hat mir nach der Probezeit einen unbefristeten Vertrag gegeben. | Mijn werkgever gaf me na de proeftijd een vast contract. | Min arbetsgivare gav mig ett fast kontrakt efter provanställningen.
+I applied for a job in another department and got an interview. | قدمت على شغل في قسم تاني وجالي مقابلة. | Ich habe mich in einer anderen Abteilung beworben und hatte ein Vorstellungsgespräch. | Ik heb op een baan in een andere afdeling gesolliciteerd en had een sollicitatiegesprek. | Jag sökte jobb på en annan avdelning och fick en intervju.
+The salary is good, but the overtime is not paid. | الراتب حلو، بس العمل الإضافي مش مدفوع. | Das Gehalt ist gut, aber die Überstunden werden nicht bezahlt. | Het salaris is goed, maar de overuren worden niet betaald. | Lönen är bra men övertiden betalas inte.
+She works part-time because she has two children. | بتشتغل دوام جزئي عشان عندها طفلين. | Sie arbeitet in Teilzeit, weil sie zwei Kinder hat. | Ze werkt in deeltijd omdat ze twee kinderen heeft. | Hon arbetar deltid eftersom hon har två barn.
+The manager called a meeting because the deadline is on Friday. | المدير عمل اجتماع عشان آخر موعد يوم الجمعة. | Der Manager hat eine Besprechung einberufen, weil die Frist am Freitag ist. | De manager riep een vergadering bijeen omdat de deadline vrijdag is. | Chefen kallade till möte eftersom deadlinen är på fredag.
+Our team finished the project and wrote the report. | فريقنا خلّص المشروع وكتب التقرير. | Unser Team hat das Projekt beendet und den Bericht geschrieben. | Ons team heeft het project afgerond en het verslag geschreven. | Vårt team avslutade projektet och skrev rapporten.
+I have to photocopy these documents; the printer is broken. | لازم أصوّر الورق ده؛ الطابعة خربانة. | Ich muss diese Dokumente kopieren; der Drucker ist kaputt. | Ik moet deze documenten kopiëren; de printer is kapot. | Jag måste kopiera de här dokumenten, skrivaren är trasig.
+He works in a factory, she works in a warehouse as a driver. | هو بيشتغل في مصنع، وهي بتشتغل في مخزن بضائع كسواقة. | Er arbeitet in einer Fabrik, sie arbeitet in einem Lager als Fahrerin. | Hij werkt in een fabriek, zij werkt in een magazijn als chauffeur. | Han arbetar på en fabrik, hon arbetar på ett lager som chaufför.
+My sister is a nurse, my brother is an engineer and my uncle is a lawyer. | أختي ممرضة، وأخويا مهندس، وعمي محامي. | Meine Schwester ist Krankenschwester, mein Bruder ist Ingenieur und mein Onkel ist Anwalt. | Mijn zus is verpleegkundige, mijn broer is ingenieur en mijn oom is advocaat. | Min syster är sjuksköterska, min bror är ingenjör och min farbror är advokat.
+The chef and the mechanic work in the same street as the accountant. | الشيف والميكانيكي بيشتغلوا في نفس الشارع بتاع المحاسب. | Der Koch und der Mechaniker arbeiten in derselben Straße wie der Buchhalter. | De kok en de monteur werken in dezelfde straat als de accountant. | Kocken och mekanikern arbetar på samma gata som revisorn.
+I asked for a pay rise, but I got a promotion instead. | طلبت زيادة، بس جالي ترقية بدالها. | Ich habe um eine Gehaltserhöhung gebeten, aber ich habe eine Beförderung bekommen. | Ik vroeg om een loonsverhoging, maar ik kreeg een promotie. | Jag bad om löneförhöjning men fick en befordran i stället.
+For this career you need experience, skills and a certificate. | للمسار المهني ده محتاج خبرة ومهارات وشهادة. | Für diese Karriere brauchst du Erfahrung, Fähigkeiten und ein Zertifikat. | Voor deze carrière heb je ervaring, vaardigheden en een certificaat nodig. | För den här karriären behöver du erfarenhet, färdigheter och ett certifikat.
+I did an internship and a course, and now I do volunteer work. | عملت تدريب عملي وكورس، ودلوقتي بتطوع. | Ich habe ein Praktikum und einen Kurs gemacht, und jetzt mache ich ehrenamtliche Arbeit. | Ik heb stage gelopen en een cursus gedaan, en nu doe ik vrijwilligerswerk. | Jag gjorde praktik och en kurs, och nu volontärarbetar jag.
+Teamwork means responsibility, and there is a lot of pressure and stress. | العمل الجماعي معناه مسؤولية، وفيه ضغط وتوتر كتير. | Teamarbeit bedeutet Verantwortung, und es gibt viel Druck und Stress. | Teamwork betekent verantwoordelijkheid, en er is veel druk en stress. | Teamwork innebär ansvar och det finns mycket press och stress.
+I do remote work twice a week, so I do not commute every day. | بشتغل من البيت مرتين في الأسبوع، فمش بروح وييجي كل يوم. | Ich arbeite zweimal pro Woche von zu Hause, deshalb pendle ich nicht jeden Tag. | Ik werk twee keer per week thuis, dus ik pendel niet elke dag. | Jag distansarbetar två gånger i veckan, så jag pendlar inte varje dag.
+During the lunch break we talk about holiday days and sick leave. | في بريك الغدا بنتكلم عن أيام الأجازة والأجازة المرضية. | In der Mittagspause sprechen wir über Urlaub und Krankmeldungen. | Tijdens de lunchpauze praten we over vakantiedagen en ziekmelden. | Under lunchrasten pratar vi om semesterdagar och sjukskrivningar.
+The staff voted for the union, and two people resigned. | الموظفين صوّتوا للنقابة، واتنين استقالوا. | Die Belegschaft hat für die Gewerkschaft gestimmt, und zwei Leute haben gekündigt. | Het personeel stemde voor de vakbond en twee mensen namen ontslag. | Personalen röstade för fackförbundet och två personer sade upp sig.
+Unemployment is high, so the boss does not hire new staff. | البطالة عالية، فالمدير مش بيوظّف ناس جديدة. | Die Arbeitslosigkeit ist hoch, deshalb stellt der Chef kein neues Personal ein. | De werkloosheid is hoog, dus de baas neemt geen nieuw personeel aan. | Arbetslösheten är hög, så chefen anställer ingen ny personal.
 """,
         "grammar": {
             "de": G(("weil, dass and Konjunktiv II (würde, hätte, wäre)", "weil وdass والـ Konjunktiv II"),

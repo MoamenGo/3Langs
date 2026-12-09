@@ -71,8 +71,7 @@
     "sv.b2.gram.u01.ex03",
     "sv.b2.gram.u01.ex04",
     "sv.b2.u01.cloze.01",
-    "sv.b2.u01.cloze.02",
-    "sv.b2.u01.cloze.03"
+    "sv.b2.u01.cloze.02"
    ],
    "recycleFrom": []
   },
@@ -625,10 +624,9 @@
     "ar": "الشغل والمسار المهني: كلمات 1"
    },
    "items": [
-    "sv.b2.vocab.karriaer",
     "sv.b2.vocab.ledning",
-    "sv.b2.vocab.befordran",
-    "sv.b2.vocab.ansvar"
+    "sv.b2.vocab.foerhandla",
+    "sv.b2.vocab.beslut"
    ]
   },
   {
@@ -641,8 +639,6 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
-    "sv.b2.vocab.foerhandla",
-    "sv.b2.vocab.beslut",
     "sv.b2.vocab.utveckling",
     "sv.b2.vocab.uppna",
     "sv.b2.vocab.egenfoeretagare"
@@ -691,10 +687,7 @@
     "ar": "مراجعة الوحدة 1"
    },
    "items": [
-    "sv.b2.vocab.karriaer",
     "sv.b2.vocab.ledning",
-    "sv.b2.vocab.befordran",
-    "sv.b2.vocab.ansvar",
     "sv.b2.vocab.foerhandla",
     "sv.b2.vocab.beslut",
     "sv.b2.vocab.utveckling",
@@ -1135,6 +1128,7 @@
     "ar": "الصحة وعلم النفس: كلمات 1"
    },
    "items": [
+    "sv.b2.vocab.stress",
     "sv.b2.vocab.foerstand",
     "sv.b2.vocab.beteende",
     "sv.b2.vocab.angest",
@@ -1201,6 +1195,7 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
+    "sv.b2.vocab.stress",
     "sv.b2.vocab.foerstand",
     "sv.b2.vocab.beteende",
     "sv.b2.vocab.angest",
@@ -1394,9 +1389,9 @@
     "ar": "القانون والحياة اليومية: كلمات 1"
    },
    "items": [
-    "sv.b2.vocab.advokat",
     "sv.b2.vocab.klagomal",
-    "sv.b2.vocab.boetesbelopp"
+    "sv.b2.vocab.boetesbelopp",
+    "sv.b2.vocab.skyldig"
    ]
   },
   {
@@ -1409,7 +1404,6 @@
     "ar": "القانون والحياة اليومية: كلمات 2"
    },
    "items": [
-    "sv.b2.vocab.skyldig",
     "sv.b2.vocab.skyldighet",
     "sv.b2.vocab.till_foeljd_av",
     "sv.b2.vocab.trots"
@@ -1458,7 +1452,6 @@
     "ar": "مراجعة الوحدة 10"
    },
    "items": [
-    "sv.b2.vocab.advokat",
     "sv.b2.vocab.klagomal",
     "sv.b2.vocab.boetesbelopp",
     "sv.b2.vocab.skyldig",
@@ -1647,8 +1640,8 @@
    "items": [
     "sv.b2.vocab.argument",
     "sv.b2.vocab.debatt",
-    "sv.b2.vocab.saega_emot",
-    "sv.b2.vocab.foerdel"
+    "sv.b2.vocab.foerdel",
+    "sv.b2.vocab.nackdel"
    ]
   },
   {
@@ -1661,7 +1654,6 @@
     "ar": "الجدال والنقاش: كلمات 2"
    },
    "items": [
-    "sv.b2.vocab.nackdel",
     "sv.b2.vocab.oevertyga",
     "sv.b2.vocab.avslutningsvis",
     "sv.b2.vocab.a_ena_sidan",
@@ -1713,7 +1705,6 @@
    "items": [
     "sv.b2.vocab.argument",
     "sv.b2.vocab.debatt",
-    "sv.b2.vocab.saega_emot",
     "sv.b2.vocab.foerdel",
     "sv.b2.vocab.nackdel",
     "sv.b2.vocab.oevertyga",
@@ -1732,8 +1723,7 @@
     "ar": "مراجعة كلمات B2"
    },
    "items": [
-    "sv.b2.vocab.karriaer",
-    "sv.b2.vocab.ansvar",
+    "sv.b2.vocab.ledning",
     "sv.b2.vocab.utveckling",
     "sv.b2.vocab.ekonomi",
     "sv.b2.vocab.exportera",
@@ -1748,20 +1738,21 @@
     "sv.b2.vocab.hallbar",
     "sv.b2.vocab.utslaepp",
     "sv.b2.vocab.resurs",
-    "sv.b2.vocab.foerstand",
-    "sv.b2.vocab.sjaelvfoertroende",
-    "sv.b2.vocab.koppla_av",
-    "sv.b2.vocab.historia",
-    "sv.b2.vocab.fred",
-    "sv.b2.vocab.revolution",
-    "sv.b2.vocab.dikt",
-    "sv.b2.vocab.publicera",
-    "sv.b2.vocab.olaeslig",
+    "sv.b2.vocab.stress",
+    "sv.b2.vocab.angest",
+    "sv.b2.vocab.hantera",
+    "sv.b2.vocab.utbraendhet",
+    "sv.b2.vocab.krig",
+    "sv.b2.vocab.kung",
+    "sv.b2.vocab.fly",
+    "sv.b2.vocab.karaktaer",
+    "sv.b2.vocab.fantasifull",
     "sv.b2.vocab.klagomal",
     "sv.b2.vocab.skyldighet",
     "sv.b2.vocab.privatliv",
     "sv.b2.vocab.beroende",
-    "sv.b2.vocab.dialekt"
+    "sv.b2.vocab.dialekt",
+    "sv.b2.vocab.missfoerstand"
    ]
   },
   {
@@ -1777,26 +1768,6 @@
   }
  ],
  "vocab": [
-  {
-   "id": "sv.b2.vocab.karriaer",
-   "lemma": "karriär",
-   "article": "en",
-   "plural": "karriärer",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسار مهني",
-    "en": "career"
-   },
-   "conceptId": "c.b2.career",
-   "sentenceIds": [
-    "sv.b2.sent.u01_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.karriaer.audio"
-  },
   {
    "id": "sv.b2.vocab.ledning",
    "lemma": "ledning",
@@ -1814,44 +1785,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.vocab.ledning.audio"
-  },
-  {
-   "id": "sv.b2.vocab.befordran",
-   "lemma": "befordran",
-   "article": "en",
-   "plural": "befordringar",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ترقية",
-    "en": "promotion (at work)"
-   },
-   "conceptId": "c.b2.promotion",
-   "sentenceIds": [
-    "sv.b2.sent.u01_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.befordran.audio"
-  },
-  {
-   "id": "sv.b2.vocab.ansvar",
-   "lemma": "ansvar",
-   "article": "ett",
-   "plural": null,
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسؤولية",
-    "en": "area of responsibility"
-   },
-   "conceptId": "c.b2.responsibility_job",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.ansvar.audio"
   },
   {
    "id": "sv.b2.vocab.foerhandla",
@@ -2686,6 +2619,24 @@
    "audioId": "sv.b2.vocab.till_dess.audio"
   },
   {
+   "id": "sv.b2.vocab.stress",
+   "lemma": "stress",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضغط عصبي",
+    "en": "stress"
+   },
+   "conceptId": "c.b2.stress",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.vocab.stress.audio"
+  },
+  {
    "id": "sv.b2.vocab.foerstand",
    "lemma": "förstånd",
    "article": "ett",
@@ -3180,24 +3131,6 @@
    "audioId": "sv.b2.vocab.maesterverk.audio"
   },
   {
-   "id": "sv.b2.vocab.advokat",
-   "lemma": "advokat",
-   "article": "en",
-   "plural": "advokater",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "محامي",
-    "en": "lawyer"
-   },
-   "conceptId": "c.b2.lawyer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.advokat.audio"
-  },
-  {
    "id": "sv.b2.vocab.klagomal",
    "lemma": "klagomål",
    "article": "ett",
@@ -3632,24 +3565,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.vocab.debatt.audio"
-  },
-  {
-   "id": "sv.b2.vocab.saega_emot",
-   "lemma": "säga emot",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يعارض",
-    "en": "to contradict"
-   },
-   "conceptId": "c.b2.contradict",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.saega_emot.audio"
   },
   {
    "id": "sv.b2.vocab.foerdel",
@@ -4990,9 +4905,9 @@
    "lessonId": "sv.b2.u01.l05",
    "unitId": "sv.b2.u01",
    "type": "cloze",
-   "prompt": "Beslutet om min ____ kommer nästa vecka.",
-   "answer": "befordran",
-   "base": "befordran",
+   "prompt": "Personalens ____ är viktig för oss.",
+   "answer": "utveckling",
+   "base": "utveckling",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5001,20 +4916,9 @@
    "lessonId": "sv.b2.u01.l05",
    "unitId": "sv.b2.u01",
    "type": "cloze",
-   "prompt": "Personalens ____ är viktig för oss.",
-   "answer": "utveckling",
-   "base": "utveckling",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.b2.u01.cloze.03",
-   "lessonId": "sv.b2.u01.l05",
-   "unitId": "sv.b2.u01",
-   "type": "cloze",
-   "prompt": "Hon vill uppnå mycket i sin ____.",
-   "answer": "karriär",
-   "base": "karriär",
+   "prompt": "Hon vill ____ mycket i sin karriär.",
+   "answer": "uppnå",
+   "base": "uppnå",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

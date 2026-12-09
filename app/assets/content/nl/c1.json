@@ -733,8 +733,8 @@
    },
    "items": [
     "nl.c1.vocab.onderhandeling",
-    "nl.c1.vocab.levering",
-    "nl.c1.vocab.compromis"
+    "nl.c1.vocab.compromis",
+    "nl.c1.vocab.voorwaarde"
    ]
   },
   {
@@ -747,7 +747,6 @@
     "ar": "لغة البيزنس: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.voorwaarde",
     "nl.c1.vocab.rekening_houden_met",
     "nl.c1.vocab.een_beslissing_nemen",
     "nl.c1.vocab.maatregelen_nemen"
@@ -797,7 +796,6 @@
    },
    "items": [
     "nl.c1.vocab.onderhandeling",
-    "nl.c1.vocab.levering",
     "nl.c1.vocab.compromis",
     "nl.c1.vocab.voorwaarde",
     "nl.c1.vocab.rekening_houden_met",
@@ -1165,11 +1163,11 @@
     "ar": "الفكاهة والتعبيرات: كلمات 1"
    },
    "items": [
-    "nl.c1.vocab.grap",
     "nl.c1.vocab.uitdrukking",
     "nl.c1.vocab.woordspeling",
     "nl.c1.vocab.sarcastisch",
-    "nl.c1.vocab.overdrijven"
+    "nl.c1.vocab.overdrijven",
+    "nl.c1.vocab.plagen"
    ]
   },
   {
@@ -1182,7 +1180,6 @@
     "ar": "الفكاهة والتعبيرات: كلمات 2"
    },
    "items": [
-    "nl.c1.vocab.plagen",
     "nl.c1.vocab.uitlachen",
     "nl.c1.vocab.clou",
     "nl.c1.vocab.niet_mijn_ding",
@@ -1233,7 +1230,6 @@
     "ar": "مراجعة الوحدة 8"
    },
    "items": [
-    "nl.c1.vocab.grap",
     "nl.c1.vocab.uitdrukking",
     "nl.c1.vocab.woordspeling",
     "nl.c1.vocab.sarcastisch",
@@ -1434,7 +1430,6 @@
     "ar": "العرض والمناظرة: كلمات 1"
    },
    "items": [
-    "nl.c1.vocab.presentatie",
     "nl.c1.vocab.conclusie",
     "nl.c1.vocab.dia",
     "nl.c1.vocab.benadrukken",
@@ -1501,7 +1496,6 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "nl.c1.vocab.presentatie",
     "nl.c1.vocab.conclusie",
     "nl.c1.vocab.dia",
     "nl.c1.vocab.benadrukken",
@@ -1531,28 +1525,28 @@
     "nl.c1.vocab.dilemma",
     "nl.c1.vocab.gevolg",
     "nl.c1.vocab.egoistisch",
-    "nl.c1.vocab.compromis",
-    "nl.c1.vocab.een_beslissing_nemen",
-    "nl.c1.vocab.unie",
-    "nl.c1.vocab.woordvoerder",
-    "nl.c1.vocab.coalitie",
-    "nl.c1.vocab.methode",
-    "nl.c1.vocab.aanzienlijk",
-    "nl.c1.vocab.geneigd_zijn",
-    "nl.c1.vocab.beperking",
-    "nl.c1.vocab.verteller",
-    "nl.c1.vocab.ironie",
-    "nl.c1.vocab.uitbeelden",
-    "nl.c1.vocab.identiteit",
-    "nl.c1.vocab.diversiteit",
-    "nl.c1.vocab.grap",
-    "nl.c1.vocab.sarcastisch",
-    "nl.c1.vocab.uitlachen",
-    "nl.c1.vocab.een_eitje",
-    "nl.c1.vocab.algoritme",
-    "nl.c1.vocab.automatiseren",
-    "nl.c1.vocab.vooringenomenheid",
-    "nl.c1.vocab.oostenrijk"
+    "nl.c1.vocab.voorwaarde",
+    "nl.c1.vocab.maatregelen_nemen",
+    "nl.c1.vocab.lidstaat",
+    "nl.c1.vocab.oppositie",
+    "nl.c1.vocab.verwerpen",
+    "nl.c1.vocab.steekproef",
+    "nl.c1.vocab.vermoedelijk",
+    "nl.c1.vocab.erop_wijzen",
+    "nl.c1.vocab.scene",
+    "nl.c1.vocab.hoofdpersoon",
+    "nl.c1.vocab.spanning",
+    "nl.c1.vocab.regisseur",
+    "nl.c1.vocab.erbij_horen",
+    "nl.c1.vocab.wortel",
+    "nl.c1.vocab.woordspeling",
+    "nl.c1.vocab.plagen",
+    "nl.c1.vocab.niet_mijn_ding",
+    "nl.c1.vocab.kunstmatige_intelligentie",
+    "nl.c1.vocab.toezicht",
+    "nl.c1.vocab.transparant",
+    "nl.c1.vocab.verantwoordelijk",
+    "nl.c1.vocab.vlaanderen"
    ]
   },
   {
@@ -2007,24 +2001,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.c1.vocab.onderhandeling.audio"
-  },
-  {
-   "id": "nl.c1.vocab.levering",
-   "lemma": "levering",
-   "article": "de",
-   "plural": "leveringen",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "توصيل",
-    "en": "delivery"
-   },
-   "conceptId": "c.c1.delivery",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.c1.vocab.levering.audio"
   },
   {
    "id": "nl.c1.vocab.compromis",
@@ -2825,24 +2801,6 @@
    "audioId": "nl.c1.vocab.voor_zover.audio"
   },
   {
-   "id": "nl.c1.vocab.grap",
-   "lemma": "grap",
-   "article": "de",
-   "plural": "grappen",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "نكتة",
-    "en": "joke"
-   },
-   "conceptId": "c.c1.joke",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.c1.vocab.grap.audio"
-  },
-  {
    "id": "nl.c1.vocab.uitdrukking",
    "lemma": "uitdrukking",
    "article": "de",
@@ -3399,24 +3357,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.c1.vocab.plaatselijk.audio"
-  },
-  {
-   "id": "nl.c1.vocab.presentatie",
-   "lemma": "presentatie",
-   "article": "de",
-   "plural": "presentaties",
-   "pos": "noun",
-   "level": "C1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عرض تقديمي",
-    "en": "presentation"
-   },
-   "conceptId": "c.c1.presentation",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.c1.vocab.presentatie.audio"
   },
   {
    "id": "nl.c1.vocab.conclusie",

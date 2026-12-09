@@ -629,10 +629,9 @@
     "ar": "الشغل والمسار المهني: كلمات 1"
    },
    "items": [
-    "nl.b2.vocab.loopbaan",
     "nl.b2.vocab.directie",
-    "nl.b2.vocab.promotie",
-    "nl.b2.vocab.verantwoordelijkheid"
+    "nl.b2.vocab.onderhandelen",
+    "nl.b2.vocab.beslissing"
    ]
   },
   {
@@ -645,8 +644,6 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
-    "nl.b2.vocab.onderhandelen",
-    "nl.b2.vocab.beslissing",
     "nl.b2.vocab.ontwikkeling",
     "nl.b2.vocab.bereiken",
     "nl.b2.vocab.zelfstandig"
@@ -695,10 +692,7 @@
     "ar": "مراجعة الوحدة 1"
    },
    "items": [
-    "nl.b2.vocab.loopbaan",
     "nl.b2.vocab.directie",
-    "nl.b2.vocab.promotie",
-    "nl.b2.vocab.verantwoordelijkheid",
     "nl.b2.vocab.onderhandelen",
     "nl.b2.vocab.beslissing",
     "nl.b2.vocab.ontwikkeling",
@@ -1139,6 +1133,7 @@
     "ar": "الصحة وعلم النفس: كلمات 1"
    },
    "items": [
+    "nl.b2.vocab.stress",
     "nl.b2.vocab.verstand",
     "nl.b2.vocab.gedrag",
     "nl.b2.vocab.angst",
@@ -1205,6 +1200,7 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
+    "nl.b2.vocab.stress",
     "nl.b2.vocab.verstand",
     "nl.b2.vocab.gedrag",
     "nl.b2.vocab.angst",
@@ -1398,9 +1394,9 @@
     "ar": "القانون والحياة اليومية: كلمات 1"
    },
    "items": [
-    "nl.b2.vocab.advocaat",
     "nl.b2.vocab.klacht",
-    "nl.b2.vocab.boete"
+    "nl.b2.vocab.boete",
+    "nl.b2.vocab.schuldig"
    ]
   },
   {
@@ -1413,7 +1409,6 @@
     "ar": "القانون والحياة اليومية: كلمات 2"
    },
    "items": [
-    "nl.b2.vocab.schuldig",
     "nl.b2.vocab.plicht",
     "nl.b2.vocab.wegens",
     "nl.b2.vocab.ondanks"
@@ -1462,7 +1457,6 @@
     "ar": "مراجعة الوحدة 10"
    },
    "items": [
-    "nl.b2.vocab.advocaat",
     "nl.b2.vocab.klacht",
     "nl.b2.vocab.boete",
     "nl.b2.vocab.schuldig",
@@ -1651,8 +1645,8 @@
    "items": [
     "nl.b2.vocab.argument",
     "nl.b2.vocab.debat",
-    "nl.b2.vocab.tegenspreken",
-    "nl.b2.vocab.voordeel"
+    "nl.b2.vocab.voordeel",
+    "nl.b2.vocab.nadeel"
    ]
   },
   {
@@ -1665,7 +1659,6 @@
     "ar": "الجدال والنقاش: كلمات 2"
    },
    "items": [
-    "nl.b2.vocab.nadeel",
     "nl.b2.vocab.overtuigen",
     "nl.b2.vocab.tot_slot",
     "nl.b2.vocab.enerzijds",
@@ -1717,7 +1710,6 @@
    "items": [
     "nl.b2.vocab.argument",
     "nl.b2.vocab.debat",
-    "nl.b2.vocab.tegenspreken",
     "nl.b2.vocab.voordeel",
     "nl.b2.vocab.nadeel",
     "nl.b2.vocab.overtuigen",
@@ -1736,8 +1728,7 @@
     "ar": "مراجعة كلمات B2"
    },
    "items": [
-    "nl.b2.vocab.loopbaan",
-    "nl.b2.vocab.verantwoordelijkheid",
+    "nl.b2.vocab.directie",
     "nl.b2.vocab.ontwikkeling",
     "nl.b2.vocab.economie",
     "nl.b2.vocab.exporteren",
@@ -1752,20 +1743,21 @@
     "nl.b2.vocab.duurzaam",
     "nl.b2.vocab.uitstoot",
     "nl.b2.vocab.grondstof",
-    "nl.b2.vocab.verstand",
-    "nl.b2.vocab.zelfvertrouwen",
-    "nl.b2.vocab.ontspannen",
-    "nl.b2.vocab.geschiedenis",
-    "nl.b2.vocab.vrede",
-    "nl.b2.vocab.revolutie",
-    "nl.b2.vocab.gedicht",
-    "nl.b2.vocab.publiceren",
-    "nl.b2.vocab.onleesbaar",
+    "nl.b2.vocab.stress",
+    "nl.b2.vocab.angst",
+    "nl.b2.vocab.omgaan_met",
+    "nl.b2.vocab.burn_out",
+    "nl.b2.vocab.oorlog",
+    "nl.b2.vocab.koning",
+    "nl.b2.vocab.vluchten",
+    "nl.b2.vocab.personage",
+    "nl.b2.vocab.fantasierijk",
     "nl.b2.vocab.klacht",
     "nl.b2.vocab.plicht",
     "nl.b2.vocab.privacy",
     "nl.b2.vocab.verslaafd",
-    "nl.b2.vocab.dialect"
+    "nl.b2.vocab.dialect",
+    "nl.b2.vocab.misverstand"
    ]
   },
   {
@@ -1781,26 +1773,6 @@
   }
  ],
  "vocab": [
-  {
-   "id": "nl.b2.vocab.loopbaan",
-   "lemma": "loopbaan",
-   "article": "de",
-   "plural": "loopbanen",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسار مهني",
-    "en": "career"
-   },
-   "conceptId": "c.b2.career",
-   "sentenceIds": [
-    "nl.b2.sent.u01_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.loopbaan.audio"
-  },
   {
    "id": "nl.b2.vocab.directie",
    "lemma": "directie",
@@ -1818,44 +1790,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.vocab.directie.audio"
-  },
-  {
-   "id": "nl.b2.vocab.promotie",
-   "lemma": "promotie",
-   "article": "de",
-   "plural": "promoties",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ترقية",
-    "en": "promotion (at work)"
-   },
-   "conceptId": "c.b2.promotion",
-   "sentenceIds": [
-    "nl.b2.sent.u01_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.promotie.audio"
-  },
-  {
-   "id": "nl.b2.vocab.verantwoordelijkheid",
-   "lemma": "verantwoordelijkheid",
-   "article": "de",
-   "plural": "verantwoordelijkheden",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسؤولية",
-    "en": "area of responsibility"
-   },
-   "conceptId": "c.b2.responsibility_job",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.verantwoordelijkheid.audio"
   },
   {
    "id": "nl.b2.vocab.onderhandelen",
@@ -2684,6 +2618,24 @@
    "audioId": "nl.b2.vocab.tegen_die_tijd.audio"
   },
   {
+   "id": "nl.b2.vocab.stress",
+   "lemma": "stress",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضغط عصبي",
+    "en": "stress"
+   },
+   "conceptId": "c.b2.stress",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.vocab.stress.audio"
+  },
+  {
    "id": "nl.b2.vocab.verstand",
    "lemma": "verstand",
    "article": "het",
@@ -3174,24 +3126,6 @@
    "audioId": "nl.b2.vocab.meesterwerk.audio"
   },
   {
-   "id": "nl.b2.vocab.advocaat",
-   "lemma": "advocaat",
-   "article": "de",
-   "plural": "advocaten",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "محامي",
-    "en": "lawyer"
-   },
-   "conceptId": "c.b2.lawyer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.advocaat.audio"
-  },
-  {
    "id": "nl.b2.vocab.klacht",
    "lemma": "klacht",
    "article": "de",
@@ -3626,24 +3560,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.vocab.debat.audio"
-  },
-  {
-   "id": "nl.b2.vocab.tegenspreken",
-   "lemma": "tegenspreken",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يعارض",
-    "en": "to contradict"
-   },
-   "conceptId": "c.b2.contradict",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.tegenspreken.audio"
   },
   {
    "id": "nl.b2.vocab.voordeel",
@@ -4982,9 +4898,9 @@
    "lessonId": "nl.b2.u01.l05",
    "unitId": "nl.b2.u01",
    "type": "cloze",
-   "prompt": "De beslissing over mijn ____ komt volgende week.",
-   "answer": "promotie",
-   "base": "promotie",
+   "prompt": "De ____ over mijn promotie komt volgende week.",
+   "answer": "beslissing",
+   "base": "beslissing",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5004,9 +4920,9 @@
    "lessonId": "nl.b2.u01.l05",
    "unitId": "nl.b2.u01",
    "type": "cloze",
-   "prompt": "Ze wil veel bereiken in haar ____.",
-   "answer": "loopbaan",
-   "base": "loopbaan",
+   "prompt": "Ze wil veel ____ in haar loopbaan.",
+   "answer": "bereiken",
+   "base": "bereiken",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
