@@ -384,6 +384,31 @@ def check(pack: dict) -> None:
     assert len(ids["vocab"]) == len(pack["vocab"]), "duplicate vocab id"
 
 
+def localize_themes(pack: dict) -> int:
+    """Copy the localized unit themes from the outline into a built pack.
+
+    The opener prints the theme in the volume's own language, so every pack
+    unit needs de/nl/sv on its theme dict. The starter builds A0 and A1 units
+    1-4 with its own theme table, so this runs over every pack in the app.
+    """
+    lv = pack["level"]["id"]
+    try:
+        oul = outline_level(lv)
+    except KeyError:
+        return 0
+    tr = {u["order"]: u["theme"] for u in oul["units"] if u["theme"].get("de")}
+    n = 0
+    for u in pack.get("units", []):
+        t = tr.get(u.get("order"))
+        if not t or not u.get("theme"):
+            continue
+        for k in ("de", "nl", "sv"):
+            if t.get(k):
+                u["theme"][k] = t[k]
+        n += 1
+    return n
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=LANGS, action="append")
@@ -407,7 +432,9 @@ def main() -> None:
     for lang in LANGS:
         for f in sorted((APP_CONTENT_DIR / lang).glob("*.json")):
             p = json.loads(f.read_text(encoding="utf-8"))
-            f.write_text(json.dumps(enrich_mod.enrich(p), ensure_ascii=False, indent=1), encoding="utf-8")
+            p = enrich_mod.enrich(p)
+            localize_themes(p)
+            f.write_text(json.dumps(p, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # Rebuild the contrast dictionary over every pack in the app.
     packs = {}
