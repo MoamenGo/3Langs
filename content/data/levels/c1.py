@@ -19,8 +19,9 @@ def G(title, text, exercises, table=None):
 
 
 UNITS = [
-{
-        "key": "u01", "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
+    {
+        "key": "u01",
+        "pos": 1, "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
         "words": """
 thesis | n | thesis | رسالة علمية | die Abschlussarbeit, Abschlussarbeiten | de scriptie, scripties | en uppsats, uppsatser
 analysis | n | analysis | تحليل | die Analyse, Analysen | de analyse, analyses | en analys, analyser
@@ -57,46 +58,9 @@ The summary presents the main findings. | الملخص بيعرض أهم نتا�
                ("Sammanfattningen presenterar de viktigaste ___.", "fynden", "fynd"), ("___ kan konstatera att ... (one)", "Man", "man")]},
         },
     },
-{
-        "key": "u02", "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
-        "words": """
-presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
-audience | n | audience | جمهور | das Publikum | het publiek | en publik
-conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | en slutsats, slutsatser
-slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | en bild, bilder
-emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | betona
-illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | illustrera
-refute | v | to refute | يفنّد | widerlegen | weerleggen | motbevisa
-moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | dessutom
-first_of_all | phr | first of all | أولًا | zunächst | allereerst | först och främst
-to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | sammanfattningsvis
-as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | som tidigare nämnts
-""",
-        "sentences": """
-First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | Först och främst vill jag tacka publiken.
-This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Den här bilden illustrerar problemet.
-To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | Sammanfattningsvis vill jag betona tre punkter.
-""",
-        "grammar": {
-            "de": G(("Discourse markers", "علامات الخطاب"),
-                    ("Discourse markers guide listeners through a talk:\n- opening: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- moving on: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- referring back: Wie bereits erwähnt, ...\n- emphasising: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- example: Nehmen wir zum Beispiel ...\n- closing: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit.",
-                     "علامات الخطاب بتوجّه المستمعين خلال العرض:\n- البداية: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- الانتقال: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- الرجوع لحاجة: Wie bereits erwähnt, ...\n- التأكيد: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- مثال: Nehmen wir zum Beispiel ...\n- الختام: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit."),
-                    [("Damit ___ ich zum nächsten Punkt.", "komme", "kommen"), ("Wie bereits ___, ...", "erwähnt", "erwähnen"),
-                     ("Zusammenfassend ___ sich sagen, dass ...", "lässt", "lassen"), ("Vielen Dank für Ihre ___.", "Aufmerksamkeit", "Aufmerksamkeit")]),
-            "nl": G(("Discourse markers", "علامات الخطاب"),
-                    ("Signposts for a Dutch presentation:\n- opening: Allereerst wil ik ... / In deze presentatie ga ik ...\n- moving on: Dan kom ik nu bij het volgende punt.\n- referring back: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- emphasising: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- example: Neem bijvoorbeeld ...\n- closing: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht.",
-                     "علامات لعرض تقديمي بالهولندي:\n- البداية: Allereerst wil ik ... / In deze presentatie ga ik ...\n- الانتقال: Dan kom ik nu bij het volgende punt.\n- الرجوع لحاجة: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- التأكيد: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- مثال: Neem bijvoorbeeld ...\n- الختام: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht."),
-                    [("Dan ___ ik nu bij het volgende punt.", "kom", "komen"), ("Zoals ___, ... (as mentioned)", "gezegd", "zeggen"),
-                     ("___ bijvoorbeeld ... (take)", "Neem", "nemen"), ("Bedankt voor uw ___.", "aandacht", "aandacht")]),
-            "sv": {"title": ("Discourse markers in presentations", "علامات الكلام في العروض"),
- "text": ("Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
-          "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."),
- "exercises": [("Först och ___ vill jag tacka publiken.", "främst", "först och främst"), ("Sammanfattningsvis ___ jag betona tre punkter. (vilja)", "vill", "vilja"),
-               ("Med ___ ord: det fungerar.", "andra", "med andra ord"), ("Den här bilden ___ problemet. (illustrate)", "illustrerar", "illustrera")]},
-        },
-    },
-{
-        "key": "u03", "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
+    {
+        "key": "u02",
+        "pos": 3, "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
         "words": """
 moral | adj | moral | أخلاقي | moralisch | moreel | moralisk
 freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | en frihet, friheter
@@ -133,8 +97,9 @@ The philosopher describes a moral dilemma. | الفيلسوف بيوصف معض�
                ("... som ___ har ljugit. (never)", "aldrig", "aldrig"), ("Frihet utan ansvar får ___.", "konsekvenser", "konsekvens")]},
         },
     },
-{
-        "key": "u04", "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
+    {
+        "key": "u03",
+        "pos": 4, "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
         "words": """
 negotiation | n | negotiation | مفاوضة | die Verhandlung, Verhandlungen | de onderhandeling, onderhandelingen | en förhandling, förhandlingar
 client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en klient, klienter
@@ -171,8 +136,9 @@ After long negotiations we found a compromise. | بعد مفاوضات طويل�
                ("Regeringen ___ åtgärder. (take)", "vidtar", "vidta"), ("Efter långa förhandlingar hittade vi en ___.", "kompromiss", "kompromiss")]},
         },
     },
-{
-        "key": "u05", "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
+    {
+        "key": "u04",
+        "pos": 5, "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
         "words": """
 parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | ett parlament, parlament
 policy | n | policy | سياسة | die Politik | het beleid | en policy, policyer
@@ -209,8 +175,9 @@ The coalition needs the opposition. | الائتلاف محتاج المعارض
                ("Fem personer ___ vara skadade. (are reported)", "uppges", "uppges"), ("Varje medlemsstat måste ___ fördraget. (sign)", "underteckna", "underteckna")]},
         },
     },
-{
-        "key": "u06", "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
+    {
+        "key": "u05",
+        "pos": 6, "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
         "words": """
 evidence | n | evidence | دليل | der Nachweis, Nachweise | het bewijs, bewijzen | ett belägg, belägg
 method | n | method | منهج | die Methode, Methoden | de methode, methodes | en metod, metoder
@@ -247,8 +214,9 @@ This is presumably not the only cause. | ده على الأرجح مش السب�
                ("Det ___ som om urvalet var för litet. (seems)", "verkar", "verka"), ("Detta är ___ inte den enda orsaken. (presumably)", "antagligen", "antagligen")]},
         },
     },
-{
-        "key": "u07", "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
+    {
+        "key": "u06",
+        "pos": 7, "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
         "words": """
 scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | en scen, scener
 plot | n | plot | حبكة | die Handlung, Handlungen | de plot, plots | en handling, handlingar
@@ -285,8 +253,9 @@ The narrator is not the protagonist. | الراوي مش بطل القصة. | De
                ("Berättaren är inte ___. (the protagonist)", "huvudpersonen", "huvudperson"), ("Han var stark ___ en björn. (like)", "som", "som")]},
         },
     },
-{
-        "key": "u08", "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
+    {
+        "key": "u07",
+        "pos": 8, "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
         "words": """
 identity | n | identity | هوية | die Identität, Identitäten | de identiteit, identiteiten | en identitet, identiteter
 belonging | n | belonging | انتماء | die Zugehörigkeit | het erbij horen | en tillhörighet
@@ -323,46 +292,9 @@ Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfa
                ("Mångfald ___ ett samhälle. (berika)", "berikar", "berika"), ("Vi kommer, ___ det inte regnar. (unless)", "såvida", "såvida inte")]},
         },
     },
-{
-        "key": "u09", "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
-        "words": """
-artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | en artificiell intelligens
-robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | en robot, robotar
-algorithm | n | algorithm | خوارزمية | der Algorithmus, Algorithmen | het algoritme, algoritmes | en algoritm, algoritmer
-risk | n | risk | خطر | das Risiko, Risiken | het risico, risico's | en risk, risker
-surveillance | n | surveillance | مراقبة | die Überwachung | het toezicht | en övervakning
-automate | v | to automate | يميكن | automatisieren | automatiseren | automatisera
-replace | v | to replace | يستبدل | ersetzen | vervangen | ersätta
-transparent | adj | transparent | شفاف | transparent | transparant | transparent
-bias | n | bias | تحيز | die Voreingenommenheit | de vooringenomenheid | en partiskhet
-regulate | v | to regulate | ينظّم بقانون | regulieren | reguleren | reglera
-accountable | adj | accountable | مسؤول (يتحاسب) | rechenschaftspflichtig | verantwoordelijk | ansvarig
-""",
-        "sentences": """
-The decisions made by the algorithm must be transparent. | القرارات اللي بتاخدها الخوارزمية لازم تبقى شفافة. | Die vom Algorithmus getroffenen Entscheidungen müssen transparent sein. | De door het algoritme genomen beslissingen moeten transparant zijn. | Besluten som fattas av algoritmen måste vara transparenta.
-Many jobs are being replaced by robots. | شغلانات كتير بتتبدل بروبوتات. | Viele Arbeitsplätze werden durch Roboter ersetzt. | Veel banen worden door robots vervangen. | Många jobb ersätts av robotar.
-Artificial intelligence has to be regulated. | الذكاء الاصطناعي لازم يتنظّم بقانون. | Künstliche Intelligenz muss reguliert werden. | Kunstmatige intelligentie moet gereguleerd worden. | Artificiell intelligens måste regleras.
-""",
-        "grammar": {
-            "de": G(("Advanced passive and participle constructions", "المبني للمجهول والـ Partizip المتقدم"),
-                    ("Advanced passive forms:\n- with modals: muss reguliert werden; hätte geprüft werden müssen\n- state passive (sein): Die Daten sind gespeichert.\n- agents: von (person/agent) vs durch (means): durch Roboter ersetzt\n- participle attributes with agent: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (must be done): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)",
-                     "صيغ مبني للمجهول متقدمة:\n- مع الأفعال الناقصة: muss reguliert werden؛ hätte geprüft werden müssen\n- مبني للمجهول للحالة (sein): Die Daten sind gespeichert.\n- الفاعل: von (شخص/فاعل) وdurch (وسيلة): durch Roboter ersetzt\n- صفات Partizip مع فاعل: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (لازم يتعمل): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)"),
-                    [("KI muss reguliert ___.", "werden", "werden"), ("die vom Algorithmus ___ Entscheidungen (treffen)", "getroffenen", "treffen"),
-                     ("Viele Jobs werden ___ Roboter ersetzt. (means)", "durch", "durch"), ("die zu ___ Daten (prüfen, must be checked)", "prüfenden", "prüfen")]),
-            "nl": G(("Advanced passive constructions", "المبني للمجهول المتقدم"),
-                    ("Advanced Dutch passive forms:\n- with modals: moet gereguleerd worden; had gecontroleerd moeten worden\n- worden (action) vs zijn (result): De gegevens worden opgeslagen. / zijn opgeslagen.\n- agent with door: door robots vervangen\n- participle attributes with agent: de door het algoritme genomen beslissingen\n- te + infinitive: de te controleren gegevens (= that must be checked)",
-                     "صيغ مبني للمجهول هولندية متقدمة:\n- مع الأفعال الناقصة: moet gereguleerd worden؛ had gecontroleerd moeten worden\n- worden (فعل) وzijn (نتيجة): De gegevens worden opgeslagen. / zijn opgeslagen.\n- الفاعل بـ door: door robots vervangen\n- صفات بالـ participle مع فاعل: de door het algoritme genomen beslissingen\n- te + مصدر: de te controleren gegevens (= اللي لازم تتراجع)"),
-                    [("KI moet gereguleerd ___.", "worden", "worden"), ("de door het algoritme ___ beslissingen (nemen)", "genomen", "nemen"),
-                     ("Banen worden ___ robots vervangen.", "door", "door"), ("de ___ controleren gegevens (must be checked)", "te", "te")]),
-            "sv": {"title": ("Advanced passive and participle constructions", "المجهول المتقدم وتركيبات اسم المفعول"),
- "text": ("Passive forms side by side: ersätts (is replaced), ersattes (was replaced), har ersatts (has been replaced), måste regleras (must be regulated), håller på att ersättas (is being replaced).\n\nA participle can replace a som-clause: besluten som fattas av algoritmen = de av algoritmen fattade besluten (very formal).\n\nbli + participle for a result: Många jobb har blivit ersatta av robotar.",
-          "أشكال المجهول جنب بعض: ersätts (بيتبدل)، ersattes (اتبدل)، har ersatts (اتبدل)، måste regleras (لازم يتنظم)، håller på att ersättas (في طريقه إنه يتبدل).\n\nاسم المفعول ممكن ييجي بدل جملة som: besluten som fattas av algoritmen = de av algoritmen fattade besluten (رسمي جدًا).\n\nbli + اسم المفعول للنتيجة: Många jobb har blivit ersatta av robotar."),
- "exercises": [("Många jobb ___ av robotar. (ersätta, present passive)", "ersätts", "ersätta"), ("AI måste ___. (reglera, passive)", "regleras", "reglera"),
-               ("Jobben har ___ av robotar. (ersätta, perfect passive)", "ersatts", "ersätta"), ("Besluten måste vara ___. (transparent)", "transparenta", "transparent")]},
-        },
-    },
-{
-        "key": "u10", "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
+    {
+        "key": "u08",
+        "pos": 10, "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
         "words": """
 joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
 idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | ett idiomatiskt uttryck
@@ -399,8 +331,48 @@ Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht
                ("Opera är inte min ___.", "grej", "grej"), ("Det är ingen ko på ___.", "isen", "is")]},
         },
     },
-{
-        "key": "u11", "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
+    {
+        "key": "u09",
+        "pos": 9, "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
+        "words": """
+artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | en artificiell intelligens
+robot | n | robot | روبوت | der Roboter, Roboter | de robot, robots | en robot, robotar
+algorithm | n | algorithm | خوارزمية | der Algorithmus, Algorithmen | het algoritme, algoritmes | en algoritm, algoritmer
+risk | n | risk | خطر | das Risiko, Risiken | het risico, risico's | en risk, risker
+surveillance | n | surveillance | مراقبة | die Überwachung | het toezicht | en övervakning
+automate | v | to automate | يميكن | automatisieren | automatiseren | automatisera
+replace | v | to replace | يستبدل | ersetzen | vervangen | ersätta
+transparent | adj | transparent | شفاف | transparent | transparant | transparent
+bias | n | bias | تحيز | die Voreingenommenheit | de vooringenomenheid | en partiskhet
+regulate | v | to regulate | ينظّم بقانون | regulieren | reguleren | reglera
+accountable | adj | accountable | مسؤول (يتحاسب) | rechenschaftspflichtig | verantwoordelijk | ansvarig
+""",
+        "sentences": """
+The decisions made by the algorithm must be transparent. | القرارات اللي بتاخدها الخوارزمية لازم تبقى شفافة. | Die vom Algorithmus getroffenen Entscheidungen müssen transparent sein. | De door het algoritme genomen beslissingen moeten transparant zijn. | Besluten som fattas av algoritmen måste vara transparenta.
+Many jobs are being replaced by robots. | شغلانات كتير بتتبدل بروبوتات. | Viele Arbeitsplätze werden durch Roboter ersetzt. | Veel banen worden door robots vervangen. | Många jobb ersätts av robotar.
+Artificial intelligence has to be regulated. | الذكاء الاصطناعي لازم يتنظّم بقانون. | Künstliche Intelligenz muss reguliert werden. | Kunstmatige intelligentie moet gereguleerd worden. | Artificiell intelligens måste regleras.
+""",
+        "grammar": {
+            "de": G(("Advanced passive and participle constructions", "المبني للمجهول والـ Partizip المتقدم"),
+                    ("Advanced passive forms:\n- with modals: muss reguliert werden; hätte geprüft werden müssen\n- state passive (sein): Die Daten sind gespeichert.\n- agents: von (person/agent) vs durch (means): durch Roboter ersetzt\n- participle attributes with agent: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (must be done): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)",
+                     "صيغ مبني للمجهول متقدمة:\n- مع الأفعال الناقصة: muss reguliert werden؛ hätte geprüft werden müssen\n- مبني للمجهول للحالة (sein): Die Daten sind gespeichert.\n- الفاعل: von (شخص/فاعل) وdurch (وسيلة): durch Roboter ersetzt\n- صفات Partizip مع فاعل: die vom Algorithmus getroffenen Entscheidungen\n- zu + Partizip I (لازم يتعمل): die zu prüfenden Daten (= die Daten, die geprüft werden müssen)"),
+                    [("KI muss reguliert ___.", "werden", "werden"), ("die vom Algorithmus ___ Entscheidungen (treffen)", "getroffenen", "treffen"),
+                     ("Viele Jobs werden ___ Roboter ersetzt. (means)", "durch", "durch"), ("die zu ___ Daten (prüfen, must be checked)", "prüfenden", "prüfen")]),
+            "nl": G(("Advanced passive constructions", "المبني للمجهول المتقدم"),
+                    ("Advanced Dutch passive forms:\n- with modals: moet gereguleerd worden; had gecontroleerd moeten worden\n- worden (action) vs zijn (result): De gegevens worden opgeslagen. / zijn opgeslagen.\n- agent with door: door robots vervangen\n- participle attributes with agent: de door het algoritme genomen beslissingen\n- te + infinitive: de te controleren gegevens (= that must be checked)",
+                     "صيغ مبني للمجهول هولندية متقدمة:\n- مع الأفعال الناقصة: moet gereguleerd worden؛ had gecontroleerd moeten worden\n- worden (فعل) وzijn (نتيجة): De gegevens worden opgeslagen. / zijn opgeslagen.\n- الفاعل بـ door: door robots vervangen\n- صفات بالـ participle مع فاعل: de door het algoritme genomen beslissingen\n- te + مصدر: de te controleren gegevens (= اللي لازم تتراجع)"),
+                    [("KI moet gereguleerd ___.", "worden", "worden"), ("de door het algoritme ___ beslissingen (nemen)", "genomen", "nemen"),
+                     ("Banen worden ___ robots vervangen.", "door", "door"), ("de ___ controleren gegevens (must be checked)", "te", "te")]),
+            "sv": {"title": ("Advanced passive and participle constructions", "المجهول المتقدم وتركيبات اسم المفعول"),
+ "text": ("Passive forms side by side: ersätts (is replaced), ersattes (was replaced), har ersatts (has been replaced), måste regleras (must be regulated), håller på att ersättas (is being replaced).\n\nA participle can replace a som-clause: besluten som fattas av algoritmen = de av algoritmen fattade besluten (very formal).\n\nbli + participle for a result: Många jobb har blivit ersatta av robotar.",
+          "أشكال المجهول جنب بعض: ersätts (بيتبدل)، ersattes (اتبدل)، har ersatts (اتبدل)، måste regleras (لازم يتنظم)، håller på att ersättas (في طريقه إنه يتبدل).\n\nاسم المفعول ممكن ييجي بدل جملة som: besluten som fattas av algoritmen = de av algoritmen fattade besluten (رسمي جدًا).\n\nbli + اسم المفعول للنتيجة: Många jobb har blivit ersatta av robotar."),
+ "exercises": [("Många jobb ___ av robotar. (ersätta, present passive)", "ersätts", "ersätta"), ("AI måste ___. (reglera, passive)", "regleras", "reglera"),
+               ("Jobben har ___ av robotar. (ersätta, perfect passive)", "ersatts", "ersätta"), ("Besluten måste vara ___. (transparent)", "transparenta", "transparent")]},
+        },
+    },
+    {
+        "key": "u10",
+        "pos": 11, "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
         "words": """
 austria | n | Austria | النمسا | Österreich | Oostenrijk | Österrike
 switzerland | n | Switzerland | سويسرا | die Schweiz | Zwitserland | Schweiz
@@ -436,5 +408,44 @@ In Finland people speak Swedish with a different melody. | في فنلندا ب�
  "exercises": [("I Finland pratar man svenska med en annan ___.", "melodi", "melodi"), ("I Skåne låter r som på ___. (French)", "franska", "franska"),
                ("Standardsvenska heter också ___.", "rikssvenska", "rikssvenska"), ("I Flandern är uttalet ___. (softer)", "mjukare", "mjuk")]},
         },
-    }
+    },
+    {
+        "key": "u11",
+        "pos": 2, "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
+        "words": """
+presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
+audience | n | audience | جمهور | das Publikum | het publiek | en publik
+conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | en slutsats, slutsatser
+slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | en bild, bilder
+emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | betona
+illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | illustrera
+refute | v | to refute | يفنّد | widerlegen | weerleggen | motbevisa
+moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | dessutom
+first_of_all | phr | first of all | أولًا | zunächst | allereerst | först och främst
+to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | sammanfattningsvis
+as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | som tidigare nämnts
+""",
+        "sentences": """
+First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | Först och främst vill jag tacka publiken.
+This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Den här bilden illustrerar problemet.
+To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | Sammanfattningsvis vill jag betona tre punkter.
+""",
+        "grammar": {
+            "de": G(("Discourse markers", "علامات الخطاب"),
+                    ("Discourse markers guide listeners through a talk:\n- opening: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- moving on: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- referring back: Wie bereits erwähnt, ...\n- emphasising: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- example: Nehmen wir zum Beispiel ...\n- closing: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit.",
+                     "علامات الخطاب بتوجّه المستمعين خلال العرض:\n- البداية: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- الانتقال: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- الرجوع لحاجة: Wie bereits erwähnt, ...\n- التأكيد: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- مثال: Nehmen wir zum Beispiel ...\n- الختام: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit."),
+                    [("Damit ___ ich zum nächsten Punkt.", "komme", "kommen"), ("Wie bereits ___, ...", "erwähnt", "erwähnen"),
+                     ("Zusammenfassend ___ sich sagen, dass ...", "lässt", "lassen"), ("Vielen Dank für Ihre ___.", "Aufmerksamkeit", "Aufmerksamkeit")]),
+            "nl": G(("Discourse markers", "علامات الخطاب"),
+                    ("Signposts for a Dutch presentation:\n- opening: Allereerst wil ik ... / In deze presentatie ga ik ...\n- moving on: Dan kom ik nu bij het volgende punt.\n- referring back: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- emphasising: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- example: Neem bijvoorbeeld ...\n- closing: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht.",
+                     "علامات لعرض تقديمي بالهولندي:\n- البداية: Allereerst wil ik ... / In deze presentatie ga ik ...\n- الانتقال: Dan kom ik nu bij het volgende punt.\n- الرجوع لحاجة: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- التأكيد: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- مثال: Neem bijvoorbeeld ...\n- الختام: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht."),
+                    [("Dan ___ ik nu bij het volgende punt.", "kom", "komen"), ("Zoals ___, ... (as mentioned)", "gezegd", "zeggen"),
+                     ("___ bijvoorbeeld ... (take)", "Neem", "nemen"), ("Bedankt voor uw ___.", "aandacht", "aandacht")]),
+            "sv": {"title": ("Discourse markers in presentations", "علامات الكلام في العروض"),
+ "text": ("Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
+          "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."),
+ "exercises": [("Först och ___ vill jag tacka publiken.", "främst", "först och främst"), ("Sammanfattningsvis ___ jag betona tre punkter. (vilja)", "vill", "vilja"),
+               ("Med ___ ord: det fungerar.", "andra", "med andra ord"), ("Den här bilden ___ problemet. (illustrate)", "illustrerar", "illustrera")]},
+        },
+    },
 ]

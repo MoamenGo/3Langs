@@ -138,12 +138,16 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
     THEME_OF = getattr(data, "THEME_OF", {})
     oul = outline_level(level)
     en_name, ar_name = NAMES[lang]
-    for u in data.UNITS:
+    # Units carry their own display position ("pos") and theme, so the book and
+    # the app can show a different order without renaming ids: lesson and unit
+    # ids are what an installed app keys lesson progress on.
+    for u in sorted(data.UNITS, key=lambda x: x.get("pos", int(x["key"][1:]))):
         key = u["key"]
-        order = int(key[1:])
+        key_order = int(key[1:])
+        order = u.get("pos", key_order)
         if order < start_order:
             continue
-        shared = next(x for x in oul["units"] if x["order"] == order)
+        shared = next(x for x in oul["units"] if x["order"] == key_order)
         theme = shared["theme"]
         uid = f"{p}{key}"
         # C1 carries extra rows and sentences in c1_topup.py. A top-up row is

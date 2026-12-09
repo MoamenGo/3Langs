@@ -319,8 +319,7 @@ def apply_zoom(pages: list[str], zooms: dict) -> list[str]:
             # lines on shrunk pages)
             pg = pg.replace(
                 '<div class="inner">',
-                f'<div class="inner" style="transform:scale({z});transform-origin:top left;'
-                f'width:calc(100% / {z});height:calc(100% / {z})">',
+                f'<div class="inner" style="transform:scale({z});transform-origin:top left">',
                 1)
         out.append(pg)
     return out
@@ -536,11 +535,28 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     for l in lessons:
         lesson_pages[l["id"]] = pg
         pg += 2 if l["type"] == "grammar" else 1
-    toc_rows = ""
-    for l in lessons:
-        toc_rows += (f'<tr><td class="t-title">{bi(l["title"]["ar"])}</td>'
-                     f'<td class="t-type">{e(TYPE_AR.get(l["type"], l["type"]))}</td>'
-                     f'<td class="t-page">{lesson_pages[l["id"]]}</td></tr>')
+    # The table of contents groups consecutive vocabulary lessons into one row.
+    # A big unit has eight or nine of them, and listing each one pushed the
+    # opener past the page, which is how the comparison box used to disappear.
+    toc_rows, _i = "", 0
+    while _i < len(lessons):
+        _l = lessons[_i]
+        if _l["type"] == "vocab":
+            _j = _i
+            while _j + 1 < len(lessons) and lessons[_j + 1]["type"] == "vocab":
+                _j += 1
+            _first, _last = lesson_pages[lessons[_i]["id"]], lesson_pages[lessons[_j]["id"]]
+            _label = f'{UNIT_WORD[lang]} {_i + 1}–{_j + 1}' if _j > _i else f'{UNIT_WORD[lang]} {_i + 1}'
+            _pages = f'{_first}–{_last}' if _last != _first else f'{_first}'
+            toc_rows += (f'<tr><td class="t-title">{bi(_label)}</td>'
+                         f'<td class="t-type">{e(TYPE_AR.get("vocab", "vocab"))}</td>'
+                         f'<td class="t-page">{_pages}</td></tr>')
+            _i = _j + 1
+            continue
+        toc_rows += (f'<tr><td class="t-title">{bi(_l["title"]["ar"])}</td>'
+                     f'<td class="t-type">{e(TYPE_AR.get(_l["type"], _l["type"]))}</td>'
+                     f'<td class="t-page">{lesson_pages[_l["id"]]}</td></tr>')
+        _i += 1
     goals = "".join(f"<li>{bi(g['ar'])}</li>" for g in unit.get("goals", []))
     gram_title = bi(grammar["title"]["ar"]) if grammar else ""
     note_title = 'ملاحظة'

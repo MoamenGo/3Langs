@@ -19,8 +19,9 @@ def G(title, text, exercises, table=None):
 
 
 UNITS = [
-{
-        "key": "u01", "write_en": "the career you want in ten years and how you will get there", "write_ar": "الشغل اللي نفسك فيه بعد عشر سنين وإزاي هتوصله",
+    {
+        "key": "u01",
+        "pos": 1, "write_en": "the career you want in ten years and how you will get there", "write_ar": "الشغل اللي نفسك فيه بعد عشر سنين وإزاي هتوصله",
         "words": """
 career | n | career | مسار مهني | die Karriere, Karrieren | de loopbaan, loopbanen | en karriär, karriärer
 management | n | management | إدارة | die Geschäftsführung | de directie, directies | en ledning, ledningar
@@ -191,108 +192,9 @@ The cover letter explains the plan and shows that she works independently. | خ�
                ("Hon vill ___ mycket i sin karriär. (achieve)", "uppnå", "uppnå"), ("Personalens ___ är viktig. (utveckla)", "utveckling", "utveckla")]},
         },
     },
-{
-        "key": "u02", "write_en": "an essay for or against a four-day working week", "write_ar": "مقال مع أو ضد أسبوع شغل أربع أيام",
-        "words": """
-argument | n | argument (reason) | حجة | das Argument, Argumente | het argument, argumenten | ett argument, argument
-debate | n | debate | مناظرة | die Debatte, Debatten | het debat, debatten | en debatt, debatter
-agree | v | to agree | يوافق | zustimmen | het eens zijn | hålla med
-contradict | v | to contradict | يعارض | widersprechen | tegenspreken | säga emot
-advantage | n | advantage | ميزة | der Vorteil, Vorteile | het voordeel, voordelen | en fördel, fördelar
-disadvantage | n | disadvantage | عيب | der Nachteil, Nachteile | het nadeel, nadelen | en nackdel, nackdelar
-convince | v | to convince | يقنع | überzeugen | overtuigen | övertyga
-in_conclusion | phr | in conclusion | في الختام | abschließend | tot slot | avslutningsvis
-on_the_one_hand | phr | on the one hand | من ناحية | einerseits | enerzijds | å ena sidan
-on_the_other_hand | phr | on the other hand | من ناحية تانية | andererseits | anderzijds | å andra sidan
-thesis | n | thesis statement | فكرة رئيسية في مقال | die These, Thesen | de stelling, stellingen | tesen, teser
-rebuttal | n | rebuttal | رد على الحجة | die Gegenrede, Gegenreden | de weerlegging, weerleggingen | motbevisningen, motbevisningar
-premise | n | premise | مقدمة منطقية | die Prämisse, Prämissen | de premisse, premissen | premissen, premisser
-fallacy | n | fallacy | مغالطة | der Fehlschluss, Fehlschlüsse | de drogreden, drogredenen | felslutningen, felslutningar
-logic | n | logic | منطق | die Logik | de logica | logiken
-consistency | n | consistency | اتساق | die Folgerichtigkeit | de consistentie | konsekvensen
-stance | n | stance | موقف | die Haltung, Haltungen | de stellingname, stellingnames | en hållning, hållningar 
-persuade | v | to persuade | يقنع | überreden | overtuigen | övertala
-concede | v | to concede | يعترف بصحة نقطة | einräumen | toegeven | medge
-emphasise | v | to emphasise | يؤكد | betonen | benadrukken | betona
-summarise | v | to summarise | يلخص | zusammenfassen | samenvatten | sammanfatta
-paraphrase | v | to paraphrase | يعيد الصياغة | umformulieren | parafraseren | parafrasera
-cite | v | to cite | يستشهد بمصدر | anführen | aanhalen | hänvisa till
-bibliography | n | bibliography | قائمة مصادر | das Literaturverzeichnis, Literaturverzeichnisse | de literatuurlijst, literatuurlijsten | litteraturförteckningen, litteraturförteckningar
-paragraph | n | paragraph | فقرة | der Absatz, Absätze | de alinea, alinea's | stycket, stycken
-topic_sentence | n | topic sentence | جملة الموضوع | der Themensatz, Themensätze | de kernzin, kernzinnen | ämnesmeningen, ämnesmeningar
-cohesion | n | cohesion | ترابط النص | der Zusammenhalt | de samenhang | sammanhanget
-outline_n | n | outline | مخطط | die Gliederung, Gliederungen | de opzet, opzetten | dispositionen, dispositioner
-draft_n | n | draft | مسودة | der Entwurf, Entwürfe | de kladversie, kladversies | utkastet, utkast
-revise | v | to revise | يراجع ويعدل | überarbeiten | herzien | revidera
-proofread | v | to proofread | يصحح اللغة | Korrektur lesen | proeflezen | korrekturläsa
-plagiarism | n | plagiarism | سرقة أدبية | das Plagiat, Plagiate | het plagiaat | plagiatet, plagiat
-word_count | n | word count | عدد الكلمات | die Wortzahl, Wortzahlen | het woordenaantal | ordantalet
-nuance_n | n | nuance | فرق دقيق | die Nuance, Nuancen | de nuance, nuances | nyansen, nyanser
-qualify_statement | v | to qualify a statement | يقيّد الكلام | einschränken | nuanceren | nyansera
-assert | v | to assert | يجزم | behaupten | beweren | hävda
-advocate | v | to advocate | يدعو لـ | befürworten | bepleiten | förespråka
-counter_example | n | counterexample | مثال معاكس | das Gegenbeispiel, Gegenbeispiele | het tegenvoorbeeld, tegenvoorbeelden | motexemplet, motexempel
-assumption_arg | n | underlying assumption | افتراض ضمني | die Grundannahme, Grundannahmen | de basisaanname, basisaannames | grundantagandet, grundantaganden
-argument_strength | n | strong argument | حجة قوية | das starke Argument, starke Argumente | het sterke argument, sterke argumenten | det starka argumentet
-logical_connector | n | linking word | أداة ربط | das Bindewort, Bindewörter | het verbindingswoord, verbindingswoorden | konjunktionen, konjunktioner
-conclusion_essay | n | conclusion | خاتمة | der Schlussteil, Schlussteile | de slotconclusie, slotconclusies | avslutningen, avslutningar
-introduction_essay | n | introduction | مقدمة | die Einleitung, Einleitungen | de inleiding, inleidingen | inledningen, inledningar
-structure_essay | n | structure | بنية | der Aufbau, Aufbauten | de structuur, structuren | strukturen, strukturer
-formal_style | n | formal style | أسلوب رسمي | der förmliche Stil | de formele stijl | en formell stil, formella stilar 
-clarity | n | clarity | وضوح | die Klarheit | de duidelijkheid | tydligheten
-word_choice | n | word choice | اختيار الكلمات | die Wortwahl | de woordkeuze | ordvalet
-red_thread | n | common thread | خيط رابط | der rote Faden | de rode draad | den röda tråden
-controversial | adj | controversial | مثير للجدل | umstritten | omstreden | omstridd
-motion_n | n | motion | مقترح | der Antrag, Anträge | de motie, moties | motionen, motioner
-vote_n | n | vote | تصويت | die Abstimmung, Abstimmungen | de stemming, stemmingen | omröstningen, omröstningar
-minority_opinion | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid, minderheden | minoriteten, minoriteter
-consensus | n | consensus | توافق | der Konsens, Konsense | de consensus | konsensus
-petition_n | n | petition | عريضة | die Petition, Petitionen | de petitie, petities | namninsamlingen, namninsamlingar
-protest_n | n | protest | احتجاج | der Protest, Proteste | het protest, protesten | protesten, protester
-campaign_n | n | campaign | حملة | die Kampagne, Kampagnen | de campagne, campagnes | kampanjen, kampanjer
-slogan | n | slogan | شعار | der Slogan, Slogans | de slogan, slogans | slagordet, slagord
-public_interest | n | public interest | مصلحة عامة | das Gemeinwohl | het algemeen belang | det allmänna intresset
-measure_policy | n | measure | إجراء | die Maßnahme, Maßnahmen | de maatregel, maatregelen | åtgärden, åtgärder
-implement | v | to implement | ينفّذ | umsetzen | uitvoeren | genomföra
-evaluate | v | to evaluate | يقيّم | bewerten | evalueren | utvärdera
-side_effect_policy | n | unintended consequence | نتيجة غير مقصودة | die Nebenfolge, Nebenfolgen | het neveneffect, neveneffecten | bieffekten, bieffekter
-long_term | adj | long-term | طويل المدى | langfristig | langdurig | långsiktig
-short_term | adj | short-term | قصير المدى | kurzfristig | kortdurend | kortsiktig
-essay_title | n | title | عنوان | der Titel, Titel | de titel, titels | rubriken, rubriker
-final_draft | n | final draft | نسخة نهائية | die Endfassung, Endfassungen | de eindversie, eindversies | slutversionen, slutversioner
-feedback_peer | n | peer feedback | ملاحظات زميل | die Rückmeldung von Mitlernenden | de feedback van medestudenten | kamratresponsen
-rubric | n | marking scheme | معايير التصحيح | der Bewertungsbogen, Bewertungsbögen | het beoordelingsformulier, beoordelingsformulieren | bedömningsmallen, bedömningsmallar
-exam_question | n | exam question | سؤال امتحان | die Prüfungsfrage, Prüfungsfragen | de examenvraag, examenvragen | tentamensfrågan, tentamensfrågor
-time_limit | n | time limit | وقت محدد | die Bearbeitungszeit, Bearbeitungszeiten | de tijdslimiet, tijdslimieten | tidsgränsen, tidsgränser
-underline | v | to underline | يضع خط تحت | unterstreichen | onderstrepen | stryka under
-cross_out | v | to cross out | يشطب | durchstreichen | doorstrepen | stryka över
-highlighter | n | highlighter | قلم تحديد | der Textmarker, Textmarker | de markeerstift, markeerstiften | överstrykningspenna
-""",
-        "sentences": """
-On the one hand it is cheaper, on the other hand it takes longer. | من ناحية أرخص، ومن ناحية تانية بياخد وقت أطول. | Einerseits ist es billiger, andererseits dauert es länger. | Enerzijds is het goedkoper, anderzijds duurt het langer. | Å ena sidan är det billigare, å andra sidan tar det längre tid.
-Your argument does not convince me. | حجتك مش مقنعاني. | Dein Argument überzeugt mich nicht. | Jouw argument overtuigt me niet. | Ditt argument övertygar mig inte.
-In conclusion, the advantages are bigger. | في الختام، المميزات أكبر. | Abschließend sind die Vorteile größer. | Tot slot zijn de voordelen groter. | Avslutningsvis är fördelarna större.
-""",
-        "grammar": {
-            "de": G(("Structuring an argument", "ترتيب الحجة"),
-                    ("A clear argument has signposts:\n- introducing: Zunächst möchte ich ... / Ein wichtiges Argument ist ...\n- adding: außerdem, darüber hinaus, hinzu kommt, dass ...\n- weighing: einerseits ... andererseits; zwar ... aber\n- conceding: Es stimmt zwar, dass ..., aber ...\n- concluding: abschließend, zusammenfassend, alles in allem\n\nAdverbs in position 1 take inversion: Andererseits dauert es länger.",
-                     "الحجة الواضحة ليها علامات:\n- البداية: Zunächst möchte ich ... / Ein wichtiges Argument ist ...\n- الإضافة: außerdem، darüber hinaus، hinzu kommt, dass ...\n- الموازنة: einerseits ... andererseits؛ zwar ... aber\n- الاعتراف: Es stimmt zwar, dass ..., aber ...\n- الختام: abschließend، zusammenfassend، alles in allem\n\nوالظروف في المكان الأول بتقلب الترتيب: Andererseits dauert es länger."),
-                    [("Einerseits ist es billiger, ___ dauert es länger.", "andererseits", "andererseits"), ("Es stimmt ___, dass es teuer ist, aber ...", "zwar", "zwar"),
-                     ("Darüber ___ spart man Zeit.", "hinaus", "hinaus"), ("Alles in ___ bin ich dafür.", "allem", "alle")]),
-            "nl": G(("Structuring an argument", "ترتيب الحجة"),
-                    ("Signposts for a Dutch argument:\n- introducing: Ten eerste ... / Een belangrijk argument is ...\n- adding: bovendien, daarnaast, verder\n- weighing: enerzijds ... anderzijds; aan de ene kant ... aan de andere kant\n- conceding: Het is waar dat ..., maar ...\n- concluding: tot slot, kortom, al met al\n\nAdverbs at the start take inversion: Bovendien bespaar je tijd.",
-                     "علامات الحجة في الهولندي:\n- البداية: Ten eerste ... / Een belangrijk argument is ...\n- الإضافة: bovendien، daarnaast، verder\n- الموازنة: enerzijds ... anderzijds؛ aan de ene kant ... aan de andere kant\n- الاعتراف: Het is waar dat ..., maar ...\n- الختام: tot slot، kortom، al met al\n\nوالظروف في الأول بتقلب الترتيب: Bovendien bespaar je tijd."),
-                    [("Enerzijds is het goedkoper, ___ duurt het langer.", "anderzijds", "anderzijds"), ("___ bespaar je tijd. (moreover)", "Bovendien", "bovendien"),
-                     ("Het is ___ dat het duur is, maar ...", "waar", "waar"), ("Al met ___ ben ik voor.", "al", "al")]),
-            "sv": {"title": ("Structuring an argument", "ترتيب الحجة"),
- "text": ("Useful frames: å ena sidan ... å andra sidan (on the one hand ... on the other), för det första / för det andra (firstly, secondly), dessutom (moreover), avslutningsvis (in conclusion).\n\nThey take first place, so the verb comes next: Å ena sidan är det billigare. Avslutningsvis är fördelarna större.\n\nAgree and disagree: Jag håller med. Jag håller inte med. Det stämmer inte.",
-          "عبارات مفيدة: å ena sidan ... å andra sidan (من ناحية ... ومن ناحية تانية)، för det första / för det andra (أولًا، تانيًا)، dessutom (كمان)، avslutningsvis (في النهاية).\n\nبتاخد أول مكان فالفعل بييجي بعدها: Å ena sidan är det billigare. Avslutningsvis är fördelarna större.\n\nالموافقة والرفض: Jag håller med (موافق). Jag håller inte med. Det stämmer inte."),
- "exercises": [("Å ena sidan är det billigare, å ___ sidan tar det längre tid.", "andra", "å andra sidan"), ("Avslutningsvis ___ fördelarna större. (vara)", "är", "vara"),
-               ("Jag håller ___. (agree)", "med", "hålla med"), ("Ditt argument ___ mig inte. (convince)", "övertygar", "övertyga")]},
-        },
-    },
-{
-        "key": "u03", "write_en": "how globalisation changes the products you buy", "write_ar": "إزاي العولمة بتغيّر المنتجات اللي بتشتريها",
+    {
+        "key": "u02",
+        "pos": 3, "write_en": "how globalisation changes the products you buy", "write_ar": "إزاي العولمة بتغيّر المنتجات اللي بتشتريها",
         "words": """
 economy | n | economy | اقتصاد | die Wirtschaft | de economie, economieën | en ekonomi, ekonomier
 market | n | market (economy) | سوق | der Markt, Märkte | de markt, markten | en marknad, marknader
@@ -435,8 +337,9 @@ Turnover grew, and every shareholder got a share. | حجم المبيعات كب
                ("ett ___ intresse (ökad)", "ökat", "ökad"), ("Tyskland ___ många bilar. (export)", "exporterar", "exportera")]},
         },
     },
-{
-        "key": "u04", "write_en": "a scientific discovery that changed everyday life", "write_ar": "اكتشاف علمي غيّر الحياة اليومية",
+    {
+        "key": "u03",
+        "pos": 4, "write_en": "a scientific discovery that changed everyday life", "write_ar": "اكتشاف علمي غيّر الحياة اليومية",
         "words": """
 experiment | n | experiment | تجربة علمية | das Experiment, Experimente | het experiment, experimenten | ett experiment, experiment
 theory | n | theory | نظرية | die Theorie, Theorien | de theorie, theorieën | en teori, teorier
@@ -575,8 +478,9 @@ The correlation does not prove causation, but the clinical trial and the patent 
                ("Teorin har inte ___. (bevisa, perfect passive)", "bevisats", "bevisa"), ("Forskaren arbetar i ett ___.", "laboratorium", "laboratorium")]},
         },
     },
-{
-        "key": "u05", "write_en": "how you check if a news story is true", "write_ar": "إزاي بتتأكد إن الخبر صح",
+    {
+        "key": "u04",
+        "pos": 5, "write_en": "how you check if a news story is true", "write_ar": "إزاي بتتأكد إن الخبر صح",
         "words": """
 source | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | en källa, källor
 claim | v | to claim | يدّعي | behaupten | beweren | påstå
@@ -714,8 +618,9 @@ The information leaked, and its influence was huge. | المعلومات اتس�
                ("Falska nyheter ___ snabbt. (sprida, passive)", "sprids", "sprida"), ("Han sa att han ___ hade tid. (not)", "inte", "inte")]},
         },
     },
-{
-        "key": "u06", "write_en": "a tradition from your country that you would keep or change", "write_ar": "عادة من بلدك تحب تحافظ عليها أو تغيّرها",
+    {
+        "key": "u05",
+        "pos": 6, "write_en": "a tradition from your country that you would keep or change", "write_ar": "عادة من بلدك تحب تحافظ عليها أو تغيّرها",
         "words": """
 value | n | value (moral) | قيمة | der Wert, Werte | de waarde, waarden | ett värde, värden
 equality | n | equality | مساواة | die Gleichberechtigung | de gelijkheid | jämställdhet 
@@ -825,349 +730,9 @@ Religion and justice shaped the sense of belonging of the descendants. | الد�
                ("Det är ___ sant. (probably)", "nog", "nog"), ("Varje samhälle har ___ egna värden.", "sina", "sin")]},
         },
     },
-{
-        "key": "u07", "write_en": "a problem with a landlord or a company and how you solved it", "write_ar": "مشكلة مع صاحب سكن أو شركة وحليتها إزاي",
-        "words": """
-law | n | law | قانون | das Gesetz, Gesetze | de wet, wetten | en lag, lagar
-right_legal | n | right (legal) | حق | das Recht, Rechte | het recht, rechten | en rätt, rätter
-court | n | court | محكمة | das Gericht, Gerichte | de rechtbank, rechtbanken | en domstol, domstolar
-lawyer | n | lawyer | محامي | der Anwalt, Anwälte | de advocaat, advocaten | en advokat, advokater
-complaint | n | complaint | شكوى | die Beschwerde, Beschwerden | de klacht, klachten | ett klagomål, klagomål
-fine | n | fine (penalty) | غرامة | die Strafe, Strafen | de boete, boetes | ett bötesbelopp
-guilty | adj | guilty | مذنب | schuldig | schuldig | skyldig
-obligation | n | obligation, duty | واجب | die Pflicht, Pflichten | de plicht, plichten | en skyldighet, skyldigheter
-due_to | prep | due to | بسبب | aufgrund | wegens | till följd av
-despite | prep | despite | رغم | trotz | ondanks | trots
-contract_legal | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | avtalet, avtal
-clause | n | clause | بند | die Klausel, Klauseln | de clausule, clausules | klausulen, klausuler
-breach | n | breach of contract | إخلال بالعقد | die Vertragsverletzung, Vertragsverletzungen | de contractbreuk | avtalsbrottet, avtalsbrott
-compensation | n | compensation | تعويض | die Entschädigung, Entschädigungen | de schadevergoeding, schadevergoedingen | ersättningen, ersättningar
-liability_legal | n | liability | مسؤولية قانونية | die Haftung | de aansprakelijkheid | ansvarsskyldigheten
-warranty | n | warranty | ضمان | die Garantie, Garantien | de garantie, garanties | garantin, garantier
-refund | n | refund | استرداد فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | återbetalningen, återbetalningar
-receipt_n | n | receipt | إيصال | die Quittung, Quittungen | de bon, bonnen | kvittot, kvitton
-invoice_n | n | invoice | فاتورة | die Rechnung, Rechnungen | de factuur, facturen | fakturan, fakturor
-terms_conditions | n | terms and conditions | شروط وأحكام | die Geschäftsbedingungen | de algemene voorwaarden | villkoren
-cancel_policy | n | cancellation policy | سياسة الإلغاء | die Stornobedingungen | het annuleringsbeleid | avbokningsvillkoren
-deadline_legal | n | notice period | مدة إشعار | die Kündigungsfrist, Kündigungsfristen | de opzegtermijn, opzegtermijnen | uppsägningstiden, uppsägningstider
-eviction | n | eviction | طرد من السكن | die Kündigung der Wohnung | de uitzetting, uitzettingen | vräkningen, vräkningar
-deposit_rent | n | deposit | تأمين | die Kaution, Kautionen | de borg, borgen | depositionen, depositioner
-utility_bill | n | utility bill | فاتورة مرافق | die Nebenkostenabrechnung, Nebenkostenabrechnungen | de energierekening, energierekeningen | elräkningen, elräkningar
-insurance_policy | n | insurance policy | بوليصة تأمين | die Versicherungspolice, Versicherungspolicen | de verzekeringspolis, verzekeringspolissen | försäkringsbrevet, försäkringsbrev
-claim_insurance | v | to file a claim | يقدم مطالبة | einen Anspruch geltend machen | een claim indienen | göra anspråk
-consumer_ombudsman | n | ombudsman | جهة شكاوى | der Ombudsmann, Ombudsmänner | de ombudsman, ombudsmannen | ombudsmannen, ombudsmän
-lawsuit | n | lawsuit | قضية | die Klage, Klagen | de rechtszaak, rechtszaken | stämningen, stämningar
-settlement | n | settlement | تسوية | der Vergleich, Vergleiche | de schikking, schikkingen | förlikningen, förlikningar
-witness_statement | n | witness statement | إفادة شاهد | die Zeugenaussage, Zeugenaussagen | de getuigenverklaring, getuigenverklaringen | vittnesmålet, vittnesmål
-evidence_court | n | evidence in court | دليل في المحكمة | das Beweismittel, Beweismittel | het bewijsstuk, bewijsstukken | bevisningen, bevisningar
-hearing | n | hearing | جلسة | die Anhörung, Anhörungen | de hoorzitting, hoorzittingen | förhandlingen, förhandlingar
-appeal | n | appeal | استئناف | die Berufung, Berufungen | het hoger beroep | överklagandet, överklaganden
-verdict | n | verdict | حكم | das Urteil, Urteile | de uitspraak, uitspraken | domen, domar
-penalty | n | penalty | غرامة | die Strafe, Strafen | de boete, boetes | böterna, böter
-liable | adj | liable | مسؤول قانونياً | haftbar | aansprakelijk | ansvarig
-binding | adj | binding | ملزم | verbindlich | bindend | bindande
-void | adj | void | لاغي | ungültig | ongeldig | ogiltig
-notify | v | to notify | يبلّغ | benachrichtigen | inlichten | meddela
-dispute | n | dispute | نزاع | der Streit, Streiten | het geschil, geschillen | tvisten, tvister
-mediation | n | mediation | وساطة | die Vermittlung, Vermittlungen | de bemiddeling, bemiddelingen | medlingen, medlingar
-arbitration | n | arbitration | تحكيم | das Schiedsverfahren, Schiedsverfahren | de arbitrage | skiljeförfarandet
-comply | v | to comply | يلتزم | einhalten | naleven | följa
-regulation_n | n | regulation | لائحة | die Verordnung, Verordnungen | de verordening, verordeningen | förordningen, förordningar
-fine_payment | n | fine | غرامة مالية | das Bußgeld, Bußgelder | de geldboete, geldboetes | bötesbeloppet, bötesbelopp
-deadline_response | n | response deadline | ميعاد الرد | die Antwortfrist, Antwortfristen | de reactietermijn, reactietermijnen | svarstiden, svarstider
-landlord_dispute | n | tenancy dispute | نزاع مع صاحب السكن | der Mietstreit, Mietstreiten | het huurgeschil, huurgeschillen | hyrestvisten, hyrestvister
-sublet | v | to sublet | يؤجّر من الباطن | untervermieten | onderverhuren | hyra ut i andra hand
-inspection | n | inspection | معاينة | die Besichtigung, Besichtigungen | de inspectie, inspecties | inspektionen, inspektioner
-document_legal | n | document | مستند | das Dokument, Dokumente | het document, documenten | dokumentet, dokument
-signature | n | signature | توقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | underskriften, underskrifter
-notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarier
-power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakter
-certified_copy | n | certified copy | نسخة مصدقة | die beglaubigte Kopie, beglaubigte Kopien | de gewaarmerkte kopie, gewaarmerkte kopieën | en bestyrkt kopia, bestyrkta kopior 
-residence_permit | n | residence permit | إقامة | die Aufenthaltserlaubnis, Aufenthaltserlaubnisse | de verblijfsvergunning, verblijfsvergunningen | uppehållstillståndet, uppehållstillstånd
-registration | n | registration | تسجيل | die Anmeldung, Anmeldungen | de inschrijving, inschrijvingen | registreringen, registreringar
-application_form_off | n | application form | استمارة | das Formular, Formulare | het formulier, formulieren | blanketten, blanketter
-supporting_document | n | supporting document | مستند داعم | die Unterlage, Unterlagen | het bewijsstuk, bewijsstukken | underlaget, underlag
-processing_fee | n | processing fee | رسوم إدارية | die Bearbeitungsgebühr, Bearbeitungsgebühren | de administratiekosten | expeditionsavgiften, expeditionsavgifter
-deadline_application | n | application deadline | آخر ميعاد للتقديم | die Antragsfrist, Antragsfristen | de aanvraagtermijn, aanvraagtermijnen | ansökningstiden, ansökningstider
-rejection | n | rejection | رفض طلب | die Ablehnung, Ablehnungen | de afwijzing, afwijzingen | avslaget, avslag
-appeal_decision | v | to appeal | يستأنف | Widerspruch einlegen | bezwaar maken | överklaga
-authority_office | n | authority | جهة رسمية | die Behörde, Behörden | de instantie, instanties | myndigheten, myndigheter
-civil_servant | n | civil servant | موظف حكومي | der Beamte, Beamten | de ambtenaar, ambtenaren | tjänstemannen, tjänstemän
-counter_office | n | service counter | شباك | der Schalter, Schalter | het loket, loketten | luckan, luckor
-queue_n | n | queue | طابور | die Warteschlange, Warteschlangen | de wachtrij, wachtrijen | kön, köer
-stamp_n | n | stamp | ختم | der Stempel, Stempel | de stempel, stempels | stämpeln, stämplar
-deadline_extension | n | extension | تمديد | die Fristverlängerung, Fristverlängerungen | de verlenging, verlengingen | förlängningen, förlängningar
-violation | n | violation | مخالفة | der Verstoß, Verstöße | de overtreding, overtredingen | överträdelsen, överträdelser
-legal_aid | n | legal aid | مساعدة قانونية | die Rechtsberatung | de rechtsbijstand | rättshjälpen
-settle_dispute | v | to settle | يسوي | beilegen | schikken | bilägga
-contractor | n | contractor | مقاول | der Handwerker, Handwerker | de aannemer, aannemers | hantverkaren, hantverkare
-repair_job | n | repair job | إصلاح | die Reparatur, Reparaturen | de reparatie, reparaties | reparationen, reparationer
-estimate_n | n | cost estimate | تقدير تكلفة | der Kostenvoranschlag, Kostenvoranschläge | de prijsopgave, prijsopgaven | kostnadsförslaget, kostnadsförslag
-mould | n | mould | عفن | der Schimmel | de schimmel | möglet
-leak_n | n | leak | تسريب | das Leck, Lecks | het lek, lekken | läckan, läckor
-heating_failure | n | heating failure | عطل تدفئة | der Heizungsausfall, Heizungsausfälle | de verwarmingsstoring, verwarmingsstoringen | värmefel, värmefel
-deposit_return | n | return of deposit | رد التأمين | die Kautionsrückzahlung | de borgteruggave | depositionens återbetalning
-notice_letter | n | notice letter | خطاب إخطار | das Kündigungsschreiben, Kündigungsschreiben | de opzeggingsbrief, opzeggingsbrieven | uppsägelsebrevet, uppsägelsebrev
-keys_handover | n | key handover | تسليم مفاتيح | die Schlüsselübergabe, Schlüsselübergaben | de sleuteloverdracht, sleuteloverdrachten | nyckelöverlämningen
-""",
-        "sentences": """
-Despite the rain the court case took place. | رغم المطر القضية اتعملت. | Trotz des Regens fand die Verhandlung statt. | Ondanks de regen vond de rechtszaak plaats. | Trots regnet hölls rättegången.
-Due to the noise I made a complaint. | بسبب الدوشة قدمت شكوى. | Aufgrund des Lärms habe ich eine Beschwerde eingereicht. | Wegens het lawaai heb ik een klacht ingediend. | Till följd av oväsendet lämnade jag in ett klagomål.
-Every tenant has rights and obligations. | كل ساكن ليه حقوق وعليه واجبات. | Jeder Mieter hat Rechte und Pflichten. | Elke huurder heeft rechten en plichten. | Varje hyresgäst har rättigheter och skyldigheter.
-The landlord kept the deposit without a reason. | صاحب السكن خد التأمين من غير سبب. | Der Vermieter behielt die Kaution ohne Grund. | De verhuurder hield de borg zonder reden. | Hyresvärden behöll depositionen utan skäl.
-The contract has a notice period of three months. | العقد فيه مدة إشعار تلات شهور. | Der Vertrag hat eine Kündigungsfrist von drei Monaten. | Het contract heeft een opzegtermijn van drie maanden. | Avtalet har en uppsägningstid på tre månader.
-She filed a complaint and got a refund. | عملت شكوى وخدت فلوسها. | Sie reichte eine Beschwerde ein und bekam ihr Geld zurück. | Ze diende een klacht in en kreeg haar geld terug. | Hon lämnade in ett klagomål och fick pengarna tillbaka.
-The terms and conditions are hard to read. | الشروط والأحكام صعب تتقري. | Die Geschäftsbedingungen sind schwer zu lesen. | De algemene voorwaarden zijn moeilijk te lezen. | Villkoren är svåra att läsa.
-An ombudsman can help before you go to court. | جهة الشكاوى بتساعد قبل ما تروح المحكمة. | Ein Ombudsmann kann helfen, bevor man vor Gericht geht. | Een ombudsman kan helpen voordat je naar de rechter gaat. | En ombudsman kan hjälpa innan man går till domstol.
-The offer is only binding for two weeks. | العرض ملزم أسبوعين بس. | Das Angebot ist nur zwei Wochen verbindlich. | Het aanbod is maar twee weken bindend. | Erbjudandet är bara bindande i två veckor.
-One clause in the contract is binding, another is void. | بند في العقد ملزم، والتاني لاغي. | Eine Klausel im Vertrag ist verbindlich, eine andere ist ungültig. | Eén clausule in het contract is bindend, een andere is ongeldig. | En klausul i avtalet är bindande, en annan är ogiltig.
-The breach led to a lawsuit, and the witness statement is the main evidence. | الإخلال بالعقد أدى لقضية، وإفادة الشاهد هي الدليل الأساسي. | Die Vertragsverletzung führte zu einer Klage, und die Zeugenaussage ist das wichtigste Beweismittel. | De contractbreuk leidde tot een rechtszaak en de getuigenverklaring is het belangrijkste bewijsstuk. | Avtalsbrottet ledde till en stämning och vittnesmålet är det viktigaste beviset.
-At the hearing the lawyer said his client was not guilty. | في الجلسة المحامي قال إن موكله مش مذنب. | Bei der Anhörung sagte der Anwalt, sein Mandant sei nicht schuldig. | Tijdens de hoorzitting zei de advocaat dat zijn cliënt niet schuldig was. | Vid förhandlingen sade advokaten att hans klient inte var skyldig.
-The cancellation policy is clear, but nobody notified us. | سياسة الإلغاء واضحة، بس محدش بلّغنا. | Die Stornobedingungen sind klar, aber niemand hat uns benachrichtigt. | Het annuleringsbeleid is duidelijk, maar niemand heeft ons ingelicht. | Avbokningsvillkoren är tydliga men ingen meddelade oss.
-""",
-        "grammar": {
-            "de": G(("Prepositions with the genitive", "حروف الجر مع حالة الإضافة"),
-                    ("Formal German uses prepositions with the genitive:\n- wegen / aufgrund: because of: aufgrund des Lärms\n- trotz: despite: trotz des Regens\n- während: during: während der Woche\n- statt: instead of: statt eines Briefes\n- innerhalb / außerhalb: inside / outside: innerhalb eines Monats\n\nGenitive endings: des/eines + -s/-es (masc./neut.), der/einer (fem./pl.). In speech many people use the dative with wegen and trotz.",
-                     "الألماني الرسمي بيستخدم حروف جر مع الـ Genitiv:\n- wegen / aufgrund: بسبب: aufgrund des Lärms\n- trotz: رغم: trotz des Regens\n- während: خلال: während der Woche\n- statt: بدل: statt eines Briefes\n- innerhalb / außerhalb: جوه / بره: innerhalb eines Monats\n\nنهايات الـ Genitiv: des/eines + ‎-s/-es (مذكر/محايد)، der/einer (مؤنث/جمع). وفي الكلام ناس كتير بتستخدم الـ Dativ مع wegen وtrotz."),
-                    [("Trotz ___ Regens fand es statt. (der Regen)", "des", "der"), ("Aufgrund ___ Lärms (der Lärm)", "des", "der"),
-                     ("während ___ Woche (die Woche)", "der", "die"), ("innerhalb eines ___ (der Monat)", "Monats", "Monat")]),
-            "nl": G(("Formal prepositions", "حروف الجر الرسمية"),
-                    ("Dutch has no genitive case, but formal texts use special prepositions:\n- wegens / vanwege: because of: wegens het lawaai\n- ondanks: despite: ondanks de regen\n- tijdens: during: tijdens de week\n- volgens: according to: volgens de wet\n- in plaats van: instead of\n- binnen: within: binnen een maand\n\nWith a clause use omdat (because) and hoewel (although): Hoewel het regende, ...",
-                     "الهولندي مالوش حالة إضافة، بس النصوص الرسمية بتستخدم حروف جر خاصة:\n- wegens / vanwege: بسبب: wegens het lawaai\n- ondanks: رغم: ondanks de regen\n- tijdens: خلال: tijdens de week\n- volgens: حسب: volgens de wet\n- in plaats van: بدل\n- binnen: في خلال: binnen een maand\n\nومع جملة استخدم omdat (عشان) وhoewel (رغم إن): Hoewel het regende, ..."),
-                    [("___ de regen vond het plaats. (despite)", "Ondanks", "ondanks"), ("___ het lawaai heb ik geklaagd. (because of)", "Wegens", "wegens"),
-                     ("___ de wet is dat verboden. (according to)", "Volgens", "volgens"), ("___ het regende, gingen we weg. (although)", "Hoewel", "hoewel")]),
-            "sv": {"title": ("Complex prepositions", "حروف الجر المركبة"),
- "text": ("Formal texts use multi-word prepositions: på grund av (because of), till följd av (as a result of), trots (despite), i enlighet med (in accordance with), med hänsyn till (considering).\n\nThey all take a noun with no case change: Trots regnet hölls rättegången. Till följd av krisen steg priserna.\n\nWith a full clause use trots att, eftersom.",
-          "النصوص الرسمية بتستخدم حروف جر من كذا كلمة: på grund av (بسبب)، till följd av (نتيجة لـ)، trots (رغم)، i enlighet med (طبقًا لـ)، med hänsyn till (مع مراعاة).\n\nكلهم بياخدوا اسم من غير تغيير: Trots regnet hölls rättegången (رغم المطر القضية اتنظرت).\n\nومع جملة كاملة استخدم trots att وeftersom."),
- "exercises": [("___ regnet hölls rättegången. (despite)", "Trots", "trots"), ("På ___ av oväsendet klagade jag.", "grund", "på grund av"),
-               ("Trots ___ det regnade gick vi ut.", "att", "trots att"), ("Varje hyresgäst har rättigheter och ___.", "skyldigheter", "skyldighet")]},
-        },
-    },
-{
-        "key": "u08", "write_en": "the advantages and dangers of social media", "write_ar": "مميزات ومخاطر السوشيال ميديا",
-        "words": """
-data | n | data | بيانات | die Daten | de gegevens | data
-privacy | n | privacy | خصوصية | die Privatsphäre | de privacy | en integritet 
-password | n | password | باسورد | das Passwort, Passwörter | het wachtwoord, wachtwoorden | ett lösenord, lösenord
-download | v | to download | ينزّل | herunterladen | downloaden | ladda ner
-user | n | user | مستخدم | der Nutzer, Nutzer | de gebruiker, gebruikers | en användare, användare
-network | n | network | شبكة | das Netzwerk, Netzwerke | het netwerk, netwerken | ett nätverk, nätverk
-protect | v | to protect | يحمي | schützen | beschermen | skydda
-addicted | adj | addicted | مدمن | süchtig | verslaafd | beroende
-consequently | adv | consequently | وبالتالي | folglich | bijgevolg | följaktligen
-nevertheless | adv | nevertheless | ومع ذلك | dennoch | desondanks | likväl
-platform | n | platform | منصة | die Plattform, Plattformen | het platform, platforms | plattformen, plattformar
-engagement | n | engagement | تفاعل | die Interaktion, Interaktionen | de betrokkenheid | engagemanget
-follower | n | follower | متابع | der Follower, Follower | de volger, volgers | följaren, följare
-influencer | n | influencer | مؤثر | der Influencer, Influencer | de influencer, influencers | influeraren, influerare
-viral | adj | viral | منتشر بسرعة | viral | viraal | viral
-hashtag | n | hashtag | هاشتاج | der Hashtag, Hashtags | de hashtag, hashtags | hashtaggen, hashtags
-content_moderation | n | content moderation | مراجعة المحتوى | die Inhaltskontrolle | de inhoudsmoderatie | innehållsmodereringen
-hate_speech | n | hate speech | خطاب كراهية | die Hassrede | de haatzaaiende taal | hatpropagandan
-cyberbullying | n | cyberbullying | تنمر إلكتروني | das Cybermobbing | het cyberpesten | nätmobbningen
-trolling | n | trolling | استفزاز على النت | das Trolling | het trollen | trollningen
-deepfake | n | deepfake | فيديو مفبرك | der Deepfake, Deepfakes | de deepfake, deepfakes | deepfake-videon, deepfake-videor
-privacy_setting | n | privacy setting | إعداد الخصوصية | die Datenschutzeinstellung, Datenschutzeinstellungen | de privacy-instelling, privacy-instellingen | sekretessinställningen, sekretessinställningar
-data_breach | n | data breach | تسريب بيانات | der Datenschutzvorfall, Datenschutzvorfälle | de datalek, datalekken | dataintrånget, dataintrång
-consent | n | consent | موافقة | die Einwilligung, Einwilligungen | de toestemming, toestemmingen | samtycket, samtycken
-tracking | n | tracking | تتبع | die Nachverfolgung | het volgen | spårningen
-cookies | n | cookies | كوكيز | die Cookies | de cookies | kakorna
-targeted_ads | n | targeted advertising | إعلانات موجهة | die personalisierte Werbung | de gerichte advertenties | riktade annonser
-monetisation | n | monetisation | تحقيق دخل | die Monetarisierung | de monetisering | intäktsgenereringen
-streaming | n | streaming | بث | das Streaming | de streaming | streaming
-podcast | n | podcast | بودكاست | der Podcast, Podcasts | de podcast, podcasts | podden, poddar
-newsletter | n | newsletter | نشرة بريدية | der Newsletter, Newsletter | de nieuwsbrief, nieuwsbrieven | nyhetsbrevet, nyhetsbrev
-notification | n | notification | إشعار | die Benachrichtigung, Benachrichtigungen | de melding, meldingen | aviseringen, aviseringar
-doomscrolling | n | doomscrolling | تقليب الأخبار المزعجة | das Doomscrolling | het doomscrollen | doomscrollandet
-echo_chamber | n | echo chamber | غرفة صدى | die Echokammer, Echokammern | de echokamer, echokamers | ekokammaren, ekokammare
-anonymity | n | anonymity | إخفاء الهوية | die Anonymität | de anonimiteit | anonymiteten
-digital_literacy | n | digital literacy | معرفة رقمية | die Medienkompetenz | de digitale geletterdheid | digital kompetens
-verification_badge | n | verification badge | علامة توثيق | das Verifizierungsabzeichen, Verifizierungsabzeichen | het verificatiebadge, verificatiebadges | verifieringsmärket, verifieringsmärken
-bot | n | bot | بوت | der Bot, Bots | de bot, bots | boten, botar
-spam | n | spam | رسائل مزعجة | der Spam | de spam | skräpposten
-phishing | n | phishing | تصيد احتيالي | das Phishing | de phishing | nätfisket
-malware | n | malware | برمجيات خبيثة | die Schadsoftware | de malware | skadlig programvara
-encryption | n | encryption | تشفير | die Verschlüsselung, Verschlüsselungen | de versleuteling, versleutelingen | krypteringen
-backup | n | backup | نسخة احتياطية | die Sicherungskopie, Sicherungskopien | de back-up, back-ups | säkerhetskopian, säkerhetskopior
-cloud_storage | n | cloud storage | تخزين سحابي | der Cloudspeicher | de cloudopslag | molnlagringen
-open_source | adj | open source | مفتوح المصدر | quelloffen | opensource | öppen källkod
-update_n | n | update | تحديث | die Aktualisierung, Aktualisierungen | de update, updates | uppdateringen, uppdateringar
-glitch | n | glitch | عطل تقني | die Störung, Störungen | de storing, storingen | störningen, störningar
-screen_time_limit | n | screen time limit | حد لوقت الشاشة | die Bildschirmzeitbegrenzung | de schermtijdlimiet, schermtijdlimieten | skärmtidsgränsen, skärmtidsgränser
-digital_detox | n | digital detox | استراحة من النت | die digitale Auszeit | de digitale detox | den digitala avgiftningen
-online_reputation | n | online reputation | سمعة على النت | der Ruf im Netz | de online reputatie | det digitala ryktet
-hate_comment | n | hate comment | تعليق كراهية | der Hasskommentar, Hasskommentare | de haatreactie, haatreacties | hatkommentaren, hatkommentarer
-fact_check_platform | v | to flag content | يبلّغ عن محتوى | melden | melden | rapportera
-post_n | n | post | منشور | der Beitrag, Beiträge | de post, posts | inlägget, inlägg
-profile_n | n | profile | حساب شخصي | das Profil, Profile | het profiel, profielen | profilen, profiler
-comment_n | n | comment | تعليق | der Kommentar, Kommentare | de reactie, reacties | kommentaren, kommentarer
-share_post | v | to share | يشارك | teilen | delen | dela
-live_stream | n | live stream | بث مباشر | der Livestream, Livestreams | de livestream, livestreams | liveströmmen, liveströmmar
-subscriber | n | subscriber | مشترك | der Abonnent, Abonnenten | de abonnee, abonnees | prenumeranten, prenumeranter
-trending | adj | trending | متداول | im Trend | trending | trendande
-meme | n | meme | ميم | das Meme, Memes | de meme, memes | memen, memes
-emoji | n | emoji | إيموجي | das Emoji, Emojis | de emoji, emoji's | emojin, emojis
-tag_someone | v | to tag | يعمل تاج | markieren | taggen | tagga
-unfollow | v | to unfollow | يلغي المتابعة | entfolgen | ontvolgen | sluta följa
-block_user | v | to block | يحظر | blockieren | blokkeren | blockera
-report_post | v | to report | يبلّغ | melden | rapporteren | anmäla
-account_setting | n | account settings | إعدادات الحساب | die Kontoeinstellungen | de accountinstellingen | kontoinställningarna
-two_factor | n | two-factor authentication | تحقق بخطوتين | die Zwei-Faktor-Authentifizierung | de tweestapsverificatie | tvåfaktorsautentiseringen
-username | n | username | اسم المستخدم | der Benutzername, Benutzernamen | de gebruikersnaam, gebruikersnamen | användarnamnet, användarnamn
-upload_v | v | to upload | يرفع | hochladen | uploaden | ladda upp
-device | n | device | جهاز | das Gerät, Geräte | het apparaat, apparaten | enheten, enheter
-battery_life | n | battery life | عمر البطارية | die Akkulaufzeit, Akkulaufzeiten | de batterijduur, batterijduur | batteritiden, batteritider
-screen_reader | n | screen reader | قارئ شاشة | die Bildschirmvorlesung | de schermlezer, schermlezers | skärmläsaren, skärmläsare
-voice_message | n | voice message | رسالة صوتية | die Sprachnachricht, Sprachnachrichten | het spraakbericht, spraakberichten | röstmeddelandet, röstmeddelanden
-group_chat | n | group chat | شات جماعي | der Gruppenchat, Gruppenchats | de groepschat, groepschats | gruppchatten, gruppchattar
-mute_notifications | v | to mute | يكتم الإشعارات | stummschalten | dempen | stänga av ljudet
-unsubscribe | v | to unsubscribe | يلغي الاشتراك | abbestellen | uitschrijven | avregistrera
-auto_correct | n | autocorrect | تصحيح تلقائي | die Autokorrektur | de autocorrectie | autokorrigeringen
-keyboard_layout | n | keyboard layout | تخطيط لوحة المفاتيح | das Tastaturlayout, Tastaturlayouts | de toetsenbordindeling, toetsenbordindelingen | tangentbordslayouten, tangentbordslayouter
-storage_full | adj | out of storage | الذاكرة مليانة | voll | vol | full
-phone_charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opladers | laddaren, laddare
-""",
-        "sentences": """
-Many users are addicted; consequently they sleep badly. | مستخدمين كتير مدمنين، وبالتالي بيناموا وحش. | Viele Nutzer sind süchtig, folglich schlafen sie schlecht. | Veel gebruikers zijn verslaafd; bijgevolg slapen ze slecht. | Många användare är beroende; följaktligen sover de dåligt.
-The app is useful; nevertheless I protect my data. | الأبلكيشن مفيد، ومع ذلك بحمي بياناتي. | Die App ist nützlich, dennoch schütze ich meine Daten. | De app is handig; desondanks bescherm ik mijn gegevens. | Appen är användbar; likväl skyddar jag mina data.
-Never share your password. | ما تشاركش الباسورد بتاعك أبدًا. | Teile nie dein Passwort. | Deel nooit je wachtwoord. | Dela aldrig ditt lösenord.
-""",
-        "grammar": {
-            "de": G(("Connectors: folglich, dennoch, zumal", "أدوات الربط: folglich، dennoch، zumal"),
-                    ("Adverb connectors take position 1, so the verb comes straight after:\n- folglich / deshalb / daher: consequence: Er ist süchtig, folglich schläft er schlecht.\n- dennoch / trotzdem: contrast: Die App ist nützlich, dennoch bin ich vorsichtig.\n\nzumal is a conjunction (verb to the end), meaning especially since: Ich lösche die App, zumal sie viele Daten sammelt.",
-                     "أدوات الربط اللي هي ظروف بتاخد المكان الأول، فالفعل بييجي بعدها على طول:\n- folglich / deshalb / daher: نتيجة: Er ist süchtig, folglich schläft er schlecht.\n- dennoch / trotzdem: عكس: Die App ist nützlich, dennoch bin ich vorsichtig.\n\nوzumal أداة ربط (الفعل في الآخر) معناها خصوصًا إن: Ich lösche die App, zumal sie viele Daten sammelt."),
-                    [("Er ist süchtig, folglich ___ er schlecht. (schlafen)", "schläft", "schlafen"), ("Sie ist nützlich, ___ bin ich vorsichtig. (nevertheless)", "dennoch", "dennoch"),
-                     ("Ich lösche sie, zumal sie viele Daten ___. (sammeln)", "sammelt", "sammeln"), ("___ schütze ich meine Daten. (therefore)", "Deshalb", "deshalb")]),
-            "nl": G(("Connectors: dus, daardoor, toch, aangezien", "أدوات الربط: dus، daardoor، toch، aangezien"),
-                    ("Adverb connectors at the start take inversion: Daardoor slapen ze slecht. Desondanks bescherm ik mijn gegevens.\n- consequence: dus, daardoor, bijgevolg, daarom\n- contrast: toch, desondanks, echter\n\ndus can also stay in normal order: Hij is ziek, dus hij komt niet.\naangezien (since) is a subordinating conjunction: verb to the end: Aangezien de app gegevens verzamelt, ...",
-                     "أدوات الربط اللي هي ظروف في أول الجملة بتقلب الترتيب: Daardoor slapen ze slecht. Desondanks bescherm ik mijn gegevens.\n- نتيجة: dus، daardoor، bijgevolg، daarom\n- عكس: toch، desondanks، echter\n\nوdus ممكن تفضل بالترتيب العادي: Hij is ziek, dus hij komt niet.\nوaangezien (بما إن) أداة ربط فرعية: الفعل في الآخر: Aangezien de app gegevens verzamelt, ..."),
-                    [("Ze zijn verslaafd; daardoor ___ ze slecht. (slapen)", "slapen", "slapen"), ("De app is handig; ___ ben ik voorzichtig. (nevertheless)", "toch", "toch"),
-                     ("Aangezien de app veel gegevens ___, ... (verzamelen)", "verzamelt", "verzamelen"), ("Hij is ziek, ___ hij komt niet. (so)", "dus", "dus")]),
-            "sv": {"title": ("Connectors: följaktligen, likväl, dessutom", "أدوات الربط: följaktligen وlikväl وdessutom"),
- "text": ("Adverb connectors take first place and push the verb into second place: Många är beroende; följaktligen sover de dåligt.\n\nfölja(kt)ligen / därför = therefore, likväl / ändå = nevertheless, dessutom = moreover, däremot = on the other hand.\n\nConjunctions like eftersom and då (since) start a subordinate clause instead.",
-          "أدوات الربط اللي هي ظروف بتاخد أول مكان وبتزق الفعل للمكان التاني: Många är beroende; följaktligen sover de dåligt.\n\nföljaktligen / därför = علشان كده، likväl / ändå = ومع ذلك، dessutom = كمان، däremot = بالعكس.\n\nوأدوات زي eftersom وdå (بما إن) بتبدأ جملة تابعة."),
- "exercises": [("Många är beroende; följaktligen ___ de dåligt. (sova)", "sover", "sova"), ("Appen är användbar; ___ skyddar jag mina data. (nevertheless)", "likväl", "likväl"),
-               ("___ aldrig ditt lösenord! (share)", "Dela", "dela"), ("Därför ___ jag hemma. (stanna)", "stannar", "stanna")]},
-        },
-    },
-{
-        "key": "u09", "write_en": "how you deal with stress", "write_ar": "إزاي بتتعامل مع الضغط",
-        "words": """
-stress | n | stress | ضغط عصبي | der Stress | de stress | stress
-mind | n | mind | عقل | der Verstand | het verstand | ett förstånd
-behaviour | n | behaviour | سلوك | das Verhalten | het gedrag | ett beteende, beteenden
-anxiety | n | anxiety | قلق | die Angst, Ängste | de angst, angsten | ångest 
-self_confidence | n | self-confidence | ثقة بالنفس | das Selbstvertrauen | het zelfvertrouwen | ett självförtroende
-depressed | adj | depressed | مكتئب | deprimiert | depressief | deprimerad
-cope | v | to cope (with) | يتعامل مع | bewältigen | omgaan met | hantera
-relax | v | to relax | يسترخي | sich entspannen | ontspannen | koppla av
-therapy | n | therapy | علاج نفسي | die Therapie, Therapien | de therapie, therapieën | en terapi, terapier
-burnout | n | burnout | احتراق نفسي | das Burn-out | de burn-out | utbrändhet 
-mental_health | n | mental health | صحة نفسية | die psychische Gesundheit | de geestelijke gezondheid | den psykiska hälsan
-wellbeing | n | wellbeing | راحة نفسية | das Wohlbefinden | het welzijn | välbefinnandet
-symptom | n | symptom | عرض مرضي | das Symptom, Symptome | het symptoom, symptomen | symtomet, symtom
-insomnia | n | insomnia | أرق | die Schlaflosigkeit | de slapeloosheid | sömnlösheten
-fatigue | n | fatigue | إجهاد | die Erschöpfung | de vermoeidheid | trötthet 
-panic | n | panic attack | نوبة هلع | die Panikattacke, Panikattacken | de paniekaanval, paniekaanvallen | panikattacken, panikattacker
-meditation | n | meditation | تأمل | die Meditation, Meditationen | de meditatie, meditaties | meditationen, meditationer
-mindfulness | n | mindfulness | انتباه للحظة | die Achtsamkeit | de mindfulness | medveten närvaro
-resilience | n | resilience | قدرة على التحمل | die Widerstandskraft | de veerkracht | motståndskraften
-pressure_n | n | pressure | ضغط | der Druck | de druk | pressen
-exhaustion | n | exhaustion | إنهاك | die Überlastung | de uitputting | utmattningen
-chronic | adj | chronic | مزمن | chronisch | chronisch | kronisk
-acute | adj | acute | حاد | akut | acuut | akut
-prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | receptet, recept
-dosage | n | dosage | جرعة | die Dosierung, Dosierungen | de dosering, doseringen | doseringen, doseringar
-allergy | n | allergy | حساسية | die Allergie, Allergien | de allergie, allergieën | allergin, allergier
-migraine | n | migraine | صداع نصفي | die Migräne | de migraine | migränen
-trauma | n | trauma | صدمة نفسية | das Trauma, Traumata | het trauma, trauma's | traumat, trauman
-counselling | n | counselling | إرشاد نفسي | die Beratung, Beratungen | de begeleiding | samtalsstödet
-coping_strategy | n | coping strategy | طريقة تعامل | die Bewältigungsstrategie, Bewältigungsstrategien | de copingstrategie, copingstrategieën | hanteringsstrategin, hanteringsstrategier
-support_network | n | support network | شبكة دعم | das soziale Netz, soziale Netze | het netwerk, netwerken | stödnätverket, stödnätverk
-stigma | n | stigma | وصمة | das Stigma, Stigmata | het stigma, stigma's | stigmat, stigman
-recovery | n | recovery | تعافي | die Genesung | het herstel | återhämtningen
-relapse | n | relapse | انتكاسة | der Rückfall, Rückfälle | de terugval, terugvallen | återfallet, återfall
-prevention | n | prevention | وقاية | die Vorbeugung | de preventie | förebyggandet
-screening | n | screening | فحص مبدئي | die Vorsorgeuntersuchung, Vorsorgeuntersuchungen | de screening, screenings | screeningen, screeningar
-waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistor
-referral | n | referral | تحويل لطبيب | die Überweisung, Überweisungen | de verwijzing, verwijzingen | remissen, remisser
-appointment_medical | n | medical appointment | ميعاد عند الدكتور | der Arzttermin, Arzttermine | de doktersafspraak, doktersafspraken | läkartiden, läkartider
-sick_note | n | sick note | شهادة مرضية | die Krankmeldung, Krankmeldungen | de ziekmelding, ziekmeldingen | sjukintyget, sjukintyg
-sick_leave | n | sick leave | إجازة مرضية | der Krankenstand | het ziekteverlof | sjukskrivningen
-health_insurance | n | health insurance | تأمين صحي | die Krankenversicherung, Krankenversicherungen | de ziektekostenverzekering, ziektekostenverzekeringen | sjukförsäkringen
-physiotherapy | n | physiotherapy | علاج طبيعي | die Physiotherapie | de fysiotherapie | sjukgymnastiken
-yoga | n | yoga | يوجا | das Yoga | de yoga | yogan
-screen_time | n | screen time | وقت الشاشة | die Bildschirmzeit | de schermtijd | skärmtiden
-work_life_balance | n | work-life balance | توازن بين الشغل والحياة | die Work-Life-Balance | de werk-privébalans | balansen mellan arbete och fritid
-nutrition | n | nutrition | تغذية | die Ernährung | de voeding | näringen
-sedentary | adj | sedentary | قليل الحركة | sitzend | zittend | stillasittande
-posture | n | posture | وقفة الجسم | die Haltung, Haltungen | de houding, houdingen | hållningen, hållningar
-overwhelmed | adj | overwhelmed | محاصر بالضغط | überfordert | overweldigd | överväldigad
-clinic | n | clinic | عيادة | die Praxis, Praxen | de praktijk, praktijken | mottagningen, mottagningar
-nurse | n | nurse | ممرض | die Krankenschwester, Krankenschwestern | de verpleegkundige, verpleegkundigen | sjuksköterskan, sjuksköterskor
-hospital_ward | n | hospital ward | قسم في المستشفى | die Station, Stationen | de afdeling, afdelingen | avdelningen, avdelningar
-operation_surgery | n | operation | عملية جراحية | die Operation, Operationen | de operatie, operaties | operationen, operationer
-anaesthetic | n | anaesthetic | تخدير | die Narkose, Narkosen | de narcose, narcoses | narkosen, narkoser
-bandage | n | bandage | رباط | der Verband, Verbände | het verband, verbanden | bandaget, bandage
-crutch | n | crutch | عكاز | die Krücke, Krücken | de kruk, krukken | kryckan, kryckor
-wheelchair | n | wheelchair | كرسي متحرك | der Rollstuhl, Rollstühle | de rolstoel, rolstoelen | rullstolen, rullstolar
-blood_pressure | n | blood pressure | ضغط الدم | der Blutdruck | de bloeddruk | blodtrycket
-heart_rate | n | heart rate | معدل ضربات القلب | die Herzfrequenz, Herzfrequenzen | de hartslag, hartslagen | pulsen, pulser
-balanced_diet | n | balanced diet | أكل متوازن | die ausgewogene Ernährung | het evenwichtige dieet, evenwichtige diëten | den balanserade kosten
-hydration | n | hydration | ترطيب | die Flüssigkeitszufuhr | de vochtinname | vätskeintaget
-sleep_routine | n | sleep routine | روتين نوم | die Schlafroutine, Schlafroutinen | de slaaproutine, slaaproutines | sömnrutinen, sömnrutiner
-stretch_v | v | to stretch | يمد جسمه | dehnen | strekken | stretcha
-breathe | v | to breathe | يتنفس | atmen | ademen | andas
-cope_with | v | to cope with | يتعامل مع | bewältigen | omgaan met | hantera
-seek_help | v | to seek help | يطلب مساعدة | Hilfe suchen | hulp zoeken | söka hjälp
-support_group | n | support group | مجموعة دعم | die Selbsthilfegruppe, Selbsthilfegruppen | de praatgroep, praatgroepen | stödgruppen, stödgrupper
-medical_record | n | medical record | ملف طبي | die Patientenakte, Patientenakten | het medisch dossier, medische dossiers | patientjournalen, patientjournaler
-waiting_room | n | waiting room | غرفة انتظار | das Wartezimmer, Wartezimmer | de wachtkamer, wachtkamers | väntrummet, väntrum
-painkiller | n | painkiller | مسكن | das Schmerzmittel, Schmerzmittel | de pijnstiller, pijnstillers | ett smärtstillande medel, smärtstillande medel 
-cough | n | cough | كحة | der Husten | de hoest | hostan
-fever | n | fever | حمى | das Fieber | de koorts | febern
-rash | n | rash | طفح جلدي | der Hautausschlag, Hautausschläge | de huiduitslag | hudutslaget, hudutslag
-sprain | v | to sprain | يلوي مفصل | verstauchen | verstuiken | stuka
-bruise | n | bruise | كدمة | der blaue Fleck, blaue Flecken | de blauwe plek, blauwe plekken | blåmärket, blåmärken
-injection | n | injection | حقنة | die Spritze, Spritzen | de injectie, injecties | sprutan, sprutor
-health_check | n | health check | فحص صحي | die Vorsorge, Vorsorgen | de gezondheidscheck, gezondheidschecks | hälsokontrollen, hälsokontroller
-plaster | n | plaster | بلاستر | das Pflaster, Pflaster | de pleister, pleisters | plåstret, plåster
-""",
-        "sentences": """
-He must be very stressed. | أكيد عنده ضغط جامد. | Er muss sehr gestresst sein. | Hij moet erg gestrest zijn. | Han måste vara mycket stressad.
-Therapy can help with anxiety. | العلاج النفسي ممكن يساعد في القلق. | Eine Therapie kann bei Angst helfen. | Therapie kan helpen bij angst. | Terapi kan hjälpa mot ångest.
-She is said to have a lot of self-confidence. | بيقولوا عندها ثقة بالنفس كبيرة. | Sie soll viel Selbstvertrauen haben. | Ze schijnt veel zelfvertrouwen te hebben. | Hon lär ha mycket självförtroende.
-He could not sleep for a week and went to the doctor. | ما قدرش ينام أسبوع وراح للدكتور. | Er konnte eine Woche nicht schlafen und ging zum Arzt. | Hij kon een week niet slapen en ging naar de dokter. | Han kunde inte sova på en vecka och gick till läkaren.
-The therapy helped her cope with the pressure at work. | العلاج ساعدها تتعامل مع ضغط الشغل. | Die Therapie half ihr, mit dem Druck bei der Arbeit umzugehen. | De therapie hielp haar om te gaan met de druk op het werk. | Terapin hjälpte henne att hantera pressen på jobbet.
-Burnout is not laziness, it is exhaustion. | الاحتراق النفسي مش كسل، ده إنهاك. | Burnout ist keine Faulheit, sondern Erschöpfung. | Burn-out is geen luiheid, maar uitputting. | Utbrändhet är inte lathet, det är utmattning.
-The waiting list for a place is six months. | قائمة الانتظار لمكان ست شهور. | Die Warteliste für einen Platz ist sechs Monate lang. | De wachtlijst voor een plek is zes maanden. | Väntelistan för en plats är sex månader.
-He takes a painkiller but no prescription. | بياخد مسكن بس من غير روشتة. | Er nimmt ein Schmerzmittel, aber kein Rezept. | Hij neemt een pijnstiller, maar geen recept. | Han tar ett smärtstillande medel men inget recept.
-Tiredness is a symptom, not an illness. | التعب عرض، مش مرض. | Müdigkeit ist ein Symptom, keine Krankheit. | Vermoeidheid is een symptoom, geen ziekte. | Trötthet är ett symtom, ingen sjukdom.
-Insomnia and a panic attack are a symptom of too much pressure. | الأرق ونوبة الهلع عرض لضغط زيادة. | Schlaflosigkeit und eine Panikattacke sind ein Symptom von zu viel Druck. | Slapeloosheid en een paniekaanval zijn een symptoom van te veel druk. | Sömnlöshet och en panikattack är ett symtom på för mycket press.
-Meditation and mindfulness help her relax after work. | التأمل والانتباه للحظة بيساعدوها ترتاح بعد الشغل. | Meditation und Achtsamkeit helfen ihr, sich nach der Arbeit zu entspannen. | Meditatie en mindfulness helpen haar om na het werk te ontspannen. | Meditation och medveten närvaro hjälper henne att koppla av efter jobbet.
-Burn-out and exhaustion are hard to cope with alone. | الاحتراق النفسي والإنهاك صعب تتعامل معاهم لوحدك. | Burn-out und Überlastung sind allein schwer zu bewältigen. | Burn-out en uitputting zijn moeilijk alleen te hanteren. | Utbrändhet och utmattning är svåra att hantera ensam.
-Resilience shows in the behaviour of a depressed person. | الصلابة النفسية بتبان في تصرفات الشخص المكتئب. | Die Widerstandskraft zeigt sich im Verhalten eines deprimierten Menschen. | De veerkracht blijkt uit het gedrag van een neerslachtig mens. | Motståndskraften syns i beteendet hos en deprimerad människa.
-""",
-        "grammar": {
-            "de": G(("Subjective use of modal verbs", "الاستخدام التقديري للأفعال الناقصة"),
-                    ("Modal verbs can show how sure the speaker is:\n- muss: almost certain: Er muss gestresst sein.\n- dürfte: probable: Das dürfte stimmen.\n- kann/könnte: possible: Sie könnte krank sein.\n- soll: people say: Sie soll sehr reich sein.\n- will: he claims: Er will alles allein geschafft haben.\n\nFor the past: modal + participle + haben/sein: Er muss den Bus verpasst haben.",
-                     "الأفعال الناقصة ممكن توضّح المتكلم متأكد قد إيه:\n- muss: متأكد تقريبًا: Er muss gestresst sein.\n- dürfte: غالبًا: Das dürfte stimmen.\n- kann/könnte: ممكن: Sie könnte krank sein.\n- soll: الناس بتقول: Sie soll sehr reich sein.\n- will: هو بيدّعي: Er will alles allein geschafft haben.\n\nللماضي: الفعل الناقص + Partizip + haben/sein: Er muss den Bus verpasst haben."),
-                    [("Er ___ sehr gestresst sein. (almost certain)", "muss", "müssen"), ("Sie ___ viel Selbstvertrauen haben. (people say)", "soll", "sollen"),
-                     ("Das ___ stimmen. (probable)", "dürfte", "dürfen"), ("Er muss den Bus verpasst ___.", "haben", "haben")]),
-            "nl": G(("Modal verbs for probability", "الأفعال الناقصة للاحتمال"),
-                    ("Dutch modals can also show how sure you are:\n- moet: almost certain: Hij moet erg gestrest zijn.\n- zal wel: probable: Dat zal wel kloppen.\n- kan/zou kunnen: possible: Ze zou ziek kunnen zijn.\n- zou: reportedly: Ze zou erg rijk zijn.\n- schijnen te: it seems: Ze schijnt veel zelfvertrouwen te hebben.",
-                     "الأفعال الناقصة في الهولندي برضه بتوضّح إنت متأكد قد إيه:\n- moet: متأكد تقريبًا: Hij moet erg gestrest zijn.\n- zal wel: غالبًا: Dat zal wel kloppen.\n- kan/zou kunnen: ممكن: Ze zou ziek kunnen zijn.\n- zou: بيقولوا: Ze zou erg rijk zijn.\n- schijnen te: باين إن: Ze schijnt veel zelfvertrouwen te hebben."),
-                    [("Hij ___ erg gestrest zijn. (almost certain)", "moet", "moeten"), ("Ze ___ veel zelfvertrouwen te hebben. (it seems)", "schijnt", "schijnen"),
-                     ("Ze ___ erg rijk zijn. (reportedly)", "zou", "zullen"), ("Dat zal ___ kloppen. (probably)", "wel", "wel")]),
-            "sv": {"title": ("Modal verbs for probability", "الأفعال المساعدة للاحتمال"),
- "text": ("Modals can show how sure the speaker is:\n\nmåste = must be (almost sure): Han måste vara mycket stressad.\nlär = is said to: Hon lär ha mycket självförtroende.\nkan = may: Det kan stämma.\nborde = should be (expected): De borde vara framme nu.",
-          "الأفعال المساعدة بتبين المتكلم متأكد قد إيه:\n\nmåste = أكيد (متأكد تقريبًا): Han måste vara mycket stressad (أكيد متوتر جدًا).\nlär = بيقولوا إن: Hon lär ha mycket självförtroende (بيقولوا إن عندها ثقة كبيرة في نفسها).\nkan = ممكن: Det kan stämma.\nborde = المفروض (متوقع): De borde vara framme nu (المفروض يكونوا وصلوا)."),
- "exercises": [("Han ___ vara mycket stressad. (must be)", "måste", "måste"), ("Hon ___ ha mycket självförtroende. (is said to)", "lär", "lär"),
-               ("Terapi kan hjälpa ___ ångest.", "mot", "mot"), ("De ___ vara framme nu. (should be)", "borde", "borde")]},
-        },
-    },
-{
-        "key": "u10", "write_en": "what our cities will look like in 2050", "write_ar": "مدننا هتبقى شكلها إيه سنة ٢٠٥٠",
+    {
+        "key": "u06",
+        "pos": 10, "write_en": "what our cities will look like in 2050", "write_ar": "مدننا هتبقى شكلها إيه سنة ٢٠٥٠",
         "words": """
 energy | n | energy | طاقة | die Energie, Energien | de energie | en energi
 sustainable | adj | sustainable | مستدام | nachhaltig | duurzaam | hållbar
@@ -1307,8 +872,126 @@ A car-free city needs energy, and the smart city needs the countryside too. | م
                ("Ingen kan ___ framtiden. (predict)", "förutsäga", "förutsäga"), ("Vi kommer att ha ___ utsläppen. (minska)", "minskat", "minska")]},
         },
     },
-{
-        "key": "u11", "write_en": "a historical event from the point of view of someone who lived it", "write_ar": "حدث تاريخي من وجهة نظر حد عاشه",
+    {
+        "key": "u07",
+        "pos": 9, "write_en": "how you deal with stress", "write_ar": "إزاي بتتعامل مع الضغط",
+        "words": """
+stress | n | stress | ضغط عصبي | der Stress | de stress | stress
+mind | n | mind | عقل | der Verstand | het verstand | ett förstånd
+behaviour | n | behaviour | سلوك | das Verhalten | het gedrag | ett beteende, beteenden
+anxiety | n | anxiety | قلق | die Angst, Ängste | de angst, angsten | ångest 
+self_confidence | n | self-confidence | ثقة بالنفس | das Selbstvertrauen | het zelfvertrouwen | ett självförtroende
+depressed | adj | depressed | مكتئب | deprimiert | depressief | deprimerad
+cope | v | to cope (with) | يتعامل مع | bewältigen | omgaan met | hantera
+relax | v | to relax | يسترخي | sich entspannen | ontspannen | koppla av
+therapy | n | therapy | علاج نفسي | die Therapie, Therapien | de therapie, therapieën | en terapi, terapier
+burnout | n | burnout | احتراق نفسي | das Burn-out | de burn-out | utbrändhet 
+mental_health | n | mental health | صحة نفسية | die psychische Gesundheit | de geestelijke gezondheid | den psykiska hälsan
+wellbeing | n | wellbeing | راحة نفسية | das Wohlbefinden | het welzijn | välbefinnandet
+symptom | n | symptom | عرض مرضي | das Symptom, Symptome | het symptoom, symptomen | symtomet, symtom
+insomnia | n | insomnia | أرق | die Schlaflosigkeit | de slapeloosheid | sömnlösheten
+fatigue | n | fatigue | إجهاد | die Erschöpfung | de vermoeidheid | trötthet 
+panic | n | panic attack | نوبة هلع | die Panikattacke, Panikattacken | de paniekaanval, paniekaanvallen | panikattacken, panikattacker
+meditation | n | meditation | تأمل | die Meditation, Meditationen | de meditatie, meditaties | meditationen, meditationer
+mindfulness | n | mindfulness | انتباه للحظة | die Achtsamkeit | de mindfulness | medveten närvaro
+resilience | n | resilience | قدرة على التحمل | die Widerstandskraft | de veerkracht | motståndskraften
+pressure_n | n | pressure | ضغط | der Druck | de druk | pressen
+exhaustion | n | exhaustion | إنهاك | die Überlastung | de uitputting | utmattningen
+chronic | adj | chronic | مزمن | chronisch | chronisch | kronisk
+acute | adj | acute | حاد | akut | acuut | akut
+prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | receptet, recept
+dosage | n | dosage | جرعة | die Dosierung, Dosierungen | de dosering, doseringen | doseringen, doseringar
+allergy | n | allergy | حساسية | die Allergie, Allergien | de allergie, allergieën | allergin, allergier
+migraine | n | migraine | صداع نصفي | die Migräne | de migraine | migränen
+trauma | n | trauma | صدمة نفسية | das Trauma, Traumata | het trauma, trauma's | traumat, trauman
+counselling | n | counselling | إرشاد نفسي | die Beratung, Beratungen | de begeleiding | samtalsstödet
+coping_strategy | n | coping strategy | طريقة تعامل | die Bewältigungsstrategie, Bewältigungsstrategien | de copingstrategie, copingstrategieën | hanteringsstrategin, hanteringsstrategier
+support_network | n | support network | شبكة دعم | das soziale Netz, soziale Netze | het netwerk, netwerken | stödnätverket, stödnätverk
+stigma | n | stigma | وصمة | das Stigma, Stigmata | het stigma, stigma's | stigmat, stigman
+recovery | n | recovery | تعافي | die Genesung | het herstel | återhämtningen
+relapse | n | relapse | انتكاسة | der Rückfall, Rückfälle | de terugval, terugvallen | återfallet, återfall
+prevention | n | prevention | وقاية | die Vorbeugung | de preventie | förebyggandet
+screening | n | screening | فحص مبدئي | die Vorsorgeuntersuchung, Vorsorgeuntersuchungen | de screening, screenings | screeningen, screeningar
+waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistor
+referral | n | referral | تحويل لطبيب | die Überweisung, Überweisungen | de verwijzing, verwijzingen | remissen, remisser
+appointment_medical | n | medical appointment | ميعاد عند الدكتور | der Arzttermin, Arzttermine | de doktersafspraak, doktersafspraken | läkartiden, läkartider
+sick_note | n | sick note | شهادة مرضية | die Krankmeldung, Krankmeldungen | de ziekmelding, ziekmeldingen | sjukintyget, sjukintyg
+sick_leave | n | sick leave | إجازة مرضية | der Krankenstand | het ziekteverlof | sjukskrivningen
+health_insurance | n | health insurance | تأمين صحي | die Krankenversicherung, Krankenversicherungen | de ziektekostenverzekering, ziektekostenverzekeringen | sjukförsäkringen
+physiotherapy | n | physiotherapy | علاج طبيعي | die Physiotherapie | de fysiotherapie | sjukgymnastiken
+yoga | n | yoga | يوجا | das Yoga | de yoga | yogan
+screen_time | n | screen time | وقت الشاشة | die Bildschirmzeit | de schermtijd | skärmtiden
+work_life_balance | n | work-life balance | توازن بين الشغل والحياة | die Work-Life-Balance | de werk-privébalans | balansen mellan arbete och fritid
+nutrition | n | nutrition | تغذية | die Ernährung | de voeding | näringen
+sedentary | adj | sedentary | قليل الحركة | sitzend | zittend | stillasittande
+posture | n | posture | وقفة الجسم | die Haltung, Haltungen | de houding, houdingen | hållningen, hållningar
+overwhelmed | adj | overwhelmed | محاصر بالضغط | überfordert | overweldigd | överväldigad
+clinic | n | clinic | عيادة | die Praxis, Praxen | de praktijk, praktijken | mottagningen, mottagningar
+nurse | n | nurse | ممرض | die Krankenschwester, Krankenschwestern | de verpleegkundige, verpleegkundigen | sjuksköterskan, sjuksköterskor
+hospital_ward | n | hospital ward | قسم في المستشفى | die Station, Stationen | de afdeling, afdelingen | avdelningen, avdelningar
+operation_surgery | n | operation | عملية جراحية | die Operation, Operationen | de operatie, operaties | operationen, operationer
+anaesthetic | n | anaesthetic | تخدير | die Narkose, Narkosen | de narcose, narcoses | narkosen, narkoser
+bandage | n | bandage | رباط | der Verband, Verbände | het verband, verbanden | bandaget, bandage
+crutch | n | crutch | عكاز | die Krücke, Krücken | de kruk, krukken | kryckan, kryckor
+wheelchair | n | wheelchair | كرسي متحرك | der Rollstuhl, Rollstühle | de rolstoel, rolstoelen | rullstolen, rullstolar
+blood_pressure | n | blood pressure | ضغط الدم | der Blutdruck | de bloeddruk | blodtrycket
+heart_rate | n | heart rate | معدل ضربات القلب | die Herzfrequenz, Herzfrequenzen | de hartslag, hartslagen | pulsen, pulser
+balanced_diet | n | balanced diet | أكل متوازن | die ausgewogene Ernährung | het evenwichtige dieet, evenwichtige diëten | den balanserade kosten
+hydration | n | hydration | ترطيب | die Flüssigkeitszufuhr | de vochtinname | vätskeintaget
+sleep_routine | n | sleep routine | روتين نوم | die Schlafroutine, Schlafroutinen | de slaaproutine, slaaproutines | sömnrutinen, sömnrutiner
+stretch_v | v | to stretch | يمد جسمه | dehnen | strekken | stretcha
+breathe | v | to breathe | يتنفس | atmen | ademen | andas
+cope_with | v | to cope with | يتعامل مع | bewältigen | omgaan met | hantera
+seek_help | v | to seek help | يطلب مساعدة | Hilfe suchen | hulp zoeken | söka hjälp
+support_group | n | support group | مجموعة دعم | die Selbsthilfegruppe, Selbsthilfegruppen | de praatgroep, praatgroepen | stödgruppen, stödgrupper
+medical_record | n | medical record | ملف طبي | die Patientenakte, Patientenakten | het medisch dossier, medische dossiers | patientjournalen, patientjournaler
+waiting_room | n | waiting room | غرفة انتظار | das Wartezimmer, Wartezimmer | de wachtkamer, wachtkamers | väntrummet, väntrum
+painkiller | n | painkiller | مسكن | das Schmerzmittel, Schmerzmittel | de pijnstiller, pijnstillers | ett smärtstillande medel, smärtstillande medel 
+cough | n | cough | كحة | der Husten | de hoest | hostan
+fever | n | fever | حمى | das Fieber | de koorts | febern
+rash | n | rash | طفح جلدي | der Hautausschlag, Hautausschläge | de huiduitslag | hudutslaget, hudutslag
+sprain | v | to sprain | يلوي مفصل | verstauchen | verstuiken | stuka
+bruise | n | bruise | كدمة | der blaue Fleck, blaue Flecken | de blauwe plek, blauwe plekken | blåmärket, blåmärken
+injection | n | injection | حقنة | die Spritze, Spritzen | de injectie, injecties | sprutan, sprutor
+health_check | n | health check | فحص صحي | die Vorsorge, Vorsorgen | de gezondheidscheck, gezondheidschecks | hälsokontrollen, hälsokontroller
+plaster | n | plaster | بلاستر | das Pflaster, Pflaster | de pleister, pleisters | plåstret, plåster
+""",
+        "sentences": """
+He must be very stressed. | أكيد عنده ضغط جامد. | Er muss sehr gestresst sein. | Hij moet erg gestrest zijn. | Han måste vara mycket stressad.
+Therapy can help with anxiety. | العلاج النفسي ممكن يساعد في القلق. | Eine Therapie kann bei Angst helfen. | Therapie kan helpen bij angst. | Terapi kan hjälpa mot ångest.
+She is said to have a lot of self-confidence. | بيقولوا عندها ثقة بالنفس كبيرة. | Sie soll viel Selbstvertrauen haben. | Ze schijnt veel zelfvertrouwen te hebben. | Hon lär ha mycket självförtroende.
+He could not sleep for a week and went to the doctor. | ما قدرش ينام أسبوع وراح للدكتور. | Er konnte eine Woche nicht schlafen und ging zum Arzt. | Hij kon een week niet slapen en ging naar de dokter. | Han kunde inte sova på en vecka och gick till läkaren.
+The therapy helped her cope with the pressure at work. | العلاج ساعدها تتعامل مع ضغط الشغل. | Die Therapie half ihr, mit dem Druck bei der Arbeit umzugehen. | De therapie hielp haar om te gaan met de druk op het werk. | Terapin hjälpte henne att hantera pressen på jobbet.
+Burnout is not laziness, it is exhaustion. | الاحتراق النفسي مش كسل، ده إنهاك. | Burnout ist keine Faulheit, sondern Erschöpfung. | Burn-out is geen luiheid, maar uitputting. | Utbrändhet är inte lathet, det är utmattning.
+The waiting list for a place is six months. | قائمة الانتظار لمكان ست شهور. | Die Warteliste für einen Platz ist sechs Monate lang. | De wachtlijst voor een plek is zes maanden. | Väntelistan för en plats är sex månader.
+He takes a painkiller but no prescription. | بياخد مسكن بس من غير روشتة. | Er nimmt ein Schmerzmittel, aber kein Rezept. | Hij neemt een pijnstiller, maar geen recept. | Han tar ett smärtstillande medel men inget recept.
+Tiredness is a symptom, not an illness. | التعب عرض، مش مرض. | Müdigkeit ist ein Symptom, keine Krankheit. | Vermoeidheid is een symptoom, geen ziekte. | Trötthet är ett symtom, ingen sjukdom.
+Insomnia and a panic attack are a symptom of too much pressure. | الأرق ونوبة الهلع عرض لضغط زيادة. | Schlaflosigkeit und eine Panikattacke sind ein Symptom von zu viel Druck. | Slapeloosheid en een paniekaanval zijn een symptoom van te veel druk. | Sömnlöshet och en panikattack är ett symtom på för mycket press.
+Meditation and mindfulness help her relax after work. | التأمل والانتباه للحظة بيساعدوها ترتاح بعد الشغل. | Meditation und Achtsamkeit helfen ihr, sich nach der Arbeit zu entspannen. | Meditatie en mindfulness helpen haar om na het werk te ontspannen. | Meditation och medveten närvaro hjälper henne att koppla av efter jobbet.
+Burn-out and exhaustion are hard to cope with alone. | الاحتراق النفسي والإنهاك صعب تتعامل معاهم لوحدك. | Burn-out und Überlastung sind allein schwer zu bewältigen. | Burn-out en uitputting zijn moeilijk alleen te hanteren. | Utbrändhet och utmattning är svåra att hantera ensam.
+Resilience shows in the behaviour of a depressed person. | الصلابة النفسية بتبان في تصرفات الشخص المكتئب. | Die Widerstandskraft zeigt sich im Verhalten eines deprimierten Menschen. | De veerkracht blijkt uit het gedrag van een neerslachtig mens. | Motståndskraften syns i beteendet hos en deprimerad människa.
+""",
+        "grammar": {
+            "de": G(("Subjective use of modal verbs", "الاستخدام التقديري للأفعال الناقصة"),
+                    ("Modal verbs can show how sure the speaker is:\n- muss: almost certain: Er muss gestresst sein.\n- dürfte: probable: Das dürfte stimmen.\n- kann/könnte: possible: Sie könnte krank sein.\n- soll: people say: Sie soll sehr reich sein.\n- will: he claims: Er will alles allein geschafft haben.\n\nFor the past: modal + participle + haben/sein: Er muss den Bus verpasst haben.",
+                     "الأفعال الناقصة ممكن توضّح المتكلم متأكد قد إيه:\n- muss: متأكد تقريبًا: Er muss gestresst sein.\n- dürfte: غالبًا: Das dürfte stimmen.\n- kann/könnte: ممكن: Sie könnte krank sein.\n- soll: الناس بتقول: Sie soll sehr reich sein.\n- will: هو بيدّعي: Er will alles allein geschafft haben.\n\nللماضي: الفعل الناقص + Partizip + haben/sein: Er muss den Bus verpasst haben."),
+                    [("Er ___ sehr gestresst sein. (almost certain)", "muss", "müssen"), ("Sie ___ viel Selbstvertrauen haben. (people say)", "soll", "sollen"),
+                     ("Das ___ stimmen. (probable)", "dürfte", "dürfen"), ("Er muss den Bus verpasst ___.", "haben", "haben")]),
+            "nl": G(("Modal verbs for probability", "الأفعال الناقصة للاحتمال"),
+                    ("Dutch modals can also show how sure you are:\n- moet: almost certain: Hij moet erg gestrest zijn.\n- zal wel: probable: Dat zal wel kloppen.\n- kan/zou kunnen: possible: Ze zou ziek kunnen zijn.\n- zou: reportedly: Ze zou erg rijk zijn.\n- schijnen te: it seems: Ze schijnt veel zelfvertrouwen te hebben.",
+                     "الأفعال الناقصة في الهولندي برضه بتوضّح إنت متأكد قد إيه:\n- moet: متأكد تقريبًا: Hij moet erg gestrest zijn.\n- zal wel: غالبًا: Dat zal wel kloppen.\n- kan/zou kunnen: ممكن: Ze zou ziek kunnen zijn.\n- zou: بيقولوا: Ze zou erg rijk zijn.\n- schijnen te: باين إن: Ze schijnt veel zelfvertrouwen te hebben."),
+                    [("Hij ___ erg gestrest zijn. (almost certain)", "moet", "moeten"), ("Ze ___ veel zelfvertrouwen te hebben. (it seems)", "schijnt", "schijnen"),
+                     ("Ze ___ erg rijk zijn. (reportedly)", "zou", "zullen"), ("Dat zal ___ kloppen. (probably)", "wel", "wel")]),
+            "sv": {"title": ("Modal verbs for probability", "الأفعال المساعدة للاحتمال"),
+ "text": ("Modals can show how sure the speaker is:\n\nmåste = must be (almost sure): Han måste vara mycket stressad.\nlär = is said to: Hon lär ha mycket självförtroende.\nkan = may: Det kan stämma.\nborde = should be (expected): De borde vara framme nu.",
+          "الأفعال المساعدة بتبين المتكلم متأكد قد إيه:\n\nmåste = أكيد (متأكد تقريبًا): Han måste vara mycket stressad (أكيد متوتر جدًا).\nlär = بيقولوا إن: Hon lär ha mycket självförtroende (بيقولوا إن عندها ثقة كبيرة في نفسها).\nkan = ممكن: Det kan stämma.\nborde = المفروض (متوقع): De borde vara framme nu (المفروض يكونوا وصلوا)."),
+ "exercises": [("Han ___ vara mycket stressad. (must be)", "måste", "måste"), ("Hon ___ ha mycket självförtroende. (is said to)", "lär", "lär"),
+               ("Terapi kan hjälpa ___ ångest.", "mot", "mot"), ("De ___ vara framme nu. (should be)", "borde", "borde")]},
+        },
+    },
+    {
+        "key": "u08",
+        "pos": 11, "write_en": "a historical event from the point of view of someone who lived it", "write_ar": "حدث تاريخي من وجهة نظر حد عاشه",
         "words": """
 history | n | history | تاريخ | die Geschichte | de geschiedenis | en historia
 century | n | century | قرن | das Jahrhundert, Jahrhunderte | de eeuw, eeuwen | ett århundrade, århundraden
@@ -1422,8 +1105,9 @@ The colony was conquered, and the alliance broke. | المستعمرة اتفت�
                ("Kriget ___ pågått i tio år.", "hade", "ha"), ("Under förra ___ var det ett långt krig. (century)", "århundradet", "århundrade")]},
         },
     },
-{
-        "key": "u12", "write_en": "a book, film or poem that moved you", "write_ar": "كتاب أو فيلم أو قصيدة أثرت فيك",
+    {
+        "key": "u09",
+        "pos": 12, "write_en": "a book, film or poem that moved you", "write_ar": "كتاب أو فيلم أو قصيدة أثرت فيك",
         "words": """
 novel | n | novel | رواية | der Roman, Romane | de roman, romans | en roman, romaner
 poem | n | poem | قصيدة | das Gedicht, Gedichte | het gedicht, gedichten | en dikt, dikter
@@ -1533,8 +1217,236 @@ The verse sets the tone of the theme, and the sarcasm is an allusion to the perf
                ("Författaren ___ sin första roman. (publicera, past)", "publicerade", "publicera"), ("ett ___ (master + work)", "mästerverk", "mästerverk")]},
         },
     },
-{
-        "key": "u13", "write_en": "how people talk differently to friends and to a boss", "write_ar": "الناس بتتكلم إزاي مختلف مع صحابها ومع المدير",
+    {
+        "key": "u10",
+        "pos": 7, "write_en": "a problem with a landlord or a company and how you solved it", "write_ar": "مشكلة مع صاحب سكن أو شركة وحليتها إزاي",
+        "words": """
+law | n | law | قانون | das Gesetz, Gesetze | de wet, wetten | en lag, lagar
+right_legal | n | right (legal) | حق | das Recht, Rechte | het recht, rechten | en rätt, rätter
+court | n | court | محكمة | das Gericht, Gerichte | de rechtbank, rechtbanken | en domstol, domstolar
+lawyer | n | lawyer | محامي | der Anwalt, Anwälte | de advocaat, advocaten | en advokat, advokater
+complaint | n | complaint | شكوى | die Beschwerde, Beschwerden | de klacht, klachten | ett klagomål, klagomål
+fine | n | fine (penalty) | غرامة | die Strafe, Strafen | de boete, boetes | ett bötesbelopp
+guilty | adj | guilty | مذنب | schuldig | schuldig | skyldig
+obligation | n | obligation, duty | واجب | die Pflicht, Pflichten | de plicht, plichten | en skyldighet, skyldigheter
+due_to | prep | due to | بسبب | aufgrund | wegens | till följd av
+despite | prep | despite | رغم | trotz | ondanks | trots
+contract_legal | n | contract | عقد | der Vertrag, Verträge | het contract, contracten | avtalet, avtal
+clause | n | clause | بند | die Klausel, Klauseln | de clausule, clausules | klausulen, klausuler
+breach | n | breach of contract | إخلال بالعقد | die Vertragsverletzung, Vertragsverletzungen | de contractbreuk | avtalsbrottet, avtalsbrott
+compensation | n | compensation | تعويض | die Entschädigung, Entschädigungen | de schadevergoeding, schadevergoedingen | ersättningen, ersättningar
+liability_legal | n | liability | مسؤولية قانونية | die Haftung | de aansprakelijkheid | ansvarsskyldigheten
+warranty | n | warranty | ضمان | die Garantie, Garantien | de garantie, garanties | garantin, garantier
+refund | n | refund | استرداد فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | återbetalningen, återbetalningar
+receipt_n | n | receipt | إيصال | die Quittung, Quittungen | de bon, bonnen | kvittot, kvitton
+invoice_n | n | invoice | فاتورة | die Rechnung, Rechnungen | de factuur, facturen | fakturan, fakturor
+terms_conditions | n | terms and conditions | شروط وأحكام | die Geschäftsbedingungen | de algemene voorwaarden | villkoren
+cancel_policy | n | cancellation policy | سياسة الإلغاء | die Stornobedingungen | het annuleringsbeleid | avbokningsvillkoren
+deadline_legal | n | notice period | مدة إشعار | die Kündigungsfrist, Kündigungsfristen | de opzegtermijn, opzegtermijnen | uppsägningstiden, uppsägningstider
+eviction | n | eviction | طرد من السكن | die Kündigung der Wohnung | de uitzetting, uitzettingen | vräkningen, vräkningar
+deposit_rent | n | deposit | تأمين | die Kaution, Kautionen | de borg, borgen | depositionen, depositioner
+utility_bill | n | utility bill | فاتورة مرافق | die Nebenkostenabrechnung, Nebenkostenabrechnungen | de energierekening, energierekeningen | elräkningen, elräkningar
+insurance_policy | n | insurance policy | بوليصة تأمين | die Versicherungspolice, Versicherungspolicen | de verzekeringspolis, verzekeringspolissen | försäkringsbrevet, försäkringsbrev
+claim_insurance | v | to file a claim | يقدم مطالبة | einen Anspruch geltend machen | een claim indienen | göra anspråk
+consumer_ombudsman | n | ombudsman | جهة شكاوى | der Ombudsmann, Ombudsmänner | de ombudsman, ombudsmannen | ombudsmannen, ombudsmän
+lawsuit | n | lawsuit | قضية | die Klage, Klagen | de rechtszaak, rechtszaken | stämningen, stämningar
+settlement | n | settlement | تسوية | der Vergleich, Vergleiche | de schikking, schikkingen | förlikningen, förlikningar
+witness_statement | n | witness statement | إفادة شاهد | die Zeugenaussage, Zeugenaussagen | de getuigenverklaring, getuigenverklaringen | vittnesmålet, vittnesmål
+evidence_court | n | evidence in court | دليل في المحكمة | das Beweismittel, Beweismittel | het bewijsstuk, bewijsstukken | bevisningen, bevisningar
+hearing | n | hearing | جلسة | die Anhörung, Anhörungen | de hoorzitting, hoorzittingen | förhandlingen, förhandlingar
+appeal | n | appeal | استئناف | die Berufung, Berufungen | het hoger beroep | överklagandet, överklaganden
+verdict | n | verdict | حكم | das Urteil, Urteile | de uitspraak, uitspraken | domen, domar
+penalty | n | penalty | غرامة | die Strafe, Strafen | de boete, boetes | böterna, böter
+liable | adj | liable | مسؤول قانونياً | haftbar | aansprakelijk | ansvarig
+binding | adj | binding | ملزم | verbindlich | bindend | bindande
+void | adj | void | لاغي | ungültig | ongeldig | ogiltig
+notify | v | to notify | يبلّغ | benachrichtigen | inlichten | meddela
+dispute | n | dispute | نزاع | der Streit, Streiten | het geschil, geschillen | tvisten, tvister
+mediation | n | mediation | وساطة | die Vermittlung, Vermittlungen | de bemiddeling, bemiddelingen | medlingen, medlingar
+arbitration | n | arbitration | تحكيم | das Schiedsverfahren, Schiedsverfahren | de arbitrage | skiljeförfarandet
+comply | v | to comply | يلتزم | einhalten | naleven | följa
+regulation_n | n | regulation | لائحة | die Verordnung, Verordnungen | de verordening, verordeningen | förordningen, förordningar
+fine_payment | n | fine | غرامة مالية | das Bußgeld, Bußgelder | de geldboete, geldboetes | bötesbeloppet, bötesbelopp
+deadline_response | n | response deadline | ميعاد الرد | die Antwortfrist, Antwortfristen | de reactietermijn, reactietermijnen | svarstiden, svarstider
+landlord_dispute | n | tenancy dispute | نزاع مع صاحب السكن | der Mietstreit, Mietstreiten | het huurgeschil, huurgeschillen | hyrestvisten, hyrestvister
+sublet | v | to sublet | يؤجّر من الباطن | untervermieten | onderverhuren | hyra ut i andra hand
+inspection | n | inspection | معاينة | die Besichtigung, Besichtigungen | de inspectie, inspecties | inspektionen, inspektioner
+document_legal | n | document | مستند | das Dokument, Dokumente | het document, documenten | dokumentet, dokument
+signature | n | signature | توقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | underskriften, underskrifter
+notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarier
+power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakter
+certified_copy | n | certified copy | نسخة مصدقة | die beglaubigte Kopie, beglaubigte Kopien | de gewaarmerkte kopie, gewaarmerkte kopieën | en bestyrkt kopia, bestyrkta kopior 
+residence_permit | n | residence permit | إقامة | die Aufenthaltserlaubnis, Aufenthaltserlaubnisse | de verblijfsvergunning, verblijfsvergunningen | uppehållstillståndet, uppehållstillstånd
+registration | n | registration | تسجيل | die Anmeldung, Anmeldungen | de inschrijving, inschrijvingen | registreringen, registreringar
+application_form_off | n | application form | استمارة | das Formular, Formulare | het formulier, formulieren | blanketten, blanketter
+supporting_document | n | supporting document | مستند داعم | die Unterlage, Unterlagen | het bewijsstuk, bewijsstukken | underlaget, underlag
+processing_fee | n | processing fee | رسوم إدارية | die Bearbeitungsgebühr, Bearbeitungsgebühren | de administratiekosten | expeditionsavgiften, expeditionsavgifter
+deadline_application | n | application deadline | آخر ميعاد للتقديم | die Antragsfrist, Antragsfristen | de aanvraagtermijn, aanvraagtermijnen | ansökningstiden, ansökningstider
+rejection | n | rejection | رفض طلب | die Ablehnung, Ablehnungen | de afwijzing, afwijzingen | avslaget, avslag
+appeal_decision | v | to appeal | يستأنف | Widerspruch einlegen | bezwaar maken | överklaga
+authority_office | n | authority | جهة رسمية | die Behörde, Behörden | de instantie, instanties | myndigheten, myndigheter
+civil_servant | n | civil servant | موظف حكومي | der Beamte, Beamten | de ambtenaar, ambtenaren | tjänstemannen, tjänstemän
+counter_office | n | service counter | شباك | der Schalter, Schalter | het loket, loketten | luckan, luckor
+queue_n | n | queue | طابور | die Warteschlange, Warteschlangen | de wachtrij, wachtrijen | kön, köer
+stamp_n | n | stamp | ختم | der Stempel, Stempel | de stempel, stempels | stämpeln, stämplar
+deadline_extension | n | extension | تمديد | die Fristverlängerung, Fristverlängerungen | de verlenging, verlengingen | förlängningen, förlängningar
+violation | n | violation | مخالفة | der Verstoß, Verstöße | de overtreding, overtredingen | överträdelsen, överträdelser
+legal_aid | n | legal aid | مساعدة قانونية | die Rechtsberatung | de rechtsbijstand | rättshjälpen
+settle_dispute | v | to settle | يسوي | beilegen | schikken | bilägga
+contractor | n | contractor | مقاول | der Handwerker, Handwerker | de aannemer, aannemers | hantverkaren, hantverkare
+repair_job | n | repair job | إصلاح | die Reparatur, Reparaturen | de reparatie, reparaties | reparationen, reparationer
+estimate_n | n | cost estimate | تقدير تكلفة | der Kostenvoranschlag, Kostenvoranschläge | de prijsopgave, prijsopgaven | kostnadsförslaget, kostnadsförslag
+mould | n | mould | عفن | der Schimmel | de schimmel | möglet
+leak_n | n | leak | تسريب | das Leck, Lecks | het lek, lekken | läckan, läckor
+heating_failure | n | heating failure | عطل تدفئة | der Heizungsausfall, Heizungsausfälle | de verwarmingsstoring, verwarmingsstoringen | värmefel, värmefel
+deposit_return | n | return of deposit | رد التأمين | die Kautionsrückzahlung | de borgteruggave | depositionens återbetalning
+notice_letter | n | notice letter | خطاب إخطار | das Kündigungsschreiben, Kündigungsschreiben | de opzeggingsbrief, opzeggingsbrieven | uppsägelsebrevet, uppsägelsebrev
+keys_handover | n | key handover | تسليم مفاتيح | die Schlüsselübergabe, Schlüsselübergaben | de sleuteloverdracht, sleuteloverdrachten | nyckelöverlämningen
+""",
+        "sentences": """
+Despite the rain the court case took place. | رغم المطر القضية اتعملت. | Trotz des Regens fand die Verhandlung statt. | Ondanks de regen vond de rechtszaak plaats. | Trots regnet hölls rättegången.
+Due to the noise I made a complaint. | بسبب الدوشة قدمت شكوى. | Aufgrund des Lärms habe ich eine Beschwerde eingereicht. | Wegens het lawaai heb ik een klacht ingediend. | Till följd av oväsendet lämnade jag in ett klagomål.
+Every tenant has rights and obligations. | كل ساكن ليه حقوق وعليه واجبات. | Jeder Mieter hat Rechte und Pflichten. | Elke huurder heeft rechten en plichten. | Varje hyresgäst har rättigheter och skyldigheter.
+The landlord kept the deposit without a reason. | صاحب السكن خد التأمين من غير سبب. | Der Vermieter behielt die Kaution ohne Grund. | De verhuurder hield de borg zonder reden. | Hyresvärden behöll depositionen utan skäl.
+The contract has a notice period of three months. | العقد فيه مدة إشعار تلات شهور. | Der Vertrag hat eine Kündigungsfrist von drei Monaten. | Het contract heeft een opzegtermijn van drie maanden. | Avtalet har en uppsägningstid på tre månader.
+She filed a complaint and got a refund. | عملت شكوى وخدت فلوسها. | Sie reichte eine Beschwerde ein und bekam ihr Geld zurück. | Ze diende een klacht in en kreeg haar geld terug. | Hon lämnade in ett klagomål och fick pengarna tillbaka.
+The terms and conditions are hard to read. | الشروط والأحكام صعب تتقري. | Die Geschäftsbedingungen sind schwer zu lesen. | De algemene voorwaarden zijn moeilijk te lezen. | Villkoren är svåra att läsa.
+An ombudsman can help before you go to court. | جهة الشكاوى بتساعد قبل ما تروح المحكمة. | Ein Ombudsmann kann helfen, bevor man vor Gericht geht. | Een ombudsman kan helpen voordat je naar de rechter gaat. | En ombudsman kan hjälpa innan man går till domstol.
+The offer is only binding for two weeks. | العرض ملزم أسبوعين بس. | Das Angebot ist nur zwei Wochen verbindlich. | Het aanbod is maar twee weken bindend. | Erbjudandet är bara bindande i två veckor.
+One clause in the contract is binding, another is void. | بند في العقد ملزم، والتاني لاغي. | Eine Klausel im Vertrag ist verbindlich, eine andere ist ungültig. | Eén clausule in het contract is bindend, een andere is ongeldig. | En klausul i avtalet är bindande, en annan är ogiltig.
+The breach led to a lawsuit, and the witness statement is the main evidence. | الإخلال بالعقد أدى لقضية، وإفادة الشاهد هي الدليل الأساسي. | Die Vertragsverletzung führte zu einer Klage, und die Zeugenaussage ist das wichtigste Beweismittel. | De contractbreuk leidde tot een rechtszaak en de getuigenverklaring is het belangrijkste bewijsstuk. | Avtalsbrottet ledde till en stämning och vittnesmålet är det viktigaste beviset.
+At the hearing the lawyer said his client was not guilty. | في الجلسة المحامي قال إن موكله مش مذنب. | Bei der Anhörung sagte der Anwalt, sein Mandant sei nicht schuldig. | Tijdens de hoorzitting zei de advocaat dat zijn cliënt niet schuldig was. | Vid förhandlingen sade advokaten att hans klient inte var skyldig.
+The cancellation policy is clear, but nobody notified us. | سياسة الإلغاء واضحة، بس محدش بلّغنا. | Die Stornobedingungen sind klar, aber niemand hat uns benachrichtigt. | Het annuleringsbeleid is duidelijk, maar niemand heeft ons ingelicht. | Avbokningsvillkoren är tydliga men ingen meddelade oss.
+""",
+        "grammar": {
+            "de": G(("Prepositions with the genitive", "حروف الجر مع حالة الإضافة"),
+                    ("Formal German uses prepositions with the genitive:\n- wegen / aufgrund: because of: aufgrund des Lärms\n- trotz: despite: trotz des Regens\n- während: during: während der Woche\n- statt: instead of: statt eines Briefes\n- innerhalb / außerhalb: inside / outside: innerhalb eines Monats\n\nGenitive endings: des/eines + -s/-es (masc./neut.), der/einer (fem./pl.). In speech many people use the dative with wegen and trotz.",
+                     "الألماني الرسمي بيستخدم حروف جر مع الـ Genitiv:\n- wegen / aufgrund: بسبب: aufgrund des Lärms\n- trotz: رغم: trotz des Regens\n- während: خلال: während der Woche\n- statt: بدل: statt eines Briefes\n- innerhalb / außerhalb: جوه / بره: innerhalb eines Monats\n\nنهايات الـ Genitiv: des/eines + ‎-s/-es (مذكر/محايد)، der/einer (مؤنث/جمع). وفي الكلام ناس كتير بتستخدم الـ Dativ مع wegen وtrotz."),
+                    [("Trotz ___ Regens fand es statt. (der Regen)", "des", "der"), ("Aufgrund ___ Lärms (der Lärm)", "des", "der"),
+                     ("während ___ Woche (die Woche)", "der", "die"), ("innerhalb eines ___ (der Monat)", "Monats", "Monat")]),
+            "nl": G(("Formal prepositions", "حروف الجر الرسمية"),
+                    ("Dutch has no genitive case, but formal texts use special prepositions:\n- wegens / vanwege: because of: wegens het lawaai\n- ondanks: despite: ondanks de regen\n- tijdens: during: tijdens de week\n- volgens: according to: volgens de wet\n- in plaats van: instead of\n- binnen: within: binnen een maand\n\nWith a clause use omdat (because) and hoewel (although): Hoewel het regende, ...",
+                     "الهولندي مالوش حالة إضافة، بس النصوص الرسمية بتستخدم حروف جر خاصة:\n- wegens / vanwege: بسبب: wegens het lawaai\n- ondanks: رغم: ondanks de regen\n- tijdens: خلال: tijdens de week\n- volgens: حسب: volgens de wet\n- in plaats van: بدل\n- binnen: في خلال: binnen een maand\n\nومع جملة استخدم omdat (عشان) وhoewel (رغم إن): Hoewel het regende, ..."),
+                    [("___ de regen vond het plaats. (despite)", "Ondanks", "ondanks"), ("___ het lawaai heb ik geklaagd. (because of)", "Wegens", "wegens"),
+                     ("___ de wet is dat verboden. (according to)", "Volgens", "volgens"), ("___ het regende, gingen we weg. (although)", "Hoewel", "hoewel")]),
+            "sv": {"title": ("Complex prepositions", "حروف الجر المركبة"),
+ "text": ("Formal texts use multi-word prepositions: på grund av (because of), till följd av (as a result of), trots (despite), i enlighet med (in accordance with), med hänsyn till (considering).\n\nThey all take a noun with no case change: Trots regnet hölls rättegången. Till följd av krisen steg priserna.\n\nWith a full clause use trots att, eftersom.",
+          "النصوص الرسمية بتستخدم حروف جر من كذا كلمة: på grund av (بسبب)، till följd av (نتيجة لـ)، trots (رغم)، i enlighet med (طبقًا لـ)، med hänsyn till (مع مراعاة).\n\nكلهم بياخدوا اسم من غير تغيير: Trots regnet hölls rättegången (رغم المطر القضية اتنظرت).\n\nومع جملة كاملة استخدم trots att وeftersom."),
+ "exercises": [("___ regnet hölls rättegången. (despite)", "Trots", "trots"), ("På ___ av oväsendet klagade jag.", "grund", "på grund av"),
+               ("Trots ___ det regnade gick vi ut.", "att", "trots att"), ("Varje hyresgäst har rättigheter och ___.", "skyldigheter", "skyldighet")]},
+        },
+    },
+    {
+        "key": "u11",
+        "pos": 8, "write_en": "the advantages and dangers of social media", "write_ar": "مميزات ومخاطر السوشيال ميديا",
+        "words": """
+data | n | data | بيانات | die Daten | de gegevens | data
+privacy | n | privacy | خصوصية | die Privatsphäre | de privacy | en integritet 
+password | n | password | باسورد | das Passwort, Passwörter | het wachtwoord, wachtwoorden | ett lösenord, lösenord
+download | v | to download | ينزّل | herunterladen | downloaden | ladda ner
+user | n | user | مستخدم | der Nutzer, Nutzer | de gebruiker, gebruikers | en användare, användare
+network | n | network | شبكة | das Netzwerk, Netzwerke | het netwerk, netwerken | ett nätverk, nätverk
+protect | v | to protect | يحمي | schützen | beschermen | skydda
+addicted | adj | addicted | مدمن | süchtig | verslaafd | beroende
+consequently | adv | consequently | وبالتالي | folglich | bijgevolg | följaktligen
+nevertheless | adv | nevertheless | ومع ذلك | dennoch | desondanks | likväl
+platform | n | platform | منصة | die Plattform, Plattformen | het platform, platforms | plattformen, plattformar
+engagement | n | engagement | تفاعل | die Interaktion, Interaktionen | de betrokkenheid | engagemanget
+follower | n | follower | متابع | der Follower, Follower | de volger, volgers | följaren, följare
+influencer | n | influencer | مؤثر | der Influencer, Influencer | de influencer, influencers | influeraren, influerare
+viral | adj | viral | منتشر بسرعة | viral | viraal | viral
+hashtag | n | hashtag | هاشتاج | der Hashtag, Hashtags | de hashtag, hashtags | hashtaggen, hashtags
+content_moderation | n | content moderation | مراجعة المحتوى | die Inhaltskontrolle | de inhoudsmoderatie | innehållsmodereringen
+hate_speech | n | hate speech | خطاب كراهية | die Hassrede | de haatzaaiende taal | hatpropagandan
+cyberbullying | n | cyberbullying | تنمر إلكتروني | das Cybermobbing | het cyberpesten | nätmobbningen
+trolling | n | trolling | استفزاز على النت | das Trolling | het trollen | trollningen
+deepfake | n | deepfake | فيديو مفبرك | der Deepfake, Deepfakes | de deepfake, deepfakes | deepfake-videon, deepfake-videor
+privacy_setting | n | privacy setting | إعداد الخصوصية | die Datenschutzeinstellung, Datenschutzeinstellungen | de privacy-instelling, privacy-instellingen | sekretessinställningen, sekretessinställningar
+data_breach | n | data breach | تسريب بيانات | der Datenschutzvorfall, Datenschutzvorfälle | de datalek, datalekken | dataintrånget, dataintrång
+consent | n | consent | موافقة | die Einwilligung, Einwilligungen | de toestemming, toestemmingen | samtycket, samtycken
+tracking | n | tracking | تتبع | die Nachverfolgung | het volgen | spårningen
+cookies | n | cookies | كوكيز | die Cookies | de cookies | kakorna
+targeted_ads | n | targeted advertising | إعلانات موجهة | die personalisierte Werbung | de gerichte advertenties | riktade annonser
+monetisation | n | monetisation | تحقيق دخل | die Monetarisierung | de monetisering | intäktsgenereringen
+streaming | n | streaming | بث | das Streaming | de streaming | streaming
+podcast | n | podcast | بودكاست | der Podcast, Podcasts | de podcast, podcasts | podden, poddar
+newsletter | n | newsletter | نشرة بريدية | der Newsletter, Newsletter | de nieuwsbrief, nieuwsbrieven | nyhetsbrevet, nyhetsbrev
+notification | n | notification | إشعار | die Benachrichtigung, Benachrichtigungen | de melding, meldingen | aviseringen, aviseringar
+doomscrolling | n | doomscrolling | تقليب الأخبار المزعجة | das Doomscrolling | het doomscrollen | doomscrollandet
+echo_chamber | n | echo chamber | غرفة صدى | die Echokammer, Echokammern | de echokamer, echokamers | ekokammaren, ekokammare
+anonymity | n | anonymity | إخفاء الهوية | die Anonymität | de anonimiteit | anonymiteten
+digital_literacy | n | digital literacy | معرفة رقمية | die Medienkompetenz | de digitale geletterdheid | digital kompetens
+verification_badge | n | verification badge | علامة توثيق | das Verifizierungsabzeichen, Verifizierungsabzeichen | het verificatiebadge, verificatiebadges | verifieringsmärket, verifieringsmärken
+bot | n | bot | بوت | der Bot, Bots | de bot, bots | boten, botar
+spam | n | spam | رسائل مزعجة | der Spam | de spam | skräpposten
+phishing | n | phishing | تصيد احتيالي | das Phishing | de phishing | nätfisket
+malware | n | malware | برمجيات خبيثة | die Schadsoftware | de malware | skadlig programvara
+encryption | n | encryption | تشفير | die Verschlüsselung, Verschlüsselungen | de versleuteling, versleutelingen | krypteringen
+backup | n | backup | نسخة احتياطية | die Sicherungskopie, Sicherungskopien | de back-up, back-ups | säkerhetskopian, säkerhetskopior
+cloud_storage | n | cloud storage | تخزين سحابي | der Cloudspeicher | de cloudopslag | molnlagringen
+open_source | adj | open source | مفتوح المصدر | quelloffen | opensource | öppen källkod
+update_n | n | update | تحديث | die Aktualisierung, Aktualisierungen | de update, updates | uppdateringen, uppdateringar
+glitch | n | glitch | عطل تقني | die Störung, Störungen | de storing, storingen | störningen, störningar
+screen_time_limit | n | screen time limit | حد لوقت الشاشة | die Bildschirmzeitbegrenzung | de schermtijdlimiet, schermtijdlimieten | skärmtidsgränsen, skärmtidsgränser
+digital_detox | n | digital detox | استراحة من النت | die digitale Auszeit | de digitale detox | den digitala avgiftningen
+online_reputation | n | online reputation | سمعة على النت | der Ruf im Netz | de online reputatie | det digitala ryktet
+hate_comment | n | hate comment | تعليق كراهية | der Hasskommentar, Hasskommentare | de haatreactie, haatreacties | hatkommentaren, hatkommentarer
+fact_check_platform | v | to flag content | يبلّغ عن محتوى | melden | melden | rapportera
+post_n | n | post | منشور | der Beitrag, Beiträge | de post, posts | inlägget, inlägg
+profile_n | n | profile | حساب شخصي | das Profil, Profile | het profiel, profielen | profilen, profiler
+comment_n | n | comment | تعليق | der Kommentar, Kommentare | de reactie, reacties | kommentaren, kommentarer
+share_post | v | to share | يشارك | teilen | delen | dela
+live_stream | n | live stream | بث مباشر | der Livestream, Livestreams | de livestream, livestreams | liveströmmen, liveströmmar
+subscriber | n | subscriber | مشترك | der Abonnent, Abonnenten | de abonnee, abonnees | prenumeranten, prenumeranter
+trending | adj | trending | متداول | im Trend | trending | trendande
+meme | n | meme | ميم | das Meme, Memes | de meme, memes | memen, memes
+emoji | n | emoji | إيموجي | das Emoji, Emojis | de emoji, emoji's | emojin, emojis
+tag_someone | v | to tag | يعمل تاج | markieren | taggen | tagga
+unfollow | v | to unfollow | يلغي المتابعة | entfolgen | ontvolgen | sluta följa
+block_user | v | to block | يحظر | blockieren | blokkeren | blockera
+report_post | v | to report | يبلّغ | melden | rapporteren | anmäla
+account_setting | n | account settings | إعدادات الحساب | die Kontoeinstellungen | de accountinstellingen | kontoinställningarna
+two_factor | n | two-factor authentication | تحقق بخطوتين | die Zwei-Faktor-Authentifizierung | de tweestapsverificatie | tvåfaktorsautentiseringen
+username | n | username | اسم المستخدم | der Benutzername, Benutzernamen | de gebruikersnaam, gebruikersnamen | användarnamnet, användarnamn
+upload_v | v | to upload | يرفع | hochladen | uploaden | ladda upp
+device | n | device | جهاز | das Gerät, Geräte | het apparaat, apparaten | enheten, enheter
+battery_life | n | battery life | عمر البطارية | die Akkulaufzeit, Akkulaufzeiten | de batterijduur, batterijduur | batteritiden, batteritider
+screen_reader | n | screen reader | قارئ شاشة | die Bildschirmvorlesung | de schermlezer, schermlezers | skärmläsaren, skärmläsare
+voice_message | n | voice message | رسالة صوتية | die Sprachnachricht, Sprachnachrichten | het spraakbericht, spraakberichten | röstmeddelandet, röstmeddelanden
+group_chat | n | group chat | شات جماعي | der Gruppenchat, Gruppenchats | de groepschat, groepschats | gruppchatten, gruppchattar
+mute_notifications | v | to mute | يكتم الإشعارات | stummschalten | dempen | stänga av ljudet
+unsubscribe | v | to unsubscribe | يلغي الاشتراك | abbestellen | uitschrijven | avregistrera
+auto_correct | n | autocorrect | تصحيح تلقائي | die Autokorrektur | de autocorrectie | autokorrigeringen
+keyboard_layout | n | keyboard layout | تخطيط لوحة المفاتيح | das Tastaturlayout, Tastaturlayouts | de toetsenbordindeling, toetsenbordindelingen | tangentbordslayouten, tangentbordslayouter
+storage_full | adj | out of storage | الذاكرة مليانة | voll | vol | full
+phone_charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opladers | laddaren, laddare
+""",
+        "sentences": """
+Many users are addicted; consequently they sleep badly. | مستخدمين كتير مدمنين، وبالتالي بيناموا وحش. | Viele Nutzer sind süchtig, folglich schlafen sie schlecht. | Veel gebruikers zijn verslaafd; bijgevolg slapen ze slecht. | Många användare är beroende; följaktligen sover de dåligt.
+The app is useful; nevertheless I protect my data. | الأبلكيشن مفيد، ومع ذلك بحمي بياناتي. | Die App ist nützlich, dennoch schütze ich meine Daten. | De app is handig; desondanks bescherm ik mijn gegevens. | Appen är användbar; likväl skyddar jag mina data.
+Never share your password. | ما تشاركش الباسورد بتاعك أبدًا. | Teile nie dein Passwort. | Deel nooit je wachtwoord. | Dela aldrig ditt lösenord.
+""",
+        "grammar": {
+            "de": G(("Connectors: folglich, dennoch, zumal", "أدوات الربط: folglich، dennoch، zumal"),
+                    ("Adverb connectors take position 1, so the verb comes straight after:\n- folglich / deshalb / daher: consequence: Er ist süchtig, folglich schläft er schlecht.\n- dennoch / trotzdem: contrast: Die App ist nützlich, dennoch bin ich vorsichtig.\n\nzumal is a conjunction (verb to the end), meaning especially since: Ich lösche die App, zumal sie viele Daten sammelt.",
+                     "أدوات الربط اللي هي ظروف بتاخد المكان الأول، فالفعل بييجي بعدها على طول:\n- folglich / deshalb / daher: نتيجة: Er ist süchtig, folglich schläft er schlecht.\n- dennoch / trotzdem: عكس: Die App ist nützlich, dennoch bin ich vorsichtig.\n\nوzumal أداة ربط (الفعل في الآخر) معناها خصوصًا إن: Ich lösche die App, zumal sie viele Daten sammelt."),
+                    [("Er ist süchtig, folglich ___ er schlecht. (schlafen)", "schläft", "schlafen"), ("Sie ist nützlich, ___ bin ich vorsichtig. (nevertheless)", "dennoch", "dennoch"),
+                     ("Ich lösche sie, zumal sie viele Daten ___. (sammeln)", "sammelt", "sammeln"), ("___ schütze ich meine Daten. (therefore)", "Deshalb", "deshalb")]),
+            "nl": G(("Connectors: dus, daardoor, toch, aangezien", "أدوات الربط: dus، daardoor، toch، aangezien"),
+                    ("Adverb connectors at the start take inversion: Daardoor slapen ze slecht. Desondanks bescherm ik mijn gegevens.\n- consequence: dus, daardoor, bijgevolg, daarom\n- contrast: toch, desondanks, echter\n\ndus can also stay in normal order: Hij is ziek, dus hij komt niet.\naangezien (since) is a subordinating conjunction: verb to the end: Aangezien de app gegevens verzamelt, ...",
+                     "أدوات الربط اللي هي ظروف في أول الجملة بتقلب الترتيب: Daardoor slapen ze slecht. Desondanks bescherm ik mijn gegevens.\n- نتيجة: dus، daardoor، bijgevolg، daarom\n- عكس: toch، desondanks، echter\n\nوdus ممكن تفضل بالترتيب العادي: Hij is ziek, dus hij komt niet.\nوaangezien (بما إن) أداة ربط فرعية: الفعل في الآخر: Aangezien de app gegevens verzamelt, ..."),
+                    [("Ze zijn verslaafd; daardoor ___ ze slecht. (slapen)", "slapen", "slapen"), ("De app is handig; ___ ben ik voorzichtig. (nevertheless)", "toch", "toch"),
+                     ("Aangezien de app veel gegevens ___, ... (verzamelen)", "verzamelt", "verzamelen"), ("Hij is ziek, ___ hij komt niet. (so)", "dus", "dus")]),
+            "sv": {"title": ("Connectors: följaktligen, likväl, dessutom", "أدوات الربط: följaktligen وlikväl وdessutom"),
+ "text": ("Adverb connectors take first place and push the verb into second place: Många är beroende; följaktligen sover de dåligt.\n\nfölja(kt)ligen / därför = therefore, likväl / ändå = nevertheless, dessutom = moreover, däremot = on the other hand.\n\nConjunctions like eftersom and då (since) start a subordinate clause instead.",
+          "أدوات الربط اللي هي ظروف بتاخد أول مكان وبتزق الفعل للمكان التاني: Många är beroende; följaktligen sover de dåligt.\n\nföljaktligen / därför = علشان كده، likväl / ändå = ومع ذلك، dessutom = كمان، däremot = بالعكس.\n\nوأدوات زي eftersom وdå (بما إن) بتبدأ جملة تابعة."),
+ "exercises": [("Många är beroende; följaktligen ___ de dåligt. (sova)", "sover", "sova"), ("Appen är användbar; ___ skyddar jag mina data. (nevertheless)", "likväl", "likväl"),
+               ("___ aldrig ditt lösenord! (share)", "Dela", "dela"), ("Därför ___ jag hemma. (stanna)", "stannar", "stanna")]},
+        },
+    },
+    {
+        "key": "u12",
+        "pos": 13, "write_en": "how people talk differently to friends and to a boss", "write_ar": "الناس بتتكلم إزاي مختلف مع صحابها ومع المدير",
         "words": """
 dialect | n | dialect | لهجة | der Dialekt, Dialekte | het dialect, dialecten | en dialekt, dialekter
 conversation | n | conversation | محادثة | das Gespräch, Gespräche | het gesprek, gesprekken | ett samtal, samtal
@@ -1636,5 +1548,106 @@ My mother tongue is Arabic. | لغتي الأم هي العربي. | Meine Mutte
  "exercises": [("___ du kunna hjälpa mig?", "Skulle", "skulle"), ("Förlåt att jag ___. (avbryta)", "avbryter", "avbryta"),
                ("Det var ett ___. (misunderstanding)", "missförstånd", "missförstånd"), ("Mitt ___ är arabiska. (mother tongue)", "modersmål", "modersmål")]},
         },
-    }
+    },
+    {
+        "key": "u13",
+        "pos": 2, "write_en": "an essay for or against a four-day working week", "write_ar": "مقال مع أو ضد أسبوع شغل أربع أيام",
+        "words": """
+argument | n | argument (reason) | حجة | das Argument, Argumente | het argument, argumenten | ett argument, argument
+debate | n | debate | مناظرة | die Debatte, Debatten | het debat, debatten | en debatt, debatter
+agree | v | to agree | يوافق | zustimmen | het eens zijn | hålla med
+contradict | v | to contradict | يعارض | widersprechen | tegenspreken | säga emot
+advantage | n | advantage | ميزة | der Vorteil, Vorteile | het voordeel, voordelen | en fördel, fördelar
+disadvantage | n | disadvantage | عيب | der Nachteil, Nachteile | het nadeel, nadelen | en nackdel, nackdelar
+convince | v | to convince | يقنع | überzeugen | overtuigen | övertyga
+in_conclusion | phr | in conclusion | في الختام | abschließend | tot slot | avslutningsvis
+on_the_one_hand | phr | on the one hand | من ناحية | einerseits | enerzijds | å ena sidan
+on_the_other_hand | phr | on the other hand | من ناحية تانية | andererseits | anderzijds | å andra sidan
+thesis | n | thesis statement | فكرة رئيسية في مقال | die These, Thesen | de stelling, stellingen | tesen, teser
+rebuttal | n | rebuttal | رد على الحجة | die Gegenrede, Gegenreden | de weerlegging, weerleggingen | motbevisningen, motbevisningar
+premise | n | premise | مقدمة منطقية | die Prämisse, Prämissen | de premisse, premissen | premissen, premisser
+fallacy | n | fallacy | مغالطة | der Fehlschluss, Fehlschlüsse | de drogreden, drogredenen | felslutningen, felslutningar
+logic | n | logic | منطق | die Logik | de logica | logiken
+consistency | n | consistency | اتساق | die Folgerichtigkeit | de consistentie | konsekvensen
+stance | n | stance | موقف | die Haltung, Haltungen | de stellingname, stellingnames | en hållning, hållningar 
+persuade | v | to persuade | يقنع | überreden | overtuigen | övertala
+concede | v | to concede | يعترف بصحة نقطة | einräumen | toegeven | medge
+emphasise | v | to emphasise | يؤكد | betonen | benadrukken | betona
+summarise | v | to summarise | يلخص | zusammenfassen | samenvatten | sammanfatta
+paraphrase | v | to paraphrase | يعيد الصياغة | umformulieren | parafraseren | parafrasera
+cite | v | to cite | يستشهد بمصدر | anführen | aanhalen | hänvisa till
+bibliography | n | bibliography | قائمة مصادر | das Literaturverzeichnis, Literaturverzeichnisse | de literatuurlijst, literatuurlijsten | litteraturförteckningen, litteraturförteckningar
+paragraph | n | paragraph | فقرة | der Absatz, Absätze | de alinea, alinea's | stycket, stycken
+topic_sentence | n | topic sentence | جملة الموضوع | der Themensatz, Themensätze | de kernzin, kernzinnen | ämnesmeningen, ämnesmeningar
+cohesion | n | cohesion | ترابط النص | der Zusammenhalt | de samenhang | sammanhanget
+outline_n | n | outline | مخطط | die Gliederung, Gliederungen | de opzet, opzetten | dispositionen, dispositioner
+draft_n | n | draft | مسودة | der Entwurf, Entwürfe | de kladversie, kladversies | utkastet, utkast
+revise | v | to revise | يراجع ويعدل | überarbeiten | herzien | revidera
+proofread | v | to proofread | يصحح اللغة | Korrektur lesen | proeflezen | korrekturläsa
+plagiarism | n | plagiarism | سرقة أدبية | das Plagiat, Plagiate | het plagiaat | plagiatet, plagiat
+word_count | n | word count | عدد الكلمات | die Wortzahl, Wortzahlen | het woordenaantal | ordantalet
+nuance_n | n | nuance | فرق دقيق | die Nuance, Nuancen | de nuance, nuances | nyansen, nyanser
+qualify_statement | v | to qualify a statement | يقيّد الكلام | einschränken | nuanceren | nyansera
+assert | v | to assert | يجزم | behaupten | beweren | hävda
+advocate | v | to advocate | يدعو لـ | befürworten | bepleiten | förespråka
+counter_example | n | counterexample | مثال معاكس | das Gegenbeispiel, Gegenbeispiele | het tegenvoorbeeld, tegenvoorbeelden | motexemplet, motexempel
+assumption_arg | n | underlying assumption | افتراض ضمني | die Grundannahme, Grundannahmen | de basisaanname, basisaannames | grundantagandet, grundantaganden
+argument_strength | n | strong argument | حجة قوية | das starke Argument, starke Argumente | het sterke argument, sterke argumenten | det starka argumentet
+logical_connector | n | linking word | أداة ربط | das Bindewort, Bindewörter | het verbindingswoord, verbindingswoorden | konjunktionen, konjunktioner
+conclusion_essay | n | conclusion | خاتمة | der Schlussteil, Schlussteile | de slotconclusie, slotconclusies | avslutningen, avslutningar
+introduction_essay | n | introduction | مقدمة | die Einleitung, Einleitungen | de inleiding, inleidingen | inledningen, inledningar
+structure_essay | n | structure | بنية | der Aufbau, Aufbauten | de structuur, structuren | strukturen, strukturer
+formal_style | n | formal style | أسلوب رسمي | der förmliche Stil | de formele stijl | en formell stil, formella stilar 
+clarity | n | clarity | وضوح | die Klarheit | de duidelijkheid | tydligheten
+word_choice | n | word choice | اختيار الكلمات | die Wortwahl | de woordkeuze | ordvalet
+red_thread | n | common thread | خيط رابط | der rote Faden | de rode draad | den röda tråden
+controversial | adj | controversial | مثير للجدل | umstritten | omstreden | omstridd
+motion_n | n | motion | مقترح | der Antrag, Anträge | de motie, moties | motionen, motioner
+vote_n | n | vote | تصويت | die Abstimmung, Abstimmungen | de stemming, stemmingen | omröstningen, omröstningar
+minority_opinion | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid, minderheden | minoriteten, minoriteter
+consensus | n | consensus | توافق | der Konsens, Konsense | de consensus | konsensus
+petition_n | n | petition | عريضة | die Petition, Petitionen | de petitie, petities | namninsamlingen, namninsamlingar
+protest_n | n | protest | احتجاج | der Protest, Proteste | het protest, protesten | protesten, protester
+campaign_n | n | campaign | حملة | die Kampagne, Kampagnen | de campagne, campagnes | kampanjen, kampanjer
+slogan | n | slogan | شعار | der Slogan, Slogans | de slogan, slogans | slagordet, slagord
+public_interest | n | public interest | مصلحة عامة | das Gemeinwohl | het algemeen belang | det allmänna intresset
+measure_policy | n | measure | إجراء | die Maßnahme, Maßnahmen | de maatregel, maatregelen | åtgärden, åtgärder
+implement | v | to implement | ينفّذ | umsetzen | uitvoeren | genomföra
+evaluate | v | to evaluate | يقيّم | bewerten | evalueren | utvärdera
+side_effect_policy | n | unintended consequence | نتيجة غير مقصودة | die Nebenfolge, Nebenfolgen | het neveneffect, neveneffecten | bieffekten, bieffekter
+long_term | adj | long-term | طويل المدى | langfristig | langdurig | långsiktig
+short_term | adj | short-term | قصير المدى | kurzfristig | kortdurend | kortsiktig
+essay_title | n | title | عنوان | der Titel, Titel | de titel, titels | rubriken, rubriker
+final_draft | n | final draft | نسخة نهائية | die Endfassung, Endfassungen | de eindversie, eindversies | slutversionen, slutversioner
+feedback_peer | n | peer feedback | ملاحظات زميل | die Rückmeldung von Mitlernenden | de feedback van medestudenten | kamratresponsen
+rubric | n | marking scheme | معايير التصحيح | der Bewertungsbogen, Bewertungsbögen | het beoordelingsformulier, beoordelingsformulieren | bedömningsmallen, bedömningsmallar
+exam_question | n | exam question | سؤال امتحان | die Prüfungsfrage, Prüfungsfragen | de examenvraag, examenvragen | tentamensfrågan, tentamensfrågor
+time_limit | n | time limit | وقت محدد | die Bearbeitungszeit, Bearbeitungszeiten | de tijdslimiet, tijdslimieten | tidsgränsen, tidsgränser
+underline | v | to underline | يضع خط تحت | unterstreichen | onderstrepen | stryka under
+cross_out | v | to cross out | يشطب | durchstreichen | doorstrepen | stryka över
+highlighter | n | highlighter | قلم تحديد | der Textmarker, Textmarker | de markeerstift, markeerstiften | överstrykningspenna
+""",
+        "sentences": """
+On the one hand it is cheaper, on the other hand it takes longer. | من ناحية أرخص، ومن ناحية تانية بياخد وقت أطول. | Einerseits ist es billiger, andererseits dauert es länger. | Enerzijds is het goedkoper, anderzijds duurt het langer. | Å ena sidan är det billigare, å andra sidan tar det längre tid.
+Your argument does not convince me. | حجتك مش مقنعاني. | Dein Argument überzeugt mich nicht. | Jouw argument overtuigt me niet. | Ditt argument övertygar mig inte.
+In conclusion, the advantages are bigger. | في الختام، المميزات أكبر. | Abschließend sind die Vorteile größer. | Tot slot zijn de voordelen groter. | Avslutningsvis är fördelarna större.
+""",
+        "grammar": {
+            "de": G(("Structuring an argument", "ترتيب الحجة"),
+                    ("A clear argument has signposts:\n- introducing: Zunächst möchte ich ... / Ein wichtiges Argument ist ...\n- adding: außerdem, darüber hinaus, hinzu kommt, dass ...\n- weighing: einerseits ... andererseits; zwar ... aber\n- conceding: Es stimmt zwar, dass ..., aber ...\n- concluding: abschließend, zusammenfassend, alles in allem\n\nAdverbs in position 1 take inversion: Andererseits dauert es länger.",
+                     "الحجة الواضحة ليها علامات:\n- البداية: Zunächst möchte ich ... / Ein wichtiges Argument ist ...\n- الإضافة: außerdem، darüber hinaus، hinzu kommt, dass ...\n- الموازنة: einerseits ... andererseits؛ zwar ... aber\n- الاعتراف: Es stimmt zwar, dass ..., aber ...\n- الختام: abschließend، zusammenfassend، alles in allem\n\nوالظروف في المكان الأول بتقلب الترتيب: Andererseits dauert es länger."),
+                    [("Einerseits ist es billiger, ___ dauert es länger.", "andererseits", "andererseits"), ("Es stimmt ___, dass es teuer ist, aber ...", "zwar", "zwar"),
+                     ("Darüber ___ spart man Zeit.", "hinaus", "hinaus"), ("Alles in ___ bin ich dafür.", "allem", "alle")]),
+            "nl": G(("Structuring an argument", "ترتيب الحجة"),
+                    ("Signposts for a Dutch argument:\n- introducing: Ten eerste ... / Een belangrijk argument is ...\n- adding: bovendien, daarnaast, verder\n- weighing: enerzijds ... anderzijds; aan de ene kant ... aan de andere kant\n- conceding: Het is waar dat ..., maar ...\n- concluding: tot slot, kortom, al met al\n\nAdverbs at the start take inversion: Bovendien bespaar je tijd.",
+                     "علامات الحجة في الهولندي:\n- البداية: Ten eerste ... / Een belangrijk argument is ...\n- الإضافة: bovendien، daarnaast، verder\n- الموازنة: enerzijds ... anderzijds؛ aan de ene kant ... aan de andere kant\n- الاعتراف: Het is waar dat ..., maar ...\n- الختام: tot slot، kortom، al met al\n\nوالظروف في الأول بتقلب الترتيب: Bovendien bespaar je tijd."),
+                    [("Enerzijds is het goedkoper, ___ duurt het langer.", "anderzijds", "anderzijds"), ("___ bespaar je tijd. (moreover)", "Bovendien", "bovendien"),
+                     ("Het is ___ dat het duur is, maar ...", "waar", "waar"), ("Al met ___ ben ik voor.", "al", "al")]),
+            "sv": {"title": ("Structuring an argument", "ترتيب الحجة"),
+ "text": ("Useful frames: å ena sidan ... å andra sidan (on the one hand ... on the other), för det första / för det andra (firstly, secondly), dessutom (moreover), avslutningsvis (in conclusion).\n\nThey take first place, so the verb comes next: Å ena sidan är det billigare. Avslutningsvis är fördelarna större.\n\nAgree and disagree: Jag håller med. Jag håller inte med. Det stämmer inte.",
+          "عبارات مفيدة: å ena sidan ... å andra sidan (من ناحية ... ومن ناحية تانية)، för det första / för det andra (أولًا، تانيًا)، dessutom (كمان)، avslutningsvis (في النهاية).\n\nبتاخد أول مكان فالفعل بييجي بعدها: Å ena sidan är det billigare. Avslutningsvis är fördelarna större.\n\nالموافقة والرفض: Jag håller med (موافق). Jag håller inte med. Det stämmer inte."),
+ "exercises": [("Å ena sidan är det billigare, å ___ sidan tar det längre tid.", "andra", "å andra sidan"), ("Avslutningsvis ___ fördelarna större. (vara)", "är", "vara"),
+               ("Jag håller ___. (agree)", "med", "hålla med"), ("Ditt argument ___ mig inte. (convince)", "övertygar", "övertyga")]},
+        },
+    },
 ]
