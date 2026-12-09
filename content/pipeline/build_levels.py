@@ -28,6 +28,7 @@ sys.path.insert(0, str(ROOT / "content" / "data"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
+from levels import a1_topup  # noqa: E402
 import enrich as enrich_mod  # noqa: E402
 
 LANGS = ("de", "nl", "sv")
@@ -116,7 +117,9 @@ def build_text(lang: str, level: str, key: str, spec: dict, unit_vocab: list[dic
         "title": spec["title"][lang], "body": spec["body"][lang],
         "translation": {"en": spec["en"], "ar": spec["ar"]},
         "glossary": glossary,
-        "questions": [{"question": q, "options": list(opts), "answer": ans}
+        # Authors write the correct option as text; the app stores its index.
+        "questions": [{"question": q, "options": list(opts),
+                       "answer": (list(opts).index(ans) if isinstance(ans, str) and ans in opts else ans)}
                       for q, opts, ans in spec["questions"][lang]],
         "source": SRC, "license": LIC,
     }
@@ -174,14 +177,20 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         })
         if out["grammar"][-1]["table"] is None:
             del out["grammar"][-1]["table"]
-        half = (len(word_ids) + 1) // 2
         text_id = None
         if u.get("text"):
             text_id, record = build_text(lang, level, key, u["text"], unit_vocab)
             out["texts"].append(record)
+        # Split the unit's words into lists of at most 20 so a vocabulary page
+        # holds a full page and the book gets one printed page per list.
+        per_list = 18
+        n_lists = max(2, -(-len(word_ids) // per_list)) if word_ids else 0
+        lists = [word_ids[i * len(word_ids) // n_lists:(i + 1) * len(word_ids) // n_lists]
+                 for i in range(n_lists)] if n_lists else []
         lessons = [
-            ("vocab", {"en": f"{theme['en']}: words 1", "ar": f"{theme['ar']}: كلمات 1"}, word_ids[:half]),
-            ("vocab", {"en": f"{theme['en']}: words 2", "ar": f"{theme['ar']}: كلمات 2"}, word_ids[half:]),
+            ("vocab", {"en": f"{theme['en']}: words {i + 1}", "ar": f"{theme['ar']}: كلمات {i + 1}"}, group)
+            for i, group in enumerate(lists)
+        ] + [
             ("grammar", {"en": g["title"][0], "ar": g["title"][1]}, []),
             ("listening", {"en": f"Listen: {theme['en'].lower()}", "ar": f"استماع: {theme['ar']}"},
              sent_ids[:LISTENING_MAX]),
@@ -230,6 +239,99 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
     return out
 
 
+def _topup_forms(lang: str, v: dict) -> set:
+    """Word forms to look for when linking a top-up word to a sentence.
+
+    starter_v2._forms covers plurals and a few verb endings; the top-up adds
+    reflexives ("sich vorstellen") and verbs whose inflected forms are what a
+    sentence actually uses, so the verb part and its common endings count too."""
+    forms = set(starter_v2._forms(lang, v["lemma"], v.get("plural"), v["pos"], v.get("article")))
+    for f in list(forms):
+        if " " in f:
+            forms.update(w for w in f.split() if len(w) > 3)
+    if v.get("pos") == "verb":
+        for f in list(forms):
+            stem = f[:-2] if f.endswith("en") else (f[:-1] if f.endswith("n") else f)
+            forms.update(stem + end for end in ("e", "t", "st", "en", "et", "te", "est", "ar", "er"))
+    return forms
+
+
+def merge_topup(pack: dict, lang: str, taken: set) -> None:
+    """Add the shared top-up rows to A1 units 1-4 and re-split their word lists."""
+    col = LANG_COL[lang]
+    for key, block in a1_topup.TOPUP.items():
+        unit = next((u for u in pack["units"] if u["id"].endswith("." + key)), None)
+        if unit is None:
+            continue
+        lessons = sorted([l for l in pack["lessons"] if l["unitId"] == unit["id"]], key=lambda l: l["order"])
+        vocab_lessons = [l for l in lessons if l["type"] == "vocab"]
+        have = {(v.get("article") or "") + "|" + v["lemma"] for v in pack["vocab"]}
+        new_ids = []
+        for concept, pos, en, ar, *forms in rows(block, 7):
+            lemma, article, plural = parse_word(forms[col], lang)
+            if f"{article or ''}|{lemma}" in have:
+                continue
+            e = starter_v2.vocab_entry(lang, "A1", lemma, article, plural, POS.get(pos, pos), en, ar, concept, taken)
+            pack["vocab"].append(e)
+            have.add(f"{article or ''}|{lemma}")
+            new_ids.append(e["id"])
+        if not new_ids:
+            continue
+        all_ids = [i for l in vocab_lessons for i in l["items"]] + new_ids
+        n = max(1, -(-len(all_ids) // 18))
+        theme = unit["theme"]
+        # the units starter_v2.py writes carry hand-written list titles; keep them on
+        # the lists that survive the re-split and only name the extra ones
+        old_titles = [l.get("title", {}) for l in vocab_lessons]
+        rebuilt = []
+        for i in range(n):
+            if i < len(old_titles) and old_titles[i].get("ar"):
+                title = {"en": old_titles[i].get("en", f"{theme['en']}: words {i + 1}"),
+                         "ar": old_titles[i]["ar"]}
+            else:
+                title = {"en": f"{theme['en']}: words {i + 1}",
+                         "ar": f"{theme['ar']}: كلمات {i + 1}"}
+            rebuilt.append({"id": f'{unit["id"]}.v{i + 1:02d}', "unitId": unit["id"], "order": i + 1,
+                            "type": "vocab", "title": title,
+                            "items": all_ids[i * len(all_ids) // n:(i + 1) * len(all_ids) // n]})
+        for j, l in enumerate([l for l in lessons if l["type"] != "vocab"], start=n + 1):
+            l["order"] = j
+            rebuilt.append(l)
+        pack["lessons"] = [l for l in pack["lessons"] if l["unitId"] != unit["id"]] + rebuilt
+        unit["lessonIds"] = [l["id"] for l in rebuilt]
+        review = next((l for l in rebuilt if l["type"] == "review"), None)
+        if review:
+            review["items"] = all_ids
+        # Sentences for the new words: the app links every word in units 1-4 to at
+        # least one sentence, and the printed book prints it under the word.
+        new_sents = []
+        for i, (en, ar, *forms) in enumerate(rows(a1_topup.SENTENCES.get(key, ""), 5), start=1):
+            new_sents.append({
+                "id": f'{lang}.a1.sent.{key}_t{i:02d}',
+                "text": forms[LANG_COL[lang]], "translations": {"ar": ar, "en": en},
+                "source": SRC, "license": LIC, "needsReview": False,
+            })
+        pack["sentences"].extend(new_sents)
+        for v in pack["vocab"]:
+            if v["id"] not in all_ids:
+                continue
+            forms = _topup_forms(lang, v)
+            extra = [x["id"] for x in pack["sentences"] if starter_v2.uses(x["text"], forms)]
+            if extra:
+                have = list(v.get("sentenceIds") or [])
+                v["sentenceIds"] = have + [i for i in extra if i not in have][:3]
+        # starter_v2.uses() matches whole forms, which misses the inflected form a
+        # sentence actually uses ("oljudet" for oljud); fall back to the plain
+        # stem so every top-up word still gets its example sentence.
+        for v in pack["vocab"]:
+            if v["id"] in all_ids and not v.get("sentenceIds"):
+                stem = v["lemma"].lower().split()[-1]
+                hit = next((x["id"] for x in new_sents if stem in x["text"].lower()), None)
+                if hit:
+                    v["sentenceIds"] = [hit]
+        print(f"  topup {lang} {key}: +{len(new_ids)} words, +{len(new_sents)} sentences")
+
+
 def build_pack(lang: str, level: str, skip: set) -> dict:
     data = importlib.import_module(f"levels.{level.lower()}")
     path = APP_CONTENT_DIR / lang / f"{level.lower()}.json"
@@ -252,6 +354,8 @@ def build_pack(lang: str, level: str, skip: set) -> dict:
         }
         start = 1
         taken = set()
+    if level == "A1":
+        merge_topup(pack, lang, taken)
     built = build_units(lang, level, data, taken, start, skip)
     for k, v in built.items():
         pack[k].extend(v)

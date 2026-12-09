@@ -63,7 +63,9 @@
     "sv.a2.u01.l03",
     "sv.a2.u01.l04",
     "sv.a2.u01.l05",
-    "sv.a2.u01.l06"
+    "sv.a2.u01.l06",
+    "sv.a2.u01.l07",
+    "sv.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -110,10 +112,7 @@
     "sv.a2.gram.u02.ex01",
     "sv.a2.gram.u02.ex02",
     "sv.a2.gram.u02.ex03",
-    "sv.a2.gram.u02.ex04",
-    "sv.a2.u02.cloze.01",
-    "sv.a2.u02.cloze.02",
-    "sv.a2.u02.cloze.03"
+    "sv.a2.gram.u02.ex04"
    ],
    "recycleFrom": [
     "sv.a2.u01"
@@ -153,9 +152,7 @@
     "sv.a2.gram.u03.ex02",
     "sv.a2.gram.u03.ex03",
     "sv.a2.gram.u03.ex04",
-    "sv.a2.u03.cloze.01",
-    "sv.a2.u03.cloze.02",
-    "sv.a2.u03.cloze.03"
+    "sv.a2.u03.cloze.01"
    ],
    "recycleFrom": [
     "sv.a2.u01",
@@ -239,9 +236,7 @@
     "sv.a2.gram.u05.ex03",
     "sv.a2.gram.u05.ex04",
     "sv.a2.u05.cloze.01",
-    "sv.a2.u05.cloze.02",
-    "sv.a2.u05.cloze.03",
-    "sv.a2.u05.cloze.04"
+    "sv.a2.u05.cloze.02"
    ],
    "recycleFrom": [
     "sv.a2.u02",
@@ -282,10 +277,7 @@
     "sv.a2.gram.u06.ex01",
     "sv.a2.gram.u06.ex02",
     "sv.a2.gram.u06.ex03",
-    "sv.a2.gram.u06.ex04",
-    "sv.a2.u06.cloze.01",
-    "sv.a2.u06.cloze.02",
-    "sv.a2.u06.cloze.03"
+    "sv.a2.gram.u06.ex04"
    ],
    "recycleFrom": [
     "sv.a2.u03",
@@ -327,8 +319,7 @@
     "sv.a2.gram.u07.ex02",
     "sv.a2.gram.u07.ex03",
     "sv.a2.gram.u07.ex04",
-    "sv.a2.u07.cloze.01",
-    "sv.a2.u07.cloze.02"
+    "sv.a2.u07.cloze.01"
    ],
    "recycleFrom": [
     "sv.a2.u04",
@@ -370,8 +361,7 @@
     "sv.a2.gram.u08.ex02",
     "sv.a2.gram.u08.ex03",
     "sv.a2.gram.u08.ex04",
-    "sv.a2.u08.cloze.01",
-    "sv.a2.u08.cloze.02"
+    "sv.a2.u08.cloze.01"
    ],
    "recycleFrom": [
     "sv.a2.u05",
@@ -454,9 +444,7 @@
     "sv.a2.gram.u10.ex01",
     "sv.a2.gram.u10.ex02",
     "sv.a2.gram.u10.ex03",
-    "sv.a2.gram.u10.ex04",
-    "sv.a2.u10.cloze.01",
-    "sv.a2.u10.cloze.02"
+    "sv.a2.gram.u10.ex04"
    ],
    "recycleFrom": [
     "sv.a2.u07",
@@ -497,8 +485,7 @@
     "sv.a2.gram.u11.ex01",
     "sv.a2.gram.u11.ex02",
     "sv.a2.gram.u11.ex03",
-    "sv.a2.gram.u11.ex04",
-    "sv.a2.u11.cloze.01"
+    "sv.a2.gram.u11.ex04"
    ],
    "recycleFrom": [
     "sv.a2.u08",
@@ -549,42 +536,16 @@
     "sv.a2.vocab.barndom",
     "sv.a2.vocab.vaexa_upp",
     "sv.a2.vocab.foerflutet",
-    "sv.a2.vocab.flytta",
-    "sv.a2.vocab.gifta_sig",
-    "sv.a2.vocab.studera",
-    "sv.a2.vocab.ga",
     "sv.a2.vocab.komma_tillbaka",
-    "sv.a2.vocab.foer_sedan",
     "sv.a2.vocab.da",
     "sv.a2.vocab.foedsel",
-    "sv.a2.vocab.bebis",
     "sv.a2.vocab.tonaring",
     "sv.a2.vocab.vuxen",
-    "sv.a2.vocab.alder",
     "sv.a2.vocab.pension",
     "sv.a2.vocab.foerskola",
     "sv.a2.vocab.diplom",
-    "sv.a2.vocab.haefte",
-    "sv.a2.vocab.laexa",
-    "sv.a2.vocab.betyg",
     "sv.a2.vocab.stipendium",
-    "sv.a2.vocab.professor",
-    "sv.a2.vocab.anstaelld",
-    "sv.a2.vocab.utmaning",
-    "sv.a2.vocab.skift",
-    "sv.a2.vocab.foerlovning",
-    "sv.a2.vocab.skilsmaessa",
-    "sv.a2.vocab.slaekting",
-    "sv.a2.vocab.inbjudan",
-    "sv.a2.vocab.begravning",
-    "sv.a2.vocab.gravid",
-    "sv.a2.vocab.uppfostra",
-    "sv.a2.vocab.by",
-    "sv.a2.vocab.minne",
-    "sv.a2.vocab.oegonblick",
-    "sv.a2.vocab.stolt",
-    "sv.a2.vocab.nervoes",
-    "sv.a2.vocab.misstag"
+    "sv.a2.vocab.professor"
    ]
   },
   {
@@ -597,17 +558,37 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.ensam",
+    "sv.a2.vocab.utmaning",
+    "sv.a2.vocab.skift",
+    "sv.a2.vocab.foerlovning",
+    "sv.a2.vocab.skilsmaessa",
+    "sv.a2.vocab.slaekting",
+    "sv.a2.vocab.begravning",
+    "sv.a2.vocab.gravid",
+    "sv.a2.vocab.uppfostra",
+    "sv.a2.vocab.minne",
+    "sv.a2.vocab.oegonblick",
+    "sv.a2.vocab.stolt",
+    "sv.a2.vocab.nervoes",
     "sv.a2.vocab.hoppas",
-    "sv.a2.vocab.angra",
+    "sv.a2.vocab.angra"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l03",
+   "unitId": "sv.a2.u01",
+   "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 3",
+    "ar": "قصة حياتي: كلمات 3"
+   },
+   "items": [
     "sv.a2.vocab.foerfader",
-    "sv.a2.vocab.gloemma",
     "sv.a2.vocab.underskrift",
-    "sv.a2.vocab.foersaekring",
     "sv.a2.vocab.besparing",
     "sv.a2.vocab.lan",
     "sv.a2.vocab.inkomst",
-    "sv.a2.vocab.brev",
     "sv.a2.vocab.dagbok",
     "sv.a2.vocab.fotoalbum",
     "sv.a2.vocab.vittne",
@@ -616,10 +597,21 @@
     "sv.a2.vocab.haerkomst",
     "sv.a2.vocab.aerva",
     "sv.a2.vocab.arv",
-    "sv.a2.vocab.testamente",
+    "sv.a2.vocab.testamente"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l04",
+   "unitId": "sv.a2.u01",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
     "sv.a2.vocab.aenka",
     "sv.a2.vocab.tvilling",
-    "sv.a2.vocab.barnbarn",
     "sv.a2.vocab.klasskamrat",
     "sv.a2.vocab.elev",
     "sv.a2.vocab.hemstad",
@@ -627,22 +619,18 @@
     "sv.a2.vocab.boerjan",
     "sv.a2.vocab.slut",
     "sv.a2.vocab.aterkomst",
-    "sv.a2.vocab.stanna",
     "sv.a2.vocab.oenskan",
     "sv.a2.vocab.droem",
     "sv.a2.vocab.moejlighet",
-    "sv.a2.vocab.bestaemma",
-    "sv.a2.vocab.ga_i_pension",
     "sv.a2.vocab.aldras",
     "sv.a2.vocab.sla_sig_ner",
-    "sv.a2.vocab.termin",
-    "sv.a2.vocab.bibliotek"
+    "sv.a2.vocab.termin"
    ]
   },
   {
-   "id": "sv.a2.u01.l03",
+   "id": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
-   "order": 3,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "The past tense and för ... sedan",
@@ -658,9 +646,9 @@
    ]
   },
   {
-   "id": "sv.a2.u01.l04",
+   "id": "sv.a2.u01.l06",
    "unitId": "sv.a2.u01",
-   "order": 4,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -680,9 +668,9 @@
    ]
   },
   {
-   "id": "sv.a2.u01.l05",
+   "id": "sv.a2.u01.l07",
    "unitId": "sv.a2.u01",
-   "order": 5,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -692,9 +680,9 @@
    "textId": "sv.a2.text.biography"
   },
   {
-   "id": "sv.a2.u01.l06",
+   "id": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
-   "order": 6,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -705,53 +693,35 @@
     "sv.a2.vocab.barndom",
     "sv.a2.vocab.vaexa_upp",
     "sv.a2.vocab.foerflutet",
-    "sv.a2.vocab.flytta",
-    "sv.a2.vocab.gifta_sig",
-    "sv.a2.vocab.studera",
-    "sv.a2.vocab.ga",
     "sv.a2.vocab.komma_tillbaka",
-    "sv.a2.vocab.foer_sedan",
     "sv.a2.vocab.da",
     "sv.a2.vocab.foedsel",
-    "sv.a2.vocab.bebis",
     "sv.a2.vocab.tonaring",
     "sv.a2.vocab.vuxen",
-    "sv.a2.vocab.alder",
     "sv.a2.vocab.pension",
     "sv.a2.vocab.foerskola",
     "sv.a2.vocab.diplom",
-    "sv.a2.vocab.haefte",
-    "sv.a2.vocab.laexa",
-    "sv.a2.vocab.betyg",
     "sv.a2.vocab.stipendium",
     "sv.a2.vocab.professor",
-    "sv.a2.vocab.anstaelld",
     "sv.a2.vocab.utmaning",
     "sv.a2.vocab.skift",
     "sv.a2.vocab.foerlovning",
     "sv.a2.vocab.skilsmaessa",
     "sv.a2.vocab.slaekting",
-    "sv.a2.vocab.inbjudan",
     "sv.a2.vocab.begravning",
     "sv.a2.vocab.gravid",
     "sv.a2.vocab.uppfostra",
-    "sv.a2.vocab.by",
     "sv.a2.vocab.minne",
     "sv.a2.vocab.oegonblick",
     "sv.a2.vocab.stolt",
     "sv.a2.vocab.nervoes",
-    "sv.a2.vocab.misstag",
-    "sv.a2.vocab.ensam",
     "sv.a2.vocab.hoppas",
     "sv.a2.vocab.angra",
     "sv.a2.vocab.foerfader",
-    "sv.a2.vocab.gloemma",
     "sv.a2.vocab.underskrift",
-    "sv.a2.vocab.foersaekring",
     "sv.a2.vocab.besparing",
     "sv.a2.vocab.lan",
     "sv.a2.vocab.inkomst",
-    "sv.a2.vocab.brev",
     "sv.a2.vocab.dagbok",
     "sv.a2.vocab.fotoalbum",
     "sv.a2.vocab.vittne",
@@ -763,7 +733,6 @@
     "sv.a2.vocab.testamente",
     "sv.a2.vocab.aenka",
     "sv.a2.vocab.tvilling",
-    "sv.a2.vocab.barnbarn",
     "sv.a2.vocab.klasskamrat",
     "sv.a2.vocab.elev",
     "sv.a2.vocab.hemstad",
@@ -771,16 +740,12 @@
     "sv.a2.vocab.boerjan",
     "sv.a2.vocab.slut",
     "sv.a2.vocab.aterkomst",
-    "sv.a2.vocab.stanna",
     "sv.a2.vocab.oenskan",
     "sv.a2.vocab.droem",
     "sv.a2.vocab.moejlighet",
-    "sv.a2.vocab.bestaemma",
-    "sv.a2.vocab.ga_i_pension",
     "sv.a2.vocab.aldras",
     "sv.a2.vocab.sla_sig_ner",
-    "sv.a2.vocab.termin",
-    "sv.a2.vocab.bibliotek"
+    "sv.a2.vocab.termin"
    ]
   },
   {
@@ -793,11 +758,8 @@
     "ar": "الأصدقاء والعلاقات: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.traeffa",
     "sv.a2.vocab.aelska",
-    "sv.a2.vocab.hjaelpa",
     "sv.a2.vocab.tycka_om",
-    "sv.a2.vocab.fest",
     "sv.a2.vocab.foerhallande"
    ]
   },
@@ -811,12 +773,9 @@
     "ar": "الأصدقاء والعلاقات: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.granne",
     "sv.a2.vocab.flickvaen",
-    "sv.a2.vocab.tillsammans",
     "sv.a2.vocab.braka",
-    "sv.a2.vocab.komma_ihag",
-    "sv.a2.vocab.bjuda_in"
+    "sv.a2.vocab.komma_ihag"
    ]
   },
   {
@@ -863,18 +822,12 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "sv.a2.vocab.traeffa",
     "sv.a2.vocab.aelska",
-    "sv.a2.vocab.hjaelpa",
     "sv.a2.vocab.tycka_om",
-    "sv.a2.vocab.fest",
     "sv.a2.vocab.foerhallande",
-    "sv.a2.vocab.granne",
     "sv.a2.vocab.flickvaen",
-    "sv.a2.vocab.tillsammans",
     "sv.a2.vocab.braka",
-    "sv.a2.vocab.komma_ihag",
-    "sv.a2.vocab.bjuda_in"
+    "sv.a2.vocab.komma_ihag"
    ]
   },
   {
@@ -888,11 +841,8 @@
    },
    "items": [
     "sv.a2.vocab.klaeder",
-    "sv.a2.vocab.par_byxor",
     "sv.a2.vocab.klaenning",
-    "sv.a2.vocab.sko",
-    "sv.a2.vocab.jacka",
-    "sv.a2.vocab.ha_pa_sig"
+    "sv.a2.vocab.sko"
    ]
   },
   {
@@ -905,12 +855,10 @@
     "ar": "اللبس والمظهر: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.prova",
     "sv.a2.vocab.faerg",
     "sv.a2.vocab.roed",
     "sv.a2.vocab.bla",
-    "sv.a2.vocab.svart",
-    "sv.a2.vocab.storlek"
+    "sv.a2.vocab.svart"
    ]
   },
   {
@@ -958,17 +906,12 @@
    },
    "items": [
     "sv.a2.vocab.klaeder",
-    "sv.a2.vocab.par_byxor",
     "sv.a2.vocab.klaenning",
     "sv.a2.vocab.sko",
-    "sv.a2.vocab.jacka",
-    "sv.a2.vocab.ha_pa_sig",
-    "sv.a2.vocab.prova",
     "sv.a2.vocab.faerg",
     "sv.a2.vocab.roed",
     "sv.a2.vocab.bla",
-    "sv.a2.vocab.svart",
-    "sv.a2.vocab.storlek"
+    "sv.a2.vocab.svart"
    ]
   },
   {
@@ -981,12 +924,9 @@
     "ar": "السكن والنقل لبيت جديد: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.hyra",
-    "sv.a2.vocab.hyra_2",
     "sv.a2.vocab.moebler",
-    "sv.a2.vocab.vaegg",
-    "sv.a2.vocab.golv",
-    "sv.a2.vocab.hylla"
+    "sv.a2.vocab.tavla",
+    "sv.a2.vocab.staella"
    ]
   },
   {
@@ -999,8 +939,6 @@
     "ar": "السكن والنقل لبيت جديد: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.tavla",
-    "sv.a2.vocab.staella",
     "sv.a2.vocab.laegga",
     "sv.a2.vocab.haenga",
     "sv.a2.vocab.hyresvaerd",
@@ -1051,12 +989,7 @@
     "ar": "مراجعة الوحدة 4"
    },
    "items": [
-    "sv.a2.vocab.hyra",
-    "sv.a2.vocab.hyra_2",
     "sv.a2.vocab.moebler",
-    "sv.a2.vocab.vaegg",
-    "sv.a2.vocab.golv",
-    "sv.a2.vocab.hylla",
     "sv.a2.vocab.tavla",
     "sv.a2.vocab.staella",
     "sv.a2.vocab.laegga",
@@ -1075,12 +1008,7 @@
     "ar": "حياة الشغل: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.moete",
-    "sv.a2.vocab.foeretag",
-    "sv.a2.vocab.loen",
-    "sv.a2.vocab.tid",
-    "sv.a2.vocab.uppgift",
-    "sv.a2.vocab.dator"
+    "sv.a2.vocab.eftersom"
    ]
   },
   {
@@ -1093,12 +1021,7 @@
     "ar": "حياة الشغل: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.mejl",
-    "sv.a2.vocab.tjaena",
-    "sv.a2.vocab.eftersom",
-    "sv.a2.vocab.att",
-    "sv.a2.vocab.upptagen",
-    "sv.a2.vocab.intressant"
+    "sv.a2.vocab.att"
    ]
   },
   {
@@ -1145,18 +1068,8 @@
     "ar": "مراجعة الوحدة 5"
    },
    "items": [
-    "sv.a2.vocab.moete",
-    "sv.a2.vocab.foeretag",
-    "sv.a2.vocab.loen",
-    "sv.a2.vocab.tid",
-    "sv.a2.vocab.uppgift",
-    "sv.a2.vocab.dator",
-    "sv.a2.vocab.mejl",
-    "sv.a2.vocab.tjaena",
     "sv.a2.vocab.eftersom",
-    "sv.a2.vocab.att",
-    "sv.a2.vocab.upptagen",
-    "sv.a2.vocab.intressant"
+    "sv.a2.vocab.att"
    ]
   },
   {
@@ -1169,10 +1082,6 @@
     "ar": "الإعلام والتكنولوجيا: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.mobil",
-    "sv.a2.vocab.internet",
-    "sv.a2.vocab.meddelande",
-    "sv.a2.vocab.skicka",
     "sv.a2.vocab.ladda_ner",
     "sv.a2.vocab.skaerm"
    ]
@@ -1188,9 +1097,6 @@
    },
    "items": [
     "sv.a2.vocab.loesenord",
-    "sv.a2.vocab.tidning",
-    "sv.a2.vocab.snabb",
-    "sv.a2.vocab.baettre",
     "sv.a2.vocab.om"
    ]
   },
@@ -1238,16 +1144,9 @@
     "ar": "مراجعة الوحدة 6"
    },
    "items": [
-    "sv.a2.vocab.mobil",
-    "sv.a2.vocab.internet",
-    "sv.a2.vocab.meddelande",
-    "sv.a2.vocab.skicka",
     "sv.a2.vocab.ladda_ner",
     "sv.a2.vocab.skaerm",
     "sv.a2.vocab.loesenord",
-    "sv.a2.vocab.tidning",
-    "sv.a2.vocab.snabb",
-    "sv.a2.vocab.baettre",
     "sv.a2.vocab.om"
    ]
   },
@@ -1261,12 +1160,8 @@
     "ar": "الصحة واللياقة: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.sport",
-    "sv.a2.vocab.springa",
     "sv.a2.vocab.gym",
-    "sv.a2.vocab.troett",
-    "sv.a2.vocab.ma",
-    "sv.a2.vocab.vila"
+    "sv.a2.vocab.kost"
    ]
   },
   {
@@ -1279,9 +1174,6 @@
     "ar": "الصحة واللياقة: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.tvaetta",
-    "sv.a2.vocab.tand",
-    "sv.a2.vocab.kost",
     "sv.a2.vocab.vikt",
     "sv.a2.vocab.stress",
     "sv.a2.vocab.tillraeckligt"
@@ -1331,14 +1223,7 @@
     "ar": "مراجعة الوحدة 7"
    },
    "items": [
-    "sv.a2.vocab.sport",
-    "sv.a2.vocab.springa",
     "sv.a2.vocab.gym",
-    "sv.a2.vocab.troett",
-    "sv.a2.vocab.ma",
-    "sv.a2.vocab.vila",
-    "sv.a2.vocab.tvaetta",
-    "sv.a2.vocab.tand",
     "sv.a2.vocab.kost",
     "sv.a2.vocab.vikt",
     "sv.a2.vocab.stress",
@@ -1354,14 +1239,7 @@
     "en": "Travel and holidays: words 1",
     "ar": "السفر والإجازات: كلمات 1"
    },
-   "items": [
-    "sv.a2.vocab.boka",
-    "sv.a2.vocab.strand",
-    "sv.a2.vocab.hav",
-    "sv.a2.vocab.berg",
-    "sv.a2.vocab.vaeder",
-    "sv.a2.vocab.sol"
-   ]
+   "items": []
   },
   {
    "id": "sv.a2.u08.l02",
@@ -1373,11 +1251,7 @@
     "ar": "السفر والإجازات: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.regn",
-    "sv.a2.vocab.pass",
-    "sv.a2.vocab.utomlands",
-    "sv.a2.vocab.under",
-    "sv.a2.vocab.sevaerdhet"
+    "sv.a2.vocab.under"
    ]
   },
   {
@@ -1424,17 +1298,7 @@
     "ar": "مراجعة الوحدة 8"
    },
    "items": [
-    "sv.a2.vocab.boka",
-    "sv.a2.vocab.strand",
-    "sv.a2.vocab.hav",
-    "sv.a2.vocab.berg",
-    "sv.a2.vocab.vaeder",
-    "sv.a2.vocab.sol",
-    "sv.a2.vocab.regn",
-    "sv.a2.vocab.pass",
-    "sv.a2.vocab.utomlands",
-    "sv.a2.vocab.under",
-    "sv.a2.vocab.sevaerdhet"
+    "sv.a2.vocab.under"
    ]
   },
   {
@@ -1447,11 +1311,7 @@
     "ar": "ثقافة الأكل: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.recept",
-    "sv.a2.vocab.kyckling",
-    "sv.a2.vocab.salt",
-    "sv.a2.vocab.stark",
-    "sv.a2.vocab.soet"
+    "sv.a2.vocab.skaera"
    ]
   },
   {
@@ -1464,10 +1324,6 @@
     "ar": "ثقافة الأكل: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.smaka",
-    "sv.a2.vocab.skaera",
-    "sv.a2.vocab.restaurang",
-    "sv.a2.vocab.nota",
     "sv.a2.vocab.nagot"
    ]
   },
@@ -1515,15 +1371,7 @@
     "ar": "مراجعة الوحدة 9"
    },
    "items": [
-    "sv.a2.vocab.recept",
-    "sv.a2.vocab.kyckling",
-    "sv.a2.vocab.salt",
-    "sv.a2.vocab.stark",
-    "sv.a2.vocab.soet",
-    "sv.a2.vocab.smaka",
     "sv.a2.vocab.skaera",
-    "sv.a2.vocab.restaurang",
-    "sv.a2.vocab.nota",
     "sv.a2.vocab.nagot"
    ]
   },
@@ -1539,10 +1387,7 @@
    "items": [
     "sv.a2.vocab.blankett",
     "sv.a2.vocab.fylla_i",
-    "sv.a2.vocab.skriva_under",
-    "sv.a2.vocab.myndighet",
-    "sv.a2.vocab.uppehallstillstand",
-    "sv.a2.vocab.adress"
+    "sv.a2.vocab.skriva_under"
    ]
   },
   {
@@ -1555,11 +1400,9 @@
     "ar": "الخدمات والجهات الرسمية: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.dokument",
-    "sv.a2.vocab.vaenta",
-    "sv.a2.vocab.fraga",
-    "sv.a2.vocab.oeppen",
-    "sv.a2.vocab.staengd"
+    "sv.a2.vocab.myndighet",
+    "sv.a2.vocab.uppehallstillstand",
+    "sv.a2.vocab.dokument"
    ]
   },
   {
@@ -1611,12 +1454,7 @@
     "sv.a2.vocab.skriva_under",
     "sv.a2.vocab.myndighet",
     "sv.a2.vocab.uppehallstillstand",
-    "sv.a2.vocab.adress",
-    "sv.a2.vocab.dokument",
-    "sv.a2.vocab.vaenta",
-    "sv.a2.vocab.fraga",
-    "sv.a2.vocab.oeppen",
-    "sv.a2.vocab.staengd"
+    "sv.a2.vocab.dokument"
    ]
   },
   {
@@ -1629,11 +1467,8 @@
     "ar": "الاحتفالات والعادات: كلمات 1"
    },
    "items": [
-    "sv.a2.vocab.foedelsedag",
-    "sv.a2.vocab.fira",
-    "sv.a2.vocab.present",
     "sv.a2.vocab.gratulera",
-    "sv.a2.vocab.broellop"
+    "sv.a2.vocab.tradition"
    ]
   },
   {
@@ -1646,11 +1481,8 @@
     "ar": "الاحتفالات والعادات: كلمات 2"
    },
    "items": [
-    "sv.a2.vocab.tradition",
     "sv.a2.vocab.gaest",
-    "sv.a2.vocab.tarta",
-    "sv.a2.vocab.datum",
-    "sv.a2.vocab.foersta"
+    "sv.a2.vocab.datum"
    ]
   },
   {
@@ -1697,16 +1529,10 @@
     "ar": "مراجعة الوحدة 11"
    },
    "items": [
-    "sv.a2.vocab.foedelsedag",
-    "sv.a2.vocab.fira",
-    "sv.a2.vocab.present",
     "sv.a2.vocab.gratulera",
-    "sv.a2.vocab.broellop",
     "sv.a2.vocab.tradition",
     "sv.a2.vocab.gaest",
-    "sv.a2.vocab.tarta",
-    "sv.a2.vocab.datum",
-    "sv.a2.vocab.foersta"
+    "sv.a2.vocab.datum"
    ]
   },
   {
@@ -1720,35 +1546,35 @@
    },
    "items": [
     "sv.a2.vocab.foedas",
-    "sv.a2.vocab.studera",
-    "sv.a2.vocab.bebis",
-    "sv.a2.vocab.diplom",
-    "sv.a2.vocab.anstaelld",
-    "sv.a2.vocab.inbjudan",
-    "sv.a2.vocab.oegonblick",
+    "sv.a2.vocab.foerflutet",
+    "sv.a2.vocab.foedsel",
+    "sv.a2.vocab.pension",
+    "sv.a2.vocab.stipendium",
+    "sv.a2.vocab.skift",
+    "sv.a2.vocab.slaekting",
+    "sv.a2.vocab.uppfostra",
+    "sv.a2.vocab.stolt",
     "sv.a2.vocab.angra",
-    "sv.a2.vocab.lan",
+    "sv.a2.vocab.besparing",
+    "sv.a2.vocab.dagbok",
     "sv.a2.vocab.milstolpe",
+    "sv.a2.vocab.aerva",
     "sv.a2.vocab.aenka",
-    "sv.a2.vocab.foeraendring",
-    "sv.a2.vocab.droem",
-    "sv.a2.vocab.termin",
-    "sv.a2.vocab.fest",
-    "sv.a2.vocab.komma_ihag",
-    "sv.a2.vocab.jacka",
+    "sv.a2.vocab.elev",
+    "sv.a2.vocab.boerjan",
+    "sv.a2.vocab.oenskan",
+    "sv.a2.vocab.aldras",
+    "sv.a2.vocab.aelska",
+    "sv.a2.vocab.flickvaen",
+    "sv.a2.vocab.klaeder",
+    "sv.a2.vocab.faerg",
     "sv.a2.vocab.svart",
-    "sv.a2.vocab.golv",
+    "sv.a2.vocab.staella",
     "sv.a2.vocab.hyresvaerd",
-    "sv.a2.vocab.uppgift",
-    "sv.a2.vocab.upptagen",
-    "sv.a2.vocab.ladda_ner",
-    "sv.a2.vocab.om",
-    "sv.a2.vocab.vila",
-    "sv.a2.vocab.tillraeckligt",
-    "sv.a2.vocab.sol",
-    "sv.a2.vocab.recept",
-    "sv.a2.vocab.skaera",
-    "sv.a2.vocab.skriva_under"
+    "sv.a2.vocab.att",
+    "sv.a2.vocab.loesenord",
+    "sv.a2.vocab.kost",
+    "sv.a2.vocab.tillraeckligt"
    ]
   },
   {
@@ -1837,85 +1663,6 @@
    "audioId": "sv.a2.vocab.foerflutet.audio"
   },
   {
-   "id": "sv.a2.vocab.flytta",
-   "lemma": "flytta",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يعزّل",
-    "en": "to move (house)"
-   },
-   "conceptId": "c.a2.move_house",
-   "sentenceIds": [
-    "sv.a2.sent.u01_02",
-    "sv.a2.sent.u01_29"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.flytta.audio"
-  },
-  {
-   "id": "sv.a2.vocab.gifta_sig",
-   "lemma": "gifta sig",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يتجوز",
-    "en": "to get married"
-   },
-   "conceptId": "c.a2.marry",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.gifta_sig.audio"
-  },
-  {
-   "id": "sv.a2.vocab.studera",
-   "lemma": "studera",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يدرس في الجامعة",
-    "en": "to study (at university)"
-   },
-   "conceptId": "c.a2.study",
-   "sentenceIds": [
-    "sv.a2.sent.u01_11"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.studera.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ga",
-   "lemma": "gå",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يروح",
-    "en": "to go"
-   },
-   "conceptId": "c.a2.go",
-   "sentenceIds": [
-    "sv.a2.sent.u01_42"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ga.audio"
-  },
-  {
    "id": "sv.a2.vocab.komma_tillbaka",
    "lemma": "komma tillbaka",
    "article": null,
@@ -1932,24 +1679,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.komma_tillbaka.audio"
-  },
-  {
-   "id": "sv.a2.vocab.foer_sedan",
-   "lemma": "för ... sedan",
-   "article": null,
-   "plural": null,
-   "pos": "adverb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "من (زمان)",
-    "en": "ago"
-   },
-   "conceptId": "c.a2.ago",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.foer_sedan.audio"
   },
   {
    "id": "sv.a2.vocab.da",
@@ -1991,26 +1720,6 @@
    "audioId": "sv.a2.vocab.foedsel.audio"
   },
   {
-   "id": "sv.a2.vocab.bebis",
-   "lemma": "bebis",
-   "article": "en",
-   "plural": "bebisar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "بيبي",
-    "en": "baby"
-   },
-   "conceptId": "c.a2.baby",
-   "sentenceIds": [
-    "sv.a2.sent.u01_44"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.bebis.audio"
-  },
-  {
    "id": "sv.a2.vocab.tonaring",
    "lemma": "tonåring",
    "article": "en",
@@ -2049,26 +1758,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.vuxen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.alder",
-   "lemma": "ålder",
-   "article": "en",
-   "plural": "åldrar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "العمر",
-    "en": "age"
-   },
-   "conceptId": "c.a2.age",
-   "sentenceIds": [
-    "sv.a2.sent.u01_43"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.alder.audio"
   },
   {
    "id": "sv.a2.vocab.pension",
@@ -2131,64 +1820,6 @@
    "audioId": "sv.a2.vocab.diplom.audio"
   },
   {
-   "id": "sv.a2.vocab.haefte",
-   "lemma": "häfte",
-   "article": "ett",
-   "plural": "häften",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "كشكول",
-    "en": "notebook, exercise book"
-   },
-   "conceptId": "c.a2.notebook",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.haefte.audio"
-  },
-  {
-   "id": "sv.a2.vocab.laexa",
-   "lemma": "läxa",
-   "article": "en",
-   "plural": "läxor",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الواجب",
-    "en": "homework"
-   },
-   "conceptId": "c.a2.homework",
-   "sentenceIds": [
-    "sv.a2.sent.u01_08"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.laexa.audio"
-  },
-  {
-   "id": "sv.a2.vocab.betyg",
-   "lemma": "betyg",
-   "article": "ett",
-   "plural": "betyg",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الدرجة",
-    "en": "grade, mark"
-   },
-   "conceptId": "c.a2.grade",
-   "sentenceIds": [
-    "sv.a2.sent.u01_07"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.betyg.audio"
-  },
-  {
    "id": "sv.a2.vocab.stipendium",
    "lemma": "stipendium",
    "article": "ett",
@@ -2229,26 +1860,6 @@
    "audioId": "sv.a2.vocab.professor.audio"
   },
   {
-   "id": "sv.a2.vocab.anstaelld",
-   "lemma": "anställd",
-   "article": "en",
-   "plural": "anställda",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "موظف",
-    "en": "employee"
-   },
-   "conceptId": "c.a2.employee",
-   "sentenceIds": [
-    "sv.a2.sent.u01_14"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.anstaelld.audio"
-  },
-  {
    "id": "sv.a2.vocab.utmaning",
    "lemma": "utmaning",
    "article": "en",
@@ -2266,7 +1877,7 @@
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.arbetsloes.audio"
+   "audioId": "sv.a2.vocab.utmaning.audio"
   },
   {
    "id": "sv.a2.vocab.skift",
@@ -2345,26 +1956,6 @@
    "audioId": "sv.a2.vocab.slaekting.audio"
   },
   {
-   "id": "sv.a2.vocab.inbjudan",
-   "lemma": "inbjudan",
-   "article": "en",
-   "plural": "inbjudningar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الدعوة",
-    "en": "invitation"
-   },
-   "conceptId": "c.a2.invitation",
-   "sentenceIds": [
-    "sv.a2.sent.u01_21"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.inbjudan.audio"
-  },
-  {
    "id": "sv.a2.vocab.begravning",
    "lemma": "begravning",
    "article": "en",
@@ -2423,28 +2014,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.uppfostra.audio"
-  },
-  {
-   "id": "sv.a2.vocab.by",
-   "lemma": "by",
-   "article": "en",
-   "plural": "byar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "القرية",
-    "en": "village"
-   },
-   "conceptId": "c.a2.village",
-   "sentenceIds": [
-    "sv.a2.sent.u01_05",
-    "sv.a2.sent.u01_19",
-    "sv.a2.sent.u01_26"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.by.audio"
   },
   {
    "id": "sv.a2.vocab.minne",
@@ -2527,44 +2096,6 @@
    "audioId": "sv.a2.vocab.nervoes.audio"
   },
   {
-   "id": "sv.a2.vocab.misstag",
-   "lemma": "misstag",
-   "article": "ett",
-   "plural": "misstag",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الغلطة",
-    "en": "mistake"
-   },
-   "conceptId": "c.a2.mistake",
-   "sentenceIds": [
-    "sv.a2.sent.u01_33"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tacksam.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ensam",
-   "lemma": "ensam",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "وحيد",
-    "en": "lonely"
-   },
-   "conceptId": "c.a2.lonely",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ensam.audio"
-  },
-  {
    "id": "sv.a2.vocab.hoppas",
    "lemma": "hoppas",
    "article": null,
@@ -2620,27 +2151,7 @@
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.sakna.audio"
-  },
-  {
-   "id": "sv.a2.vocab.gloemma",
-   "lemma": "glömma",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ينسى",
-    "en": "to forget"
-   },
-   "conceptId": "c.a2.forget",
-   "sentenceIds": [
-    "sv.a2.sent.u01_32"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.gloemma.audio"
+   "audioId": "sv.a2.vocab.foerfader.audio"
   },
   {
    "id": "sv.a2.vocab.underskrift",
@@ -2661,26 +2172,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.underskrift.audio"
-  },
-  {
-   "id": "sv.a2.vocab.foersaekring",
-   "lemma": "försäkring",
-   "article": "en",
-   "plural": "försäkringar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "التأمين",
-    "en": "insurance"
-   },
-   "conceptId": "c.a2.insurance",
-   "sentenceIds": [
-    "sv.a2.sent.u01_37"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.foersaekring.audio"
   },
   {
    "id": "sv.a2.vocab.besparing",
@@ -2743,26 +2234,6 @@
    "audioId": "sv.a2.vocab.inkomst.audio"
   },
   {
-   "id": "sv.a2.vocab.brev",
-   "lemma": "brev",
-   "article": "ett",
-   "plural": "brev",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "خطاب",
-    "en": "letter (mail)"
-   },
-   "conceptId": "c.a2.letter",
-   "sentenceIds": [
-    "sv.a2.sent.u01_37"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.brev.audio"
-  },
-  {
    "id": "sv.a2.vocab.dagbok",
    "lemma": "dagbok",
    "article": "en",
@@ -2820,7 +2291,7 @@
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.emigrera.audio"
+   "audioId": "sv.a2.vocab.vittne.audio"
   },
   {
    "id": "sv.a2.vocab.milstolpe",
@@ -2983,26 +2454,6 @@
    "audioId": "sv.a2.vocab.tvilling.audio"
   },
   {
-   "id": "sv.a2.vocab.barnbarn",
-   "lemma": "barnbarn",
-   "article": "ett",
-   "plural": "barnbarn",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حفيد",
-    "en": "grandchild"
-   },
-   "conceptId": "c.a2.grandchild",
-   "sentenceIds": [
-    "sv.a2.sent.u01_25"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.barnbarn.audio"
-  },
-  {
    "id": "sv.a2.vocab.klasskamrat",
    "lemma": "klasskamrat",
    "article": "en",
@@ -3139,26 +2590,6 @@
    "audioId": "sv.a2.vocab.aterkomst.audio"
   },
   {
-   "id": "sv.a2.vocab.stanna",
-   "lemma": "stanna",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقعد",
-    "en": "to stay"
-   },
-   "conceptId": "c.a2.stay",
-   "sentenceIds": [
-    "sv.a2.sent.u01_36"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.stanna.audio"
-  },
-  {
    "id": "sv.a2.vocab.oenskan",
    "lemma": "önskan",
    "article": "en",
@@ -3219,42 +2650,6 @@
    "audioId": "sv.a2.vocab.moejlighet.audio"
   },
   {
-   "id": "sv.a2.vocab.bestaemma",
-   "lemma": "bestämma",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقرر",
-    "en": "to decide"
-   },
-   "conceptId": "c.a2.decide",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.bestaemma.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ga_i_pension",
-   "lemma": "gå i pension",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يتقاعد",
-    "en": "to retire"
-   },
-   "conceptId": "c.a2.retire",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ga_i_pension.audio"
-  },
-  {
    "id": "sv.a2.vocab.aldras",
    "lemma": "åldras",
    "article": null,
@@ -3313,46 +2708,6 @@
    "audioId": "sv.a2.vocab.termin.audio"
   },
   {
-   "id": "sv.a2.vocab.bibliotek",
-   "lemma": "bibliotek",
-   "article": "ett",
-   "plural": "bibliotek",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مكتبة",
-    "en": "library"
-   },
-   "conceptId": "c.a2.library",
-   "sentenceIds": [
-    "sv.a2.sent.u01_11"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.bibliotek.audio"
-  },
-  {
-   "id": "sv.a2.vocab.traeffa",
-   "lemma": "träffa",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقابل",
-    "en": "to meet"
-   },
-   "conceptId": "c.a2.meet",
-   "sentenceIds": [
-    "sv.a2.sent.u02_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.traeffa.audio"
-  },
-  {
    "id": "sv.a2.vocab.aelska",
    "lemma": "älska",
    "article": null,
@@ -3369,26 +2724,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.aelska.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hjaelpa",
-   "lemma": "hjälpa",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يساعد",
-    "en": "to help"
-   },
-   "conceptId": "c.a2.help",
-   "sentenceIds": [
-    "sv.a2.sent.u02_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.hjaelpa.audio"
   },
   {
    "id": "sv.a2.vocab.tycka_om",
@@ -3409,26 +2744,6 @@
    "audioId": "sv.a2.vocab.tycka_om.audio"
   },
   {
-   "id": "sv.a2.vocab.fest",
-   "lemma": "fest",
-   "article": "en",
-   "plural": "fester",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حفلة",
-    "en": "party"
-   },
-   "conceptId": "c.a2.party",
-   "sentenceIds": [
-    "sv.a2.sent.u02_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.fest.audio"
-  },
-  {
    "id": "sv.a2.vocab.foerhallande",
    "lemma": "förhållande",
    "article": "ett",
@@ -3447,26 +2762,6 @@
    "audioId": "sv.a2.vocab.foerhallande.audio"
   },
   {
-   "id": "sv.a2.vocab.granne",
-   "lemma": "granne",
-   "article": "en",
-   "plural": "grannar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جار",
-    "en": "neighbour"
-   },
-   "conceptId": "c.a2.neighbour",
-   "sentenceIds": [
-    "sv.a2.sent.u02_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.granne.audio"
-  },
-  {
    "id": "sv.a2.vocab.flickvaen",
    "lemma": "flickvän",
    "article": "en",
@@ -3483,26 +2778,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.flickvaen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tillsammans",
-   "lemma": "tillsammans",
-   "article": null,
-   "plural": null,
-   "pos": "adverb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مع بعض",
-    "en": "together"
-   },
-   "conceptId": "c.a2.together",
-   "sentenceIds": [
-    "sv.a2.sent.u02_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tillsammans.audio"
   },
   {
    "id": "sv.a2.vocab.braka",
@@ -3541,24 +2816,6 @@
    "audioId": "sv.a2.vocab.komma_ihag.audio"
   },
   {
-   "id": "sv.a2.vocab.bjuda_in",
-   "lemma": "bjuda in",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يعزم",
-    "en": "to invite"
-   },
-   "conceptId": "c.a2.invite",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.bjuda_in.audio"
-  },
-  {
    "id": "sv.a2.vocab.klaeder",
    "lemma": "kläder",
    "article": null,
@@ -3575,24 +2832,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.klaeder.audio"
-  },
-  {
-   "id": "sv.a2.vocab.par_byxor",
-   "lemma": "par byxor",
-   "article": "ett",
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "بنطلون",
-    "en": "trousers"
-   },
-   "conceptId": "c.a2.trousers",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.par_byxor.audio"
   },
   {
    "id": "sv.a2.vocab.klaenning",
@@ -3631,64 +2870,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.sko.audio"
-  },
-  {
-   "id": "sv.a2.vocab.jacka",
-   "lemma": "jacka",
-   "article": "en",
-   "plural": "jackor",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جاكيت",
-    "en": "jacket"
-   },
-   "conceptId": "c.a2.jacket",
-   "sentenceIds": [
-    "sv.a2.sent.u03_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.jacka.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ha_pa_sig",
-   "lemma": "ha på sig",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يلبس",
-    "en": "to wear"
-   },
-   "conceptId": "c.a2.wear",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ha_pa_sig.audio"
-  },
-  {
-   "id": "sv.a2.vocab.prova",
-   "lemma": "prova",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يقيس",
-    "en": "to try on"
-   },
-   "conceptId": "c.a2.try_on",
-   "sentenceIds": [
-    "sv.a2.sent.u03_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.prova.audio"
   },
   {
    "id": "sv.a2.vocab.faerg",
@@ -3769,64 +2950,6 @@
    "audioId": "sv.a2.vocab.svart.audio"
   },
   {
-   "id": "sv.a2.vocab.storlek",
-   "lemma": "storlek",
-   "article": "en",
-   "plural": "storlekar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقاس",
-    "en": "size"
-   },
-   "conceptId": "c.a2.size",
-   "sentenceIds": [
-    "sv.a2.sent.u03_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.storlek.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hyra",
-   "lemma": "hyra",
-   "article": "en",
-   "plural": "hyror",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "إيجار",
-    "en": "rent"
-   },
-   "conceptId": "c.a2.rent",
-   "sentenceIds": [
-    "sv.a2.sent.u04_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.hyra.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hyra_2",
-   "lemma": "hyra",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يأجّر",
-    "en": "to rent"
-   },
-   "conceptId": "c.a2.rent_v",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.hyra_2.audio"
-  },
-  {
    "id": "sv.a2.vocab.moebler",
    "lemma": "möbler",
    "article": null,
@@ -3843,65 +2966,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.moebler.audio"
-  },
-  {
-   "id": "sv.a2.vocab.vaegg",
-   "lemma": "vägg",
-   "article": "en",
-   "plural": "väggar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حيطة",
-    "en": "wall"
-   },
-   "conceptId": "c.a2.wall",
-   "sentenceIds": [
-    "sv.a2.sent.u04_02",
-    "sv.a2.sent.u04_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.vaegg.audio"
-  },
-  {
-   "id": "sv.a2.vocab.golv",
-   "lemma": "golv",
-   "article": "ett",
-   "plural": "golv",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أرضية",
-    "en": "floor"
-   },
-   "conceptId": "c.a2.floor",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.golv.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hylla",
-   "lemma": "hylla",
-   "article": "en",
-   "plural": "hyllor",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "رف",
-    "en": "shelf"
-   },
-   "conceptId": "c.a2.shelf",
-   "sentenceIds": [
-    "sv.a2.sent.u04_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.hylla.audio"
   },
   {
    "id": "sv.a2.vocab.tavla",
@@ -4020,154 +3084,6 @@
    "audioId": "sv.a2.vocab.omrade.audio"
   },
   {
-   "id": "sv.a2.vocab.moete",
-   "lemma": "möte",
-   "article": "ett",
-   "plural": "möten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "اجتماع",
-    "en": "meeting"
-   },
-   "conceptId": "c.a2.meeting",
-   "sentenceIds": [
-    "sv.a2.sent.u05_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.moete.audio"
-  },
-  {
-   "id": "sv.a2.vocab.foeretag",
-   "lemma": "företag",
-   "article": "ett",
-   "plural": "företag",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شركة",
-    "en": "company"
-   },
-   "conceptId": "c.a2.company",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.foeretag.audio"
-  },
-  {
-   "id": "sv.a2.vocab.loen",
-   "lemma": "lön",
-   "article": "en",
-   "plural": "löner",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مرتب",
-    "en": "salary"
-   },
-   "conceptId": "c.a2.salary",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.loen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tid",
-   "lemma": "tid",
-   "article": "en",
-   "plural": "tider",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ميعاد",
-    "en": "appointment"
-   },
-   "conceptId": "c.a2.appointment",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tid.audio"
-  },
-  {
-   "id": "sv.a2.vocab.uppgift",
-   "lemma": "uppgift",
-   "article": "en",
-   "plural": "uppgifter",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مهمة",
-    "en": "task"
-   },
-   "conceptId": "c.a2.task",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.uppgift.audio"
-  },
-  {
-   "id": "sv.a2.vocab.dator",
-   "lemma": "dator",
-   "article": "en",
-   "plural": "datorer",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "كمبيوتر",
-    "en": "computer"
-   },
-   "conceptId": "c.a2.computer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.dator.audio"
-  },
-  {
-   "id": "sv.a2.vocab.mejl",
-   "lemma": "mejl",
-   "article": "ett",
-   "plural": "mejl",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "إيميل",
-    "en": "email"
-   },
-   "conceptId": "c.a2.email",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.mejl.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tjaena",
-   "lemma": "tjäna",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يكسب",
-    "en": "to earn"
-   },
-   "conceptId": "c.a2.earn",
-   "sentenceIds": [
-    "sv.a2.sent.u05_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tjaena.audio"
-  },
-  {
    "id": "sv.a2.vocab.eftersom",
    "lemma": "eftersom",
    "article": null,
@@ -4206,126 +3122,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.att.audio"
-  },
-  {
-   "id": "sv.a2.vocab.upptagen",
-   "lemma": "upptagen",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مشغول",
-    "en": "busy"
-   },
-   "conceptId": "c.a2.busy",
-   "sentenceIds": [
-    "sv.a2.sent.u05_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.upptagen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.intressant",
-   "lemma": "intressant",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتع، مثير للاهتمام",
-    "en": "interesting"
-   },
-   "conceptId": "c.a2.interesting",
-   "sentenceIds": [
-    "sv.a2.sent.u05_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.intressant.audio"
-  },
-  {
-   "id": "sv.a2.vocab.mobil",
-   "lemma": "mobil",
-   "article": "en",
-   "plural": "mobiler",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "موبايل",
-    "en": "mobile phone"
-   },
-   "conceptId": "c.a2.phone",
-   "sentenceIds": [
-    "sv.a2.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.mobil.audio"
-  },
-  {
-   "id": "sv.a2.vocab.internet",
-   "lemma": "internet",
-   "article": null,
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "إنترنت",
-    "en": "internet"
-   },
-   "conceptId": "c.a2.internet",
-   "sentenceIds": [
-    "sv.a2.sent.u06_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.internet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.meddelande",
-   "lemma": "meddelande",
-   "article": "ett",
-   "plural": "meddelanden",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "رسالة",
-    "en": "message"
-   },
-   "conceptId": "c.a2.message",
-   "sentenceIds": [
-    "sv.a2.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.meddelande.audio"
-  },
-  {
-   "id": "sv.a2.vocab.skicka",
-   "lemma": "skicka",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يبعت",
-    "en": "to send"
-   },
-   "conceptId": "c.a2.send",
-   "sentenceIds": [
-    "sv.a2.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.skicka.audio"
   },
   {
    "id": "sv.a2.vocab.ladda_ner",
@@ -4382,62 +3178,6 @@
    "audioId": "sv.a2.vocab.loesenord.audio"
   },
   {
-   "id": "sv.a2.vocab.tidning",
-   "lemma": "tidning",
-   "article": "en",
-   "plural": "tidningar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جرنال",
-    "en": "newspaper"
-   },
-   "conceptId": "c.a2.newspaper",
-   "sentenceIds": [
-    "sv.a2.sent.u06_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tidning.audio"
-  },
-  {
-   "id": "sv.a2.vocab.snabb",
-   "lemma": "snabb",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سريع",
-    "en": "fast"
-   },
-   "conceptId": "c.a2.fast",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.snabb.audio"
-  },
-  {
-   "id": "sv.a2.vocab.baettre",
-   "lemma": "bättre",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أحسن",
-    "en": "better"
-   },
-   "conceptId": "c.a2.better",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.baettre.audio"
-  },
-  {
    "id": "sv.a2.vocab.om",
    "lemma": "om",
    "article": null,
@@ -4458,44 +3198,6 @@
    "audioId": "sv.a2.vocab.om.audio"
   },
   {
-   "id": "sv.a2.vocab.sport",
-   "lemma": "sport",
-   "article": "en",
-   "plural": "sporter",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "رياضة",
-    "en": "sport"
-   },
-   "conceptId": "c.a2.sport",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.sport.audio"
-  },
-  {
-   "id": "sv.a2.vocab.springa",
-   "lemma": "springa",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يجري",
-    "en": "to run"
-   },
-   "conceptId": "c.a2.run",
-   "sentenceIds": [
-    "sv.a2.sent.u07_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.springa.audio"
-  },
-  {
    "id": "sv.a2.vocab.gym",
    "lemma": "gym",
    "article": "ett",
@@ -4512,100 +3214,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.gym.audio"
-  },
-  {
-   "id": "sv.a2.vocab.troett",
-   "lemma": "trött",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "تعبان",
-    "en": "tired"
-   },
-   "conceptId": "c.a2.tired",
-   "sentenceIds": [
-    "sv.a2.sent.u07_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.troett.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ma",
-   "lemma": "må",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحس",
-    "en": "to feel"
-   },
-   "conceptId": "c.a2.feel",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.ma.audio"
-  },
-  {
-   "id": "sv.a2.vocab.vila",
-   "lemma": "vila",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يرتاح",
-    "en": "to rest"
-   },
-   "conceptId": "c.a2.rest",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.vila.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tvaetta",
-   "lemma": "tvätta",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يغسل",
-    "en": "to wash"
-   },
-   "conceptId": "c.a2.wash",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tvaetta.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tand",
-   "lemma": "tand",
-   "article": "en",
-   "plural": "tänder",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سنة (ضرس)",
-    "en": "tooth"
-   },
-   "conceptId": "c.a2.teeth",
-   "sentenceIds": [
-    "sv.a2.sent.u07_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tand.audio"
   },
   {
    "id": "sv.a2.vocab.kost",
@@ -4682,178 +3290,6 @@
    "audioId": "sv.a2.vocab.tillraeckligt.audio"
   },
   {
-   "id": "sv.a2.vocab.boka",
-   "lemma": "boka",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحجز",
-    "en": "to book"
-   },
-   "conceptId": "c.a2.room_book",
-   "sentenceIds": [
-    "sv.a2.sent.u08_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.boka.audio"
-  },
-  {
-   "id": "sv.a2.vocab.strand",
-   "lemma": "strand",
-   "article": "en",
-   "plural": "stränder",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شط",
-    "en": "beach"
-   },
-   "conceptId": "c.a2.beach",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.strand.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hav",
-   "lemma": "hav",
-   "article": "ett",
-   "plural": "hav",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "بحر",
-    "en": "sea"
-   },
-   "conceptId": "c.a2.sea",
-   "sentenceIds": [
-    "sv.a2.sent.u08_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.hav.audio"
-  },
-  {
-   "id": "sv.a2.vocab.berg",
-   "lemma": "berg",
-   "article": "ett",
-   "plural": "berg",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جبل",
-    "en": "mountain"
-   },
-   "conceptId": "c.a2.mountain",
-   "sentenceIds": [
-    "sv.a2.sent.u08_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.berg.audio"
-  },
-  {
-   "id": "sv.a2.vocab.vaeder",
-   "lemma": "väder",
-   "article": "ett",
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الجو",
-    "en": "weather"
-   },
-   "conceptId": "c.a2.weather",
-   "sentenceIds": [
-    "sv.a2.sent.u08_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.vaeder.audio"
-  },
-  {
-   "id": "sv.a2.vocab.sol",
-   "lemma": "sol",
-   "article": "en",
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شمس",
-    "en": "sun"
-   },
-   "conceptId": "c.a2.sun",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.sol.audio"
-  },
-  {
-   "id": "sv.a2.vocab.regn",
-   "lemma": "regn",
-   "article": "ett",
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مطر",
-    "en": "rain"
-   },
-   "conceptId": "c.a2.rain",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.regn.audio"
-  },
-  {
-   "id": "sv.a2.vocab.pass",
-   "lemma": "pass",
-   "article": "ett",
-   "plural": "pass",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "باسبور",
-    "en": "passport"
-   },
-   "conceptId": "c.a2.passport",
-   "sentenceIds": [
-    "sv.a2.sent.u08_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.pass.audio"
-  },
-  {
-   "id": "sv.a2.vocab.utomlands",
-   "lemma": "utomlands",
-   "article": null,
-   "plural": null,
-   "pos": "adverb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "برة البلد",
-    "en": "abroad"
-   },
-   "conceptId": "c.a2.abroad",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.utomlands.audio"
-  },
-  {
    "id": "sv.a2.vocab.under",
    "lemma": "under",
    "article": null,
@@ -4874,136 +3310,6 @@
    "audioId": "sv.a2.vocab.under.audio"
   },
   {
-   "id": "sv.a2.vocab.sevaerdhet",
-   "lemma": "sevärdhet",
-   "article": "en",
-   "plural": "sevärdheter",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "معلم سياحي",
-    "en": "sight, place of interest"
-   },
-   "conceptId": "c.a2.sightseeing",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.sevaerdhet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.recept",
-   "lemma": "recept",
-   "article": "ett",
-   "plural": "recept",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "وصفة",
-    "en": "recipe"
-   },
-   "conceptId": "c.a2.recipe",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.recept.audio"
-  },
-  {
-   "id": "sv.a2.vocab.kyckling",
-   "lemma": "kyckling",
-   "article": "en",
-   "plural": "kycklingar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "فراخ",
-    "en": "chicken"
-   },
-   "conceptId": "c.a2.chicken",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.kyckling.audio"
-  },
-  {
-   "id": "sv.a2.vocab.salt",
-   "lemma": "salt",
-   "article": null,
-   "plural": null,
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ملح",
-    "en": "salt"
-   },
-   "conceptId": "c.a2.salt",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.salt.audio"
-  },
-  {
-   "id": "sv.a2.vocab.stark",
-   "lemma": "stark",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حراق",
-    "en": "spicy, hot"
-   },
-   "conceptId": "c.a2.spicy",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.stark.audio"
-  },
-  {
-   "id": "sv.a2.vocab.soet",
-   "lemma": "söt",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسكّر، حلو",
-    "en": "sweet"
-   },
-   "conceptId": "c.a2.sweet",
-   "sentenceIds": [
-    "sv.a2.sent.u09_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.soet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.smaka",
-   "lemma": "smaka",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طعمه",
-    "en": "to taste"
-   },
-   "conceptId": "c.a2.taste",
-   "sentenceIds": [
-    "sv.a2.sent.u09_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.smaka.audio"
-  },
-  {
    "id": "sv.a2.vocab.skaera",
    "lemma": "skära",
    "article": null,
@@ -5020,44 +3326,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.skaera.audio"
-  },
-  {
-   "id": "sv.a2.vocab.restaurang",
-   "lemma": "restaurang",
-   "article": "en",
-   "plural": "restauranger",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مطعم",
-    "en": "restaurant"
-   },
-   "conceptId": "c.a2.restaurant",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.restaurang.audio"
-  },
-  {
-   "id": "sv.a2.vocab.nota",
-   "lemma": "nota",
-   "article": "en",
-   "plural": "notor",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الحساب",
-    "en": "bill"
-   },
-   "conceptId": "c.a2.bill",
-   "sentenceIds": [
-    "sv.a2.sent.u09_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.nota.audio"
   },
   {
    "id": "sv.a2.vocab.nagot",
@@ -5175,24 +3443,6 @@
    "audioId": "sv.a2.vocab.uppehallstillstand.audio"
   },
   {
-   "id": "sv.a2.vocab.adress",
-   "lemma": "adress",
-   "article": "en",
-   "plural": "adresser",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "عنوان",
-    "en": "address"
-   },
-   "conceptId": "c.a2.address",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.adress.audio"
-  },
-  {
    "id": "sv.a2.vocab.dokument",
    "lemma": "dokument",
    "article": "ett",
@@ -5211,142 +3461,6 @@
    "audioId": "sv.a2.vocab.dokument.audio"
   },
   {
-   "id": "sv.a2.vocab.vaenta",
-   "lemma": "vänta",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يستنى",
-    "en": "to wait"
-   },
-   "conceptId": "c.a2.wait",
-   "sentenceIds": [
-    "sv.a2.sent.u10_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.vaenta.audio"
-  },
-  {
-   "id": "sv.a2.vocab.fraga",
-   "lemma": "fråga",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يسأل",
-    "en": "to ask"
-   },
-   "conceptId": "c.a2.question_ask",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.fraga.audio"
-  },
-  {
-   "id": "sv.a2.vocab.oeppen",
-   "lemma": "öppen",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مفتوح",
-    "en": "open"
-   },
-   "conceptId": "c.a2.open_adj",
-   "sentenceIds": [
-    "sv.a2.sent.u10_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.oeppen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.staengd",
-   "lemma": "stängd",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقفول",
-    "en": "closed"
-   },
-   "conceptId": "c.a2.closed",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.staengd.audio"
-  },
-  {
-   "id": "sv.a2.vocab.foedelsedag",
-   "lemma": "födelsedag",
-   "article": "en",
-   "plural": "födelsedagar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "عيد ميلاد",
-    "en": "birthday"
-   },
-   "conceptId": "c.a2.birthday",
-   "sentenceIds": [
-    "sv.a2.sent.u11_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.foedelsedag.audio"
-  },
-  {
-   "id": "sv.a2.vocab.fira",
-   "lemma": "fira",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحتفل",
-    "en": "to celebrate"
-   },
-   "conceptId": "c.a2.celebrate",
-   "sentenceIds": [
-    "sv.a2.sent.u11_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.fira.audio"
-  },
-  {
-   "id": "sv.a2.vocab.present",
-   "lemma": "present",
-   "article": "en",
-   "plural": "presenter",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "هدية",
-    "en": "present, gift"
-   },
-   "conceptId": "c.a2.present",
-   "sentenceIds": [
-    "sv.a2.sent.u11_04"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.present.audio"
-  },
-  {
    "id": "sv.a2.vocab.gratulera",
    "lemma": "gratulera",
    "article": null,
@@ -5363,26 +3477,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.gratulera.audio"
-  },
-  {
-   "id": "sv.a2.vocab.broellop",
-   "lemma": "bröllop",
-   "article": "ett",
-   "plural": "bröllop",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "فرح",
-    "en": "wedding"
-   },
-   "conceptId": "c.a2.wedding",
-   "sentenceIds": [
-    "sv.a2.sent.u11_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.broellop.audio"
   },
   {
    "id": "sv.a2.vocab.tradition",
@@ -5423,24 +3517,6 @@
    "audioId": "sv.a2.vocab.gaest.audio"
   },
   {
-   "id": "sv.a2.vocab.tarta",
-   "lemma": "tårta",
-   "article": "en",
-   "plural": "tårtor",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "تورتة، كيكة",
-    "en": "cake"
-   },
-   "conceptId": "c.a2.cake",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tarta.audio"
-  },
-  {
    "id": "sv.a2.vocab.datum",
    "lemma": "datum",
    "article": "ett",
@@ -5457,24 +3533,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.datum.audio"
-  },
-  {
-   "id": "sv.a2.vocab.foersta",
-   "lemma": "första",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أول",
-    "en": "first"
-   },
-   "conceptId": "c.a2.first",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.foersta.audio"
   }
  ],
  "sentences": [
@@ -5703,7 +3761,8 @@
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "needsReview": false
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u01_19.audio"
   },
   {
    "id": "sv.a2.sent.u01_20",
@@ -5715,7 +3774,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_19.audio"
+   "audioId": "sv.a2.sent.u01_20.audio"
   },
   {
    "id": "sv.a2.sent.u01_21",
@@ -5727,7 +3786,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_20.audio"
+   "audioId": "sv.a2.sent.u01_21.audio"
   },
   {
    "id": "sv.a2.sent.u01_22",
@@ -5739,7 +3798,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_21.audio"
+   "audioId": "sv.a2.sent.u01_22.audio"
   },
   {
    "id": "sv.a2.sent.u01_23",
@@ -5751,7 +3810,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_22.audio"
+   "audioId": "sv.a2.sent.u01_23.audio"
   },
   {
    "id": "sv.a2.sent.u01_24",
@@ -5763,7 +3822,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_23.audio"
+   "audioId": "sv.a2.sent.u01_24.audio"
   },
   {
    "id": "sv.a2.sent.u01_25",
@@ -5775,7 +3834,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_24.audio"
+   "audioId": "sv.a2.sent.u01_25.audio"
   },
   {
    "id": "sv.a2.sent.u01_26",
@@ -5787,7 +3846,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_25.audio"
+   "audioId": "sv.a2.sent.u01_26.audio"
   },
   {
    "id": "sv.a2.sent.u01_27",
@@ -5799,7 +3858,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_26.audio"
+   "audioId": "sv.a2.sent.u01_27.audio"
   },
   {
    "id": "sv.a2.sent.u01_28",
@@ -5811,7 +3870,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_27.audio"
+   "audioId": "sv.a2.sent.u01_28.audio"
   },
   {
    "id": "sv.a2.sent.u01_29",
@@ -5823,7 +3882,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_28.audio"
+   "audioId": "sv.a2.sent.u01_29.audio"
   },
   {
    "id": "sv.a2.sent.u01_30",
@@ -5835,7 +3894,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_29.audio"
+   "audioId": "sv.a2.sent.u01_30.audio"
   },
   {
    "id": "sv.a2.sent.u01_31",
@@ -5847,7 +3906,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_30.audio"
+   "audioId": "sv.a2.sent.u01_31.audio"
   },
   {
    "id": "sv.a2.sent.u01_32",
@@ -5859,7 +3918,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_31.audio"
+   "audioId": "sv.a2.sent.u01_32.audio"
   },
   {
    "id": "sv.a2.sent.u01_33",
@@ -5871,7 +3930,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_32.audio"
+   "audioId": "sv.a2.sent.u01_33.audio"
   },
   {
    "id": "sv.a2.sent.u01_34",
@@ -5883,7 +3942,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_33.audio"
+   "audioId": "sv.a2.sent.u01_34.audio"
   },
   {
    "id": "sv.a2.sent.u01_35",
@@ -5895,7 +3954,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_34.audio"
+   "audioId": "sv.a2.sent.u01_35.audio"
   },
   {
    "id": "sv.a2.sent.u01_36",
@@ -5907,7 +3966,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_35.audio"
+   "audioId": "sv.a2.sent.u01_36.audio"
   },
   {
    "id": "sv.a2.sent.u01_37",
@@ -5919,7 +3978,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_36.audio"
+   "audioId": "sv.a2.sent.u01_37.audio"
   },
   {
    "id": "sv.a2.sent.u01_38",
@@ -5931,7 +3990,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_37.audio"
+   "audioId": "sv.a2.sent.u01_38.audio"
   },
   {
    "id": "sv.a2.sent.u01_39",
@@ -5943,7 +4002,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_38.audio"
+   "audioId": "sv.a2.sent.u01_39.audio"
   },
   {
    "id": "sv.a2.sent.u01_40",
@@ -5955,7 +4014,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_39.audio"
+   "audioId": "sv.a2.sent.u01_40.audio"
   },
   {
    "id": "sv.a2.sent.u01_41",
@@ -5967,7 +4026,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_40.audio"
+   "audioId": "sv.a2.sent.u01_41.audio"
   },
   {
    "id": "sv.a2.sent.u01_42",
@@ -5979,7 +4038,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_41.audio"
+   "audioId": "sv.a2.sent.u01_42.audio"
   },
   {
    "id": "sv.a2.sent.u01_43",
@@ -5991,7 +4050,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_42.audio"
+   "audioId": "sv.a2.sent.u01_43.audio"
   },
   {
    "id": "sv.a2.sent.u01_44",
@@ -6003,7 +4062,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_43.audio"
+   "audioId": "sv.a2.sent.u01_44.audio"
   },
   {
    "id": "sv.a2.sent.u01_45",
@@ -6015,7 +4074,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_44.audio"
+   "audioId": "sv.a2.sent.u01_45.audio"
   },
   {
    "id": "sv.a2.sent.u02_01",
@@ -7119,10 +5178,7 @@
     "ar": "اتولدت في قرية صغيرة في الصعيد. وأنا صغير كنت عايش عند جدي وجدتي؛ وأهلي كان عندهم محل صغير هناك. لما بقيت 18 سنة عزّلت المدينة ودرست صيدلة. الدراسة كانت صعبة: امتحانات كتير، وفلوس قليلة، ونوم قليل. بعد الدراسة اشتغلت في مستشفى. من خمس سنين اتجوزت، والنهاردة عندي طفلين. ولما أبصّ ورا، القرية لسه بيتي."
    },
    "glossary": [
-    "sv.a2.vocab.by",
     "sv.a2.vocab.foedas",
-    "sv.a2.vocab.studera",
-    "sv.a2.vocab.gifta_sig",
     "sv.a2.vocab.barndom"
    ],
    "questions": [
@@ -7270,7 +5326,7 @@
  "exercises": [
   {
    "id": "sv.a2.gram.u01.ex01",
-   "lessonId": "sv.a2.u01.l03",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "När jag ___ barn flyttade vi. (vara)",
@@ -7281,7 +5337,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex02",
-   "lessonId": "sv.a2.u01.l03",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "För två år ___ åkte jag till Tyskland.",
@@ -7292,7 +5348,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex03",
-   "lessonId": "sv.a2.u01.l03",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "Mina föräldrar ___ sig 1990. (gifta)",
@@ -7303,7 +5359,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex04",
-   "lessonId": "sv.a2.u01.l03",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "Jag ___ i Kairo. (födas)",
@@ -7314,18 +5370,18 @@
   },
   {
    "id": "sv.a2.u01.cloze.01",
-   "lessonId": "sv.a2.u01.l06",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
-   "prompt": "Som elev fick jag alltid bra ____.",
-   "answer": "betyg",
-   "base": "betyg",
+   "prompt": "Som ____ fick jag alltid bra betyg.",
+   "answer": "elev",
+   "base": "elev",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
    "id": "sv.a2.u01.cloze.02",
-   "lessonId": "sv.a2.u01.l06",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
    "prompt": "Min första skoldag var jag mycket ____.",
@@ -7336,7 +5392,7 @@
   },
   {
    "id": "sv.a2.u01.cloze.03",
-   "lessonId": "sv.a2.u01.l06",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
    "prompt": "En professor hjälpte mig att få ett ____.",
@@ -7390,39 +5446,6 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a2.u02.cloze.01",
-   "lessonId": "sv.a2.u02.l05",
-   "unitId": "sv.a2.u02",
-   "type": "cloze",
-   "prompt": "Jag träffade min vän på en ____.",
-   "answer": "fest",
-   "base": "fest",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u02.cloze.02",
-   "lessonId": "sv.a2.u02.l05",
-   "unitId": "sv.a2.u02",
-   "type": "cloze",
-   "prompt": "Kan du ____ mig?",
-   "answer": "hjälpa",
-   "base": "hjälpa",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u02.cloze.03",
-   "lessonId": "sv.a2.u02.l05",
-   "unitId": "sv.a2.u02",
-   "type": "cloze",
-   "prompt": "Jag kommer ihåg vår första semester ____.",
-   "answer": "tillsammans",
-   "base": "tillsammans",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "sv.a2.gram.u03.ex01",
    "lessonId": "sv.a2.u03.l03",
    "unitId": "sv.a2.u03",
@@ -7471,31 +5494,9 @@
    "lessonId": "sv.a2.u03.l05",
    "unitId": "sv.a2.u03",
    "type": "cloze",
-   "prompt": "Jag har på mig en blå ____.",
-   "answer": "jacka",
-   "base": "jacka",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u03.cloze.02",
-   "lessonId": "sv.a2.u03.l05",
-   "unitId": "sv.a2.u03",
-   "type": "cloze",
-   "prompt": "Kan jag ____ de svarta byxorna?",
-   "answer": "prova",
-   "base": "prova",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u03.cloze.03",
-   "lessonId": "sv.a2.u03.l05",
-   "unitId": "sv.a2.u03",
-   "type": "cloze",
-   "prompt": "Vilken ____ behöver ni?",
-   "answer": "storlek",
-   "base": "storlek",
+   "prompt": "Jag har på mig en ____ jacka.",
+   "answer": "blå",
+   "base": "blå",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -7621,28 +5622,6 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a2.u05.cloze.03",
-   "lessonId": "sv.a2.u05.l05",
-   "unitId": "sv.a2.u05",
-   "type": "cloze",
-   "prompt": "Jag skulle vilja ____ mer.",
-   "answer": "tjäna",
-   "base": "tjäna",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u05.cloze.04",
-   "lessonId": "sv.a2.u05.l05",
-   "unitId": "sv.a2.u05",
-   "type": "cloze",
-   "prompt": "I dag är jag mycket ____.",
-   "answer": "upptagen",
-   "base": "upptagen",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "sv.a2.gram.u06.ex01",
    "lessonId": "sv.a2.u06.l03",
    "unitId": "sv.a2.u06",
@@ -7683,39 +5662,6 @@
    "prompt": "Min mobil är bättre ___ din.",
    "answer": "än",
    "base": "än",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u06.cloze.01",
-   "lessonId": "sv.a2.u06.l05",
-   "unitId": "sv.a2.u06",
-   "type": "cloze",
-   "prompt": "Min nya ____ är snabbare än den gamla.",
-   "answer": "mobil",
-   "base": "mobil",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u06.cloze.02",
-   "lessonId": "sv.a2.u06.l05",
-   "unitId": "sv.a2.u06",
-   "type": "cloze",
-   "prompt": "Om jag har tid skickar jag ett ____ till dig.",
-   "answer": "meddelande",
-   "base": "meddelande",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u06.cloze.03",
-   "lessonId": "sv.a2.u06.l05",
-   "unitId": "sv.a2.u06",
-   "type": "cloze",
-   "prompt": "Jag läser tidningen på ____.",
-   "answer": "internet",
-   "base": "internet",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -7765,17 +5711,6 @@
   },
   {
    "id": "sv.a2.u07.cloze.01",
-   "lessonId": "sv.a2.u07.l05",
-   "unitId": "sv.a2.u07",
-   "type": "cloze",
-   "prompt": "Jag känner mig ____ i dag.",
-   "answer": "trött",
-   "base": "trött",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u07.cloze.02",
    "lessonId": "sv.a2.u07.l05",
    "unitId": "sv.a2.u07",
    "type": "cloze",
@@ -7837,17 +5772,6 @@
    "prompt": "____ semestern var vädret fint.",
    "answer": "Under",
    "base": "under",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u08.cloze.02",
-   "lessonId": "sv.a2.u08.l05",
-   "unitId": "sv.a2.u08",
-   "type": "cloze",
-   "prompt": "Min systers ____ ligger i väskan.",
-   "answer": "pass",
-   "base": "pass",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -7951,28 +5875,6 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.a2.u10.cloze.01",
-   "lessonId": "sv.a2.u10.l05",
-   "unitId": "sv.a2.u10",
-   "type": "cloze",
-   "prompt": "Kan ni säga mig om myndigheten är ____?",
-   "answer": "öppen",
-   "base": "öppen",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u10.cloze.02",
-   "lessonId": "sv.a2.u10.l05",
-   "unitId": "sv.a2.u10",
-   "type": "cloze",
-   "prompt": "Jag vet inte var jag måste ____.",
-   "answer": "vänta",
-   "base": "vänta",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "sv.a2.gram.u11.ex01",
    "lessonId": "sv.a2.u11.l03",
    "unitId": "sv.a2.u11",
@@ -8013,17 +5915,6 @@
    "prompt": "Gästerna har ___ sig presenter.",
    "answer": "med",
    "base": "ha med sig",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.a2.u11.cloze.01",
-   "lessonId": "sv.a2.u11.l05",
-   "unitId": "sv.a2.u11",
-   "type": "cloze",
-   "prompt": "Min ____ är den tredje maj.",
-   "answer": "födelsedag",
-   "base": "födelsedag",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   }
