@@ -653,7 +653,8 @@
     "sv.b1.gram.u15.ex02",
     "sv.b1.gram.u15.ex03",
     "sv.b1.gram.u15.ex04",
-    "sv.b1.u15.cloze.01"
+    "sv.b1.u15.cloze.01",
+    "sv.b1.u15.cloze.02"
    ],
    "recycleFrom": [
     "sv.b1.u12",
@@ -774,7 +775,9 @@
     "en": "Job search and applications: words 1",
     "ar": "البحث عن شغل والتقديم: كلمات 1"
    },
-   "items": []
+   "items": [
+    "sv.b1.vocab.faerdighet"
+   ]
   },
   {
    "id": "sv.b1.u02.l02",
@@ -786,7 +789,7 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.faerdighet"
+    "sv.b1.vocab.arbetsloes"
    ]
   },
   {
@@ -832,7 +835,8 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "sv.b1.vocab.faerdighet"
+    "sv.b1.vocab.faerdighet",
+    "sv.b1.vocab.arbetsloes"
    ]
   },
   {
@@ -1776,9 +1780,9 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
+    "sv.b1.vocab.emigrera",
     "sv.b1.vocab.utlaenning",
-    "sv.b1.vocab.integration",
-    "sv.b1.vocab.hemlaengtan"
+    "sv.b1.vocab.integration"
    ]
   },
   {
@@ -1791,6 +1795,7 @@
     "ar": "العيش في الخارج: كلمات 2"
    },
    "items": [
+    "sv.b1.vocab.hemlaengtan",
     "sv.b1.vocab.kultur",
     "sv.b1.vocab.vaenja_sig_vid",
     "sv.b1.vocab.foermodligen"
@@ -1839,6 +1844,7 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
+    "sv.b1.vocab.emigrera",
     "sv.b1.vocab.utlaenning",
     "sv.b1.vocab.integration",
     "sv.b1.vocab.hemlaengtan",
@@ -1876,7 +1882,8 @@
     "sv.b1.vocab.till_beroerda",
     "sv.b1.vocab.bekraefta",
     "sv.b1.vocab.staella_in",
-    "sv.b1.vocab.anmaelan"
+    "sv.b1.vocab.anmaelan",
+    "sv.b1.vocab.tacksam"
    ]
   },
   {
@@ -1929,7 +1936,8 @@
     "sv.b1.vocab.till_beroerda",
     "sv.b1.vocab.bekraefta",
     "sv.b1.vocab.staella_in",
-    "sv.b1.vocab.anmaelan"
+    "sv.b1.vocab.anmaelan",
+    "sv.b1.vocab.tacksam"
    ]
   },
   {
@@ -1944,34 +1952,34 @@
    "items": [
     "sv.b1.vocab.klara",
     "sv.b1.vocab.faerdighet",
-    "sv.b1.vocab.dela",
-    "sv.b1.vocab.konflikt",
-    "sv.b1.vocab.spara",
-    "sv.b1.vocab.erbjudande",
-    "sv.b1.vocab.vaerdefull",
-    "sv.b1.vocab.klimat",
-    "sv.b1.vocab.skydda",
-    "sv.b1.vocab.sloesa",
-    "sv.b1.vocab.artikel",
-    "sv.b1.vocab.asikt",
-    "sv.b1.vocab.aenda",
-    "sv.b1.vocab.noedsituation",
-    "sv.b1.vocab.foer_att",
-    "sv.b1.vocab.utstaellning",
-    "sv.b1.vocab.publik",
-    "sv.b1.vocab.trafik",
-    "sv.b1.vocab.kollektivtrafik",
-    "sv.b1.vocab.politik",
-    "sv.b1.vocab.roesta",
-    "sv.b1.vocab.lag",
-    "sv.b1.vocab.ju_desto",
-    "sv.b1.vocab.arg",
-    "sv.b1.vocab.vaenta_pa",
-    "sv.b1.vocab.droemma_om",
-    "sv.b1.vocab.utveckla",
-    "sv.b1.vocab.robot",
-    "sv.b1.vocab.utvecklad",
-    "sv.b1.vocab.bade_och"
+    "sv.b1.vocab.regel",
+    "sv.b1.vocab.klaga",
+    "sv.b1.vocab.laegga_ut",
+    "sv.b1.vocab.skuld",
+    "sv.b1.vocab.byta",
+    "sv.b1.vocab.natur",
+    "sv.b1.vocab.foerorening",
+    "sv.b1.vocab.traed",
+    "sv.b1.vocab.nyheter",
+    "sv.b1.vocab.journalist",
+    "sv.b1.vocab.fast",
+    "sv.b1.vocab.patient",
+    "sv.b1.vocab.undvika",
+    "sv.b1.vocab.konst",
+    "sv.b1.vocab.konstnaer",
+    "sv.b1.vocab.innan",
+    "sv.b1.vocab.foerbindelse",
+    "sv.b1.vocab.i_staellet_foer",
+    "sv.b1.vocab.val",
+    "sv.b1.vocab.samhaelle",
+    "sv.b1.vocab.lika",
+    "sv.b1.vocab.lycklig",
+    "sv.b1.vocab.lita_pa",
+    "sv.b1.vocab.vara_raedd_foer",
+    "sv.b1.vocab.uppfinning",
+    "sv.b1.vocab.data",
+    "sv.b1.vocab.vaexande",
+    "sv.b1.vocab.taevling"
    ]
   },
   {
@@ -2064,6 +2072,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.faerdighet.audio"
+  },
+  {
+   "id": "sv.b1.vocab.arbetsloes",
+   "lemma": "arbetslös",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاطل",
+    "en": "unemployed"
+   },
+   "conceptId": "c.b1.unemployed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.arbetsloes.audio"
   },
   {
    "id": "sv.b1.vocab.rumskamrat",
@@ -3676,6 +3702,24 @@
    "audioId": "sv.b1.vocab.antingen_eller.audio"
   },
   {
+   "id": "sv.b1.vocab.emigrera",
+   "lemma": "emigrera",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهاجر",
+    "en": "to emigrate"
+   },
+   "conceptId": "c.b1.abroad_live",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.emigrera.audio"
+  },
+  {
    "id": "sv.b1.vocab.utlaenning",
    "lemma": "utlänning",
    "article": "en",
@@ -3936,6 +3980,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.anmaelan.audio"
+  },
+  {
+   "id": "sv.b1.vocab.tacksam",
+   "lemma": "tacksam",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتن",
+    "en": "grateful"
+   },
+   "conceptId": "c.b1.grateful",
+   "sentenceIds": [
+    "sv.b1.sent.u15_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.vocab.tacksam.audio"
   }
  ],
  "sentences": [
@@ -6154,6 +6218,17 @@
   },
   {
    "id": "sv.b1.u15.cloze.01",
+   "lessonId": "sv.b1.u15.l05",
+   "unitId": "sv.b1.u15",
+   "type": "cloze",
+   "prompt": "Jag vore ____ för ett snabbt svar.",
+   "answer": "tacksam",
+   "base": "tacksam",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b1.u15.cloze.02",
    "lessonId": "sv.b1.u15.l05",
    "unitId": "sv.b1.u15",
    "type": "cloze",

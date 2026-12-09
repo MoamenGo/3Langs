@@ -657,7 +657,8 @@
     "nl.b1.gram.u15.ex02",
     "nl.b1.gram.u15.ex03",
     "nl.b1.gram.u15.ex04",
-    "nl.b1.u15.cloze.01"
+    "nl.b1.u15.cloze.01",
+    "nl.b1.u15.cloze.02"
    ],
    "recycleFrom": [
     "nl.b1.u12",
@@ -778,7 +779,9 @@
     "en": "Job search and applications: words 1",
     "ar": "البحث عن شغل والتقديم: كلمات 1"
    },
-   "items": []
+   "items": [
+    "nl.b1.vocab.vaardigheid"
+   ]
   },
   {
    "id": "nl.b1.u02.l02",
@@ -790,7 +793,7 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.vaardigheid"
+    "nl.b1.vocab.werkloos"
    ]
   },
   {
@@ -836,7 +839,8 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "nl.b1.vocab.vaardigheid"
+    "nl.b1.vocab.vaardigheid",
+    "nl.b1.vocab.werkloos"
    ]
   },
   {
@@ -1780,9 +1784,9 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
+    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
-    "nl.b1.vocab.integratie",
-    "nl.b1.vocab.heimwee"
+    "nl.b1.vocab.integratie"
    ]
   },
   {
@@ -1795,6 +1799,7 @@
     "ar": "العيش في الخارج: كلمات 2"
    },
    "items": [
+    "nl.b1.vocab.heimwee",
     "nl.b1.vocab.cultuur",
     "nl.b1.vocab.wennen_aan",
     "nl.b1.vocab.waarschijnlijk"
@@ -1843,6 +1848,7 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
+    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
     "nl.b1.vocab.integratie",
     "nl.b1.vocab.heimwee",
@@ -1880,7 +1886,8 @@
     "nl.b1.vocab.geachte_heer",
     "nl.b1.vocab.bevestigen",
     "nl.b1.vocab.afzeggen",
-    "nl.b1.vocab.aanmelding"
+    "nl.b1.vocab.aanmelding",
+    "nl.b1.vocab.dankbaar"
    ]
   },
   {
@@ -1933,7 +1940,8 @@
     "nl.b1.vocab.geachte_heer",
     "nl.b1.vocab.bevestigen",
     "nl.b1.vocab.afzeggen",
-    "nl.b1.vocab.aanmelding"
+    "nl.b1.vocab.aanmelding",
+    "nl.b1.vocab.dankbaar"
    ]
   },
   {
@@ -1948,34 +1956,34 @@
    "items": [
     "nl.b1.vocab.slagen",
     "nl.b1.vocab.vaardigheid",
-    "nl.b1.vocab.delen",
-    "nl.b1.vocab.conflict",
-    "nl.b1.vocab.sparen",
-    "nl.b1.vocab.aanbieding",
-    "nl.b1.vocab.waardevol",
-    "nl.b1.vocab.klimaat",
-    "nl.b1.vocab.beschermen",
-    "nl.b1.vocab.verspillen",
-    "nl.b1.vocab.artikel",
-    "nl.b1.vocab.mening",
-    "nl.b1.vocab.toch",
-    "nl.b1.vocab.noodgeval",
-    "nl.b1.vocab.om_te",
-    "nl.b1.vocab.tentoonstelling",
-    "nl.b1.vocab.publiek",
-    "nl.b1.vocab.verkeer",
-    "nl.b1.vocab.openbaar_vervoer",
-    "nl.b1.vocab.politiek",
-    "nl.b1.vocab.stemmen",
-    "nl.b1.vocab.wet",
-    "nl.b1.vocab.hoe_hoe",
-    "nl.b1.vocab.boos",
-    "nl.b1.vocab.wachten_op",
-    "nl.b1.vocab.dromen_van",
-    "nl.b1.vocab.ontwikkelen",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.ontwikkeld",
-    "nl.b1.vocab.zowel_als"
+    "nl.b1.vocab.regel",
+    "nl.b1.vocab.klagen",
+    "nl.b1.vocab.uitgeven",
+    "nl.b1.vocab.schuld",
+    "nl.b1.vocab.ruilen",
+    "nl.b1.vocab.natuur",
+    "nl.b1.vocab.vervuiling",
+    "nl.b1.vocab.boom",
+    "nl.b1.vocab.nieuws",
+    "nl.b1.vocab.journalist",
+    "nl.b1.vocab.hoewel",
+    "nl.b1.vocab.patient",
+    "nl.b1.vocab.vermijden",
+    "nl.b1.vocab.kunst",
+    "nl.b1.vocab.kunstenaar",
+    "nl.b1.vocab.voordat",
+    "nl.b1.vocab.verbinding",
+    "nl.b1.vocab.in_plaats_van",
+    "nl.b1.vocab.verkiezing",
+    "nl.b1.vocab.samenleving",
+    "nl.b1.vocab.gelijk",
+    "nl.b1.vocab.gelukkig",
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.bang_zijn_voor",
+    "nl.b1.vocab.uitvinding",
+    "nl.b1.vocab.gegevens",
+    "nl.b1.vocab.groeiend",
+    "nl.b1.vocab.wedstrijd_competitie"
    ]
   },
   {
@@ -2066,6 +2074,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.vaardigheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.werkloos",
+   "lemma": "werkloos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاطل",
+    "en": "unemployed"
+   },
+   "conceptId": "c.b1.unemployed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.werkloos.audio"
   },
   {
    "id": "nl.b1.vocab.huisgenoot",
@@ -3670,6 +3696,24 @@
    "audioId": "nl.b1.vocab.of_of.audio"
   },
   {
+   "id": "nl.b1.vocab.emigreren",
+   "lemma": "emigreren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهاجر",
+    "en": "to emigrate"
+   },
+   "conceptId": "c.b1.abroad_live",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.emigreren.audio"
+  },
+  {
    "id": "nl.b1.vocab.buitenlander",
    "lemma": "buitenlander",
    "article": "de",
@@ -3930,6 +3974,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.aanmelding.audio"
+  },
+  {
+   "id": "nl.b1.vocab.dankbaar",
+   "lemma": "dankbaar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتن",
+    "en": "grateful"
+   },
+   "conceptId": "c.b1.grateful",
+   "sentenceIds": [
+    "nl.b1.sent.u15_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.dankbaar.audio"
   }
  ],
  "sentences": [
@@ -6163,6 +6227,17 @@
   },
   {
    "id": "nl.b1.u15.cloze.01",
+   "lessonId": "nl.b1.u15.l05",
+   "unitId": "nl.b1.u15",
+   "type": "cloze",
+   "prompt": "Ik zou u ____ zijn voor een snel antwoord.",
+   "answer": "dankbaar",
+   "base": "dankbaar",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u15.cloze.02",
    "lessonId": "nl.b1.u15.l05",
    "unitId": "nl.b1.u15",
    "type": "cloze",

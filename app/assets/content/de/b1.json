@@ -656,7 +656,8 @@
     "de.b1.gram.u15.ex02",
     "de.b1.gram.u15.ex03",
     "de.b1.gram.u15.ex04",
-    "de.b1.u15.cloze.01"
+    "de.b1.u15.cloze.01",
+    "de.b1.u15.cloze.02"
    ],
    "recycleFrom": [
     "de.b1.u12",
@@ -777,7 +778,9 @@
     "en": "Job search and applications: words 1",
     "ar": "البحث عن شغل والتقديم: كلمات 1"
    },
-   "items": []
+   "items": [
+    "de.b1.vocab.faehigkeit"
+   ]
   },
   {
    "id": "de.b1.u02.l02",
@@ -789,7 +792,7 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.faehigkeit"
+    "de.b1.vocab.arbeitslos"
    ]
   },
   {
@@ -835,7 +838,8 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "de.b1.vocab.faehigkeit"
+    "de.b1.vocab.faehigkeit",
+    "de.b1.vocab.arbeitslos"
    ]
   },
   {
@@ -1779,9 +1783,9 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
+    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
-    "de.b1.vocab.integration",
-    "de.b1.vocab.heimweh"
+    "de.b1.vocab.integration"
    ]
   },
   {
@@ -1794,6 +1798,7 @@
     "ar": "العيش في الخارج: كلمات 2"
    },
    "items": [
+    "de.b1.vocab.heimweh",
     "de.b1.vocab.kultur",
     "de.b1.vocab.sich_gewoehnen_an",
     "de.b1.vocab.wahrscheinlich"
@@ -1842,6 +1847,7 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
+    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
     "de.b1.vocab.integration",
     "de.b1.vocab.heimweh",
@@ -1879,7 +1885,8 @@
     "de.b1.vocab.sehr_geehrte_damen_und_herren",
     "de.b1.vocab.bestaetigen",
     "de.b1.vocab.absagen",
-    "de.b1.vocab.anmeldung"
+    "de.b1.vocab.anmeldung",
+    "de.b1.vocab.dankbar"
    ]
   },
   {
@@ -1932,7 +1939,8 @@
     "de.b1.vocab.sehr_geehrte_damen_und_herren",
     "de.b1.vocab.bestaetigen",
     "de.b1.vocab.absagen",
-    "de.b1.vocab.anmeldung"
+    "de.b1.vocab.anmeldung",
+    "de.b1.vocab.dankbar"
    ]
   },
   {
@@ -1947,34 +1955,34 @@
    "items": [
     "de.b1.vocab.bestehen",
     "de.b1.vocab.faehigkeit",
-    "de.b1.vocab.teilen",
-    "de.b1.vocab.konflikt",
-    "de.b1.vocab.sparen",
-    "de.b1.vocab.angebot",
-    "de.b1.vocab.wertvoll",
-    "de.b1.vocab.klima",
-    "de.b1.vocab.schuetzen",
-    "de.b1.vocab.verschwenden",
-    "de.b1.vocab.artikel",
-    "de.b1.vocab.meinung",
-    "de.b1.vocab.trotzdem",
-    "de.b1.vocab.notfall",
-    "de.b1.vocab.um_zu",
-    "de.b1.vocab.ausstellung",
-    "de.b1.vocab.publikum",
-    "de.b1.vocab.verkehr",
-    "de.b1.vocab.oeffentlichen_verkehrsmittel",
-    "de.b1.vocab.politik",
-    "de.b1.vocab.waehlen",
-    "de.b1.vocab.gesetz",
-    "de.b1.vocab.je_desto",
-    "de.b1.vocab.wuetend",
-    "de.b1.vocab.warten_auf",
-    "de.b1.vocab.traeumen_von",
-    "de.b1.vocab.entwickeln",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.entwickelt",
-    "de.b1.vocab.sowohl_als_auch"
+    "de.b1.vocab.regel",
+    "de.b1.vocab.sich_beschweren",
+    "de.b1.vocab.ausgeben",
+    "de.b1.vocab.schulden",
+    "de.b1.vocab.umtauschen",
+    "de.b1.vocab.natur",
+    "de.b1.vocab.verschmutzung",
+    "de.b1.vocab.baum",
+    "de.b1.vocab.nachrichten",
+    "de.b1.vocab.journalist",
+    "de.b1.vocab.obwohl",
+    "de.b1.vocab.patient",
+    "de.b1.vocab.vermeiden",
+    "de.b1.vocab.kunst",
+    "de.b1.vocab.kuenstler",
+    "de.b1.vocab.bevor",
+    "de.b1.vocab.verbindung",
+    "de.b1.vocab.statt",
+    "de.b1.vocab.wahl",
+    "de.b1.vocab.gesellschaft",
+    "de.b1.vocab.gleich",
+    "de.b1.vocab.gluecklich",
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.angst_haben_vor",
+    "de.b1.vocab.erfindung",
+    "de.b1.vocab.daten",
+    "de.b1.vocab.wachsend",
+    "de.b1.vocab.wettbewerb"
    ]
   },
   {
@@ -2065,6 +2073,24 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.faehigkeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.arbeitslos",
+   "lemma": "arbeitslos",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عاطل",
+    "en": "unemployed"
+   },
+   "conceptId": "c.b1.unemployed",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.arbeitslos.audio"
   },
   {
    "id": "de.b1.vocab.mitbewohner",
@@ -3665,6 +3691,24 @@
    "audioId": "de.b1.vocab.entweder_oder.audio"
   },
   {
+   "id": "de.b1.vocab.auswandern",
+   "lemma": "auswandern",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يهاجر",
+    "en": "to emigrate"
+   },
+   "conceptId": "c.b1.abroad_live",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auswandern.audio"
+  },
+  {
    "id": "de.b1.vocab.auslaender",
    "lemma": "Ausländer",
    "article": "der",
@@ -3925,6 +3969,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.anmeldung.audio"
+  },
+  {
+   "id": "de.b1.vocab.dankbar",
+   "lemma": "dankbar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ممتن",
+    "en": "grateful"
+   },
+   "conceptId": "c.b1.grateful",
+   "sentenceIds": [
+    "de.b1.sent.u15_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.dankbar.audio"
   }
  ],
  "sentences": [
@@ -6172,6 +6236,17 @@
   },
   {
    "id": "de.b1.u15.cloze.01",
+   "lessonId": "de.b1.u15.l05",
+   "unitId": "de.b1.u15",
+   "type": "cloze",
+   "prompt": "Für eine schnelle Antwort wäre ich Ihnen ____.",
+   "answer": "dankbar",
+   "base": "dankbar",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b1.u15.cloze.02",
    "lessonId": "de.b1.u15.l05",
    "unitId": "de.b1.u15",
    "type": "cloze",

@@ -552,7 +552,7 @@
     "nl.a2.vocab.diploma",
     "nl.a2.vocab.beurs",
     "nl.a2.vocab.professor",
-    "nl.a2.vocab.werkloos",
+    "nl.a2.vocab.uitdaging",
     "nl.a2.vocab.dienst",
     "nl.a2.vocab.verloving",
     "nl.a2.vocab.scheiding",
@@ -576,16 +576,16 @@
     "nl.a2.vocab.moment",
     "nl.a2.vocab.trots",
     "nl.a2.vocab.nerveus",
-    "nl.a2.vocab.dankbaar",
     "nl.a2.vocab.hopen",
     "nl.a2.vocab.betreuren",
+    "nl.a2.vocab.voorouder",
     "nl.a2.vocab.handtekening",
     "nl.a2.vocab.spaargeld",
     "nl.a2.vocab.lening",
     "nl.a2.vocab.inkomen",
     "nl.a2.vocab.dagboek",
     "nl.a2.vocab.fotoalbum",
-    "nl.a2.vocab.emigreren",
+    "nl.a2.vocab.getuige",
     "nl.a2.vocab.mijlpaal",
     "nl.a2.vocab.keerpunt"
    ]
@@ -697,7 +697,7 @@
     "nl.a2.vocab.diploma",
     "nl.a2.vocab.beurs",
     "nl.a2.vocab.professor",
-    "nl.a2.vocab.werkloos",
+    "nl.a2.vocab.uitdaging",
     "nl.a2.vocab.dienst",
     "nl.a2.vocab.verloving",
     "nl.a2.vocab.scheiding",
@@ -709,16 +709,16 @@
     "nl.a2.vocab.moment",
     "nl.a2.vocab.trots",
     "nl.a2.vocab.nerveus",
-    "nl.a2.vocab.dankbaar",
     "nl.a2.vocab.hopen",
     "nl.a2.vocab.betreuren",
+    "nl.a2.vocab.voorouder",
     "nl.a2.vocab.handtekening",
     "nl.a2.vocab.spaargeld",
     "nl.a2.vocab.lening",
     "nl.a2.vocab.inkomen",
     "nl.a2.vocab.dagboek",
     "nl.a2.vocab.fotoalbum",
-    "nl.a2.vocab.emigreren",
+    "nl.a2.vocab.getuige",
     "nl.a2.vocab.mijlpaal",
     "nl.a2.vocab.keerpunt",
     "nl.a2.vocab.afkomst",
@@ -1548,7 +1548,7 @@
     "nl.a2.vocab.familielid",
     "nl.a2.vocab.opvoeden",
     "nl.a2.vocab.trots",
-    "nl.a2.vocab.hopen",
+    "nl.a2.vocab.betreuren",
     "nl.a2.vocab.spaargeld",
     "nl.a2.vocab.dagboek",
     "nl.a2.vocab.mijlpaal",
@@ -1728,7 +1728,7 @@
    },
    "conceptId": "c.a2.teenager",
    "sentenceIds": [
-    "nl.a2.sent.u01_40"
+    "nl.a2.sent.u01_41"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1748,7 +1748,7 @@
    },
    "conceptId": "c.a2.adult",
    "sentenceIds": [
-    "nl.a2.sent.u01_40"
+    "nl.a2.sent.u01_41"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1768,7 +1768,7 @@
    },
    "conceptId": "c.a2.pension",
    "sentenceIds": [
-    "nl.a2.sent.u01_41"
+    "nl.a2.sent.u01_42"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1855,24 +1855,24 @@
    "audioId": "nl.a2.vocab.professor.audio"
   },
   {
-   "id": "nl.a2.vocab.werkloos",
-   "lemma": "werkloos",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
+   "id": "nl.a2.vocab.uitdaging",
+   "lemma": "uitdaging",
+   "article": "de",
+   "plural": "uitdagingen",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
+    "ar": "التحدي",
+    "en": "challenge"
    },
-   "conceptId": "c.a2.unemployed",
+   "conceptId": "c.a2.challenge",
    "sentenceIds": [
     "nl.a2.sent.u01_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.werkloos.audio"
+   "audioId": "nl.a2.vocab.uitdaging.audio"
   },
   {
    "id": "nl.a2.vocab.dienst",
@@ -1944,7 +1944,7 @@
    },
    "conceptId": "c.a2.relative",
    "sentenceIds": [
-    "nl.a2.sent.u01_20"
+    "nl.a2.sent.u01_21"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1964,7 +1964,7 @@
    },
    "conceptId": "c.a2.funeral",
    "sentenceIds": [
-    "nl.a2.sent.u01_25"
+    "nl.a2.sent.u01_26"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1984,7 +1984,7 @@
    },
    "conceptId": "c.a2.pregnant",
    "sentenceIds": [
-    "nl.a2.sent.u01_22"
+    "nl.a2.sent.u01_23"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2022,7 +2022,7 @@
    },
    "conceptId": "c.a2.memory",
    "sentenceIds": [
-    "nl.a2.sent.u01_30"
+    "nl.a2.sent.u01_31"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2042,7 +2042,7 @@
    },
    "conceptId": "c.a2.moment",
    "sentenceIds": [
-    "nl.a2.sent.u01_31"
+    "nl.a2.sent.u01_32"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2089,26 +2089,6 @@
    "audioId": "nl.a2.vocab.nerveus.audio"
   },
   {
-   "id": "nl.a2.vocab.dankbaar",
-   "lemma": "dankbaar",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتن",
-    "en": "grateful"
-   },
-   "conceptId": "c.a2.grateful",
-   "sentenceIds": [
-    "nl.a2.sent.u01_32"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.dankbaar.audio"
-  },
-  {
    "id": "nl.a2.vocab.hopen",
    "lemma": "hopen",
    "article": null,
@@ -2145,6 +2125,26 @@
    "audioId": "nl.a2.vocab.betreuren.audio"
   },
   {
+   "id": "nl.a2.vocab.voorouder",
+   "lemma": "voorouder",
+   "article": "de",
+   "plural": "voorouders",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجد",
+    "en": "ancestor"
+   },
+   "conceptId": "c.a2.ancestor",
+   "sentenceIds": [
+    "nl.a2.sent.u01_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.a2.vocab.voorouder.audio"
+  },
+  {
    "id": "nl.a2.vocab.handtekening",
    "lemma": "handtekening",
    "article": "de",
@@ -2158,7 +2158,7 @@
    },
    "conceptId": "c.a2.signature",
    "sentenceIds": [
-    "nl.a2.sent.u01_36"
+    "nl.a2.sent.u01_37"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2178,7 +2178,7 @@
    },
    "conceptId": "c.a2.savings",
    "sentenceIds": [
-    "nl.a2.sent.u01_39"
+    "nl.a2.sent.u01_40"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2198,7 +2198,7 @@
    },
    "conceptId": "c.a2.loan",
    "sentenceIds": [
-    "nl.a2.sent.u01_37"
+    "nl.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2218,7 +2218,7 @@
    },
    "conceptId": "c.a2.income",
    "sentenceIds": [
-    "nl.a2.sent.u01_37"
+    "nl.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2238,7 +2238,7 @@
    },
    "conceptId": "c.a2.diary",
    "sentenceIds": [
-    "nl.a2.sent.u01_38"
+    "nl.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2258,29 +2258,31 @@
    },
    "conceptId": "c.a2.photo_album",
    "sentenceIds": [
-    "nl.a2.sent.u01_38"
+    "nl.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.a2.vocab.fotoalbum.audio"
   },
   {
-   "id": "nl.a2.vocab.emigreren",
-   "lemma": "emigreren",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
+   "id": "nl.a2.vocab.getuige",
+   "lemma": "getuige",
+   "article": "de",
+   "plural": "getuigen",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
+    "ar": "شاهد",
+    "en": "witness"
    },
-   "conceptId": "c.a2.emigrate",
-   "sentenceIds": [],
+   "conceptId": "c.a2.witness",
+   "sentenceIds": [
+    "nl.a2.sent.u01_18"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.a2.vocab.emigreren.audio"
+   "audioId": "nl.a2.vocab.getuige.audio"
   },
   {
    "id": "nl.a2.vocab.mijlpaal",
@@ -2296,7 +2298,7 @@
    },
    "conceptId": "c.a2.milestone",
    "sentenceIds": [
-    "nl.a2.sent.u01_28"
+    "nl.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2316,7 +2318,7 @@
    },
    "conceptId": "c.a2.turning_point",
    "sentenceIds": [
-    "nl.a2.sent.u01_28"
+    "nl.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2336,7 +2338,7 @@
    },
    "conceptId": "c.a2.origin",
    "sentenceIds": [
-    "nl.a2.sent.u01_29"
+    "nl.a2.sent.u01_30"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2374,7 +2376,7 @@
    },
    "conceptId": "c.a2.inheritance",
    "sentenceIds": [
-    "nl.a2.sent.u01_27"
+    "nl.a2.sent.u01_28"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2394,7 +2396,7 @@
    },
    "conceptId": "c.a2.will_testament",
    "sentenceIds": [
-    "nl.a2.sent.u01_26"
+    "nl.a2.sent.u01_27"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2414,7 +2416,7 @@
    },
    "conceptId": "c.a2.widow",
    "sentenceIds": [
-    "nl.a2.sent.u01_24"
+    "nl.a2.sent.u01_25"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2434,7 +2436,7 @@
    },
    "conceptId": "c.a2.twins",
    "sentenceIds": [
-    "nl.a2.sent.u01_22"
+    "nl.a2.sent.u01_23"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2494,7 +2496,7 @@
    },
    "conceptId": "c.a2.hometown",
    "sentenceIds": [
-    "nl.a2.sent.u01_19"
+    "nl.a2.sent.u01_20"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2532,7 +2534,7 @@
    },
    "conceptId": "c.a2.beginning",
    "sentenceIds": [
-    "nl.a2.sent.u01_35"
+    "nl.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2552,7 +2554,7 @@
    },
    "conceptId": "c.a2.end",
    "sentenceIds": [
-    "nl.a2.sent.u01_35"
+    "nl.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2590,7 +2592,7 @@
    },
    "conceptId": "c.a2.wish",
    "sentenceIds": [
-    "nl.a2.sent.u01_44"
+    "nl.a2.sent.u01_45"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3681,10 +3683,10 @@
   },
   {
    "id": "nl.a2.sent.u01_15",
-   "text": "Nadat de fabriek sloot, was ik een jaar werkloos.",
+   "text": "Nadat de fabriek sloot, was werk vinden een echte uitdaging.",
    "translations": {
-    "ar": "بعد ما المصنع قفل كنت عاطل لمدة سنة.",
-    "en": "After the factory closed I was unemployed for a year."
+    "ar": "بعد ما المصنع قفل، إني ألاقي شغل كان تحدي حقيقي.",
+    "en": "After the factory closed, finding work was a real challenge."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3717,10 +3719,10 @@
   },
   {
    "id": "nl.a2.sent.u01_18",
-   "text": "Toen ik emigreerde, was alles nieuw.",
+   "text": "Twee van mijn vrienden waren getuigen bij onze bruiloft.",
    "translations": {
-    "ar": "لما هاجرت، كل حاجة كانت جديدة.",
-    "en": "When I emigrated, everything was new."
+    "ar": "اتنين من أصحابي كانوا شهود في فرحي.",
+    "en": "Two of my friends were witnesses at our wedding."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3729,10 +3731,10 @@
   },
   {
    "id": "nl.a2.sent.u01_19",
-   "text": "Later vestigde ik me in een klein stadje bij mijn geboortestad.",
+   "text": "Mijn voorouders komen uit een dorp in het zuiden.",
    "translations": {
-    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
-    "en": "Later I settled down in a small town near my hometown."
+    "ar": "أجدادي من قرية في الجنوب.",
+    "en": "My ancestors come from a village in the south."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3741,10 +3743,10 @@
   },
   {
    "id": "nl.a2.sent.u01_20",
-   "text": "Ons verlovingsfeest was klein, en we stuurden een uitnodiging naar elk familielid.",
+   "text": "Later vestigde ik me in een klein stadje bij mijn geboortestad.",
    "translations": {
-    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
-    "en": "Our engagement party was small, and we sent an invitation to every relative."
+    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
+    "en": "Later I settled down in a small town near my hometown."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3753,10 +3755,10 @@
   },
   {
    "id": "nl.a2.sent.u01_21",
-   "text": "Mijn tante is vorig jaar gescheiden.",
+   "text": "Ons verlovingsfeest was klein, en we stuurden een uitnodiging naar elk familielid.",
    "translations": {
-    "ar": "خالتي اتطلقت السنة اللي فاتت.",
-    "en": "My aunt went through a divorce last year."
+    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
+    "en": "Our engagement party was small, and we sent an invitation to every relative."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3765,10 +3767,10 @@
   },
   {
    "id": "nl.a2.sent.u01_22",
-   "text": "Ze was zwanger van een tweeling.",
+   "text": "Mijn tante is vorig jaar gescheiden.",
    "translations": {
-    "ar": "كانت حامل في توأم.",
-    "en": "She was pregnant with twins."
+    "ar": "خالتي اتطلقت السنة اللي فاتت.",
+    "en": "My aunt went through a divorce last year."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3777,10 +3779,10 @@
   },
   {
    "id": "nl.a2.sent.u01_23",
-   "text": "Het is niet makkelijk om kinderen op te voeden en tegelijk te werken.",
+   "text": "Ze was zwanger van een tweeling.",
    "translations": {
-    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
-    "en": "It is not easy to raise children and work at the same time."
+    "ar": "كانت حامل في توأم.",
+    "en": "She was pregnant with twins."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3789,10 +3791,10 @@
   },
   {
    "id": "nl.a2.sent.u01_24",
-   "text": "Mijn grootmoeder is weduwe, en ze leeft voor haar kleinkinderen.",
+   "text": "Het is niet makkelijk om kinderen op te voeden en tegelijk te werken.",
    "translations": {
-    "ar": "جدتي أرملة، وعايشة لحفيدها.",
-    "en": "My grandmother is a widow, and she lives for her grandchildren."
+    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
+    "en": "It is not easy to raise children and work at the same time."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3801,10 +3803,10 @@
   },
   {
    "id": "nl.a2.sent.u01_25",
-   "text": "De begrafenis van mijn grootvader was in het dorp.",
+   "text": "Mijn grootmoeder is weduwe, en ze leeft voor haar kleinkinderen.",
    "translations": {
-    "ar": "جنازة جدي كانت في القرية.",
-    "en": "My grandfather's funeral was in the village."
+    "ar": "جدتي أرملة، وعايشة لحفيدها.",
+    "en": "My grandmother is a widow, and she lives for her grandchildren."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3813,10 +3815,10 @@
   },
   {
    "id": "nl.a2.sent.u01_26",
-   "text": "Mijn vader schreef een testament, en ik erfde het huis.",
+   "text": "De begrafenis van mijn grootvader was in het dorp.",
    "translations": {
-    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
-    "en": "My father wrote a will, and I inherited the house."
+    "ar": "جنازة جدي كانت في القرية.",
+    "en": "My grandfather's funeral was in the village."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3825,10 +3827,10 @@
   },
   {
    "id": "nl.a2.sent.u01_27",
-   "text": "De erfenis was klein, maar belangrijk.",
+   "text": "Mijn vader schreef een testament, en ik erfde het huis.",
    "translations": {
-    "ar": "الميراث كان صغير بس مهم.",
-    "en": "The inheritance was small but important."
+    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
+    "en": "My father wrote a will, and I inherited the house."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3837,10 +3839,10 @@
   },
   {
    "id": "nl.a2.sent.u01_28",
-   "text": "Naar een ander land verhuizen was een keerpunt, een echte mijlpaal in mijn leven.",
+   "text": "De erfenis was klein, maar belangrijk.",
    "translations": {
-    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
-    "en": "Moving to another country was a turning point, a real milestone in my life."
+    "ar": "الميراث كان صغير بس مهم.",
+    "en": "The inheritance was small but important."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3849,10 +3851,10 @@
   },
   {
    "id": "nl.a2.sent.u01_29",
-   "text": "Mensen vragen vaak naar mijn afkomst.",
+   "text": "Naar een ander land verhuizen was een keerpunt, een echte mijlpaal in mijn leven.",
    "translations": {
-    "ar": "الناس كتير بتسأل عن أصلي.",
-    "en": "People often ask about my origin."
+    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
+    "en": "Moving to another country was a turning point, a real milestone in my life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3861,10 +3863,10 @@
   },
   {
    "id": "nl.a2.sent.u01_30",
-   "text": "Die zomer is mijn mooiste herinnering.",
+   "text": "Mensen vragen vaak naar mijn afkomst.",
    "translations": {
-    "ar": "الصيف ده أحلى ذكرى عندي.",
-    "en": "That summer is my best memory."
+    "ar": "الناس كتير بتسأل عن أصلي.",
+    "en": "People often ask about my origin."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3873,10 +3875,10 @@
   },
   {
    "id": "nl.a2.sent.u01_31",
-   "text": "Ik zal dat moment nooit vergeten.",
+   "text": "Die zomer is mijn mooiste herinnering.",
    "translations": {
-    "ar": "عمري ما هنسى اللحظة دي.",
-    "en": "I will never forget that moment."
+    "ar": "الصيف ده أحلى ذكرى عندي.",
+    "en": "That summer is my best memory."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3885,10 +3887,10 @@
   },
   {
    "id": "nl.a2.sent.u01_32",
-   "text": "Ik ben dankbaar voor mijn familie, en ik mis mijn oude vrienden.",
+   "text": "Ik zal dat moment nooit vergeten.",
    "translations": {
-    "ar": "أنا ممتن لعيلتي، ووحشني أصحابي القدام.",
-    "en": "I am grateful for my family, and I miss my old friends."
+    "ar": "عمري ما هنسى اللحظة دي.",
+    "en": "I will never forget that moment."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3897,10 +3899,10 @@
   },
   {
    "id": "nl.a2.sent.u01_33",
-   "text": "De eerste maanden waren eenzaam.",
+   "text": "Ik heb van elke fout geleerd.",
    "translations": {
-    "ar": "أول شهور كنت وحيد.",
-    "en": "The first months were lonely."
+    "ar": "اتعلمت من كل غلطة.",
+    "en": "I learned from every mistake."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3909,10 +3911,10 @@
   },
   {
    "id": "nl.a2.sent.u01_34",
-   "text": "Ik betreur niets.",
+   "text": "De eerste maanden waren eenzaam.",
    "translations": {
-    "ar": "مش نادم على حاجة.",
-    "en": "I regret nothing."
+    "ar": "أول شهور كنت وحيد.",
+    "en": "The first months were lonely."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3921,10 +3923,10 @@
   },
   {
    "id": "nl.a2.sent.u01_35",
-   "text": "In het begin wilde ik blijven, maar op het einde wilde ik terugkeren.",
+   "text": "Ik betreur niets.",
    "translations": {
-    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
-    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
+    "ar": "مش نادم على حاجة.",
+    "en": "I regret nothing."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3933,10 +3935,10 @@
   },
   {
    "id": "nl.a2.sent.u01_36",
-   "text": "Ik ondertekende de brief met mijn handtekening en stuurde hem naar de verzekering.",
+   "text": "In het begin wilde ik blijven, maar op het einde wilde ik terugkeren.",
    "translations": {
-    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
-    "en": "I signed the letter with my signature and sent it to the insurance."
+    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
+    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3945,10 +3947,10 @@
   },
   {
    "id": "nl.a2.sent.u01_37",
-   "text": "Ik nam een lening om mijn belastingen te betalen, en nu betaal ik die terug van mijn inkomen.",
+   "text": "Ik ondertekende de brief met mijn handtekening en stuurde hem naar de verzekering.",
    "translations": {
-    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
-    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
+    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
+    "en": "I signed the letter with my signature and sent it to the insurance."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3957,10 +3959,10 @@
   },
   {
    "id": "nl.a2.sent.u01_38",
-   "text": "Ik bewaar oude foto's in een fotoalbum en schrijf erover in mijn dagboek.",
+   "text": "Ik nam een lening om mijn belastingen te betalen, en nu betaal ik die terug van mijn inkomen.",
    "translations": {
-    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
-    "en": "I keep old photos in a photo album and write about them in my diary."
+    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
+    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3969,10 +3971,10 @@
   },
   {
    "id": "nl.a2.sent.u01_39",
-   "text": "Mijn spaargeld is klein, maar het is genoeg voor een rustig leven.",
+   "text": "Ik bewaar oude foto's in een fotoalbum en schrijf erover in mijn dagboek.",
    "translations": {
-    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
-    "en": "My savings are small, but they are enough for a quiet life."
+    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
+    "en": "I keep old photos in a photo album and write about them in my diary."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3981,10 +3983,10 @@
   },
   {
    "id": "nl.a2.sent.u01_40",
-   "text": "Als tiener kon ik niet wachten om volwassene te zijn.",
+   "text": "Mijn spaargeld is klein, maar het is genoeg voor een rustig leven.",
    "translations": {
-    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
-    "en": "As a teenager I could not wait to be an adult."
+    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
+    "en": "My savings are small, but they are enough for a quiet life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3993,10 +3995,10 @@
   },
   {
    "id": "nl.a2.sent.u01_41",
-   "text": "Mijn vader gaat volgend jaar met pensioen, en dan leeft hij van zijn pensioen.",
+   "text": "Als tiener kon ik niet wachten om volwassene te zijn.",
    "translations": {
-    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
-    "en": "My father will retire next year, and then he will live on his pension."
+    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
+    "en": "As a teenager I could not wait to be an adult."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4005,10 +4007,10 @@
   },
   {
    "id": "nl.a2.sent.u01_42",
-   "text": "We worden allemaal oud, en mijn leeftijd maakt me geen zorgen.",
+   "text": "Mijn vader gaat volgend jaar met pensioen, en dan leeft hij van zijn pensioen.",
    "translations": {
-    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
-    "en": "We all grow old, and my age does not worry me."
+    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
+    "en": "My father will retire next year, and then he will live on his pension."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4017,10 +4019,10 @@
   },
   {
    "id": "nl.a2.sent.u01_43",
-   "text": "Toen mijn zoon een baby was, sliep ik weinig.",
+   "text": "We worden allemaal oud, en mijn leeftijd maakt me geen zorgen.",
    "translations": {
-    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
-    "en": "When my son was a baby, I did not sleep much."
+    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
+    "en": "We all grow old, and my age does not worry me."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4029,6 +4031,18 @@
   },
   {
    "id": "nl.a2.sent.u01_44",
+   "text": "Toen mijn zoon een baby was, sliep ik weinig.",
+   "translations": {
+    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
+    "en": "When my son was a baby, I did not sleep much."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "nl.a2.sent.u01_44.audio"
+  },
+  {
+   "id": "nl.a2.sent.u01_45",
    "text": "Mijn wens is een rustig leven dicht bij mijn familie.",
    "translations": {
     "ar": "أمنيتي حياة هادية قريبة من عيلتي.",
@@ -4037,7 +4051,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "nl.a2.sent.u01_44.audio"
+   "audioId": "nl.a2.sent.u01_45.audio"
   },
   {
    "id": "nl.a2.sent.u02_01",

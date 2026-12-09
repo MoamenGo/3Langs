@@ -552,7 +552,7 @@
     "de.a2.vocab.zeugnis",
     "de.a2.vocab.stipendium",
     "de.a2.vocab.professor",
-    "de.a2.vocab.arbeitslos",
+    "de.a2.vocab.herausforderung",
     "de.a2.vocab.schicht",
     "de.a2.vocab.verlobung",
     "de.a2.vocab.scheidung",
@@ -576,16 +576,16 @@
     "de.a2.vocab.moment",
     "de.a2.vocab.stolz",
     "de.a2.vocab.nervoes",
-    "de.a2.vocab.dankbar",
     "de.a2.vocab.hoffen",
     "de.a2.vocab.bereuen",
+    "de.a2.vocab.vorfahre",
     "de.a2.vocab.unterschrift",
     "de.a2.vocab.ersparnis",
     "de.a2.vocab.kredit",
     "de.a2.vocab.einkommen",
     "de.a2.vocab.tagebuch",
     "de.a2.vocab.fotoalbum",
-    "de.a2.vocab.auswandern",
+    "de.a2.vocab.zeuge",
     "de.a2.vocab.meilenstein",
     "de.a2.vocab.wendepunkt"
    ]
@@ -697,7 +697,7 @@
     "de.a2.vocab.zeugnis",
     "de.a2.vocab.stipendium",
     "de.a2.vocab.professor",
-    "de.a2.vocab.arbeitslos",
+    "de.a2.vocab.herausforderung",
     "de.a2.vocab.schicht",
     "de.a2.vocab.verlobung",
     "de.a2.vocab.scheidung",
@@ -709,16 +709,16 @@
     "de.a2.vocab.moment",
     "de.a2.vocab.stolz",
     "de.a2.vocab.nervoes",
-    "de.a2.vocab.dankbar",
     "de.a2.vocab.hoffen",
     "de.a2.vocab.bereuen",
+    "de.a2.vocab.vorfahre",
     "de.a2.vocab.unterschrift",
     "de.a2.vocab.ersparnis",
     "de.a2.vocab.kredit",
     "de.a2.vocab.einkommen",
     "de.a2.vocab.tagebuch",
     "de.a2.vocab.fotoalbum",
-    "de.a2.vocab.auswandern",
+    "de.a2.vocab.zeuge",
     "de.a2.vocab.meilenstein",
     "de.a2.vocab.wendepunkt",
     "de.a2.vocab.herkunft",
@@ -1548,7 +1548,7 @@
     "de.a2.vocab.verwandte",
     "de.a2.vocab.erziehen",
     "de.a2.vocab.stolz",
-    "de.a2.vocab.hoffen",
+    "de.a2.vocab.bereuen",
     "de.a2.vocab.ersparnis",
     "de.a2.vocab.tagebuch",
     "de.a2.vocab.meilenstein",
@@ -1764,7 +1764,7 @@
    },
    "conceptId": "c.a2.pension",
    "sentenceIds": [
-    "de.a2.sent.u01_41"
+    "de.a2.sent.u01_42"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1851,24 +1851,24 @@
    "audioId": "de.a2.vocab.professor.audio"
   },
   {
-   "id": "de.a2.vocab.arbeitslos",
-   "lemma": "arbeitslos",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
+   "id": "de.a2.vocab.herausforderung",
+   "lemma": "Herausforderung",
+   "article": "die",
+   "plural": "Herausforderungen",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
+    "ar": "التحدي",
+    "en": "challenge"
    },
-   "conceptId": "c.a2.unemployed",
+   "conceptId": "c.a2.challenge",
    "sentenceIds": [
     "de.a2.sent.u01_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.arbeitslos.audio"
+   "audioId": "de.a2.vocab.herausforderung.audio"
   },
   {
    "id": "de.a2.vocab.schicht",
@@ -1940,7 +1940,7 @@
    },
    "conceptId": "c.a2.relative",
    "sentenceIds": [
-    "de.a2.sent.u01_20"
+    "de.a2.sent.u01_21"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1960,7 +1960,7 @@
    },
    "conceptId": "c.a2.funeral",
    "sentenceIds": [
-    "de.a2.sent.u01_25"
+    "de.a2.sent.u01_26"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1980,7 +1980,7 @@
    },
    "conceptId": "c.a2.pregnant",
    "sentenceIds": [
-    "de.a2.sent.u01_22"
+    "de.a2.sent.u01_23"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2000,7 +2000,7 @@
    },
    "conceptId": "c.a2.raise_children",
    "sentenceIds": [
-    "de.a2.sent.u01_23"
+    "de.a2.sent.u01_24"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2020,7 +2020,7 @@
    },
    "conceptId": "c.a2.memory",
    "sentenceIds": [
-    "de.a2.sent.u01_30"
+    "de.a2.sent.u01_31"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2040,7 +2040,7 @@
    },
    "conceptId": "c.a2.moment",
    "sentenceIds": [
-    "de.a2.sent.u01_31"
+    "de.a2.sent.u01_32"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2087,26 +2087,6 @@
    "audioId": "de.a2.vocab.nervoes.audio"
   },
   {
-   "id": "de.a2.vocab.dankbar",
-   "lemma": "dankbar",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتن",
-    "en": "grateful"
-   },
-   "conceptId": "c.a2.grateful",
-   "sentenceIds": [
-    "de.a2.sent.u01_32"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.dankbar.audio"
-  },
-  {
    "id": "de.a2.vocab.hoffen",
    "lemma": "hoffen",
    "article": null,
@@ -2143,6 +2123,26 @@
    "audioId": "de.a2.vocab.bereuen.audio"
   },
   {
+   "id": "de.a2.vocab.vorfahre",
+   "lemma": "Vorfahre",
+   "article": "der",
+   "plural": "Vorfahren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجد",
+    "en": "ancestor"
+   },
+   "conceptId": "c.a2.ancestor",
+   "sentenceIds": [
+    "de.a2.sent.u01_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.a2.vocab.vorfahre.audio"
+  },
+  {
    "id": "de.a2.vocab.unterschrift",
    "lemma": "Unterschrift",
    "article": "die",
@@ -2156,7 +2156,7 @@
    },
    "conceptId": "c.a2.signature",
    "sentenceIds": [
-    "de.a2.sent.u01_36"
+    "de.a2.sent.u01_37"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2176,7 +2176,7 @@
    },
    "conceptId": "c.a2.savings",
    "sentenceIds": [
-    "de.a2.sent.u01_39"
+    "de.a2.sent.u01_40"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2196,7 +2196,7 @@
    },
    "conceptId": "c.a2.loan",
    "sentenceIds": [
-    "de.a2.sent.u01_37"
+    "de.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2216,7 +2216,7 @@
    },
    "conceptId": "c.a2.income",
    "sentenceIds": [
-    "de.a2.sent.u01_37"
+    "de.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2236,7 +2236,7 @@
    },
    "conceptId": "c.a2.diary",
    "sentenceIds": [
-    "de.a2.sent.u01_38"
+    "de.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2256,29 +2256,31 @@
    },
    "conceptId": "c.a2.photo_album",
    "sentenceIds": [
-    "de.a2.sent.u01_38"
+    "de.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.a2.vocab.fotoalbum.audio"
   },
   {
-   "id": "de.a2.vocab.auswandern",
-   "lemma": "auswandern",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
+   "id": "de.a2.vocab.zeuge",
+   "lemma": "Zeuge",
+   "article": "der",
+   "plural": "Zeugen",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
+    "ar": "شاهد",
+    "en": "witness"
    },
-   "conceptId": "c.a2.emigrate",
-   "sentenceIds": [],
+   "conceptId": "c.a2.witness",
+   "sentenceIds": [
+    "de.a2.sent.u01_18"
+   ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.a2.vocab.auswandern.audio"
+   "audioId": "de.a2.vocab.zeuge.audio"
   },
   {
    "id": "de.a2.vocab.meilenstein",
@@ -2294,7 +2296,7 @@
    },
    "conceptId": "c.a2.milestone",
    "sentenceIds": [
-    "de.a2.sent.u01_28"
+    "de.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2314,7 +2316,7 @@
    },
    "conceptId": "c.a2.turning_point",
    "sentenceIds": [
-    "de.a2.sent.u01_28"
+    "de.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2334,7 +2336,7 @@
    },
    "conceptId": "c.a2.origin",
    "sentenceIds": [
-    "de.a2.sent.u01_29"
+    "de.a2.sent.u01_30"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2372,7 +2374,7 @@
    },
    "conceptId": "c.a2.inheritance",
    "sentenceIds": [
-    "de.a2.sent.u01_27"
+    "de.a2.sent.u01_28"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2392,7 +2394,7 @@
    },
    "conceptId": "c.a2.will_testament",
    "sentenceIds": [
-    "de.a2.sent.u01_26"
+    "de.a2.sent.u01_27"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2412,7 +2414,7 @@
    },
    "conceptId": "c.a2.widow",
    "sentenceIds": [
-    "de.a2.sent.u01_24"
+    "de.a2.sent.u01_25"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2490,7 +2492,7 @@
    },
    "conceptId": "c.a2.hometown",
    "sentenceIds": [
-    "de.a2.sent.u01_19"
+    "de.a2.sent.u01_20"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2528,7 +2530,7 @@
    },
    "conceptId": "c.a2.beginning",
    "sentenceIds": [
-    "de.a2.sent.u01_35"
+    "de.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2548,7 +2550,7 @@
    },
    "conceptId": "c.a2.end",
    "sentenceIds": [
-    "de.a2.sent.u01_35"
+    "de.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2586,7 +2588,7 @@
    },
    "conceptId": "c.a2.wish",
    "sentenceIds": [
-    "de.a2.sent.u01_44"
+    "de.a2.sent.u01_45"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2646,7 +2648,7 @@
    },
    "conceptId": "c.a2.grow_old",
    "sentenceIds": [
-    "de.a2.sent.u01_42"
+    "de.a2.sent.u01_43"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3679,10 +3681,10 @@
   },
   {
    "id": "de.a2.sent.u01_15",
-   "text": "Nachdem die Fabrik geschlossen hatte, war ich ein Jahr arbeitslos.",
+   "text": "Nachdem die Fabrik geschlossen hatte, war es eine echte Herausforderung, Arbeit zu finden.",
    "translations": {
-    "ar": "بعد ما المصنع قفل كنت عاطل لمدة سنة.",
-    "en": "After the factory closed I was unemployed for a year."
+    "ar": "بعد ما المصنع قفل، إني ألاقي شغل كان تحدي حقيقي.",
+    "en": "After the factory closed, finding work was a real challenge."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3715,10 +3717,10 @@
   },
   {
    "id": "de.a2.sent.u01_18",
-   "text": "Als ich ausgewandert bin, war alles neu.",
+   "text": "Zwei meiner Freunde waren Zeugen bei unserer Hochzeit.",
    "translations": {
-    "ar": "لما هاجرت، كل حاجة كانت جديدة.",
-    "en": "When I emigrated, everything was new."
+    "ar": "اتنين من أصحابي كانوا شهود في فرحي.",
+    "en": "Two of my friends were witnesses at our wedding."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3727,10 +3729,10 @@
   },
   {
    "id": "de.a2.sent.u01_19",
-   "text": "Später habe ich mich in einer kleinen Stadt in der Nähe meiner Heimatstadt niedergelassen.",
+   "text": "Meine Vorfahren kommen aus einem Dorf im Süden.",
    "translations": {
-    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
-    "en": "Later I settled down in a small town near my hometown."
+    "ar": "أجدادي من قرية في الجنوب.",
+    "en": "My ancestors come from a village in the south."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3739,10 +3741,10 @@
   },
   {
    "id": "de.a2.sent.u01_20",
-   "text": "Unsere Verlobungsfeier war klein, und wir haben jedem Verwandten eine Einladung geschickt.",
+   "text": "Später habe ich mich in einer kleinen Stadt in der Nähe meiner Heimatstadt niedergelassen.",
    "translations": {
-    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
-    "en": "Our engagement party was small, and we sent an invitation to every relative."
+    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
+    "en": "Later I settled down in a small town near my hometown."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3751,10 +3753,10 @@
   },
   {
    "id": "de.a2.sent.u01_21",
-   "text": "Meine Tante hat sich letztes Jahr scheiden lassen.",
+   "text": "Unsere Verlobungsfeier war klein, und wir haben jedem Verwandten eine Einladung geschickt.",
    "translations": {
-    "ar": "خالتي اتطلقت السنة اللي فاتت.",
-    "en": "My aunt went through a divorce last year."
+    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
+    "en": "Our engagement party was small, and we sent an invitation to every relative."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3763,10 +3765,10 @@
   },
   {
    "id": "de.a2.sent.u01_22",
-   "text": "Sie war mit Zwillingen schwanger.",
+   "text": "Meine Tante hat sich letztes Jahr scheiden lassen.",
    "translations": {
-    "ar": "كانت حامل في توأم.",
-    "en": "She was pregnant with twins."
+    "ar": "خالتي اتطلقت السنة اللي فاتت.",
+    "en": "My aunt went through a divorce last year."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3775,10 +3777,10 @@
   },
   {
    "id": "de.a2.sent.u01_23",
-   "text": "Es ist nicht leicht, Kinder zu erziehen und gleichzeitig zu arbeiten.",
+   "text": "Sie war mit Zwillingen schwanger.",
    "translations": {
-    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
-    "en": "It is not easy to raise children and work at the same time."
+    "ar": "كانت حامل في توأم.",
+    "en": "She was pregnant with twins."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3787,10 +3789,10 @@
   },
   {
    "id": "de.a2.sent.u01_24",
-   "text": "Meine Großmutter ist Witwe, und sie lebt für ihre Enkelkinder.",
+   "text": "Es ist nicht leicht, Kinder zu erziehen und gleichzeitig zu arbeiten.",
    "translations": {
-    "ar": "جدتي أرملة، وعايشة لحفيدها.",
-    "en": "My grandmother is a widow, and she lives for her grandchildren."
+    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
+    "en": "It is not easy to raise children and work at the same time."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3799,10 +3801,10 @@
   },
   {
    "id": "de.a2.sent.u01_25",
-   "text": "Das Begräbnis meines Großvaters war im Dorf.",
+   "text": "Meine Großmutter ist Witwe, und sie lebt für ihre Enkelkinder.",
    "translations": {
-    "ar": "جنازة جدي كانت في القرية.",
-    "en": "My grandfather's funeral was in the village."
+    "ar": "جدتي أرملة، وعايشة لحفيدها.",
+    "en": "My grandmother is a widow, and she lives for her grandchildren."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3811,10 +3813,10 @@
   },
   {
    "id": "de.a2.sent.u01_26",
-   "text": "Mein Vater hat ein Testament geschrieben, und ich habe das Haus geerbt.",
+   "text": "Das Begräbnis meines Großvaters war im Dorf.",
    "translations": {
-    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
-    "en": "My father wrote a will, and I inherited the house."
+    "ar": "جنازة جدي كانت في القرية.",
+    "en": "My grandfather's funeral was in the village."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3823,10 +3825,10 @@
   },
   {
    "id": "de.a2.sent.u01_27",
-   "text": "Das Erbe war klein, aber wichtig.",
+   "text": "Mein Vater hat ein Testament geschrieben, und ich habe das Haus geerbt.",
    "translations": {
-    "ar": "الميراث كان صغير بس مهم.",
-    "en": "The inheritance was small but important."
+    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
+    "en": "My father wrote a will, and I inherited the house."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3835,10 +3837,10 @@
   },
   {
    "id": "de.a2.sent.u01_28",
-   "text": "In ein anderes Land zu ziehen war ein Wendepunkt, ein echter Meilenstein in meinem Leben.",
+   "text": "Das Erbe war klein, aber wichtig.",
    "translations": {
-    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
-    "en": "Moving to another country was a turning point, a real milestone in my life."
+    "ar": "الميراث كان صغير بس مهم.",
+    "en": "The inheritance was small but important."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3847,10 +3849,10 @@
   },
   {
    "id": "de.a2.sent.u01_29",
-   "text": "Die Leute fragen oft nach meiner Herkunft.",
+   "text": "In ein anderes Land zu ziehen war ein Wendepunkt, ein echter Meilenstein in meinem Leben.",
    "translations": {
-    "ar": "الناس كتير بتسأل عن أصلي.",
-    "en": "People often ask about my origin."
+    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
+    "en": "Moving to another country was a turning point, a real milestone in my life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3859,10 +3861,10 @@
   },
   {
    "id": "de.a2.sent.u01_30",
-   "text": "Dieser Sommer ist meine schönste Erinnerung.",
+   "text": "Die Leute fragen oft nach meiner Herkunft.",
    "translations": {
-    "ar": "الصيف ده أحلى ذكرى عندي.",
-    "en": "That summer is my best memory."
+    "ar": "الناس كتير بتسأل عن أصلي.",
+    "en": "People often ask about my origin."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3871,10 +3873,10 @@
   },
   {
    "id": "de.a2.sent.u01_31",
-   "text": "Ich werde diesen Moment nie vergessen.",
+   "text": "Dieser Sommer ist meine schönste Erinnerung.",
    "translations": {
-    "ar": "عمري ما هنسى اللحظة دي.",
-    "en": "I will never forget that moment."
+    "ar": "الصيف ده أحلى ذكرى عندي.",
+    "en": "That summer is my best memory."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3883,10 +3885,10 @@
   },
   {
    "id": "de.a2.sent.u01_32",
-   "text": "Ich bin meiner Familie dankbar, und ich vermisse meine alten Freunde.",
+   "text": "Ich werde diesen Moment nie vergessen.",
    "translations": {
-    "ar": "أنا ممتن لعيلتي، ووحشني أصحابي القدام.",
-    "en": "I am grateful for my family, and I miss my old friends."
+    "ar": "عمري ما هنسى اللحظة دي.",
+    "en": "I will never forget that moment."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3895,10 +3897,10 @@
   },
   {
    "id": "de.a2.sent.u01_33",
-   "text": "Die ersten Monate waren einsam.",
+   "text": "Ich habe aus jedem Fehler gelernt.",
    "translations": {
-    "ar": "أول شهور كنت وحيد.",
-    "en": "The first months were lonely."
+    "ar": "اتعلمت من كل غلطة.",
+    "en": "I learned from every mistake."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3907,10 +3909,10 @@
   },
   {
    "id": "de.a2.sent.u01_34",
-   "text": "Ich bereue nichts.",
+   "text": "Die ersten Monate waren einsam.",
    "translations": {
-    "ar": "مش نادم على حاجة.",
-    "en": "I regret nothing."
+    "ar": "أول شهور كنت وحيد.",
+    "en": "The first months were lonely."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3919,10 +3921,10 @@
   },
   {
    "id": "de.a2.sent.u01_35",
-   "text": "Am Anfang wollte ich bleiben, aber am Ende wollte ich zurückkehren.",
+   "text": "Ich bereue nichts.",
    "translations": {
-    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
-    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
+    "ar": "مش نادم على حاجة.",
+    "en": "I regret nothing."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3931,10 +3933,10 @@
   },
   {
    "id": "de.a2.sent.u01_36",
-   "text": "Ich habe den Brief mit meiner Unterschrift unterschrieben und an die Versicherung geschickt.",
+   "text": "Am Anfang wollte ich bleiben, aber am Ende wollte ich zurückkehren.",
    "translations": {
-    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
-    "en": "I signed the letter with my signature and sent it to the insurance."
+    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
+    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3943,10 +3945,10 @@
   },
   {
    "id": "de.a2.sent.u01_37",
-   "text": "Ich habe einen Kredit aufgenommen, um meine Steuern zu bezahlen, und jetzt zahle ich ihn von meinem Einkommen zurück.",
+   "text": "Ich habe den Brief mit meiner Unterschrift unterschrieben und an die Versicherung geschickt.",
    "translations": {
-    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
-    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
+    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
+    "en": "I signed the letter with my signature and sent it to the insurance."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3955,10 +3957,10 @@
   },
   {
    "id": "de.a2.sent.u01_38",
-   "text": "Ich bewahre alte Fotos in einem Fotoalbum auf und schreibe darüber in meinem Tagebuch.",
+   "text": "Ich habe einen Kredit aufgenommen, um meine Steuern zu bezahlen, und jetzt zahle ich ihn von meinem Einkommen zurück.",
    "translations": {
-    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
-    "en": "I keep old photos in a photo album and write about them in my diary."
+    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
+    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3967,10 +3969,10 @@
   },
   {
    "id": "de.a2.sent.u01_39",
-   "text": "Meine Ersparnisse sind klein, aber sie reichen für ein ruhiges Leben.",
+   "text": "Ich bewahre alte Fotos in einem Fotoalbum auf und schreibe darüber in meinem Tagebuch.",
    "translations": {
-    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
-    "en": "My savings are small, but they are enough for a quiet life."
+    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
+    "en": "I keep old photos in a photo album and write about them in my diary."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3979,10 +3981,10 @@
   },
   {
    "id": "de.a2.sent.u01_40",
-   "text": "Als Jugendlicher konnte ich es kaum erwarten, Erwachsener zu sein.",
+   "text": "Meine Ersparnisse sind klein, aber sie reichen für ein ruhiges Leben.",
    "translations": {
-    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
-    "en": "As a teenager I could not wait to be an adult."
+    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
+    "en": "My savings are small, but they are enough for a quiet life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3991,10 +3993,10 @@
   },
   {
    "id": "de.a2.sent.u01_41",
-   "text": "Mein Vater geht nächstes Jahr in Rente, und dann lebt er von seiner Rente.",
+   "text": "Als Jugendlicher konnte ich es kaum erwarten, Erwachsener zu sein.",
    "translations": {
-    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
-    "en": "My father will retire next year, and then he will live on his pension."
+    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
+    "en": "As a teenager I could not wait to be an adult."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4003,10 +4005,10 @@
   },
   {
    "id": "de.a2.sent.u01_42",
-   "text": "Wir alle altern, und mein Alter macht mir keine Sorgen.",
+   "text": "Mein Vater geht nächstes Jahr in Rente, und dann lebt er von seiner Rente.",
    "translations": {
-    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
-    "en": "We all grow old, and my age does not worry me."
+    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
+    "en": "My father will retire next year, and then he will live on his pension."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4015,10 +4017,10 @@
   },
   {
    "id": "de.a2.sent.u01_43",
-   "text": "Als mein Sohn ein Baby war, habe ich wenig geschlafen.",
+   "text": "Wir alle altern, und mein Alter macht mir keine Sorgen.",
    "translations": {
-    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
-    "en": "When my son was a baby, I did not sleep much."
+    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
+    "en": "We all grow old, and my age does not worry me."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4027,6 +4029,18 @@
   },
   {
    "id": "de.a2.sent.u01_44",
+   "text": "Als mein Sohn ein Baby war, habe ich wenig geschlafen.",
+   "translations": {
+    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
+    "en": "When my son was a baby, I did not sleep much."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "de.a2.sent.u01_44.audio"
+  },
+  {
+   "id": "de.a2.sent.u01_45",
    "text": "Mein Wunsch ist ein ruhiges Leben in der Nähe meiner Familie.",
    "translations": {
     "ar": "أمنيتي حياة هادية قريبة من عيلتي.",
@@ -4035,7 +4049,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "de.a2.sent.u01_44.audio"
+   "audioId": "de.a2.sent.u01_45.audio"
   },
   {
    "id": "de.a2.sent.u02_01",

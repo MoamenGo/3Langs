@@ -545,7 +545,7 @@
     "sv.a2.vocab.diplom",
     "sv.a2.vocab.stipendium",
     "sv.a2.vocab.professor",
-    "sv.a2.vocab.arbetsloes",
+    "sv.a2.vocab.utmaning",
     "sv.a2.vocab.skift",
     "sv.a2.vocab.foerlovning",
     "sv.a2.vocab.skilsmaessa",
@@ -569,16 +569,16 @@
     "sv.a2.vocab.oegonblick",
     "sv.a2.vocab.stolt",
     "sv.a2.vocab.nervoes",
-    "sv.a2.vocab.tacksam",
     "sv.a2.vocab.hoppas",
     "sv.a2.vocab.angra",
+    "sv.a2.vocab.foerfader",
     "sv.a2.vocab.underskrift",
     "sv.a2.vocab.besparing",
     "sv.a2.vocab.lan",
     "sv.a2.vocab.inkomst",
     "sv.a2.vocab.dagbok",
     "sv.a2.vocab.fotoalbum",
-    "sv.a2.vocab.emigrera",
+    "sv.a2.vocab.vittne",
     "sv.a2.vocab.milstolpe",
     "sv.a2.vocab.vaendpunkt"
    ]
@@ -690,7 +690,7 @@
     "sv.a2.vocab.diplom",
     "sv.a2.vocab.stipendium",
     "sv.a2.vocab.professor",
-    "sv.a2.vocab.arbetsloes",
+    "sv.a2.vocab.utmaning",
     "sv.a2.vocab.skift",
     "sv.a2.vocab.foerlovning",
     "sv.a2.vocab.skilsmaessa",
@@ -702,16 +702,16 @@
     "sv.a2.vocab.oegonblick",
     "sv.a2.vocab.stolt",
     "sv.a2.vocab.nervoes",
-    "sv.a2.vocab.tacksam",
     "sv.a2.vocab.hoppas",
     "sv.a2.vocab.angra",
+    "sv.a2.vocab.foerfader",
     "sv.a2.vocab.underskrift",
     "sv.a2.vocab.besparing",
     "sv.a2.vocab.lan",
     "sv.a2.vocab.inkomst",
     "sv.a2.vocab.dagbok",
     "sv.a2.vocab.fotoalbum",
-    "sv.a2.vocab.emigrera",
+    "sv.a2.vocab.vittne",
     "sv.a2.vocab.milstolpe",
     "sv.a2.vocab.vaendpunkt",
     "sv.a2.vocab.haerkomst",
@@ -1541,7 +1541,7 @@
     "sv.a2.vocab.slaekting",
     "sv.a2.vocab.uppfostra",
     "sv.a2.vocab.stolt",
-    "sv.a2.vocab.hoppas",
+    "sv.a2.vocab.angra",
     "sv.a2.vocab.besparing",
     "sv.a2.vocab.dagbok",
     "sv.a2.vocab.milstolpe",
@@ -1682,7 +1682,7 @@
    "conceptId": "c.a2.when_past",
    "sentenceIds": [
     "sv.a2.sent.u01_17",
-    "sv.a2.sent.u01_41"
+    "sv.a2.sent.u01_42"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1720,7 +1720,7 @@
    },
    "conceptId": "c.a2.teenager",
    "sentenceIds": [
-    "sv.a2.sent.u01_40"
+    "sv.a2.sent.u01_41"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1740,7 +1740,7 @@
    },
    "conceptId": "c.a2.adult",
    "sentenceIds": [
-    "sv.a2.sent.u01_40"
+    "sv.a2.sent.u01_41"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1760,7 +1760,7 @@
    },
    "conceptId": "c.a2.pension",
    "sentenceIds": [
-    "sv.a2.sent.u01_41"
+    "sv.a2.sent.u01_42"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1847,24 +1847,24 @@
    "audioId": "sv.a2.vocab.professor.audio"
   },
   {
-   "id": "sv.a2.vocab.arbetsloes",
-   "lemma": "arbetslös",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
+   "id": "sv.a2.vocab.utmaning",
+   "lemma": "utmaning",
+   "article": "en",
+   "plural": "utmaningar",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
+    "ar": "التحدي",
+    "en": "challenge"
    },
-   "conceptId": "c.a2.unemployed",
+   "conceptId": "c.a2.challenge",
    "sentenceIds": [
     "sv.a2.sent.u01_15"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.arbetsloes.audio"
+   "audioId": "sv.a2.vocab.utmaning.audio"
   },
   {
    "id": "sv.a2.vocab.skift",
@@ -1936,7 +1936,7 @@
    },
    "conceptId": "c.a2.relative",
    "sentenceIds": [
-    "sv.a2.sent.u01_20"
+    "sv.a2.sent.u01_21"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1956,7 +1956,7 @@
    },
    "conceptId": "c.a2.funeral",
    "sentenceIds": [
-    "sv.a2.sent.u01_25"
+    "sv.a2.sent.u01_26"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1976,7 +1976,7 @@
    },
    "conceptId": "c.a2.pregnant",
    "sentenceIds": [
-    "sv.a2.sent.u01_22"
+    "sv.a2.sent.u01_23"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -1996,7 +1996,7 @@
    },
    "conceptId": "c.a2.raise_children",
    "sentenceIds": [
-    "sv.a2.sent.u01_23"
+    "sv.a2.sent.u01_24"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2016,7 +2016,7 @@
    },
    "conceptId": "c.a2.memory",
    "sentenceIds": [
-    "sv.a2.sent.u01_30"
+    "sv.a2.sent.u01_31"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2036,7 +2036,7 @@
    },
    "conceptId": "c.a2.moment",
    "sentenceIds": [
-    "sv.a2.sent.u01_31"
+    "sv.a2.sent.u01_32"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2083,26 +2083,6 @@
    "audioId": "sv.a2.vocab.nervoes.audio"
   },
   {
-   "id": "sv.a2.vocab.tacksam",
-   "lemma": "tacksam",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممتن",
-    "en": "grateful"
-   },
-   "conceptId": "c.a2.grateful",
-   "sentenceIds": [
-    "sv.a2.sent.u01_32"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.tacksam.audio"
-  },
-  {
    "id": "sv.a2.vocab.hoppas",
    "lemma": "hoppas",
    "article": null,
@@ -2134,11 +2114,31 @@
    },
    "conceptId": "c.a2.regret",
    "sentenceIds": [
-    "sv.a2.sent.u01_34"
+    "sv.a2.sent.u01_35"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.angra.audio"
+  },
+  {
+   "id": "sv.a2.vocab.foerfader",
+   "lemma": "förfader",
+   "article": "en",
+   "plural": "förfäder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الجد",
+    "en": "ancestor"
+   },
+   "conceptId": "c.a2.ancestor",
+   "sentenceIds": [
+    "sv.a2.sent.u01_19"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.a2.vocab.foerfader.audio"
   },
   {
    "id": "sv.a2.vocab.underskrift",
@@ -2154,7 +2154,7 @@
    },
    "conceptId": "c.a2.signature",
    "sentenceIds": [
-    "sv.a2.sent.u01_36"
+    "sv.a2.sent.u01_37"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2174,7 +2174,7 @@
    },
    "conceptId": "c.a2.savings",
    "sentenceIds": [
-    "sv.a2.sent.u01_39"
+    "sv.a2.sent.u01_40"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2194,7 +2194,7 @@
    },
    "conceptId": "c.a2.loan",
    "sentenceIds": [
-    "sv.a2.sent.u01_37"
+    "sv.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2214,7 +2214,7 @@
    },
    "conceptId": "c.a2.income",
    "sentenceIds": [
-    "sv.a2.sent.u01_37"
+    "sv.a2.sent.u01_38"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2234,7 +2234,7 @@
    },
    "conceptId": "c.a2.diary",
    "sentenceIds": [
-    "sv.a2.sent.u01_38"
+    "sv.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2254,31 +2254,31 @@
    },
    "conceptId": "c.a2.photo_album",
    "sentenceIds": [
-    "sv.a2.sent.u01_38"
+    "sv.a2.sent.u01_39"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.a2.vocab.fotoalbum.audio"
   },
   {
-   "id": "sv.a2.vocab.emigrera",
-   "lemma": "emigrera",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
+   "id": "sv.a2.vocab.vittne",
+   "lemma": "vittne",
+   "article": "ett",
+   "plural": "vittnen",
+   "pos": "noun",
    "level": "A2",
    "freqRank": null,
    "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
+    "ar": "شاهد",
+    "en": "witness"
    },
-   "conceptId": "c.a2.emigrate",
+   "conceptId": "c.a2.witness",
    "sentenceIds": [
     "sv.a2.sent.u01_18"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "sv.a2.vocab.emigrera.audio"
+   "audioId": "sv.a2.vocab.vittne.audio"
   },
   {
    "id": "sv.a2.vocab.milstolpe",
@@ -2294,7 +2294,7 @@
    },
    "conceptId": "c.a2.milestone",
    "sentenceIds": [
-    "sv.a2.sent.u01_28"
+    "sv.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2314,7 +2314,7 @@
    },
    "conceptId": "c.a2.turning_point",
    "sentenceIds": [
-    "sv.a2.sent.u01_28"
+    "sv.a2.sent.u01_29"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2334,7 +2334,7 @@
    },
    "conceptId": "c.a2.origin",
    "sentenceIds": [
-    "sv.a2.sent.u01_29"
+    "sv.a2.sent.u01_30"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2354,7 +2354,7 @@
    },
    "conceptId": "c.a2.inherit",
    "sentenceIds": [
-    "sv.a2.sent.u01_26"
+    "sv.a2.sent.u01_27"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2374,7 +2374,7 @@
    },
    "conceptId": "c.a2.inheritance",
    "sentenceIds": [
-    "sv.a2.sent.u01_27"
+    "sv.a2.sent.u01_28"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2394,7 +2394,7 @@
    },
    "conceptId": "c.a2.will_testament",
    "sentenceIds": [
-    "sv.a2.sent.u01_26"
+    "sv.a2.sent.u01_27"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2414,7 +2414,7 @@
    },
    "conceptId": "c.a2.widow",
    "sentenceIds": [
-    "sv.a2.sent.u01_24"
+    "sv.a2.sent.u01_25"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2434,7 +2434,7 @@
    },
    "conceptId": "c.a2.twins",
    "sentenceIds": [
-    "sv.a2.sent.u01_22"
+    "sv.a2.sent.u01_23"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2494,7 +2494,7 @@
    },
    "conceptId": "c.a2.hometown",
    "sentenceIds": [
-    "sv.a2.sent.u01_19"
+    "sv.a2.sent.u01_20"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2532,7 +2532,7 @@
    },
    "conceptId": "c.a2.beginning",
    "sentenceIds": [
-    "sv.a2.sent.u01_35"
+    "sv.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2552,7 +2552,7 @@
    },
    "conceptId": "c.a2.end",
    "sentenceIds": [
-    "sv.a2.sent.u01_35"
+    "sv.a2.sent.u01_36"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2590,7 +2590,7 @@
    },
    "conceptId": "c.a2.wish",
    "sentenceIds": [
-    "sv.a2.sent.u01_44"
+    "sv.a2.sent.u01_45"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -2650,7 +2650,7 @@
    },
    "conceptId": "c.a2.grow_old",
    "sentenceIds": [
-    "sv.a2.sent.u01_42"
+    "sv.a2.sent.u01_43"
    ],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3693,10 +3693,10 @@
   },
   {
    "id": "sv.a2.sent.u01_15",
-   "text": "Efter att fabriken stängde var jag arbetslös i ett år.",
+   "text": "Efter att fabriken stängde var det en riktig utmaning att hitta arbete.",
    "translations": {
-    "ar": "بعد ما المصنع قفل كنت عاطل لمدة سنة.",
-    "en": "After the factory closed I was unemployed for a year."
+    "ar": "بعد ما المصنع قفل، إني ألاقي شغل كان تحدي حقيقي.",
+    "en": "After the factory closed, finding work was a real challenge."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3729,10 +3729,10 @@
   },
   {
    "id": "sv.a2.sent.u01_18",
-   "text": "När jag emigrerade var allt nytt.",
+   "text": "Två av mina vänner var vittnen på vårt bröllop.",
    "translations": {
-    "ar": "لما هاجرت، كل حاجة كانت جديدة.",
-    "en": "When I emigrated, everything was new."
+    "ar": "اتنين من أصحابي كانوا شهود في فرحي.",
+    "en": "Two of my friends were witnesses at our wedding."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3741,10 +3741,10 @@
   },
   {
    "id": "sv.a2.sent.u01_19",
-   "text": "Senare slog jag mig ner i en liten stad nära min hemstad.",
+   "text": "Mina förfäder kommer från en by i söder.",
    "translations": {
-    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
-    "en": "Later I settled down in a small town near my hometown."
+    "ar": "أجدادي من قرية في الجنوب.",
+    "en": "My ancestors come from a village in the south."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3753,10 +3753,10 @@
   },
   {
    "id": "sv.a2.sent.u01_20",
-   "text": "Vår förlovningsfest var liten, och vi skickade en inbjudan till varje släkting.",
+   "text": "Senare slog jag mig ner i en liten stad nära min hemstad.",
    "translations": {
-    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
-    "en": "Our engagement party was small, and we sent an invitation to every relative."
+    "ar": "بعدين استقريت في مدينة صغيرة قريبة من بلد الميلاد.",
+    "en": "Later I settled down in a small town near my hometown."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3765,10 +3765,10 @@
   },
   {
    "id": "sv.a2.sent.u01_21",
-   "text": "Min faster skilde sig förra året.",
+   "text": "Vår förlovningsfest var liten, och vi skickade en inbjudan till varje släkting.",
    "translations": {
-    "ar": "خالتي اتطلقت السنة اللي فاتت.",
-    "en": "My aunt went through a divorce last year."
+    "ar": "حفلة الخطوبة كانت صغيرة، وبعتنا دعوة لكل قريب.",
+    "en": "Our engagement party was small, and we sent an invitation to every relative."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3777,10 +3777,10 @@
   },
   {
    "id": "sv.a2.sent.u01_22",
-   "text": "Hon var gravid med tvillingar.",
+   "text": "Min faster skilde sig förra året.",
    "translations": {
-    "ar": "كانت حامل في توأم.",
-    "en": "She was pregnant with twins."
+    "ar": "خالتي اتطلقت السنة اللي فاتت.",
+    "en": "My aunt went through a divorce last year."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3789,10 +3789,10 @@
   },
   {
    "id": "sv.a2.sent.u01_23",
-   "text": "Det är inte lätt att uppfostra barn och arbeta samtidigt.",
+   "text": "Hon var gravid med tvillingar.",
    "translations": {
-    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
-    "en": "It is not easy to raise children and work at the same time."
+    "ar": "كانت حامل في توأم.",
+    "en": "She was pregnant with twins."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3801,10 +3801,10 @@
   },
   {
    "id": "sv.a2.sent.u01_24",
-   "text": "Min mormor är änka, och hon lever för sina barnbarn.",
+   "text": "Det är inte lätt att uppfostra barn och arbeta samtidigt.",
    "translations": {
-    "ar": "جدتي أرملة، وعايشة لحفيدها.",
-    "en": "My grandmother is a widow, and she lives for her grandchildren."
+    "ar": "مش سهل تربّي عيال وتشتغل في نفس الوقت.",
+    "en": "It is not easy to raise children and work at the same time."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3813,10 +3813,10 @@
   },
   {
    "id": "sv.a2.sent.u01_25",
-   "text": "Min morfars begravning var i byn.",
+   "text": "Min mormor är änka, och hon lever för sina barnbarn.",
    "translations": {
-    "ar": "جنازة جدي كانت في القرية.",
-    "en": "My grandfather's funeral was in the village."
+    "ar": "جدتي أرملة، وعايشة لحفيدها.",
+    "en": "My grandmother is a widow, and she lives for her grandchildren."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3825,10 +3825,10 @@
   },
   {
    "id": "sv.a2.sent.u01_26",
-   "text": "Min pappa skrev ett testamente, och jag ärvde huset.",
+   "text": "Min morfars begravning var i byn.",
    "translations": {
-    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
-    "en": "My father wrote a will, and I inherited the house."
+    "ar": "جنازة جدي كانت في القرية.",
+    "en": "My grandfather's funeral was in the village."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3837,10 +3837,10 @@
   },
   {
    "id": "sv.a2.sent.u01_27",
-   "text": "Arvet var litet men viktigt.",
+   "text": "Min pappa skrev ett testamente, och jag ärvde huset.",
    "translations": {
-    "ar": "الميراث كان صغير بس مهم.",
-    "en": "The inheritance was small but important."
+    "ar": "أبويا كتب وصية، وأنا ورثت البيت.",
+    "en": "My father wrote a will, and I inherited the house."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3849,10 +3849,10 @@
   },
   {
    "id": "sv.a2.sent.u01_28",
-   "text": "Att flytta till ett annat land var en vändpunkt, en riktig milstolpe i mitt liv.",
+   "text": "Arvet var litet men viktigt.",
    "translations": {
-    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
-    "en": "Moving to another country was a turning point, a real milestone in my life."
+    "ar": "الميراث كان صغير بس مهم.",
+    "en": "The inheritance was small but important."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3861,10 +3861,10 @@
   },
   {
    "id": "sv.a2.sent.u01_29",
-   "text": "Folk frågar ofta om min härkomst.",
+   "text": "Att flytta till ett annat land var en vändpunkt, en riktig milstolpe i mitt liv.",
    "translations": {
-    "ar": "الناس كتير بتسأل عن أصلي.",
-    "en": "People often ask about my origin."
+    "ar": "السفر لبلد تاني كان نقطة تحول، محطة مهمة في حياتي.",
+    "en": "Moving to another country was a turning point, a real milestone in my life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3873,10 +3873,10 @@
   },
   {
    "id": "sv.a2.sent.u01_30",
-   "text": "Den sommaren är mitt bästa minne.",
+   "text": "Folk frågar ofta om min härkomst.",
    "translations": {
-    "ar": "الصيف ده أحلى ذكرى عندي.",
-    "en": "That summer is my best memory."
+    "ar": "الناس كتير بتسأل عن أصلي.",
+    "en": "People often ask about my origin."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3885,10 +3885,10 @@
   },
   {
    "id": "sv.a2.sent.u01_31",
-   "text": "Jag kommer aldrig att glömma det ögonblicket.",
+   "text": "Den sommaren är mitt bästa minne.",
    "translations": {
-    "ar": "عمري ما هنسى اللحظة دي.",
-    "en": "I will never forget that moment."
+    "ar": "الصيف ده أحلى ذكرى عندي.",
+    "en": "That summer is my best memory."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3897,10 +3897,10 @@
   },
   {
    "id": "sv.a2.sent.u01_32",
-   "text": "Jag är tacksam för min familj, och jag saknar mina gamla vänner.",
+   "text": "Jag kommer aldrig att glömma det ögonblicket.",
    "translations": {
-    "ar": "أنا ممتن لعيلتي، ووحشني أصحابي القدام.",
-    "en": "I am grateful for my family, and I miss my old friends."
+    "ar": "عمري ما هنسى اللحظة دي.",
+    "en": "I will never forget that moment."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3909,10 +3909,10 @@
   },
   {
    "id": "sv.a2.sent.u01_33",
-   "text": "De första månaderna var ensamma.",
+   "text": "Jag lärde mig av varje misstag.",
    "translations": {
-    "ar": "أول شهور كنت وحيد.",
-    "en": "The first months were lonely."
+    "ar": "اتعلمت من كل غلطة.",
+    "en": "I learned from every mistake."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3921,10 +3921,10 @@
   },
   {
    "id": "sv.a2.sent.u01_34",
-   "text": "Jag ångrar ingenting.",
+   "text": "De första månaderna var ensamma.",
    "translations": {
-    "ar": "مش نادم على حاجة.",
-    "en": "I regret nothing."
+    "ar": "أول شهور كنت وحيد.",
+    "en": "The first months were lonely."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3933,10 +3933,10 @@
   },
   {
    "id": "sv.a2.sent.u01_35",
-   "text": "I början ville jag stanna, men till slut ville jag återvända.",
+   "text": "Jag ångrar ingenting.",
    "translations": {
-    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
-    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
+    "ar": "مش نادم على حاجة.",
+    "en": "I regret nothing."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3945,10 +3945,10 @@
   },
   {
    "id": "sv.a2.sent.u01_36",
-   "text": "Jag undertecknade brevet med min underskrift och skickade det till försäkringen.",
+   "text": "I början ville jag stanna, men till slut ville jag återvända.",
    "translations": {
-    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
-    "en": "I signed the letter with my signature and sent it to the insurance."
+    "ar": "في الأول كنت عايز أقعد، وفي الآخر عايز أرجع.",
+    "en": "At the beginning I wanted to stay, but at the end I wanted to return."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3957,10 +3957,10 @@
   },
   {
    "id": "sv.a2.sent.u01_37",
-   "text": "Jag tog ett lån för att betala mina skatter, och nu betalar jag tillbaka det från min inkomst.",
+   "text": "Jag undertecknade brevet med min underskrift och skickade det till försäkringen.",
    "translations": {
-    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
-    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
+    "ar": "وقّعت الخطاب بتوقيعي وبعته للتأمين.",
+    "en": "I signed the letter with my signature and sent it to the insurance."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3969,10 +3969,10 @@
   },
   {
    "id": "sv.a2.sent.u01_38",
-   "text": "Jag förvarar gamla foton i ett fotoalbum och skriver om dem i min dagbok.",
+   "text": "Jag tog ett lån för att betala mina skatter, och nu betalar jag tillbaka det från min inkomst.",
    "translations": {
-    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
-    "en": "I keep old photos in a photo album and write about them in my diary."
+    "ar": "أخدت قرض عشان أدفع الضرايب، ودلوقتي بسدده من دخلي.",
+    "en": "I took a loan to pay my taxes, and now I pay it back from my income."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3981,10 +3981,10 @@
   },
   {
    "id": "sv.a2.sent.u01_39",
-   "text": "Mina besparingar är små, men de räcker till ett lugnt liv.",
+   "text": "Jag förvarar gamla foton i ett fotoalbum och skriver om dem i min dagbok.",
    "translations": {
-    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
-    "en": "My savings are small, but they are enough for a quiet life."
+    "ar": "بحط الصور القديمة في ألبوم صور وبكتب عنها في يومياتي.",
+    "en": "I keep old photos in a photo album and write about them in my diary."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -3993,10 +3993,10 @@
   },
   {
    "id": "sv.a2.sent.u01_40",
-   "text": "Som tonåring kunde jag inte vänta på att bli vuxen.",
+   "text": "Mina besparingar är små, men de räcker till ett lugnt liv.",
    "translations": {
-    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
-    "en": "As a teenager I could not wait to be an adult."
+    "ar": "مدخراتي صغيرة، بس كفاية لحياة هادية.",
+    "en": "My savings are small, but they are enough for a quiet life."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4005,10 +4005,10 @@
   },
   {
    "id": "sv.a2.sent.u01_41",
-   "text": "Min pappa går i pension nästa år, och då lever han på sin pension.",
+   "text": "Som tonåring kunde jag inte vänta på att bli vuxen.",
    "translations": {
-    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
-    "en": "My father will retire next year, and then he will live on his pension."
+    "ar": "وأنا مراهق كنت مستني أبقى بالغ.",
+    "en": "As a teenager I could not wait to be an adult."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4017,10 +4017,10 @@
   },
   {
    "id": "sv.a2.sent.u01_42",
-   "text": "Vi åldras alla, och min ålder oroar mig inte.",
+   "text": "Min pappa går i pension nästa år, och då lever han på sin pension.",
    "translations": {
-    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
-    "en": "We all grow old, and my age does not worry me."
+    "ar": "أبويا هيتقاعد السنة الجاية، وبعدها هيعيش على المعاش.",
+    "en": "My father will retire next year, and then he will live on his pension."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4029,10 +4029,10 @@
   },
   {
    "id": "sv.a2.sent.u01_43",
-   "text": "När min son var en bebis sov jag lite.",
+   "text": "Vi åldras alla, och min ålder oroar mig inte.",
    "translations": {
-    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
-    "en": "When my son was a baby, I did not sleep much."
+    "ar": "كلنا بنكبر في السن، وسني مش مقلقني.",
+    "en": "We all grow old, and my age does not worry me."
    },
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
@@ -4041,6 +4041,18 @@
   },
   {
    "id": "sv.a2.sent.u01_44",
+   "text": "När min son var en bebis sov jag lite.",
+   "translations": {
+    "ar": "لما ابني كان بيبي، مكنتش بنام كتير.",
+    "en": "When my son was a baby, I did not sleep much."
+   },
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "needsReview": false,
+   "audioId": "sv.a2.sent.u01_44.audio"
+  },
+  {
+   "id": "sv.a2.sent.u01_45",
    "text": "Min önskan är ett lugnt liv nära min familj.",
    "translations": {
     "ar": "أمنيتي حياة هادية قريبة من عيلتي.",
@@ -4049,7 +4061,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "needsReview": false,
-   "audioId": "sv.a2.sent.u01_44.audio"
+   "audioId": "sv.a2.sent.u01_45.audio"
   },
   {
    "id": "sv.a2.sent.u02_01",
