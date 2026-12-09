@@ -6,6 +6,7 @@ import 'package:three_lang/core/providers.dart';
 import 'package:three_lang/core/responsive.dart';
 import 'package:three_lang/data/models/learner.dart';
 import 'package:three_lang/features/onboarding/first_run_screen.dart';
+import 'package:three_lang/features/onboarding/intro_screen.dart';
 import 'package:three_lang/features/polyglot/controller.dart';
 import 'package:three_lang/features/polyglot/models.dart';
 
@@ -27,6 +28,20 @@ void main() {
         );
         expect(tester.takeException(), isNull);
         expect(find.byType(FirstRunScreen), findsOneWidget);
+      });
+      testWidgets('${locale.languageCode} ${size.width}: intro fits', (
+        tester,
+      ) async {
+        tester.view.physicalSize = size;
+        tester.view.devicePixelRatio = 1;
+        addTearDown(tester.view.reset);
+        await pumpScreen(
+          tester,
+          const ResponsiveFrame(child: IntroScreen()),
+          locale: locale,
+        );
+        expect(tester.takeException(), isNull);
+        expect(find.byType(IntroScreen), findsOneWidget);
       });
     }
   }

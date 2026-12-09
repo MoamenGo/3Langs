@@ -12,6 +12,7 @@ import '../features/contrast/contrast_drill_screen.dart';
 import '../features/listening/listening_screen.dart';
 import '../features/german_roadmap/german_roadmap.dart';
 import '../features/onboarding/first_run_screen.dart';
+import '../features/onboarding/intro_screen.dart';
 import '../features/onboarding/placement_screen.dart';
 import '../features/onboarding/welcome_screen.dart';
 import '../features/polyglot/dictionary_screen.dart';
@@ -31,15 +32,16 @@ import '../features/writing/writing_screen.dart';
 
 final appRouter = GoRouter(
   initialLocation: '/',
-  // A new install starts by choosing its languages.
+  // A new install opens on the intro screen, then picks its languages.
   redirect: (_, s) =>
       FirstRun.done ||
+          s.matchedLocation == '/intro' ||
           s.matchedLocation == '/start' ||
           s.matchedLocation == '/welcome' ||
           s.matchedLocation == '/sign-in' ||
           s.matchedLocation.startsWith('/placement')
       ? null
-      : '/start',
+      : '/intro',
   routes: [
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => AppShell(shell: shell),
@@ -131,6 +133,7 @@ final appRouter = GoRouter(
         ),
       ],
     ),
+    GoRoute(path: '/intro', builder: (_, _) => const IntroScreen()),
     GoRoute(path: '/start', builder: (_, _) => const FirstRunScreen()),
     GoRoute(path: '/german', builder: (_, _) => const GermanRoadmapScreen()),
     GoRoute(path: '/welcome', builder: (_, _) => const WelcomeScreen()),

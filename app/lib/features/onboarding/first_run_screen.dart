@@ -17,6 +17,7 @@ import '../polyglot/models.dart';
 import '../polyglot/planner.dart';
 import '../polyglot/ui.dart' show TrX;
 import '../today/today_plan.dart';
+import 'intro_screen.dart' show StepDots;
 
 /// Whether the first-run language choice is done. Read from the device
 /// database before the first frame (see `main.dart`); true in tests.
@@ -159,30 +160,23 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 820),
             child: ListView(
-              padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
+              padding: const EdgeInsets.fromLTRB(16, 8, 20, 32),
               children: [
-                // Header and interface language.
+                // Back to the intro, step dots and interface language.
                 Row(
                   children: [
-                    Container(
-                      width: 44,
-                      height: 44,
-                      decoration: BoxDecoration(
-                        color: mx.primary,
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: const Icon(
-                        Icons.translate_rounded,
-                        color: Colors.white,
-                      ),
+                    IconButton(
+                      key: const Key('first-run-back'),
+                      tooltip: context.tr('Back', 'رجوع'),
+                      onPressed: () {
+                        final r = GoRouter.maybeOf(context);
+                        if (r == null) return;
+                        r.canPop() ? r.pop() : r.go('/intro');
+                      },
+                      icon: const Icon(Icons.arrow_back_rounded),
                     ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: BidiText(
-                        context.tr('Welcome to 3Lang', 'أهلاً بك في 3Lang'),
-                        style: t.headlineMedium,
-                      ),
-                    ),
+                    if (!FirstRun.done) const StepDots(step: 2, of: 2),
+                    const Spacer(),
                     if (settings != null)
                       SegmentedButton<String>(
                         key: const Key('first-run-ui'),
@@ -205,15 +199,20 @@ class _FirstRunScreenState extends ConsumerState<FirstRunScreen> {
                       ),
                   ],
                 ),
-                const SizedBox(height: 12),
+                const SizedBox(height: 14),
+                BidiText(
+                  context.tr('Build your plan', 'ابني خطتك'),
+                  style: t.headlineMedium?.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                const SizedBox(height: 6),
                 BidiText(
                   context.tr(
-                    'Start by choosing the languages you want to learn. '
-                        'Your weekly roadmap and your curriculum are built '
-                        'from this choice, and you can change it later.',
-                    'ابدأ باختيار اللغات التي تريد تعلمها. خطتك الأسبوعية '
-                        'ومنهجك الدراسي يُبنيان على هذا الاختيار، ويمكنك '
-                        'تغييره لاحقاً.',
+                    'Pick your languages, your level and your daily time. '
+                        'You can change all of it later in Settings.',
+                    'اختار لغاتك ومستواك ووقتك اليومي. تقدر تغيّر كل ده '
+                        'بعدين من الإعدادات.',
                   ),
                   style: t.bodyLarge?.copyWith(color: mx.muted),
                 ),
