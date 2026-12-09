@@ -27,23 +27,25 @@ class MatrixHubScreen extends ConsumerWidget {
         ? null
         : deck[s.conceptIndex.clamp(0, deck.length - 1)];
     final langs = s.activeLanguages;
+    final linked = concept == null
+        ? 0
+        : langs.where((l) => concept.lines[l.code] != null).length;
     return Scaffold(
       body: Column(
         children: [
           PolyTopBar(
-            title: 'Polyglot Matrix',
+            title: context.tr('Polyglot Matrix', 'المصفوفة'),
             subtitle: context.tr(
-              'SIMULTANEOUS MULTI-LANGUAGE HUB',
-              'مركز تعلم اللغات المتزامن',
+              'ONE IDEA IN ALL YOUR LANGUAGES',
+              'فكرة واحدة بكل لغاتك',
             ),
           ),
           Expanded(
             child: PageBody(
+              maxWidth: 1100,
               children: [
-                _LanguageLayers(state: s),
-                const SizedBox(height: 16),
-                _ModeSwitcher(current: s.aspect),
-                const SizedBox(height: 16),
+                _Controls(state: s),
+                const SizedBox(height: 14),
                 if (concept == null)
                   Panel(
                     child: Text(
@@ -61,22 +63,34 @@ class MatrixHubScreen extends ConsumerWidget {
                   ),
                   const SizedBox(height: 20),
                   SectionLabel(
-                    context.tr(
-                      'Comparative matrix cards',
-                      'بطاقات المقارنة المتوازية',
-                    ),
+                    context.tr('Side by side', 'نفس الجملة بلغاتك'),
                     icon: Icons.view_column_outlined,
                     color: context.mx.ink,
                     trailing: Text(
                       context.tr(
-                        '${langs.where((l) => concept.lines[l.code] != null).length} of ${langs.length} linked',
-                        '${langs.where((l) => concept.lines[l.code] != null).length} من ${langs.length} مرتبطة',
+                        '$linked of ${langs.length} languages',
+                        '$linked من ${langs.length} لغات',
                       ),
                       style: monoStyle(context),
                     ),
                   ),
-                  const SizedBox(height: 12),
-                  _ParallelDeck(concept: concept, langs: langs, mode: s.aspect),
+                  const SizedBox(height: 10),
+                  // Swipe sideways to move between concepts.
+                  GestureDetector(
+                    behavior: HitTestBehavior.translucent,
+                    onHorizontalDragEnd: (d) {
+                      final v = d.primaryVelocity ?? 0;
+                      if (v.abs() < 300) return;
+                      // Swiping toward the reading direction's end goes on.
+                      final forward = context.isAr ? v > 0 : v < 0;
+                      ctl.step(forward ? 1 : -1);
+                    },
+                    child: _ParallelDeck(
+                      concept: concept,
+                      langs: langs,
+                      mode: s.aspect,
+                    ),
+                  ),
                   const SizedBox(height: 20),
                   _PracticeStrip(
                     concept: concept,
@@ -97,94 +111,114 @@ class MatrixHubScreen extends ConsumerWidget {
   }
 }
 
-/// "Synchronized matrix layers": language pills to switch languages on and
-/// off, plus adding custom languages.
-class _LanguageLayers extends ConsumerWidget {
-  const _LanguageLayers({required this.state});
+/// One panel with the two controls of the page: which languages are on, and
+/// which learning method the deck shows.
+class _Controls extends ConsumerWidget {
+  const _Controls({required this.state});
   final PolyglotState state;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final ctl = ref.read(polyglotProvider.notifier);
-    final n = state.active.length;
     final mx = context.mx;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    final t = Theme.of(context).textTheme;
+    final n = state.active.length;
+    // Active languages first, in the learner's order, then the rest.
+    final ordered = [
+      ...state.activeLanguages,
+      ...state.languages.where((l) => !state.active.contains(l.code)),
+    ];
+
+    Widget label(IconData icon, String text, [Widget? trailing]) => Row(
       children: [
-        SectionLabel(
-          context.tr(
-            'Synchronized matrix layers ($n active)',
-            'طبقات المصفوفة المتزامنة ($n مفعّلة)',
-          ),
-          icon: Icons.layers_outlined,
-          trailing: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-            decoration: BoxDecoration(
-              color: mx.primary.withValues(alpha: 0.12),
-              borderRadius: BorderRadius.circular(4),
-            ),
-            child: Text(
-              n >= 4
-                  ? context.tr('Polyglot ×$n', 'متعدد ×$n')
-                  : context.tr(
-                      'Add ${4 - n} more for 4+',
-                      'أضف ${4 - n} للوصول إلى 4+',
-                    ),
-              style: monoStyle(context, size: 10.5, color: mx.primary),
-            ),
+        Icon(icon, size: 17, color: mx.primary),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(
+            text,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: t.titleSmall,
           ),
         ),
-        const SizedBox(height: 10),
-        ChipRow(
-          children: [
-            for (final l in state.languages)
-              LangChip(
-                lang: l,
-                selected: state.active.contains(l.code),
-                showLevel: true,
-                onTap: () => ctl.toggleLanguage(l.code),
-              ),
-            Material(
-              color: mx.surface,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(4),
-                side: BorderSide(color: mx.rule),
-              ),
-              child: InkWell(
-                key: const Key('add-language'),
-                onTap: () => showAddLanguageDialog(context, ref),
-                borderRadius: BorderRadius.circular(4),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 7,
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(Icons.add, size: 16, color: mx.primary),
-                      const SizedBox(width: 4),
-                      Text(
-                        context.tr('Add language', 'إضافة لغة'),
-                        style: Theme.of(context).textTheme.labelLarge!
-                            .copyWith(color: mx.primary),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
+        ?trailing,
+      ],
+    );
+
+    return Panel(
+      padding: const EdgeInsets.fromLTRB(16, 10, 8, 14),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          label(
+            Icons.layers_outlined,
+            context.tr('Your languages ($n on)', 'لغاتك ($n شغّالة)'),
             IconButton(
               tooltip: context.tr(
                 'Manage languages & levels',
                 'إدارة اللغات والمستويات',
               ),
+              visualDensity: VisualDensity.compact,
               onPressed: () => showManageLanguages(context, ref),
-              icon: const Icon(Icons.tune),
+              icon: Icon(Icons.tune, color: mx.muted),
             ),
-          ],
-        ),
-      ],
+          ),
+          const SizedBox(height: 6),
+          ChipRow(
+            children: [
+              for (final l in ordered)
+                LangChip(
+                  lang: l,
+                  selected: state.active.contains(l.code),
+                  showLevel: true,
+                  onTap: () => ctl.toggleLanguage(l.code),
+                ),
+              Material(
+                color: Colors.transparent,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(99),
+                  side: BorderSide(color: mx.primary.withValues(alpha: 0.5)),
+                ),
+                child: InkWell(
+                  key: const Key('add-language'),
+                  onTap: () => showAddLanguageDialog(context, ref),
+                  borderRadius: BorderRadius.circular(99),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 14,
+                      vertical: 8,
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(Icons.add, size: 16, color: mx.primary),
+                        const SizedBox(width: 4),
+                        Text(
+                          context.tr('Add language', 'إضافة لغة'),
+                          style: t.labelLarge!.copyWith(color: mx.primary),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Divider(height: 1, color: mx.rule),
+          const SizedBox(height: 10),
+          Padding(
+            padding: const EdgeInsetsDirectional.only(end: 8),
+            child: label(
+              Icons.auto_awesome_outlined,
+              context.tr('Learning method', 'طريقة التعلم'),
+            ),
+          ),
+          const SizedBox(height: 8),
+          _ModeSwitcher(current: state.aspect),
+        ],
+      ),
     );
   }
 }
@@ -198,42 +232,33 @@ class _ModeSwitcher extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final ctl = ref.read(polyglotProvider.notifier);
     final concepts = ref.watch(polyglotProvider).concepts;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    return ChipRow(
       children: [
-        SectionLabel(
-          context.tr('Learning method', 'طريقة التعلم'),
-          icon: Icons.tune_outlined,
-          color: context.mx.muted,
+        FilterPill(
+          key: const Key('mode-all'),
+          label: context.tr('All methods', 'كل الطرق'),
+          icon: Icons.apps,
+          selected: current == null,
+          count: concepts.length,
+          onTap: () => ctl.setAspect(null),
         ),
-        const SizedBox(height: 10),
-        ChipRow(
-          children: [
-            FilterPill(
-              key: const Key('mode-all'),
-              label: context.tr('All methods', 'كل الطرق'),
-              icon: Icons.apps,
-              selected: current == null,
-              count: concepts.length,
-              onTap: () => ctl.setAspect(null),
-            ),
-            for (final a in Aspect.values)
-              FilterPill(
-                key: Key('mode-${a.name}'),
-                label: a.label(context.ui),
-                icon: aspectIcon(a),
-                selected: current == a,
-                count: concepts.where((c) => c.aspect == a).length,
-                onTap: () => ctl.setAspect(a),
-              ),
-          ],
-        ),
+        for (final a in Aspect.values)
+          FilterPill(
+            key: Key('mode-${a.name}'),
+            label: a.label(context.ui),
+            icon: aspectIcon(a),
+            selected: current == a,
+            count: concepts.where((c) => c.aspect == a).length,
+            onTap: () => ctl.setAspect(a),
+          ),
+        const SizedBox(width: 8),
       ],
     );
   }
 }
 
-/// "Concept of the day" card with deck navigation and quick actions.
+/// The concept being studied: title, meaning, where you are in the deck,
+/// previous / play all / next, and quick actions.
 class _ConceptHeader extends ConsumerWidget {
   const _ConceptHeader({
     required this.concept,
@@ -250,117 +275,155 @@ class _ConceptHeader extends ConsumerWidget {
     final t = Theme.of(context).textTheme;
     final mx = context.mx;
     final wide = MediaQuery.sizeOf(context).width >= 700;
+
+    Widget navButton(Key key, String tip, IconData icon, int delta) =>
+        IconButton.filledTonal(
+          key: key,
+          tooltip: tip,
+          style: IconButton.styleFrom(
+            minimumSize: const Size(52, 52),
+            backgroundColor: mx.primary.withValues(alpha: 0.10),
+            foregroundColor: mx.primary,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(16),
+            ),
+          ),
+          onPressed: () => ctl.step(delta),
+          // Arrow icons flip by themselves in Arabic.
+          icon: Icon(icon),
+        );
+
     return Panel(
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 16),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
             children: [
-              Icon(aspectIcon(concept.aspect), size: 18, color: mx.amber),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(
-                  context.tr(
-                    'CONCEPT · ${concept.aspect.en.toUpperCase()}',
-                    'المفهوم · ${concept.aspect.ar}',
-                  ),
-                  style: t.labelMedium!.copyWith(
-                    color: mx.amber,
-                    letterSpacing: context.isAr ? 0 : 1.1,
-                  ),
-                ),
-              ),
               Flexible(
-                child: Text(
-                  '${index + 1}/$total · ${concept.level}',
-                  textDirection: TextDirection.ltr,
-                  softWrap: false,
-                  overflow: TextOverflow.fade,
-                  style: monoStyle(context),
+                flex: 5,
+                child: Tag(
+                  concept.aspect.label(context.ui),
+                  icon: aspectIcon(concept.aspect),
+                  color: mx.amber,
                 ),
               ),
-              IconButton(
-                visualDensity: VisualDensity.compact,
-                key: const Key('concept-prev'),
-                tooltip: context.tr('Previous', 'السابق'),
-                onPressed: () => ctl.step(-1),
-                icon: Icon(
-                  context.isAr ? Icons.chevron_right : Icons.chevron_left,
+              const SizedBox(width: 6),
+              Tag(concept.level, color: mx.primary),
+              const SizedBox(width: 8),
+              const Spacer(),
+              Text(
+                '${index + 1} / $total',
+                textDirection: TextDirection.ltr,
+                softWrap: false,
+                style: monoStyle(context, size: 12),
+              ),
+            ],
+          ),
+          const SizedBox(height: 14),
+          Text(
+            concept.title(context.ui),
+            style: (wide ? t.headlineLarge : t.headlineSmall)!.copyWith(
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            context.isAr
+                ? concept.meaning(context.ui)
+                : '“${concept.meaning(context.ui)}”',
+            style: t.titleMedium!.copyWith(color: mx.muted),
+          ),
+          const SizedBox(height: 14),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(99),
+            child: LinearProgressIndicator(
+              value: total == 0 ? 0 : (index + 1) / total,
+              minHeight: 5,
+              color: mx.primary,
+              backgroundColor: mx.surface2,
+            ),
+          ),
+          const SizedBox(height: 14),
+          Row(
+            children: [
+              navButton(
+                const Key('concept-prev'),
+                context.tr('Previous', 'السابق'),
+                Icons.arrow_back_rounded,
+                -1,
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: FilledButton.icon(
+                  key: const Key('play-all'),
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(52),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                  ),
+                  onPressed: () => _playAll(context, ref, concept),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: Text(
+                    context.tr('Hear all languages', 'اسمع كل اللغات'),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                 ),
               ),
-              IconButton(
-                visualDensity: VisualDensity.compact,
-                key: const Key('concept-next'),
-                tooltip: context.tr('Next', 'التالي'),
-                onPressed: () => ctl.step(1),
-                icon: Icon(
-                  context.isAr ? Icons.chevron_left : Icons.chevron_right,
-                ),
+              const SizedBox(width: 10),
+              navButton(
+                const Key('concept-next'),
+                context.tr('Next', 'التالي'),
+                Icons.arrow_forward_rounded,
+                1,
               ),
             ],
           ),
           const SizedBox(height: 6),
-          Text(
-            concept.title(context.ui),
-            style: wide ? t.headlineLarge : t.headlineSmall,
-          ),
-          const SizedBox(height: 6),
-          Text.rich(
-            TextSpan(
-              children: [
-                TextSpan(
-                  text: context.tr('Target expression: ', 'التعبير المستهدف: '),
-                  style: t.bodyMedium!.copyWith(color: mx.muted),
-                ),
-                TextSpan(
-                  text: '“${concept.meaning(context.ui)}”',
-                  style: t.bodyMedium!.copyWith(fontWeight: FontWeight.w600),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 14),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
+          Row(
             children: [
-              OutlinedButton.icon(
-                key: const Key('pin-concept'),
-                onPressed: () {
-                  ctl.pinConcept(concept);
-                  showSnack(
-                    context,
-                    context.tr(
-                      'Pinned to your notebook',
-                      'تم التثبيت في المذكرة',
-                    ),
-                  );
-                },
-                icon: const Icon(Icons.push_pin_outlined, size: 18),
-                label: Text(context.tr('Pin to notebook', 'تثبيت في المذكرة')),
+              Expanded(
+                child: TextButton.icon(
+                  key: const Key('pin-concept'),
+                  onPressed: () {
+                    ctl.pinConcept(concept);
+                    showSnack(
+                      context,
+                      context.tr(
+                        'Pinned to your notebook',
+                        'تم التثبيت في المذكرة',
+                      ),
+                    );
+                  },
+                  icon: const Icon(Icons.push_pin_outlined, size: 18),
+                  label: Text(
+                    context.tr('Pin to notebook', 'ثبّت في المذكرة'),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
               ),
-              OutlinedButton.icon(
-                onPressed: () {
-                  final en = concept.lines['en']?.text ?? concept.meaningEn;
-                  final word = concept.wordGroups.isEmpty
-                      ? ''
-                      : concept.wordGroups.first;
-                  context.go(
-                    word.isEmpty
-                        ? '/dictionary?q=${Uri.encodeQueryComponent(en.split(' ').last.replaceAll(RegExp(r'[^\w]'), ''))}'
-                        : '/dictionary?group=${Uri.encodeQueryComponent(word)}',
-                  );
-                },
-                icon: const Icon(Icons.manage_search, size: 18),
-                label: Text(context.tr('Search lexicon', 'البحث في القاموس')),
-              ),
-              FilledButton.icon(
-                key: const Key('play-all'),
-                onPressed: () => _playAll(context, ref, concept),
-                icon: const Icon(Icons.play_arrow, size: 18),
-                label: Text(
-                  context.tr('Play all languages', 'تشغيل كل اللغات'),
+              Expanded(
+                child: TextButton.icon(
+                  onPressed: () {
+                    final en = concept.lines['en']?.text ?? concept.meaningEn;
+                    final word = concept.wordGroups.isEmpty
+                        ? ''
+                        : concept.wordGroups.first;
+                    context.go(
+                      word.isEmpty
+                          ? '/dictionary?q=${Uri.encodeQueryComponent(en.split(' ').last.replaceAll(RegExp(r'[^\w]'), ''))}'
+                          : '/dictionary?group=${Uri.encodeQueryComponent(word)}',
+                    );
+                  },
+                  icon: const Icon(Icons.manage_search, size: 18),
+                  label: Text(
+                    context.tr('In the dictionary', 'في القاموس'),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                 ),
               ),
             ],
@@ -486,7 +549,19 @@ class _ConceptCardState extends ConsumerState<ConceptCard> {
 
     final header = Row(
       children: [
-        Expanded(child: LangBadge(l)),
+        Expanded(
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: Container(
+              padding: const EdgeInsetsDirectional.fromSTEB(10, 5, 12, 5),
+              decoration: BoxDecoration(
+                color: langColor(l).withValues(alpha: 0.14),
+                borderRadius: BorderRadius.circular(99),
+              ),
+              child: LangBadge(l, dense: true),
+            ),
+          ),
+        ),
         if (l.rtl) ...[Tag('RTL', color: mx.amber), const SizedBox(width: 6)],
         Tooltip(
           message: context.tr(

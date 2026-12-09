@@ -196,10 +196,10 @@ class Tag extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = color ?? context.mx.muted;
     final child = Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
       decoration: BoxDecoration(
         color: filled ? c : c.withValues(alpha: 0.10),
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(99),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -225,7 +225,7 @@ class Tag extends StatelessWidget {
         ? child
         : InkWell(
             onTap: onTap,
-            borderRadius: BorderRadius.circular(4),
+            borderRadius: BorderRadius.circular(99),
             child: child,
           );
   }
@@ -292,10 +292,11 @@ class Panel extends StatelessWidget {
   Widget build(BuildContext context) {
     final mx = context.mx;
     return Frosted(
+      radius: 16,
       child: Material(
         color: color ?? mx.surface,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8),
+          borderRadius: BorderRadius.circular(16),
           side: BorderSide(color: borderColor ?? mx.rule),
         ),
         clipBehavior: Clip.antiAlias,
@@ -326,7 +327,7 @@ class Inset extends StatelessWidget {
     padding: padding,
     decoration: BoxDecoration(
       color: color ?? context.mx.surface2,
-      borderRadius: BorderRadius.circular(6),
+      borderRadius: BorderRadius.circular(12),
     ),
     child: child,
   );
@@ -649,15 +650,15 @@ class LangChip extends StatelessWidget {
     return Material(
       color: selected ? mx.primary : mx.surface,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(99),
         side: BorderSide(color: selected ? mx.primary : mx.rule),
       ),
       child: InkWell(
         key: Key('lang-chip-${lang.code}'),
         onTap: onTap,
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(99),
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -679,7 +680,7 @@ class LangChip extends StatelessWidget {
                     color: selected
                         ? Colors.white.withValues(alpha: 0.18)
                         : mx.surface2,
-                    borderRadius: BorderRadius.circular(3),
+                    borderRadius: BorderRadius.circular(99),
                   ),
                   child: Text(
                     lang.rtl ? '${lang.level} · RTL' : lang.level,
@@ -719,14 +720,14 @@ class FilterPill extends StatelessWidget {
     return Material(
       color: selected ? mx.primary : mx.surface2,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(99),
         side: BorderSide(color: selected ? mx.primary : mx.rule),
       ),
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(99),
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
