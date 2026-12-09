@@ -21,7 +21,7 @@ letter_char | n | letter (alphabet) | حرف | der Buchstabe, Buchstaben | de le
 spell | v | to spell | يتهجى | buchstabieren | spellen | stava
 conversation | n | conversation | كلام | das Gespräch, Gespräche | het gesprek, gesprekken | ett samtal, samtal
 introduce | v | to introduce oneself | يعرّف بنفسه | sich vorstellen | zich voorstellen | presentera sig
-greet | v | to greet | يحيّي | begrüßen | begroeten | hälsa på
+greet | v | to greet | يحيّي | begrüßen | begroeten | hälsa 
 say_goodbye | v | to say goodbye | يودّع | sich verabschieden | afscheid nemen | ta farväl
 welcome | adj | welcome | أهلًا وسهلًا | willkommen | welkom | välkommen
 excuse | v | to excuse | يعتذر | sich entschuldigen | zich verontschuldigen | ursäkta sig
@@ -47,7 +47,7 @@ baby | n | baby | بيبي | das Baby, Babys | de baby, baby's | en bebis, bebis
 boy | n | boy | ولد | der Junge, Jungen | de jongen, jongens | en pojke, pojkar
 girl | n | girl | بنت | das Mädchen, Mädchen | het meisje, meisjes | en flicka, flickor
 man | n | man | راجل | der Mann, Männer | de man, mannen | en man, män
-grandson | n | grandchild | حفيد | der Enkel, Enkel | het kleinkind, kleinkinderen | ett barnbarn, barnbarn
+grandson | n | grandson | حفيد | der Enkel, Enkel | het kleinkind, kleinkinderen | ett barnbarn, barnbarn
 single | adj | single | أعزب | ledig | single | singel
 divorced | adj | divorced | مطلق | geschieden | gescheiden | skild
 wedding | n | wedding | فرح | die Hochzeit, Hochzeiten | de bruiloft, bruiloften | ett bröllop, bröllop

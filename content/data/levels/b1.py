@@ -54,7 +54,7 @@ essay | n | essay | مقال | der Aufsatz, Aufsätze | het opstel, opstellen | 
 textbook | n | textbook | كتاب دراسي | das Lehrbuch, Lehrbücher | het leerboek, leerboeken | läroboken
 vocabulary | n | vocabulary | مفردات | der Wortschatz | de woordenschat | ordförrådet
 grammar_rule | n | grammar rule | قاعدة نحوية | die Grammatikregel, Grammatikregeln | de grammaticaregel | grammatikregeln
-fluency | n | fluency | طلاقة | die Flüssigkeit | de vloeiendheid | flytet
+fluency | n | fluency | طلاقة | die Geläufigkeit | de vloeiendheid | flytet
 translation | n | translation | ترجمة | die Übersetzung, Übersetzungen | de vertaling, vertalingen | översättningen
 revision | n | revision | مراجعة | die Wiederholung, Wiederholungen | de herhaling, herhalingen | repetitionen
 plagiarism | n | plagiarism | سرقة علمية | das Plagiat, Plagiate | het plagiaat | plagiatet
@@ -141,7 +141,7 @@ To pass the exam you need effort and the ability to concentrate. | عشان تن
         "grammar": {
             "de": G(("The Präteritum", "الماضي البسيط (Präteritum)"),
                     ("In writing and stories German uses the Präteritum. Regular verbs: stem + -te: ich erklärte, du erklärtest, er erklärte, wir erklärten. Irregular verbs change their vowel and have no ending for ich/er: gehen → ging, kommen → kam, bestehen → bestand, verstehen → verstand.\n\nModal verbs: konnte, musste, wollte, durfte, sollte.",
-                     "في الكتابة والحكايات الألماني بيستخدم الـ Präteritum. الأفعال المنتظمة: الجذر + ‎-te: ich erklärte, du erklärtest, er erklärte, wir erklärten. والشاذة بيتغير حرفها المتحرك ومن غير نهاية مع ich/er: gehen ← ging، kommen ← kam، bestehen ← bestand، verstehen ← verstand.\n\nأفعال الوجه: konnte، musste، wollte، durfte، sollte."),
+                     "في الكتابة والحكايات الألماني بيستخدم الـ Präteritum. الأفعال المنتظمة: الجذر + ‎-te: ich erklärte, du erklärtest, er erklärte, wir erklärten. والشاذة بيتغير حرفها المتحرك ومن غير نهاية مع ich/er: gehen ← ging، kommen ← kam، bestehen ← bestand، verstehen ← verstand.\n\nالأفعال الناقصة: konnte، musste، wollte، durfte، sollte."),
                     [("Die Lehrerin ___ die Grammatik. (erklären)", "erklärte", "erklären"), ("Letztes Jahr ___ ich die Prüfung. (bestehen)", "bestand", "bestehen"),
                      ("Wir ___ nach Hause. (gehen)", "gingen", "gehen"), ("Ich ___ nicht kommen. (können)", "konnte", "können")]),
             "nl": G(("The imperfectum (simple past)", "الماضي البسيط (imperfectum)"),
@@ -174,12 +174,12 @@ requirement | n | requirement | شرط | die Voraussetzung, Voraussetzungen | de
 workload | n | workload | حجم الشغل | die Arbeitsbelastung | de werkdruk | arbetsbelastningen
 experience_job | n | work experience | خبرة عمل | die Berufserfahrung | de werkervaring | arbetserfarenheten
 salary_negotiation | n | salary negotiation | تفاوض على المرتب | die Gehaltsverhandlung, Gehaltsverhandlungen | de salarisonderhandeling | löneförhandlingen
-contract_type | n | permanent contract | عقد دائم | der unbefristete Vertrag | het vaste contract | den tillsvidareanställning
+contract_type | n | permanent contract | عقد دائم | der unbefristete Vertrag | het vaste contract | en tillsvidareanställning 
 overtime_pay | n | overtime pay | أجر إضافي | die Überstundenvergütung | de overwerkvergoeding | övertidsersättningen
 training_on_job | n | further training | تدريب إضافي | die Fortbildung, Fortbildungen | de bijscholing, bijscholingen | vidareutbildningen
 ambition_job | n | career goal | هدف مهني | das Berufsziel, Berufsziele | het loopbaandoel, loopbaandoelen | karriärmålet
 candidate | n | candidate | متقدم للوظيفة | der Bewerber, Bewerber | de kandidaat, kandidaten | kandidaten, kandidaterna
-feedback_work | n | performance review | تقييم أداء | die Leistungsbeurteilung | de functioneringsgesprek | medarbetarsamtalet
+feedback_work | n | performance review | تقييم أداء | die Leistungsbeurteilung | het functioneringsgesprek | medarbetarsamtalet
 freelance | adj | freelance | فريلانس | freiberuflich | freelance | frilans
 shortlist | n | shortlist | قائمة مختصرة | die Auswahlliste, Auswahllisten | de shortlist, shortlists | slutlistan
 reference_letter | n | reference letter | خطاب توصية | das Empfehlungsschreiben | de aanbevelingsbrief | rekommendationsbrevet
@@ -225,7 +225,7 @@ Inflation and unemployment are the main topics of the debate. | التضخم و�
 The trade union started a negotiation about the workload. | النقابة بدأت مفاوضات عن حجم العمل. | Die Gewerkschaft begann eine Verhandlung über die Arbeitsbelastung. | De vakbond begon een onderhandeling over de werkdruk. | Facket inledde en förhandling om arbetsbelastningen.
 He sent his cover letter and his reference to the department. | بعت خطاب التقديم والتوصية للقسم. | Er schickte sein Anschreiben und sein Zeugnis an die Abteilung. | Hij stuurde zijn sollicitatiebrief en zijn referentie naar de afdeling. | Han skickade sitt personliga brev och sin referens till avdelningen.
 After the internship she got a full-time job, and later a promotion. | بعد التدريب أخدت شغل دوام كامل وبعدين ترقية. | Nach dem Praktikum bekam sie eine Vollzeitstelle und später eine Beförderung. | Na de stage kreeg ze een fulltimebaan en later promotie. | Efter praktiken fick hon en heltidstjänst och senare befordran.
-Remote work is flexible, but it needs good teamwork. | العمل عن بعد مرن، بس محتاج عمل جماعي كويس. | Heimarbeit ist flexibel, braucht aber gute Teamarbeit. | Thuiswerken is flexibel, maar het vraagt goed teamwork. | Distansarbete är flexibelt men kräver bra lagarbete.
+Remote work is flexible, but it needs good teamwork. | العمل عن بعد مرن، بس محتاج عمل جماعي كويس. | Homeoffice ist flexibel, braucht aber gute Teamarbeit. | Thuiswerken is flexibel, maar het vraagt goed teamwork. | Distansarbete är flexibelt men kräver bra lagarbete.
 Unemployed applicants need work experience and a qualification. | المتقدمين العاطلين محتاجين خبرة ومؤهل. | Arbeitslose Bewerber brauchen Berufserfahrung und eine Qualifikation. | Werkloze kandidaten hebben werkervaring en een kwalificatie nodig. | Arbetslösa kandidater behöver arbetserfarenhet och en kvalifikation.
 The salary negotiation is a prerequisite for the permanent contract. | التفاوض على الراتب شرط للعقد الدائم. | Die Gehaltsverhandlung ist die Voraussetzung für den unbefristeten Vertrag. | De salarisonderhandeling is de vereiste voor het vaste contract. | Löneförhandlingen är förutsättningen för den tillsvidareanställning.
 Overtime pay and further training are part of the career goal. | أجر الساعات الإضافية والتدريب المستمر جزء من هدف المسار المهني. | Überstundenvergütung und Fortbildung gehören zum Berufsziel. | Overwerkvergoeding en bijscholing horen bij het loopbaandoel. | Övertidsersättning och vidareutbildning hör till karriärmålet.
@@ -351,7 +351,7 @@ account_bank | n | bank account | حساب بنكي | das Bankkonto, Bankkonten 
 transfer_money | v | to transfer money | يحوّل فلوس | überweisen | overmaken | överföra
 withdraw | v | to withdraw cash | يسحب كاش | abheben | opnemen | ta ut
 exchange_currency | v | to exchange currency | يصرف عملة | Geld wechseln | geld wisselen | växla pengar
-bargain | n | bargain | حاجة رخيصة | das Schnäppchen, Schnäppchen | de koopje, koopjes | fyndet
+bargain | n | bargain | حاجة رخيصة | das Schnäppchen, Schnäppchen | het koopje, koopjes | fyndet
 expensive_habit | n | expensive habit | عادة مكلفة | die teure Gewohnheit | de dure gewoonte | den dyra vanan
 save_money | v | to save money | يحوّش | sparen | sparen | spara
 spend_money | v | to spend money | يصرف فلوس | ausgeben | uitgeven | spendera
@@ -410,12 +410,12 @@ You can exchange the item and transfer the money to the bank account. | تقدر
 Spending less is valuable when every expense counts. | الصرف أقل حاجة مفيدة لما كل مصروف بيفرق. | Weniger ausgeben ist wertvoll, wenn jede Ausgabe zählt. | Minder uitgeven is waardevol als elke uitgave telt. | Att lägga ut mindre är värdefullt när varje utgift räknas.
 """,
         "grammar": {
-            "de": G(("Passive with modal verbs; n-declension", "المجهول مع أفعال الوجه؛ تصريف n"),
+            "de": G(("Passive with modal verbs; n-declension", "المجهول مع الأفعال الناقصة؛ تصريف n"),
                     ("Modal verb + participle + werden (at the end): Das Produkt kann umgetauscht werden. Die Rechnung muss bezahlt werden.\n\nSome masculine nouns add -(e)n in every case except the nominative singular: der Kunde → den Kunden, dem Kunden, des Kunden. Others: der Kollege, der Student, der Mensch, der Nachbar, der Herr (Herrn).",
                      "فعل وجه + اسم المفعول + werden (في الآخر): Das Produkt kann umgetauscht werden. Die Rechnung muss bezahlt werden.\n\nفيه أسماء مذكرة بتزود ‎-(e)n في كل الحالات إلا الفاعل المفرد: der Kunde ← den Kunden، dem Kunden، des Kunden. وغيرها: der Kollege، der Student، der Mensch، der Nachbar، der Herr (Herrn)."),
                     [("Das Produkt kann umgetauscht ___.", "werden", "werden"), ("Die Rechnung ___ bezahlt werden.", "muss", "müssen"),
                      ("Ich spreche mit dem ___. (Kunde)", "Kunden", "der Kunde"), ("Ich gebe zu viel Geld ___. (ausgeben)", "aus", "ausgeben")]),
-            "nl": G(("Passive with modal verbs; uitgeven aan", "المجهول مع أفعال الوجه؛ uitgeven aan"),
+            "nl": G(("Passive with modal verbs; uitgeven aan", "المجهول مع الأفعال الناقصة؛ uitgeven aan"),
                     ("Modal + worden + participle (both orders are fine at the end): Het product kan worden geruild / kan geruild worden. De rekening moet worden betaald.\n\nDutch nouns don't decline: de klant, met de klant.\n\nSpend on = uitgeven aan: Ik geef te veel geld uit aan kleding.",
                      "فعل وجه + worden + اسم المفعول (الترتيبين ينفعوا في الآخر): Het product kan worden geruild / kan geruild worden. De rekening moet worden betaald.\n\nالأسماء الهولندية مش بتتصرف: de klant، met de klant.\n\nيصرف على = uitgeven aan: Ik geef te veel geld uit aan kleding."),
                     [("Het product kan worden ___. (ruilen)", "geruild", "ruilen"), ("De rekening ___ worden betaald.", "moet", "moeten"),
@@ -510,7 +510,7 @@ The air quality in the city centre is poor. | جودة الهواء في وسط 
 The power grid failed and the whole district had a blackout. | شبكة الكهرباء وقعت والحي كله قطع. | Das Stromnetz fiel aus, und der ganze Bezirk hatte einen Stromausfall. | Het stroomnet viel uit en de hele wijk had een stroomstoring. | Elnätet föll och hela stadsdelen fick strömavbrott.
 The report assesses the environmental impact of the project. | التقرير بيقيم الأثر البيئي للمشروع. | Der Bericht bewertet die Umweltbelastung des Projekts. | Het rapport beoordeelt de milieubelasting van het project. | Rapporten bedömer projektets miljöpåverkan.
 Waste separation, the compost and the green space belong to the neighbourhood. | فصل الزبالة والكمبوست والمساحة الخضراء جزء من الحي. | Mülltrennung, Kompost und Grünfläche gehören zum Viertel. | Afvalscheiding, compost en groenvoorziening horen bij de buurt. | Avfallssorteringen, komposten och grönområdet hör till området.
-The solar panel and the wind turbine should cut the ecological footprint. | السخان الشمسي وطاحونة الهواء المفروض يقللوا البصمة البيئية. | Die Solaranlage und das Windrad sollen den ökologischen Fußabdruck senken. | Het zonnepaneel en de windturbine moeten de ecologische voetafdruk verlagen. | Solpanelen och vindkraftverket ska minska det ekologiska fotavtrycket.
+The solar panel and the wind turbine should cut the ecological footprint. | الخلية الشمسية والتوربينة المفروض يقللوا البصمة البيئية. | Die Solaranlage und das Windrad sollen den ökologischen Fußabdruck senken. | Het zonnepaneel en de windturbine moeten de ecologische voetafdruk verlagen. | Solpanelen och vindkraftverket ska minska det ekologiska fotavtrycket.
 Plastic waste, the species and the insect suffer from the temperature rise. | البلاستيك والنوع والحشرة بيعانوا من ارتفاع الحرارة. | Plastikmüll, die Art und das Insekt leiden unter dem Temperaturanstieg. | Plastic afval, de soort en het insect lijden onder de temperatuurstijging. | Plastavfallet, arten och insekten lider av temperaturökningen.
 The damage report mentions the water shortage and the extreme weather. | تقرير الضرر بيذكر نقص المياه والطقس المتطرف. | Die Schadensmeldung nennt die Wasserknappheit und das Extremwetter. | De schaderapport noemt het watertekort en het extreme weer. | Skaderapporten nämner vattenbristen och extremvädret.
 """,
@@ -603,7 +603,7 @@ source_check | n | cross-check | تحقق متقاطع | die Gegenprüfung, Gege
 eye_witness | n | eyewitness | شاهد عيان | der Augenzeuge, Augenzeugen | de ooggetuige, ooggetuigen | ögonvittnet
 headline_analysis | n | caption | تعليق مصور | die Bildunterschrift, Bildunterschriften | het onderschrift, onderschriften | bildtexten
 press_release | n | press release | بيان صحفي | die Pressemitteilung, Pressemitteilungen | het persbericht, persberichten | pressmeddelandet
-panel_discussion | n | panel discussion | حلقة نقاش | die Podiumsdiskussion, Podiumsdiskussionen | het paneldiscussie | paneldabatten
+panel_discussion | n | panel discussion | حلقة نقاش | die Podiumsdiskussion, Podiumsdiskussionen | het paneldiscussie | en paneldebatt, paneldebatter 
 live_broadcast | n | live broadcast | بث مباشر | die Live-Sendung, Live-Sendungen | de live-uitzending | direktsändningen
 weekly_newspaper | n | weekly paper | جريدة أسبوعية | die Wochenzeitung, Wochenzeitungen | de weekkrant, weekkranten | veckotidningen
 newsletter | n | newsletter | نشرة بريدية | der Newsletter, Newsletter | de nieuwsbrief, nieuwsbrieven | nyhetsbrevet
@@ -691,7 +691,7 @@ fracture | n | fracture | كسر | der Bruch, Brüche | de breuk, breuken | frak
 burn_n | n | burn | حرق | die Verbrennung, Verbrennungen | de brandwond, brandwonden | brännskadan
 infection | n | infection | عدوى | die Infektion, Infektionen | de infectie, infecties | infektionen
 exhausted | adj | exhausted | مرهق | erschöpft | uitgeput | utmattad
-dizzy | adj | dizzy | دايب | schwindelig | duizelig | yr
+dizzy | adj | dizzy | دايخ | schwindelig | duizelig | yr
 nausea | n | nausea | غثيان | die Übelkeit | de misselijkheid | illamåendet
 rash | n | rash | طفح | der Hautausschlag, Hautausschläge | de huiduitslag | hudutslaget
 swelling | n | swelling | تورم | die Schwellung, Schwellungen | de zwelling, zwellingen | svullnaden
@@ -761,10 +761,10 @@ rehearsal | n | rehearsal | بروفة | die Probe, Proben | de repetitie, repet
 gallery | n | gallery | جاليري | die Galerie, Galerien | de galerie, galeries | galleriet
 sculpture | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeldhouwwerk | skulpturen
 genre | n | genre | نوع فني | die Gattung, Gattungen | het genre, genres | genren
-satire | n | satire | ساخر | die Satire, Satiren | de satire | satiren
+satire | n | satire | سخرية | die Satire, Satiren | de satire | satiren
 parody | n | parody | محاكاة ساخرة | die Parodie, Parodien | de parodie, parodieën | parodin
-art | n | art | فن | die Kunst | de kunst | en konst
-painting | n | painting (picture) | لوحة | das Gemälde, Gemälde | de schilderij-tentoonstelling | en målning, målningar
+art | n | art | فن | die Kunst | de kunst | konst 
+painting | n | painting (picture) | لوحة | das Gemälde, Gemälde | het schilderij, schilderijen | en målning, målningar
 artist | n | artist | فنان | der Künstler, Künstler | de kunstenaar, kunstenaars | en konstnär, konstnärer
 concert | n | concert | حفلة موسيقية | das Konzert, Konzerte | het concert, concerten | en konsert, konserter
 theatre | n | theatre | مسرح | das Theater, Theater | het theater, theaters | en teater, teatrar
@@ -862,7 +862,7 @@ charging_station | n | charging station | محطة شحن | die Ladestation, Lad
 congestion | n | congestion | زحمة مرورية | der Stau, Staus | de file, files | köbildningen
 breakdown | n | breakdown | عطل | die Panne, Pannen | de pech | motorstoppet
 traffic | n | traffic | مرور، زحمة | der Verkehr | het verkeer | en trafik
-traffic_jam | n | traffic jam | زحمة | der Stau, Staus | de file, files | en kö, köer
+traffic_jam | n | traffic jam | زحمة | der Stau, Staus | de file, files | en bilkö, bilköer 
 delay | n | delay | تأخير | die Verspätung, Verspätungen | de vertraging, vertragingen | en försening, förseningar
 bicycle | n | bicycle | عجلة | das Fahrrad, Fahrräder | de fiets, fietsen | en cykel, cyklar
 connection | n | connection (transport) | مواصلة | die Verbindung, Verbindungen | de verbinding, verbindingen | en förbindelse, förbindelser
@@ -906,13 +906,13 @@ backpacker | n | backpacker | رحالة | der Rucksacktourist, Rucksacktouriste
 """,
         "sentences": """
 I am having my bike repaired. | بصلّح العجلة (عند حد). | Ich lasse mein Fahrrad reparieren. | Ik laat mijn fiets repareren. | Jag låter reparera min cykel.
-Because of the traffic jam I missed the train. | بسبب الزحمة فوّت القطر. | Wegen des Staus habe ich den Zug verpasst. | Vanwege de file heb ik de trein gemist. | På grund av kön missade jag tåget.
+Because of the traffic jam I missed the train. | بسبب الزحمة فوّت القطر. | Wegen des Staus habe ich den Zug verpasst. | Vanwege de file heb ik de trein gemist. | På grund av bilkön missade jag tåget. 
 During the journey the train had a delay. | خلال الرحلة القطر اتأخر. | Während der Fahrt hatte der Zug Verspätung. | Tijdens de reis had de trein vertraging. | Under resan var tåget försenat.
 Instead of the car I take the bike. | بدل العربية باخد العجلة. | Statt des Autos nehme ich das Fahrrad. | In plaats van de auto neem ik de fiets. | I stället för bilen tar jag cykeln.
 The tenant signed a tenancy agreement for two years. | المستأجر وقع عقد إيجار لسنتين. | Der Mieter unterschrieb einen Mietvertrag für zwei Jahre. | De huurder ondertekende een huurcontract voor twee jaar. | Hyresgästen skrev under ett hyresavtal på två år.
 The deadline for the residence permit is next Friday. | آخر ميعاد للإقامة الجمعة الجاية. | Die Frist für die Aufenthaltserlaubnis ist nächsten Freitag. | De deadline voor de verblijfsvergunning is volgende vrijdag. | Tidsfristen för uppehållstillståndet är nästa fredag.
 A new cycle lane makes the road safer for pedestrians. | حارة دراجات جديدة بتخلي الطريق أأمن للماشي. | Ein neuer Radweg macht die Straße für Fußgänger sicherer. | Een nieuw fietspad maakt de weg veiliger voor voetgangers. | En ny cykelbana gör vägen säkrare för fotgängare.
-We had a three-hour layover in Istanbul. | كان عندنا توقف تلات ساعات في إسطنبول. | Wir hatten einen dreistündigen Zwischenstopp in Istanbul. | We hadden een tussenstop van drie uur in Istanbul. | Vi hade ett tre timmar långt mellanlandning i Istanbul.
+We had a three-hour layover in Istanbul. | كان عندنا توقف تلات ساعات في إسطنبول. | Wir hatten einen dreistündigen Zwischenstopp in Istanbul. | We hadden een tussenstop van drie uur in Istanbul. | Vi hade en tre timmar lång mellanlandning i Istanbul. 
 Jet lag made me tired for two days. | إجهاد السفر خلاني تعبان يومين. | Der Jetlag machte mich zwei Tage lang müde. | De jetlag maakte me twee dagen moe. | Jetlaggen gjorde mig trött i två dagar.
 The duty-free shop is next to the gate. | السوق الحرة جنب البوابة. | Der Duty-free-Shop ist neben dem Gate. | De taxfreewinkel is naast de gate. | Taxfreebutiken ligger bredvid gaten.
 We booked a guided tour and an excursion to the coast. | حجزنا جولة بمرشد ورحلة للساحل. | Wir buchten eine Führung und einen Ausflug an die Küste. | We boekten een rondleiding en een uitstapje naar de kust. | Vi bokade en rundtur och en utflykt till kusten.
@@ -1088,7 +1088,7 @@ The protest and the petition made the mayor invest in infrastructure. | الاح
         "grammar": {
             "de": G(("Konjunktiv II past; je ... desto", "الـ Konjunktiv II في الماضي؛ je ... desto"),
                     ("Unreal past: hätte/wäre + participle: Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. Ich hätte das nicht gemacht. With modal verbs: Ich hätte kommen können.\n\nje + comparative (verb at the end), desto + comparative + verb: Je mehr Menschen wählen, desto besser ist es.",
-                     "الماضي غير الحقيقي: hätte/wäre + اسم المفعول: Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. Ich hätte das nicht gemacht. ومع أفعال الوجه: Ich hätte kommen können.\n\nje + صيغة مقارنة (الفعل في الآخر)، desto + صيغة مقارنة + الفعل: Je mehr Menschen wählen, desto besser ist es."),
+                     "الماضي غير الحقيقي: hätte/wäre + اسم المفعول: Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. Ich hätte das nicht gemacht. ومع الأفعال الناقصة: Ich hätte kommen können.\n\nje + صيغة مقارنة (الفعل في الآخر)، desto + صيغة مقارنة + الفعل: Je mehr Menschen wählen, desto besser ist es."),
                     [("Wenn ich gewählt ___, ...", "hätte", "haben"), ("..., ___ das Ergebnis anders gewesen.", "wäre", "sein"),
                      ("___ mehr Menschen wählen, desto besser.", "Je", "je"), ("Je früher, ___ besser.", "desto", "desto")]),
             "nl": G(("Unreal past; hoe ... hoe", "الماضي غير الحقيقي؛ hoe ... hoe"),
@@ -1147,7 +1147,7 @@ to_break_up | v | to break up | ينفصل | sich trennen | uit elkaar gaan | g�
 to_get_engaged | v | to get engaged | يتخطب | sich verloben | zich verloven | förlova sig
 supportive | adj | supportive | داعم | unterstützend | ondersteunend | stöttande
 caring | adj | caring | حنين | fürsorglich | zorgzaam | omtänksam
-distant_adj | adj | distant | بعيد | distanziert | afstandelijk | avståndstagande
+distant_adj | adj | distant | بعيد | distanziert | afstandelijk | distanserad 
 trust_v | v | to trust | يثق | vertrauen | vertrouwen | lita på
 jealousy_n | n | envy | حسد | der Neid | de afgunst | avundsjukan
 empathy_n | n | understanding | تفهم | das Verständnis | het begrip | förståelsen
@@ -1260,7 +1260,7 @@ Mutual respect is essential for a good discussion. | الاحترام المتب
 The data is stored on a server and backed up every night. | البيانات محفوظة على سيرفر وبتتعمل نسخة احتياطية كل ليلة. | Die Daten liegen auf einem Server und werden jede Nacht gesichert. | De gegevens staan op een server en worden elke nacht geback-upt. | Uppgifterna ligger på en server och säkerhetskopieras varje natt.
 The app sends a notification when the update is ready. | التطبيق بيبعت إشعار لما التحديث يبقى جاهز. | Die App schickt eine Benachrichtigung, wenn die Aktualisierung fertig ist. | De app stuurt een melding wanneer de update klaar is. | Appen skickar en avisering när uppdateringen är klar.
 The platform stores a copy of every message in its database. | المنصة بتحفظ نسخة من كل رسالة في قاعدة البيانات. | Die Plattform speichert eine Kopie jeder Nachricht in ihrer Datenbank. | Het platform bewaart een kopie van elk bericht in zijn database. | Plattformen sparar en kopia av varje meddelande i sin databas.
-Digital skills are part of media literacy. | المهارات الرقمية جزء من الوعي الإعلامي. | Medienkompetenz gehört zu den digitalen Fähigkeiten. | Digitale vaardigheid hoort bij mediageletterdheid. | Digital kompetens hör till mediekunnigheten.
+Digital skills are part of media literacy. | المهارات الرقمية جزء من الوعي الإعلامي. | Digitale Fähigkeiten gehören zur Medienkompetenz. | Digitale vaardigheid hoort bij mediageletterdheid. | Digital kompetens hör till mediekunnigheten.
 The hacker changed the software, and the source citation is missing from the report on network security. | الهاكر غيّر البرنامج، والإشارة المرجعية ناقصة من تقرير أمن الشبكة. | Der Hacker veränderte die Software, und die Quellenangabe fehlt im Bericht zur Netzsicherheit. | De hacker veranderde de software en de bronvermelding ontbreekt in het rapport over netwerkveiligheid. | Hackaren ändrade programvaran och källhänvisningen saknas i rapporten om nätsäkerheten.
 """,
         "grammar": {
@@ -1294,11 +1294,11 @@ match | n | match, game | ماتش | das Spiel, Spiele | de wedstrijd, wedstrijd
 win | v | to win | يكسب | gewinnen | winnen | vinna
 lose | v | to lose | يخسر | verlieren | verliezen | förlora
 training | n | training | تمرين | das Training | de training, trainingen | en träning
-competition | n | competition | مسابقة | der Wettbewerb, Wettbewerbe | de wedstrijd-competitie | en tävling, tävlingar
+competition | n | competition | مسابقة | der Wettbewerb, Wettbewerbe | de competitie, competities | en tävling, tävlingar
 hobby | n | hobby | هواية | das Hobby, Hobbys | de hobby, hobby's | en hobby, hobbyer
 both_and | conj | both ... and | سواء ... أو، الاتنين | sowohl ... als auch | zowel ... als | både ... och
 neither_nor | conj | neither ... nor | لا ... ولا | weder ... noch | noch ... noch | varken ... eller
-either_or | conj | either ... or | يا ... يا | entweder ... oder | óf ... óf | antingen ... eller
+either_or | conj | either ... or | يا ... يا | entweder ... oder | of ... of | antingen ... eller
 fitness | n | fitness | لياقة | die Fitness | de conditie | konditionen
 workout | n | workout | تمرين | das Workout, Workouts | de work-out, work-outs | träningspasset
 membership | n | membership | عضوية | die Mitgliedschaft, Mitgliedschaften | het lidmaatschap, lidmaatschappen | medlemskapet
@@ -1325,7 +1325,7 @@ leisure_time | n | leisure time | وقت فراغ | die Freizeit | de vrije tijd
         "sentences": """
 I like both football and tennis. | بحب الكورة والتنس الاتنين. | Ich mag sowohl Fußball als auch Tennis. | Ik hou zowel van voetbal als van tennis. | Jag gillar både fotboll och tennis.
 Our team neither won nor lost. | فريقنا لا كسب ولا خسر. | Unsere Mannschaft hat weder gewonnen noch verloren. | Ons team heeft noch gewonnen noch verloren. | Vårt lag varken vann eller förlorade.
-Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Óf we trainen vandaag, óf morgen. | Antingen tränar vi i dag eller i morgon.
+Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Of we trainen vandaag, of morgen. | Antingen tränar vi i dag eller i morgon.
 We can assume that the figures are correct. | نقدر نفترض إن الأرقام صح. | Wir können annehmen, dass die Zahlen stimmen. | We kunnen aannemen dat de cijfers kloppen. | Vi kan anta att siffrorna stämmer.
 Please specify the exact date in your proposal. | حدد التاريخ بالظبط في اقتراحك. | Bitte gib das genaue Datum in deinem Vorschlag an. | Geef de exacte datum in je voorstel. | Ange det exakta datumet i ditt förslag.
 The referee ended the training session at the stadium before the championship. | الحكم أنهى التمرين في الاستاد قبل البطولة. | Der Schiedsrichter beendete das Training im Stadion vor der Meisterschaft. | De scheidsrechter beëindigde de training in het stadion voor het kampioenschap. | Domaren blåste av träningspasset på stadion före mästerskapet.
@@ -1337,8 +1337,8 @@ The referee ended the training session at the stadium before the championship. |
                     [("Ich mag sowohl Fußball ___ auch Tennis.", "als", "sowohl ... als auch"), ("Wir haben weder gewonnen ___ verloren.", "noch", "weder ... noch"),
                      ("___ heute oder morgen.", "Entweder", "entweder ... oder"), ("nicht nur schnell, ___ auch stark", "sondern", "nicht nur ... sondern auch")]),
             "nl": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
-                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; óf ... óf = either ... or (with accents for stress); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
-                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ óf ... óf = يا ... يا (بعلامة للتأكيد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
+                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; óf ... óf = either ... or (the accent separates it from of = or; it is not a stress mark); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
+                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ óf ... óf = يا ... يا (الشدة بيفرّقها عن of = أو، ومش علامة تشديد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
                     [("Ik hou zowel van voetbal ___ van tennis.", "als", "zowel ... als"), ("We hebben noch gewonnen ___ verloren.", "noch", "noch ... noch"),
                      ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, óf morgen.", "Óf", "óf ... óf")]),
             "sv": {"title": ("Two-part conjunctions", "أدوات الربط اللي من جزئين"),
