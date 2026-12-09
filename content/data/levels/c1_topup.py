@@ -22,7 +22,7 @@ TOPUP = {
 source | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | en källa, källor
 method | n | method | منهج | die Methode, Methoden | de methode, methoden | en metod, metoder
 approach | n | approach | مقاربة | der Ansatz, Ansätze | de benadering, benaderingen | ett tillvägagångssätt, tillvägagångssätt
-survey | n | survey | استبيان | die Umfrage, Umfragen | de enquête, enquêtes | en enkät, enkäter
+survey | n | survey; opinion poll | استبيان؛ استطلاع رأي | die Umfrage, Umfragen | de enquête, enquêtes; de peiling, peilingen | en enkät, enkäter; en opinionsundersökning, opinionsundersökningar
 sample | n | sample | عينة | die Stichprobe, Stichproben | de steekproef, steekproeven | ett urval, urval
 assumption | n | assumption | افتراض | die Annahme, Annahmen | de aanname, aannames | ett antagande, antaganden
 framework | n | framework | إطار | der Rahmen, Rahmen | het kader, kaders | ett ramverk, ramverk
@@ -41,7 +41,6 @@ citation | n | citation | إشارة مرجعية | die Quellenangabe, Quellenan
 bibliography | n | bibliography | قائمة المراجع | die Bibliografie, Bibliografien | de bibliografie, bibliografieën | en bibliografi, bibliografier
 journal | n | academic journal | دورية علمية | die Fachzeitschrift, Fachzeitschriften | het vaktijdschrift, vaktijdschriften | en facktidskrift, facktidskrifter
 publication | n | publication | نشر | die Veröffentlichung, Veröffentlichungen | de publicatie, publicaties | en publicering, publiceringar
-data_set | n | data set | مجموعة بيانات | der Datensatz, Datensätze | de dataset, datasets | en datamängd, datamängder
 variable | n | variable | متغير | die Variable, Variablen | de variabele, variabelen | en variabel, variabler
 correlation | n | correlation | ارتباط إحصائي | die Korrelation, Korrelationen | de correlatie, correlaties | en korrelation, korrelationer
 bias | n | bias | تحيّز | die Verzerrung, Verzerrungen | de vertekening, vertekeningen | en snedvridning, snedvridningar
@@ -122,7 +121,7 @@ debate | n | debate | نقاش | die Debatte, Debatten | het debat, debatten | e
 conviction | n | conviction (belief) | قناعة | die Überzeugung, Überzeugungen | de overtuiging, overtuigingen | en övertygelse, övertygelser
 tolerate | v | to tolerate | يتحمّل | dulden | tolereren | tolerera
 undermine | v | to undermine | يقوّض | untergraben | ondermijnen | undergräva
-uphold | v | to uphold | يصون | wahren | handhaven | upprätthålla
+uphold | v | to uphold; to enforce | يصون؛ يفرض | wahren; durchsetzen | handhaven | upprätthålla; verkställa
 waive | v | to waive | يتنازل عن | verzichten auf | afzien van | avstå från
 reluctant | adj | reluctant | متردد | zögerlich | terughoudend | motvillig
 inevitable | adj | inevitable | محتوم | unvermeidlich | onvermijdelijk | oundviklig
@@ -134,7 +133,6 @@ nevertheless | adv | nevertheless | رغم ذلك | dennoch | toch | likväl
 thereby | adv | thereby | وبذلك | dadurch | daarmee | därigenom
 compromise_n | n | compromise | حل وسط | der Kompromiss, Kompromisse | het compromis, compromissen | en kompromiss, kompromisser
 incentive | n | incentive | حافز | der Anreiz, Anreize | de prikkel, prikkels | ett incitament, incitament
-enforce | v | to enforce | يفرض | durchsetzen | handhaven | verkställa
 oversight | n | oversight (supervision) | رقابة إدارية | die Aufsicht | het toezicht | en tillsyn
 coercion | n | coercion | إكراه | der Zwang | de dwang | en tvång
 paternalism | n | paternalism | وصاية | der Paternalismus | het paternalisme | en paternalism
@@ -191,7 +189,7 @@ clarify | v | to clarify | يوضّح | klären | verduidelijken | klargöra
 follow_up | n | follow-up | متابعة | die Nachfrage, Nachfragen | de navraag, navragen | en uppföljning, uppföljningar
 retention | n | customer retention | الحفاظ على العملاء | die Kundenbindung | de klantenbinding | en kundbehållning
 account_manager | n | account manager | مسؤول الحساب | der Kundenbetreuer, Kundenbetreuer | de accountmanager, accountmanagers | en kundansvarig, kundansvariga
-tender | n | tender, bid | مناقصة | die Ausschreibung, Ausschreibungen | de aanbesteding, aanbestedingen | en upphandling, upphandlingar
+tender | n | tender, bid; procurement | مناقصة؛ مشتريات | die Ausschreibung, Ausschreibungen; die Beschaffung | de aanbesteding, aanbestedingen; de inkoop | en upphandling, upphandlingar
 liability | n | liability | مسؤولية قانونية | die Haftung | de aansprakelijkheid | en ansvarsskyldighet
 settlement | n | settlement | تسوية | die Einigung, Einigungen | de schikking, schikkingen | en förlikning, förlikningar
 goodwill | n | goodwill gesture | لفتة كرم | die Kulanz | de coulance | en goodwillgest
@@ -210,7 +208,6 @@ force_majeure | n | force majeure | قوة قاهرة | die höhere Gewalt | de 
 arbitration | n | arbitration | تحكيم | das Schiedsverfahren, Schiedsverfahren | de arbitrage, arbitrages | en skiljeförfarande, skiljeförfaranden
 breach | n | breach of contract | إخلال بالعقد | die Vertragsverletzung, Vertragsverletzungen | de contractbreuk, contractbreuken | en avtalsbrott, avtalsbrott
 escrow | n | escrow account | حساب ضامن | das Treuhandkonto, Treuhandkonten | de derdenrekening, derdenrekeningen | en spärrat konto, spärrade konton
-procurement | n | procurement | مشتريات | die Beschaffung | de inkoop | en upphandling, upphandlingar
 milestone | n | milestone | مرحلة إنجاز | der Meilenstein, Meilensteine | de mijlpaal, mijlpalen | en milstolpe, milstolpar
 retainer | n | retainer fee | أتعاب مقدمة | das Pauschalhonorar, Pauschalhonorare | de voorafbetaling, voorafbetalingen | en förskottsarvode, förskottsarvoden
 deliverable | n | deliverable | مُخرَج متفق عليه | das Arbeitsergebnis, Arbeitsergebnisse | de oplevering, opleveringen | en leverans, leveranser
@@ -243,7 +240,6 @@ accuse | v | to accuse | يتهم | beschuldigen | beschuldigen | anklaga
 resign | v | to resign | يستقيل | zurücktreten | aftreden | avgå
 elect | v | to elect | ينتخب | wählen | kiezen | välja — collide risk (A1 wählen=choose). Use sv "rösta fram" and nl "verkiezen".
 campaign_n | n | campaign | حملة | die Kampagne, Kampagnen | de campagne, campagnes | en kampanj, kampanjer
-poll | n | opinion poll | استطلاع رأي | die Umfrage, Umfragen | de peiling, peilingen | en opinionsundersökning, opinionsundersökningar
 policy_maker | n | policy maker | صانع القرار | der Entscheidungsträger, Entscheidungsträger | de beleidsmaker, beleidsmakers | en beslutsfattare, beslutsfattare
 diplomat | n | diplomat | دبلوماسي | der Diplomat, Diplomaten | de diplomaat, diplomaten | en diplomat, diplomater
 embassy | n | embassy | سفارة | die Botschaft, Botschaften | de ambassade, ambassades | en ambassad, ambassader
@@ -358,7 +354,7 @@ scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | en scen,
 shot | n | shot | لقطة | die Einstellung, Einstellungen | het shot, shots | en tagning, tagningar
 soundtrack | n | soundtrack | موسيقى الفيلم | der Soundtrack, Soundtracks | de soundtrack, soundtracks | ett soundtrack, soundtrack
 cinematography | n | cinematography | تصوير سينمائي | die Kameraarbeit | het camerawerk | en foto, foton
-editing | n | editing | مونتاج | der Schnitt, Schnitte | de montage, montages | en klippning, klippningar
+editing | n | editing; montage | مونتاج؛ تجميع مشاهد | der Schnitt, Schnitte; die Montage, Montagen | de montage, montages | en klippning, klippningar; en montage, montage
 narration | n | narration | سرد | die Erzählstimme, Erzählstimmen | de vertelstem, vertelstemmen | en berättarröst, berättarröster
 dialogue | n | dialogue | حوار | der Dialog, Dialoge | de dialoog, dialogen | en dialog, dialoger
 flashback | n | flashback | استرجاع | die Rückblende, Rückblenden | de flashback, flashbacks | en tillbakablick, tillbakablickar
@@ -394,7 +390,6 @@ adaptation | n | adaptation | اقتباس | die Verfilmung, Verfilmungen | de v
 remake | n | remake | إعادة إنتاج | das Remake, Remakes | de remake, remakes | en nyinspelning, nyinspelningar
 spoiler | n | spoiler | حرق الأحداث | der Spoiler, Spoiler | de spoiler, spoilers | en spoiler, spoilers
 pacing | n | pacing | إيقاع الأحداث | das Tempo | het tempo | en takt, takter
-montage | n | montage | تجميع مشاهد | die Montage, Montagen | de montage, montages | en montage, montage
 cameo | n | cameo | ظهور قصير | der Gastauftritt, Gastauftritte | de gastrol, gastrollen | en gästroll, gästroller
 scriptwriter | n | scriptwriter | كاتب السيناريو | der Drehbuchautor, Drehbuchautoren | de scenarioschrijver, scenarioschrijvers | en manusförfattare, manusförfattare
 premise_story | n | premise of a story | فكرة أساسية | die Ausgangslage, Ausgangslagen | het uitgangspunt, uitgangspunten | en utgångspunkt, utgångspunkter

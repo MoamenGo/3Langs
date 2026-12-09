@@ -114,6 +114,21 @@ sabbatical | n | sabbatical | إجازة تفرغ | das Sabbatjahr, Sabbatjahre 
 mentoring | n | mentoring | إرشاد مهني | die Mentorenschaft | de mentoring | en mentorskap
 stakeholder | n | stakeholder | صاحب مصلحة | der Stakeholder, Stakeholder | de belanghebbende, belanghebbenden | en intressent, intressenter
 benchmark | n | benchmark | معيار مقارنة | der Vergleichswert, Vergleichswerte | de benchmark, benchmarks | en jämförelsetal, jämförelsetal
+dividend | n | dividend | أرباح الأسهم | die Dividende, Dividenden | het dividend, dividenden | en utdelning, utdelningar
+tax_evasion | n | tax evasion | تهرب ضريبي | die Steuerhinterziehung | de belastingontduiking | en skatteflykt
+conflict_interest | n | conflict of interest | تضارب مصالح | der Interessenkonflikt, Interessenkonflikte | de belangenverstrengeling | en intressekonflikt, intressekonflikter
+code_conduct | n | code of conduct | مدونة سلوك | der Verhaltenskodex, Verhaltenskodizes | de gedragscode, gedragscodes | en uppförandekod, uppförandekoder
+due_diligence | n | due diligence | فحص نافي للجهالة | die Sorgfaltspflicht | de zorgvuldigheidsplicht | en aktsamhetsplikt
+insolvency | n | insolvency | إعسار | die Insolvenz, Insolvenzen | de insolventie, insolventies | en insolvens
+subsidiary | n | subsidiary | شركة تابعة | die Tochtergesellschaft, Tochtergesellschaften | de dochteronderneming, dochterondernemingen | en dotterbolag, dotterbolag
+quota | n | quota | حصة محددة | die Quote, Quoten | het quotum, quota | en kvot, kvoter
+embargo | n | embargo | حظر تجاري | das Embargo, Embargos | het embargo, embargo's | en embargo, embargoer
+collective_agreement | n | collective agreement | اتفاقية عمل جماعية | der Tarifvertrag, Tarifverträge | de cao, cao's | en kollektivavtal, kollektivavtal
+workplace_injury | n | workplace injury | إصابة عمل | der Arbeitsunfall, Arbeitsunfälle | het arbeidsongeval, arbeidsongevallen | en arbetsolycka, arbetsolyckor
+whistleblowing | n | whistleblowing | الإبلاغ عن المخالفات | das Whistleblowing | de klokkenluiderspraktijk | en visselblåsning
+anticorruption | n | anti-corruption | مكافحة الفساد | die Korruptionsbekämpfung | de corruptiebestrijding | en korruptionsbekämpning
+stakeholder_dialogue | n | stakeholder dialogue | حوار مع أصحاب المصلحة | der Dialog mit Interessengruppen | de dialoog met belanghebbenden | en dialog med intressenter
+job_description | n | job description | وصف وظيفي | die Stellenbeschreibung, Stellenbeschreibungen | de functiebeschrijving, functiebeschrijvingen | en arbetsbeskrivning, arbetsbeskrivningar
 """,
         "sentences": """
 The decision about my promotion comes next week. | القرار بتاع ترقيتي هيطلع الأسبوع الجاي. | Die Entscheidung über meine Beförderung kommt nächste Woche. | De beslissing over mijn promotie komt volgende week. | Beslutet om min befordran kommer nästa vecka.
@@ -144,7 +159,7 @@ The cover letter explains the plan and shows that she works independently. | خ�
                 "sv": "När Sara var tjugonio sade hon upp sig från jobbet på reklambyrån. Hon hade ingen plan, bara en summa på kontot som räckte i elva månader. I början var friheten en gåva: ingen väckarklocka, ingen chef, inget mejl klockan tio på kvällen. Efter tre månader blev tystnaden obehaglig. Hon saknade kollegorna mer än arbetsuppgifterna. Så sökte hon jobb på ett litet företag som bygger solpaneler och tog lägre lön för mer ansvar. I dag säger hon: modet var inte uppsägningen, utan ansökan efteråt.",
             },
             "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
-            "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها.",
+            "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني ألواح شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها.",
             "glossary": ["resignation", "internship", "salary_band", "responsibility_job"],
             "questions": {
                 "de": [("Warum kündigte Sara?", ["Sie hatte einen neuen Job", "Sie hatte einen Plan für ein Jahr", "Sie hatte Geld für elf Monate"], 2),
@@ -170,7 +185,7 @@ The cover letter explains the plan and shows that she works independently. | خ�
                     [("beslissen → de ___", "beslissing", "beslissen"), ("ontwikkelen → de ___", "ontwikkeling", "ontwikkelen"),
                      ("vrij → de ___", "vrijheid", "vrij"), ("___ onderhandelen kost tijd. (article)", "Het", "het")]),
             "sv": {"title": ("Nominalisation", "تحويل الفعل لاسم"),
- "text": ("Formal Swedish likes nouns. Common endings: -ning / -ing (utveckla → utvecklingen, befordra → befordran), -else (känna → känsla, uppleva → upplevelse), -het (ansvarig → ansvarighet), and the bare stem (besluta → beslut).\n\nNouns in -ing/-ning, -het and -else are en words; the bare stem is often ett: ett beslut.\n\nCompare: Vi bestämmer i morgon → Beslutet kommer i morgon.",
+ "text": ("Formal Swedish likes nouns. Common endings: -ning / -ing (utveckla → utvecklingen, befordra → befordran), -else (hända → händelse, uppleva → upplevelse), -het (ansvarig → ansvarighet), and the bare stem (besluta → beslut).\n\nNouns in -ing/-ning, -het and -else are en words; the bare stem is often ett: ett beslut.\n\nCompare: Vi bestämmer i morgon → Beslutet kommer i morgon.",
           "السويدي الرسمي بيحب الأسماء. النهايات المشهورة: ‎-ning / ‎-ing (utveckla ← utvecklingen، befordra ← befordran)، ‎-else (uppleva ← upplevelse)، ‎-het (ansvarig ← ansvarighet)، والجذر لوحده (besluta ← beslut).\n\nالأسماء بـ ‎-ing و‎-het و‎-else كلمات en، والجذر لوحده غالبًا ett: ett beslut.\n\nقارن: Vi bestämmer i morgon ← Beslutet kommer i morgon (القرار جاي بكرة)."),
  "exercises": [("utveckla → en ___", "utveckling", "utveckla"), ("besluta → ett ___", "beslut", "besluta"),
                ("Hon vill ___ mycket i sin karriär. (achieve)", "uppnå", "uppnå"), ("Personalens ___ är viktig. (utveckla)", "utveckling", "utveckla")]},
@@ -506,8 +521,6 @@ credible | adj | credible | موثوق | glaubwürdig | geloofwaardig | trovärd
 outlet | n | media outlet | وسيلة إعلامية | das Medium, Medien | het medium, media | mediet, medier
 correspondent | n | correspondent | مراسل | der Korrespondent, Korrespondenten | de correspondent, correspondenten | korrespondenten, korrespondenter
 archive | n | archive | أرشيف | das Archiv, Archive | het archief, archieven | arkivet, arkiv
-source_check | n | source | مصدر | die Quelle, Quellen | de bron, bronnen | källan, källor
-headline_sell | n | headline | عنوان رئيسي | die Schlagzeile, Schlagzeilen | de kop, koppen | rubriken, rubriker
 editorial | n | editorial | افتتاحية | der Leitartikel, Leitartikel | het hoofdartikel, hoofdartikelen | ledaren, ledare
 controversy | n | controversy | جدل | die Kontroverse, Kontroversen | de controverse, controverses | kontroversen, kontroverser
 mislead | v | to mislead | يضلل | irreführen | misleiden | vilseleda
@@ -565,7 +578,7 @@ The information leaked, and its influence was huge. | المعلومات اتس�
             "body": {
                 "de": "Eine Schlagzeile behauptet, ein Artikel erklärt. Wer nur die Schlagzeile liest, glaubt an diesem Morgen mehr, als er weiß. Ich stelle jeder Nachricht drei Fragen. Erstens: Wer behauptet das, und was weiß diese Person wirklich? Zweitens: Welche Zahl steht im Text, und woher kommt sie? Drittens: Wer hat den Satz bestätigt, und wer hat ihn nur weitergegeben? Meistens fehlt die Antwort auf die dritte Frage. Dann schreibe ich die Geschichte nicht weiter, auch wenn sie spannend klingt. Eine Nachricht, die niemand bestätigen kann, ist keine Nachricht, sondern ein Gerücht mit Datum.",
                 "nl": "Een kop beweert, een artikel legt uit. Wie alleen de kop leest, gelooft die ochtend meer dan hij weet. Ik stel elk bericht drie vragen. Ten eerste: wie beweert dit, en wat weet die persoon echt? Ten tweede: welk cijfer staat in de tekst, en waar komt het vandaan? Ten derde: wie heeft de zin bevestigd, en wie heeft hem alleen doorgegeven? Meestal ontbreekt het antwoord op de derde vraag. Dan schrijf ik het verhaal niet verder, ook al klinkt het spannend. Een bericht dat niemand kan bevestigen is geen bericht, maar een gerucht met een datum.",
-                "sv": "En rubrik påstår, en artikel förklarar. Den som bara läser rubriken tror den morgonen mer än han vet. Jag ställer tre frågor till varje nyhet. För det första: vem påstår det här, och vad vet den personen egentligen? För det andra: vilken siffra står i texten, och var kommer den ifrån? För det tredje: vem har bekräftat meningen, och vem har bara fört den vidare? Oftast saknas svaret på den tredje frågan. Då skriver jag inte vidare på historien, även om den låter spännande. En nyhet som ingen kan bekräfta är ingen nyhet utan ett rykte med datum.",
+                "sv": "En rubrik påstår, en artikel förklarar. Den som bara läser rubriken tror att han vet mer den morgonen än han faktiskt gör. Jag ställer tre frågor till varje nyhet. För det första: vem påstår det här, och vad vet den personen egentligen? För det andra: vilken siffra står i texten, och var kommer den ifrån? För det tredje: vem har bekräftat meningen, och vem har bara fört den vidare? Oftast saknas svaret på den tredje frågan. Då skriver jag inte vidare på historien, även om den låter spännande. En nyhet som ingen kan bekräfta är ingen nyhet utan ett rykte med datum.",
             },
             "en": "A headline claims, an article explains. Anyone who reads only the headline believes more that morning than they know. I ask every news item three questions. First: who claims this, and what does that person actually know? Second: which number is in the text, and where does it come from? Third: who confirmed the sentence, and who only passed it on? Most of the time the answer to the third question is missing. Then I do not carry the story further, even if it sounds exciting. A news item that nobody can confirm is not news but a rumour with a date.",
             "ar": "العنوان بيدّعي، والمقال بيشرح. اللي بيقرا العنوان بس بيصدّق الصبح أكتر من اللي يعرفه. أنا بسأل كل خبر تلات أسئلة. الأول: مين اللي بيقول كده، وهو عارف إيه بالظبط؟ التاني: أنهي رقم في النص، وجاي منين؟ التالت: مين اللي أكد الجملة، ومين اللي نقلها بس؟ في الغالب إجابة السؤال التالت ناقصة. وقتها مابكملش القصة، حتى لو شكلها مشوقة. الخبر اللي محدش يقدر يأكده مش خبر، ده شائعة بتاريخ.",
@@ -639,7 +652,6 @@ norm | n | norm | معيار اجتماعي | die Norm, Normen | de norm, normen
 etiquette | n | etiquette | آداب التعامل | die Etikette | de etiquette | etiketten
 hospitality | n | hospitality | كرم ضيافة | die Gastfreundschaft | de gastvrijheid | gästvänligheten
 taboo | n | taboo | محظور اجتماعي | das Tabu, Tabus | het taboe, taboes | tabut, tabun
-prejudice_n | n | prejudice | حكم مسبق | das Vorurteil, Vorurteile | het vooroordeel, vooroordelen | fördomen, fördomar
 inclusion | n | inclusion | شمول | die Inklusion | de inclusie | inkluderingen
 minority_group | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid, minderheden | minoriteten, minoriteter
 tradition_change | v | to modernise | يحدّث | modernisieren | modernisieren | modernisera
@@ -955,7 +967,7 @@ Resilience shows in the behaviour of a depressed person. | الصلابة الن
         "grammar": {
             "de": G(("Subjective use of modal verbs", "الاستخدام التقديري للأفعال الناقصة"),
                     ("Modal verbs can show how sure the speaker is:\n- muss: almost certain: Er muss gestresst sein.\n- dürfte: probable: Das dürfte stimmen.\n- kann/könnte: possible: Sie könnte krank sein.\n- soll: people say: Sie soll sehr reich sein.\n- will: he claims: Er will alles allein geschafft haben.\n\nFor the past: modal + participle + haben/sein: Er muss den Bus verpasst haben.",
-                     "الأفعال الناقصة ممكن توضّح المتكلم متأكد قد إيه:\n- muss: متأكد تقريبًا: Er muss gestresst sein.\n- dürfte: غالبًا: Das dürfte stimmen.\n- kann/könnte: ممكن: Sie könnte krank sein.\n- soll: الناس بتقول: Sie soll sehr reich sein.\n- will: هو بيدّعي: Er will alles allein geschafft haben.\n\nللماضي: فعل الوجه + Partizip + haben/sein: Er muss den Bus verpasst haben."),
+                     "الأفعال الناقصة ممكن توضّح المتكلم متأكد قد إيه:\n- muss: متأكد تقريبًا: Er muss gestresst sein.\n- dürfte: غالبًا: Das dürfte stimmen.\n- kann/könnte: ممكن: Sie könnte krank sein.\n- soll: الناس بتقول: Sie soll sehr reich sein.\n- will: هو بيدّعي: Er will alles allein geschafft haben.\n\nللماضي: الفعل الناقص + Partizip + haben/sein: Er muss den Bus verpasst haben."),
                     [("Er ___ sehr gestresst sein. (almost certain)", "muss", "müssen"), ("Sie ___ viel Selbstvertrauen haben. (people say)", "soll", "sollen"),
                      ("Das ___ stimmen. (probable)", "dürfte", "dürfen"), ("Er muss den Bus verpasst ___.", "haben", "haben")]),
             "nl": G(("Modal verbs for probability", "الأفعال الناقصة للاحتمال"),
@@ -1385,7 +1397,6 @@ report_post | v | to report | يبلّغ | melden | rapporteren | anmäla
 account_setting | n | account settings | إعدادات الحساب | die Kontoeinstellungen | de accountinstellingen | kontoinställningarna
 two_factor | n | two-factor authentication | تحقق بخطوتين | die Zwei-Faktor-Authentifizierung | de tweestapsverificatie | tvåfaktorsautentiseringen
 username | n | username | اسم المستخدم | der Benutzername, Benutzernamen | de gebruikersnaam, gebruikersnamen | användarnamnet, användarnamn
-download_v | v | to download | ينزّل | herunterladen | downloaden | ladda ner
 upload_v | v | to upload | يرفع | hochladen | uploaden | ladda upp
 device | n | device | جهاز | das Gerät, Geräte | het apparaat, apparaten | enheten, enheter
 battery_life | n | battery life | عمر البطارية | die Akkulaufzeit, Akkulaufzeiten | de batterijduur, batterijduur | batteritiden, batteritider
@@ -1466,7 +1477,6 @@ cultural_norm | n | cultural norm | عرف ثقافي | die kulturelle Norm, kul
 code_switching | n | code-switching | تنويع اللغة | der Sprachwechsel | de codewisseling | kodväxlingen
 pronunciation | n | pronunciation | نطق | die Aussprache | de uitspraak | uttalet
 intonation | n | intonation | تنغيم | die Satzmelodie, Satzmelodien | de intonatie | intonationen
-misunderstanding_n | n | misunderstanding | سوء فهم | das Missverständnis, Missverständnisse | het misverstand, misverstanden | missförståndet, missförstånd
 address_form | n | form of address | صيغة المخاطبة | die Anrede, Anreden | de aanspreekvorm, aanspreekvormen | tilltalsordet, tilltalsord
 rude_joke | n | inappropriate joke | نكتة مش مناسبة | der unpassende Scherz, unpassende Scherze | de ongepaste grap, ongepaste grappen | det opassande skämtet
 feedback_polite | n | constructive feedback | ملاحظات بنّاءة | die konstruktive Rückmeldung | de opbouwende feedback | en konstruktiv återkoppling, konstruktiva återkopplingar 
@@ -1474,7 +1484,6 @@ negotiate_tone | v | to soften a statement | يلطّف الكلام | abschwäc
 diplomatic | adj | diplomatic | دبلوماسي في كلامه | diplomatisch | diplomatiek | diplomatisk
 blunt | adj | blunt | صريح لدرجة جارحة | direkt | bot | burdus
 hint_v | v | to hint | يلمّح | andeuten | hinten | antyda
-interrupt_v | v | to interrupt | يقاطع | unterbrechen | onderbreken | avbryta
 conversation_starter | n | conversation starter | بداية كلام | der Gesprächsanfang, Gesprächsanfänge | de gespreksopener, gespreksopeners | samtalsöppningen, samtalsöppningar
 awkward | adj | awkward | محرج | unangenehm | ongemakkelijk | pinsam
 comfortable | adj | comfortable | مرتاح | angenehm | comfortabel | bekväm
@@ -1580,7 +1589,6 @@ clarity | n | clarity | وضوح | die Klarheit | de duidelijkheid | tydligheten
 word_choice | n | word choice | اختيار الكلمات | die Wortwahl | de woordkeuze | ordvalet
 red_thread | n | common thread | خيط رابط | der rote Faden | de rode draad | den röda tråden
 controversial | adj | controversial | مثير للجدل | umstritten | omstreden | omstridd
-debate_n | n | debate | مناظرة | die Debatte, Debatten | het debat, debatten | debatten, debatter
 motion_n | n | motion | مقترح | der Antrag, Anträge | de motie, moties | motionen, motioner
 vote_n | n | vote | تصويت | die Abstimmung, Abstimmungen | de stemming, stemmingen | omröstningen, omröstningar
 minority_opinion | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid, minderheden | minoriteten, minoriteter

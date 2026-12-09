@@ -215,7 +215,10 @@
     "sv.a2.u04.l03",
     "sv.a2.u04.l04",
     "sv.a2.u04.l05",
-    "sv.a2.u04.l06"
+    "sv.a2.u04.l06",
+    "sv.a2.u04.l07",
+    "sv.a2.u04.l08",
+    "sv.a2.u04.l09"
    ],
    "sharedUnitId": "u.a2.04",
    "exerciseIds": [
@@ -416,10 +419,7 @@
     "sv.a2.u08.l03",
     "sv.a2.u08.l04",
     "sv.a2.u08.l05",
-    "sv.a2.u08.l06",
-    "sv.a2.u08.l07",
-    "sv.a2.u08.l08",
-    "sv.a2.u08.l09"
+    "sv.a2.u08.l06"
    ],
    "sharedUnitId": "u.a2.08",
    "exerciseIds": [
@@ -1383,7 +1383,8 @@
     "sv.a2.vocab.reparera",
     "sv.a2.vocab.roermokare",
     "sv.a2.vocab.elektriker",
-    "sv.a2.vocab.hantverkare"
+    "sv.a2.vocab.hantverkare",
+    "sv.a2.vocab.laeckage"
    ]
   },
   {
@@ -1396,7 +1397,6 @@
     "ar": "السكن والنقل لبيت جديد: كلمات 3"
    },
    "items": [
-    "sv.a2.vocab.laeckage",
     "sv.a2.vocab.moegel",
     "sv.a2.vocab.fuktig",
     "sv.a2.vocab.tapet",
@@ -1417,6 +1417,60 @@
    "id": "sv.a2.u04.l04",
    "unitId": "sv.a2.u04",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 4",
+    "ar": "السكن والنقل لبيت جديد: كلمات 4"
+   },
+   "items": [
+    "sv.a2.vocab.doerrklockan",
+    "sv.a2.vocab.postnumret",
+    "sv.a2.vocab.vaentelistan",
+    "sv.a2.vocab.frimaerket",
+    "sv.a2.vocab.kuvertet",
+    "sv.a2.vocab.paketet",
+    "sv.a2.vocab.musen",
+    "sv.a2.vocab.fjaerrkontrollen",
+    "sv.a2.vocab.strykjaernet",
+    "sv.a2.vocab.vattenkokaren",
+    "sv.a2.vocab.broedrosten",
+    "sv.a2.vocab.frysen",
+    "sv.a2.vocab.diskmaskinen",
+    "sv.a2.vocab.kranen",
+    "sv.a2.vocab.diskho"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l05",
+   "unitId": "sv.a2.u04",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 5",
+    "ar": "السكن والنقل لبيت جديد: كلمات 5"
+   },
+   "items": [
+    "sv.a2.vocab.galgen",
+    "sv.a2.vocab.ladan",
+    "sv.a2.vocab.kvasten",
+    "sv.a2.vocab.hinken",
+    "sv.a2.vocab.stegen",
+    "sv.a2.vocab.spiken",
+    "sv.a2.vocab.hammaren",
+    "sv.a2.vocab.skruvmejseln",
+    "sv.a2.vocab.verktygsladan",
+    "sv.a2.vocab.tejpen",
+    "sv.a2.vocab.limmet",
+    "sv.a2.vocab.repet",
+    "sv.a2.vocab.doerrhandtaget",
+    "sv.a2.vocab.raecket",
+    "sv.a2.vocab.doerrmattan"
+   ]
+  },
+  {
+   "id": "sv.a2.u04.l06",
+   "unitId": "sv.a2.u04",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Putting and being: ställa/stå, lägga/ligga",
@@ -1432,9 +1486,9 @@
    ]
   },
   {
-   "id": "sv.a2.u04.l05",
+   "id": "sv.a2.u04.l07",
    "unitId": "sv.a2.u04",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: living and moving house",
@@ -1454,9 +1508,21 @@
    ]
   },
   {
-   "id": "sv.a2.u04.l06",
+   "id": "sv.a2.u04.l08",
    "unitId": "sv.a2.u04",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Living and moving house",
+    "ar": "قراءة: السكن والنقل لبيت جديد"
+   },
+   "items": [],
+   "textId": "sv.a2.text.my_flat"
+  },
+  {
+   "id": "sv.a2.u04.l09",
+   "unitId": "sv.a2.u04",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1505,7 +1571,37 @@
     "sv.a2.vocab.lugnt_omrade",
     "sv.a2.vocab.bullrig_gata",
     "sv.a2.vocab.flyttlador",
-    "sv.a2.vocab.foervaring"
+    "sv.a2.vocab.foervaring",
+    "sv.a2.vocab.doerrklockan",
+    "sv.a2.vocab.postnumret",
+    "sv.a2.vocab.vaentelistan",
+    "sv.a2.vocab.frimaerket",
+    "sv.a2.vocab.kuvertet",
+    "sv.a2.vocab.paketet",
+    "sv.a2.vocab.musen",
+    "sv.a2.vocab.fjaerrkontrollen",
+    "sv.a2.vocab.strykjaernet",
+    "sv.a2.vocab.vattenkokaren",
+    "sv.a2.vocab.broedrosten",
+    "sv.a2.vocab.frysen",
+    "sv.a2.vocab.diskmaskinen",
+    "sv.a2.vocab.kranen",
+    "sv.a2.vocab.diskho",
+    "sv.a2.vocab.galgen",
+    "sv.a2.vocab.ladan",
+    "sv.a2.vocab.kvasten",
+    "sv.a2.vocab.hinken",
+    "sv.a2.vocab.stegen",
+    "sv.a2.vocab.spiken",
+    "sv.a2.vocab.hammaren",
+    "sv.a2.vocab.skruvmejseln",
+    "sv.a2.vocab.verktygsladan",
+    "sv.a2.vocab.tejpen",
+    "sv.a2.vocab.limmet",
+    "sv.a2.vocab.repet",
+    "sv.a2.vocab.doerrhandtaget",
+    "sv.a2.vocab.raecket",
+    "sv.a2.vocab.doerrmattan"
    ]
   },
   {
@@ -2023,7 +2119,8 @@
     "sv.a2.vocab.faerja",
     "sv.a2.vocab.kryssning",
     "sv.a2.vocab.saetesrad",
-    "sv.a2.vocab.checka_in"
+    "sv.a2.vocab.checka_in",
+    "sv.a2.vocab.saekerhetskontroll"
    ]
   },
   {
@@ -2036,7 +2133,6 @@
     "ar": "السفر والإجازات: كلمات 3"
    },
    "items": [
-    "sv.a2.vocab.saekerhetskontroll",
     "sv.a2.vocab.gate",
     "sv.a2.vocab.gangplats",
     "sv.a2.vocab.foensterplats",
@@ -2051,69 +2147,15 @@
     "sv.a2.vocab.baddraekt",
     "sv.a2.vocab.badrock",
     "sv.a2.vocab.reseprogram",
-    "sv.a2.vocab.turistbyra"
+    "sv.a2.vocab.turistbyra",
+    "sv.a2.vocab.foersvunnet_bagage",
+    "sv.a2.vocab.missa_flyget"
    ]
   },
   {
    "id": "sv.a2.u08.l04",
    "unitId": "sv.a2.u08",
    "order": 4,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 4",
-    "ar": "السفر والإجازات: كلمات 4"
-   },
-   "items": [
-    "sv.a2.vocab.foersvunnet_bagage",
-    "sv.a2.vocab.missa_flyget",
-    "sv.a2.vocab.doerrklockan",
-    "sv.a2.vocab.postnumret",
-    "sv.a2.vocab.vaentelistan",
-    "sv.a2.vocab.frimaerket",
-    "sv.a2.vocab.kuvertet",
-    "sv.a2.vocab.paketet",
-    "sv.a2.vocab.musen",
-    "sv.a2.vocab.fjaerrkontrollen",
-    "sv.a2.vocab.strykjaernet",
-    "sv.a2.vocab.vattenkokaren",
-    "sv.a2.vocab.broedrosten",
-    "sv.a2.vocab.frysen",
-    "sv.a2.vocab.diskmaskinen",
-    "sv.a2.vocab.kranen"
-   ]
-  },
-  {
-   "id": "sv.a2.u08.l05",
-   "unitId": "sv.a2.u08",
-   "order": 5,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 5",
-    "ar": "السفر والإجازات: كلمات 5"
-   },
-   "items": [
-    "sv.a2.vocab.diskho",
-    "sv.a2.vocab.galgen",
-    "sv.a2.vocab.ladan",
-    "sv.a2.vocab.kvasten",
-    "sv.a2.vocab.hinken",
-    "sv.a2.vocab.stegen",
-    "sv.a2.vocab.spiken",
-    "sv.a2.vocab.hammaren",
-    "sv.a2.vocab.skruvmejseln",
-    "sv.a2.vocab.verktygsladan",
-    "sv.a2.vocab.tejpen",
-    "sv.a2.vocab.limmet",
-    "sv.a2.vocab.repet",
-    "sv.a2.vocab.doerrhandtaget",
-    "sv.a2.vocab.raecket",
-    "sv.a2.vocab.doerrmattan"
-   ]
-  },
-  {
-   "id": "sv.a2.u08.l06",
-   "unitId": "sv.a2.u08",
-   "order": 6,
    "type": "grammar",
    "title": {
     "en": "The genitive -s, under and the weather",
@@ -2129,9 +2171,9 @@
    ]
   },
   {
-   "id": "sv.a2.u08.l07",
+   "id": "sv.a2.u08.l05",
    "unitId": "sv.a2.u08",
-   "order": 7,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: travel and holidays",
@@ -2151,21 +2193,9 @@
    ]
   },
   {
-   "id": "sv.a2.u08.l08",
+   "id": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
-   "order": 8,
-   "type": "reading",
-   "title": {
-    "en": "Read: Travel and holidays",
-    "ar": "قراءة: السفر والإجازات"
-   },
-   "items": [],
-   "textId": "sv.a2.text.my_flat"
-  },
-  {
-   "id": "sv.a2.u08.l09",
-   "unitId": "sv.a2.u08",
-   "order": 9,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2221,37 +2251,7 @@
     "sv.a2.vocab.reseprogram",
     "sv.a2.vocab.turistbyra",
     "sv.a2.vocab.foersvunnet_bagage",
-    "sv.a2.vocab.missa_flyget",
-    "sv.a2.vocab.doerrklockan",
-    "sv.a2.vocab.postnumret",
-    "sv.a2.vocab.vaentelistan",
-    "sv.a2.vocab.frimaerket",
-    "sv.a2.vocab.kuvertet",
-    "sv.a2.vocab.paketet",
-    "sv.a2.vocab.musen",
-    "sv.a2.vocab.fjaerrkontrollen",
-    "sv.a2.vocab.strykjaernet",
-    "sv.a2.vocab.vattenkokaren",
-    "sv.a2.vocab.broedrosten",
-    "sv.a2.vocab.frysen",
-    "sv.a2.vocab.diskmaskinen",
-    "sv.a2.vocab.kranen",
-    "sv.a2.vocab.diskho",
-    "sv.a2.vocab.galgen",
-    "sv.a2.vocab.ladan",
-    "sv.a2.vocab.kvasten",
-    "sv.a2.vocab.hinken",
-    "sv.a2.vocab.stegen",
-    "sv.a2.vocab.spiken",
-    "sv.a2.vocab.hammaren",
-    "sv.a2.vocab.skruvmejseln",
-    "sv.a2.vocab.verktygsladan",
-    "sv.a2.vocab.tejpen",
-    "sv.a2.vocab.limmet",
-    "sv.a2.vocab.repet",
-    "sv.a2.vocab.doerrhandtaget",
-    "sv.a2.vocab.raecket",
-    "sv.a2.vocab.doerrmattan"
+    "sv.a2.vocab.missa_flyget"
    ]
   },
   {
@@ -3286,14 +3286,14 @@
     "sv.a2.vocab.enfaergad",
     "sv.a2.vocab.hyreskontrakt",
     "sv.a2.vocab.fuktig",
-    "sv.a2.vocab.skrivare",
-    "sv.a2.vocab.laptop",
-    "sv.a2.vocab.kommentar",
-    "sv.a2.vocab.tillraeckligt",
-    "sv.a2.vocab.skada",
-    "sv.a2.vocab.sightseeing",
-    "sv.a2.vocab.vaexlingskontor",
     "sv.a2.vocab.broedrosten",
+    "sv.a2.vocab.bonus",
+    "sv.a2.vocab.stress",
+    "sv.a2.vocab.molnet",
+    "sv.a2.vocab.integritet",
+    "sv.a2.vocab.traenare",
+    "sv.a2.vocab.biljettlucka",
+    "sv.a2.vocab.saetesrad",
     "sv.a2.vocab.tillbehoeret",
     "sv.a2.vocab.festmaltiden",
     "sv.a2.vocab.skala",
@@ -7793,6 +7793,576 @@
    "audioId": "sv.a2.vocab.foervaring.audio"
   },
   {
+   "id": "sv.a2.vocab.doerrklockan",
+   "lemma": "dörrklockan",
+   "article": null,
+   "plural": "dörrklockorna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرس الباب",
+    "en": "doorbell"
+   },
+   "conceptId": "c.a2.doorbell",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.doerrklockan.audio"
+  },
+  {
+   "id": "sv.a2.vocab.postnumret",
+   "lemma": "postnumret",
+   "article": null,
+   "plural": "postnumren",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرمز البريدي",
+    "en": "postcode"
+   },
+   "conceptId": "c.a2.postcode",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.postnumret.audio"
+  },
+  {
+   "id": "sv.a2.vocab.vaentelistan",
+   "lemma": "väntelistan",
+   "article": null,
+   "plural": "väntelistorna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة انتظار",
+    "en": "waiting list"
+   },
+   "conceptId": "c.a2.waiting_list",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.vaentelistan.audio"
+  },
+  {
+   "id": "sv.a2.vocab.frimaerket",
+   "lemma": "frimärket",
+   "article": null,
+   "plural": "frimärkena",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طابع بريد",
+    "en": "stamp (post)"
+   },
+   "conceptId": "c.a2.stamp_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.frimaerket.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kuvertet",
+   "lemma": "kuvertet",
+   "article": null,
+   "plural": "kuverten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ظرف",
+    "en": "envelope"
+   },
+   "conceptId": "c.a2.envelope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.kuvertet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.paketet",
+   "lemma": "paketet",
+   "article": null,
+   "plural": "paketen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طرد",
+    "en": "parcel"
+   },
+   "conceptId": "c.a2.parcel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.paketet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.musen",
+   "lemma": "musen",
+   "article": null,
+   "plural": "mössen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ماوس",
+    "en": "computer mouse"
+   },
+   "conceptId": "c.a2.mouse_pc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.musen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.fjaerrkontrollen",
+   "lemma": "fjärrkontrollen",
+   "article": null,
+   "plural": "fjärrkontrollerna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريموت",
+    "en": "remote control"
+   },
+   "conceptId": "c.a2.remote_control",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.fjaerrkontrollen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.strykjaernet",
+   "lemma": "strykjärnet",
+   "article": null,
+   "plural": "strykjärnen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكواة",
+    "en": "iron"
+   },
+   "conceptId": "c.a2.iron_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.strykjaernet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.vattenkokaren",
+   "lemma": "vattenkokaren",
+   "article": null,
+   "plural": "vattenkokarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاتيل",
+    "en": "kettle"
+   },
+   "conceptId": "c.a2.kettle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.vattenkokaren.audio"
+  },
+  {
+   "id": "sv.a2.vocab.broedrosten",
+   "lemma": "brödrosten",
+   "article": null,
+   "plural": "brödrostarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توستر",
+    "en": "toaster"
+   },
+   "conceptId": "c.a2.toaster",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.broedrosten.audio"
+  },
+  {
+   "id": "sv.a2.vocab.frysen",
+   "lemma": "frysen",
+   "article": null,
+   "plural": "frysarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريزر",
+    "en": "freezer"
+   },
+   "conceptId": "c.a2.freezer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.frysen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.diskmaskinen",
+   "lemma": "diskmaskinen",
+   "article": null,
+   "plural": "diskmaskinerna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غسالة أطباق",
+    "en": "dishwasher"
+   },
+   "conceptId": "c.a2.dishwasher",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.diskmaskinen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kranen",
+   "lemma": "kranen",
+   "article": null,
+   "plural": "kranarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حنفية",
+    "en": "tap"
+   },
+   "conceptId": "c.a2.tap_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.kranen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.diskho",
+   "lemma": "diskho",
+   "article": "en",
+   "plural": "diskhoar",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حوض",
+    "en": "sink"
+   },
+   "conceptId": "c.a2.sink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.diskho.audio"
+  },
+  {
+   "id": "sv.a2.vocab.galgen",
+   "lemma": "galgen",
+   "article": null,
+   "plural": "galgarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة هدوم",
+    "en": "hanger"
+   },
+   "conceptId": "c.a2.hanger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.galgen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.ladan",
+   "lemma": "lådan",
+   "article": null,
+   "plural": "lådorna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "درج",
+    "en": "drawer"
+   },
+   "conceptId": "c.a2.drawer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.ladan.audio"
+  },
+  {
+   "id": "sv.a2.vocab.kvasten",
+   "lemma": "kvasten",
+   "article": null,
+   "plural": "kvastarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقشة",
+    "en": "broom"
+   },
+   "conceptId": "c.a2.broom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.kvasten.audio"
+  },
+  {
+   "id": "sv.a2.vocab.hinken",
+   "lemma": "hinken",
+   "article": null,
+   "plural": "hinkarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سطل",
+    "en": "bucket"
+   },
+   "conceptId": "c.a2.bucket",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.hinken.audio"
+  },
+  {
+   "id": "sv.a2.vocab.stegen",
+   "lemma": "stegen",
+   "article": null,
+   "plural": "stegarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلم",
+    "en": "ladder"
+   },
+   "conceptId": "c.a2.ladder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.stegen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.spiken",
+   "lemma": "spiken",
+   "article": null,
+   "plural": "spikarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسمار",
+    "en": "nail (metal)"
+   },
+   "conceptId": "c.a2.nail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.spiken.audio"
+  },
+  {
+   "id": "sv.a2.vocab.hammaren",
+   "lemma": "hammaren",
+   "article": null,
+   "plural": "hammarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاكوش",
+    "en": "hammer"
+   },
+   "conceptId": "c.a2.hammer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.hammaren.audio"
+  },
+  {
+   "id": "sv.a2.vocab.skruvmejseln",
+   "lemma": "skruvmejseln",
+   "article": null,
+   "plural": "skruvmejslarna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفك",
+    "en": "screwdriver"
+   },
+   "conceptId": "c.a2.screwdriver",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.skruvmejseln.audio"
+  },
+  {
+   "id": "sv.a2.vocab.verktygsladan",
+   "lemma": "verktygslådan",
+   "article": null,
+   "plural": "verktygslådorna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شنطة عِدد",
+    "en": "toolbox"
+   },
+   "conceptId": "c.a2.toolbox",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.verktygsladan.audio"
+  },
+  {
+   "id": "sv.a2.vocab.tejpen",
+   "lemma": "tejpen",
+   "article": null,
+   "plural": "tejperna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريط لاصق",
+    "en": "tape"
+   },
+   "conceptId": "c.a2.tape_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.tejpen.audio"
+  },
+  {
+   "id": "sv.a2.vocab.limmet",
+   "lemma": "limmet",
+   "article": null,
+   "plural": "limmen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صمغ",
+    "en": "glue"
+   },
+   "conceptId": "c.a2.glue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.limmet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.repet",
+   "lemma": "repet",
+   "article": null,
+   "plural": "repen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبل",
+    "en": "rope"
+   },
+   "conceptId": "c.a2.rope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.repet.audio"
+  },
+  {
+   "id": "sv.a2.vocab.doerrhandtaget",
+   "lemma": "dörrhandtaget",
+   "article": null,
+   "plural": "dörrhandtagen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكرة الباب",
+    "en": "door handle"
+   },
+   "conceptId": "c.a2.door_handle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.doerrhandtaget.audio"
+  },
+  {
+   "id": "sv.a2.vocab.raecket",
+   "lemma": "räcket",
+   "article": null,
+   "plural": "räcken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سور البلكونة",
+    "en": "balcony rail"
+   },
+   "conceptId": "c.a2.balcony_rail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.raecket.audio"
+  },
+  {
+   "id": "sv.a2.vocab.doerrmattan",
+   "lemma": "dörrmattan",
+   "article": null,
+   "plural": "dörrmattorna",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دواسة",
+    "en": "doormat"
+   },
+   "conceptId": "c.a2.doormat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "sv.a2.vocab.doerrmattan.audio"
+  },
+  {
    "id": "sv.a2.vocab.eftersom",
    "lemma": "eftersom",
    "article": null,
@@ -11110,576 +11680,6 @@
    "license": "CC BY-SA 4.0",
    "theme": 8,
    "audioId": "sv.a2.vocab.missa_flyget.audio"
-  },
-  {
-   "id": "sv.a2.vocab.doerrklockan",
-   "lemma": "dörrklockan",
-   "article": null,
-   "plural": "dörrklockorna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جرس الباب",
-    "en": "doorbell"
-   },
-   "conceptId": "c.a2.doorbell",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.doerrklockan.audio"
-  },
-  {
-   "id": "sv.a2.vocab.postnumret",
-   "lemma": "postnumret",
-   "article": null,
-   "plural": "postnumren",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الرمز البريدي",
-    "en": "postcode"
-   },
-   "conceptId": "c.a2.postcode",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.postnumret.audio"
-  },
-  {
-   "id": "sv.a2.vocab.vaentelistan",
-   "lemma": "väntelistan",
-   "article": null,
-   "plural": "väntelistorna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "قائمة انتظار",
-    "en": "waiting list"
-   },
-   "conceptId": "c.a2.waiting_list",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.vaentelistan.audio"
-  },
-  {
-   "id": "sv.a2.vocab.frimaerket",
-   "lemma": "frimärket",
-   "article": null,
-   "plural": "frimärkena",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طابع بريد",
-    "en": "stamp (post)"
-   },
-   "conceptId": "c.a2.stamp_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.frimaerket.audio"
-  },
-  {
-   "id": "sv.a2.vocab.kuvertet",
-   "lemma": "kuvertet",
-   "article": null,
-   "plural": "kuverten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ظرف",
-    "en": "envelope"
-   },
-   "conceptId": "c.a2.envelope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.kuvertet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.paketet",
-   "lemma": "paketet",
-   "article": null,
-   "plural": "paketen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طرد",
-    "en": "parcel"
-   },
-   "conceptId": "c.a2.parcel",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.paketet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.musen",
-   "lemma": "musen",
-   "article": null,
-   "plural": "mössen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ماوس",
-    "en": "computer mouse"
-   },
-   "conceptId": "c.a2.mouse_pc",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.musen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.fjaerrkontrollen",
-   "lemma": "fjärrkontrollen",
-   "article": null,
-   "plural": "fjärrkontrollerna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ريموت",
-    "en": "remote control"
-   },
-   "conceptId": "c.a2.remote_control",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.fjaerrkontrollen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.strykjaernet",
-   "lemma": "strykjärnet",
-   "article": null,
-   "plural": "strykjärnen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مكواة",
-    "en": "iron"
-   },
-   "conceptId": "c.a2.iron_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.strykjaernet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.vattenkokaren",
-   "lemma": "vattenkokaren",
-   "article": null,
-   "plural": "vattenkokarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "كاتيل",
-    "en": "kettle"
-   },
-   "conceptId": "c.a2.kettle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.vattenkokaren.audio"
-  },
-  {
-   "id": "sv.a2.vocab.broedrosten",
-   "lemma": "brödrosten",
-   "article": null,
-   "plural": "brödrostarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "توستر",
-    "en": "toaster"
-   },
-   "conceptId": "c.a2.toaster",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.broedrosten.audio"
-  },
-  {
-   "id": "sv.a2.vocab.frysen",
-   "lemma": "frysen",
-   "article": null,
-   "plural": "frysarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "فريزر",
-    "en": "freezer"
-   },
-   "conceptId": "c.a2.freezer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.frysen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.diskmaskinen",
-   "lemma": "diskmaskinen",
-   "article": null,
-   "plural": "diskmaskinerna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غسالة أطباق",
-    "en": "dishwasher"
-   },
-   "conceptId": "c.a2.dishwasher",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.diskmaskinen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.kranen",
-   "lemma": "kranen",
-   "article": null,
-   "plural": "kranarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حنفية",
-    "en": "tap"
-   },
-   "conceptId": "c.a2.tap_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.kranen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.diskho",
-   "lemma": "diskho",
-   "article": "en",
-   "plural": "diskhoar",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حوض",
-    "en": "sink"
-   },
-   "conceptId": "c.a2.sink",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.diskho.audio"
-  },
-  {
-   "id": "sv.a2.vocab.galgen",
-   "lemma": "galgen",
-   "article": null,
-   "plural": "galgarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "علاقة هدوم",
-    "en": "hanger"
-   },
-   "conceptId": "c.a2.hanger",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.galgen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.ladan",
-   "lemma": "lådan",
-   "article": null,
-   "plural": "lådorna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "درج",
-    "en": "drawer"
-   },
-   "conceptId": "c.a2.drawer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.ladan.audio"
-  },
-  {
-   "id": "sv.a2.vocab.kvasten",
-   "lemma": "kvasten",
-   "article": null,
-   "plural": "kvastarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقشة",
-    "en": "broom"
-   },
-   "conceptId": "c.a2.broom",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.kvasten.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hinken",
-   "lemma": "hinken",
-   "article": null,
-   "plural": "hinkarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سطل",
-    "en": "bucket"
-   },
-   "conceptId": "c.a2.bucket",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.hinken.audio"
-  },
-  {
-   "id": "sv.a2.vocab.stegen",
-   "lemma": "stegen",
-   "article": null,
-   "plural": "stegarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سلم",
-    "en": "ladder"
-   },
-   "conceptId": "c.a2.ladder",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.stegen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.spiken",
-   "lemma": "spiken",
-   "article": null,
-   "plural": "spikarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسمار",
-    "en": "nail (metal)"
-   },
-   "conceptId": "c.a2.nail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.spiken.audio"
-  },
-  {
-   "id": "sv.a2.vocab.hammaren",
-   "lemma": "hammaren",
-   "article": null,
-   "plural": "hammarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاكوش",
-    "en": "hammer"
-   },
-   "conceptId": "c.a2.hammer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.hammaren.audio"
-  },
-  {
-   "id": "sv.a2.vocab.skruvmejseln",
-   "lemma": "skruvmejseln",
-   "article": null,
-   "plural": "skruvmejslarna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مفك",
-    "en": "screwdriver"
-   },
-   "conceptId": "c.a2.screwdriver",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.skruvmejseln.audio"
-  },
-  {
-   "id": "sv.a2.vocab.verktygsladan",
-   "lemma": "verktygslådan",
-   "article": null,
-   "plural": "verktygslådorna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شنطة عِدد",
-    "en": "toolbox"
-   },
-   "conceptId": "c.a2.toolbox",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.verktygsladan.audio"
-  },
-  {
-   "id": "sv.a2.vocab.tejpen",
-   "lemma": "tejpen",
-   "article": null,
-   "plural": "tejperna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شريط لاصق",
-    "en": "tape"
-   },
-   "conceptId": "c.a2.tape_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.tejpen.audio"
-  },
-  {
-   "id": "sv.a2.vocab.limmet",
-   "lemma": "limmet",
-   "article": null,
-   "plural": "limmen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "صمغ",
-    "en": "glue"
-   },
-   "conceptId": "c.a2.glue",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.limmet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.repet",
-   "lemma": "repet",
-   "article": null,
-   "plural": "repen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حبل",
-    "en": "rope"
-   },
-   "conceptId": "c.a2.rope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.repet.audio"
-  },
-  {
-   "id": "sv.a2.vocab.doerrhandtaget",
-   "lemma": "dörrhandtaget",
-   "article": null,
-   "plural": "dörrhandtagen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أكرة الباب",
-    "en": "door handle"
-   },
-   "conceptId": "c.a2.door_handle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.doerrhandtaget.audio"
-  },
-  {
-   "id": "sv.a2.vocab.raecket",
-   "lemma": "räcket",
-   "article": null,
-   "plural": "räcken",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سور البلكونة",
-    "en": "balcony rail"
-   },
-   "conceptId": "c.a2.balcony_rail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.raecket.audio"
-  },
-  {
-   "id": "sv.a2.vocab.doerrmattan",
-   "lemma": "dörrmattan",
-   "article": null,
-   "plural": "dörrmattorna",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "دواسة",
-    "en": "doormat"
-   },
-   "conceptId": "c.a2.doormat",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "sv.a2.vocab.doerrmattan.audio"
   },
   {
    "id": "sv.a2.vocab.skaera",
@@ -21883,7 +21883,7 @@
   },
   {
    "id": "sv.a2.gram.u04.ex01",
-   "lessonId": "sv.a2.u04.l04",
+   "lessonId": "sv.a2.u04.l06",
    "unitId": "sv.a2.u04",
    "type": "fill_blank",
    "prompt": "Jag ___ hyllan mot väggen. (put upright)",
@@ -21894,7 +21894,7 @@
   },
   {
    "id": "sv.a2.gram.u04.ex02",
-   "lessonId": "sv.a2.u04.l04",
+   "lessonId": "sv.a2.u04.l06",
    "unitId": "sv.a2.u04",
    "type": "fill_blank",
    "prompt": "Tavlan ___ på väggen.",
@@ -21905,7 +21905,7 @@
   },
   {
    "id": "sv.a2.gram.u04.ex03",
-   "lessonId": "sv.a2.u04.l04",
+   "lessonId": "sv.a2.u04.l06",
    "unitId": "sv.a2.u04",
    "type": "fill_blank",
    "prompt": "Boken ___ på bordet. (lies)",
@@ -21916,7 +21916,7 @@
   },
   {
    "id": "sv.a2.gram.u04.ex04",
-   "lessonId": "sv.a2.u04.l04",
+   "lessonId": "sv.a2.u04.l06",
    "unitId": "sv.a2.u04",
    "type": "fill_blank",
    "prompt": "Hyllan ___ mot väggen. (stands)",
@@ -21927,7 +21927,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.01",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "____ hänger på väggen.",
@@ -21938,7 +21938,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.02",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Vi bor i ett lugnt ____.",
@@ -21949,7 +21949,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.03",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Vi hyr en ____ lägenhet på översta våningen.",
@@ -21960,7 +21960,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.04",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "____ vill ha en deposition och ett hyreskontrakt på ett år.",
@@ -21971,7 +21971,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.05",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Hyran, elen och ____ är dyra i vinter.",
@@ -21982,7 +21982,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.06",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Vi flyttade in den första maj och ____ före oss flyttade ut i april.",
@@ -21993,7 +21993,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.07",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Lägenheten ligger i ett lugnt ____ i utkanten, inte i centrum.",
@@ -22004,7 +22004,7 @@
   },
   {
    "id": "sv.a2.u04.cloze.08",
-   "lessonId": "sv.a2.u04.l06",
+   "lessonId": "sv.a2.u04.l09",
    "unitId": "sv.a2.u04",
    "type": "cloze",
    "prompt": "Det finns en hiss i ____ men trappan är snabbare.",
@@ -22312,7 +22312,7 @@
   },
   {
    "id": "sv.a2.gram.u08.ex01",
-   "lessonId": "sv.a2.u08.l06",
+   "lessonId": "sv.a2.u08.l04",
    "unitId": "sv.a2.u08",
    "type": "fill_blank",
    "prompt": "Min ___ pass ligger i väskan. (syster)",
@@ -22323,7 +22323,7 @@
   },
   {
    "id": "sv.a2.gram.u08.ex02",
-   "lessonId": "sv.a2.u08.l06",
+   "lessonId": "sv.a2.u08.l04",
    "unitId": "sv.a2.u08",
    "type": "fill_blank",
    "prompt": "___ semestern var vädret fint. (during)",
@@ -22334,7 +22334,7 @@
   },
   {
    "id": "sv.a2.gram.u08.ex03",
-   "lessonId": "sv.a2.u08.l06",
+   "lessonId": "sv.a2.u08.l04",
    "unitId": "sv.a2.u08",
    "type": "fill_blank",
    "prompt": "I bergen ___ det mycket. (regna, past)",
@@ -22345,7 +22345,7 @@
   },
   {
    "id": "sv.a2.gram.u08.ex04",
-   "lessonId": "sv.a2.u08.l06",
+   "lessonId": "sv.a2.u08.l04",
    "unitId": "sv.a2.u08",
    "type": "fill_blank",
    "prompt": "___ regnar i dag.",
@@ -22356,7 +22356,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.01",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "Jag gjorde en bokning online men ____ har inte kommit.",
@@ -22367,7 +22367,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.02",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "Kan jag ____ två platser i samma sätesrad?",
@@ -22378,7 +22378,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.03",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "Biljettluckan ligger i ____, bredvid biljettautomaten.",
@@ -22389,7 +22389,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.04",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "Avgången var i tid men ____ var sen.",
@@ -22400,7 +22400,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.05",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "____ var lång, så jag bad om en ombokning.",
@@ -22411,7 +22411,7 @@
   },
   {
    "id": "sv.a2.u08.cloze.06",
-   "lessonId": "sv.a2.u08.l09",
+   "lessonId": "sv.a2.u08.l06",
    "unitId": "sv.a2.u08",
    "type": "cloze",
    "prompt": "Mitt ____ är litet men min resväska är tung.",
@@ -22986,8 +22986,8 @@
    "lessonId": "sv.a2.u12.l02",
    "unitId": "sv.a2.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: أجازة مرضية",
-   "answer": "sjukskrivning",
+   "prompt": "Skriv det svenska ordet för: عشان",
+   "answer": "eftersom",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22997,8 +22997,8 @@
    "lessonId": "sv.a2.u12.l02",
    "unitId": "sv.a2.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مرض",
-   "answer": "sjukdom",
+   "prompt": "Skriv det svenska ordet för: نسخة احتياطية",
+   "answer": "säkerhetskopia",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -23008,8 +23008,8 @@
    "lessonId": "sv.a2.u12.l02",
    "unitId": "sv.a2.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: خيمة",
-   "answer": "tält",
+   "prompt": "Skriv det svenska ordet för: يخس",
+   "answer": "gå ner i vikt",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -23019,8 +23019,8 @@
    "lessonId": "sv.a2.u12.l02",
    "unitId": "sv.a2.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: سلم",
-   "answer": "stegen",
+   "prompt": "Skriv det svenska ordet för: كارت بوستال",
+   "answer": "vykort",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

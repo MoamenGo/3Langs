@@ -265,7 +265,6 @@ let | v | to let, to have (something done) | يخلّي | lassen | laten | låta
 house_rule | n | house rule | قاعدة في الشقة | die Hausordnung, Hausordnungen | het huisreglement, huisreglementen | ordningsregeln
 tidy | adj | tidy | مرتب | ordentlich | netjes | städad
 chore | n | chore | شغل البيت | die Hausarbeit, Hausarbeiten | het huishoudelijk werk | hushållssysslan
-share_v | v | to share | يتشارك | teilen | delen | dela
 argue_flat | v | to argue about | يتخانق على | sich streiten über | ruziemaken over | gräla om
 guest_visit | n | visitor | زائر | der Besuch, Besuche | het bezoek, bezoeken | besöket, besöken
 quiet_hours | n | quiet hours | ساعات الهدوء | die Ruhezeiten | de stille uren | tysta timmarna
@@ -782,8 +781,6 @@ exhibition_visit | n | exhibition visit | زيارة معرض | der Ausstellungs
 stage | n | stage | خشبة المسرح | die Bühne, Bühnen | het podium, podia | scenen, scenerna
 orchestra | n | orchestra | أوركسترا | das Orchester, Orchester | het orkest, orkesten | orkestern
 choir | n | choir | كورال | der Chor, Chöre | het koor, koren | kören, körerna
-sculpture_b1 | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeld, beelden | skulpturen
-gallery_b1 | n | gallery | جاليري | die Galerie, Galerien | de galerie, galeries | galleriet
 art_critic | n | art review | نقد فني | die Kunstkritik, Kunstkritiken | de kunstrecensie | konstrecensionen
 plot_twist | n | narrative | سرد | die Erzählung, Erzählungen | het verhaal, verhalen | berättelsen
 review_culture | n | review | مراجعة عمل فني | die Rezension, Rezensionen | de recensie, recensies | recensionen
@@ -931,7 +928,7 @@ The traffic jam started at the charging station when the electric car broke down
           'nl': 'Onze reis begon met een tussenstop in Madrid. De overstap was krap en onze bagage kwam pas de volgende dag. In Lissabon woonden we in een klein pension in de oude wijk. De eerste '
                 'ochtend maakten we een rondleiding door de oude stad; de gids vertelde ons de geschiedenis van elke straat. De tweede dag namen we de tram naar de kust. De laatste avond aten we in '
                 'een klein restaurant en luisterden naar fado. Conclusie: de vertraging was vervelend, maar de reis was het waard.',
-          'sv': 'Vår resa började med ett mellanlandning i Madrid. Byten var knapp och vårt bagage kom först nästa dag. I Lissabon bodde vi på ett litet pensionat i den gamla stadsdelen. Första '
+          'sv': 'Vår resa började med en mellanlandning i Madrid. Bytet var knappt och vårt bagage kom först nästa dag. I Lissabon bodde vi på ett litet pensionat i den gamla stadsdelen. Första '
                 'morgonen gjorde vi en rundtur i gamla stan; guiden berättade historien bakom varje gata. Andra dagen tog vi spårvagnen till kusten. Sista kvällen åt vi på en liten restaurang och '
                 'lyssnade på fado. Slutsats: förseningen var irriterande, men resan var värd det.'},
  'en': 'Our trip began with a layover in Madrid. The connection was tight, and our luggage only arrived the next day. In Lisbon we stayed in a small guesthouse in the old quarter. On the first '
@@ -963,7 +960,7 @@ The traffic jam started at the charging station when the electric car broke down
             "sv": {"title": ("på grund av, i stället för, under", "på grund av وi stället för وunder"),
  "text": ("Swedish has no cases, so these prepositions simply go before the noun: på grund av kön (because of the queue), i stället för bilen (instead of the car), under resan (during the journey), trots regnet (despite the rain).\n\nWith a clause use eftersom instead of på grund av: Jag missade tåget eftersom det var kö.\n\nmissa = miss (a train), förlora = lose.",
           "السويدي مفيهوش إعراب، فحروف الجر دي بتيجي قبل الاسم بس: på grund av kön (بسبب الزحمة)، i stället för bilen (بدل العربية)، under resan (خلال الرحلة)، trots regnet (رغم المطر).\n\nمع جملة استخدم eftersom بدل på grund av: Jag missade tåget eftersom det var kö.\n\nmissa = يفوّت (قطر)، وförlora = يخسر/يضيّع."),
- "exercises": [("På grund av kön ___ jag tåget. (missa, past)", "missade", "missa"), ("I stället ___ bilen tar jag cykeln.", "för", "i stället för"),
+ "exercises": [("På grund av bilkön ___ jag tåget. (missa, past)", "missade", "missa"), ("I stället ___ bilen tar jag cykeln.", "för", "i stället för"),
                ("___ resan var tåget försenat. (during)", "Under", "under"), ("Jag kom sent ___ det var kö. (because)", "eftersom", "eftersom")]},
         },
     },
@@ -1148,7 +1145,6 @@ to_get_engaged | v | to get engaged | يتخطب | sich verloben | zich verloven
 supportive | adj | supportive | داعم | unterstützend | ondersteunend | stöttande
 caring | adj | caring | حنين | fürsorglich | zorgzaam | omtänksam
 distant_adj | adj | distant | بعيد | distanziert | afstandelijk | distanserad 
-trust_v | v | to trust | يثق | vertrauen | vertrouwen | lita på
 jealousy_n | n | envy | حسد | der Neid | de afgunst | avundsjukan
 empathy_n | n | understanding | تفهم | das Verständnis | het begrip | förståelsen
 """,
@@ -1308,8 +1304,6 @@ goal_sport | n | goal | هدف في الملعب | das Tor, Tore | het doelpunt,
 tournament | n | tournament | بطولة | das Turnier, Turniere | het toernooi, toernooien | turneringen
 league | n | league | دوري | die Liga, Ligen | de competitie, competities | ligan
 spectator | n | spectator | متفرج | der Zuschauer, Zuschauer | de toeschouwer, toeschouwers | åskådaren
-stadium_n | n | stadium | استاد | das Stadion, Stadien | het stadion, stadions | stadion
-referee_n | n | referee | حكم | der Schiedsrichter, Schiedsrichter | de scheidsrechter, scheidsrechters | domaren
 injury_sport | n | injury | إصابة | die Verletzung, Verletzungen | de blessure, blessures | skadan
 stretching | n | stretching | تمدد | das Stretching | de stretching | stretchingen
 swimming | n | swimming | سباحة | das Schwimmen | het zwemmen | simningen
@@ -1337,10 +1331,10 @@ The referee ended the training session at the stadium before the championship. |
                     [("Ich mag sowohl Fußball ___ auch Tennis.", "als", "sowohl ... als auch"), ("Wir haben weder gewonnen ___ verloren.", "noch", "weder ... noch"),
                      ("___ heute oder morgen.", "Entweder", "entweder ... oder"), ("nicht nur schnell, ___ auch stark", "sondern", "nicht nur ... sondern auch")]),
             "nl": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
-                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; óf ... óf = either ... or (the accent separates it from of = or; it is not a stress mark); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
-                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ óf ... óf = يا ... يا (الشدة بيفرّقها عن of = أو، ومش علامة تشديد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
+                    ("zowel ... als = both ... and; noch ... noch = neither ... nor; of ... of = either ... or (the accent separates it from of = or; it is not a stress mark); niet alleen ... maar ook = not only ... but also.\n\nNote: German weder ... noch vs. Dutch noch ... noch; German sowohl ... als auch vs. Dutch zowel ... als.",
+                     "zowel ... als = الاتنين؛ noch ... noch = لا ... ولا؛ of ... of = يا ... يا (الشدة بيفرّقها عن of = أو، ومش علامة تشديد)؛ niet alleen ... maar ook = مش بس ... لكن كمان.\n\nخلي بالك: الألماني weder ... noch والهولندي noch ... noch؛ والألماني sowohl ... als auch والهولندي zowel ... als."),
                     [("Ik hou zowel van voetbal ___ van tennis.", "als", "zowel ... als"), ("We hebben noch gewonnen ___ verloren.", "noch", "noch ... noch"),
-                     ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, óf morgen.", "Óf", "óf ... óf")]),
+                     ("niet alleen snel, ___ ook sterk", "maar", "niet alleen ... maar ook"), ("___ vandaag, of morgen.", "Of", "of ... of")]),
             "sv": {"title": ("Two-part conjunctions", "أدوات الربط اللي من جزئين"),
  "text": ("både ... och = both ... and: Jag gillar både fotboll och tennis.\n\nvarken ... eller = neither ... nor: Vårt lag varken vann eller förlorade. In a main clause varken comes after the verb.\n\nantingen ... eller = either ... or: Antingen tränar vi i dag eller i morgon.",
           "både ... och = الاتنين: Jag gillar både fotboll och tennis (بحب الكورة والتنس الاتنين).\n\nvarken ... eller = لا ... ولا: Vårt lag varken vann eller förlorade (فريقنا لا كسب ولا خسر). وفي الجملة الرئيسية varken بتيجي بعد الفعل.\n\nantingen ... eller = يا ... يا: Antingen tränar vi i dag eller i morgon."),

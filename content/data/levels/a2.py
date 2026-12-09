@@ -555,6 +555,36 @@ view | n | view | منظر | die Aussicht, Aussichten | het uitzicht, uitzichten
 floor | n | floor (storey) | دور | die Etage, Etagen | de verdieping, verdiepingen | en våning, våningar
 roof | n | roof | سطح | das Dach, Dächer | het dak, daken | ett tak, tak
 garage | n | garage | جراج | die Garage, Garagen | de garage, garages | ett garage, garage
+doorbell | n | doorbell | جرس الباب | die Türklingel, Türklingeln | de deurbel, deurbellen | dörrklockan, dörrklockorna
+postcode | n | postcode | الرمز البريدي | die Postleitzahl, Postleitzahlen | de postcode, postcodes | postnumret, postnumren
+waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistorna
+stamp_n | n | stamp (post) | طابع بريد | die Briefmarke, Briefmarken | de postzegel, postzegels | frimärket, frimärkena
+envelope | n | envelope | ظرف | der Briefumschlag, Briefumschläge | de envelop, enveloppen | kuvertet, kuverten
+parcel | n | parcel | طرد | das Paket, Pakete | het pakket, pakketten | paketet, paketen
+mouse_pc | n | computer mouse | ماوس | die Maus, Mäuse | de muis, muizen | musen, mössen
+remote_control | n | remote control | ريموت | die Fernbedienung, Fernbedienungen | de afstandsbediening, afstandsbedieningen | fjärrkontrollen, fjärrkontrollerna
+iron_n | n | iron | مكواة | das Bügeleisen, Bügeleisen | het strijkijzer, strijkijzers | strykjärnet, strykjärnen
+kettle | n | kettle | كاتيل | der Wasserkocher, Wasserkocher | de waterkoker, waterkokers | vattenkokaren, vattenkokarna
+toaster | n | toaster | توستر | der Toaster, Toaster | de broodrooster, broodroosters | brödrosten, brödrostarna
+freezer | n | freezer | فريزر | der Gefrierschrank, Gefrierschränke | de vriezer, vriezers | frysen, frysarna
+dishwasher | n | dishwasher | غسالة أطباق | der Geschirrspüler, Geschirrspüler | de vaatwasser, vaatwassers | diskmaskinen, diskmaskinerna
+tap_n | n | tap | حنفية | der Wasserhahn, Wasserhähne | de kraan, kranen | kranen, kranarna
+sink | n | sink | حوض | das Spülbecken, Spülbecken | de gootsteen, gootstenen | en diskho, diskhoar 
+hanger | n | hanger | علاقة هدوم | der Bügel, Bügel | de kleerhanger, kleerhangers | galgen, galgarna
+drawer | n | drawer | درج | die Schublade, Schubladen | de la, laden | lådan, lådorna
+broom | n | broom | مقشة | der Besen, Besen | de bezem, bezems | kvasten, kvastarna
+bucket | n | bucket | سطل | der Eimer, Eimer | de emmer, emmers | hinken, hinkarna
+ladder | n | ladder | سلم | die Leiter, Leitern | de ladder, ladders | stegen, stegarna
+nail | n | nail (metal) | مسمار | der Nagel, Nägel | de spijker, spijkers | spiken, spikarna
+hammer | n | hammer | شاكوش | der Hammer, Hämmer | de hamer, hamers | hammaren, hammarna
+screwdriver | n | screwdriver | مفك | der Schraubenzieher, Schraubenzieher | de schroevendraaier, schroevendraaiers | skruvmejseln, skruvmejslarna
+toolbox | n | toolbox | شنطة عِدد | der Werkzeugkasten, Werkzeugkästen | de gereedschapskist, gereedschapskisten | verktygslådan, verktygslådorna
+tape_n | n | tape | شريط لاصق | das Klebeband, Klebebänder | het plakband, plakbanden | tejpen, tejperna
+glue | n | glue | صمغ | der Kleber, Kleber | de lijm, lijmen | limmet, limmen
+rope | n | rope | حبل | das Seil, Seile | het touw, touwen | repet, repen
+door_handle | n | door handle | أكرة الباب | die Türklinke, Türklinken | de deurklink, deurklinken | dörrhandtaget, dörrhandtagen
+balcony_rail | n | balcony rail | سور البلكونة | das Geländer, Geländer | de balustrade, balustrades | räcket, räcken
+doormat | n | doormat | دواسة | die Fußmatte, Fußmatten | de deurmat, deurmatten | dörrmattan, dörrmattorna
 """,
         "sentences": """
 The rent is too expensive. | الإيجار غالي أوي. | Die Miete ist zu teuer. | De huur is te duur. | Hyran är för dyr.
@@ -593,6 +623,39 @@ The view from the top floor is beautiful, and there is a parking space. | الم
           "السويدي، زي الألماني والهولندي، بيجوّز فعل الحركة مع فعل الوضع: ställa (يحط واقف) ← stå (واقف)، lägga (يحط نايم) ← ligga (نايم)، hänga (يعلّق) ← hänga (متعلق).\n\nJag ställer hyllan mot väggen. Hyllan står mot väggen. Jag lägger boken på bordet. Boken ligger på bordet.\n\nكلمات المكان: på (على)، i (في)، under (تحت)، bakom (ورا)، framför (قدام)، mellan (بين)، bredvid (جنب). ومفيش حالات إعراب."),
  "exercises": [("Jag ___ hyllan mot väggen. (put upright)", "ställer", "ställa"), ("Tavlan ___ på väggen.", "hänger", "hänga"),
                ("Boken ___ på bordet. (lies)", "ligger", "ligga"), ("Hyllan ___ mot väggen. (stands)", "står", "stå")]},
+        },
+        "text": {
+            "slug": 'my_flat',
+            "title": {
+                'de': 'Meine Wohnung und das Wetter',
+                'nl': 'Mijn woning en het weer',
+                'sv': 'Min lägenhet och vädret',
+            },
+            "body": {
+                'de': 'Ich wohne seit drei Jahren in einer kleinen Wohnung im dritten Stock. Die Wohnung hat zwei Zimmer, eine Küche und einen Balkon. Im Winter ist es hier kalt, und die Heizung funktioniert nicht immer. Letzte Woche war ein Handwerker da: Das Wasser lief aus dem Wasserhahn, und der Abfluss war voll. Jetzt ist alles wieder in Ordnung. Im Sommer ist es sehr heiß, und wir schlafen oft auf dem Balkon. Das Wetter ändert sich schnell: Am Morgen scheint die Sonne, und am Abend gibt es ein Gewitter. Deshalb habe ich immer einen Regenschirm neben der Tür.',
+                'nl': "Ik woon sinds drie jaar in een klein appartement op de derde verdieping. Het appartement heeft twee kamers, een keuken en een balkon. In de winter is het hier koud en de verwarming werkt niet altijd. Vorige week kwam er een monteur: het water liep uit de kraan en de afvoer zat vol. Nu is alles weer in orde. In de zomer is het heel heet en we slapen vaak op het balkon. Het weer verandert snel: 's ochtends schijnt de zon en 's avonds is er onweer. Daarom heb ik altijd een paraplu naast de deur.",
+                'sv': 'Jag har bott i en liten lägenhet på tredje våningen i tre år. Lägenheten har två rum, ett kök och en balkong. På vintern är det kallt här och värmen fungerar inte alltid. Förra veckan kom en hantverkare: vattnet rann ur kranen och avloppet var fullt. Nu är allt i ordning igen. På sommaren är det mycket varmt och vi sover ofta på balkongen. Vädret ändras snabbt: på morgonen skiner solen och på kvällen blir det åska. Därför har jag alltid ett paraply vid dörren.',
+            },
+            "en": 'I have lived in a small flat on the third floor for three years. The flat has two rooms, a kitchen and a balcony. In winter it is cold here, and the heating does not always work. Last week a repairman came: water was running from the tap and the drain was full. Now everything is in order again. In summer it is very hot, and we often sleep on the balcony. The weather changes quickly: in the morning the sun shines, and in the evening there is a thunderstorm. That is why I always keep an umbrella next to the door.',
+            "ar": 'ساكن من تلات سنين في شقة صغيرة في الدور التالت. الشقة فيها أوضتين ومطبخ وبلكونة. في الشتا الدنيا برد، والتدفئة مش شغالة على طول. الأسبوع اللي فات جه سباك: المية كانت بتنقط من الحنفية، والحوض كان مسدود. دلوقتي كل حاجة اتظبطت. في الصيف الحر شديد، وساعات بننام على البلكونة. الجو بيتغير بسرعة: الصبح الشمس طالعة، وبالليل بتبقى في عاصفة رعدية. عشان كده دايمًا عندي شمسية جنب الباب.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('In welchem Stock wohnt der Erzähler?', ['Im ersten', 'Im dritten', 'Im fünften'], 1),
+                    ('Was war letzte Woche kaputt?', ['Die Heizung und die Tür', 'Der Wasserhahn und der Abfluss', 'Das Fenster'], 1),
+                    ('Warum hat er immer einen Regenschirm?', ['Weil es oft regnet', 'Weil das Wetter schnell wechselt', 'Weil er ihn verloren hat'], 1),
+                ],
+                'nl': [
+                    ('Op welke verdieping woont de verteller?', ['Op de eerste', 'Op de derde', 'Op de vijfde'], 1),
+                    ('Wat was er vorige week kapot?', ['De verwarming en de deur', 'De kraan en de afvoer', 'Het raam'], 1),
+                    ('Waarom heeft hij altijd een paraplu?', ['Omdat het vaak regent', 'Omdat het weer snel verandert', 'Omdat hij hem kwijt was'], 1),
+                ],
+                'sv': [
+                    ('På vilken våning bor berättaren?', ['På första', 'På tredje', 'På femte'], 1),
+                    ('Vad var trasigt förra veckan?', ['Värmen och dörren', 'Kranen och avloppet', 'Fönstret'], 1),
+                    ('Varför har han alltid ett paraply?', ['För att det regnar ofta', 'För att vädret ändras snabbt', 'För att han tappade det'], 1),
+                ],
+            },
         },
     },
     {
@@ -982,36 +1045,6 @@ itinerary | n | itinerary | برنامج الرحلة | das Reiseprogramm, Reise
 tourist_office | n | tourist office | مكتب سياحة | die Touristeninformation, Touristeninformationen | de toeristeninfo | en turistbyrå, turistbyråer
 missing_luggage | n | missing luggage | شنطة ضايعة | das verlorene Gepäck | de vermiste bagage | försvunnet bagage
 miss_flight | v | to miss a flight | يفوتك الطيارة | den Flug verpassen | het vliegtuig missen | missa flyget
-doorbell | n | doorbell | جرس الباب | die Türklingel, Türklingeln | de deurbel, deurbellen | dörrklockan, dörrklockorna
-postcode | n | postcode | الرمز البريدي | die Postleitzahl, Postleitzahlen | de postcode, postcodes | postnumret, postnumren
-waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistorna
-stamp_n | n | stamp (post) | طابع بريد | die Briefmarke, Briefmarken | de postzegel, postzegels | frimärket, frimärkena
-envelope | n | envelope | ظرف | der Briefumschlag, Briefumschläge | de envelop, enveloppen | kuvertet, kuverten
-parcel | n | parcel | طرد | das Paket, Pakete | het pakket, pakketten | paketet, paketen
-mouse_pc | n | computer mouse | ماوس | die Maus, Mäuse | de muis, muizen | musen, mössen
-remote_control | n | remote control | ريموت | die Fernbedienung, Fernbedienungen | de afstandsbediening, afstandsbedieningen | fjärrkontrollen, fjärrkontrollerna
-iron_n | n | iron | مكواة | das Bügeleisen, Bügeleisen | het strijkijzer, strijkijzers | strykjärnet, strykjärnen
-kettle | n | kettle | كاتيل | der Wasserkocher, Wasserkocher | de waterkoker, waterkokers | vattenkokaren, vattenkokarna
-toaster | n | toaster | توستر | der Toaster, Toaster | de broodrooster, broodroosters | brödrosten, brödrostarna
-freezer | n | freezer | فريزر | der Gefrierschrank, Gefrierschränke | de vriezer, vriezers | frysen, frysarna
-dishwasher | n | dishwasher | غسالة أطباق | der Geschirrspüler, Geschirrspüler | de vaatwasser, vaatwassers | diskmaskinen, diskmaskinerna
-tap_n | n | tap | حنفية | der Wasserhahn, Wasserhähne | de kraan, kranen | kranen, kranarna
-sink | n | sink | حوض | das Spülbecken, Spülbecken | de gootsteen, gootstenen | en diskho, diskhoar 
-hanger | n | hanger | علاقة هدوم | der Bügel, Bügel | de kleerhanger, kleerhangers | galgen, galgarna
-drawer | n | drawer | درج | die Schublade, Schubladen | de la, laden | lådan, lådorna
-broom | n | broom | مقشة | der Besen, Besen | de bezem, bezems | kvasten, kvastarna
-bucket | n | bucket | سطل | der Eimer, Eimer | de emmer, emmers | hinken, hinkarna
-ladder | n | ladder | سلم | die Leiter, Leitern | de ladder, ladders | stegen, stegarna
-nail | n | nail (metal) | مسمار | der Nagel, Nägel | de spijker, spijkers | spiken, spikarna
-hammer | n | hammer | شاكوش | der Hammer, Hämmer | de hamer, hamers | hammaren, hammarna
-screwdriver | n | screwdriver | مفك | der Schraubenzieher, Schraubenzieher | de schroevendraaier, schroevendraaiers | skruvmejseln, skruvmejslarna
-toolbox | n | toolbox | شنطة عِدد | der Werkzeugkasten, Werkzeugkästen | de gereedschapskist, gereedschapskisten | verktygslådan, verktygslådorna
-tape_n | n | tape | شريط لاصق | das Klebeband, Klebebänder | het plakband, plakbanden | tejpen, tejperna
-glue | n | glue | صمغ | der Kleber, Kleber | de lijm, lijmen | limmet, limmen
-rope | n | rope | حبل | das Seil, Seile | het touw, touwen | repet, repen
-door_handle | n | door handle | أكرة الباب | die Türklinke, Türklinken | de deurklink, deurklinken | dörrhandtaget, dörrhandtagen
-balcony_rail | n | balcony rail | سور البلكونة | das Geländer, Geländer | de balustrade, balustrades | räcket, räcken
-doormat | n | doormat | دواسة | die Fußmatte, Fußmatten | de deurmat, deurmatten | dörrmattan, dörrmattorna
 """,
         "sentences": """
 We booked a hotel by the sea. | حجزنا فندق على البحر. | Wir haben ein Hotel am Meer gebucht. | We hebben een hotel aan zee geboekt. | Vi bokade ett hotell vid havet.
@@ -1052,39 +1085,6 @@ My missing luggage is still at the airport, and the trip abroad starts tomorrow.
           "الملكية: زوّد ‎-s للمالك من غير فاصلة: min systers pass (باسبور أختي)، Sveriges huvudstad (عاصمة السويد). والحاجة المملوكة من غير أداة: Annas väska.\n\nunder = خلال: under semestern (خلال الإجازة). وبتعني كمان «تحت» للمكان.\n\nالجو بـ det: Det regnar (بتمطر). Det är soligt. Det snöar (بتتلج). Vädret var fint."),
  "exercises": [("Min ___ pass ligger i väskan. (syster)", "systers", "syster"), ("___ semestern var vädret fint. (during)", "Under", "under"),
                ("I bergen ___ det mycket. (regna, past)", "regnade", "regna"), ("___ regnar i dag.", "Det", "det")]},
-        },
-        "text": {
-            "slug": 'my_flat',
-            "title": {
-                'de': 'Meine Wohnung und das Wetter',
-                'nl': 'Mijn woning en het weer',
-                'sv': 'Min lägenhet och vädret',
-            },
-            "body": {
-                'de': 'Ich wohne seit drei Jahren in einer kleinen Wohnung im dritten Stock. Die Wohnung hat zwei Zimmer, eine Küche und einen Balkon. Im Winter ist es hier kalt, und die Heizung funktioniert nicht immer. Letzte Woche war ein Handwerker da: Das Wasser lief aus dem Wasserhahn, und der Abfluss war voll. Jetzt ist alles wieder in Ordnung. Im Sommer ist es sehr heiß, und wir schlafen oft auf dem Balkon. Das Wetter ändert sich schnell: Am Morgen scheint die Sonne, und am Abend gibt es ein Gewitter. Deshalb habe ich immer einen Regenschirm neben der Tür.',
-                'nl': "Ik woon sinds drie jaar in een klein appartement op de derde verdieping. Het appartement heeft twee kamers, een keuken en een balkon. In de winter is het hier koud en de verwarming werkt niet altijd. Vorige week kwam er een monteur: het water liep uit de kraan en de afvoer zat vol. Nu is alles weer in orde. In de zomer is het heel heet en we slapen vaak op het balkon. Het weer verandert snel: 's ochtends schijnt de zon en 's avonds is er onweer. Daarom heb ik altijd een paraplu naast de deur.",
-                'sv': 'Jag har bott i en liten lägenhet på tredje våningen i tre år. Lägenheten har två rum, ett kök och en balkong. På vintern är det kallt här och värmen fungerar inte alltid. Förra veckan kom en hantverkare: vattnet rann ur kranen och avloppet var fullt. Nu är allt i ordning igen. På sommaren är det mycket varmt och vi sover ofta på balkongen. Vädret ändras snabbt: på morgonen skiner solen och på kvällen blir det åska. Därför har jag alltid ett paraply vid dörren.',
-            },
-            "en": 'I have lived in a small flat on the third floor for three years. The flat has two rooms, a kitchen and a balcony. In winter it is cold here, and the heating does not always work. Last week a repairman came: water was running from the tap and the drain was full. Now everything is in order again. In summer it is very hot, and we often sleep on the balcony. The weather changes quickly: in the morning the sun shines, and in the evening there is a thunderstorm. That is why I always keep an umbrella next to the door.',
-            "ar": 'ساكن من تلات سنين في شقة صغيرة في الدور التالت. الشقة فيها أوضتين ومطبخ وبلكونة. في الشتا الدنيا برد، والتدفئة مش شغالة على طول. الأسبوع اللي فات جه سباك: المية كانت بتنقط من الحنفية، والحوض كان مسدود. دلوقتي كل حاجة اتظبطت. في الصيف الحر شديد، وساعات بننام على البلكونة. الجو بيتغير بسرعة: الصبح الشمس طالعة، وبالليل بتبقى في عاصفة رعدية. عشان كده دايمًا عندي شمسية جنب الباب.',
-            "glossary": [],
-            "questions": {
-                'de': [
-                    ('In welchem Stock wohnt der Erzähler?', ['Im ersten', 'Im dritten', 'Im fünften'], 1),
-                    ('Was war letzte Woche kaputt?', ['Die Heizung und die Tür', 'Der Wasserhahn und der Abfluss', 'Das Fenster'], 1),
-                    ('Warum hat er immer einen Regenschirm?', ['Weil es oft regnet', 'Weil das Wetter schnell wechselt', 'Weil er ihn verloren hat'], 1),
-                ],
-                'nl': [
-                    ('Op welke verdieping woont de verteller?', ['Op de eerste', 'Op de derde', 'Op de vijfde'], 1),
-                    ('Wat was er vorige week kapot?', ['De verwarming en de deur', 'De kraan en de afvoer', 'Het raam'], 1),
-                    ('Waarom heeft hij altijd een paraplu?', ['Omdat het vaak regent', 'Omdat het weer snel verandert', 'Omdat hij hem kwijt was'], 1),
-                ],
-                'sv': [
-                    ('På vilken våning bor berättaren?', ['På första', 'På tredje', 'På femte'], 1),
-                    ('Vad var trasigt förra veckan?', ['Värmen och dörren', 'Kranen och avloppet', 'Fönstret'], 1),
-                    ('Varför har han alltid ett paraply?', ['För att det regnar ofta', 'För att vädret ändras snabbt', 'För att han tappade det'], 1),
-                ],
-            },
         },
     },
     {
@@ -1502,7 +1502,7 @@ anthem | n | national anthem | نشيد وطني | die Hymne, Hymnen | het volks
 ribbon | n | ribbon | شريط | das Band, Bänder | het lint, linten | bandet, banden
 opening_ceremony | n | opening ceremony | حفل افتتاح | die Eröffnungsfeier, Eröffnungsfeiern | de openingsplechtigheid | öppningsceremonin
 silver_wedding | n | silver wedding | يوبيل فضي | die Silberhochzeit, Silberhochzeiten | het zilveren huwelijk | silverbröllopet
-family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebijeenkomst? de familiereünie | familjesammankomsten
+family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiereünie | familjesammankomsten
 reunion | n | reunion | لقاء بعد غياب | das Wiedersehen, Wiedersehen | de reünie, reünies | återföreningen, återföreningarna
 keepsake | n | keepsake | تذكار | das Andenken, Andenken | het aandenken, aandenkens | minnessaken, minnessakerna
 fireworks_show | n | fireworks show | عرض ألعاب نارية | das Feuerwerk am Fest | de vuurwerkshow, vuurwerkshows | fyrverkerishowen

@@ -216,7 +216,10 @@
     "nl.a2.u04.l03",
     "nl.a2.u04.l04",
     "nl.a2.u04.l05",
-    "nl.a2.u04.l06"
+    "nl.a2.u04.l06",
+    "nl.a2.u04.l07",
+    "nl.a2.u04.l08",
+    "nl.a2.u04.l09"
    ],
    "sharedUnitId": "u.a2.04",
    "exerciseIds": [
@@ -419,10 +422,7 @@
     "nl.a2.u08.l03",
     "nl.a2.u08.l04",
     "nl.a2.u08.l05",
-    "nl.a2.u08.l06",
-    "nl.a2.u08.l07",
-    "nl.a2.u08.l08",
-    "nl.a2.u08.l09"
+    "nl.a2.u08.l06"
    ],
    "sharedUnitId": "u.a2.08",
    "exerciseIds": [
@@ -1390,7 +1390,8 @@
     "nl.a2.vocab.repareren",
     "nl.a2.vocab.loodgieter",
     "nl.a2.vocab.elektricien",
-    "nl.a2.vocab.klusjesman"
+    "nl.a2.vocab.klusjesman",
+    "nl.a2.vocab.lekkage"
    ]
   },
   {
@@ -1403,7 +1404,6 @@
     "ar": "السكن والنقل لبيت جديد: كلمات 3"
    },
    "items": [
-    "nl.a2.vocab.lekkage",
     "nl.a2.vocab.schimmel",
     "nl.a2.vocab.vochtig",
     "nl.a2.vocab.behang",
@@ -1424,6 +1424,60 @@
    "id": "nl.a2.u04.l04",
    "unitId": "nl.a2.u04",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 4",
+    "ar": "السكن والنقل لبيت جديد: كلمات 4"
+   },
+   "items": [
+    "nl.a2.vocab.deurbel",
+    "nl.a2.vocab.postcode",
+    "nl.a2.vocab.wachtlijst",
+    "nl.a2.vocab.postzegel",
+    "nl.a2.vocab.envelop",
+    "nl.a2.vocab.pakket",
+    "nl.a2.vocab.muis",
+    "nl.a2.vocab.afstandsbediening",
+    "nl.a2.vocab.strijkijzer",
+    "nl.a2.vocab.waterkoker",
+    "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.vriezer",
+    "nl.a2.vocab.vaatwasser",
+    "nl.a2.vocab.kraan",
+    "nl.a2.vocab.gootsteen"
+   ]
+  },
+  {
+   "id": "nl.a2.u04.l05",
+   "unitId": "nl.a2.u04",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 5",
+    "ar": "السكن والنقل لبيت جديد: كلمات 5"
+   },
+   "items": [
+    "nl.a2.vocab.kleerhanger",
+    "nl.a2.vocab.la",
+    "nl.a2.vocab.bezem",
+    "nl.a2.vocab.emmer",
+    "nl.a2.vocab.ladder",
+    "nl.a2.vocab.spijker",
+    "nl.a2.vocab.hamer",
+    "nl.a2.vocab.schroevendraaier",
+    "nl.a2.vocab.gereedschapskist",
+    "nl.a2.vocab.plakband",
+    "nl.a2.vocab.lijm",
+    "nl.a2.vocab.touw",
+    "nl.a2.vocab.deurklink",
+    "nl.a2.vocab.balustrade",
+    "nl.a2.vocab.deurmat"
+   ]
+  },
+  {
+   "id": "nl.a2.u04.l06",
+   "unitId": "nl.a2.u04",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "zetten, leggen, hangen and staan, liggen",
@@ -1439,9 +1493,9 @@
    ]
   },
   {
-   "id": "nl.a2.u04.l05",
+   "id": "nl.a2.u04.l07",
    "unitId": "nl.a2.u04",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: living and moving house",
@@ -1461,9 +1515,21 @@
    ]
   },
   {
-   "id": "nl.a2.u04.l06",
+   "id": "nl.a2.u04.l08",
    "unitId": "nl.a2.u04",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Living and moving house",
+    "ar": "قراءة: السكن والنقل لبيت جديد"
+   },
+   "items": [],
+   "textId": "nl.a2.text.my_flat"
+  },
+  {
+   "id": "nl.a2.u04.l09",
+   "unitId": "nl.a2.u04",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1512,7 +1578,37 @@
     "nl.a2.vocab.rustige_buurt",
     "nl.a2.vocab.lawaaiige_straat",
     "nl.a2.vocab.verhuisdozen",
-    "nl.a2.vocab.opslag"
+    "nl.a2.vocab.opslag",
+    "nl.a2.vocab.deurbel",
+    "nl.a2.vocab.postcode",
+    "nl.a2.vocab.wachtlijst",
+    "nl.a2.vocab.postzegel",
+    "nl.a2.vocab.envelop",
+    "nl.a2.vocab.pakket",
+    "nl.a2.vocab.muis",
+    "nl.a2.vocab.afstandsbediening",
+    "nl.a2.vocab.strijkijzer",
+    "nl.a2.vocab.waterkoker",
+    "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.vriezer",
+    "nl.a2.vocab.vaatwasser",
+    "nl.a2.vocab.kraan",
+    "nl.a2.vocab.gootsteen",
+    "nl.a2.vocab.kleerhanger",
+    "nl.a2.vocab.la",
+    "nl.a2.vocab.bezem",
+    "nl.a2.vocab.emmer",
+    "nl.a2.vocab.ladder",
+    "nl.a2.vocab.spijker",
+    "nl.a2.vocab.hamer",
+    "nl.a2.vocab.schroevendraaier",
+    "nl.a2.vocab.gereedschapskist",
+    "nl.a2.vocab.plakband",
+    "nl.a2.vocab.lijm",
+    "nl.a2.vocab.touw",
+    "nl.a2.vocab.deurklink",
+    "nl.a2.vocab.balustrade",
+    "nl.a2.vocab.deurmat"
    ]
   },
   {
@@ -2030,7 +2126,8 @@
     "nl.a2.vocab.veerboot",
     "nl.a2.vocab.cruise",
     "nl.a2.vocab.stoelrij",
-    "nl.a2.vocab.inchecken"
+    "nl.a2.vocab.inchecken",
+    "nl.a2.vocab.veiligheidscontrole"
    ]
   },
   {
@@ -2043,7 +2140,6 @@
     "ar": "السفر والإجازات: كلمات 3"
    },
    "items": [
-    "nl.a2.vocab.veiligheidscontrole",
     "nl.a2.vocab.gate",
     "nl.a2.vocab.gangplaats",
     "nl.a2.vocab.raamplaats",
@@ -2058,69 +2154,15 @@
     "nl.a2.vocab.badpak",
     "nl.a2.vocab.badjas",
     "nl.a2.vocab.reisprogramma",
-    "nl.a2.vocab.toeristeninfo"
+    "nl.a2.vocab.toeristeninfo",
+    "nl.a2.vocab.vermiste_bagage",
+    "nl.a2.vocab.vliegtuig_missen"
    ]
   },
   {
    "id": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "order": 4,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 4",
-    "ar": "السفر والإجازات: كلمات 4"
-   },
-   "items": [
-    "nl.a2.vocab.vermiste_bagage",
-    "nl.a2.vocab.vliegtuig_missen",
-    "nl.a2.vocab.deurbel",
-    "nl.a2.vocab.postcode",
-    "nl.a2.vocab.wachtlijst",
-    "nl.a2.vocab.postzegel",
-    "nl.a2.vocab.envelop",
-    "nl.a2.vocab.pakket",
-    "nl.a2.vocab.muis",
-    "nl.a2.vocab.afstandsbediening",
-    "nl.a2.vocab.strijkijzer",
-    "nl.a2.vocab.waterkoker",
-    "nl.a2.vocab.broodrooster",
-    "nl.a2.vocab.vriezer",
-    "nl.a2.vocab.vaatwasser",
-    "nl.a2.vocab.kraan"
-   ]
-  },
-  {
-   "id": "nl.a2.u08.l05",
-   "unitId": "nl.a2.u08",
-   "order": 5,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 5",
-    "ar": "السفر والإجازات: كلمات 5"
-   },
-   "items": [
-    "nl.a2.vocab.gootsteen",
-    "nl.a2.vocab.kleerhanger",
-    "nl.a2.vocab.la",
-    "nl.a2.vocab.bezem",
-    "nl.a2.vocab.emmer",
-    "nl.a2.vocab.ladder",
-    "nl.a2.vocab.spijker",
-    "nl.a2.vocab.hamer",
-    "nl.a2.vocab.schroevendraaier",
-    "nl.a2.vocab.gereedschapskist",
-    "nl.a2.vocab.plakband",
-    "nl.a2.vocab.lijm",
-    "nl.a2.vocab.touw",
-    "nl.a2.vocab.deurklink",
-    "nl.a2.vocab.balustrade",
-    "nl.a2.vocab.deurmat"
-   ]
-  },
-  {
-   "id": "nl.a2.u08.l06",
-   "unitId": "nl.a2.u08",
-   "order": 6,
    "type": "grammar",
    "title": {
     "en": "van for belonging and tijdens",
@@ -2136,9 +2178,9 @@
    ]
   },
   {
-   "id": "nl.a2.u08.l07",
+   "id": "nl.a2.u08.l05",
    "unitId": "nl.a2.u08",
-   "order": 7,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: travel and holidays",
@@ -2158,21 +2200,9 @@
    ]
   },
   {
-   "id": "nl.a2.u08.l08",
+   "id": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
-   "order": 8,
-   "type": "reading",
-   "title": {
-    "en": "Read: Travel and holidays",
-    "ar": "قراءة: السفر والإجازات"
-   },
-   "items": [],
-   "textId": "nl.a2.text.my_flat"
-  },
-  {
-   "id": "nl.a2.u08.l09",
-   "unitId": "nl.a2.u08",
-   "order": 9,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2228,37 +2258,7 @@
     "nl.a2.vocab.reisprogramma",
     "nl.a2.vocab.toeristeninfo",
     "nl.a2.vocab.vermiste_bagage",
-    "nl.a2.vocab.vliegtuig_missen",
-    "nl.a2.vocab.deurbel",
-    "nl.a2.vocab.postcode",
-    "nl.a2.vocab.wachtlijst",
-    "nl.a2.vocab.postzegel",
-    "nl.a2.vocab.envelop",
-    "nl.a2.vocab.pakket",
-    "nl.a2.vocab.muis",
-    "nl.a2.vocab.afstandsbediening",
-    "nl.a2.vocab.strijkijzer",
-    "nl.a2.vocab.waterkoker",
-    "nl.a2.vocab.broodrooster",
-    "nl.a2.vocab.vriezer",
-    "nl.a2.vocab.vaatwasser",
-    "nl.a2.vocab.kraan",
-    "nl.a2.vocab.gootsteen",
-    "nl.a2.vocab.kleerhanger",
-    "nl.a2.vocab.la",
-    "nl.a2.vocab.bezem",
-    "nl.a2.vocab.emmer",
-    "nl.a2.vocab.ladder",
-    "nl.a2.vocab.spijker",
-    "nl.a2.vocab.hamer",
-    "nl.a2.vocab.schroevendraaier",
-    "nl.a2.vocab.gereedschapskist",
-    "nl.a2.vocab.plakband",
-    "nl.a2.vocab.lijm",
-    "nl.a2.vocab.touw",
-    "nl.a2.vocab.deurklink",
-    "nl.a2.vocab.balustrade",
-    "nl.a2.vocab.deurmat"
+    "nl.a2.vocab.vliegtuig_missen"
    ]
   },
   {
@@ -2901,7 +2901,7 @@
     "nl.a2.vocab.volkslied",
     "nl.a2.vocab.openingsplechtigheid",
     "nl.a2.vocab.zilveren_huwelijk",
-    "nl.a2.vocab.familiebijeenkomst_de_familiereuenie",
+    "nl.a2.vocab.familiereuenie",
     "nl.a2.vocab.reuenie",
     "nl.a2.vocab.aandenken",
     "nl.a2.vocab.vuurwerkshow"
@@ -3170,7 +3170,7 @@
     "nl.a2.vocab.volkslied",
     "nl.a2.vocab.openingsplechtigheid",
     "nl.a2.vocab.zilveren_huwelijk",
-    "nl.a2.vocab.familiebijeenkomst_de_familiereuenie",
+    "nl.a2.vocab.familiereuenie",
     "nl.a2.vocab.reuenie",
     "nl.a2.vocab.aandenken",
     "nl.a2.vocab.vuurwerkshow",
@@ -3293,14 +3293,14 @@
     "nl.a2.vocab.effen",
     "nl.a2.vocab.huurcontract",
     "nl.a2.vocab.vochtig",
-    "nl.a2.vocab.printer",
-    "nl.a2.vocab.laptop",
-    "nl.a2.vocab.reactie",
-    "nl.a2.vocab.genoeg",
-    "nl.a2.vocab.blessure",
-    "nl.a2.vocab.sightseeing",
-    "nl.a2.vocab.wisselkantoor",
     "nl.a2.vocab.broodrooster",
+    "nl.a2.vocab.bonus",
+    "nl.a2.vocab.stress",
+    "nl.a2.vocab.cloud",
+    "nl.a2.vocab.privacy",
+    "nl.a2.vocab.trainer",
+    "nl.a2.vocab.loket",
+    "nl.a2.vocab.stoelrij",
     "nl.a2.vocab.bijgerecht",
     "nl.a2.vocab.feestmaal",
     "nl.a2.vocab.schillen",
@@ -7768,6 +7768,576 @@
    "audioId": "nl.a2.vocab.opslag.audio"
   },
   {
+   "id": "nl.a2.vocab.deurbel",
+   "lemma": "deurbel",
+   "article": "de",
+   "plural": "deurbellen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرس الباب",
+    "en": "doorbell"
+   },
+   "conceptId": "c.a2.doorbell",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.deurbel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.postcode",
+   "lemma": "postcode",
+   "article": "de",
+   "plural": "postcodes",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرمز البريدي",
+    "en": "postcode"
+   },
+   "conceptId": "c.a2.postcode",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.postcode.audio"
+  },
+  {
+   "id": "nl.a2.vocab.wachtlijst",
+   "lemma": "wachtlijst",
+   "article": "de",
+   "plural": "wachtlijsten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة انتظار",
+    "en": "waiting list"
+   },
+   "conceptId": "c.a2.waiting_list",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.wachtlijst.audio"
+  },
+  {
+   "id": "nl.a2.vocab.postzegel",
+   "lemma": "postzegel",
+   "article": "de",
+   "plural": "postzegels",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طابع بريد",
+    "en": "stamp (post)"
+   },
+   "conceptId": "c.a2.stamp_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.postzegel.audio"
+  },
+  {
+   "id": "nl.a2.vocab.envelop",
+   "lemma": "envelop",
+   "article": "de",
+   "plural": "enveloppen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ظرف",
+    "en": "envelope"
+   },
+   "conceptId": "c.a2.envelope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.envelop.audio"
+  },
+  {
+   "id": "nl.a2.vocab.pakket",
+   "lemma": "pakket",
+   "article": "het",
+   "plural": "pakketten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طرد",
+    "en": "parcel"
+   },
+   "conceptId": "c.a2.parcel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.pakket.audio"
+  },
+  {
+   "id": "nl.a2.vocab.muis",
+   "lemma": "muis",
+   "article": "de",
+   "plural": "muizen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ماوس",
+    "en": "computer mouse"
+   },
+   "conceptId": "c.a2.mouse_pc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.muis.audio"
+  },
+  {
+   "id": "nl.a2.vocab.afstandsbediening",
+   "lemma": "afstandsbediening",
+   "article": "de",
+   "plural": "afstandsbedieningen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريموت",
+    "en": "remote control"
+   },
+   "conceptId": "c.a2.remote_control",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.afstandsbediening.audio"
+  },
+  {
+   "id": "nl.a2.vocab.strijkijzer",
+   "lemma": "strijkijzer",
+   "article": "het",
+   "plural": "strijkijzers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكواة",
+    "en": "iron"
+   },
+   "conceptId": "c.a2.iron_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.strijkijzer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.waterkoker",
+   "lemma": "waterkoker",
+   "article": "de",
+   "plural": "waterkokers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاتيل",
+    "en": "kettle"
+   },
+   "conceptId": "c.a2.kettle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.waterkoker.audio"
+  },
+  {
+   "id": "nl.a2.vocab.broodrooster",
+   "lemma": "broodrooster",
+   "article": "de",
+   "plural": "broodroosters",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توستر",
+    "en": "toaster"
+   },
+   "conceptId": "c.a2.toaster",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.broodrooster.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vriezer",
+   "lemma": "vriezer",
+   "article": "de",
+   "plural": "vriezers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريزر",
+    "en": "freezer"
+   },
+   "conceptId": "c.a2.freezer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.vriezer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.vaatwasser",
+   "lemma": "vaatwasser",
+   "article": "de",
+   "plural": "vaatwassers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غسالة أطباق",
+    "en": "dishwasher"
+   },
+   "conceptId": "c.a2.dishwasher",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.vaatwasser.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kraan",
+   "lemma": "kraan",
+   "article": "de",
+   "plural": "kranen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حنفية",
+    "en": "tap"
+   },
+   "conceptId": "c.a2.tap_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.kraan.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gootsteen",
+   "lemma": "gootsteen",
+   "article": "de",
+   "plural": "gootstenen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حوض",
+    "en": "sink"
+   },
+   "conceptId": "c.a2.sink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.gootsteen.audio"
+  },
+  {
+   "id": "nl.a2.vocab.kleerhanger",
+   "lemma": "kleerhanger",
+   "article": "de",
+   "plural": "kleerhangers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة هدوم",
+    "en": "hanger"
+   },
+   "conceptId": "c.a2.hanger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.kleerhanger.audio"
+  },
+  {
+   "id": "nl.a2.vocab.la",
+   "lemma": "la",
+   "article": "de",
+   "plural": "laden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "درج",
+    "en": "drawer"
+   },
+   "conceptId": "c.a2.drawer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.la.audio"
+  },
+  {
+   "id": "nl.a2.vocab.bezem",
+   "lemma": "bezem",
+   "article": "de",
+   "plural": "bezems",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقشة",
+    "en": "broom"
+   },
+   "conceptId": "c.a2.broom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.bezem.audio"
+  },
+  {
+   "id": "nl.a2.vocab.emmer",
+   "lemma": "emmer",
+   "article": "de",
+   "plural": "emmers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سطل",
+    "en": "bucket"
+   },
+   "conceptId": "c.a2.bucket",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.emmer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.ladder",
+   "lemma": "ladder",
+   "article": "de",
+   "plural": "ladders",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلم",
+    "en": "ladder"
+   },
+   "conceptId": "c.a2.ladder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.ladder.audio"
+  },
+  {
+   "id": "nl.a2.vocab.spijker",
+   "lemma": "spijker",
+   "article": "de",
+   "plural": "spijkers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسمار",
+    "en": "nail (metal)"
+   },
+   "conceptId": "c.a2.nail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.spijker.audio"
+  },
+  {
+   "id": "nl.a2.vocab.hamer",
+   "lemma": "hamer",
+   "article": "de",
+   "plural": "hamers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاكوش",
+    "en": "hammer"
+   },
+   "conceptId": "c.a2.hammer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.hamer.audio"
+  },
+  {
+   "id": "nl.a2.vocab.schroevendraaier",
+   "lemma": "schroevendraaier",
+   "article": "de",
+   "plural": "schroevendraaiers",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفك",
+    "en": "screwdriver"
+   },
+   "conceptId": "c.a2.screwdriver",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.schroevendraaier.audio"
+  },
+  {
+   "id": "nl.a2.vocab.gereedschapskist",
+   "lemma": "gereedschapskist",
+   "article": "de",
+   "plural": "gereedschapskisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شنطة عِدد",
+    "en": "toolbox"
+   },
+   "conceptId": "c.a2.toolbox",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.gereedschapskist.audio"
+  },
+  {
+   "id": "nl.a2.vocab.plakband",
+   "lemma": "plakband",
+   "article": "het",
+   "plural": "plakbanden",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريط لاصق",
+    "en": "tape"
+   },
+   "conceptId": "c.a2.tape_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.plakband.audio"
+  },
+  {
+   "id": "nl.a2.vocab.lijm",
+   "lemma": "lijm",
+   "article": "de",
+   "plural": "lijmen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صمغ",
+    "en": "glue"
+   },
+   "conceptId": "c.a2.glue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.lijm.audio"
+  },
+  {
+   "id": "nl.a2.vocab.touw",
+   "lemma": "touw",
+   "article": "het",
+   "plural": "touwen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبل",
+    "en": "rope"
+   },
+   "conceptId": "c.a2.rope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.touw.audio"
+  },
+  {
+   "id": "nl.a2.vocab.deurklink",
+   "lemma": "deurklink",
+   "article": "de",
+   "plural": "deurklinken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكرة الباب",
+    "en": "door handle"
+   },
+   "conceptId": "c.a2.door_handle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.deurklink.audio"
+  },
+  {
+   "id": "nl.a2.vocab.balustrade",
+   "lemma": "balustrade",
+   "article": "de",
+   "plural": "balustrades",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سور البلكونة",
+    "en": "balcony rail"
+   },
+   "conceptId": "c.a2.balcony_rail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.balustrade.audio"
+  },
+  {
+   "id": "nl.a2.vocab.deurmat",
+   "lemma": "deurmat",
+   "article": "de",
+   "plural": "deurmatten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دواسة",
+    "en": "doormat"
+   },
+   "conceptId": "c.a2.doormat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "nl.a2.vocab.deurmat.audio"
+  },
+  {
    "id": "nl.a2.vocab.omdat",
    "lemma": "omdat",
    "article": null,
@@ -11076,576 +11646,6 @@
    "license": "CC BY-SA 4.0",
    "theme": 8,
    "audioId": "nl.a2.vocab.vliegtuig_missen.audio"
-  },
-  {
-   "id": "nl.a2.vocab.deurbel",
-   "lemma": "deurbel",
-   "article": "de",
-   "plural": "deurbellen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جرس الباب",
-    "en": "doorbell"
-   },
-   "conceptId": "c.a2.doorbell",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.deurbel.audio"
-  },
-  {
-   "id": "nl.a2.vocab.postcode",
-   "lemma": "postcode",
-   "article": "de",
-   "plural": "postcodes",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الرمز البريدي",
-    "en": "postcode"
-   },
-   "conceptId": "c.a2.postcode",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.postcode.audio"
-  },
-  {
-   "id": "nl.a2.vocab.wachtlijst",
-   "lemma": "wachtlijst",
-   "article": "de",
-   "plural": "wachtlijsten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "قائمة انتظار",
-    "en": "waiting list"
-   },
-   "conceptId": "c.a2.waiting_list",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.wachtlijst.audio"
-  },
-  {
-   "id": "nl.a2.vocab.postzegel",
-   "lemma": "postzegel",
-   "article": "de",
-   "plural": "postzegels",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طابع بريد",
-    "en": "stamp (post)"
-   },
-   "conceptId": "c.a2.stamp_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.postzegel.audio"
-  },
-  {
-   "id": "nl.a2.vocab.envelop",
-   "lemma": "envelop",
-   "article": "de",
-   "plural": "enveloppen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ظرف",
-    "en": "envelope"
-   },
-   "conceptId": "c.a2.envelope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.envelop.audio"
-  },
-  {
-   "id": "nl.a2.vocab.pakket",
-   "lemma": "pakket",
-   "article": "het",
-   "plural": "pakketten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طرد",
-    "en": "parcel"
-   },
-   "conceptId": "c.a2.parcel",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.pakket.audio"
-  },
-  {
-   "id": "nl.a2.vocab.muis",
-   "lemma": "muis",
-   "article": "de",
-   "plural": "muizen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ماوس",
-    "en": "computer mouse"
-   },
-   "conceptId": "c.a2.mouse_pc",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.muis.audio"
-  },
-  {
-   "id": "nl.a2.vocab.afstandsbediening",
-   "lemma": "afstandsbediening",
-   "article": "de",
-   "plural": "afstandsbedieningen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ريموت",
-    "en": "remote control"
-   },
-   "conceptId": "c.a2.remote_control",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.afstandsbediening.audio"
-  },
-  {
-   "id": "nl.a2.vocab.strijkijzer",
-   "lemma": "strijkijzer",
-   "article": "het",
-   "plural": "strijkijzers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مكواة",
-    "en": "iron"
-   },
-   "conceptId": "c.a2.iron_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.strijkijzer.audio"
-  },
-  {
-   "id": "nl.a2.vocab.waterkoker",
-   "lemma": "waterkoker",
-   "article": "de",
-   "plural": "waterkokers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "كاتيل",
-    "en": "kettle"
-   },
-   "conceptId": "c.a2.kettle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.waterkoker.audio"
-  },
-  {
-   "id": "nl.a2.vocab.broodrooster",
-   "lemma": "broodrooster",
-   "article": "de",
-   "plural": "broodroosters",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "توستر",
-    "en": "toaster"
-   },
-   "conceptId": "c.a2.toaster",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.broodrooster.audio"
-  },
-  {
-   "id": "nl.a2.vocab.vriezer",
-   "lemma": "vriezer",
-   "article": "de",
-   "plural": "vriezers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "فريزر",
-    "en": "freezer"
-   },
-   "conceptId": "c.a2.freezer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.vriezer.audio"
-  },
-  {
-   "id": "nl.a2.vocab.vaatwasser",
-   "lemma": "vaatwasser",
-   "article": "de",
-   "plural": "vaatwassers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غسالة أطباق",
-    "en": "dishwasher"
-   },
-   "conceptId": "c.a2.dishwasher",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.vaatwasser.audio"
-  },
-  {
-   "id": "nl.a2.vocab.kraan",
-   "lemma": "kraan",
-   "article": "de",
-   "plural": "kranen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حنفية",
-    "en": "tap"
-   },
-   "conceptId": "c.a2.tap_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.kraan.audio"
-  },
-  {
-   "id": "nl.a2.vocab.gootsteen",
-   "lemma": "gootsteen",
-   "article": "de",
-   "plural": "gootstenen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حوض",
-    "en": "sink"
-   },
-   "conceptId": "c.a2.sink",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.gootsteen.audio"
-  },
-  {
-   "id": "nl.a2.vocab.kleerhanger",
-   "lemma": "kleerhanger",
-   "article": "de",
-   "plural": "kleerhangers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "علاقة هدوم",
-    "en": "hanger"
-   },
-   "conceptId": "c.a2.hanger",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.kleerhanger.audio"
-  },
-  {
-   "id": "nl.a2.vocab.la",
-   "lemma": "la",
-   "article": "de",
-   "plural": "laden",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "درج",
-    "en": "drawer"
-   },
-   "conceptId": "c.a2.drawer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.la.audio"
-  },
-  {
-   "id": "nl.a2.vocab.bezem",
-   "lemma": "bezem",
-   "article": "de",
-   "plural": "bezems",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقشة",
-    "en": "broom"
-   },
-   "conceptId": "c.a2.broom",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.bezem.audio"
-  },
-  {
-   "id": "nl.a2.vocab.emmer",
-   "lemma": "emmer",
-   "article": "de",
-   "plural": "emmers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سطل",
-    "en": "bucket"
-   },
-   "conceptId": "c.a2.bucket",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.emmer.audio"
-  },
-  {
-   "id": "nl.a2.vocab.ladder",
-   "lemma": "ladder",
-   "article": "de",
-   "plural": "ladders",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سلم",
-    "en": "ladder"
-   },
-   "conceptId": "c.a2.ladder",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.ladder.audio"
-  },
-  {
-   "id": "nl.a2.vocab.spijker",
-   "lemma": "spijker",
-   "article": "de",
-   "plural": "spijkers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسمار",
-    "en": "nail (metal)"
-   },
-   "conceptId": "c.a2.nail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.spijker.audio"
-  },
-  {
-   "id": "nl.a2.vocab.hamer",
-   "lemma": "hamer",
-   "article": "de",
-   "plural": "hamers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاكوش",
-    "en": "hammer"
-   },
-   "conceptId": "c.a2.hammer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.hamer.audio"
-  },
-  {
-   "id": "nl.a2.vocab.schroevendraaier",
-   "lemma": "schroevendraaier",
-   "article": "de",
-   "plural": "schroevendraaiers",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مفك",
-    "en": "screwdriver"
-   },
-   "conceptId": "c.a2.screwdriver",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.schroevendraaier.audio"
-  },
-  {
-   "id": "nl.a2.vocab.gereedschapskist",
-   "lemma": "gereedschapskist",
-   "article": "de",
-   "plural": "gereedschapskisten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شنطة عِدد",
-    "en": "toolbox"
-   },
-   "conceptId": "c.a2.toolbox",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.gereedschapskist.audio"
-  },
-  {
-   "id": "nl.a2.vocab.plakband",
-   "lemma": "plakband",
-   "article": "het",
-   "plural": "plakbanden",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شريط لاصق",
-    "en": "tape"
-   },
-   "conceptId": "c.a2.tape_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.plakband.audio"
-  },
-  {
-   "id": "nl.a2.vocab.lijm",
-   "lemma": "lijm",
-   "article": "de",
-   "plural": "lijmen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "صمغ",
-    "en": "glue"
-   },
-   "conceptId": "c.a2.glue",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.lijm.audio"
-  },
-  {
-   "id": "nl.a2.vocab.touw",
-   "lemma": "touw",
-   "article": "het",
-   "plural": "touwen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حبل",
-    "en": "rope"
-   },
-   "conceptId": "c.a2.rope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.touw.audio"
-  },
-  {
-   "id": "nl.a2.vocab.deurklink",
-   "lemma": "deurklink",
-   "article": "de",
-   "plural": "deurklinken",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أكرة الباب",
-    "en": "door handle"
-   },
-   "conceptId": "c.a2.door_handle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.deurklink.audio"
-  },
-  {
-   "id": "nl.a2.vocab.balustrade",
-   "lemma": "balustrade",
-   "article": "de",
-   "plural": "balustrades",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سور البلكونة",
-    "en": "balcony rail"
-   },
-   "conceptId": "c.a2.balcony_rail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.balustrade.audio"
-  },
-  {
-   "id": "nl.a2.vocab.deurmat",
-   "lemma": "deurmat",
-   "article": "de",
-   "plural": "deurmatten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "دواسة",
-    "en": "doormat"
-   },
-   "conceptId": "c.a2.doormat",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "nl.a2.vocab.deurmat.audio"
   },
   {
    "id": "nl.a2.vocab.snijden",
@@ -15607,8 +15607,8 @@
    "audioId": "nl.a2.vocab.zilveren_huwelijk.audio"
   },
   {
-   "id": "nl.a2.vocab.familiebijeenkomst_de_familiereuenie",
-   "lemma": "familiebijeenkomst? de familiereünie",
+   "id": "nl.a2.vocab.familiereuenie",
+   "lemma": "familiereünie",
    "article": "de",
    "plural": null,
    "pos": "noun",
@@ -15623,7 +15623,7 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "theme": 11,
-   "audioId": "nl.a2.vocab.familiebijeenkomst_de_familiereuenie.audio"
+   "audioId": "nl.a2.vocab.familiereuenie.audio"
   },
   {
    "id": "nl.a2.vocab.reuenie",
@@ -21795,7 +21795,7 @@
   },
   {
    "id": "nl.a2.gram.u04.ex01",
-   "lessonId": "nl.a2.u04.l04",
+   "lessonId": "nl.a2.u04.l06",
    "unitId": "nl.a2.u04",
    "type": "fill_blank",
    "prompt": "Ik ___ de plank tegen de muur. (action)",
@@ -21806,7 +21806,7 @@
   },
   {
    "id": "nl.a2.gram.u04.ex02",
-   "lessonId": "nl.a2.u04.l04",
+   "lessonId": "nl.a2.u04.l06",
    "unitId": "nl.a2.u04",
    "type": "fill_blank",
    "prompt": "Het boek ___ op de tafel. (position)",
@@ -21817,7 +21817,7 @@
   },
   {
    "id": "nl.a2.gram.u04.ex03",
-   "lessonId": "nl.a2.u04.l04",
+   "lessonId": "nl.a2.u04.l06",
    "unitId": "nl.a2.u04",
    "type": "fill_blank",
    "prompt": "Het schilderij ___ aan de muur.",
@@ -21828,7 +21828,7 @@
   },
   {
    "id": "nl.a2.gram.u04.ex04",
-   "lessonId": "nl.a2.u04.l04",
+   "lessonId": "nl.a2.u04.l06",
    "unitId": "nl.a2.u04",
    "type": "fill_blank",
    "prompt": "De huur is ___ duur. (too)",
@@ -21839,7 +21839,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.01",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "Het ____ hangt aan de muur.",
@@ -21850,7 +21850,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.02",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "We wonen in een rustige ____.",
@@ -21861,7 +21861,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.03",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "We huren een ____ appartement op de bovenste verdieping.",
@@ -21872,7 +21872,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.04",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "De ____ wil een borg en een huurcontract voor een jaar.",
@@ -21883,7 +21883,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.05",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "Huur, stroom en de ____ zijn deze winter duur.",
@@ -21894,7 +21894,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.06",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "We zijn op één mei ingetrokken en de ____ voor ons is in april uitgetrokken.",
@@ -21905,7 +21905,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.07",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "Het appartement ligt in een rustige ____ aan de rand van de stad, niet in het centrum.",
@@ -21916,7 +21916,7 @@
   },
   {
    "id": "nl.a2.u04.cloze.08",
-   "lessonId": "nl.a2.u04.l06",
+   "lessonId": "nl.a2.u04.l09",
    "unitId": "nl.a2.u04",
    "type": "cloze",
    "prompt": "Er is een lift in het ____, maar de trap is sneller.",
@@ -22246,7 +22246,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex01",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "Het paspoort ___ mijn zus.",
@@ -22257,7 +22257,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex02",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "___ de vakantie was het weer goed.",
@@ -22268,7 +22268,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex03",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "Het heeft veel ___. (regenen)",
@@ -22279,7 +22279,7 @@
   },
   {
    "id": "nl.a2.gram.u08.ex04",
-   "lessonId": "nl.a2.u08.l06",
+   "lessonId": "nl.a2.u08.l04",
    "unitId": "nl.a2.u08",
    "type": "fill_blank",
    "prompt": "We hebben een hotel aan ___ geboekt.",
@@ -22290,7 +22290,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.01",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Ik heb online een boeking gedaan, maar de ____ is niet aangekomen.",
@@ -22301,7 +22301,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.02",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Kan ik twee plaatsen in dezelfde stoelrij ____?",
@@ -22312,7 +22312,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.03",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Het loket is in de ____, naast de kaartautomaat.",
@@ -22323,7 +22323,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.04",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Het vertrek was op tijd, maar de ____ was laat.",
@@ -22334,7 +22334,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.05",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "De ____ was lang, dus ik vroeg om een omboeking.",
@@ -22345,7 +22345,7 @@
   },
   {
    "id": "nl.a2.u08.cloze.06",
-   "lessonId": "nl.a2.u08.l09",
+   "lessonId": "nl.a2.u08.l06",
    "unitId": "nl.a2.u08",
    "type": "cloze",
    "prompt": "Mijn ____ is klein, maar mijn reistas is zwaar.",
@@ -22964,8 +22964,8 @@
    "lessonId": "nl.a2.u12.l02",
    "unitId": "nl.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: أجازة مرضية",
-   "answer": "ziekteverlof",
+   "prompt": "Schrijf het Nederlandse woord voor: عشان",
+   "answer": "omdat",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22975,8 +22975,8 @@
    "lessonId": "nl.a2.u12.l02",
    "unitId": "nl.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: مرض",
-   "answer": "ziekte",
+   "prompt": "Schrijf het Nederlandse woord voor: نسخة احتياطية",
+   "answer": "back-up",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22986,8 +22986,8 @@
    "lessonId": "nl.a2.u12.l02",
    "unitId": "nl.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: خيمة",
-   "answer": "tent",
+   "prompt": "Schrijf het Nederlandse woord voor: يخس",
+   "answer": "afvallen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22997,8 +22997,8 @@
    "lessonId": "nl.a2.u12.l02",
    "unitId": "nl.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schrijf het Nederlandse woord voor: سلم",
-   "answer": "ladder",
+   "prompt": "Schrijf het Nederlandse woord voor: كارت بوستال",
+   "answer": "ansichtkaart",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

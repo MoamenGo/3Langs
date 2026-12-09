@@ -34,7 +34,7 @@ VOCAB_U01_GREETINGS = [
     ("guten Abend", None, None, "phrase", "good evening", "goedenavond", 'god kväll', None),
     ("auf Wiedersehen", None, None, "phrase", "goodbye", "tot ziens", 'adjö', None),
     ("danke", None, None, "interjection", "thank you", "dank je, bedankt", 'tack', 180),
-    ("bitte", None, None, "adverb", "please; you're welcome", "alsjeblieft; graag gedaan", 'snälla', 150),
+    ("bitte", None, None, "adverb", "please; you're welcome", "alsjeblieft; graag gedaan", 'snälla; varsågod', 150),
     ("ja", None, None, "adverb", "yes", "ja", 'ja', 20),
     ("nein", None, None, "adverb", "no", "nee", 'nej', 60),
     ("Entschuldigung", "die", "Entschuldigungen", "noun", "excuse me; sorry", "pardon; sorry", 'ursäkta', 1500),

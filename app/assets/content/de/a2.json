@@ -212,7 +212,10 @@
     "de.a2.u04.l03",
     "de.a2.u04.l04",
     "de.a2.u04.l05",
-    "de.a2.u04.l06"
+    "de.a2.u04.l06",
+    "de.a2.u04.l07",
+    "de.a2.u04.l08",
+    "de.a2.u04.l09"
    ],
    "sharedUnitId": "u.a2.04",
    "exerciseIds": [
@@ -414,10 +417,7 @@
     "de.a2.u08.l03",
     "de.a2.u08.l04",
     "de.a2.u08.l05",
-    "de.a2.u08.l06",
-    "de.a2.u08.l07",
-    "de.a2.u08.l08",
-    "de.a2.u08.l09"
+    "de.a2.u08.l06"
    ],
    "sharedUnitId": "u.a2.08",
    "exerciseIds": [
@@ -1383,7 +1383,8 @@
     "de.a2.vocab.reparieren",
     "de.a2.vocab.klempner",
     "de.a2.vocab.elektriker",
-    "de.a2.vocab.handwerker"
+    "de.a2.vocab.handwerker",
+    "de.a2.vocab.leck"
    ]
   },
   {
@@ -1396,7 +1397,6 @@
     "ar": "السكن والنقل لبيت جديد: كلمات 3"
    },
    "items": [
-    "de.a2.vocab.leck",
     "de.a2.vocab.schimmel",
     "de.a2.vocab.feucht",
     "de.a2.vocab.tapete",
@@ -1417,6 +1417,60 @@
    "id": "de.a2.u04.l04",
    "unitId": "de.a2.u04",
    "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 4",
+    "ar": "السكن والنقل لبيت جديد: كلمات 4"
+   },
+   "items": [
+    "de.a2.vocab.tuerklingel",
+    "de.a2.vocab.postleitzahl",
+    "de.a2.vocab.warteliste",
+    "de.a2.vocab.briefmarke",
+    "de.a2.vocab.briefumschlag",
+    "de.a2.vocab.paket",
+    "de.a2.vocab.maus",
+    "de.a2.vocab.fernbedienung",
+    "de.a2.vocab.buegeleisen",
+    "de.a2.vocab.wasserkocher",
+    "de.a2.vocab.toaster",
+    "de.a2.vocab.gefrierschrank",
+    "de.a2.vocab.geschirrspueler",
+    "de.a2.vocab.wasserhahn",
+    "de.a2.vocab.spuelbecken"
+   ]
+  },
+  {
+   "id": "de.a2.u04.l05",
+   "unitId": "de.a2.u04",
+   "order": 5,
+   "type": "vocab",
+   "title": {
+    "en": "Living and moving house: words 5",
+    "ar": "السكن والنقل لبيت جديد: كلمات 5"
+   },
+   "items": [
+    "de.a2.vocab.buegel",
+    "de.a2.vocab.schublade",
+    "de.a2.vocab.besen",
+    "de.a2.vocab.eimer",
+    "de.a2.vocab.leiter",
+    "de.a2.vocab.nagel",
+    "de.a2.vocab.hammer",
+    "de.a2.vocab.schraubenzieher",
+    "de.a2.vocab.werkzeugkasten",
+    "de.a2.vocab.klebeband",
+    "de.a2.vocab.kleber",
+    "de.a2.vocab.seil",
+    "de.a2.vocab.tuerklinke",
+    "de.a2.vocab.gelaender",
+    "de.a2.vocab.fussmatte"
+   ]
+  },
+  {
+   "id": "de.a2.u04.l06",
+   "unitId": "de.a2.u04",
+   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Two-way prepositions: wohin? and wo?",
@@ -1432,9 +1486,9 @@
    ]
   },
   {
-   "id": "de.a2.u04.l05",
+   "id": "de.a2.u04.l07",
    "unitId": "de.a2.u04",
-   "order": 5,
+   "order": 7,
    "type": "listening",
    "title": {
     "en": "Listen: living and moving house",
@@ -1454,9 +1508,21 @@
    ]
   },
   {
-   "id": "de.a2.u04.l06",
+   "id": "de.a2.u04.l08",
    "unitId": "de.a2.u04",
-   "order": 6,
+   "order": 8,
+   "type": "reading",
+   "title": {
+    "en": "Read: Living and moving house",
+    "ar": "قراءة: السكن والنقل لبيت جديد"
+   },
+   "items": [],
+   "textId": "de.a2.text.my_flat"
+  },
+  {
+   "id": "de.a2.u04.l09",
+   "unitId": "de.a2.u04",
+   "order": 9,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1505,7 +1571,37 @@
     "de.a2.vocab.ruhige_gegend",
     "de.a2.vocab.laute_strasse",
     "de.a2.vocab.umzugskartons",
-    "de.a2.vocab.stauraum"
+    "de.a2.vocab.stauraum",
+    "de.a2.vocab.tuerklingel",
+    "de.a2.vocab.postleitzahl",
+    "de.a2.vocab.warteliste",
+    "de.a2.vocab.briefmarke",
+    "de.a2.vocab.briefumschlag",
+    "de.a2.vocab.paket",
+    "de.a2.vocab.maus",
+    "de.a2.vocab.fernbedienung",
+    "de.a2.vocab.buegeleisen",
+    "de.a2.vocab.wasserkocher",
+    "de.a2.vocab.toaster",
+    "de.a2.vocab.gefrierschrank",
+    "de.a2.vocab.geschirrspueler",
+    "de.a2.vocab.wasserhahn",
+    "de.a2.vocab.spuelbecken",
+    "de.a2.vocab.buegel",
+    "de.a2.vocab.schublade",
+    "de.a2.vocab.besen",
+    "de.a2.vocab.eimer",
+    "de.a2.vocab.leiter",
+    "de.a2.vocab.nagel",
+    "de.a2.vocab.hammer",
+    "de.a2.vocab.schraubenzieher",
+    "de.a2.vocab.werkzeugkasten",
+    "de.a2.vocab.klebeband",
+    "de.a2.vocab.kleber",
+    "de.a2.vocab.seil",
+    "de.a2.vocab.tuerklinke",
+    "de.a2.vocab.gelaender",
+    "de.a2.vocab.fussmatte"
    ]
   },
   {
@@ -2023,7 +2119,8 @@
     "de.a2.vocab.faehre",
     "de.a2.vocab.kreuzfahrt",
     "de.a2.vocab.sitzreihe",
-    "de.a2.vocab.einchecken"
+    "de.a2.vocab.einchecken",
+    "de.a2.vocab.sicherheitskontrolle"
    ]
   },
   {
@@ -2036,7 +2133,6 @@
     "ar": "السفر والإجازات: كلمات 3"
    },
    "items": [
-    "de.a2.vocab.sicherheitskontrolle",
     "de.a2.vocab.gate",
     "de.a2.vocab.gangplatz",
     "de.a2.vocab.fensterplatz",
@@ -2051,69 +2147,15 @@
     "de.a2.vocab.badeanzug",
     "de.a2.vocab.bademantel",
     "de.a2.vocab.reiseprogramm",
-    "de.a2.vocab.touristeninformation"
+    "de.a2.vocab.touristeninformation",
+    "de.a2.vocab.verlorene_gepaeck",
+    "de.a2.vocab.den_flug_verpassen"
    ]
   },
   {
    "id": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "order": 4,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 4",
-    "ar": "السفر والإجازات: كلمات 4"
-   },
-   "items": [
-    "de.a2.vocab.verlorene_gepaeck",
-    "de.a2.vocab.den_flug_verpassen",
-    "de.a2.vocab.tuerklingel",
-    "de.a2.vocab.postleitzahl",
-    "de.a2.vocab.warteliste",
-    "de.a2.vocab.briefmarke",
-    "de.a2.vocab.briefumschlag",
-    "de.a2.vocab.paket",
-    "de.a2.vocab.maus",
-    "de.a2.vocab.fernbedienung",
-    "de.a2.vocab.buegeleisen",
-    "de.a2.vocab.wasserkocher",
-    "de.a2.vocab.toaster",
-    "de.a2.vocab.gefrierschrank",
-    "de.a2.vocab.geschirrspueler",
-    "de.a2.vocab.wasserhahn"
-   ]
-  },
-  {
-   "id": "de.a2.u08.l05",
-   "unitId": "de.a2.u08",
-   "order": 5,
-   "type": "vocab",
-   "title": {
-    "en": "Travel and holidays: words 5",
-    "ar": "السفر والإجازات: كلمات 5"
-   },
-   "items": [
-    "de.a2.vocab.spuelbecken",
-    "de.a2.vocab.buegel",
-    "de.a2.vocab.schublade",
-    "de.a2.vocab.besen",
-    "de.a2.vocab.eimer",
-    "de.a2.vocab.leiter",
-    "de.a2.vocab.nagel",
-    "de.a2.vocab.hammer",
-    "de.a2.vocab.schraubenzieher",
-    "de.a2.vocab.werkzeugkasten",
-    "de.a2.vocab.klebeband",
-    "de.a2.vocab.kleber",
-    "de.a2.vocab.seil",
-    "de.a2.vocab.tuerklinke",
-    "de.a2.vocab.gelaender",
-    "de.a2.vocab.fussmatte"
-   ]
-  },
-  {
-   "id": "de.a2.u08.l06",
-   "unitId": "de.a2.u08",
-   "order": 6,
    "type": "grammar",
    "title": {
     "en": "Genitive basics and während",
@@ -2129,9 +2171,9 @@
    ]
   },
   {
-   "id": "de.a2.u08.l07",
+   "id": "de.a2.u08.l05",
    "unitId": "de.a2.u08",
-   "order": 7,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: travel and holidays",
@@ -2151,21 +2193,9 @@
    ]
   },
   {
-   "id": "de.a2.u08.l08",
+   "id": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
-   "order": 8,
-   "type": "reading",
-   "title": {
-    "en": "Read: Travel and holidays",
-    "ar": "قراءة: السفر والإجازات"
-   },
-   "items": [],
-   "textId": "de.a2.text.my_flat"
-  },
-  {
-   "id": "de.a2.u08.l09",
-   "unitId": "de.a2.u08",
-   "order": 9,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2221,37 +2251,7 @@
     "de.a2.vocab.reiseprogramm",
     "de.a2.vocab.touristeninformation",
     "de.a2.vocab.verlorene_gepaeck",
-    "de.a2.vocab.den_flug_verpassen",
-    "de.a2.vocab.tuerklingel",
-    "de.a2.vocab.postleitzahl",
-    "de.a2.vocab.warteliste",
-    "de.a2.vocab.briefmarke",
-    "de.a2.vocab.briefumschlag",
-    "de.a2.vocab.paket",
-    "de.a2.vocab.maus",
-    "de.a2.vocab.fernbedienung",
-    "de.a2.vocab.buegeleisen",
-    "de.a2.vocab.wasserkocher",
-    "de.a2.vocab.toaster",
-    "de.a2.vocab.gefrierschrank",
-    "de.a2.vocab.geschirrspueler",
-    "de.a2.vocab.wasserhahn",
-    "de.a2.vocab.spuelbecken",
-    "de.a2.vocab.buegel",
-    "de.a2.vocab.schublade",
-    "de.a2.vocab.besen",
-    "de.a2.vocab.eimer",
-    "de.a2.vocab.leiter",
-    "de.a2.vocab.nagel",
-    "de.a2.vocab.hammer",
-    "de.a2.vocab.schraubenzieher",
-    "de.a2.vocab.werkzeugkasten",
-    "de.a2.vocab.klebeband",
-    "de.a2.vocab.kleber",
-    "de.a2.vocab.seil",
-    "de.a2.vocab.tuerklinke",
-    "de.a2.vocab.gelaender",
-    "de.a2.vocab.fussmatte"
+    "de.a2.vocab.den_flug_verpassen"
    ]
   },
   {
@@ -3286,14 +3286,14 @@
     "de.a2.vocab.einfarbig",
     "de.a2.vocab.mietvertrag",
     "de.a2.vocab.feucht",
-    "de.a2.vocab.drucker",
-    "de.a2.vocab.laptop",
-    "de.a2.vocab.kommentar",
-    "de.a2.vocab.genug",
-    "de.a2.vocab.verletzung",
-    "de.a2.vocab.besichtigung",
-    "de.a2.vocab.wechselstube",
     "de.a2.vocab.toaster",
+    "de.a2.vocab.bonus",
+    "de.a2.vocab.stress",
+    "de.a2.vocab.cloud",
+    "de.a2.vocab.privatsphaere",
+    "de.a2.vocab.trainer",
+    "de.a2.vocab.fahrkartenschalter",
+    "de.a2.vocab.sitzreihe",
     "de.a2.vocab.beilage",
     "de.a2.vocab.festessen",
     "de.a2.vocab.schaelen",
@@ -7734,6 +7734,576 @@
    "audioId": "de.a2.vocab.stauraum.audio"
   },
   {
+   "id": "de.a2.vocab.tuerklingel",
+   "lemma": "Türklingel",
+   "article": "die",
+   "plural": "Türklingeln",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "جرس الباب",
+    "en": "doorbell"
+   },
+   "conceptId": "c.a2.doorbell",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.tuerklingel.audio"
+  },
+  {
+   "id": "de.a2.vocab.postleitzahl",
+   "lemma": "Postleitzahl",
+   "article": "die",
+   "plural": "Postleitzahlen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "الرمز البريدي",
+    "en": "postcode"
+   },
+   "conceptId": "c.a2.postcode",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.postleitzahl.audio"
+  },
+  {
+   "id": "de.a2.vocab.warteliste",
+   "lemma": "Warteliste",
+   "article": "die",
+   "plural": "Wartelisten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "قائمة انتظار",
+    "en": "waiting list"
+   },
+   "conceptId": "c.a2.waiting_list",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.warteliste.audio"
+  },
+  {
+   "id": "de.a2.vocab.briefmarke",
+   "lemma": "Briefmarke",
+   "article": "die",
+   "plural": "Briefmarken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طابع بريد",
+    "en": "stamp (post)"
+   },
+   "conceptId": "c.a2.stamp_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.briefmarke.audio"
+  },
+  {
+   "id": "de.a2.vocab.briefumschlag",
+   "lemma": "Briefumschlag",
+   "article": "der",
+   "plural": "Briefumschläge",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ظرف",
+    "en": "envelope"
+   },
+   "conceptId": "c.a2.envelope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.briefumschlag.audio"
+  },
+  {
+   "id": "de.a2.vocab.paket",
+   "lemma": "Paket",
+   "article": "das",
+   "plural": "Pakete",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "طرد",
+    "en": "parcel"
+   },
+   "conceptId": "c.a2.parcel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.paket.audio"
+  },
+  {
+   "id": "de.a2.vocab.maus",
+   "lemma": "Maus",
+   "article": "die",
+   "plural": "Mäuse",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ماوس",
+    "en": "computer mouse"
+   },
+   "conceptId": "c.a2.mouse_pc",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.maus.audio"
+  },
+  {
+   "id": "de.a2.vocab.fernbedienung",
+   "lemma": "Fernbedienung",
+   "article": "die",
+   "plural": "Fernbedienungen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "ريموت",
+    "en": "remote control"
+   },
+   "conceptId": "c.a2.remote_control",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.fernbedienung.audio"
+  },
+  {
+   "id": "de.a2.vocab.buegeleisen",
+   "lemma": "Bügeleisen",
+   "article": "das",
+   "plural": "Bügeleisen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكواة",
+    "en": "iron"
+   },
+   "conceptId": "c.a2.iron_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.buegeleisen.audio"
+  },
+  {
+   "id": "de.a2.vocab.wasserkocher",
+   "lemma": "Wasserkocher",
+   "article": "der",
+   "plural": "Wasserkocher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كاتيل",
+    "en": "kettle"
+   },
+   "conceptId": "c.a2.kettle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.wasserkocher.audio"
+  },
+  {
+   "id": "de.a2.vocab.toaster",
+   "lemma": "Toaster",
+   "article": "der",
+   "plural": "Toaster",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "توستر",
+    "en": "toaster"
+   },
+   "conceptId": "c.a2.toaster",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.toaster.audio"
+  },
+  {
+   "id": "de.a2.vocab.gefrierschrank",
+   "lemma": "Gefrierschrank",
+   "article": "der",
+   "plural": "Gefrierschränke",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريزر",
+    "en": "freezer"
+   },
+   "conceptId": "c.a2.freezer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.gefrierschrank.audio"
+  },
+  {
+   "id": "de.a2.vocab.geschirrspueler",
+   "lemma": "Geschirrspüler",
+   "article": "der",
+   "plural": "Geschirrspüler",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "غسالة أطباق",
+    "en": "dishwasher"
+   },
+   "conceptId": "c.a2.dishwasher",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.geschirrspueler.audio"
+  },
+  {
+   "id": "de.a2.vocab.wasserhahn",
+   "lemma": "Wasserhahn",
+   "article": "der",
+   "plural": "Wasserhähne",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حنفية",
+    "en": "tap"
+   },
+   "conceptId": "c.a2.tap_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.wasserhahn.audio"
+  },
+  {
+   "id": "de.a2.vocab.spuelbecken",
+   "lemma": "Spülbecken",
+   "article": "das",
+   "plural": "Spülbecken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حوض",
+    "en": "sink"
+   },
+   "conceptId": "c.a2.sink",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.spuelbecken.audio"
+  },
+  {
+   "id": "de.a2.vocab.buegel",
+   "lemma": "Bügel",
+   "article": "der",
+   "plural": "Bügel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "علاقة هدوم",
+    "en": "hanger"
+   },
+   "conceptId": "c.a2.hanger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.buegel.audio"
+  },
+  {
+   "id": "de.a2.vocab.schublade",
+   "lemma": "Schublade",
+   "article": "die",
+   "plural": "Schubladen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "درج",
+    "en": "drawer"
+   },
+   "conceptId": "c.a2.drawer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.schublade.audio"
+  },
+  {
+   "id": "de.a2.vocab.besen",
+   "lemma": "Besen",
+   "article": "der",
+   "plural": "Besen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقشة",
+    "en": "broom"
+   },
+   "conceptId": "c.a2.broom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.besen.audio"
+  },
+  {
+   "id": "de.a2.vocab.eimer",
+   "lemma": "Eimer",
+   "article": "der",
+   "plural": "Eimer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سطل",
+    "en": "bucket"
+   },
+   "conceptId": "c.a2.bucket",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.eimer.audio"
+  },
+  {
+   "id": "de.a2.vocab.leiter",
+   "lemma": "Leiter",
+   "article": "die",
+   "plural": "Leitern",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سلم",
+    "en": "ladder"
+   },
+   "conceptId": "c.a2.ladder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.leiter.audio"
+  },
+  {
+   "id": "de.a2.vocab.nagel",
+   "lemma": "Nagel",
+   "article": "der",
+   "plural": "Nägel",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسمار",
+    "en": "nail (metal)"
+   },
+   "conceptId": "c.a2.nail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.nagel.audio"
+  },
+  {
+   "id": "de.a2.vocab.hammer",
+   "lemma": "Hammer",
+   "article": "der",
+   "plural": "Hämmer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شاكوش",
+    "en": "hammer"
+   },
+   "conceptId": "c.a2.hammer",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.hammer.audio"
+  },
+  {
+   "id": "de.a2.vocab.schraubenzieher",
+   "lemma": "Schraubenzieher",
+   "article": "der",
+   "plural": "Schraubenzieher",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفك",
+    "en": "screwdriver"
+   },
+   "conceptId": "c.a2.screwdriver",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.schraubenzieher.audio"
+  },
+  {
+   "id": "de.a2.vocab.werkzeugkasten",
+   "lemma": "Werkzeugkasten",
+   "article": "der",
+   "plural": "Werkzeugkästen",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شنطة عِدد",
+    "en": "toolbox"
+   },
+   "conceptId": "c.a2.toolbox",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.werkzeugkasten.audio"
+  },
+  {
+   "id": "de.a2.vocab.klebeband",
+   "lemma": "Klebeband",
+   "article": "das",
+   "plural": "Klebebänder",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "شريط لاصق",
+    "en": "tape"
+   },
+   "conceptId": "c.a2.tape_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.klebeband.audio"
+  },
+  {
+   "id": "de.a2.vocab.kleber",
+   "lemma": "Kleber",
+   "article": "der",
+   "plural": "Kleber",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صمغ",
+    "en": "glue"
+   },
+   "conceptId": "c.a2.glue",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.kleber.audio"
+  },
+  {
+   "id": "de.a2.vocab.seil",
+   "lemma": "Seil",
+   "article": "das",
+   "plural": "Seile",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "حبل",
+    "en": "rope"
+   },
+   "conceptId": "c.a2.rope",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.seil.audio"
+  },
+  {
+   "id": "de.a2.vocab.tuerklinke",
+   "lemma": "Türklinke",
+   "article": "die",
+   "plural": "Türklinken",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "أكرة الباب",
+    "en": "door handle"
+   },
+   "conceptId": "c.a2.door_handle",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.tuerklinke.audio"
+  },
+  {
+   "id": "de.a2.vocab.gelaender",
+   "lemma": "Geländer",
+   "article": "das",
+   "plural": "Geländer",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "سور البلكونة",
+    "en": "balcony rail"
+   },
+   "conceptId": "c.a2.balcony_rail",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.gelaender.audio"
+  },
+  {
+   "id": "de.a2.vocab.fussmatte",
+   "lemma": "Fußmatte",
+   "article": "die",
+   "plural": "Fußmatten",
+   "pos": "noun",
+   "level": "A2",
+   "freqRank": null,
+   "translations": {
+    "ar": "دواسة",
+    "en": "doormat"
+   },
+   "conceptId": "c.a2.doormat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 4,
+   "audioId": "de.a2.vocab.fussmatte.audio"
+  },
+  {
    "id": "de.a2.vocab.weil",
    "lemma": "weil",
    "article": null,
@@ -11027,576 +11597,6 @@
    "license": "CC BY-SA 4.0",
    "theme": 8,
    "audioId": "de.a2.vocab.den_flug_verpassen.audio"
-  },
-  {
-   "id": "de.a2.vocab.tuerklingel",
-   "lemma": "Türklingel",
-   "article": "die",
-   "plural": "Türklingeln",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "جرس الباب",
-    "en": "doorbell"
-   },
-   "conceptId": "c.a2.doorbell",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.tuerklingel.audio"
-  },
-  {
-   "id": "de.a2.vocab.postleitzahl",
-   "lemma": "Postleitzahl",
-   "article": "die",
-   "plural": "Postleitzahlen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "الرمز البريدي",
-    "en": "postcode"
-   },
-   "conceptId": "c.a2.postcode",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.postleitzahl.audio"
-  },
-  {
-   "id": "de.a2.vocab.warteliste",
-   "lemma": "Warteliste",
-   "article": "die",
-   "plural": "Wartelisten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "قائمة انتظار",
-    "en": "waiting list"
-   },
-   "conceptId": "c.a2.waiting_list",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.warteliste.audio"
-  },
-  {
-   "id": "de.a2.vocab.briefmarke",
-   "lemma": "Briefmarke",
-   "article": "die",
-   "plural": "Briefmarken",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طابع بريد",
-    "en": "stamp (post)"
-   },
-   "conceptId": "c.a2.stamp_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.briefmarke.audio"
-  },
-  {
-   "id": "de.a2.vocab.briefumschlag",
-   "lemma": "Briefumschlag",
-   "article": "der",
-   "plural": "Briefumschläge",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ظرف",
-    "en": "envelope"
-   },
-   "conceptId": "c.a2.envelope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.briefumschlag.audio"
-  },
-  {
-   "id": "de.a2.vocab.paket",
-   "lemma": "Paket",
-   "article": "das",
-   "plural": "Pakete",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "طرد",
-    "en": "parcel"
-   },
-   "conceptId": "c.a2.parcel",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.paket.audio"
-  },
-  {
-   "id": "de.a2.vocab.maus",
-   "lemma": "Maus",
-   "article": "die",
-   "plural": "Mäuse",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ماوس",
-    "en": "computer mouse"
-   },
-   "conceptId": "c.a2.mouse_pc",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.maus.audio"
-  },
-  {
-   "id": "de.a2.vocab.fernbedienung",
-   "lemma": "Fernbedienung",
-   "article": "die",
-   "plural": "Fernbedienungen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "ريموت",
-    "en": "remote control"
-   },
-   "conceptId": "c.a2.remote_control",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.fernbedienung.audio"
-  },
-  {
-   "id": "de.a2.vocab.buegeleisen",
-   "lemma": "Bügeleisen",
-   "article": "das",
-   "plural": "Bügeleisen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مكواة",
-    "en": "iron"
-   },
-   "conceptId": "c.a2.iron_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.buegeleisen.audio"
-  },
-  {
-   "id": "de.a2.vocab.wasserkocher",
-   "lemma": "Wasserkocher",
-   "article": "der",
-   "plural": "Wasserkocher",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "كاتيل",
-    "en": "kettle"
-   },
-   "conceptId": "c.a2.kettle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.wasserkocher.audio"
-  },
-  {
-   "id": "de.a2.vocab.toaster",
-   "lemma": "Toaster",
-   "article": "der",
-   "plural": "Toaster",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "توستر",
-    "en": "toaster"
-   },
-   "conceptId": "c.a2.toaster",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.toaster.audio"
-  },
-  {
-   "id": "de.a2.vocab.gefrierschrank",
-   "lemma": "Gefrierschrank",
-   "article": "der",
-   "plural": "Gefrierschränke",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "فريزر",
-    "en": "freezer"
-   },
-   "conceptId": "c.a2.freezer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.gefrierschrank.audio"
-  },
-  {
-   "id": "de.a2.vocab.geschirrspueler",
-   "lemma": "Geschirrspüler",
-   "article": "der",
-   "plural": "Geschirrspüler",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غسالة أطباق",
-    "en": "dishwasher"
-   },
-   "conceptId": "c.a2.dishwasher",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.geschirrspueler.audio"
-  },
-  {
-   "id": "de.a2.vocab.wasserhahn",
-   "lemma": "Wasserhahn",
-   "article": "der",
-   "plural": "Wasserhähne",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حنفية",
-    "en": "tap"
-   },
-   "conceptId": "c.a2.tap_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.wasserhahn.audio"
-  },
-  {
-   "id": "de.a2.vocab.spuelbecken",
-   "lemma": "Spülbecken",
-   "article": "das",
-   "plural": "Spülbecken",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حوض",
-    "en": "sink"
-   },
-   "conceptId": "c.a2.sink",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.spuelbecken.audio"
-  },
-  {
-   "id": "de.a2.vocab.buegel",
-   "lemma": "Bügel",
-   "article": "der",
-   "plural": "Bügel",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "علاقة هدوم",
-    "en": "hanger"
-   },
-   "conceptId": "c.a2.hanger",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.buegel.audio"
-  },
-  {
-   "id": "de.a2.vocab.schublade",
-   "lemma": "Schublade",
-   "article": "die",
-   "plural": "Schubladen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "درج",
-    "en": "drawer"
-   },
-   "conceptId": "c.a2.drawer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.schublade.audio"
-  },
-  {
-   "id": "de.a2.vocab.besen",
-   "lemma": "Besen",
-   "article": "der",
-   "plural": "Besen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مقشة",
-    "en": "broom"
-   },
-   "conceptId": "c.a2.broom",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.besen.audio"
-  },
-  {
-   "id": "de.a2.vocab.eimer",
-   "lemma": "Eimer",
-   "article": "der",
-   "plural": "Eimer",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سطل",
-    "en": "bucket"
-   },
-   "conceptId": "c.a2.bucket",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.eimer.audio"
-  },
-  {
-   "id": "de.a2.vocab.leiter",
-   "lemma": "Leiter",
-   "article": "die",
-   "plural": "Leitern",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سلم",
-    "en": "ladder"
-   },
-   "conceptId": "c.a2.ladder",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.leiter.audio"
-  },
-  {
-   "id": "de.a2.vocab.nagel",
-   "lemma": "Nagel",
-   "article": "der",
-   "plural": "Nägel",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مسمار",
-    "en": "nail (metal)"
-   },
-   "conceptId": "c.a2.nail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.nagel.audio"
-  },
-  {
-   "id": "de.a2.vocab.hammer",
-   "lemma": "Hammer",
-   "article": "der",
-   "plural": "Hämmer",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شاكوش",
-    "en": "hammer"
-   },
-   "conceptId": "c.a2.hammer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.hammer.audio"
-  },
-  {
-   "id": "de.a2.vocab.schraubenzieher",
-   "lemma": "Schraubenzieher",
-   "article": "der",
-   "plural": "Schraubenzieher",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "مفك",
-    "en": "screwdriver"
-   },
-   "conceptId": "c.a2.screwdriver",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.schraubenzieher.audio"
-  },
-  {
-   "id": "de.a2.vocab.werkzeugkasten",
-   "lemma": "Werkzeugkasten",
-   "article": "der",
-   "plural": "Werkzeugkästen",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شنطة عِدد",
-    "en": "toolbox"
-   },
-   "conceptId": "c.a2.toolbox",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.werkzeugkasten.audio"
-  },
-  {
-   "id": "de.a2.vocab.klebeband",
-   "lemma": "Klebeband",
-   "article": "das",
-   "plural": "Klebebänder",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "شريط لاصق",
-    "en": "tape"
-   },
-   "conceptId": "c.a2.tape_n",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.klebeband.audio"
-  },
-  {
-   "id": "de.a2.vocab.kleber",
-   "lemma": "Kleber",
-   "article": "der",
-   "plural": "Kleber",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "صمغ",
-    "en": "glue"
-   },
-   "conceptId": "c.a2.glue",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.kleber.audio"
-  },
-  {
-   "id": "de.a2.vocab.seil",
-   "lemma": "Seil",
-   "article": "das",
-   "plural": "Seile",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "حبل",
-    "en": "rope"
-   },
-   "conceptId": "c.a2.rope",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.seil.audio"
-  },
-  {
-   "id": "de.a2.vocab.tuerklinke",
-   "lemma": "Türklinke",
-   "article": "die",
-   "plural": "Türklinken",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "أكرة الباب",
-    "en": "door handle"
-   },
-   "conceptId": "c.a2.door_handle",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.tuerklinke.audio"
-  },
-  {
-   "id": "de.a2.vocab.gelaender",
-   "lemma": "Geländer",
-   "article": "das",
-   "plural": "Geländer",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "سور البلكونة",
-    "en": "balcony rail"
-   },
-   "conceptId": "c.a2.balcony_rail",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.gelaender.audio"
-  },
-  {
-   "id": "de.a2.vocab.fussmatte",
-   "lemma": "Fußmatte",
-   "article": "die",
-   "plural": "Fußmatten",
-   "pos": "noun",
-   "level": "A2",
-   "freqRank": null,
-   "translations": {
-    "ar": "دواسة",
-    "en": "doormat"
-   },
-   "conceptId": "c.a2.doormat",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "theme": 8,
-   "audioId": "de.a2.vocab.fussmatte.audio"
   },
   {
    "id": "de.a2.vocab.schneiden",
@@ -21765,7 +21765,7 @@
   },
   {
    "id": "de.a2.gram.u04.ex01",
-   "lessonId": "de.a2.u04.l04",
+   "lessonId": "de.a2.u04.l06",
    "unitId": "de.a2.u04",
    "type": "fill_blank",
    "prompt": "Ich stelle das Regal an ___ Wand.",
@@ -21776,7 +21776,7 @@
   },
   {
    "id": "de.a2.gram.u04.ex02",
-   "lessonId": "de.a2.u04.l04",
+   "lessonId": "de.a2.u04.l06",
    "unitId": "de.a2.u04",
    "type": "fill_blank",
    "prompt": "Das Bild hängt an ___ Wand.",
@@ -21787,7 +21787,7 @@
   },
   {
    "id": "de.a2.gram.u04.ex03",
-   "lessonId": "de.a2.u04.l04",
+   "lessonId": "de.a2.u04.l06",
    "unitId": "de.a2.u04",
    "type": "fill_blank",
    "prompt": "Das Buch ___ auf dem Tisch. (position)",
@@ -21798,7 +21798,7 @@
   },
   {
    "id": "de.a2.gram.u04.ex04",
-   "lessonId": "de.a2.u04.l04",
+   "lessonId": "de.a2.u04.l06",
    "unitId": "de.a2.u04",
    "type": "fill_blank",
    "prompt": "Ich ___ das Buch auf den Tisch. (action)",
@@ -21809,7 +21809,7 @@
   },
   {
    "id": "de.a2.u04.cloze.01",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Das ____ hängt an der Wand.",
@@ -21820,7 +21820,7 @@
   },
   {
    "id": "de.a2.u04.cloze.02",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Wir wohnen in einer ruhigen ____.",
@@ -21831,7 +21831,7 @@
   },
   {
    "id": "de.a2.u04.cloze.03",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Wir mieten eine möblierte Wohnung im ____.",
@@ -21842,7 +21842,7 @@
   },
   {
    "id": "de.a2.u04.cloze.04",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Der ____ will eine Kaution und einen Mietvertrag für ein Jahr.",
@@ -21853,7 +21853,7 @@
   },
   {
    "id": "de.a2.u04.cloze.05",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Miete, Strom und die ____ sind diesen Winter teuer.",
@@ -21864,7 +21864,7 @@
   },
   {
    "id": "de.a2.u04.cloze.06",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Wir sind am ersten Mai eingezogen, und der ____ vor uns ist im April ausgezogen.",
@@ -21875,7 +21875,7 @@
   },
   {
    "id": "de.a2.u04.cloze.07",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Die Wohnung liegt in einer ruhigen ____ am Stadtrand, nicht in der Innenstadt.",
@@ -21886,7 +21886,7 @@
   },
   {
    "id": "de.a2.u04.cloze.08",
-   "lessonId": "de.a2.u04.l06",
+   "lessonId": "de.a2.u04.l09",
    "unitId": "de.a2.u04",
    "type": "cloze",
    "prompt": "Im ____ gibt es einen Aufzug, aber die Treppe ist schneller.",
@@ -22205,7 +22205,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex01",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Der Pass ___ Schwester. (my)",
@@ -22216,7 +22216,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex02",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Das Auto ___ Vaters.",
@@ -22227,7 +22227,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex03",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Während ___ Urlaubs war es warm.",
@@ -22238,7 +22238,7 @@
   },
   {
    "id": "de.a2.gram.u08.ex04",
-   "lessonId": "de.a2.u08.l06",
+   "lessonId": "de.a2.u08.l04",
    "unitId": "de.a2.u08",
    "type": "fill_blank",
    "prompt": "Es hat viel ___. (regnen, perfect)",
@@ -22249,7 +22249,7 @@
   },
   {
    "id": "de.a2.u08.cloze.01",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Ich habe online eine Buchung gemacht, aber die ____ ist nicht gekommen.",
@@ -22260,7 +22260,7 @@
   },
   {
    "id": "de.a2.u08.cloze.02",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Kann ich zwei Plätze in derselben Sitzreihe ____?",
@@ -22271,7 +22271,7 @@
   },
   {
    "id": "de.a2.u08.cloze.03",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Der Fahrkartenschalter ist in der ____, neben dem Fahrkartenautomaten.",
@@ -22282,7 +22282,7 @@
   },
   {
    "id": "de.a2.u08.cloze.04",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Der Abflug war pünktlich, aber die ____ war verspätet.",
@@ -22293,7 +22293,7 @@
   },
   {
    "id": "de.a2.u08.cloze.05",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Die ____ war lang, deshalb habe ich eine Umbuchung verlangt.",
@@ -22304,7 +22304,7 @@
   },
   {
    "id": "de.a2.u08.cloze.06",
-   "lessonId": "de.a2.u08.l09",
+   "lessonId": "de.a2.u08.l06",
    "unitId": "de.a2.u08",
    "type": "cloze",
    "prompt": "Mein ____ ist klein, aber meine Reisetasche ist schwer.",
@@ -22901,8 +22901,8 @@
    "lessonId": "de.a2.u12.l02",
    "unitId": "de.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: أجازة مرضية",
-   "answer": "Krankmeldung",
+   "prompt": "Schreibe das deutsche Wort für: عشان",
+   "answer": "weil",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22912,8 +22912,8 @@
    "lessonId": "de.a2.u12.l02",
    "unitId": "de.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: مرض",
-   "answer": "Krankheit",
+   "prompt": "Schreibe das deutsche Wort für: نسخة احتياطية",
+   "answer": "Sicherung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22923,8 +22923,8 @@
    "lessonId": "de.a2.u12.l02",
    "unitId": "de.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: خيمة",
-   "answer": "Zelt",
+   "prompt": "Schreibe das deutsche Wort für: يخس",
+   "answer": "abnehmen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -22934,8 +22934,8 @@
    "lessonId": "de.a2.u12.l02",
    "unitId": "de.a2.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: سلم",
-   "answer": "Leiter",
+   "prompt": "Schreibe das deutsche Wort für: كارت بوستال",
+   "answer": "Postkarte",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
