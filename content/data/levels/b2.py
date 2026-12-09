@@ -137,7 +137,7 @@ The cover letter explains the plan and shows that she works independently. | خ�
             },
             "en": "At twenty-nine Sara quit her job at the advertising agency. She had no plan, only an amount in her account that would last eleven months. At first the freedom felt like a gift: no alarm clock, no boss, no email at ten at night. After three months the silence became unpleasant. She missed her colleagues more than the tasks. So she applied to a small company that builds solar panels, and took a lower salary for more responsibility. Today she says: the courage was not the resignation, but the application afterwards.",
             "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها.",
-            "glossary": ["resign", "colleague", "salary", "responsibility_job"],
+            "glossary": ["resignation", "internship", "salary_band", "responsibility_job"],
             "questions": {
                 "de": [("Warum kündigte Sara?", ["Sie hatte einen neuen Job", "Sie hatte einen Plan für ein Jahr", "Sie hatte Geld für elf Monate"], 2),
                        ("Was fehlte ihr nach drei Monaten?", ["Das Gehalt", "Die Kollegen", "Der Wecker"], 1),
@@ -421,7 +421,7 @@ The correlation does not prove causation, but the clinical trial and the patent 
             },
             "en": "The study was small: eighty people, one clinic, six months. When the team analysed the numbers, the difference between the two groups was larger than anyone had expected. The head of the study still did not want to publish the results. The sample was too small, and a single result proves nothing. So they repeated the experiment in three more clinics. Only after peer review, two years later, was it clear: the effect was real, but smaller than the first time. That is exactly why results are checked before they are celebrated.",
             "ar": "الدراسة كانت صغيرة: ٨٠ شخص، عيادة واحدة، ست شهور. لما الفريق حلّل الأرقام، الفرق بين المجموعتين كان أكبر من أي حد توقع. رئيس الدراسة برضه مارضيش ينشر النتائج. حجم العينة صغير أوي، ونتيجة واحدة مش بتثبت حاجة. فكرروا التجربة في تلات عيادات تانية. وبعد المراجعة العلمية، بعد سنتين، اتأكد إن التأثير حقيقي بس أصغر من أول مرة. وعشان كده بالظبط بنراجع النتائج قبل ما نحتفل بيها.",
-            "glossary": ["evidence", "sample_size", "peer_review", "verify"],
+            "glossary": ["evidence", "sample_size", "peer_review", "clinical_trial"],
             "questions": {
                 "de": [("Warum wollte der Leiter nicht veröffentlichen?", ["Die Zahlen waren falsch", "Die Stichprobe war zu klein", "Die Klinik war zu teuer"], 1),
                        ("Was geschah nach der Wiederholung?", ["Der Effekt war größer", "Der Effekt war kleiner", "Es gab keinen Effekt"], 1),
@@ -805,6 +805,29 @@ In rural areas they demolish the old station instead of renovating it. | في ا
 The greenhouse gas emissions rise while the district heating and the recycling bin are still rare. | انبعاثات غاز الدفيئة بتزيد والتدفئة المركزية وسلة إعادة التدوير لسه قليلة. | Die Treibhausgas-Emissionen steigen, während Fernwärme und Wertstoffbehälter noch selten sind. | De broeikasgasuitstoot stijgt terwijl stadsverwarming en recyclebakken nog zeldzaam zijn. | Växthusgasutsläppen ökar medan fjärrvärmen och återvinningskärlet ännu är sällsynta.
 A car-free city needs energy, and the smart city needs the countryside too. | مدينة من غير عربيات محتاجة طاقة، والمدينة الذكية محتاجة الريف كمان. | Eine autofreie Stadt braucht Energie, und die intelligente Stadt braucht auch das Land. | Een autovrije stad heeft energie nodig en de slimme stad heeft ook het platteland nodig. | En bilfri stad behöver energi och den smarta staden behöver även landsbygden.
 """,
+        "text": {
+            "slug": "the_city_in_2050",
+            "title": {"de": "Die Stadt im Jahr 2050", "nl": "De stad in 2050", "sv": "Staden år 2050"},
+            "body": {
+                "de": "Wer heute durch eine europäische Stadt geht, sieht drei Schichten: die alte Stadt mit engen Straßen, die Stadt der Autos mit breiten Ringstraßen, und darüber die Stadt der Daten, die niemand sieht. In den Prognosen für 2050 verschwindet die mittlere Schicht. Parkplätze werden zu Gärten, weil der Platz zu teuer ist, um ein Auto darauf zu stellen. Die Emissionen sinken nicht, weil Menschen plötzlich vernünftig werden, sondern weil Heizung und Verkehr elektrisch sind. Der schwierige Teil ist nicht die Technik. Schwierig ist, dass dieselbe Maßnahme für den einen eine Verbesserung und für den anderen eine Vertreibung bedeutet.",
+                "nl": "Wie vandaag door een Europese stad loopt, ziet drie lagen: de oude stad met smalle straten, de stad van de auto's met brede ringwegen, en daarboven de stad van de data, die niemand ziet. In de voorspellingen voor 2050 verdwijnt de middelste laag. Parkeerplaatsen worden tuinen, omdat de ruimte te duur is om er een auto op te zetten. De uitstoot daalt niet omdat mensen plotseling verstandig worden, maar omdat verwarming en vervoer elektrisch zijn. Het moeilijke deel is niet de techniek. Moeilijk is dat dezelfde maatregel voor de een een verbetering en voor de ander een verdrijving betekent.",
+                "sv": "Den som i dag går genom en europeisk stad ser tre lager: den gamla staden med smala gator, bilarnas stad med breda ringvägar och ovanpå det datastaden som ingen ser. I prognoserna för 2050 försvinner det mellersta lagret. Parkeringsplatser blir trädgårdar, eftersom ytan är för dyr för att ställa en bil på. Utsläppen minskar inte för att människor plötsligt blir förnuftiga, utan för att uppvärmning och transporter är elektriska. Det svåra är inte tekniken. Det svåra är att samma åtgärd betyder en förbättring för den ena och en fördrivning för den andra.",
+            },
+            "en": "Anyone walking through a European city today sees three layers: the old city with narrow streets, the city of cars with wide ring roads, and above them the city of data that nobody sees. In the forecasts for 2050 the middle layer disappears. Car parks become gardens, because the space is too expensive to put a car on. Emissions do not fall because people suddenly become sensible, but because heating and transport are electric. The difficult part is not the technology. What is difficult is that the same measure means an improvement for one person and a displacement for another.",
+            "ar": "اللي بيمشي النهارده في مدينة أوروبية بيشوف تلات طبقات: المدينة القديمة بشوارعها الضيقة، ومدينة العربيات بالدواير الواسعة، وفوقهم مدينة البيانات اللي محدش شايفها. في توقعات ٢٠٥٠ الطبقة الوسطى بتختفي. الجراجات بتبقى جنين، لأن المساحة أغلى من إنك تحط فيها عربية. الانبعاثات مش بتنزل لأن الناس بقوا عقلاء فجأة، لكن لأن التدفئة والمواصلات بقت كهربا. الجزء الصعب مش التكنولوجيا. الصعب إن نفس الإجراء بالنسبة لواحد تحسين وبالنسبة للتاني تهجير.",
+            "glossary": ["sustainable", "emissions", "consumption", "predict"],
+            "questions": {
+                "de": [("Welche Schicht verschwindet in den Prognosen?", ["Die alte Stadt", "Die Stadt der Autos", "Die Stadt der Daten"], 1),
+                       ("Warum sinken die Emissionen?", ["Weil die Menschen vernünftiger werden", "Weil Heizung und Verkehr elektrisch sind", "Weil es weniger Autos gibt"], 1),
+                       ("Was ist laut Text schwierig?", ["Die Technik", "Dass eine Maßnahme nicht für alle gleich wirkt", "Die Kosten der Straßen"], 1)],
+                "nl": [("Welke laag verdwijnt in de voorspellingen?", ["De oude stad", "De stad van de auto's", "De stad van de data"], 1),
+                       ("Waarom daalt de uitstoot?", ["Omdat mensen verstandiger worden", "Omdat verwarming en vervoer elektrisch zijn", "Omdat er minder auto's zijn"], 1),
+                       ("Wat is volgens de tekst moeilijk?", ["De techniek", "Dat één maatregel niet voor iedereen hetzelfde werkt", "De kosten van de wegen"], 1)],
+                "sv": [("Vilket lager försvinner i prognoserna?", ["Den gamla staden", "Bilarnas stad", "Datastaden"], 1),
+                       ("Varför minskar utsläppen?", ["För att människor blir förnuftigare", "För att uppvärmning och transporter är elektriska", "För att det finns färre bilar"], 1),
+                       ("Vad är svårt enligt texten?", ["Tekniken", "Att samma åtgärd inte betyder samma för alla", "Kostnaden för vägarna"], 1)],
+            },
+        },
         "grammar": {
             "de": G(("Future II and assumptions", "المستقبل التام والتخمين"),
                     ("Future II = werden + past participle + haben/sein. It says something will be finished by a point in the future: Bis 2050 werden wir den Verbrauch verringert haben.\n\nIt also expresses an assumption about the past: Er wird den Zug verpasst haben. (= He has probably missed the train.) Future I does the same for the present: Sie wird zu Hause sein. (= She is probably at home.)",

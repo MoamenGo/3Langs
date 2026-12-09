@@ -326,7 +326,8 @@
     "de.b2.u06.l03",
     "de.b2.u06.l04",
     "de.b2.u06.l05",
-    "de.b2.u06.l06"
+    "de.b2.u06.l06",
+    "de.b2.u06.l07"
    ],
    "sharedUnitId": "u.b2.06",
    "exerciseIds": [
@@ -1848,6 +1849,18 @@
    "id": "de.b2.u06.l06",
    "unitId": "de.b2.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Environment and the future",
+    "ar": "قراءة: البيئة والمستقبل"
+   },
+   "items": [],
+   "textId": "de.b2.text.the_city_in_2050"
+  },
+  {
+   "id": "de.b2.u06.l07",
+   "unitId": "de.b2.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -18753,6 +18766,9 @@
     "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
    },
    "glossary": [
+    "de.b2.vocab.kuendigung2",
+    "de.b2.vocab.praktikum",
+    "de.b2.vocab.gehaltsstufe",
     "de.b2.vocab.verantwortung"
    ],
    "questions": [
@@ -18850,7 +18866,8 @@
    "glossary": [
     "de.b2.vocab.beleg",
     "de.b2.vocab.stichprobengroesse",
-    "de.b2.vocab.begutachtung_durch_fachkollegen"
+    "de.b2.vocab.begutachtung_durch_fachkollegen",
+    "de.b2.vocab.klinische_studie"
    ],
    "questions": [
     {
@@ -18935,6 +18952,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "de.b2.text.three_questions_to_every_headline.audio",
    "wordCount": 91
+  },
+  {
+   "id": "de.b2.text.the_city_in_2050",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Die Stadt im Jahr 2050",
+   "body": "Wer heute durch eine europäische Stadt geht, sieht drei Schichten: die alte Stadt mit engen Straßen, die Stadt der Autos mit breiten Ringstraßen, und darüber die Stadt der Daten, die niemand sieht. In den Prognosen für 2050 verschwindet die mittlere Schicht. Parkplätze werden zu Gärten, weil der Platz zu teuer ist, um ein Auto darauf zu stellen. Die Emissionen sinken nicht, weil Menschen plötzlich vernünftig werden, sondern weil Heizung und Verkehr elektrisch sind. Der schwierige Teil ist nicht die Technik. Schwierig ist, dass dieselbe Maßnahme für den einen eine Verbesserung und für den anderen eine Vertreibung bedeutet.",
+   "translation": {
+    "en": "Anyone walking through a European city today sees three layers: the old city with narrow streets, the city of cars with wide ring roads, and above them the city of data that nobody sees. In the forecasts for 2050 the middle layer disappears. Car parks become gardens, because the space is too expensive to put a car on. Emissions do not fall because people suddenly become sensible, but because heating and transport are electric. The difficult part is not the technology. What is difficult is that the same measure means an improvement for one person and a displacement for another.",
+    "ar": "اللي بيمشي النهارده في مدينة أوروبية بيشوف تلات طبقات: المدينة القديمة بشوارعها الضيقة، ومدينة العربيات بالدواير الواسعة، وفوقهم مدينة البيانات اللي محدش شايفها. في توقعات ٢٠٥٠ الطبقة الوسطى بتختفي. الجراجات بتبقى جنين، لأن المساحة أغلى من إنك تحط فيها عربية. الانبعاثات مش بتنزل لأن الناس بقوا عقلاء فجأة، لكن لأن التدفئة والمواصلات بقت كهربا. الجزء الصعب مش التكنولوجيا. الصعب إن نفس الإجراء بالنسبة لواحد تحسين وبالنسبة للتاني تهجير."
+   },
+   "glossary": [
+    "de.b2.vocab.nachhaltig",
+    "de.b2.vocab.emission",
+    "de.b2.vocab.verbrauch",
+    "de.b2.vocab.vorhersagen"
+   ],
+   "questions": [
+    {
+     "question": "Welche Schicht verschwindet in den Prognosen?",
+     "options": [
+      "Die alte Stadt",
+      "Die Stadt der Autos",
+      "Die Stadt der Daten"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Warum sinken die Emissionen?",
+     "options": [
+      "Weil die Menschen vernünftiger werden",
+      "Weil Heizung und Verkehr elektrisch sind",
+      "Weil es weniger Autos gibt"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was ist laut Text schwierig?",
+     "options": [
+      "Die Technik",
+      "Dass eine Maßnahme nicht für alle gleich wirkt",
+      "Die Kosten der Straßen"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.text.the_city_in_2050.audio",
+   "wordCount": 97
   }
  ],
  "writingPrompts": [
@@ -19736,7 +19803,7 @@
   },
   {
    "id": "de.b2.u06.cloze.01",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Bis dahin werden wir unseren ____ verringert haben.",
@@ -19747,7 +19814,7 @@
   },
   {
    "id": "de.b2.u06.cloze.02",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Solarenergie ist ____.",
@@ -19758,7 +19825,7 @@
   },
   {
    "id": "de.b2.u06.cloze.03",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Niemand kann die Zukunft genau ____.",
@@ -19769,7 +19836,7 @@
   },
   {
    "id": "de.b2.u06.cloze.04",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Die Stadt will den Autoverkehr im Zentrum ____.",
@@ -19780,7 +19847,7 @@
   },
   {
    "id": "de.b2.u06.cloze.05",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Der ____ hat die Reparatur bezahlt.",
@@ -19791,7 +19858,7 @@
   },
   {
    "id": "de.b2.u06.cloze.06",
-   "lessonId": "de.b2.u06.l06",
+   "lessonId": "de.b2.u06.l07",
    "unitId": "de.b2.u06",
    "type": "cloze",
    "prompt": "Der Vermieter und der Mieter streiten über die ____.",

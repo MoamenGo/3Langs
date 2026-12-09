@@ -326,7 +326,8 @@
     "sv.b2.u06.l03",
     "sv.b2.u06.l04",
     "sv.b2.u06.l05",
-    "sv.b2.u06.l06"
+    "sv.b2.u06.l06",
+    "sv.b2.u06.l07"
    ],
    "sharedUnitId": "u.b2.06",
    "exerciseIds": [
@@ -1847,6 +1848,18 @@
    "id": "sv.b2.u06.l06",
    "unitId": "sv.b2.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Environment and the future",
+    "ar": "قراءة: البيئة والمستقبل"
+   },
+   "items": [],
+   "textId": "sv.b2.text.the_city_in_2050"
+  },
+  {
+   "id": "sv.b2.u06.l07",
+   "unitId": "sv.b2.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -18695,6 +18708,9 @@
     "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
    },
    "glossary": [
+    "sv.b2.vocab.uppsaegningen2",
+    "sv.b2.vocab.praktiken",
+    "sv.b2.vocab.loeneintervallet",
     "sv.b2.vocab.ansvar"
    ],
    "questions": [
@@ -18792,7 +18808,8 @@
    "glossary": [
     "sv.b2.vocab.beviset",
     "sv.b2.vocab.urvalsstorleken",
-    "sv.b2.vocab.peer_review_granskningen"
+    "sv.b2.vocab.peer_review_granskningen",
+    "sv.b2.vocab.kliniska_proevningen"
    ],
    "questions": [
     {
@@ -18877,6 +18894,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.text.three_questions_to_every_headline.audio",
    "wordCount": 98
+  },
+  {
+   "id": "sv.b2.text.the_city_in_2050",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Staden år 2050",
+   "body": "Den som i dag går genom en europeisk stad ser tre lager: den gamla staden med smala gator, bilarnas stad med breda ringvägar och ovanpå det datastaden som ingen ser. I prognoserna för 2050 försvinner det mellersta lagret. Parkeringsplatser blir trädgårdar, eftersom ytan är för dyr för att ställa en bil på. Utsläppen minskar inte för att människor plötsligt blir förnuftiga, utan för att uppvärmning och transporter är elektriska. Det svåra är inte tekniken. Det svåra är att samma åtgärd betyder en förbättring för den ena och en fördrivning för den andra.",
+   "translation": {
+    "en": "Anyone walking through a European city today sees three layers: the old city with narrow streets, the city of cars with wide ring roads, and above them the city of data that nobody sees. In the forecasts for 2050 the middle layer disappears. Car parks become gardens, because the space is too expensive to put a car on. Emissions do not fall because people suddenly become sensible, but because heating and transport are electric. The difficult part is not the technology. What is difficult is that the same measure means an improvement for one person and a displacement for another.",
+    "ar": "اللي بيمشي النهارده في مدينة أوروبية بيشوف تلات طبقات: المدينة القديمة بشوارعها الضيقة، ومدينة العربيات بالدواير الواسعة، وفوقهم مدينة البيانات اللي محدش شايفها. في توقعات ٢٠٥٠ الطبقة الوسطى بتختفي. الجراجات بتبقى جنين، لأن المساحة أغلى من إنك تحط فيها عربية. الانبعاثات مش بتنزل لأن الناس بقوا عقلاء فجأة، لكن لأن التدفئة والمواصلات بقت كهربا. الجزء الصعب مش التكنولوجيا. الصعب إن نفس الإجراء بالنسبة لواحد تحسين وبالنسبة للتاني تهجير."
+   },
+   "glossary": [
+    "sv.b2.vocab.hallbar",
+    "sv.b2.vocab.utslaepp",
+    "sv.b2.vocab.foerbrukning",
+    "sv.b2.vocab.foerutsaega"
+   ],
+   "questions": [
+    {
+     "question": "Vilket lager försvinner i prognoserna?",
+     "options": [
+      "Den gamla staden",
+      "Bilarnas stad",
+      "Datastaden"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Varför minskar utsläppen?",
+     "options": [
+      "För att människor blir förnuftigare",
+      "För att uppvärmning och transporter är elektriska",
+      "För att det finns färre bilar"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad är svårt enligt texten?",
+     "options": [
+      "Tekniken",
+      "Att samma åtgärd inte betyder samma för alla",
+      "Kostnaden för vägarna"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.text.the_city_in_2050.audio",
+   "wordCount": 92
   }
  ],
  "writingPrompts": [
@@ -19678,7 +19745,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.01",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Till dess kommer vi att ha ____ vår förbrukning.",
@@ -19689,7 +19756,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.02",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Solenergi är ____.",
@@ -19700,7 +19767,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.03",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Ingen kan ____ framtiden exakt.",
@@ -19711,7 +19778,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.04",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Staden vill ____ biltrafiken i centrum.",
@@ -19722,7 +19789,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.05",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Byggnaden renoverades i stället för att ____.",
@@ -19733,7 +19800,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.06",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "____ betalade reparationen.",
@@ -19744,7 +19811,7 @@
   },
   {
    "id": "sv.b2.u06.cloze.07",
-   "lessonId": "sv.b2.u06.l06",
+   "lessonId": "sv.b2.u06.l07",
    "unitId": "sv.b2.u06",
    "type": "cloze",
    "prompt": "Hyresvärden och hyresgästen bråkar om ____.",

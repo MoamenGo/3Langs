@@ -328,7 +328,8 @@
     "nl.b2.u06.l03",
     "nl.b2.u06.l04",
     "nl.b2.u06.l05",
-    "nl.b2.u06.l06"
+    "nl.b2.u06.l06",
+    "nl.b2.u06.l07"
    ],
    "sharedUnitId": "u.b2.06",
    "exerciseIds": [
@@ -1851,6 +1852,18 @@
    "id": "nl.b2.u06.l06",
    "unitId": "nl.b2.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Environment and the future",
+    "ar": "قراءة: البيئة والمستقبل"
+   },
+   "items": [],
+   "textId": "nl.b2.text.the_city_in_2050"
+  },
+  {
+   "id": "nl.b2.u06.l07",
+   "unitId": "nl.b2.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -18730,6 +18743,9 @@
     "ar": "سارة استقالت من شغلها في وكالة الدعاية وهي عندها ٢٩ سنة. مكانش عندها خطة، بس مبلغ في الحساب يكفي ١١ شهر. في الأول الحرية كانت هدية: مفيش منبه، مفيش مدير، مفيش إيميل الساعة عشرة بالليل. بعد تلات شهور السكوت بقى مش مريح. وحشتلها زمايلها أكتر من الشغل نفسه. فقدمت في شركة صغيرة بتبني سخانات شمسية، وخدت راتب أقل مقابل مسؤولية أكبر. النهارده بتقول: الشجاعة مكانتش الاستقالة، الشجاعة كانت التقديم اللي بعدها."
    },
    "glossary": [
+    "nl.b2.vocab.opzegging2",
+    "nl.b2.vocab.stage",
+    "nl.b2.vocab.salarisschaal",
     "nl.b2.vocab.verantwoordelijkheid"
    ],
    "questions": [
@@ -18827,7 +18843,8 @@
    "glossary": [
     "nl.b2.vocab.bewijs",
     "nl.b2.vocab.steekproefomvang",
-    "nl.b2.vocab.peerreview"
+    "nl.b2.vocab.peerreview",
+    "nl.b2.vocab.klinische_proef"
    ],
    "questions": [
     {
@@ -18912,6 +18929,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.text.three_questions_to_every_headline.audio",
    "wordCount": 97
+  },
+  {
+   "id": "nl.b2.text.the_city_in_2050",
+   "level": "B2",
+   "kind": "reading",
+   "title": "De stad in 2050",
+   "body": "Wie vandaag door een Europese stad loopt, ziet drie lagen: de oude stad met smalle straten, de stad van de auto's met brede ringwegen, en daarboven de stad van de data, die niemand ziet. In de voorspellingen voor 2050 verdwijnt de middelste laag. Parkeerplaatsen worden tuinen, omdat de ruimte te duur is om er een auto op te zetten. De uitstoot daalt niet omdat mensen plotseling verstandig worden, maar omdat verwarming en vervoer elektrisch zijn. Het moeilijke deel is niet de techniek. Moeilijk is dat dezelfde maatregel voor de een een verbetering en voor de ander een verdrijving betekent.",
+   "translation": {
+    "en": "Anyone walking through a European city today sees three layers: the old city with narrow streets, the city of cars with wide ring roads, and above them the city of data that nobody sees. In the forecasts for 2050 the middle layer disappears. Car parks become gardens, because the space is too expensive to put a car on. Emissions do not fall because people suddenly become sensible, but because heating and transport are electric. The difficult part is not the technology. What is difficult is that the same measure means an improvement for one person and a displacement for another.",
+    "ar": "اللي بيمشي النهارده في مدينة أوروبية بيشوف تلات طبقات: المدينة القديمة بشوارعها الضيقة، ومدينة العربيات بالدواير الواسعة، وفوقهم مدينة البيانات اللي محدش شايفها. في توقعات ٢٠٥٠ الطبقة الوسطى بتختفي. الجراجات بتبقى جنين، لأن المساحة أغلى من إنك تحط فيها عربية. الانبعاثات مش بتنزل لأن الناس بقوا عقلاء فجأة، لكن لأن التدفئة والمواصلات بقت كهربا. الجزء الصعب مش التكنولوجيا. الصعب إن نفس الإجراء بالنسبة لواحد تحسين وبالنسبة للتاني تهجير."
+   },
+   "glossary": [
+    "nl.b2.vocab.duurzaam",
+    "nl.b2.vocab.uitstoot",
+    "nl.b2.vocab.verbruik",
+    "nl.b2.vocab.voorspellen"
+   ],
+   "questions": [
+    {
+     "question": "Welke laag verdwijnt in de voorspellingen?",
+     "options": [
+      "De oude stad",
+      "De stad van de auto's",
+      "De stad van de data"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Waarom daalt de uitstoot?",
+     "options": [
+      "Omdat mensen verstandiger worden",
+      "Omdat verwarming en vervoer elektrisch zijn",
+      "Omdat er minder auto's zijn"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat is volgens de tekst moeilijk?",
+     "options": [
+      "De techniek",
+      "Dat één maatregel niet voor iedereen hetzelfde werkt",
+      "De kosten van de wegen"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.text.the_city_in_2050.audio",
+   "wordCount": 99
   }
  ],
  "writingPrompts": [
@@ -19735,7 +19802,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.01",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "Tegen die tijd zullen we ons ____ verminderd hebben.",
@@ -19746,7 +19813,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.02",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "Zonne-____ is duurzaam.",
@@ -19757,7 +19824,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.03",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "Niemand kan de toekomst precies ____.",
@@ -19768,7 +19835,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.04",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "De stad wil het autoverkeer in het centrum ____.",
@@ -19779,7 +19846,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.05",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "De ____ heeft de reparatie betaald.",
@@ -19790,7 +19857,7 @@
   },
   {
    "id": "nl.b2.u06.cloze.06",
-   "lessonId": "nl.b2.u06.l06",
+   "lessonId": "nl.b2.u06.l07",
    "unitId": "nl.b2.u06",
    "type": "cloze",
    "prompt": "De verhuurder en de huurder ruziën over het ____.",
