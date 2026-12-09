@@ -28,7 +28,7 @@ sys.path.insert(0, str(ROOT / "content" / "data"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
-from levels import a1_topup, c1_topup  # noqa: E402
+from levels import a1_topup, c1_texts, c1_topup  # noqa: E402
 import enrich as enrich_mod  # noqa: E402
 
 LANGS = ("de", "nl", "sv")
@@ -208,7 +208,8 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         if out["grammar"][-1]["table"] is None:
             del out["grammar"][-1]["table"]
         text_id = None
-        text_spec = u.get("text") or TEXT_BY_UNIT.get(key)
+        text_spec = (u.get("text") or TEXT_BY_UNIT.get(key)
+                     or (c1_texts.TEXTS.get(key) if level == "C1" else None))
         if text_spec:
             text_id, record = build_text(lang, level, key, text_spec, unit_vocab)
             out["texts"].append(record)

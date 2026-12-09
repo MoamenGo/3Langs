@@ -67,7 +67,8 @@
     "sv.c1.u01.l04",
     "sv.c1.u01.l05",
     "sv.c1.u01.l06",
-    "sv.c1.u01.l07"
+    "sv.c1.u01.l07",
+    "sv.c1.u01.l08"
    ],
    "sharedUnitId": "u.c1.01",
    "exerciseIds": [
@@ -117,7 +118,8 @@
     "sv.c1.u02.l04",
     "sv.c1.u02.l05",
     "sv.c1.u02.l06",
-    "sv.c1.u02.l07"
+    "sv.c1.u02.l07",
+    "sv.c1.u02.l08"
    ],
    "sharedUnitId": "u.c1.02",
    "exerciseIds": [
@@ -168,7 +170,8 @@
     "sv.c1.u03.l04",
     "sv.c1.u03.l05",
     "sv.c1.u03.l06",
-    "sv.c1.u03.l07"
+    "sv.c1.u03.l07",
+    "sv.c1.u03.l08"
    ],
    "sharedUnitId": "u.c1.03",
    "exerciseIds": [
@@ -220,7 +223,8 @@
     "sv.c1.u04.l04",
     "sv.c1.u04.l05",
     "sv.c1.u04.l06",
-    "sv.c1.u04.l07"
+    "sv.c1.u04.l07",
+    "sv.c1.u04.l08"
    ],
    "sharedUnitId": "u.c1.04",
    "exerciseIds": [
@@ -273,7 +277,8 @@
     "sv.c1.u05.l04",
     "sv.c1.u05.l05",
     "sv.c1.u05.l06",
-    "sv.c1.u05.l07"
+    "sv.c1.u05.l07",
+    "sv.c1.u05.l08"
    ],
    "sharedUnitId": "u.c1.05",
    "exerciseIds": [
@@ -839,6 +844,18 @@
    "id": "sv.c1.u01.l07",
    "unitId": "sv.c1.u01",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Academic language",
+    "ar": "قراءة: اللغة الأكاديمية"
+   },
+   "items": [],
+   "textId": "sv.c1.text.the_abstract_nobody_reads"
+  },
+  {
+   "id": "sv.c1.u01.l08",
+   "unitId": "sv.c1.u01",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -1072,6 +1089,18 @@
    "id": "sv.c1.u02.l07",
    "unitId": "sv.c1.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Philosophy and ethics",
+    "ar": "قراءة: الفلسفة والأخلاق"
+   },
+   "items": [],
+   "textId": "sv.c1.text.the_price_of_watching"
+  },
+  {
+   "id": "sv.c1.u02.l08",
+   "unitId": "sv.c1.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1304,6 +1333,18 @@
    "id": "sv.c1.u03.l07",
    "unitId": "sv.c1.u03",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Business language",
+    "ar": "قراءة: لغة البيزنس"
+   },
+   "items": [],
+   "textId": "sv.c1.text.the_reply_that_cost_a_client"
+  },
+  {
+   "id": "sv.c1.u03.l08",
+   "unitId": "sv.c1.u03",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -1540,6 +1581,18 @@
    "id": "sv.c1.u04.l07",
    "unitId": "sv.c1.u04",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Politics and the EU",
+    "ar": "قراءة: السياسة والاتحاد الأوروبي"
+   },
+   "items": [],
+   "textId": "sv.c1.text.the_law_nobody_read"
+  },
+  {
+   "id": "sv.c1.u04.l08",
+   "unitId": "sv.c1.u04",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1770,6 +1823,18 @@
    "id": "sv.c1.u05.l07",
    "unitId": "sv.c1.u05",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science communication",
+    "ar": "قراءة: تبسيط العلوم"
+   },
+   "items": [],
+   "textId": "sv.c1.text.the_study_that_changed_its_mind"
+  },
+  {
+   "id": "sv.c1.u05.l08",
+   "unitId": "sv.c1.u05",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -18277,7 +18342,259 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "sv.c1.text.the_abstract_nobody_reads",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Abstraktet som ingen läser",
+   "body": "En studie citeras oftare om abstraktet är kort. Det låter som en regel för skribenter, men det är en regel för läsare: den som inte förstår på trettio sekunder vad det handlar om läser inte vidare. Metoden, urvalet och fyndet hör därför hemma i första meningen, inte i fotnoten. Den som inte kan sammanfatta sitt eget arbete i en mening har inte förstått det än.",
+   "translation": {
+    "en": "A study is cited more often when its abstract is short. That sounds like a rule for writers, but it is a rule for readers: anyone who does not understand in thirty seconds what the work is about does not read on. The method, the sample and the finding therefore belong in the first sentence, not in the footnote. Whoever cannot summarise their own work in one sentence has not understood it yet.",
+    "ar": "الدراسة بتتكسر عليها إشارات أكتر لما ملخصها يكون قصير. الكلام ده شكله نصيحة للكاتب، بس هو في الحقيقة قاعدة للقارئ: اللي مش هيفهم في تلاتين ثانية البحث عن إيه مش هيكمّل. عشان كده المنهج والعينة والنتيجة مكانهم الجملة الأولى، مش الهامش. واللي مش قادر يلخص شغله في جملة واحدة يبقى لسه ما فهمهوش."
+   },
+   "glossary": [
+    "sv.c1.vocab.abstract",
+    "sv.c1.vocab.fynd",
+    "sv.c1.vocab.fotnot"
+   ],
+   "questions": [
+    {
+     "question": "När citeras en studie oftare?",
+     "options": [
+      "När den är lång",
+      "När abstraktet är kort",
+      "När den har många fotnoter"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad hör enligt texten hemma i första meningen?",
+     "options": [
+      "Tacklistan",
+      "Metoden, urvalet och fyndet",
+      "Litteraturlistan"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad visar att någon har förstått sitt eget arbete?",
+     "options": [
+      "En lång bilaga",
+      "Ett abstrakt utan fotnoter",
+      "En sammanfattning i en mening"
+     ],
+     "answer": 2
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.text.the_abstract_nobody_reads.audio",
+   "wordCount": 65
+  },
+  {
+   "id": "sv.c1.text.the_price_of_watching",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Priset för att titta",
+   "body": "Övervakning motiveras sällan öppet. Den kommer som skydd, som statistik, som bekvämlighet. Priset är inte den enskilda kameran utan tillvänjningen: det som rättfärdigats en gång behöver ingen motivering nästa gång. Den som vill pröva proportionaliteten måste därför pröva varje åtgärd för sig, inte paketet den såldes i.",
+   "translation": {
+    "en": "Surveillance is rarely justified openly. It arrives as protection, as statistics, as convenience. The price is not the single camera but the habituation: what has been justified once needs no justification the second time. Anyone who wants to test proportionality must therefore test each measure on its own, not the package it was sold in.",
+    "ar": "المراقبة نادرًا ما بتتبرر بشكل صريح. بتيجي على شكل حماية، أو إحصاء، أو راحة. التمن مش الكاميرا الواحدة، التمن هو التعوّد: اللي اتبرر مرة مش محتاج تبرير تاني. فاللي عايز يراجع التناسب لازم يراجع كل إجراء لوحده، مش الحزمة اللي اتباع فيها."
+   },
+   "glossary": [
+    "sv.c1.vocab.raettfaerdiga",
+    "sv.c1.vocab.proportionerlig",
+    "sv.c1.vocab.samtycke"
+   ],
+   "questions": [
+    {
+     "question": "Hur motiveras övervakning oftast enligt texten?",
+     "options": [
+      "Öppet och ärligt",
+      "Som skydd, statistik eller bekvämlighet",
+      "Inte alls"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad är det egentliga priset för övervakningen?",
+     "options": [
+      "Kostnaden för kamerorna",
+      "Tillvänjningen",
+      "Statistiken"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad rekommenderar texten?",
+     "options": [
+      "Pröva hela paketet",
+      "Pröva varje åtgärd för sig",
+      "Avstå från statistik"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.text.the_price_of_watching.audio",
+   "wordCount": 47
+  },
+  {
+   "id": "sv.c1.text.the_reply_that_cost_a_client",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Svaret som kostade en kund",
+   "body": "Kunden skrev på fredagen, svaret kom på tisdagen. Det var artigt, fullständigt och korrekt, och det var för sent. Inget avtal kräver svar inom ett dygn, men förväntan uppstår utan avtal. Den som besvarar ett klagomål besvarar inte bara frågan utan frågan under den: betyder jag något för er? En frist på två arbetsdagar, skriftligen utlovad, verkar mer professionell än ett snabbt svar utan löfte.",
+   "translation": {
+    "en": "The client wrote on Friday, the reply came on Tuesday. It was courteous, complete and correct, and it was too late. No contract obliges an answer within a day, but the expectation arises without a contract. Whoever answers a complaint answers not only the question but the question underneath it: do I matter to you? A two-working-day deadline, promised in writing, reads as more professional than a quick answer with no promise at all.",
+    "ar": "العميل كتب يوم الجمعة، والرد جه يوم التلات. كان مؤدب وكامل وصح، وكان متأخر. مفيش عقد بيلزمك ترد في يوم، بس التوقع بيتكوّن من غير عقد. اللي بيرد على شكوى بيرد مش على السؤال بس، بيرد على السؤال اللي تحته: أنا فارق معاكم؟ مدة يومين عمل، مكتوبة وموعود بيها، بتبان أحسن من رد سريع من غير وعد."
+   },
+   "glossary": [
+    "sv.c1.vocab.klagomal",
+    "sv.c1.vocab.artig",
+    "sv.c1.vocab.foersening",
+    "sv.c1.vocab.skriftligen",
+    "sv.c1.vocab.uppfoeljning",
+    "sv.c1.vocab.kundbehallning"
+   ],
+   "questions": [
+    {
+     "question": "När kom svaret?",
+     "options": [
+      "På fredagen",
+      "På tisdagen",
+      "På måndagen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad besvarar man enligt texten med ett svar på ett klagomål?",
+     "options": [
+      "Bara frågan",
+      "Frågan och frågan under den",
+      "Bara fristen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad verkar mer professionellt än ett snabbt svar?",
+     "options": [
+      "Tystnad",
+      "En utlovad frist på två arbetsdagar",
+      "Ett automatiskt svar"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.text.the_reply_that_cost_a_client.audio",
+   "wordCount": 65
+  },
+  {
+   "id": "sv.c1.text.the_law_nobody_read",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Lagen som ingen läste",
+   "body": "Ett parlament antar en text på tvåhundra sidor och ingen har läst den. Det är ingen skandal utan ett arbetsvillkor: ledamöter beslutar om fler förslag än en människa kan granska. Därför avgör utskottsfasen, inte omröstningen. Den som vill organisera en majoritet gör det i utskotten, långt innan allmänheten hör talas om en omröstning.",
+   "translation": {
+    "en": "A parliament passes a text of two hundred pages and nobody has read it. That is not a scandal but a working condition: members decide on more proposals than a person can examine. That is why the committee stage decides, not the vote. Anyone who wants to organise a majority organises it in the committees, long before the public hears of a vote.",
+    "ar": "البرلمان بيوافق على نص من ميتين صفحة ومحدش قراه. ده مش فضيحة، ده شرط شغل: الأعضاء بيقرروا في اقتراحات أكتر من اللي حد يقدر يراجعها. عشان كده مرحلة اللجان هي اللي بتحسم، مش التصويت. واللي عايز يجمع أغلبية بيجمعها في اللجان، قبل ما الجمهور يسمع عن تصويت خالص."
+   },
+   "glossary": [
+    "sv.c1.vocab.parlament",
+    "sv.c1.vocab.aendring",
+    "sv.c1.vocab.majoritet",
+    "sv.c1.vocab.koalition",
+    "sv.c1.vocab.lagstiftning"
+   ],
+   "questions": [
+    {
+     "question": "Varför läser ingen hela texten?",
+     "options": [
+      "I protest",
+      "Eftersom det finns för många förslag",
+      "Eftersom texten är hemlig"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad avgör enligt texten egentligen?",
+     "options": [
+      "Omröstningen",
+      "Utskottsfasen",
+      "Pressen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Var organiserar man en majoritet?",
+     "options": [
+      "I utskotten",
+      "I valrörelsen",
+      "I medierna"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.text.the_law_nobody_read.audio",
+   "wordCount": 53
+  },
+  {
+   "id": "sv.c1.text.the_study_that_changed_its_mind",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Studien som ändrade sig",
+   "body": "Först het det att ett glas vin om dagen var nyttigt. Sedan het det att det inte var nyttigt. Båda studierna var gedigna, bara urvalet var ett annat. Den som läser fyndet och hoppar över metoden läser tidningen, inte vetenskapen. Frågan är därför sällan vad en studie visar, utan för vem den visar det och hur länge.",
+   "translation": {
+    "en": "First it was said that a glass of wine a day was healthy. Then it was said that it was not healthy. Both studies were sound, only the sample was a different one. Whoever reads the finding and skips the method is reading the newspaper, not the science. The question is therefore rarely what a study shows, but for whom it shows it and for how long.",
+    "ar": "في الأول قالوا كباية نبيت في اليوم صحية. بعدين قالوا مش صحية. الدراستين كانوا سليمين، بس العينة كانت مختلفة. اللي بيقرا النتيجة وينط العينة والمنهج بيقرا الجورنال مش العلم. عشان كده السؤال نادرًا ما بيكون الدراسة بتقول إيه، السؤال بتقولها لمين ولكام يوم."
+   },
+   "glossary": [
+    "sv.c1.vocab.urval",
+    "sv.c1.vocab.metod",
+    "sv.c1.vocab.foerekomst",
+    "sv.c1.vocab.evidensbaserad"
+   ],
+   "questions": [
+    {
+     "question": "Vad skilde mellan de två studierna?",
+     "options": [
+      "Språket",
+      "Urvalet",
+      "Tidskriften"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad läser man enligt texten om man hoppar över metoden?",
+     "options": [
+      "Vetenskapen",
+      "Tidningen",
+      "Statistiken"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vilken fråga ställer texten i centrum?",
+     "options": [
+      "Vad en studie visar",
+      "För vem och hur länge den visar det",
+      "Vem som betalat den"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.text.the_study_that_changed_its_mind.audio",
+   "wordCount": 57
+  }
+ ],
  "writingPrompts": [
   {
    "id": "sv.c1.write.u01",
@@ -18432,7 +18749,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.01",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "____ av data bekräftar hypotesen.",
@@ -18443,7 +18760,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.02",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "I min ____ undersöker jag användningen av dialekter.",
@@ -18454,7 +18771,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.03",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "____ presenterar de viktigaste fynden.",
@@ -18465,7 +18782,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.04",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "Källan hänvisas till i en ____ och finns med i bibliografin.",
@@ -18476,7 +18793,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.05",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "Antagandet är rimligt, men ____ är tvetydiga.",
@@ -18487,7 +18804,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.06",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "En ____ utvärdering av data är därför nödvändig.",
@@ -18498,7 +18815,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.07",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "____ gick igenom sakkunniggranskningen och kom tillbaka med en errata.",
@@ -18509,7 +18826,7 @@
   },
   {
    "id": "sv.c1.u01.cloze.08",
-   "lessonId": "sv.c1.u01.l07",
+   "lessonId": "sv.c1.u01.l08",
    "unitId": "sv.c1.u01",
    "type": "cloze",
    "prompt": "____ och handledaren diskuterade betygsutdraget och bilagan.",
@@ -18564,7 +18881,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.01",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Den som har ett ____ kan inte rättfärdiga det.",
@@ -18575,7 +18892,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.02",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ utan ansvar får konsekvenser.",
@@ -18586,7 +18903,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.03",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Filosofen beskriver ett ____ dilemma.",
@@ -18597,7 +18914,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.04",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ och säkerhet står i spänning: varje inskränkning måste vara proportionerlig.",
@@ -18608,7 +18925,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.05",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "Övervakning är påträngande om staten inte kan ____ den.",
@@ -18619,7 +18936,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.06",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ tolererar inskränkningar bara så länge myndigheterna är transparenta.",
@@ -18630,7 +18947,7 @@
   },
   {
    "id": "sv.c1.u02.cloze.07",
-   "lessonId": "sv.c1.u02.l07",
+   "lessonId": "sv.c1.u02.l08",
    "unitId": "sv.c1.u02",
    "type": "cloze",
    "prompt": "____ är omstridd, men kompromissen är oundviklig.",
@@ -18685,7 +19002,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.01",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Vi måste ____ innan tidsfristen går ut.",
@@ -18696,7 +19013,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.02",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Vi kommer att ____ era önskemål.",
@@ -18707,7 +19024,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.03",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Efter långa ____ hittade vi en kompromiss.",
@@ -18718,7 +19035,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.04",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Budet skickade iväg försändelsen sent och förseningen är ____.",
@@ -18729,7 +19046,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.05",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Vi ____ felet och erbjuder en ersättningsvara som kompensation.",
@@ -18740,7 +19057,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.06",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "____ är bindande, därför måste vi betala straffavgiften.",
@@ -18751,7 +19068,7 @@
   },
   {
    "id": "sv.c1.u03.cloze.07",
-   "lessonId": "sv.c1.u03.l07",
+   "lessonId": "sv.c1.u03.l08",
    "unitId": "sv.c1.u03",
    "type": "cloze",
    "prompt": "Vänligen klargör avvikelsen i ____ skriftligen.",
@@ -18806,7 +19123,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.01",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ sa att majoriteten hade förkastat lagen.",
@@ -18817,7 +19134,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.02",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Varje ____ måste underteckna fördraget.",
@@ -18828,7 +19145,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.03",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Koalitionen behöver ____.",
@@ -18839,7 +19156,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.04",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ ratificerade fördraget efter långa förhandlingar.",
@@ -18850,7 +19167,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.05",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Koalitionen har en knapp majoritet och behöver ____.",
@@ -18861,7 +19178,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.06",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "Regeringen tillkännagav ____, men underskottet kvarstår.",
@@ -18872,7 +19189,7 @@
   },
   {
    "id": "sv.c1.u04.cloze.07",
-   "lessonId": "sv.c1.u04.l07",
+   "lessonId": "sv.c1.u04.l08",
    "unitId": "sv.c1.u04",
    "type": "cloze",
    "prompt": "____ antogs enhälligt och genomfördes snabbt.",
@@ -18927,7 +19244,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.01",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "____ var tydligen för litet.",
@@ -18938,7 +19255,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.02",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "Detta är ____ inte den enda orsaken.",
@@ -18949,7 +19266,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.03",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "Den kliniska prövningen mätte dosen och registrerade varje ____.",
@@ -18960,7 +19277,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.04",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "____ med en kronisk infektion fick ett vaccin.",
@@ -18971,7 +19288,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.05",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "Resultaten är lovande men obestämda; ____ måste replikeras.",
@@ -18982,7 +19299,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.06",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "En stillasittande livsstil och dålig näring ökar ____ för fetma.",
@@ -18993,7 +19310,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.07",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "Förebyggande och screening sänker ____ av sjukdomen.",
@@ -19004,7 +19321,7 @@
   },
   {
    "id": "sv.c1.u05.cloze.08",
-   "lessonId": "sv.c1.u05.l07",
+   "lessonId": "sv.c1.u05.l08",
    "unitId": "sv.c1.u05",
    "type": "cloze",
    "prompt": "Epidemiologi studerar ____ och triage avgör vem som behandlas först.",
@@ -19799,6 +20116,61 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
+   "prompt": "Abstraktet som ingen läser: När citeras en studie oftare?",
+   "answer": "När abstraktet är kort",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u12.exam.02",
+   "lessonId": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Priset för att titta: Hur motiveras övervakning oftast enligt texten?",
+   "answer": "Som skydd, statistik eller bekvämlighet",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u12.exam.03",
+   "lessonId": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Svaret som kostade en kund: När kom svaret?",
+   "answer": "På tisdagen",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u12.exam.04",
+   "lessonId": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Lagen som ingen läste: Varför läser ingen hela texten?",
+   "answer": "Eftersom det finns för många förslag",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u12.exam.05",
+   "lessonId": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Studien som ändrade sig: Vad skilde mellan de två studierna?",
+   "answer": "Urvalet",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u12.exam.06",
+   "lessonId": "sv.c1.u12.l02",
+   "unitId": "sv.c1.u12",
+   "type": "fill_blank",
    "prompt": "Hypotesen ___ av analysen. (bekräfta, passive)",
    "answer": "bekräftas",
    "base": "bekräfta",
@@ -19806,7 +20178,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.02",
+   "id": "sv.c1.u12.exam.07",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19817,7 +20189,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.03",
+   "id": "sv.c1.u12.exam.08",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19828,7 +20200,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.04",
+   "id": "sv.c1.u12.exam.09",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19839,7 +20211,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.05",
+   "id": "sv.c1.u12.exam.10",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19850,7 +20222,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.06",
+   "id": "sv.c1.u12.exam.11",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19861,7 +20233,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.07",
+   "id": "sv.c1.u12.exam.12",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19872,7 +20244,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.08",
+   "id": "sv.c1.u12.exam.13",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19883,7 +20255,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.09",
+   "id": "sv.c1.u12.exam.14",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19894,7 +20266,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.10",
+   "id": "sv.c1.u12.exam.15",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19905,7 +20277,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.11",
+   "id": "sv.c1.u12.exam.16",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19916,7 +20288,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.12",
+   "id": "sv.c1.u12.exam.17",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
@@ -19927,67 +20299,12 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u12.exam.13",
-   "lessonId": "sv.c1.u12.l02",
-   "unitId": "sv.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: متماسك",
-   "answer": "sammanhängande",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.c1.u12.exam.14",
-   "lessonId": "sv.c1.u12.l02",
-   "unitId": "sv.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: حرية",
-   "answer": "frihet",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.c1.u12.exam.15",
-   "lessonId": "sv.c1.u12.l02",
-   "unitId": "sv.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يتحمّل",
-   "answer": "tolerera",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.c1.u12.exam.16",
-   "lessonId": "sv.c1.u12.l02",
-   "unitId": "sv.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: شكوى",
-   "answer": "klagomål",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.c1.u12.exam.17",
-   "lessonId": "sv.c1.u12.l02",
-   "unitId": "sv.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مناقصة",
-   "answer": "upphandling",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "sv.c1.u12.exam.18",
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يرفض",
-   "answer": "förkasta",
+   "prompt": "Skriv det svenska ordet för: مقدمة منطقية",
+   "answer": "premiss",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -19997,8 +20314,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مبدئي",
-   "answer": "preliminär",
+   "prompt": "Skriv det svenska ordet för: موافقة",
+   "answer": "samtycke",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20008,8 +20325,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: علاج",
-   "answer": "behandling",
+   "prompt": "Skriv det svenska ordet för: استرداد فلوس",
+   "answer": "återbetalning",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20019,8 +20336,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: اختراق علمي",
-   "answer": "genombrott",
+   "prompt": "Skriv det svenska ordet för: مسودة",
+   "answer": "utkast",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20030,8 +20347,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: استرجاع",
-   "answer": "tillbakablick",
+   "prompt": "Skriv det svenska ordet för: تضخم",
+   "answer": "inflation",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20041,8 +20358,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: فكرة أساسية",
-   "answer": "utgångspunkt",
+   "prompt": "Skriv det svenska ordet för: تشخيص",
+   "answer": "diagnos",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20052,8 +20369,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: ثنائي اللغة",
-   "answer": "tvåspråkig",
+   "prompt": "Skriv det svenska ordet för: انتشار المرض",
+   "answer": "förekomst",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20063,8 +20380,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يضحك على",
-   "answer": "skratta åt",
+   "prompt": "Skriv det svenska ordet för: مهرجان",
+   "answer": "festival",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20074,8 +20391,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تعبير الوش",
-   "answer": "ansiktsuttryck",
+   "prompt": "Skriv det svenska ordet för: يبدّل اللغة",
+   "answer": "byta språk",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20085,8 +20402,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تنظيم",
-   "answer": "reglering",
+   "prompt": "Skriv det svenska ordet för: مجازي",
+   "answer": "bildlig",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20096,8 +20413,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: فنلندا",
-   "answer": "Finland",
+   "prompt": "Skriv det svenska ordet för: تقييم ائتماني",
+   "answer": "kreditvärdighet",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20107,8 +20424,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: زيّ شعبي",
-   "answer": "folkdräkt",
+   "prompt": "Skriv det svenska ordet för: منطقة",
+   "answer": "region",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20118,8 +20435,8 @@
    "lessonId": "sv.c1.u12.l02",
    "unitId": "sv.c1.u12",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: جدول أعمال",
-   "answer": "dagordning",
+   "prompt": "Skriv det svenska ordet för: فكرة خاطئة",
+   "answer": "missuppfattning",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

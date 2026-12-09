@@ -67,7 +67,8 @@
     "de.c1.u01.l04",
     "de.c1.u01.l05",
     "de.c1.u01.l06",
-    "de.c1.u01.l07"
+    "de.c1.u01.l07",
+    "de.c1.u01.l08"
    ],
    "sharedUnitId": "u.c1.01",
    "exerciseIds": [
@@ -118,7 +119,8 @@
     "de.c1.u02.l04",
     "de.c1.u02.l05",
     "de.c1.u02.l06",
-    "de.c1.u02.l07"
+    "de.c1.u02.l07",
+    "de.c1.u02.l08"
    ],
    "sharedUnitId": "u.c1.02",
    "exerciseIds": [
@@ -169,7 +171,8 @@
     "de.c1.u03.l04",
     "de.c1.u03.l05",
     "de.c1.u03.l06",
-    "de.c1.u03.l07"
+    "de.c1.u03.l07",
+    "de.c1.u03.l08"
    ],
    "sharedUnitId": "u.c1.03",
    "exerciseIds": [
@@ -221,7 +224,8 @@
     "de.c1.u04.l04",
     "de.c1.u04.l05",
     "de.c1.u04.l06",
-    "de.c1.u04.l07"
+    "de.c1.u04.l07",
+    "de.c1.u04.l08"
    ],
    "sharedUnitId": "u.c1.04",
    "exerciseIds": [
@@ -274,7 +278,8 @@
     "de.c1.u05.l04",
     "de.c1.u05.l05",
     "de.c1.u05.l06",
-    "de.c1.u05.l07"
+    "de.c1.u05.l07",
+    "de.c1.u05.l08"
    ],
    "sharedUnitId": "u.c1.05",
    "exerciseIds": [
@@ -840,6 +845,18 @@
    "id": "de.c1.u01.l07",
    "unitId": "de.c1.u01",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Academic language",
+    "ar": "قراءة: اللغة الأكاديمية"
+   },
+   "items": [],
+   "textId": "de.c1.text.the_abstract_nobody_reads"
+  },
+  {
+   "id": "de.c1.u01.l08",
+   "unitId": "de.c1.u01",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -1073,6 +1090,18 @@
    "id": "de.c1.u02.l07",
    "unitId": "de.c1.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Philosophy and ethics",
+    "ar": "قراءة: الفلسفة والأخلاق"
+   },
+   "items": [],
+   "textId": "de.c1.text.the_price_of_watching"
+  },
+  {
+   "id": "de.c1.u02.l08",
+   "unitId": "de.c1.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1305,6 +1334,18 @@
    "id": "de.c1.u03.l07",
    "unitId": "de.c1.u03",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Business language",
+    "ar": "قراءة: لغة البيزنس"
+   },
+   "items": [],
+   "textId": "de.c1.text.the_reply_that_cost_a_client"
+  },
+  {
+   "id": "de.c1.u03.l08",
+   "unitId": "de.c1.u03",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 3 review",
@@ -1541,6 +1582,18 @@
    "id": "de.c1.u04.l07",
    "unitId": "de.c1.u04",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Politics and the EU",
+    "ar": "قراءة: السياسة والاتحاد الأوروبي"
+   },
+   "items": [],
+   "textId": "de.c1.text.the_law_nobody_read"
+  },
+  {
+   "id": "de.c1.u04.l08",
+   "unitId": "de.c1.u04",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -1771,6 +1824,18 @@
    "id": "de.c1.u05.l07",
    "unitId": "de.c1.u05",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science communication",
+    "ar": "قراءة: تبسيط العلوم"
+   },
+   "items": [],
+   "textId": "de.c1.text.the_study_that_changed_its_mind"
+  },
+  {
+   "id": "de.c1.u05.l08",
+   "unitId": "de.c1.u05",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -18266,7 +18331,259 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "de.c1.text.the_abstract_nobody_reads",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Das Abstract, das niemand liest",
+   "body": "Eine Studie wird häufiger zitiert, wenn ihr Abstract kurz ist. Das klingt nach einer Regel für Autoren, ist aber eine Regel für Leser: Wer in dreißig Sekunden nicht versteht, worum es geht, liest nicht weiter. Die Methode, die Stichprobe und der Befund gehören deshalb in den ersten Satz, nicht in die Fußnote. Wer die eigene Arbeit in einem Satz nicht zusammenfassen kann, hat sie noch nicht verstanden.",
+   "translation": {
+    "en": "A study is cited more often when its abstract is short. That sounds like a rule for writers, but it is a rule for readers: anyone who does not understand in thirty seconds what the work is about does not read on. The method, the sample and the finding therefore belong in the first sentence, not in the footnote. Whoever cannot summarise their own work in one sentence has not understood it yet.",
+    "ar": "الدراسة بتتكسر عليها إشارات أكتر لما ملخصها يكون قصير. الكلام ده شكله نصيحة للكاتب، بس هو في الحقيقة قاعدة للقارئ: اللي مش هيفهم في تلاتين ثانية البحث عن إيه مش هيكمّل. عشان كده المنهج والعينة والنتيجة مكانهم الجملة الأولى، مش الهامش. واللي مش قادر يلخص شغله في جملة واحدة يبقى لسه ما فهمهوش."
+   },
+   "glossary": [
+    "de.c1.vocab.abstract",
+    "de.c1.vocab.befund",
+    "de.c1.vocab.fussnote"
+   ],
+   "questions": [
+    {
+     "question": "Wann wird eine Studie häufiger zitiert?",
+     "options": [
+      "Wenn sie lang ist",
+      "Wenn ihr Abstract kurz ist",
+      "Wenn sie viele Fußnoten hat"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was gehört nach Meinung des Textes in den ersten Satz?",
+     "options": [
+      "Die Danksagung",
+      "Die Methode, die Stichprobe und der Befund",
+      "Die Literaturliste"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was zeigt, dass jemand die eigene Arbeit verstanden hat?",
+     "options": [
+      "Ein langer Anhang",
+      "Ein Abstract ohne Fußnoten",
+      "Eine Zusammenfassung in einem Satz"
+     ],
+     "answer": 2
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.c1.text.the_abstract_nobody_reads.audio",
+   "wordCount": 67
+  },
+  {
+   "id": "de.c1.text.the_price_of_watching",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Der Preis des Zuschauens",
+   "body": "Überwachung wird selten offen begründet. Sie kommt als Schutz, als Statistik, als Bequemlichkeit. Der Preis dafür ist nicht die eine Kamera, sondern die Gewöhnung: Was einmal gerechtfertigt wurde, braucht beim zweiten Mal keine Begründung mehr. Wer die Verhältnismäßigkeit prüfen will, muss deshalb jede Maßnahme einzeln prüfen, nicht das Paket, in dem sie verkauft wurde.",
+   "translation": {
+    "en": "Surveillance is rarely justified openly. It arrives as protection, as statistics, as convenience. The price is not the single camera but the habituation: what has been justified once needs no justification the second time. Anyone who wants to test proportionality must therefore test each measure on its own, not the package it was sold in.",
+    "ar": "المراقبة نادرًا ما بتتبرر بشكل صريح. بتيجي على شكل حماية، أو إحصاء، أو راحة. التمن مش الكاميرا الواحدة، التمن هو التعوّد: اللي اتبرر مرة مش محتاج تبرير تاني. فاللي عايز يراجع التناسب لازم يراجع كل إجراء لوحده، مش الحزمة اللي اتباع فيها."
+   },
+   "glossary": [
+    "de.c1.vocab.rechtfertigen",
+    "de.c1.vocab.verhaeltnismaessig",
+    "de.c1.vocab.einwilligung"
+   ],
+   "questions": [
+    {
+     "question": "Wie wird Überwachung laut Text meist begründet?",
+     "options": [
+      "Offen und ehrlich",
+      "Als Schutz, Statistik oder Bequemlichkeit",
+      "Gar nicht"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was ist der eigentliche Preis der Überwachung?",
+     "options": [
+      "Die Kosten der Kameras",
+      "Die Gewöhnung",
+      "Die Statistik"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was empfiehlt der Text?",
+     "options": [
+      "Das ganze Paket prüfen",
+      "Jede Maßnahme einzeln prüfen",
+      "Auf Statistik verzichten"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.c1.text.the_price_of_watching.audio",
+   "wordCount": 54
+  },
+  {
+   "id": "de.c1.text.the_reply_that_cost_a_client",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Die Antwort, die einen Kunden kostete",
+   "body": "Der Kunde schrieb am Freitag, die Antwort kam am Dienstag. Sie war höflich, vollständig und richtig, und sie war zu spät. Kein Vertrag verpflichtet zu einer Antwort innerhalb eines Tages, aber die Erwartung entsteht ohne Vertrag. Wer eine Beschwerde beantwortet, beantwortet nicht nur die Frage, sondern auch die Frage dahinter: Bin ich Ihnen wichtig? Eine Frist von zwei Werktagen, schriftlich zugesagt, wirkt professioneller als eine schnelle Antwort ohne Zusage.",
+   "translation": {
+    "en": "The client wrote on Friday, the reply came on Tuesday. It was courteous, complete and correct, and it was too late. No contract obliges an answer within a day, but the expectation arises without a contract. Whoever answers a complaint answers not only the question but the question underneath it: do I matter to you? A two-working-day deadline, promised in writing, reads as more professional than a quick answer with no promise at all.",
+    "ar": "العميل كتب يوم الجمعة، والرد جه يوم التلات. كان مؤدب وكامل وصح، وكان متأخر. مفيش عقد بيلزمك ترد في يوم، بس التوقع بيتكوّن من غير عقد. اللي بيرد على شكوى بيرد مش على السؤال بس، بيرد على السؤال اللي تحته: أنا فارق معاكم؟ مدة يومين عمل، مكتوبة وموعود بيها، بتبان أحسن من رد سريع من غير وعد."
+   },
+   "glossary": [
+    "de.c1.vocab.beschwerde",
+    "de.c1.vocab.zuvorkommend",
+    "de.c1.vocab.verzoegerung",
+    "de.c1.vocab.schriftlich",
+    "de.c1.vocab.nachfrage",
+    "de.c1.vocab.kundenbindung"
+   ],
+   "questions": [
+    {
+     "question": "Wann kam die Antwort?",
+     "options": [
+      "Am Freitag",
+      "Am Dienstag",
+      "Am Montag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was beantwortet man laut Text mit einer Antwort auf eine Beschwerde?",
+     "options": [
+      "Nur die Frage",
+      "Die Frage und die Frage dahinter",
+      "Nur die Frist"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was wirkt professioneller als eine schnelle Antwort?",
+     "options": [
+      "Schweigen",
+      "Eine zugesagte Frist von zwei Werktagen",
+      "Eine automatische Antwort"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.c1.text.the_reply_that_cost_a_client.audio",
+   "wordCount": 69
+  },
+  {
+   "id": "de.c1.text.the_law_nobody_read",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Das Gesetz, das niemand las",
+   "body": "Ein Parlament verabschiedet einen Text von zweihundert Seiten, und niemand hat ihn gelesen. Das ist kein Skandal, sondern eine Arbeitsbedingung: Abgeordnete entscheiden über mehr Vorlagen, als ein Mensch prüfen kann. Deshalb entscheidet die Ausschussphase, nicht die Abstimmung. Wer eine Mehrheit organisieren will, organisiert sie in den Ausschüssen, lange bevor die Öffentlichkeit von einer Abstimmung erfährt.",
+   "translation": {
+    "en": "A parliament passes a text of two hundred pages and nobody has read it. That is not a scandal but a working condition: members decide on more proposals than a person can examine. That is why the committee stage decides, not the vote. Anyone who wants to organise a majority organises it in the committees, long before the public hears of a vote.",
+    "ar": "البرلمان بيوافق على نص من ميتين صفحة ومحدش قراه. ده مش فضيحة، ده شرط شغل: الأعضاء بيقرروا في اقتراحات أكتر من اللي حد يقدر يراجعها. عشان كده مرحلة اللجان هي اللي بتحسم، مش التصويت. واللي عايز يجمع أغلبية بيجمعها في اللجان، قبل ما الجمهور يسمع عن تصويت خالص."
+   },
+   "glossary": [
+    "de.c1.vocab.parlament",
+    "de.c1.vocab.aenderung",
+    "de.c1.vocab.mehrheit",
+    "de.c1.vocab.koalition",
+    "de.c1.vocab.gesetzgebung"
+   ],
+   "questions": [
+    {
+     "question": "Warum liest niemand den ganzen Text?",
+     "options": [
+      "Aus Protest",
+      "Weil es zu viele Vorlagen gibt",
+      "Weil der Text geheim ist"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was entscheidet laut Text wirklich?",
+     "options": [
+      "Die Abstimmung",
+      "Die Ausschussphase",
+      "Die Presse"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wo organisiert man eine Mehrheit?",
+     "options": [
+      "In den Ausschüssen",
+      "Im Wahlkampf",
+      "In den Medien"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.c1.text.the_law_nobody_read.audio",
+   "wordCount": 55
+  },
+  {
+   "id": "de.c1.text.the_study_that_changed_its_mind",
+   "level": "C1",
+   "kind": "reading",
+   "title": "Die Studie, die ihre Meinung änderte",
+   "body": "Erst hieß es, ein Glas Wein pro Tag sei gesund. Dann hieß es, es sei nicht gesund. Beide Studien waren sauber, nur die Stichprobe war eine andere. Wer den Befund liest und die Methode überspringt, liest die Zeitung, nicht die Wissenschaft. Die Frage ist deshalb selten, was eine Studie zeigt, sondern für wen sie es zeigt und wie lange.",
+   "translation": {
+    "en": "First it was said that a glass of wine a day was healthy. Then it was said that it was not healthy. Both studies were sound, only the sample was a different one. Whoever reads the finding and skips the method is reading the newspaper, not the science. The question is therefore rarely what a study shows, but for whom it shows it and for how long.",
+    "ar": "في الأول قالوا كباية نبيت في اليوم صحية. بعدين قالوا مش صحية. الدراستين كانوا سليمين، بس العينة كانت مختلفة. اللي بيقرا النتيجة وينط العينة والمنهج بيقرا الجورنال مش العلم. عشان كده السؤال نادرًا ما بيكون الدراسة بتقول إيه، السؤال بتقولها لمين ولكام يوم."
+   },
+   "glossary": [
+    "de.c1.vocab.stichprobe",
+    "de.c1.vocab.methode",
+    "de.c1.vocab.verbreitung",
+    "de.c1.vocab.evidenzbasiert"
+   ],
+   "questions": [
+    {
+     "question": "Was war bei beiden Studien anders?",
+     "options": [
+      "Die Sprache",
+      "Die Stichprobe",
+      "Die Zeitschrift"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was liest man laut Text, wenn man die Methode überspringt?",
+     "options": [
+      "Die Wissenschaft",
+      "Die Zeitung",
+      "Die Statistik"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Welche Frage stellt der Text in den Mittelpunkt?",
+     "options": [
+      "Was eine Studie zeigt",
+      "Für wen und wie lange sie es zeigt",
+      "Wer sie bezahlt hat"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.c1.text.the_study_that_changed_its_mind.audio",
+   "wordCount": 59
+  }
+ ],
  "writingPrompts": [
   {
    "id": "de.c1.write.u01",
@@ -18421,7 +18738,7 @@
   },
   {
    "id": "de.c1.u01.cloze.01",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die ____ der Daten bestätigt die Hypothese.",
@@ -18432,7 +18749,7 @@
   },
   {
    "id": "de.c1.u01.cloze.02",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "In meiner ____ untersuche ich den Gebrauch von Dialekten.",
@@ -18443,7 +18760,7 @@
   },
   {
    "id": "de.c1.u01.cloze.03",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die ____ stellt die wichtigsten Befunde dar.",
@@ -18454,7 +18771,7 @@
   },
   {
    "id": "de.c1.u01.cloze.04",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die Methode dieser Studie wird im ____ beschrieben.",
@@ -18465,7 +18782,7 @@
   },
   {
    "id": "de.c1.u01.cloze.05",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die Quelle wird in einer ____ angeführt und in der Bibliografie aufgeführt.",
@@ -18476,7 +18793,7 @@
   },
   {
    "id": "de.c1.u01.cloze.06",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die Annahme ist ____, aber die Befunde sind mehrdeutig.",
@@ -18487,7 +18804,7 @@
   },
   {
    "id": "de.c1.u01.cloze.07",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Eine gründliche Bewertung der Daten ist ____ notwendig.",
@@ -18498,7 +18815,7 @@
   },
   {
    "id": "de.c1.u01.cloze.08",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Die ____ durchlief die Begutachtung und kam mit einem Erratum zurück.",
@@ -18509,7 +18826,7 @@
   },
   {
    "id": "de.c1.u01.cloze.09",
-   "lessonId": "de.c1.u01.l07",
+   "lessonId": "de.c1.u01.l08",
    "unitId": "de.c1.u01",
    "type": "cloze",
    "prompt": "Der ____ und der Betreuer besprachen die Studienleistungen und den Anhang.",
@@ -18564,7 +18881,7 @@
   },
   {
    "id": "de.c1.u02.cloze.01",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "Wer ein ____ hat, kann das nicht rechtfertigen.",
@@ -18575,7 +18892,7 @@
   },
   {
    "id": "de.c1.u02.cloze.02",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "____ ohne Verantwortung hat Folgen.",
@@ -18586,7 +18903,7 @@
   },
   {
    "id": "de.c1.u02.cloze.03",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "Der Philosoph beschreibt ein moralisches ____.",
@@ -18597,7 +18914,7 @@
   },
   {
    "id": "de.c1.u02.cloze.04",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "____ und Sicherheit stehen in Spannung: Jede Einschränkung muss verhältnismäßig sein.",
@@ -18608,7 +18925,7 @@
   },
   {
    "id": "de.c1.u02.cloze.05",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "Überwachung ist übergriffig, wenn der Staat sie nicht ____ kann.",
@@ -18619,7 +18936,7 @@
   },
   {
    "id": "de.c1.u02.cloze.06",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "____ dulden Einschränkungen nur, solange die Behörden transparent bleiben.",
@@ -18630,7 +18947,7 @@
   },
   {
    "id": "de.c1.u02.cloze.07",
-   "lessonId": "de.c1.u02.l07",
+   "lessonId": "de.c1.u02.l08",
    "unitId": "de.c1.u02",
    "type": "cloze",
    "prompt": "Die ____ ist umstritten, aber der Kompromiss ist unvermeidlich.",
@@ -18685,7 +19002,7 @@
   },
   {
    "id": "de.c1.u03.cloze.01",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Wir müssen vor Ablauf der Frist ____.",
@@ -18696,7 +19013,7 @@
   },
   {
    "id": "de.c1.u03.cloze.02",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Wir werden Ihre Wünsche ____.",
@@ -18707,7 +19024,7 @@
   },
   {
    "id": "de.c1.u03.cloze.03",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Nach langen Verhandlungen haben wir einen ____ gefunden.",
@@ -18718,7 +19035,7 @@
   },
   {
    "id": "de.c1.u03.cloze.04",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Der ____ hat die Sendung verspätet versandt, und die Verzögerung ist unannehmbar.",
@@ -18729,7 +19046,7 @@
   },
   {
    "id": "de.c1.u03.cloze.05",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Wir beheben den ____ und bieten als Entschädigung einen Ersatz an.",
@@ -18740,7 +19057,7 @@
   },
   {
    "id": "de.c1.u03.cloze.06",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Die ____ ist verbindlich, deshalb müssen wir die Vertragsstrafe zahlen.",
@@ -18751,7 +19068,7 @@
   },
   {
    "id": "de.c1.u03.cloze.07",
-   "lessonId": "de.c1.u03.l07",
+   "lessonId": "de.c1.u03.l08",
    "unitId": "de.c1.u03",
    "type": "cloze",
    "prompt": "Bitte klären Sie die Unstimmigkeit im ____ schriftlich.",
@@ -18806,7 +19123,7 @@
   },
   {
    "id": "de.c1.u04.cloze.01",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Der ____ sagte, die Mehrheit habe das Gesetz abgelehnt.",
@@ -18817,7 +19134,7 @@
   },
   {
    "id": "de.c1.u04.cloze.02",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Jeder ____ muss den Vertrag unterzeichnen.",
@@ -18828,7 +19145,7 @@
   },
   {
    "id": "de.c1.u04.cloze.03",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Die Koalition braucht die ____.",
@@ -18839,7 +19156,7 @@
   },
   {
    "id": "de.c1.u04.cloze.04",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Das ____ ratifizierte den Vertrag nach langen Verhandlungen.",
@@ -18850,7 +19167,7 @@
   },
   {
    "id": "de.c1.u04.cloze.05",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Die Koalition hat eine knappe Mehrheit und braucht die ____.",
@@ -18861,7 +19178,7 @@
   },
   {
    "id": "de.c1.u04.cloze.06",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Die Regierung kündigte Subventionen an, aber das ____ bleibt.",
@@ -18872,7 +19189,7 @@
   },
   {
    "id": "de.c1.u04.cloze.07",
-   "lessonId": "de.c1.u04.l07",
+   "lessonId": "de.c1.u04.l08",
    "unitId": "de.c1.u04",
    "type": "cloze",
    "prompt": "Die ____ wurde einstimmig angenommen und schnell umgesetzt.",
@@ -18927,7 +19244,7 @@
   },
   {
    "id": "de.c1.u05.cloze.01",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Die ____ war anscheinend zu klein.",
@@ -18938,7 +19255,7 @@
   },
   {
    "id": "de.c1.u05.cloze.02",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Das ist ____ nicht die einzige Ursache.",
@@ -18949,7 +19266,7 @@
   },
   {
    "id": "de.c1.u05.cloze.03",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Die klinische Prüfung maß die ____ und erfasste jede Nebenwirkung.",
@@ -18960,7 +19277,7 @@
   },
   {
    "id": "de.c1.u05.cloze.04",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "____ mit einer chronischen Infektion erhielten einen Impfstoff.",
@@ -18971,7 +19288,7 @@
   },
   {
    "id": "de.c1.u05.cloze.05",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Die Ergebnisse sind vielversprechend, aber nicht eindeutig; die ____ muss wiederholt werden.",
@@ -18982,7 +19299,7 @@
   },
   {
    "id": "de.c1.u05.cloze.06",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Ein sitzender Lebensstil und schlechte Ernährung erhöhen den ____ für Fettleibigkeit.",
@@ -18993,7 +19310,7 @@
   },
   {
    "id": "de.c1.u05.cloze.07",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Vorbeugung und Früherkennung senken die ____ der Krankheit.",
@@ -19004,7 +19321,7 @@
   },
   {
    "id": "de.c1.u05.cloze.08",
-   "lessonId": "de.c1.u05.l07",
+   "lessonId": "de.c1.u05.l08",
    "unitId": "de.c1.u05",
    "type": "cloze",
    "prompt": "Die Epidemiologie untersucht die ____, und die Triage entscheidet, wer zuerst behandelt wird.",
@@ -19799,6 +20116,61 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
+   "prompt": "Das Abstract, das niemand liest: Wann wird eine Studie häufiger zitiert?",
+   "answer": "Wenn ihr Abstract kurz ist",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.c1.u12.exam.02",
+   "lessonId": "de.c1.u12.l02",
+   "unitId": "de.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Der Preis des Zuschauens: Wie wird Überwachung laut Text meist begründet?",
+   "answer": "Als Schutz, Statistik oder Bequemlichkeit",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.c1.u12.exam.03",
+   "lessonId": "de.c1.u12.l02",
+   "unitId": "de.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Die Antwort, die einen Kunden kostete: Wann kam die Antwort?",
+   "answer": "Am Dienstag",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.c1.u12.exam.04",
+   "lessonId": "de.c1.u12.l02",
+   "unitId": "de.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Das Gesetz, das niemand las: Warum liest niemand den ganzen Text?",
+   "answer": "Weil es zu viele Vorlagen gibt",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.c1.u12.exam.05",
+   "lessonId": "de.c1.u12.l02",
+   "unitId": "de.c1.u12",
+   "type": "fill_blank",
+   "prompt": "Die Studie, die ihre Meinung änderte: Was war bei beiden Studien anders?",
+   "answer": "Die Stichprobe",
+   "base": "",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.c1.u12.exam.06",
+   "lessonId": "de.c1.u12.l02",
+   "unitId": "de.c1.u12",
+   "type": "fill_blank",
    "prompt": "Nach der ___ der Studie (veröffentlichen)",
    "answer": "Veröffentlichung",
    "base": "veröffentlichen",
@@ -19806,7 +20178,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.02",
+   "id": "de.c1.u12.exam.07",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19817,7 +20189,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.03",
+   "id": "de.c1.u12.exam.08",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19828,7 +20200,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.04",
+   "id": "de.c1.u12.exam.09",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19839,7 +20211,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.05",
+   "id": "de.c1.u12.exam.10",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19850,7 +20222,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.06",
+   "id": "de.c1.u12.exam.11",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19861,7 +20233,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.07",
+   "id": "de.c1.u12.exam.12",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19872,7 +20244,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.08",
+   "id": "de.c1.u12.exam.13",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19883,7 +20255,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.09",
+   "id": "de.c1.u12.exam.14",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19894,7 +20266,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.10",
+   "id": "de.c1.u12.exam.15",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19905,7 +20277,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.11",
+   "id": "de.c1.u12.exam.16",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19916,7 +20288,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.12",
+   "id": "de.c1.u12.exam.17",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
@@ -19927,67 +20299,12 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.c1.u12.exam.13",
-   "lessonId": "de.c1.u12.l02",
-   "unitId": "de.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: متماسك",
-   "answer": "kohärent",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.c1.u12.exam.14",
-   "lessonId": "de.c1.u12.l02",
-   "unitId": "de.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: حرية",
-   "answer": "Freiheit",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.c1.u12.exam.15",
-   "lessonId": "de.c1.u12.l02",
-   "unitId": "de.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يتحمّل",
-   "answer": "dulden",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.c1.u12.exam.16",
-   "lessonId": "de.c1.u12.l02",
-   "unitId": "de.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: شكوى",
-   "answer": "Beschwerde",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.c1.u12.exam.17",
-   "lessonId": "de.c1.u12.l02",
-   "unitId": "de.c1.u12",
-   "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: مناقصة",
-   "answer": "Ausschreibung",
-   "base": "",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "de.c1.u12.exam.18",
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يرفض",
-   "answer": "ablehnen",
+   "prompt": "Schreibe das deutsche Wort für: مقدمة منطقية",
+   "answer": "Prämisse",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -19997,8 +20314,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: مبدئي",
-   "answer": "vorläufig",
+   "prompt": "Schreibe das deutsche Wort für: موافقة",
+   "answer": "Einwilligung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20008,8 +20325,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: علاج",
-   "answer": "Behandlung",
+   "prompt": "Schreibe das deutsche Wort für: استرداد فلوس",
+   "answer": "Rückerstattung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20019,8 +20336,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: اختراق علمي",
-   "answer": "Durchbruch",
+   "prompt": "Schreibe das deutsche Wort für: مسودة",
+   "answer": "Entwurf",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20030,8 +20347,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: استرجاع",
-   "answer": "Rückblende",
+   "prompt": "Schreibe das deutsche Wort für: تضخم",
+   "answer": "Inflation",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20041,8 +20358,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: فكرة أساسية",
-   "answer": "Ausgangslage",
+   "prompt": "Schreibe das deutsche Wort für: تشخيص",
+   "answer": "Diagnose",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20052,8 +20369,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: ثنائي اللغة",
-   "answer": "zweisprachig",
+   "prompt": "Schreibe das deutsche Wort für: انتشار المرض",
+   "answer": "Verbreitung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20063,8 +20380,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يضحك على",
-   "answer": "auslachen",
+   "prompt": "Schreibe das deutsche Wort für: مهرجان",
+   "answer": "Festival",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20074,8 +20391,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: تعبير الوش",
-   "answer": "Gesichtsausdruck",
+   "prompt": "Schreibe das deutsche Wort für: يبدّل اللغة",
+   "answer": "Sprache wechseln",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20085,8 +20402,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: تنظيم",
-   "answer": "Regulierung",
+   "prompt": "Schreibe das deutsche Wort für: مجازي",
+   "answer": "übertragen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20096,8 +20413,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: فنلندا",
-   "answer": "Finnland",
+   "prompt": "Schreibe das deutsche Wort für: تقييم ائتماني",
+   "answer": "Bonität",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20107,8 +20424,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: زيّ شعبي",
-   "answer": "Tracht",
+   "prompt": "Schreibe das deutsche Wort für: منطقة",
+   "answer": "Region",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20118,8 +20435,8 @@
    "lessonId": "de.c1.u12.l02",
    "unitId": "de.c1.u12",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: جدول أعمال",
-   "answer": "Tagesordnung",
+   "prompt": "Schreibe das deutsche Wort für: فكرة خاطئة",
+   "answer": "Fehlvorstellung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
