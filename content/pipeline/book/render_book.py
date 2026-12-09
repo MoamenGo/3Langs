@@ -254,6 +254,7 @@ WORDS_LABEL = {"de": "WÖRTER", "nl": "WOORDEN", "sv": "ORD"}
 # English, so the kicker carries a localized label instead
 VOCAB_KICKER = {"de": ("WORTLISTE", "WÖRTER"), "nl": ("WOORDENLIJST", "WOORDEN"),
                 "sv": ("ORDLISTA", "ORD")}
+UNIT_WORD = {"de": "EINHEIT", "nl": "EENHEID", "sv": "ENHET"}
 
 
 def bi(text: str) -> str:
@@ -515,7 +516,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     opener = f"""
 <div class="kicker">{e(unit_label)}</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
-<div class="kicker-lat" style="margin-bottom:1mm">UNIT {unit['order']} · {e(unit['theme']['en'])}</div>
+<div class="kicker-lat" style="margin-bottom:1mm">{UNIT_WORD[lang]} {unit['order']} · {e(unit['theme'].get(lang) or unit['theme']['en'])}</div>
 <div class="rule teal"></div>
 <div class="two-col">
   <div>
