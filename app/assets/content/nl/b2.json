@@ -110,7 +110,8 @@
     "nl.b2.gram.u02.ex02",
     "nl.b2.gram.u02.ex03",
     "nl.b2.gram.u02.ex04",
-    "nl.b2.u02.cloze.01"
+    "nl.b2.u02.cloze.01",
+    "nl.b2.u02.cloze.02"
    ],
    "recycleFrom": [
     "nl.b2.u01"
@@ -236,7 +237,8 @@
     "nl.b2.gram.u05.ex03",
     "nl.b2.gram.u05.ex04",
     "nl.b2.u05.cloze.01",
-    "nl.b2.u05.cloze.02"
+    "nl.b2.u05.cloze.02",
+    "nl.b2.u05.cloze.03"
    ],
    "recycleFrom": [
     "nl.b2.u02",
@@ -453,7 +455,8 @@
     "nl.b2.gram.u10.ex03",
     "nl.b2.gram.u10.ex04",
     "nl.b2.u10.cloze.01",
-    "nl.b2.u10.cloze.02"
+    "nl.b2.u10.cloze.02",
+    "nl.b2.u10.cloze.03"
    ],
    "recycleFrom": [
     "nl.b2.u07",
@@ -5105,6 +5108,17 @@
    "lessonId": "nl.b2.u02.l05",
    "unitId": "nl.b2.u02",
    "type": "cloze",
+   "prompt": "De ____ prijzen maken de consumenten ongerust.",
+   "answer": "stijgende",
+   "base": "stijgen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u02.cloze.02",
+   "lessonId": "nl.b2.u02.l05",
+   "unitId": "nl.b2.u02",
+   "type": "cloze",
    "prompt": "De ____ is na de crisis gegroeid.",
    "answer": "economie",
    "base": "economie",
@@ -5292,9 +5306,9 @@
    "lessonId": "nl.b2.u05.l05",
    "unitId": "nl.b2.u05",
    "type": "cloze",
-   "prompt": "Kijk maar, dat is toch een oude ____!",
-   "answer": "traditie",
-   "base": "traditie",
+   "prompt": "Elke samenleving heeft haar eigen ____.",
+   "answer": "waarden",
+   "base": "waarde",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5303,9 +5317,20 @@
    "lessonId": "nl.b2.u05.l05",
    "unitId": "nl.b2.u05",
    "type": "cloze",
-   "prompt": "De jonge ____ is toleranter.",
-   "answer": "generatie",
-   "base": "generatie",
+   "prompt": "Kijk maar, dat is toch een oude ____!",
+   "answer": "traditie",
+   "base": "traditie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.03",
+   "lessonId": "nl.b2.u05.l05",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "De jonge generatie is ____.",
+   "answer": "toleranter",
+   "base": "tolerant",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5662,6 +5687,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "nl.b2.u10.cloze.03",
+   "lessonId": "nl.b2.u10.l05",
+   "unitId": "nl.b2.u10",
+   "type": "cloze",
+   "prompt": "Elke huurder heeft rechten en ____.",
+   "answer": "plichten",
+   "base": "plicht",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "nl.b2.gram.u11.ex01",
    "lessonId": "nl.b2.u11.l03",
    "unitId": "nl.b2.u11",
@@ -5710,9 +5746,9 @@
    "lessonId": "nl.b2.u11.l05",
    "unitId": "nl.b2.u11",
    "type": "cloze",
-   "prompt": "Veel gebruikers zijn ____; bijgevolg slapen ze slecht.",
-   "answer": "verslaafd",
-   "base": "verslaafd",
+   "prompt": "Veel ____ zijn verslaafd; bijgevolg slapen ze slecht.",
+   "answer": "gebruikers",
+   "base": "gebruiker",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

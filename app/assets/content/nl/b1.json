@@ -446,7 +446,8 @@
     "nl.b1.gram.u10.ex02",
     "nl.b1.gram.u10.ex03",
     "nl.b1.gram.u10.ex04",
-    "nl.b1.u10.cloze.01"
+    "nl.b1.u10.cloze.01",
+    "nl.b1.u10.cloze.02"
    ],
    "recycleFrom": [
     "nl.b1.u07",
@@ -1526,9 +1527,9 @@
    },
    "items": [
     "nl.b1.vocab.gevoel",
-    "nl.b1.vocab.gelukkig",
     "nl.b1.vocab.boos",
-    "nl.b1.vocab.jaloers"
+    "nl.b1.vocab.jaloers",
+    "nl.b1.vocab.vertrouwen"
    ]
   },
   {
@@ -1541,7 +1542,6 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.vertrouwen",
     "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
@@ -1592,7 +1592,6 @@
    },
    "items": [
     "nl.b1.vocab.gevoel",
-    "nl.b1.vocab.gelukkig",
     "nl.b1.vocab.boos",
     "nl.b1.vocab.jaloers",
     "nl.b1.vocab.vertrouwen",
@@ -1966,14 +1965,14 @@
     "nl.b1.vocab.verkiezing",
     "nl.b1.vocab.samenleving",
     "nl.b1.vocab.gelijk",
-    "nl.b1.vocab.gelukkig",
-    "nl.b1.vocab.vertrouwen",
-    "nl.b1.vocab.bang_zijn_voor",
-    "nl.b1.vocab.uitvinding",
-    "nl.b1.vocab.gegevens",
-    "nl.b1.vocab.groeiend",
-    "nl.b1.vocab.zowel_als",
-    "nl.b1.vocab.emigreren"
+    "nl.b1.vocab.boos",
+    "nl.b1.vocab.wachten_op",
+    "nl.b1.vocab.dromen_van",
+    "nl.b1.vocab.ontwikkelen",
+    "nl.b1.vocab.robot",
+    "nl.b1.vocab.ontwikkeld",
+    "nl.b1.vocab.noch_noch",
+    "nl.b1.vocab.buitenlander"
    ]
   },
   {
@@ -3224,24 +3223,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.gevoel.audio"
-  },
-  {
-   "id": "nl.b1.vocab.gelukkig",
-   "lemma": "gelukkig",
-   "article": null,
-   "plural": null,
-   "pos": "adjective",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مبسوط، سعيد",
-    "en": "happy"
-   },
-   "conceptId": "c.b1.happy",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.gelukkig.audio"
   },
   {
    "id": "nl.b1.vocab.boos",
@@ -5843,6 +5824,17 @@
    "prompt": "Hoe meer mensen ____, hoe beter.",
    "answer": "stemmen",
    "base": "stemmen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b1.u10.cloze.02",
+   "lessonId": "nl.b1.u10.l05",
+   "unitId": "nl.b1.u10",
+   "type": "cloze",
+   "prompt": "Alle ____ hebben gelijke rechten.",
+   "answer": "burgers",
+   "base": "burger",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

@@ -70,7 +70,9 @@
     "sv.c1.gram.u01.ex02",
     "sv.c1.gram.u01.ex03",
     "sv.c1.gram.u01.ex04",
-    "sv.c1.u01.cloze.01"
+    "sv.c1.u01.cloze.01",
+    "sv.c1.u01.cloze.02",
+    "sv.c1.u01.cloze.03"
    ],
    "recycleFrom": []
   },
@@ -193,7 +195,9 @@
     "sv.c1.gram.u04.ex02",
     "sv.c1.gram.u04.ex03",
     "sv.c1.gram.u04.ex04",
-    "sv.c1.u04.cloze.01"
+    "sv.c1.u04.cloze.01",
+    "sv.c1.u04.cloze.02",
+    "sv.c1.u04.cloze.03"
    ],
    "recycleFrom": [
     "sv.c1.u01",
@@ -279,7 +283,8 @@
     "sv.c1.gram.u06.ex03",
     "sv.c1.gram.u06.ex04",
     "sv.c1.u06.cloze.01",
-    "sv.c1.u06.cloze.02"
+    "sv.c1.u06.cloze.02",
+    "sv.c1.u06.cloze.03"
    ],
    "recycleFrom": [
     "sv.c1.u03",
@@ -408,7 +413,8 @@
     "sv.c1.gram.u09.ex02",
     "sv.c1.gram.u09.ex03",
     "sv.c1.gram.u09.ex04",
-    "sv.c1.u09.cloze.01"
+    "sv.c1.u09.cloze.01",
+    "sv.c1.u09.cloze.02"
    ],
    "recycleFrom": [
     "sv.c1.u06",
@@ -495,7 +501,8 @@
     "sv.c1.gram.u11.ex03",
     "sv.c1.gram.u11.ex04",
     "sv.c1.u11.cloze.01",
-    "sv.c1.u11.cloze.02"
+    "sv.c1.u11.cloze.02",
+    "sv.c1.u11.cloze.03"
    ],
    "recycleFrom": [
     "sv.c1.u08",
@@ -4547,9 +4554,31 @@
    "lessonId": "sv.c1.u01.l05",
    "unitId": "sv.c1.u01",
    "type": "cloze",
+   "prompt": "____ av data bekräftar hypotesen.",
+   "answer": "Analysen",
+   "base": "analys",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u01.cloze.02",
+   "lessonId": "sv.c1.u01.l05",
+   "unitId": "sv.c1.u01",
+   "type": "cloze",
    "prompt": "I min ____ undersöker jag användningen av dialekter.",
    "answer": "uppsats",
    "base": "uppsats",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u01.cloze.03",
+   "lessonId": "sv.c1.u01.l05",
+   "unitId": "sv.c1.u01",
+   "type": "cloze",
+   "prompt": "____ presenterar de viktigaste fynden.",
+   "answer": "Sammanfattningen",
+   "base": "sammanfattning",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -4624,9 +4653,9 @@
    "lessonId": "sv.c1.u02.l05",
    "unitId": "sv.c1.u02",
    "type": "cloze",
-   "prompt": "Filosofen beskriver ett moraliskt ____.",
-   "answer": "dilemma",
-   "base": "dilemma",
+   "prompt": "Filosofen beskriver ett ____ dilemma.",
+   "answer": "moraliskt",
+   "base": "moralisk",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -4701,9 +4730,9 @@
    "lessonId": "sv.c1.u03.l05",
    "unitId": "sv.c1.u03",
    "type": "cloze",
-   "prompt": "Efter långa förhandlingar hittade vi en ____.",
-   "answer": "kompromiss",
-   "base": "kompromiss",
+   "prompt": "Efter långa ____ hittade vi en kompromiss.",
+   "answer": "förhandlingar",
+   "base": "förhandling",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -4756,9 +4785,31 @@
    "lessonId": "sv.c1.u04.l05",
    "unitId": "sv.c1.u04",
    "type": "cloze",
+   "prompt": "____ sa att majoriteten hade förkastat lagen.",
+   "answer": "Talespersonen",
+   "base": "talesperson",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u04.cloze.02",
+   "lessonId": "sv.c1.u04.l05",
+   "unitId": "sv.c1.u04",
+   "type": "cloze",
    "prompt": "Varje ____ måste underteckna fördraget.",
    "answer": "medlemsstat",
    "base": "medlemsstat",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u04.cloze.03",
+   "lessonId": "sv.c1.u04.l05",
+   "unitId": "sv.c1.u04",
+   "type": "cloze",
+   "prompt": "Koalitionen behöver ____.",
+   "answer": "oppositionen",
+   "base": "opposition",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -4811,9 +4862,9 @@
    "lessonId": "sv.c1.u05.l05",
    "unitId": "sv.c1.u05",
    "type": "cloze",
-   "prompt": "Urvalet var ____ för litet.",
-   "answer": "tydligen",
-   "base": "tydligen",
+   "prompt": "____ var tydligen för litet.",
+   "answer": "Urvalet",
+   "base": "urval",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -4891,6 +4942,17 @@
    "prompt": "Spänningen stiger från ____ till scen.",
    "answer": "scen",
    "base": "scen",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u06.cloze.03",
+   "lessonId": "sv.c1.u06.l05",
+   "unitId": "sv.c1.u06",
+   "type": "cloze",
+   "prompt": "____ är inte huvudpersonen.",
+   "answer": "Berättaren",
+   "base": "berättare",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5086,6 +5148,17 @@
    "lessonId": "sv.c1.u09.l05",
    "unitId": "sv.c1.u09",
    "type": "cloze",
+   "prompt": "Besluten som fattas av ____ måste vara transparenta.",
+   "answer": "algoritmen",
+   "base": "algoritm",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u09.cloze.02",
+   "lessonId": "sv.c1.u09.l05",
+   "unitId": "sv.c1.u09",
+   "type": "cloze",
    "prompt": "____ måste regleras.",
    "answer": "Artificiell intelligens",
    "base": "artificiell intelligens",
@@ -5226,6 +5299,17 @@
   },
   {
    "id": "sv.c1.u11.cloze.02",
+   "lessonId": "sv.c1.u11.l05",
+   "unitId": "sv.c1.u11",
+   "type": "cloze",
+   "prompt": "Den här ____ illustrerar problemet.",
+   "answer": "bilden",
+   "base": "bild",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u11.cloze.03",
    "lessonId": "sv.c1.u11.l05",
    "unitId": "sv.c1.u11",
    "type": "cloze",

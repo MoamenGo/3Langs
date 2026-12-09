@@ -109,7 +109,10 @@
     "sv.b2.gram.u02.ex01",
     "sv.b2.gram.u02.ex02",
     "sv.b2.gram.u02.ex03",
-    "sv.b2.gram.u02.ex04"
+    "sv.b2.gram.u02.ex04",
+    "sv.b2.u02.cloze.01",
+    "sv.b2.u02.cloze.02",
+    "sv.b2.u02.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u01"
@@ -150,7 +153,8 @@
     "sv.b2.gram.u03.ex03",
     "sv.b2.gram.u03.ex04",
     "sv.b2.u03.cloze.01",
-    "sv.b2.u03.cloze.02"
+    "sv.b2.u03.cloze.02",
+    "sv.b2.u03.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u01",
@@ -191,7 +195,8 @@
     "sv.b2.gram.u04.ex02",
     "sv.b2.gram.u04.ex03",
     "sv.b2.gram.u04.ex04",
-    "sv.b2.u04.cloze.01"
+    "sv.b2.u04.cloze.01",
+    "sv.b2.u04.cloze.02"
    ],
    "recycleFrom": [
     "sv.b2.u01",
@@ -234,7 +239,8 @@
     "sv.b2.gram.u05.ex03",
     "sv.b2.gram.u05.ex04",
     "sv.b2.u05.cloze.01",
-    "sv.b2.u05.cloze.02"
+    "sv.b2.u05.cloze.02",
+    "sv.b2.u05.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u02",
@@ -321,7 +327,8 @@
     "sv.b2.gram.u07.ex03",
     "sv.b2.gram.u07.ex04",
     "sv.b2.u07.cloze.01",
-    "sv.b2.u07.cloze.02"
+    "sv.b2.u07.cloze.02",
+    "sv.b2.u07.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u04",
@@ -363,7 +370,8 @@
     "sv.b2.gram.u08.ex02",
     "sv.b2.gram.u08.ex03",
     "sv.b2.gram.u08.ex04",
-    "sv.b2.u08.cloze.01"
+    "sv.b2.u08.cloze.01",
+    "sv.b2.u08.cloze.02"
    ],
    "recycleFrom": [
     "sv.b2.u05",
@@ -406,7 +414,8 @@
     "sv.b2.gram.u09.ex03",
     "sv.b2.gram.u09.ex04",
     "sv.b2.u09.cloze.01",
-    "sv.b2.u09.cloze.02"
+    "sv.b2.u09.cloze.02",
+    "sv.b2.u09.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u06",
@@ -449,7 +458,8 @@
     "sv.b2.gram.u10.ex03",
     "sv.b2.gram.u10.ex04",
     "sv.b2.u10.cloze.01",
-    "sv.b2.u10.cloze.02"
+    "sv.b2.u10.cloze.02",
+    "sv.b2.u10.cloze.03"
    ],
    "recycleFrom": [
     "sv.b2.u07",
@@ -5109,6 +5119,39 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.b2.u02.cloze.01",
+   "lessonId": "sv.b2.u02.l05",
+   "unitId": "sv.b2.u02",
+   "type": "cloze",
+   "prompt": "De ____ priserna oroar konsumenterna.",
+   "answer": "stigande",
+   "base": "stiga",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u02.cloze.02",
+   "lessonId": "sv.b2.u02.l05",
+   "unitId": "sv.b2.u02",
+   "type": "cloze",
+   "prompt": "____ växte efter krisen.",
+   "answer": "Ekonomin",
+   "base": "ekonomi",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u02.cloze.03",
+   "lessonId": "sv.b2.u02.l05",
+   "unitId": "sv.b2.u02",
+   "type": "cloze",
+   "prompt": "Tyskland ____ många bilar.",
+   "answer": "exporterar",
+   "base": "exportera",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.b2.gram.u03.ex01",
    "lessonId": "sv.b2.u03.l03",
    "unitId": "sv.b2.u03",
@@ -5168,9 +5211,20 @@
    "lessonId": "sv.b2.u03.l05",
    "unitId": "sv.b2.u03",
    "type": "cloze",
-   "prompt": "Forskaren arbetar i ett ____.",
-   "answer": "laboratorium",
-   "base": "laboratorium",
+   "prompt": "____ har ännu inte bevisats.",
+   "answer": "Teorin",
+   "base": "teori",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u03.cloze.03",
+   "lessonId": "sv.b2.u03.l05",
+   "unitId": "sv.b2.u03",
+   "type": "cloze",
+   "prompt": "____ arbetar i ett laboratorium.",
+   "answer": "Forskaren",
+   "base": "forskare",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5230,6 +5284,17 @@
    "license": "CC BY-SA 4.0"
   },
   {
+   "id": "sv.b2.u04.cloze.02",
+   "lessonId": "sv.b2.u04.l05",
+   "unitId": "sv.b2.u04",
+   "type": "cloze",
+   "prompt": "____ nyheter sprids snabbt.",
+   "answer": "Falska",
+   "base": "falsk",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
    "id": "sv.b2.gram.u05.ex01",
    "lessonId": "sv.b2.u05.l03",
    "unitId": "sv.b2.u05",
@@ -5278,6 +5343,17 @@
    "lessonId": "sv.b2.u05.l05",
    "unitId": "sv.b2.u05",
    "type": "cloze",
+   "prompt": "Varje samhälle har sina egna ____.",
+   "answer": "värden",
+   "base": "värde",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u05.cloze.02",
+   "lessonId": "sv.b2.u05.l05",
+   "unitId": "sv.b2.u05",
+   "type": "cloze",
    "prompt": "Titta, det är ju en gammal ____!",
    "answer": "tradition",
    "base": "tradition",
@@ -5285,7 +5361,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.b2.u05.cloze.02",
+   "id": "sv.b2.u05.cloze.03",
    "lessonId": "sv.b2.u05.l05",
    "unitId": "sv.b2.u05",
    "type": "cloze",
@@ -5344,9 +5420,9 @@
    "lessonId": "sv.b2.u06.l05",
    "unitId": "sv.b2.u06",
    "type": "cloze",
-   "prompt": "Till dess kommer vi att ha minskat vår ____.",
-   "answer": "förbrukning",
-   "base": "förbrukning",
+   "prompt": "Till dess kommer vi att ha ____ vår förbrukning.",
+   "answer": "minskat",
+   "base": "minska",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5421,6 +5497,17 @@
    "lessonId": "sv.b2.u07.l05",
    "unitId": "sv.b2.u07",
    "type": "cloze",
+   "prompt": "Han måste vara mycket ____.",
+   "answer": "stressad",
+   "base": "stress",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u07.cloze.02",
+   "lessonId": "sv.b2.u07.l05",
+   "unitId": "sv.b2.u07",
+   "type": "cloze",
    "prompt": "Terapi kan hjälpa mot ____.",
    "answer": "ångest",
    "base": "ångest",
@@ -5428,7 +5515,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.b2.u07.cloze.02",
+   "id": "sv.b2.u07.cloze.03",
    "lessonId": "sv.b2.u07.l05",
    "unitId": "sv.b2.u07",
    "type": "cloze",
@@ -5487,9 +5574,20 @@
    "lessonId": "sv.b2.u08.l05",
    "unitId": "sv.b2.u08",
    "type": "cloze",
-   "prompt": "Under förra århundradet var det ett långt ____.",
-   "answer": "krig",
-   "base": "krig",
+   "prompt": "Under förra ____ var det ett långt krig.",
+   "answer": "århundradet",
+   "base": "århundrade",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u08.cloze.02",
+   "lessonId": "sv.b2.u08.l05",
+   "unitId": "sv.b2.u08",
+   "type": "cloze",
+   "prompt": "Efter revolutionen var ____ borta.",
+   "answer": "kungen",
+   "base": "kung",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5542,14 +5640,25 @@
    "lessonId": "sv.b2.u09.l05",
    "unitId": "sv.b2.u09",
    "type": "cloze",
-   "prompt": "Dikten beskriver en ledsen ____.",
-   "answer": "karaktär",
-   "base": "karaktär",
+   "prompt": "____ publicerade sin första roman förra året.",
+   "answer": "Författaren",
+   "base": "författare",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
   {
    "id": "sv.b2.u09.cloze.02",
+   "lessonId": "sv.b2.u09.l05",
+   "unitId": "sv.b2.u09",
+   "type": "cloze",
+   "prompt": "____ beskriver en ledsen karaktär.",
+   "answer": "Dikten",
+   "base": "dikt",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u09.cloze.03",
    "lessonId": "sv.b2.u09.l05",
    "unitId": "sv.b2.u09",
    "type": "cloze",
@@ -5622,6 +5731,17 @@
    "prompt": "Till följd av oväsendet lämnade jag in ett ____.",
    "answer": "klagomål",
    "base": "klagomål",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u10.cloze.03",
+   "lessonId": "sv.b2.u10.l05",
+   "unitId": "sv.b2.u10",
+   "type": "cloze",
+   "prompt": "Varje hyresgäst har rättigheter och ____.",
+   "answer": "skyldigheter",
+   "base": "skyldighet",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

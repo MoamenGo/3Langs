@@ -105,6 +105,30 @@ grow_old | v | to grow old | يكبر في السن | altern | oud worden | åld
 settle_down | v | to settle down | يستقر | sich niederlassen | zich vestigen | slå sig ner
 semester | n | semester | ترم دراسي | das Semester, Semester | het semester, semesters | en termin, terminer
 library | n | library | مكتبة | die Bibliothek, Bibliotheken | de bibliotheek, bibliotheken | ett bibliotek, bibliotek
+primary_school | n | primary school | ابتدائي | die Grundschule, Grundschulen | de basisschool, basisscholen | grundskolan, grundskolorna
+secondary_school | n | secondary school | ثانوي | die Realschule, Realschulen | de middelbare school, middelbare scholen | högstadiet, högstadierna
+playground | n | playground | ملعب أطفال | der Spielplatz, Spielplätze | de speeltuin, speeltuinen | lekplatsen, lekplatserna
+toy | n | toy | لعبة | das Spielzeug, Spielzeuge | het speelgoed, speelgoederen | leksaken, leksakerna
+youth | n | youth | شباب | die Jugend | de jeugd | ungdomen
+relatives | n | relatives | الأقارب | die Verwandtschaft | de verwanten | släktingarna
+grandparents | n | grandparents | الجدود | die Großeltern | de grootouders | morföräldrarna
+country_life | n | life in the countryside | حياة الريف | das Landleben | het platteland | livet på landet
+city_life | n | city life | حياة المدينة | das Stadtleben | het stadsleven | livet i staden
+strict | adj | strict | صارم | streng | streng | sträng
+patient | adj | patient | صبور | geduldig | geduldig | tålmodig
+brave | adj | brave | شجاع | mutig | moedig | modig
+outgoing | adj | outgoing | اجتماعي | kontaktfreudig | extravert | utåtriktad
+stubborn | adj | stubborn | عنيد | stur | koppig | envis
+generous | adj | generous | كريم | großzügig | vrijgevig | generös
+loyal | adj | loyal | مخلص | treu | loyaal | lojal
+sense_of_humour | n | sense of humour | دمه خفيف | der Humor | het gevoel voor humor | humor
+calm_down | v | to calm down | يهدى | sich beruhigen | kalmeren | lugna sig
+shame | n | shame | كسوف | die Scham | de schaamte | skammen
+courage | n | courage | شجاعة | der Mut | de moed | modet
+kindness | n | kindness | طيبة | die Freundlichkeit | de vriendelijkheid | vänligheten
+attitude | n | attitude | موقف | die Haltung, Haltungen | de houding, houdingen | inställningen
+character | n | character | طبع | der Charakter, Charaktere | het karakter, karakters | karaktären
+habit | n | habit | عادة شخصية | die Gewohnheit, Gewohnheiten | de gewoonte, gewoonten | vanan, vanorna
 """,
         "sentences": """
 I was born in Cairo in 1998. | اتولدت في القاهرة سنة 1998. | Ich bin 1998 in Kairo geboren. | Ik ben in 1998 in Caïro geboren. | Jag föddes i Kairo 1998.
@@ -266,6 +290,19 @@ gift | n | gift | هدية | das Geschenk, Geschenke | het cadeau, cadeaus | en 
 surprise | n | surprise | مفاجأة | die Überraschung, Überraschungen | de verrassing, verrassingen | en överraskning, överraskningar
 celebrate | v | to celebrate | يحتفل | feiern | vieren | fira
 meet_up | v | to meet up | يتجمعوا | sich treffen | afspreken | träffas
+make_up | v | to make up | يتصالح | sich versöhnen | het goedmaken | försonas
+get_along | v | to get along | يتفاهم | sich verstehen | het goed kunnen vinden | komma överens
+fall_in_love | v | to fall in love | يحب | sich verlieben | verliefd worden | bli kär
+break_up | v | to break up | ينفصل | sich trennen | uit elkaar gaan | göra slut
+keep_in_touch | v | to keep in touch | يفضل على تواصل | in Kontakt bleiben | contact houden | hålla kontakt
+lonely | adj | lonely | لوحده | einsam | eenzaam | ensam
+introduce_v | v | to introduce | يعرّف | vorstellen | voorstellen | presentera
+circle_of_friends | n | circle of friends | شلة | die Clique, Cliquen | het vriendengroepje, vriendengroepjes | kompisgänget, kompisgängen
+distance_n | n | distance | مسافة | die Entfernung, Entfernungen | de afstand, afstanden | avståndet, avstånden
+gift_for | n | favour | خدمة | der Gefallen, Gefallen | de gunst, gunsten | tjänsten, tjänsterna
+care_v | v | to care about someone | يهتم | sich kümmern | om iemand geven | bry sig om
+miss_someone | v | to miss someone | يوحشك حد | vermissen | missen | sakna
+neighbourly | adj | friendly with the neighbours | على وفاق مع الجيران | nachbarschaftlich | bevriend met de buren | vän med grannarna
 """,
         "sentences": """
 I met my friend at a party. | قابلت صاحبي في حفلة. | Ich habe meinen Freund auf einer Party getroffen. | Ik heb mijn vriend op een feest ontmoet. | Jag träffade min vän på en fest.
@@ -308,6 +345,39 @@ The phone call was short; she promised to text me later. | المكالمة كا
           "ضماير المفعول بتيجي بعد الفعل: Kan du hjälpa mig? (ممكن تساعدني؟) Jag träffade honom på en fest.\n\nأفعال كتير ليها جزء صغير عليه الضغط: bjuda in (يعزم)، komma ihåg (يفتكر)، tycka om (يحب/يعجبه). والجزء ده بييجي على طول بعد الفعل: Vi bjuder in grannarna. Vi bjuder in dem.\n\ntycka om = يحب شخص أو حاجة: Jag tycker om henne (بحبها/هي عاجباني)."),
  "exercises": [("Kan du hjälpa ___? (me)", "mig", "jag"), ("Vi bjuder ___ grannarna.", "in", "bjuda in"),
                ("Jag kommer ___ vår första semester.", "ihåg", "komma ihåg"), ("Jag tycker ___ henne.", "om", "tycka om")]},
+        },
+        "text": {
+            "slug": 'my_best_friend',
+            "title": {
+                'de': 'Mein bester Freund',
+                'nl': 'Mijn beste vriend',
+                'sv': 'Min bästa vän',
+            },
+            "body": {
+                'de': 'Mein bester Freund heißt Karim. Wir kennen uns seit der Schule, und wir haben uns damals im Bus kennengelernt. Karim ist ruhig, aber er hat einen guten Humor. Wir streiten uns manchmal, meistens über Fußball, aber wir versöhnen uns am nächsten Tag wieder. Als er zwei Jahre in Deutschland gearbeitet hat, haben wir jeden Sonntag telefoniert, damit wir in Kontakt bleiben. Er ist der einzige Mensch, dem ich alles erzähle. Wenn ich ein Problem habe, ruft er mich abends an und fragt: Hast du Zeit? Dann sitzen wir in einem Café und reden bis Mitternacht.',
+                'nl': "Mijn beste vriend heet Karim. We kennen elkaar sinds school en we hebben elkaar toen in de bus leren kennen. Karim is rustig, maar hij heeft een goed gevoel voor humor. Soms maken we ruzie, meestal over voetbal, maar de volgende dag maken we het weer goed. Toen hij twee jaar in Duitsland werkte, belden we elke zondag, zodat we contact hielden. Hij is de enige mens aan wie ik alles vertel. Als ik een probleem heb, belt hij me 's avonds op en vraagt: Heb je tijd? Dan zitten we in een café en praten tot middernacht.",
+                'sv': 'Min bästa vän heter Karim. Vi har känt varandra sedan skolan och vi lärde känna varandra på bussen då. Karim är lugn men han har en bra humor. Ibland grälar vi, oftast om fotboll, men nästa dag försonas vi igen. När han arbetade två år i Tyskland ringde vi varje söndag så att vi höll kontakt. Han är den enda människa som jag berättar allt för. När jag har ett problem ringer han mig på kvällen och frågar: Har du tid? Då sitter vi på ett café och pratar till midnatt.',
+            },
+            "en": 'My best friend is called Karim. We have known each other since school, and we met on the bus back then. Karim is quiet, but he has a good sense of humour. We argue sometimes, mostly about football, but the next day we make up again. When he worked in Germany for two years, we phoned every Sunday so that we kept in touch. He is the only person I tell everything to. When I have a problem, he calls me in the evening and asks: Do you have time? Then we sit in a café and talk until midnight.',
+            "ar": 'أقرب صاحبي اسمه كريم. إحنا نعرف بعض من أيام المدرسة، واتعرفنا وقتها في الأتوبيس. كريم هادي، بس دمه خفيف. ساعات بنتخانق، أغلب الوقت على الكورة، بس تاني يوم بنتصالح. لما اشتغل سنتين في ألمانيا كنا بنتكلم كل يوم حد، عشان نفضل على تواصل. هو الإنسان الوحيد اللي بحكيله كل حاجة. لما يكون عندي مشكلة بيکلمني بالليل ويسألني: عندك وقت؟ وقتها بنقعد في كافيه ونتكلم لحد نص الليل.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('Wo haben sich die beiden kennengelernt?', ['In der Schule', 'Im Bus', 'In Deutschland'], 1),
+                    ('Worüber streiten sie meistens?', ['Über Geld', 'Über Fußball', 'Über die Arbeit'], 1),
+                    ('Wie oft haben sie telefoniert, als Karim in Deutschland war?', ['Jeden Tag', 'Jeden Sonntag', 'Nie'], 1),
+                ],
+                'nl': [
+                    ('Waar hebben ze elkaar leren kennen?', ['Op school', 'In de bus', 'In Duitsland'], 1),
+                    ('Waar maken ze meestal ruzie over?', ['Over geld', 'Over voetbal', 'Over werk'], 1),
+                    ('Hoe vaak belden ze toen Karim in Duitsland was?', ['Elke dag', 'Elke zondag', 'Nooit'], 1),
+                ],
+                'sv': [
+                    ('Var lärde de känna varandra?', ['I skolan', 'På bussen', 'I Tyskland'], 1),
+                    ('Vad grälar de oftast om?', ['Om pengar', 'Om fotboll', 'Om jobbet'], 1),
+                    ('Hur ofta ringde de när Karim var i Tyskland?', ['Varje dag', 'Varje söndag', 'Aldrig'], 1),
+                ],
+            },
         },
     },
     {
@@ -939,6 +1009,38 @@ itinerary | n | itinerary | برنامج الرحلة | das Reiseprogramm, Reise
 tourist_office | n | tourist office | مكتب سياحة | die Touristeninformation, Touristeninformationen | de toeristeninfo | en turistbyrå, turistbyråer
 missing_luggage | n | missing luggage | شنطة ضايعة | das verlorene Gepäck | de vermiste bagage | försvunnet bagage
 miss_flight | v | to miss a flight | يفوتك الطيارة | den Flug verpassen | het vliegtuig missen | missa flyget
+doorbell | n | doorbell | جرس الباب | die Türklingel, Türklingeln | de deurbel, deurbellen | dörrklockan, dörrklockorna
+postcode | n | postcode | الرمز البريدي | die Postleitzahl, Postleitzahlen | de postcode, postcodes | postnumret, postnumren
+waiting_list | n | waiting list | قائمة انتظار | die Warteliste, Wartelisten | de wachtlijst, wachtlijsten | väntelistan, väntelistorna
+stamp_n | n | stamp (post) | طابع بريد | die Briefmarke, Briefmarken | de postzegel, postzegels | frimärket, frimärkena
+envelope | n | envelope | ظرف | der Briefumschlag, Briefumschläge | de envelop, enveloppen | kuvertet, kuverten
+parcel | n | parcel | طرد | das Paket, Pakete | het pakket, pakketten | paketet, paketen
+mouse_pc | n | computer mouse | ماوس | die Maus, Mäuse | de muis, muizen | musen, mössen
+plug | n | plug | فيشة | der Stecker, Stecker | de stekker, stekkers | kontakten, kontakterna
+remote_control | n | remote control | ريموت | die Fernbedienung, Fernbedienungen | de afstandsbediening, afstandsbedieningen | fjärrkontrollen, fjärrkontrollerna
+iron_n | n | iron | مكواة | das Bügeleisen, Bügeleisen | het strijkijzer, strijkijzers | strykjärnet, strykjärnen
+kettle | n | kettle | كاتيل | der Wasserkocher, Wasserkocher | de waterkoker, waterkokers | vattenkokaren, vattenkokarna
+toaster | n | toaster | توستر | der Toaster, Toaster | de broodrooster, broodroosters | brödrosten, brödrostarna
+freezer | n | freezer | فريزر | der Gefrierschrank, Gefrierschränke | de vriezer, vriezers | frysen, frysarna
+dishwasher | n | dishwasher | غسالة أطباق | der Geschirrspüler, Geschirrspüler | de vaatwasser, vaatwassers | diskmaskinen, diskmaskinerna
+tap_n | n | tap | حنفية | der Wasserhahn, Wasserhähne | de kraan, kranen | kranen, kranarna
+sink | n | sink | حوض | das Spülbecken, Spülbecken | de gootsteen, gootstenen | diskhon, diskhona
+hanger | n | hanger | علاقة هدوم | der Bügel, Bügel | de kleerhanger, kleerhangers | galgen, galgarna
+drawer | n | drawer | درج | die Schublade, Schubladen | de la, laden | lådan, lådorna
+broom | n | broom | مقشة | der Besen, Besen | de bezem, bezems | kvasten, kvastarna
+bucket | n | bucket | سطل | der Eimer, Eimer | de emmer, emmers | hinken, hinkarna
+ladder | n | ladder | سلم | die Leiter, Leitern | de ladder, ladders | stegen, stegarna
+nail | n | nail (metal) | مسمار | der Nagel, Nägel | de spijker, spijkers | spiken, spikarna
+hammer | n | hammer | شاكوش | der Hammer, Hämmer | de hamer, hamers | hammaren, hammarna
+screwdriver | n | screwdriver | مفك | der Schraubenzieher, Schraubenzieher | de schroevendraaier, schroevendraaiers | skruvmejseln, skruvmejslarna
+toolbox | n | toolbox | شنطة عِدد | der Werkzeugkasten, Werkzeugkästen | de gereedschapskist, gereedschapskisten | verktygslådan, verktygslådorna
+tape_n | n | tape | شريط لاصق | das Klebeband, Klebebänder | het plakband, plakbanden | tejpen, tejperna
+glue | n | glue | صمغ | der Kleber, Kleber | de lijm, lijmen | limmet, limmen
+rope | n | rope | حبل | das Seil, Seile | het touw, touwen | repet, repen
+door_handle | n | door handle | أكرة الباب | die Türklinke, Türklinken | de deurklink, deurklinken | dörrhandtaget, dörrhandtagen
+attic | n | attic | سطح | der Dachboden, Dachböden | de zolder, zolders | vinden, vindarna
+balcony_rail | n | balcony rail | سور البلكونة | das Geländer, Geländer | de balustrade, balustrades | räcket, räcken
+doormat | n | doormat | دواسة | die Fußmatte, Fußmatten | de deurmat, deurmatten | dörrmattan, dörrmattorna
 """,
         "sentences": """
 We booked a hotel by the sea. | حجزنا فندق على البحر. | Wir haben ein Hotel am Meer gebucht. | We hebben een hotel aan zee geboekt. | Vi bokade ett hotell vid havet.
@@ -979,6 +1081,39 @@ My missing luggage is still at the airport, and the trip abroad starts tomorrow.
           "الملكية: زوّد ‎-s للمالك من غير فاصلة: min systers pass (باسبور أختي)، Sveriges huvudstad (عاصمة السويد). والحاجة المملوكة من غير أداة: Annas väska.\n\nunder = خلال: under semestern (خلال الإجازة). وبتعني كمان «تحت» للمكان.\n\nالجو بـ det: Det regnar (بتمطر). Det är soligt. Det snöar (بتتلج). Vädret var fint."),
  "exercises": [("Min ___ pass ligger i väskan. (syster)", "systers", "syster"), ("___ semestern var vädret fint. (during)", "Under", "under"),
                ("I bergen ___ det mycket. (regna, past)", "regnade", "regna"), ("___ regnar i dag.", "Det", "det")]},
+        },
+        "text": {
+            "slug": 'my_flat',
+            "title": {
+                'de': 'Meine Wohnung und das Wetter',
+                'nl': 'Mijn woning en het weer',
+                'sv': 'Min lägenhet och vädret',
+            },
+            "body": {
+                'de': 'Ich wohne seit drei Jahren in einer kleinen Wohnung im dritten Stock. Die Wohnung hat zwei Zimmer, eine Küche und einen Balkon. Im Winter ist es hier kalt, und die Heizung funktioniert nicht immer. Letzte Woche war ein Handwerker da: Das Wasser lief aus dem Wasserhahn, und der Abfluss war voll. Jetzt ist alles wieder in Ordnung. Im Sommer ist es sehr heiß, und wir schlafen oft auf dem Balkon. Das Wetter ändert sich schnell: Am Morgen scheint die Sonne, und am Abend gibt es ein Gewitter. Deshalb habe ich immer einen Regenschirm neben der Tür.',
+                'nl': "Ik woon sinds drie jaar in een klein appartement op de derde verdieping. Het appartement heeft twee kamers, een keuken en een balkon. In de winter is het hier koud en de verwarming werkt niet altijd. Vorige week kwam er een monteur: het water liep uit de kraan en de afvoer zat vol. Nu is alles weer in orde. In de zomer is het heel heet en we slapen vaak op het balkon. Het weer verandert snel: 's ochtends schijnt de zon en 's avonds is er onweer. Daarom heb ik altijd een paraplu naast de deur.",
+                'sv': 'Jag har bott i en liten lägenhet på tredje våningen i tre år. Lägenheten har två rum, ett kök och en balkong. På vintern är det kallt här och värmen fungerar inte alltid. Förra veckan kom en hantverkare: vattnet rann ur kranen och avloppet var fullt. Nu är allt i ordning igen. På sommaren är det mycket varmt och vi sover ofta på balkongen. Vädret ändras snabbt: på morgonen skiner solen och på kvällen blir det åska. Därför har jag alltid ett paraply vid dörren.',
+            },
+            "en": 'I have lived in a small flat on the third floor for three years. The flat has two rooms, a kitchen and a balcony. In winter it is cold here, and the heating does not always work. Last week a repairman came: water was running from the tap and the drain was full. Now everything is in order again. In summer it is very hot, and we often sleep on the balcony. The weather changes quickly: in the morning the sun shines, and in the evening there is a thunderstorm. That is why I always keep an umbrella next to the door.',
+            "ar": 'ساكن من تلات سنين في شقة صغيرة في الدور التالت. الشقة فيها أوضتين ومطبخ وبلكونة. في الشتا الدنيا برد، والتدفئة مش شغالة على طول. الأسبوع اللي فات جه سباك: المية كانت بتنقط من الحنفية، والحوض كان مسدود. دلوقتي كل حاجة اتظبطت. في الصيف الحر شديد، وساعات بننام على البلكونة. الجو بيتغير بسرعة: الصبح الشمس طالعة، وبالليل بتبقى في عاصفة رعدية. عشان كده دايمًا عندي شمسية جنب الباب.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('In welchem Stock wohnt der Erzähler?', ['Im ersten', 'Im dritten', 'Im fünften'], 1),
+                    ('Was war letzte Woche kaputt?', ['Die Heizung und die Tür', 'Der Wasserhahn und der Abfluss', 'Das Fenster'], 1),
+                    ('Warum hat er immer einen Regenschirm?', ['Weil es oft regnet', 'Weil das Wetter schnell wechselt', 'Weil er ihn verloren hat'], 1),
+                ],
+                'nl': [
+                    ('Op welke verdieping woont de verteller?', ['Op de eerste', 'Op de derde', 'Op de vijfde'], 1),
+                    ('Wat was er vorige week kapot?', ['De verwarming en de deur', 'De kraan en de afvoer', 'Het raam'], 1),
+                    ('Waarom heeft hij altijd een paraplu?', ['Omdat het vaak regent', 'Omdat het weer snel verandert', 'Omdat hij hem kwijt was'], 1),
+                ],
+                'sv': [
+                    ('På vilken våning bor berättaren?', ['På första', 'På tredje', 'På femte'], 1),
+                    ('Vad var trasigt förra veckan?', ['Värmen och dörren', 'Kranen och avloppet', 'Fönstret'], 1),
+                    ('Varför har han alltid ett paraply?', ['För att det regnar ofta', 'För att vädret ändras snabbt', 'För att han tappade det'], 1),
+                ],
+            },
         },
     },
     {
@@ -1067,6 +1202,31 @@ weight | n | weight | وزن | das Gewicht, Gewichte | het gewicht, gewichten | 
 gram | n | gram | جرام | das Gramm, Gramm | de gram, grammen | grammet
 litre | n | litre | لتر | der Liter, Liter | de liter, liters | litern
 packet | n | packet | كيس | die Packung, Packungen | het pakje, pakjes | paketet, paketen
+barbecue | n | barbecue | شوي | das Grillfest, Grillfeste | de barbecue, barbecues | grillfesten, grillfesterna
+picnic | n | picnic | فسحة أكل | das Picknick, Picknicks | de picknick, picknicks | picknicken, picknickarna
+buffet | n | buffet | بوفيه | das Büfett, Büfetts | het buffet, buffetten | buffén, bufféerna
+table_reservation | n | table reservation | حجز طرابيزة | die Tischreservierung, Tischreservierungen | de tafelreservering, tafelreserveringen | bordsbokningen, bordsbokningarna
+takeaway | n | takeaway | تيك أواي | das Essen zum Mitnehmen | het afhaaleten | maten att ta med
+delivery_service | n | delivery service | خدمة توصيل | der Lieferservice, Lieferservices | de bezorgdienst, bezorgdiensten | leveranstjänsten
+snack | n | snack | سناكس | der Imbiss, Imbisse | de snack, snacks | mellanmålet, mellanmålen
+canteen | n | canteen | كافيتيريا | die Kantine, Kantinen | de kantine, kantines | kantinen, kaninerna
+tap_water | n | tap water | مية حنفية | das Leitungswasser | het kraanwater | kranvattnet
+soft_drink | n | soft drink | مشروب غازي | das Erfrischungsgetränk, Erfrischungsgetränke | de frisdrank, frisdranken | läskedrycken
+herbs | n | herbs | أعشاب | die Kräuter | de kruiden | örterna
+mix | v | to mix | يخلط | mischen | mengen | blanda
+pour | v | to pour | يصب | gießen | schenken | hälla
+weigh | v | to weigh | يوزن | wiegen | wegen | väga
+season_v | v | to season | يتبل | würzen | kruiden | krydda
+sieve | n | sieve | مصفاة | das Sieb, Siebe | de zeef, zeven | silet, silen
+whisk | n | whisk | مضرب بيض | der Schneebesen, Schneebesen | de garde, gardes | vispen, visparna
+ladle | n | ladle | مغرفة | die Kelle, Kellen | de pollepel, pollepels | slev, slevar
+frying_pan_lid | n | lid | غطا | der Deckel, Deckel | het deksel, deksels | locket, locken
+flavour | n | flavour | طعم ونكهة | der Geschmack | de smaak | smaken
+aroma | n | smell of food | ريحة | der Geruch, Gerüche | de geur, geuren | doften, dofterna
+meal_together | n | shared meal | أكل مع بعض | das gemeinsame Essen | de gezamenlijke maaltijd | den gemensamma måltiden
+food_waste | n | food waste | أكل مهدور | die Lebensmittelverschwendung | de voedselverspilling | matsvinnet
+market_day | n | market day | يوم السوق | der Markttag, Markttage | de marktdag, marktdagen | marknadsdagen, marknadsdagarna
+fresh_bread | n | fresh bread | عيش طازة | das frische Brot | het verse brood | det färska brödet
 """,
         "sentences": """
 The soup tastes very good. | الشوربة طعمها حلو أوي. | Die Suppe schmeckt sehr gut. | De soep smaakt heel lekker. | Soppan smakar mycket gott.
@@ -1107,6 +1267,39 @@ I bought a packet of lentils, a litre of milk and some organic vegetables. | ا�
           "smaka = طعمه: Soppan smakar gott (الشوربة طعمها حلو). Hur smakar det? لاحظ gott (شكل ett من god).\n\nnågot = حاجة، ingenting / inget = ولا حاجة، någon = حد، ingen = ولا حد: Jag vill inte ha något. Det finns ingen här (مفيش حد هنا).\n\nالصفة بعد något بتاخد ‎-t: något sött (حاجة حلوة)، något gott."),
  "exercises": [("Soppan ___ mycket gott.", "smakar", "smaka"), ("Vill du ha något ___? (söt)", "sött", "söt"),
                ("Jag skär de ___ grönsakerna. (färsk)", "färska", "färsk"), ("Det finns ___ här. (no one)", "ingen", "ingen")]},
+        },
+        "text": {
+            "slug": 'cooking_at_home',
+            "title": {
+                'de': 'Kochen für die Familie',
+                'nl': 'Koken voor de familie',
+                'sv': 'Att laga mat åt familjen',
+            },
+            "body": {
+                'de': 'Am Freitag koche ich für die ganze Familie. Ich kaufe auf dem Markt frische Zutaten: Tomaten, Zwiebeln, Knoblauch und ein Kilo Lammfleisch. Zu Hause wasche ich das Gemüse, schneide es klein und stelle den Topf auf den Herd. Das Fleisch muss zwei Stunden kochen, damit es weich wird. Meine Mutter sagt immer: Zu viel Salz verdirbt das Essen. Also würze ich vorsichtig und probiere oft. Zum Schluss kommt Reis dazu, und auf den Tisch stelle ich auch Joghurt und Fladenbrot. Alle essen viel, und mein kleiner Bruder nimmt die Reste mit nach Hause.',
+                'nl': 'Op vrijdag kook ik voor de hele familie. Ik koop verse ingrediënten op de markt: tomaten, uien, knoflook en een kilo lamsvlees. Thuis was ik de groenten, snijd ze klein en zet de pan op het vuur. Het vlees moet twee uur koken zodat het zacht wordt. Mijn moeder zegt altijd: te veel zout bederft het eten. Dus kruid ik voorzichtig en ik proef vaak. Op het einde komt er rijst bij, en op tafel zet ik ook yoghurt en platbrood. Iedereen eet veel, en mijn kleine broer neemt de restjes mee naar huis.',
+                'sv': 'På fredagen lagar jag mat åt hela familjen. Jag köper färska ingredienser på marknaden: tomater, lök, vitlök och ett kilo lammkött. Hemma tvättar jag grönsakerna, hackar dem och sätter grytan på spisen. Köttet måste koka i två timmar för att bli mört. Min mamma säger alltid: för mycket salt förstör maten. Så jag kryddar försiktigt och smakar ofta. Till slut kommer riset till, och på bordet ställer jag också yoghurt och tunnbröd. Alla äter mycket, och min lillebror tar med resterna hem.',
+            },
+            "en": 'On Friday I cook for the whole family. I buy fresh ingredients at the market: tomatoes, onions, garlic and a kilo of lamb. At home I wash the vegetables, chop them small and put the pot on the stove. The meat has to cook for two hours so that it gets soft. My mother always says: too much salt spoils the food. So I season carefully and taste often. At the end the rice goes in, and I also put yoghurt and flatbread on the table. Everyone eats a lot, and my little brother takes the leftovers home.',
+            "ar": 'يوم الجمعة بطبخ للعيلة كلها. بشتري مكوّنات طازة من السوق: طماطم وبصل وتوم وكيلو لحمة ضاني. في البيت بغسل الخضار وأقطعه صغير وبحط الحلة على البوتاجاز. اللحمة محتاجة تتسلق ساعتين عشان تبقى طرية. أمي دايمًا بتقول: الملح الزيادة بيخرب الأكل. فبتبّل بحرص وبَدُوق كتير. في الآخر بيضاف الرز، وبحط كمان زبادي وعيش بلدي على السفرة. كلهم بياكلوا كتير، وأخويا الصغير بياخد البواقي معاه البيت.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('Wann kocht der Erzähler?', ['Am Montag', 'Am Freitag', 'Am Sonntag'], 1),
+                    ('Wie lange muss das Fleisch kochen?', ['Eine halbe Stunde', 'Zwei Stunden', 'Fünf Stunden'], 1),
+                    ('Was sagt die Mutter über Salz?', ['Es macht das Essen besser', 'Zu viel Salz verdirbt das Essen', 'Salz ist teuer'], 1),
+                ],
+                'nl': [
+                    ('Wanneer kookt de verteller?', ['Op maandag', 'Op vrijdag', 'Op zondag'], 1),
+                    ('Hoe lang moet het vlees koken?', ['Een half uur', 'Twee uur', 'Vijf uur'], 1),
+                    ('Wat zegt de moeder over zout?', ['Het maakt het eten beter', 'Te veel zout bederft het eten', 'Zout is duur'], 1),
+                ],
+                'sv': [
+                    ('När lagar berättaren mat?', ['På måndagen', 'På fredagen', 'På söndagen'], 1),
+                    ('Hur länge måste köttet koka?', ['En halvtimme', 'Två timmar', 'Fem timmar'], 1),
+                    ('Vad säger mamman om salt?', ['Det gör maten bättre', 'För mycket salt förstör maten', 'Salt är dyrt'], 1),
+                ],
+            },
         },
     },
     {
@@ -1204,6 +1397,23 @@ identity_check | n | identity check | تحقيق شخصية | die Identitätspr�
 power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakterna
 inheritance | n | inheritance | ميراث | das Erbe | de erfenis, erfenissen | arvet
 notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarierna
+community | n | community | مجتمع محلي | die Gemeinde, Gemeinden | de gemeenschap, gemeenschappen | samfundet, samfunden
+rights | n | rights | حقوق | die Rechte | de rechten | rättigheterna
+charity | n | charity | جمعية خيرية | die Wohltätigkeit | het goede doel | välgörenheten
+volunteer | n | volunteer | متطوع | der Freiwillige, Freiwilligen | de vrijwilliger, vrijwilligers | frivilliga, frivilliga
+public | adj | public | عام | öffentlich | openbaar | offentlig
+private | adj | private | خاص | privat | privé | privat
+security | n | security | أمن | die Sicherheit | de veiligheid | säkerheten
+safety | n | safety | سلامة | die Sicherheit am Arbeitsplatz | de veiligheid op het werk | säkerheten på jobbet
+plastic | n | plastic | بلاستيك | der Kunststoff, Kunststoffe | het plastic | plasten
+waste_n | n | waste | هدر | der Abfall | het afval | avfallet
+website | n | website | موقع | die Webseite, Webseiten | de website, websites | webbplatsen, webbplatserna
+link_n | n | link | لينك | der Link, Links | de link, links | länken, länkarna
+online | adj | online | أونلاين | online | online | online
+foreign | adj | foreign | أجنبي | ausländisch | buitenlands | utländsk
+currency | n | currency | عملة | die Währung, Währungen | de munteenheid, munteenheden | valutan, valutorna
+exchange_rate | n | exchange rate | سعر الصرف | der Wechselkurs, Wechselkurse | de wisselkoers, wisselkoersen | växelkursen, växelkurserna
+tour_guide | n | tour guide | مرشد سياحي | der Reiseleiter, Reiseleiter | de gids, gidsen | reseledaren, reseledarna
 """,
         "sentences": """
 Please fill in the form. | من فضلك املا الاستمارة. | Bitte füllen Sie das Formular aus. | Vult u alstublieft het formulier in. | Var snäll och fyll i blanketten.
@@ -1243,6 +1453,39 @@ You must submit the documents before the deadline and keep the acknowledgement o
           "السؤال غير المباشر أيوه/لأ بـ om: Kan ni säga mig om myndigheten är öppen? (ممكن تقولي لو المصلحة فاتحة؟) ومع أدوات السؤال خليها: Jag vet inte var jag måste vänta. وinte بتيجي قبل الفعل.\n\nالمبني للمجهول: زوّد ‎-s للفعل: Blanketten skrivs under här (الاستمارة بتتمضي هنا). Det talas svenska här (هنا بيتكلموا سويدي).\n\nالطلب المؤدب: Var snäll och fyll i blanketten (لو سمحت املا الاستمارة)."),
  "exercises": [("Kan ni säga mig ___ kontoret är öppet? (whether)", "om", "om"), ("Blanketten ___ under här. (skriva, passive)", "skrivs", "skriva"),
                ("Jag vet inte ___ jag måste vänta. (where)", "var", "var"), ("Var snäll och ___ i blanketten. (fylla)", "fyll", "fylla")]},
+        },
+        "text": {
+            "slug": 'at_the_office',
+            "title": {
+                'de': 'Ein Tag beim Amt',
+                'nl': 'Een dag bij de instantie',
+                'sv': 'En dag hos myndigheten',
+            },
+            "body": {
+                'de': 'Am Montag bin ich früh zum Amt gegangen, weil ich einen neuen Ausweis brauchte. Vor der Tür stand eine lange Schlange. Ich habe eine Wartenummer gezogen und im Wartezimmer eine halbe Stunde gewartet. Die Beamtin war freundlich, aber sie hat gesagt: Sie brauchen noch eine Kopie und ein Foto. Zum Glück hatte ich alles dabei. Ich habe das Formular ausgefüllt, unterschrieben und die Gebühr bezahlt. Die Bearbeitung dauert zwei Wochen. Wenn der Bescheid kommt, muss ich ihn abholen und gut aufbewahren, denn ohne diesen Nachweis kann ich nichts anderes beantragen.',
+                'nl': 'Op maandag ben ik vroeg naar de instantie gegaan omdat ik een nieuwe identiteitskaart nodig had. Voor de deur stond een lange rij. Ik nam een wachtnummer en wachtte een half uur in de wachtkamer. De ambtenaar was vriendelijk, maar ze zei: u hebt nog een kopie en een foto nodig. Gelukkig had ik alles bij me. Ik heb het formulier ingevuld, ondertekend en de administratiekosten betaald. De verwerking duurt twee weken. Als de beschikking komt, moet ik die ophalen en goed bewaren, want zonder dat bewijs kan ik niets anders aanvragen.',
+                'sv': 'På måndagen gick jag tidigt till myndigheten eftersom jag behövde ett nytt id-kort. Framför dörren stod en lång kö. Jag tog en könumer och väntade en halvtimme i väntrummet. Tjänstemannen var vänlig men hon sa: du behöver en kopia och ett foto till. Lyckligtvis hade jag allt med mig. Jag fyllde i blanketten, skrev under och betalade avgiften. Handläggningen tar två veckor. När beslutet kommer måste jag hämta det och förvara det väl, för utan det beviset kan jag inte ansöka om något annat.',
+            },
+            "en": 'On Monday I went to the authority early because I needed a new identity card. There was a long queue in front of the door. I took a waiting number and waited half an hour in the waiting room. The official was friendly, but she said: you still need a copy and a photo. Luckily I had everything with me. I filled in the form, signed it and paid the fee. Processing takes two weeks. When the decision comes, I have to collect it and keep it safe, because without that proof I cannot apply for anything else.',
+            "ar": 'يوم الاتنين رحت المصلحة بدري عشان كنت محتاج بطاقة هوية جديدة. كان في طابور طويل قدام الباب. خدت رقم انتظار واستنيت نص ساعة في قاعة الانتظار. الموظفة كانت لطيفة، بس قالت لي: لسه محتاج صورة ونسخة. لحسن الحظ كان معايا كل حاجة. ملايت الاستمارة ووقّعتها ودفعت الرسوم. المعالجة بتاخد أسبوعين. لما القرار يجي لازم أستلمه وأحفظه كويس، لأن من غير الإثبات ده مش هقدر أقدم على أي حاجة تانية.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('Warum ist der Erzähler zum Amt gegangen?', ['Für einen neuen Ausweis', 'Für einen Termin beim Arzt', 'Für eine Wohnung'], 0),
+                    ('Wie lange hat er gewartet?', ['Zehn Minuten', 'Eine halbe Stunde', 'Zwei Stunden'], 1),
+                    ('Wie lange dauert die Bearbeitung?', ['Zwei Tage', 'Zwei Wochen', 'Zwei Monate'], 1),
+                ],
+                'nl': [
+                    ('Waarom ging de verteller naar de instantie?', ['Voor een nieuwe identiteitskaart', 'Voor een doktersafspraak', 'Voor een woning'], 0),
+                    ('Hoe lang heeft hij gewacht?', ['Tien minuten', 'Een half uur', 'Twee uur'], 1),
+                    ('Hoe lang duurt de verwerking?', ['Twee dagen', 'Twee weken', 'Twee maanden'], 1),
+                ],
+                'sv': [
+                    ('Varför gick berättaren till myndigheten?', ['För ett nytt id-kort', 'För en läkartid', 'För en bostad'], 0),
+                    ('Hur länge väntade han?', ['Tio minuter', 'En halvtimme', 'Två timmar'], 1),
+                    ('Hur länge tar handläggningen?', ['Två dagar', 'Två veckor', 'Två månader'], 1),
+                ],
+            },
         },
     },
     {
@@ -1425,6 +1668,57 @@ fare | n | fare | تذكرة مواصلات | der Fahrpreis, Fahrpreise | de rit
 platform_train | n | platform | رصيف القطر | der Bahnsteig, Bahnsteige | het perron, perrons | perrongen, perrongerna
 timetable | n | timetable | جدول مواعيد | der Fahrplan, Fahrpläne | de dienstregeling, dienstregelingen | tidtabellen, tidtabellerna
 compensation | n | compensation | تعويض | die Entschädigung, Entschädigungen | de compensatie, compensaties | ersättningen, ersättningarna
+believe | v | to believe | يعتقد | glauben | geloven | tro
+doubt | n | doubt | شك | der Zweifel, Zweifel | de twijfel, twijfels | tvivlet, tvivlen
+wish_v | v | to wish | يتمنى | sich wünschen | wensen | önska
+prefer | v | to prefer | يفضّل | bevorzugen | verkiezen | föredra
+seem | v | to seem | يبان | scheinen | lijken | verka
+possible | adj | possible | ممكن | möglich | mogelijk | möjlig
+impossible | adj | impossible | مستحيل | unmöglich | onmogelijk | omöjlig
+necessary | adj | necessary | ضروري | nötig | nodig | nödvändig
+useful | adj | useful | مفيد | nützlich | nuttig | användbar
+useless | adj | useless | مش مفيد | nutzlos | nutteloos | onyttig
+strange | adj | strange | غريب | seltsam | vreemd | konstig
+unusual | adj | unusual | مش عادي | ungewöhnlich | ongewoon | ovanlig
+obvious | adj | obvious | واضح | offensichtlich | duidelijk | uppenbar
+complicated | adj | complicated | معقد | kompliziert | ingewikkeld | komplicerad
+suddenly | adv | suddenly | فجأة | plötzlich | plotseling | plötsligt
+finally | adv | finally | في الآخر | endlich | eindelijk | äntligen
+meanwhile | adv | meanwhile | في نفس الوقت | inzwischen | ondertussen | under tiden
+luckily | adv | luckily | لحسن الحظ | zum Glück | gelukkig | lyckligtvis
+unfortunately | adv | unfortunately | للأسف | leider | helaas | tyvärr
+instead | adv | instead | بدل كده | stattdessen | in plaats daarvan | i stället
+actually | adv | actually | في الحقيقة | eigentlich | eigenlijk | egentligen
+especially | adv | especially | خصوصا | besonders | vooral | särskilt
+however | adv | however | بس | jedoch | echter | dock
+therefore | adv | therefore | عشان كده | deshalb | daarom | därför
+excited | adj | excited | متحمس | aufgeregt | opgewonden | upphetsad
+disappointed | adj | disappointed | مخذول | enttäuscht | teleurgesteld | besviken
+surprised | adj | surprised | متفاجئ | überrascht | verrast | förvånad
+worried | adj | worried | قلقان | besorgt | bezorgd | orolig
+relieved | adj | relieved | مرتاح | erleichtert | opgelucht | lättad
+confused | adj | confused | مشوش | verwirrt | in de war | förvirrad
+annoyed | adj | annoyed | متضايق | verärgert | geïrriteerd | irriterad
+proud_of | adj | proud of | فخور بـ | stolz auf | trots op | stolt över
+reason | n | reason | سبب | der Grund, Gründe | de reden, redenen | orsaken, orsakerna
+cause | n | cause | سبب رئيسي | die Ursache, Ursachen | de oorzaak, oorzaken | orsaken
+effect | n | effect | تأثير | die Wirkung, Wirkungen | het effect, effecten | effekten, effekterna
+difference | n | difference | فرق | der Unterschied, Unterschiede | het verschil, verschillen | skillnaden, skillnaderna
+similarity | n | similarity | شبه | die Ähnlichkeit, Ähnlichkeiten | de gelijkenis, gelijkenissen | likheten, likheterna
+solution | n | solution | حل | die Lösung, Lösungen | de oplossing, oplossingen | lösningen, lösningarna
+problem_solve | v | to solve | يحل | lösen | oplossen | lösa
+compare | v | to compare | يقارن | vergleichen | vergelijken | jämföra
+accept | v | to accept | يقبل | annehmen | accepteren | acceptera
+allow | v | to allow | يسمح | erlauben | toestaan | tillåta
+forbid | v | to forbid | يمنع | verbieten | verbieden | förbjuda
+demand_v | v | to demand | يطالب | verlangen | eisen | kräva
+insist | v | to insist | يصر | bestehen auf | erop staan | insistera
+admit | v | to admit | يعترف | zugeben | toegeven | erkänna
+deny | v | to deny | ينكر | leugnen | ontkennen | förneka
+warn | v | to warn | يحذر | warnen | waarschuwen | varna
+encourage | v | to encourage | يشجع | ermutigen | aanmoedigen | uppmuntra
+praise | v | to praise | يمدح | loben | prijzen | berömma
+blame | v | to blame | يلوم | beschuldigen | de schuld geven | skylla på
 """,
         "sentences": """
 My birthday is on the third of May. | عيد ميلادي يوم تلاتة مايو. | Mein Geburtstag ist am dritten Mai. | Mijn verjaardag is op drie mei. | Min födelsedag är den tredje maj.

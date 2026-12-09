@@ -41,6 +41,13 @@ TYPE_AR = {
     "reading": "قراءة", "review": "مراجعة", "exam": "امتحان",
 }
 LANG_AR = {"de": "الألمانية", "nl": "الهولندية", "sv": "السويدية"}
+TARGET_AR = {"de": "الألماني", "nl": "الهولندي", "sv": "السويدي"}
+EX_LABEL = {"de": ("ÜBUNGEN", "AUFGABEN"), "nl": ("OEFENINGEN", "OPGAVEN"),
+            "sv": ("ÖVNINGAR", "UPPGIFTER")}
+CLOZE_LABEL = {"de": ("LÜCKEN", "SÄTZE"), "nl": ("GATEN", "ZINNEN"),
+               "sv": ("LUCKOR", "MENINGAR")}
+LISTEN_LABEL = {"de": ("HÖREN & DIKTAT", "SÄTZE"), "nl": ("LUISTEREN & DICTEE", "ZINNEN"),
+                "sv": ("LYSSNA & DIKTAT", "MENINGAR")}
 
 LATIN_LETTER = re.compile(r"[A-Za-z\u00C0-\u024F]")
 ARABIC_LETTER = re.compile(r"[\u0621-\u064A\u066E-\u06D3\u0671-\u06D5]")
@@ -78,8 +85,9 @@ h2.ar-h { font-family: "Noto Naskh Arabic", serif; font-weight: 700; font-size: 
 h3.ar-h { font-family: "Noto Naskh Arabic", serif; font-weight: 700; font-size: 10.4pt; margin: 0 0 1.4mm 0; }
 .kicker { font-family: "Noto Naskh Arabic", serif; font-weight: 600; font-size: 8.6pt; color: #2A7B76;
           margin: 0 0 1.2mm 0; }
-.kicker-lat { font-family: "Liberation Sans", sans-serif; font-size: 7.4pt; letter-spacing: 0.14em;
-              text-transform: uppercase; color: #93a09d; direction: ltr; unicode-bidi: isolate; }
+.kicker-lat { font-family: "Liberation Sans", sans-serif; font-size: 7.1pt; letter-spacing: 0.12em;
+              text-transform: uppercase; color: #93a09d; direction: ltr; unicode-bidi: isolate;
+              text-align: left; }
 p { margin: 0 0 2.2mm 0; }
 .small { font-size: 8.2pt; line-height: 1.6; color: #5c6764; }
 .latin-note { font-family: "Liberation Sans", sans-serif; font-size: 7.4pt; color: #93a09d; }
@@ -241,6 +249,9 @@ COVER_MOTIF = MOTIF.replace('class="motif"', 'class="cover-motif"').replace(
     '#C87D28', '#F8F7F4').replace('#8FC7C1', '#FFFFFF').replace('#2A7B76" opacity="0.85', '#8FC7C1" opacity="0.85')
 
 
+WORDS_LABEL = {"de": "WÖRTER", "nl": "WOORDEN", "sv": "ORD"}
+
+
 def bi(text: str) -> str:
     """Escape Arabic text and isolate every Latin run so bidi can't reorder it.
 
@@ -288,15 +299,20 @@ def page(inner: str, folio: int | None = None, runhead: str = "", runhead_ar: bo
 
 def apply_zoom(pages: list[str], zooms: dict) -> list[str]:
     """Shrink the type area of individual pages that would otherwise run past the
-    bottom margin. zoom scales every length inside .inner, so the box is widened by
-    the same factor to keep the live area on the same grid."""
+    bottom margin. A transform scales every length inside .inner, so the box is
+    widened by the same factor to keep the live area on the same grid."""
     out = []
     for i, pg in enumerate(pages, 1):
         z = float(zooms.get(str(i), 1.0))
         if z != 1.0:
+            # a transform keeps the live area on the same grid without the
+            # clipping Chrome applies to a zoomed box (its clip region is
+            # computed against the unzoomed box, which cut the start of long
+            # lines on shrunk pages)
             pg = pg.replace(
                 '<div class="inner">',
-                f'<div class="inner" style="zoom:{z};width:calc(100% / {z});height:calc(100% / {z})">',
+                f'<div class="inner" style="transform:scale({z});transform-origin:top left;'
+                f'width:calc(100% / {z});height:calc(100% / {z})">',
                 1)
         out.append(pg)
     return out
@@ -321,16 +337,37 @@ def measure_overflow(pdf: Path, page_mm: float = 270.0) -> list[int]:
     return bad
 
 
-def article_html(w: dict) -> str:
+# each volume teaches its own article system: German has three genders, Dutch
+# (de/het) and Swedish (en/ett) have two, so only the colours that language
+# actually uses appear in the legend and in the table
+ARTICLE_CLASS = {
+    "de": {"der": "der", "die": "die", "das": "das"},
+    "nl": {"de": "der", "het": "das"},
+    "sv": {"en": "der", "ett": "das"},
+}
+ARTICLE_LEGEND = {
+    "de": [("der", "der"), ("die", "die"), ("das", "das")],
+    "nl": [("de", "der"), ("het", "das")],
+    "sv": [("en", "der"), ("ett", "das")],
+}
+GENDER_NOTE = {
+    "de": "أزرق مذكّر، أحمر مؤنّث، أخضر محايد",
+    "nl": "أزرق للكلمات المشتركة (de)، أخضر للمحايد (het)",
+    "sv": "أزرق للكلمات المشتركة (en)، أخضر للمحايد (ett)",
+}
+
+
+def article_html(w: dict, lang: str = "de") -> str:
     art = w.get("article")
     if art:
-        cls = {"der": "der", "die": "die", "das": "das"}.get(art, "")
-        return f'<span class="{cls}">{e(art)}</span> {e(w["lemma"])}'
+        cls = ARTICLE_CLASS.get(lang, ARTICLE_CLASS["de"]).get(art, "")
+        if cls:
+            return f'<span class="{cls}">{e(art)}</span> {e(w["lemma"])}'
     return e(w["lemma"])
 
 
-def word_display(w: dict) -> str:
-    head = f'<span class="word">{article_html(w)}</span>'
+def word_display(w: dict, lang: str = "de") -> str:
+    head = f'<span class="word">{article_html(w, lang)}</span>'
     if w.get("plural"):
         head += f'<br><span class="plural">Pl. {e(w["plural"])}</span>'
     return head
@@ -517,21 +554,30 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 
     # ---------- 3-4. vocabulary ----------
     legend = ('<div style="margin-bottom:2.5mm">'
-              '<span class="ar-s" style="color:#6E7B78">الألوان دي بتفضل معاك في الكتاب كله: '
-              'أزرق مذكّر، أحمر مؤنّث، أخضر محايد &nbsp;</span>'
-              '<span class="lat" style="font-size:8.4pt"><span class="der">der</span> · '
-              '<span class="die">die</span> · <span class="das">das</span></span></div>')
+              f'<span class="ar-s" style="color:#6E7B78">الألوان دي بتفضل معاك في الكتاب كله: '
+              f'{GENDER_NOTE[lang]} &nbsp;</span>'
+              '<span class="lat" style="font-size:8.4pt">'
+              + ' · '.join(f'<span class="{cls}">{e(art)}</span>' for art, cls in ARTICLE_LEGEND[lang])
+              + '</span></div>')
 
     def vocab_table(rows, start):
-        out = ['<table class="vt"><tr><th style="width:9mm"></th><th style="width:50mm">الألماني</th>'
+        # the target column and the sister column both follow the volume's
+        # language, otherwise the Dutch and Swedish books label their own words
+        # "German" and repeat them in the sister column
+        others = [x for x in ("de", "nl", "sv") if x != lang]
+        sister_head = {"de": "بالهولندي والسويدي", "nl": "بالألماني والسويدي",
+                       "sv": "بالألماني والهولندي"}[lang]
+        out = ['<table class="vt"><tr><th style="width:9mm"></th>'
+               f'<th style="width:50mm">{TARGET_AR[lang]}</th>'
                '<th style="width:42mm">العربية</th><th style="width:13mm">النوع</th>'
-               '<th>بالهولندي والسويدي</th></tr>']
+               f'<th>{sister_head}</th></tr>']
         for n, w in enumerate(rows, start):
             sib = sister_map.get(w.get("conceptId") or "", {})
-            out.append(f'<tr><td class="num">{n}</td><td>{word_display(w)}</td>'
+            sis = "<br>".join(f'{x.upper()} {e(sib.get(x, "—"))}' for x in others)
+            out.append(f'<tr><td class="num">{n}</td><td>{word_display(w, lang)}</td>'
                        f'<td class="mean">{bi(w["translations"]["ar"])}</td>'
                        f'<td class="pos">{e(POS_AR.get(w["pos"], w["pos"]))}</td>'
-                       f'<td class="sister">NL {e(sib.get("nl", "—"))}<br>SV {e(sib.get("sv", "—"))}</td></tr>')
+                       f'<td class="sister">{sis}</td></tr>')
         out.append("</table>")
         return "".join(out)
 
@@ -565,7 +611,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
-<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} WÖRTER</div>
+<div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} {WORDS_LABEL[lang]}</div>
 {legend}
 {vocab_table(group, sum(len(g) for g in word_groups[:gi]) + 1)}
 {note_html}
@@ -621,7 +667,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     practice = f"""
 <div class="kicker">تمارين الوحدة</div>
 <h1 class="ar-h">جرّب بنفسك</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">ÜBUNGEN · {len(ex_items)} AUFGABEN</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{EX_LABEL[lang][0]} · {len(ex_items)} {EX_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:3mm">كمّل الفراغ بالتصريف الصح. حلّها بالقلم الأول، وبعدين
 راجع الإجابات في مفاتيح الإجابات في آخر الكتاب. التمارين دي نفسها موجودة في التطبيق وبتتصحح لوحدها.</p>
 <div class="ex">{ex}</div>
@@ -648,7 +694,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         practice2 = f"""
 <div class="kicker">تمارين الوحدة · 2</div>
 <h1 class="ar-h">كمّل الجملة</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">LÜCKEN · {len(cloze_items)} SÄTZE</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{CLOZE_LABEL[lang][0]} · {len(cloze_items)} {CLOZE_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:4mm">{bi('الجمل دي من الوحدة نفسها. كمّل الكلمة الناقصة من غير ما ترجع للصفحة اللي فاتت، وبعدين صحّح من مفاتيح الإجابات.')}</p>
 <div class="ex">{cz}</div>
 <div class="box" style="margin-top:5mm">
@@ -669,7 +715,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     listening = f"""
 <div class="kicker">استماع وإملاء</div>
 <h1 class="ar-h">اسمع واكتب</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">HÖREN &amp; DIKTAT · {len(sentences)} SÄTZE</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{LISTEN_LABEL[lang][0]} · {len(sentences)} {LISTEN_LABEL[lang][1]}</div>
 <p class="ar-s lead" style="margin-bottom:3mm">الجمل دي موجودة بالصوت في التطبيق. اسمع الجملة مرة كاملة،
 وبعدين مرة تانية واكتب اللي سمعته على السطر اللي تحتها. صحّح من الجدول اللي جنبك بعد ما تخلص كله،
 مش جملة بجملة.</p>
@@ -708,7 +754,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         read_body = f"""
 <div class="kicker">قراءة الوحدة</div>
 <h1 class="ar-h">{bi(reading_lesson['title']['ar'].split(':', 1)[-1].strip())}</h1>
-<div class="kicker-lat" style="margin-bottom:3mm">{e(text['title'])} · {len(text['body'].split())} WÖRTER</div>
+<div class="kicker-lat" style="margin-bottom:3mm">{e(text['title'])} · {len(text['body'].split())} {WORDS_LABEL[lang]}</div>
 <div class="rule"></div>
 <div class="textde">{de_text}</div>
 <h2 class="ar-h" style="margin-top:4.5mm">كلمات النص</h2>
@@ -1043,7 +1089,7 @@ def back_pages(lang: str, level: str, pack: dict, metas: list[dict], start: int)
         for w in vocab[i:i + per]:
             pg = word_pages.get(w["id"], "")
             rows += (f'<tr><td class="p">{pg}</td><td class="mean">{bi(w["translations"]["ar"])}</td>'
-                     f'<td class="w">{article_html(w)}</td></tr>')
+                     f'<td class="w">{article_html(w, lang)}</td></tr>')
         body = f"""
 <div class="kicker">مسرد الكلمات</div>
 <h1 class="ar-h">كل كلمات المستوى {level}</h1>

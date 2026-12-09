@@ -297,7 +297,7 @@ def build() -> dict:
         "vocab": vocab,
         "sentences": sentences,
         "grammar": [GRAMMAR_PRESENT, *extra_grammar],
-        "texts": [text, TEXT_DW, *extra_texts],
+        "texts": [text, *extra_texts],
         "writingPrompts": WRITING_PROMPTS + more.WRITING_PROMPTS,
         "credits": [
             {"name": "3Lang original content", "license": LIC},
