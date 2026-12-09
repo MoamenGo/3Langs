@@ -19,7 +19,7 @@ def G(title, text, exercises, table=None):
 
 
 UNITS = [
-    {
+{
         "key": "u01", "write_en": "a short abstract of a study you find interesting", "write_ar": "ملخص قصير لدراسة شايفها مهمة",
         "words": """
 thesis | n | thesis | رسالة علمية | die Abschlussarbeit, Abschlussarbeiten | de scriptie, scripties | en uppsats, uppsatser
@@ -57,8 +57,46 @@ The summary presents the main findings. | الملخص بيعرض أهم نتا�
                ("Sammanfattningen presenterar de viktigaste ___.", "fynden", "fynd"), ("___ kan konstatera att ... (one)", "Man", "man")]},
         },
     },
-    {
-        "key": "u02", "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
+{
+        "key": "u02", "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
+        "words": """
+presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
+audience | n | audience | جمهور | das Publikum | het publiek | en publik
+conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | en slutsats, slutsatser
+slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | en bild, bilder
+emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | betona
+illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | illustrera
+refute | v | to refute | يفنّد | widerlegen | weerleggen | motbevisa
+moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | dessutom
+first_of_all | phr | first of all | أولًا | zunächst | allereerst | först och främst
+to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | sammanfattningsvis
+as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | som tidigare nämnts
+""",
+        "sentences": """
+First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | Först och främst vill jag tacka publiken.
+This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Den här bilden illustrerar problemet.
+To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | Sammanfattningsvis vill jag betona tre punkter.
+""",
+        "grammar": {
+            "de": G(("Discourse markers", "علامات الخطاب"),
+                    ("Discourse markers guide listeners through a talk:\n- opening: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- moving on: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- referring back: Wie bereits erwähnt, ...\n- emphasising: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- example: Nehmen wir zum Beispiel ...\n- closing: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit.",
+                     "علامات الخطاب بتوجّه المستمعين خلال العرض:\n- البداية: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- الانتقال: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- الرجوع لحاجة: Wie bereits erwähnt, ...\n- التأكيد: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- مثال: Nehmen wir zum Beispiel ...\n- الختام: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit."),
+                    [("Damit ___ ich zum nächsten Punkt.", "komme", "kommen"), ("Wie bereits ___, ...", "erwähnt", "erwähnen"),
+                     ("Zusammenfassend ___ sich sagen, dass ...", "lässt", "lassen"), ("Vielen Dank für Ihre ___.", "Aufmerksamkeit", "Aufmerksamkeit")]),
+            "nl": G(("Discourse markers", "علامات الخطاب"),
+                    ("Signposts for a Dutch presentation:\n- opening: Allereerst wil ik ... / In deze presentatie ga ik ...\n- moving on: Dan kom ik nu bij het volgende punt.\n- referring back: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- emphasising: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- example: Neem bijvoorbeeld ...\n- closing: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht.",
+                     "علامات لعرض تقديمي بالهولندي:\n- البداية: Allereerst wil ik ... / In deze presentatie ga ik ...\n- الانتقال: Dan kom ik nu bij het volgende punt.\n- الرجوع لحاجة: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- التأكيد: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- مثال: Neem bijvoorbeeld ...\n- الختام: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht."),
+                    [("Dan ___ ik nu bij het volgende punt.", "kom", "komen"), ("Zoals ___, ... (as mentioned)", "gezegd", "zeggen"),
+                     ("___ bijvoorbeeld ... (take)", "Neem", "nemen"), ("Bedankt voor uw ___.", "aandacht", "aandacht")]),
+            "sv": {"title": ("Discourse markers in presentations", "علامات الكلام في العروض"),
+ "text": ("Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
+          "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."),
+ "exercises": [("Först och ___ vill jag tacka publiken.", "främst", "först och främst"), ("Sammanfattningsvis ___ jag betona tre punkter. (vilja)", "vill", "vilja"),
+               ("Med ___ ord: det fungerar.", "andra", "med andra ord"), ("Den här bilden ___ problemet. (illustrate)", "illustrerar", "illustrera")]},
+        },
+    },
+{
+        "key": "u03", "write_en": "whether freedom or security matters more", "write_ar": "الحرية ولا الأمان أهم",
         "words": """
 moral | adj | moral | أخلاقي | moralisch | moreel | moralisk
 freedom | n | freedom | حرية | die Freiheit, Freiheiten | de vrijheid, vrijheden | en frihet, friheter
@@ -95,8 +133,8 @@ The philosopher describes a moral dilemma. | الفيلسوف بيوصف معض�
                ("... som ___ har ljugit. (never)", "aldrig", "aldrig"), ("Frihet utan ansvar får ___.", "konsekvenser", "konsekvens")]},
         },
     },
-    {
-        "key": "u03", "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
+{
+        "key": "u04", "write_en": "a reply to a client who complains about a late delivery", "write_ar": "رد على عميل بيشتكي من تأخير الطلب",
         "words": """
 negotiation | n | negotiation | مفاوضة | die Verhandlung, Verhandlungen | de onderhandeling, onderhandelingen | en förhandling, förhandlingar
 client | n | client | عميل | der Kunde, Kunden | de klant, klanten | en klient, klienter
@@ -133,8 +171,8 @@ After long negotiations we found a compromise. | بعد مفاوضات طويل�
                ("Regeringen ___ åtgärder. (take)", "vidtar", "vidta"), ("Efter långa förhandlingar hittade vi en ___.", "kompromiss", "kompromiss")]},
         },
     },
-    {
-        "key": "u04", "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
+{
+        "key": "u05", "write_en": "a news report about a decision of the European Parliament", "write_ar": "خبر عن قرار للبرلمان الأوروبي",
         "words": """
 parliament | n | parliament | برلمان | das Parlament, Parlamente | het parlement, parlementen | ett parlament, parlament
 policy | n | policy | سياسة | die Politik | het beleid | en policy, policyer
@@ -171,8 +209,8 @@ The coalition needs the opposition. | الائتلاف محتاج المعارض
                ("Fem personer ___ vara skadade. (are reported)", "uppges", "uppges"), ("Varje medlemsstat måste ___ fördraget. (sign)", "underteckna", "underteckna")]},
         },
     },
-    {
-        "key": "u05", "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
+{
+        "key": "u06", "write_en": "a popular science article on a health study", "write_ar": "مقال علمي مبسّط عن دراسة صحية",
         "words": """
 evidence | n | evidence | دليل | der Nachweis, Nachweise | het bewijs, bewijzen | ett belägg, belägg
 method | n | method | منهج | die Methode, Methoden | de methode, methodes | en metod, metoder
@@ -209,8 +247,8 @@ This is presumably not the only cause. | ده على الأرجح مش السب�
                ("Det ___ som om urvalet var för litet. (seems)", "verkar", "verka"), ("Detta är ___ inte den enda orsaken. (presumably)", "antagligen", "antagligen")]},
         },
     },
-    {
-        "key": "u06", "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
+{
+        "key": "u07", "write_en": "a review of a film that uses an unusual style", "write_ar": "نقد لفيلم بأسلوب غير معتاد",
         "words": """
 scene | n | scene | مشهد | die Szene, Szenen | de scène, scènes | en scen, scener
 plot | n | plot | حبكة | die Handlung, Handlungen | de plot, plots | en handling, handlingar
@@ -247,8 +285,8 @@ The narrator is not the protagonist. | الراوي مش بطل القصة. | De
                ("Berättaren är inte ___. (the protagonist)", "huvudpersonen", "huvudperson"), ("Han var stark ___ en björn. (like)", "som", "som")]},
         },
     },
-    {
-        "key": "u07", "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
+{
+        "key": "u08", "write_en": "what home means to someone who lives between two countries", "write_ar": "يعني إيه وطن لحد عايش بين بلدين",
         "words": """
 identity | n | identity | هوية | die Identität, Identitäten | de identiteit, identiteiten | en identitet, identiteter
 belonging | n | belonging | انتماء | die Zugehörigkeit | het erbij horen | en tillhörighet
@@ -285,45 +323,7 @@ Diversity enriches a society. | التنوع بيغني المجتمع. | Vielfa
                ("Mångfald ___ ett samhälle. (berika)", "berikar", "berika"), ("Vi kommer, ___ det inte regnar. (unless)", "såvida", "såvida inte")]},
         },
     },
-    {
-        "key": "u08", "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
-        "words": """
-joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
-idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | ett idiomatiskt uttryck
-pun | n | pun | تلاعب بالألفاظ | das Wortspiel, Wortspiele | de woordspeling, woordspelingen | en ordlek, ordlekar
-sarcastic | adj | sarcastic | ساخر | sarkastisch | sarcastisch | sarkastisk
-exaggerate | v | to exaggerate | يبالغ | übertreiben | overdrijven | överdriva
-tease | v | to tease | يغلّس على / يهزر مع | necken | plagen | retas
-laugh_at | v | to laugh at | يضحك على | auslachen | uitlachen | skratta åt
-punchline | n | punchline | قفلة النكتة | die Pointe, Pointen | de clou, clous | en poäng, poänger
-not_my_cup_of_tea | phr | not my cup of tea | مش بتاعي | nicht mein Ding | niet mijn ding | inte min grej
-piece_of_cake | phr | a piece of cake | سهلة جدًا | ein Kinderspiel | een eitje | en barnlek
-pull_someones_leg | phr | to pull someone's leg | يشتغل حد | jemanden auf den Arm nehmen | iemand voor de gek houden | driva med någon
-""",
-        "sentences": """
-Are you pulling my leg? | إنت بتشتغلني؟ | Willst du mich auf den Arm nehmen? | Hou je me voor de gek? | Driver du med mig?
-The exam was a piece of cake. | الامتحان كان سهل جدًا. | Die Prüfung war ein Kinderspiel. | Het examen was een eitje. | Tentan var en barnlek.
-Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht mein Ding. | Opera is niet mijn ding. | Opera är inte min grej.
-""",
-        "grammar": {
-            "de": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
-                    ("Idioms cannot be translated word for word. Learn them as whole chunks with their register:\n- Ich verstehe nur Bahnhof. (I don't understand a thing)\n- Das ist nicht mein Bier. (not my business)\n- Tomaten auf den Augen haben (to miss the obvious)\n- jemanden auf den Arm nehmen (pull someone's leg)\n- Daumen drücken (keep your fingers crossed)\n\nThe verb inside an idiom still conjugates and moves: Ich drücke dir die Daumen.",
-                     "التعبيرات الاصطلاحية ما بتتترجمش كلمة كلمة. احفظها كقطعة واحدة مع مستواها:\n- Ich verstehe nur Bahnhof. (مش فاهم حاجة)\n- Das ist nicht mein Bier. (مش شغلي)\n- Tomaten auf den Augen haben (مش شايف الحاجة الواضحة)\n- jemanden auf den Arm nehmen (يشتغل حد)\n- Daumen drücken (يتمنى له الحظ)\n\nوالفعل جوه التعبير بيتصرّف ويتحرك عادي: Ich drücke dir die Daumen."),
-                    [("Ich verstehe nur ___. (nothing)", "Bahnhof", "Bahnhof"), ("Ich drücke dir die ___.", "Daumen", "Daumen"),
-                     ("Willst du mich auf den ___ nehmen?", "Arm", "Arm"), ("Das ist nicht mein ___. (not my business)", "Bier", "Bier")]),
-            "nl": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
-                    ("Dutch idioms to learn as chunks:\n- Nu komt de aap uit de mouw. (now the truth comes out)\n- Dat is een eitje. (piece of cake)\n- iemand voor de gek houden (pull someone's leg)\n- de kat uit de boom kijken (wait and see)\n- duimen voor iemand (keep your fingers crossed)\n- Ik snap er geen bal van. (informal: I don't get it at all)",
-                     "تعبيرات هولندية تحفظها كقطعة واحدة:\n- Nu komt de aap uit de mouw. (دلوقتي الحقيقة بانت)\n- Dat is een eitje. (سهلة جدًا)\n- iemand voor de gek houden (يشتغل حد)\n- de kat uit de boom kijken (يستنى ويشوف)\n- duimen voor iemand (يتمنى له الحظ)\n- Ik snap er geen bal van. (عامية: مش فاهم أي حاجة)"),
-                    [("Nu komt de aap uit de ___.", "mouw", "mouw"), ("Dat is een ___. (easy)", "eitje", "eitje"),
-                     ("Hou je me voor de ___?", "gek", "gek"), ("de kat uit de ___ kijken", "boom", "boom")]),
-            "sv": {"title": ("Idiomatic expressions", "التعبيرات الاصطلاحية"),
- "text": ("Swedish idioms you will hear: driva med någon (pull someone's leg), en barnlek (a piece of cake), inte min grej (not my thing), det är ingen ko på isen (no need to worry, literally: there's no cow on the ice), ana ugglor i mossen (smell a rat, literally: sense owls in the bog), lagom (just the right amount).\n\nUse them in informal speech; avoid them in formal writing.",
-          "تعبيرات سويدي هتسمعها: driva med någon (يهزر مع حد/يشتغله)، en barnlek (سهلة جدًا)، inte min grej (مش بتاعتي)، det är ingen ko på isen (مفيش داعي للقلق، حرفيًا: مفيش بقرة على التلج)، ana ugglor i mossen (يحس إن فيه حاجة غلط، حرفيًا: يحس بوم في المستنقع)، lagom (بالظبط على قد المطلوب).\n\nاستخدمها في الكلام العادي واتجنبها في الكتابة الرسمية."),
- "exercises": [("Driver du ___ mig?", "med", "driva med"), ("Tentan var en ___. (piece of cake)", "barnlek", "barnlek"),
-               ("Opera är inte min ___.", "grej", "grej"), ("Det är ingen ko på ___.", "isen", "is")]},
-        },
-    },
-    {
+{
         "key": "u09", "write_en": "should AI decide who gets a loan or a job", "write_ar": "هل الذكاء الاصطناعي المفروض يقرر مين ياخد قرض أو شغلانة",
         "words": """
 artificial_intelligence | n | artificial intelligence | ذكاء اصطناعي | die künstliche Intelligenz | de kunstmatige intelligentie | en artificiell intelligens
@@ -361,8 +361,46 @@ Artificial intelligence has to be regulated. | الذكاء الاصطناعي �
                ("Jobben har ___ av robotar. (ersätta, perfect passive)", "ersatts", "ersätta"), ("Besluten måste vara ___. (transparent)", "transparenta", "transparent")]},
         },
     },
-    {
-        "key": "u10", "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
+{
+        "key": "u10", "write_en": "a funny misunderstanding you had in a foreign language", "write_ar": "سوء فهم مضحك حصل لك في لغة أجنبية",
+        "words": """
+joke | n | joke | نكتة | der Witz, Witze | de grap, grappen | ett skämt, skämt
+idiom | n | idiom | تعبير اصطلاحي | die Redewendung, Redewendungen | de uitdrukking, uitdrukkingen | ett idiomatiskt uttryck
+pun | n | pun | تلاعب بالألفاظ | das Wortspiel, Wortspiele | de woordspeling, woordspelingen | en ordlek, ordlekar
+sarcastic | adj | sarcastic | ساخر | sarkastisch | sarcastisch | sarkastisk
+exaggerate | v | to exaggerate | يبالغ | übertreiben | overdrijven | överdriva
+tease | v | to tease | يغلّس على / يهزر مع | necken | plagen | retas
+laugh_at | v | to laugh at | يضحك على | auslachen | uitlachen | skratta åt
+punchline | n | punchline | قفلة النكتة | die Pointe, Pointen | de clou, clous | en poäng, poänger
+not_my_cup_of_tea | phr | not my cup of tea | مش بتاعي | nicht mein Ding | niet mijn ding | inte min grej
+piece_of_cake | phr | a piece of cake | سهلة جدًا | ein Kinderspiel | een eitje | en barnlek
+pull_someones_leg | phr | to pull someone's leg | يشتغل حد | jemanden auf den Arm nehmen | iemand voor de gek houden | driva med någon
+""",
+        "sentences": """
+Are you pulling my leg? | إنت بتشتغلني؟ | Willst du mich auf den Arm nehmen? | Hou je me voor de gek? | Driver du med mig?
+The exam was a piece of cake. | الامتحان كان سهل جدًا. | Die Prüfung war ein Kinderspiel. | Het examen was een eitje. | Tentan var en barnlek.
+Opera is not my cup of tea. | الأوبرا مش بتاعتي. | Oper ist nicht mein Ding. | Opera is niet mijn ding. | Opera är inte min grej.
+""",
+        "grammar": {
+            "de": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
+                    ("Idioms cannot be translated word for word. Learn them as whole chunks with their register:\n- Ich verstehe nur Bahnhof. (I don't understand a thing)\n- Das ist nicht mein Bier. (not my business)\n- Tomaten auf den Augen haben (to miss the obvious)\n- jemanden auf den Arm nehmen (pull someone's leg)\n- Daumen drücken (keep your fingers crossed)\n\nThe verb inside an idiom still conjugates and moves: Ich drücke dir die Daumen.",
+                     "التعبيرات الاصطلاحية ما بتتترجمش كلمة كلمة. احفظها كقطعة واحدة مع مستواها:\n- Ich verstehe nur Bahnhof. (مش فاهم حاجة)\n- Das ist nicht mein Bier. (مش شغلي)\n- Tomaten auf den Augen haben (مش شايف الحاجة الواضحة)\n- jemanden auf den Arm nehmen (يشتغل حد)\n- Daumen drücken (يتمنى له الحظ)\n\nوالفعل جوه التعبير بيتصرّف ويتحرك عادي: Ich drücke dir die Daumen."),
+                    [("Ich verstehe nur ___. (nothing)", "Bahnhof", "Bahnhof"), ("Ich drücke dir die ___.", "Daumen", "Daumen"),
+                     ("Willst du mich auf den ___ nehmen?", "Arm", "Arm"), ("Das ist nicht mein ___. (not my business)", "Bier", "Bier")]),
+            "nl": G(("Idiomatic expressions", "التعبيرات الاصطلاحية"),
+                    ("Dutch idioms to learn as chunks:\n- Nu komt de aap uit de mouw. (now the truth comes out)\n- Dat is een eitje. (piece of cake)\n- iemand voor de gek houden (pull someone's leg)\n- de kat uit de boom kijken (wait and see)\n- duimen voor iemand (keep your fingers crossed)\n- Ik snap er geen bal van. (informal: I don't get it at all)",
+                     "تعبيرات هولندية تحفظها كقطعة واحدة:\n- Nu komt de aap uit de mouw. (دلوقتي الحقيقة بانت)\n- Dat is een eitje. (سهلة جدًا)\n- iemand voor de gek houden (يشتغل حد)\n- de kat uit de boom kijken (يستنى ويشوف)\n- duimen voor iemand (يتمنى له الحظ)\n- Ik snap er geen bal van. (عامية: مش فاهم أي حاجة)"),
+                    [("Nu komt de aap uit de ___.", "mouw", "mouw"), ("Dat is een ___. (easy)", "eitje", "eitje"),
+                     ("Hou je me voor de ___?", "gek", "gek"), ("de kat uit de ___ kijken", "boom", "boom")]),
+            "sv": {"title": ("Idiomatic expressions", "التعبيرات الاصطلاحية"),
+ "text": ("Swedish idioms you will hear: driva med någon (pull someone's leg), en barnlek (a piece of cake), inte min grej (not my thing), det är ingen ko på isen (no need to worry, literally: there's no cow on the ice), ana ugglor i mossen (smell a rat, literally: sense owls in the bog), lagom (just the right amount).\n\nUse them in informal speech; avoid them in formal writing.",
+          "تعبيرات سويدي هتسمعها: driva med någon (يهزر مع حد/يشتغله)، en barnlek (سهلة جدًا)، inte min grej (مش بتاعتي)، det är ingen ko på isen (مفيش داعي للقلق، حرفيًا: مفيش بقرة على التلج)، ana ugglor i mossen (يحس إن فيه حاجة غلط، حرفيًا: يحس بوم في المستنقع)، lagom (بالظبط على قد المطلوب).\n\nاستخدمها في الكلام العادي واتجنبها في الكتابة الرسمية."),
+ "exercises": [("Driver du ___ mig?", "med", "driva med"), ("Tentan var en ___. (piece of cake)", "barnlek", "barnlek"),
+               ("Opera är inte min ___.", "grej", "grej"), ("Det är ingen ko på ___.", "isen", "is")]},
+        },
+    },
+{
+        "key": "u11", "write_en": "differences you noticed between regions of one country", "write_ar": "فروق لاحظتها بين مناطق في نفس البلد",
         "words": """
 austria | n | Austria | النمسا | Österreich | Oostenrijk | Österrike
 switzerland | n | Switzerland | سويسرا | die Schweiz | Zwitserland | Schweiz
@@ -398,43 +436,5 @@ In Finland people speak Swedish with a different melody. | في فنلندا ب�
  "exercises": [("I Finland pratar man svenska med en annan ___.", "melodi", "melodi"), ("I Skåne låter r som på ___. (French)", "franska", "franska"),
                ("Standardsvenska heter också ___.", "rikssvenska", "rikssvenska"), ("I Flandern är uttalet ___. (softer)", "mjukare", "mjuk")]},
         },
-    },
-    {
-        "key": "u11", "write_en": "the conclusion of a presentation on your favourite topic", "write_ar": "ختام عرض تقديمي عن موضوعك المفضل",
-        "words": """
-presentation | n | presentation | عرض تقديمي | die Präsentation, Präsentationen | de presentatie, presentaties | en presentation, presentationer
-audience | n | audience | جمهور | das Publikum | het publiek | en publik
-conclusion | n | conclusion | خاتمة | das Fazit, Fazits | de conclusie, conclusies | en slutsats, slutsatser
-slide | n | slide (presentation) | شريحة | die Folie, Folien | de dia, dia's | en bild, bilder
-emphasise | v | to emphasise | يأكّد على | hervorheben | benadrukken | betona
-illustrate | v | to illustrate | يوضّح | veranschaulichen | illustreren | illustrera
-refute | v | to refute | يفنّد | widerlegen | weerleggen | motbevisa
-moreover | adv | moreover | علاوة على ذلك | darüber hinaus | bovendien | dessutom
-first_of_all | phr | first of all | أولًا | zunächst | allereerst | först och främst
-to_sum_up | phr | to sum up | باختصار | zusammenfassend | samenvattend | sammanfattningsvis
-as_mentioned | phr | as mentioned | زي ما قلت | wie bereits erwähnt | zoals gezegd | som tidigare nämnts
-""",
-        "sentences": """
-First of all I would like to thank the audience. | أولًا حابب أشكر الجمهور. | Zunächst möchte ich dem Publikum danken. | Allereerst wil ik het publiek bedanken. | Först och främst vill jag tacka publiken.
-This slide illustrates the problem. | الشريحة دي بتوضّح المشكلة. | Diese Folie veranschaulicht das Problem. | Deze dia illustreert het probleem. | Den här bilden illustrerar problemet.
-To sum up, I would like to emphasise three points. | باختصار، حابب أأكّد على تلات نقط. | Zusammenfassend möchte ich drei Punkte hervorheben. | Samenvattend wil ik drie punten benadrukken. | Sammanfattningsvis vill jag betona tre punkter.
-""",
-        "grammar": {
-            "de": G(("Discourse markers", "علامات الخطاب"),
-                    ("Discourse markers guide listeners through a talk:\n- opening: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- moving on: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- referring back: Wie bereits erwähnt, ...\n- emphasising: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- example: Nehmen wir zum Beispiel ...\n- closing: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit.",
-                     "علامات الخطاب بتوجّه المستمعين خلال العرض:\n- البداية: Zunächst möchte ich ... / Im Folgenden werde ich ...\n- الانتقال: Damit komme ich zum nächsten Punkt. / Kommen wir nun zu ...\n- الرجوع لحاجة: Wie bereits erwähnt, ...\n- التأكيد: Hervorzuheben ist, dass ... / Entscheidend ist ...\n- مثال: Nehmen wir zum Beispiel ...\n- الختام: Zusammenfassend lässt sich sagen, dass ... / Vielen Dank für Ihre Aufmerksamkeit."),
-                    [("Damit ___ ich zum nächsten Punkt.", "komme", "kommen"), ("Wie bereits ___, ...", "erwähnt", "erwähnen"),
-                     ("Zusammenfassend ___ sich sagen, dass ...", "lässt", "lassen"), ("Vielen Dank für Ihre ___.", "Aufmerksamkeit", "Aufmerksamkeit")]),
-            "nl": G(("Discourse markers", "علامات الخطاب"),
-                    ("Signposts for a Dutch presentation:\n- opening: Allereerst wil ik ... / In deze presentatie ga ik ...\n- moving on: Dan kom ik nu bij het volgende punt.\n- referring back: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- emphasising: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- example: Neem bijvoorbeeld ...\n- closing: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht.",
-                     "علامات لعرض تقديمي بالهولندي:\n- البداية: Allereerst wil ik ... / In deze presentatie ga ik ...\n- الانتقال: Dan kom ik nu bij het volgende punt.\n- الرجوع لحاجة: Zoals gezegd, ... / Zoals ik al eerder zei, ...\n- التأكيد: Belangrijk is dat ... / Ik wil benadrukken dat ...\n- مثال: Neem bijvoorbeeld ...\n- الختام: Samenvattend kun je zeggen dat ... / Bedankt voor uw aandacht."),
-                    [("Dan ___ ik nu bij het volgende punt.", "kom", "komen"), ("Zoals ___, ... (as mentioned)", "gezegd", "zeggen"),
-                     ("___ bijvoorbeeld ... (take)", "Neem", "nemen"), ("Bedankt voor uw ___.", "aandacht", "aandacht")]),
-            "sv": {"title": ("Discourse markers in presentations", "علامات الكلام في العروض"),
- "text": ("Open: Först och främst vill jag tacka ... Jag ska tala om ...\nAdd: dessutom, vidare, för det andra.\nRefer back: som tidigare nämnts (as mentioned), som jag sa.\nReformulate: med andra ord, det vill säga (dvs.).\nClose: sammanfattningsvis, avslutningsvis, tack för att ni lyssnade.\n\nAll of them take first place, so the verb comes next: Sammanfattningsvis vill jag betona tre punkter.",
-          "البداية: Först och främst vill jag tacka ... Jag ska tala om ...\nالإضافة: dessutom، vidare، för det andra.\nالرجوع لحاجة: som tidigare nämnts (زي ما اتقال)، som jag sa.\nإعادة الصياغة: med andra ord (بمعنى تاني)، det vill säga (dvs.).\nالختام: sammanfattningsvis، avslutningsvis، tack för att ni lyssnade.\n\nكلهم بياخدوا أول مكان، فالفعل بييجي بعدهم: Sammanfattningsvis vill jag betona tre punkter."),
- "exercises": [("Först och ___ vill jag tacka publiken.", "främst", "först och främst"), ("Sammanfattningsvis ___ jag betona tre punkter. (vilja)", "vill", "vilja"),
-               ("Med ___ ord: det fungerar.", "andra", "med andra ord"), ("Den här bilden ___ problemet. (illustrate)", "illustrerar", "illustrera")]},
-        },
-    },
+    }
 ]
