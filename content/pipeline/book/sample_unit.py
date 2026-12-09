@@ -49,20 +49,24 @@ FRAME_ROWS = {
            ("Han", "dricker", "vattnet")],
 }
 SLOTS = {
-    "de": ("Position 1 · Subjekt", "Position 2 · Verb", "Position 3 · Akkusativobjekt"),
+    "de": ("Position 1 · Subjekt", "Position 2 · Verb", "Position 3 · Objekt"),
     "nl": ("Positie 1 · onderwerp", "Positie 2 · werkwoord", "Positie 3 · object"),
     "sv": ("Position 1 · subjekt", "Position 2 · verb", "Position 3 · objekt"),
 }
 NOTE = {
-    "de": ("Nach essen, trinken und möchten steht das Objekt im Akkusativ: "
-           "der wird den, ein wird einen. die und das bleiben unverändert.",
-           "بعد essen وtrinken وmöchten المفعول بياخد حالة النصب: der بتبقى den، وein بتبقى einen. أما die وdas فبيفضلوا زي ما هما."),
+    "de": ("Nach essen, trinken und möchten steht das Objekt im Akkusativ. "
+           "Der bestimmte Artikel der wird den, der unbestimmte ein wird einen; "
+           "die und das bleiben unverändert.",
+           "بعد أفعال الأكل والشرب والرغبة المفعول بياخد حالة النصب: أداة التعريف المذكرة بتتغير، والمؤنثة والمحايدة بتفضل زي ما هما.",
+           "der → den · ein → einen · die / das unverändert"),
     "nl": ("Na eten, drinken en willen verandert het lidwoord niet: de en het blijven staan. "
-           "Alleen het onderwerp verandert: ik eet, hij eet.",
-           "بعد eten وdrinken وwillen أداة التعريف ما بتتغيرش: de وhet بيفضلوا زي ما هما. اللي بيتغير هو الفاعل: ik eet، hij eet."),
+           "Alleen het onderwerp verandert.",
+           "بعد أفعال الأكل والشرب والرغبة أداة التعريف ما بتتغيرش، واللي بيتغير هو الفاعل.",
+           "de / het blijven staan · ik eet, hij eet"),
     "sv": ("Efter äta, dricka och vilja ändras inte artikeln: en och ett står kvar. "
            "Objektet kommer efter verbet, och verbet har samma form för jag och han.",
-           "بعد äta وdricka وvilja أداة التعريف ما بتتغيرش: en وett بيفضلوا زي ما هما. والمفعول بيجي بعد الفعل، والفعل ليه نفس الشكل مع jag وhan."),
+           "بعد أفعال الأكل والشرب والرغبة أداة التعريف ما بتتغيرش، والمفعول بيجي بعد الفعل.",
+           "en / ett står kvar · jag äter, han äter"),
 }
 ARTICLE_COLOUR = {"der": TEAL, "die": ORANGE, "das": LIGHT,
                   "de": TEAL, "het": ORANGE, "en": TEAL, "ett": ORANGE}
@@ -92,6 +96,52 @@ def wrap(text: str, width: int) -> list[str]:
 
 def esc(s: str) -> str:
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+
+
+DRILL = {
+    "de": ([("der", "___ Brot"), ("der", "___ Käse"), ("die", "___ Wurst"),
+            ("das", "___ Ei"), ("der", "___ Kaffee"), ("die", "___ Milch")],
+           [("Ich ___ einen Apfel. (essen)", "esse"), ("Er ___ Wasser. (trinken)", "trinkt"),
+            ("Ich ___ einen Kaffee. (möchten)", "möchte"), ("Wir ___ Brot. (essen)", "essen"),
+            ("Sie ___ Tee. (trinken)", "trinkt"), ("Ich ___ keinen Hunger. (haben)", "habe")]),
+    "nl": ([("de", "___ brood"), ("de", "___ kaas"), ("de", "___ worst"),
+            ("het", "___ ei"), ("de", "___ koffie"), ("de", "___ melk")],
+           [("Ik ___ een appel. (eten)", "eet"), ("Hij ___ water. (drinken)", "drinkt"),
+            ("Ik ___ een koffie. (willen)", "wil"), ("Wij ___ brood. (eten)", "eten"),
+            ("Zij ___ thee. (drinken)", "drinkt"), ("Ik ___ geen honger. (hebben)", "heb")]),
+    "sv": ([("ett", "___ bröd"), ("en", "___ ost"), ("en", "___ korv"),
+            ("ett", "___ ägg"), ("en", "___ kaffe"), ("en", "___ mjölk")],
+           [("Jag ___ ett äpple. (äta)", "äter"), ("Han ___ vatten. (dricka)", "dricker"),
+            ("Jag ___ en kaffe. (vilja)", "vill"), ("Vi ___ bröd. (äta)", "äter"),
+            ("Hon ___ te. (dricka)", "dricker"), ("Jag ___ inte hungrig. (vara)", "är")]),
+}
+DRILL_TITLE = {
+    "de": ("Übung: der, die oder das?", "Setz das Verb an Position 2"),
+    "nl": ("Oefening: de of het?", "Zet het werkwoord op positie 2"),
+    "sv": ("Övning: en eller ett?", "Sätt verbet på position 2"),
+}
+DRILL_AR = "تمرين: اكتب أداة التعريف الصحيحة، وبعدها حط الفعل في مكانه"
+
+
+def drill_html(lang: str, which: int) -> str:
+    """Six items beside the drawing, answers in small type at the foot."""
+    items = DRILL[lang][which]
+    title = DRILL_TITLE[lang][which]
+    head = (f'<div style="margin-top:6mm;border-top:0.4pt solid #d9d3c6;padding-top:3mm">'
+            f'<div class="lat" style="font-size:7.4pt;letter-spacing:0.12em;color:{TEAL};'
+            f'margin-bottom:2mm">{esc(title.upper())}</div>')
+    cells = "".join(
+        f'<div class="lat" style="width:48%;font-size:9.6pt;margin:0 0 1.6mm 0">'
+        f'<span style="color:{ORANGE};font-weight:700">{i + 1}.</span> {esc(text)}</div>'
+        for i, item in enumerate(items)
+        if (text := item[1] if which == 0 else item[0]) or True)
+    answers = " · ".join(f"{i + 1}. {a}" for i, a in enumerate(items))
+    tail = (f'<div class="lat" style="display:flex;flex-wrap:wrap;justify-content:space-between">'
+            f'{cells}</div>'
+            f'<div class="lat" style="margin-top:2mm;font-size:7.2pt;color:#8b9a97">'
+            f'{esc("Lösungen" if lang == "de" else "Antwoorden" if lang == "nl" else "Facit")}: '
+            f'{esc(answers)}</div></div>')
+    return head + tail
 
 
 def unit_words(lang: str, level: str, order: int) -> list[dict]:
@@ -145,7 +195,7 @@ def svg_frame(lang: str) -> str:
     """The sentence frame the unit's grammar teaches: subject, verb, object."""
     rows = FRAME_ROWS[lang]
     s1, s2, s3 = SLOTS[lang]
-    note, note_ar = NOTE[lang]
+    note, note_ar, note_lat = NOTE[lang]
     W = 420
     parts = [f'<text x="0" y="14" font-family={LAT!r} font-size="8.4" letter-spacing="1.6" '
              f'fill="{TEAL}">{esc(FRAME_TITLE[lang].upper())}</text>',
@@ -171,12 +221,16 @@ def svg_frame(lang: str) -> str:
         y += 50
     y += 6
     lines = wrap(note, 84)
-    box_h = 22 + len(lines) * 16 + 10
+    box_h = 26 + len(lines) * 16 + 18
     parts.append(f'<rect x="0" y="{y}" width="{W}" height="{box_h}" rx="8" fill="{SAND}"/>')
     parts.append(f'<rect x="0" y="{y}" width="4" height="{box_h}" rx="2" fill="{ORANGE}"/>')
     for i, line in enumerate(lines):
         parts.append(f'<text x="18" y="{y + 22 + i * 16}" font-family={LAT!r} font-size="9.6" '
                      f'fill="{INK}">{esc(line)}</text>')
+    # the target-language forms sit on their own LTR line, so the Arabic note
+    # never has to carry a Latin run through bidi
+    parts.append(f'<text x="18" y="{y + 22 + len(lines) * 16 + 4}" font-family={LAT!r} '
+                 f'font-size="9.2" font-weight="700" fill="{TEAL}">{esc(note_lat)}</text>')
     return svg_wrap(W, y + box_h + 10, parts)
 
 
@@ -197,12 +251,13 @@ def main() -> None:
     extra = [
         rb.page(f'<div style="margin-top:8mm">'
                 f'<div class="ar" style="margin:0 0 3mm 0">{esc(CAPTION[args.lang][1])}</div>'
-                f'{svg_wordfield(args.lang, words)}</div>',
+                f'{svg_wordfield(args.lang, words)}{drill_html(args.lang, 0)}</div>',
                 runhead=f"3LANG · {rb.LANG_UP[args.lang]} {args.level}", side="even"),
         rb.page(f'<div style="margin-top:8mm">'
                 f'<div class="ar" style="margin:0 0 3mm 0">{esc(FRAME_AR)}</div>'
                 f'{svg_frame(args.lang)}'
-                f'<div class="ar" style="margin-top:4mm">{esc(NOTE[args.lang][1])}</div></div>',
+                f'<div class="ar" style="margin-top:4mm">{esc(NOTE[args.lang][1])}</div>'
+                f'{drill_html(args.lang, 1)}</div>',
                 runhead=f"3LANG · {rb.LANG_UP[args.lang]} {args.level}", side="odd"),
     ]
     pages = pages[:2] + extra + pages[2:]

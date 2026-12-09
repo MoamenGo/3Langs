@@ -146,9 +146,29 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         shared = next(x for x in oul["units"] if x["order"] == order)
         theme = shared["theme"]
         uid = f"{p}{key}"
-        # C1 carries extra rows and sentences in c1_topup.py.
+        # C1 carries extra rows and sentences in c1_topup.py. A top-up row is
+        # dropped when the level already teaches that word: two cards for one
+        # lemma in the same level is the duplicate the proofread pass flags.
         extra_w = c1_topup.TOPUP.get(key, "") if level == "C1" else ""
         extra_s = c1_topup.SENTENCES.get(key, "") if level == "C1" else ""
+        if extra_w:
+            # Drop a top-up row when any of the three languages already teaches
+            # that word, the same rule skipped_concepts applies across levels,
+            # so the three courses keep teaching the same concepts in step.
+            have = set()
+            for other in data.UNITS:
+                for r in rows(other["words"], 7):
+                    for i in range(3):
+                        have.add(parse_word(r[4 + i], LANGS[i])[0].lower())
+
+            def fresh(row: str) -> bool:
+                cells = [c.strip() for c in row.split("|")]
+                if len(cells) < 7:
+                    return False
+                return not any(parse_word(cells[4 + i], LANGS[i])[0].lower() in have
+                               for i in range(3))
+
+            extra_w = "\n".join(r for r in extra_w.splitlines() if r.strip() and fresh(r))
         # Sentences.
         sent_ids = []
         for i, (en, ar, *forms) in enumerate(rows(u["sentences"] + extra_s, 5), start=1):
