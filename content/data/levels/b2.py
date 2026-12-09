@@ -551,6 +551,29 @@ The tabloid published an opinion piece behind its paywall. | الصحيفة ال
 Accountability matters more than a good narrative. | المساءلة أهم من سرد حلو. | Rechenschaftspflicht ist wichtiger als ein gutes Narrativ. | Verantwoordingsplicht is belangrijker dan een goed narratief. | Ansvarsskyldighet är viktigare än ett bra narrativ.
 The information leaked, and its influence was huge. | المعلومات اتسربت، وتأثيرها كان ضخم. | Die Information sickerte durch, und ihr Einfluss war riesig. | De informatie lekte uit en de invloed ervan was enorm. | Informationen läckte ut och dess inflytande var enormt.
 """,
+        "text": {
+            "slug": "three_questions_to_every_headline",
+            "title": {"de": "Drei Fragen an jede Schlagzeile", "nl": "Drie vragen bij elke kop", "sv": "Tre frågor till varje rubrik"},
+            "body": {
+                "de": "Eine Schlagzeile behauptet, ein Artikel erklärt. Wer nur die Schlagzeile liest, glaubt an diesem Morgen mehr, als er weiß. Ich stelle jeder Nachricht drei Fragen. Erstens: Wer behauptet das, und was weiß diese Person wirklich? Zweitens: Welche Zahl steht im Text, und woher kommt sie? Drittens: Wer hat den Satz bestätigt, und wer hat ihn nur weitergegeben? Meistens fehlt die Antwort auf die dritte Frage. Dann schreibe ich die Geschichte nicht weiter, auch wenn sie spannend klingt. Eine Nachricht, die niemand bestätigen kann, ist keine Nachricht, sondern ein Gerücht mit Datum.",
+                "nl": "Een kop beweert, een artikel legt uit. Wie alleen de kop leest, gelooft die ochtend meer dan hij weet. Ik stel elk bericht drie vragen. Ten eerste: wie beweert dit, en wat weet die persoon echt? Ten tweede: welk cijfer staat in de tekst, en waar komt het vandaan? Ten derde: wie heeft de zin bevestigd, en wie heeft hem alleen doorgegeven? Meestal ontbreekt het antwoord op de derde vraag. Dan schrijf ik het verhaal niet verder, ook al klinkt het spannend. Een bericht dat niemand kan bevestigen is geen bericht, maar een gerucht met een datum.",
+                "sv": "En rubrik påstår, en artikel förklarar. Den som bara läser rubriken tror den morgonen mer än han vet. Jag ställer tre frågor till varje nyhet. För det första: vem påstår det här, och vad vet den personen egentligen? För det andra: vilken siffra står i texten, och var kommer den ifrån? För det tredje: vem har bekräftat meningen, och vem har bara fört den vidare? Oftast saknas svaret på den tredje frågan. Då skriver jag inte vidare på historien, även om den låter spännande. En nyhet som ingen kan bekräfta är ingen nyhet utan ett rykte med datum.",
+            },
+            "en": "A headline claims, an article explains. Anyone who reads only the headline believes more that morning than they know. I ask every news item three questions. First: who claims this, and what does that person actually know? Second: which number is in the text, and where does it come from? Third: who confirmed the sentence, and who only passed it on? Most of the time the answer to the third question is missing. Then I do not carry the story further, even if it sounds exciting. A news item that nobody can confirm is not news but a rumour with a date.",
+            "ar": "العنوان بيدّعي، والمقال بيشرح. اللي بيقرا العنوان بس بيصدّق الصبح أكتر من اللي يعرفه. أنا بسأل كل خبر تلات أسئلة. الأول: مين اللي بيقول كده، وهو عارف إيه بالظبط؟ التاني: أنهي رقم في النص، وجاي منين؟ التالت: مين اللي أكد الجملة، ومين اللي نقلها بس؟ في الغالب إجابة السؤال التالت ناقصة. وقتها مابكملش القصة، حتى لو شكلها مشوقة. الخبر اللي محدش يقدر يأكده مش خبر، ده شائعة بتاريخ.",
+            "glossary": ["claim", "headline", "reliable", "statement"],
+            "questions": {
+                "de": [("Was behauptet eine Schlagzeile?", ["Eine Erklärung", "Eine Behauptung", "Eine Zahl ohne Quelle"], 1),
+                       ("Welche Frage fehlt meistens?", ["Wer das behauptet", "Wer den Satz bestätigt hat", "Welche Zahl im Text steht"], 1),
+                       ("Was ist ein unbestätigter Bericht für den Autor?", ["Ein Gerücht mit Datum", "Eine gute Geschichte", "Ein Beweis"], 0)],
+                "nl": [("Wat doet een kop?", ["Hij legt uit", "Hij beweert", "Hij geeft een cijfer zonder bron"], 1),
+                       ("Welke vraag ontbreekt meestal?", ["Wie dit beweert", "Wie de zin bevestigd heeft", "Welk cijfer in de tekst staat"], 1),
+                       ("Wat is een onbevestigd bericht voor de schrijver?", ["Een gerucht met een datum", "Een goed verhaal", "Een bewijs"], 0)],
+                "sv": [("Vad gör en rubrik?", ["Den förklarar", "Den påstår", "Den ger en siffra utan källa"], 1),
+                       ("Vilken fråga saknas oftast?", ["Vem som påstår det", "Vem som har bekräftat meningen", "Vilken siffra som står i texten"], 1),
+                       ("Vad är en obekräftad nyhet för skribenten?", ["Ett rykte med datum", "En bra historia", "Ett bevis"], 0)],
+            },
+        },
         "grammar": {
             "de": G(("Indirect speech: Konjunktiv I", "الكلام المنقول: Konjunktiv I"),
                     ("News reports use Konjunktiv I to show that a statement is someone else's. Form: infinitive stem + -e, -est, -e, -en, -et, -en. In practice the 3rd person singular matters most: er habe, sie komme, er wisse, er könne. sein is irregular: ich sei, er sei, sie seien.\n\nPast: habe/sei + participle: Er sagte, er habe keine Zeit gehabt.\n\nWhen Konjunktiv I looks like the indicative (wir haben), use Konjunktiv II: Sie sagten, sie hätten keine Zeit.",

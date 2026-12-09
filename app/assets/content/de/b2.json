@@ -218,7 +218,8 @@
     "de.b2.u04.l03",
     "de.b2.u04.l04",
     "de.b2.u04.l05",
-    "de.b2.u04.l06"
+    "de.b2.u04.l06",
+    "de.b2.u04.l07"
    ],
    "sharedUnitId": "u.b2.04",
    "exerciseIds": [
@@ -1463,6 +1464,18 @@
    "id": "de.b2.u04.l06",
    "unitId": "de.b2.u04",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media literacy",
+    "ar": "قراءة: التعامل مع الإعلام"
+   },
+   "items": [],
+   "textId": "de.b2.text.three_questions_to_every_headline"
+  },
+  {
+   "id": "de.b2.u04.l07",
+   "unitId": "de.b2.u04",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -18872,6 +18885,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "de.b2.text.the_result_nobody_believed.audio",
    "wordCount": 88
+  },
+  {
+   "id": "de.b2.text.three_questions_to_every_headline",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Drei Fragen an jede Schlagzeile",
+   "body": "Eine Schlagzeile behauptet, ein Artikel erklärt. Wer nur die Schlagzeile liest, glaubt an diesem Morgen mehr, als er weiß. Ich stelle jeder Nachricht drei Fragen. Erstens: Wer behauptet das, und was weiß diese Person wirklich? Zweitens: Welche Zahl steht im Text, und woher kommt sie? Drittens: Wer hat den Satz bestätigt, und wer hat ihn nur weitergegeben? Meistens fehlt die Antwort auf die dritte Frage. Dann schreibe ich die Geschichte nicht weiter, auch wenn sie spannend klingt. Eine Nachricht, die niemand bestätigen kann, ist keine Nachricht, sondern ein Gerücht mit Datum.",
+   "translation": {
+    "en": "A headline claims, an article explains. Anyone who reads only the headline believes more that morning than they know. I ask every news item three questions. First: who claims this, and what does that person actually know? Second: which number is in the text, and where does it come from? Third: who confirmed the sentence, and who only passed it on? Most of the time the answer to the third question is missing. Then I do not carry the story further, even if it sounds exciting. A news item that nobody can confirm is not news but a rumour with a date.",
+    "ar": "العنوان بيدّعي، والمقال بيشرح. اللي بيقرا العنوان بس بيصدّق الصبح أكتر من اللي يعرفه. أنا بسأل كل خبر تلات أسئلة. الأول: مين اللي بيقول كده، وهو عارف إيه بالظبط؟ التاني: أنهي رقم في النص، وجاي منين؟ التالت: مين اللي أكد الجملة، ومين اللي نقلها بس؟ في الغالب إجابة السؤال التالت ناقصة. وقتها مابكملش القصة، حتى لو شكلها مشوقة. الخبر اللي محدش يقدر يأكده مش خبر، ده شائعة بتاريخ."
+   },
+   "glossary": [
+    "de.b2.vocab.behaupten",
+    "de.b2.vocab.schlagzeile",
+    "de.b2.vocab.zuverlaessig",
+    "de.b2.vocab.aussage"
+   ],
+   "questions": [
+    {
+     "question": "Was behauptet eine Schlagzeile?",
+     "options": [
+      "Eine Erklärung",
+      "Eine Behauptung",
+      "Eine Zahl ohne Quelle"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Welche Frage fehlt meistens?",
+     "options": [
+      "Wer das behauptet",
+      "Wer den Satz bestätigt hat",
+      "Welche Zahl im Text steht"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was ist ein unbestätigter Bericht für den Autor?",
+     "options": [
+      "Ein Gerücht mit Datum",
+      "Eine gute Geschichte",
+      "Ein Beweis"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.text.three_questions_to_every_headline.audio",
+   "wordCount": 91
   }
  ],
  "writingPrompts": [
@@ -19398,7 +19461,7 @@
   },
   {
    "id": "de.b2.u04.cloze.01",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Der Minister behauptet, die ____ sei zuverlässig.",
@@ -19409,7 +19472,7 @@
   },
   {
    "id": "de.b2.u04.cloze.02",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Der ____ sagte, er habe keine Zeit gehabt.",
@@ -19420,7 +19483,7 @@
   },
   {
    "id": "de.b2.u04.cloze.03",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Gefälschte Nachrichten ____ sich schnell.",
@@ -19431,7 +19494,7 @@
   },
   {
    "id": "de.b2.u04.cloze.04",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Der Redakteur prüfte jede ____ im Artikel.",
@@ -19442,7 +19505,7 @@
   },
   {
    "id": "de.b2.u04.cloze.05",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Die ____ war irreführend, deshalb korrigierten sie sie.",
@@ -19453,7 +19516,7 @@
   },
   {
    "id": "de.b2.u04.cloze.06",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Die Zeitung verlor Leser nach der ____.",
@@ -19464,7 +19527,7 @@
   },
   {
    "id": "de.b2.u04.cloze.07",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Der ____ sagte vor Gericht die Wahrheit.",
@@ -19475,7 +19538,7 @@
   },
   {
    "id": "de.b2.u04.cloze.08",
-   "lessonId": "de.b2.u04.l06",
+   "lessonId": "de.b2.u04.l07",
    "unitId": "de.b2.u04",
    "type": "cloze",
    "prompt": "Ich habe mein ____ für die Zeitung gekündigt.",

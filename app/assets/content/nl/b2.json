@@ -219,7 +219,8 @@
     "nl.b2.u04.l03",
     "nl.b2.u04.l04",
     "nl.b2.u04.l05",
-    "nl.b2.u04.l06"
+    "nl.b2.u04.l06",
+    "nl.b2.u04.l07"
    ],
    "sharedUnitId": "u.b2.04",
    "exerciseIds": [
@@ -1466,6 +1467,18 @@
    "id": "nl.b2.u04.l06",
    "unitId": "nl.b2.u04",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media literacy",
+    "ar": "قراءة: التعامل مع الإعلام"
+   },
+   "items": [],
+   "textId": "nl.b2.text.three_questions_to_every_headline"
+  },
+  {
+   "id": "nl.b2.u04.l07",
+   "unitId": "nl.b2.u04",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -18849,6 +18862,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.text.the_result_nobody_believed.audio",
    "wordCount": 86
+  },
+  {
+   "id": "nl.b2.text.three_questions_to_every_headline",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Drie vragen bij elke kop",
+   "body": "Een kop beweert, een artikel legt uit. Wie alleen de kop leest, gelooft die ochtend meer dan hij weet. Ik stel elk bericht drie vragen. Ten eerste: wie beweert dit, en wat weet die persoon echt? Ten tweede: welk cijfer staat in de tekst, en waar komt het vandaan? Ten derde: wie heeft de zin bevestigd, en wie heeft hem alleen doorgegeven? Meestal ontbreekt het antwoord op de derde vraag. Dan schrijf ik het verhaal niet verder, ook al klinkt het spannend. Een bericht dat niemand kan bevestigen is geen bericht, maar een gerucht met een datum.",
+   "translation": {
+    "en": "A headline claims, an article explains. Anyone who reads only the headline believes more that morning than they know. I ask every news item three questions. First: who claims this, and what does that person actually know? Second: which number is in the text, and where does it come from? Third: who confirmed the sentence, and who only passed it on? Most of the time the answer to the third question is missing. Then I do not carry the story further, even if it sounds exciting. A news item that nobody can confirm is not news but a rumour with a date.",
+    "ar": "العنوان بيدّعي، والمقال بيشرح. اللي بيقرا العنوان بس بيصدّق الصبح أكتر من اللي يعرفه. أنا بسأل كل خبر تلات أسئلة. الأول: مين اللي بيقول كده، وهو عارف إيه بالظبط؟ التاني: أنهي رقم في النص، وجاي منين؟ التالت: مين اللي أكد الجملة، ومين اللي نقلها بس؟ في الغالب إجابة السؤال التالت ناقصة. وقتها مابكملش القصة، حتى لو شكلها مشوقة. الخبر اللي محدش يقدر يأكده مش خبر، ده شائعة بتاريخ."
+   },
+   "glossary": [
+    "nl.b2.vocab.beweren",
+    "nl.b2.vocab.kop",
+    "nl.b2.vocab.betrouwbaar",
+    "nl.b2.vocab.uitspraak"
+   ],
+   "questions": [
+    {
+     "question": "Wat doet een kop?",
+     "options": [
+      "Hij legt uit",
+      "Hij beweert",
+      "Hij geeft een cijfer zonder bron"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Welke vraag ontbreekt meestal?",
+     "options": [
+      "Wie dit beweert",
+      "Wie de zin bevestigd heeft",
+      "Welk cijfer in de tekst staat"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat is een onbevestigd bericht voor de schrijver?",
+     "options": [
+      "Een gerucht met een datum",
+      "Een goed verhaal",
+      "Een bewijs"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.text.three_questions_to_every_headline.audio",
+   "wordCount": 97
   }
  ],
  "writingPrompts": [
@@ -19386,7 +19449,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.01",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De minister beweert dat de ____ betrouwbaar is.",
@@ -19397,7 +19460,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.02",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De ____ zei dat hij geen tijd had gehad.",
@@ -19408,7 +19471,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.03",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De redacteur controleerde elke ____ in het artikel.",
@@ -19419,7 +19482,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.04",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De ____ was misleidend, dus ze corrigeerden hem.",
@@ -19430,7 +19493,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.05",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "Anonieme ____ maken een verhaal moeilijk te verifiëren.",
@@ -19441,7 +19504,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.06",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De krant verloor lezers na de ____.",
@@ -19452,7 +19515,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.07",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "De ____ vertelde de waarheid voor de rechter.",
@@ -19463,7 +19526,7 @@
   },
   {
    "id": "nl.b2.u04.cloze.08",
-   "lessonId": "nl.b2.u04.l06",
+   "lessonId": "nl.b2.u04.l07",
    "unitId": "nl.b2.u04",
    "type": "cloze",
    "prompt": "Ik heb mijn ____ op de krant opgezegd.",

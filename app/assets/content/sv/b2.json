@@ -218,7 +218,8 @@
     "sv.b2.u04.l03",
     "sv.b2.u04.l04",
     "sv.b2.u04.l05",
-    "sv.b2.u04.l06"
+    "sv.b2.u04.l06",
+    "sv.b2.u04.l07"
    ],
    "sharedUnitId": "u.b2.04",
    "exerciseIds": [
@@ -1462,6 +1463,18 @@
    "id": "sv.b2.u04.l06",
    "unitId": "sv.b2.u04",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media literacy",
+    "ar": "قراءة: التعامل مع الإعلام"
+   },
+   "items": [],
+   "textId": "sv.b2.text.three_questions_to_every_headline"
+  },
+  {
+   "id": "sv.b2.u04.l07",
+   "unitId": "sv.b2.u04",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 4 review",
@@ -18814,6 +18827,56 @@
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.text.the_result_nobody_believed.audio",
    "wordCount": 78
+  },
+  {
+   "id": "sv.b2.text.three_questions_to_every_headline",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Tre frågor till varje rubrik",
+   "body": "En rubrik påstår, en artikel förklarar. Den som bara läser rubriken tror den morgonen mer än han vet. Jag ställer tre frågor till varje nyhet. För det första: vem påstår det här, och vad vet den personen egentligen? För det andra: vilken siffra står i texten, och var kommer den ifrån? För det tredje: vem har bekräftat meningen, och vem har bara fört den vidare? Oftast saknas svaret på den tredje frågan. Då skriver jag inte vidare på historien, även om den låter spännande. En nyhet som ingen kan bekräfta är ingen nyhet utan ett rykte med datum.",
+   "translation": {
+    "en": "A headline claims, an article explains. Anyone who reads only the headline believes more that morning than they know. I ask every news item three questions. First: who claims this, and what does that person actually know? Second: which number is in the text, and where does it come from? Third: who confirmed the sentence, and who only passed it on? Most of the time the answer to the third question is missing. Then I do not carry the story further, even if it sounds exciting. A news item that nobody can confirm is not news but a rumour with a date.",
+    "ar": "العنوان بيدّعي، والمقال بيشرح. اللي بيقرا العنوان بس بيصدّق الصبح أكتر من اللي يعرفه. أنا بسأل كل خبر تلات أسئلة. الأول: مين اللي بيقول كده، وهو عارف إيه بالظبط؟ التاني: أنهي رقم في النص، وجاي منين؟ التالت: مين اللي أكد الجملة، ومين اللي نقلها بس؟ في الغالب إجابة السؤال التالت ناقصة. وقتها مابكملش القصة، حتى لو شكلها مشوقة. الخبر اللي محدش يقدر يأكده مش خبر، ده شائعة بتاريخ."
+   },
+   "glossary": [
+    "sv.b2.vocab.pasta",
+    "sv.b2.vocab.rubrik",
+    "sv.b2.vocab.palitlig",
+    "sv.b2.vocab.uttalande"
+   ],
+   "questions": [
+    {
+     "question": "Vad gör en rubrik?",
+     "options": [
+      "Den förklarar",
+      "Den påstår",
+      "Den ger en siffra utan källa"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vilken fråga saknas oftast?",
+     "options": [
+      "Vem som påstår det",
+      "Vem som har bekräftat meningen",
+      "Vilken siffra som står i texten"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad är en obekräftad nyhet för skribenten?",
+     "options": [
+      "Ett rykte med datum",
+      "En bra historia",
+      "Ett bevis"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.text.three_questions_to_every_headline.audio",
+   "wordCount": 98
   }
  ],
  "writingPrompts": [
@@ -19340,7 +19403,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.01",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "Ministern påstår att ____ är pålitlig.",
@@ -19351,7 +19414,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.02",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "____ sa att han inte hade haft tid.",
@@ -19362,7 +19425,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.03",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "____ nyheter sprids snabbt.",
@@ -19373,7 +19436,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.04",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "Redaktören kontrollerade varje ____ i artikeln.",
@@ -19384,7 +19447,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.05",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "____ var vilseledande, så de rättade den.",
@@ -19395,7 +19458,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.06",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "Tidningen förlorade läsare efter ____.",
@@ -19406,7 +19469,7 @@
   },
   {
    "id": "sv.b2.u04.cloze.07",
-   "lessonId": "sv.b2.u04.l06",
+   "lessonId": "sv.b2.u04.l07",
    "unitId": "sv.b2.u04",
    "type": "cloze",
    "prompt": "____ berättade sanningen i domstolen.",
