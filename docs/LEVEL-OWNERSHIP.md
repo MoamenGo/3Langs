@@ -69,3 +69,24 @@ a handful of verbs and adjectives that B1 was already carrying. The dedupe took
 them out of B1, B1 fell from 146 to 91 words, and app CI failed on the floor.
 The twenty rows were removed from A2 and B1 went back to 102. Under rule 1 those
 words are B1's, and A2 gets different words in the same fields.
+
+## B1 build plan (in progress)
+
+B1 carries 15 content units plus the review unit and has to reach 660-700 words
+per language. At the start of the B1 pass it held 101 words, about seven per
+unit, so the plan is roughly 27 more words per unit, all of them inside the
+fields B1 owns: opinions and argument, education and learning, society and
+environment, work relations, media analysis, culture and reading.
+
+Order of work, so a half-finished level is still coherent:
+
+1. Vocabulary first, unit by unit, checking every candidate against the taught
+   lemmas of A0, A1, A2, B2 and C1 before it is written in. A row that belongs
+   to another level is dropped, not moved: the later levels must keep their own
+   words (rule 1).
+2. Sentences per unit, so each new word appears in a sentence the cloze pass can
+   cut from.
+3. Five or more reading texts, the same texts in de, nl and sv.
+4. Review sheets, then the three volumes with --fit and the scaled-page check.
+
+State at the last pass: 250 words per language, 45 sentences, no texts yet.

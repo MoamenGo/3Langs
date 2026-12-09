@@ -62,7 +62,8 @@
     "de.b1.u01.l02",
     "de.b1.u01.l03",
     "de.b1.u01.l04",
-    "de.b1.u01.l05"
+    "de.b1.u01.l05",
+    "de.b1.u01.l06"
    ],
    "sharedUnitId": "u.b1.01",
    "exerciseIds": [
@@ -146,8 +147,7 @@
     "de.b1.gram.u03.ex01",
     "de.b1.gram.u03.ex02",
     "de.b1.gram.u03.ex03",
-    "de.b1.gram.u03.ex04",
-    "de.b1.u03.cloze.01"
+    "de.b1.gram.u03.ex04"
    ],
    "recycleFrom": [
     "de.b1.u01",
@@ -221,7 +221,8 @@
     "de.b1.u05.l02",
     "de.b1.u05.l03",
     "de.b1.u05.l04",
-    "de.b1.u05.l05"
+    "de.b1.u05.l05",
+    "de.b1.u05.l06"
    ],
    "sharedUnitId": "u.b1.05",
    "exerciseIds": [
@@ -273,8 +274,7 @@
     "de.b1.gram.u06.ex03",
     "de.b1.gram.u06.ex04",
     "de.b1.u06.cloze.01",
-    "de.b1.u06.cloze.02",
-    "de.b1.u06.cloze.03"
+    "de.b1.u06.cloze.02"
    ],
    "recycleFrom": [
     "de.b1.u03",
@@ -529,8 +529,7 @@
     "de.b1.gram.u12.ex02",
     "de.b1.gram.u12.ex03",
     "de.b1.gram.u12.ex04",
-    "de.b1.u12.cloze.01",
-    "de.b1.u12.cloze.02"
+    "de.b1.u12.cloze.01"
    ],
    "recycleFrom": [
     "de.b1.u09",
@@ -704,7 +703,19 @@
     "ar": "التعليم والتعلم: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.bestehen"
+    "de.b1.vocab.bestehen",
+    "de.b1.vocab.verbessern",
+    "de.b1.vocab.faehigkeit",
+    "de.b1.vocab.talent",
+    "de.b1.vocab.anstrengung",
+    "de.b1.vocab.motivation",
+    "de.b1.vocab.disziplin",
+    "de.b1.vocab.neugier",
+    "de.b1.vocab.aufmerksamkeit",
+    "de.b1.vocab.strategie",
+    "de.b1.vocab.seminar",
+    "de.b1.vocab.tutor",
+    "de.b1.vocab.absolvieren"
    ]
   },
   {
@@ -717,13 +728,51 @@
     "ar": "التعليم والتعلم: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.verbessern"
+    "de.b1.vocab.praktisch",
+    "de.b1.vocab.rueckmeldung",
+    "de.b1.vocab.geduld",
+    "de.b1.vocab.sich_konzentrieren",
+    "de.b1.vocab.auswendig_lernen",
+    "de.b1.vocab.notiz",
+    "de.b1.vocab.ehrgeiz",
+    "de.b1.vocab.lehrplan",
+    "de.b1.vocab.bewertung",
+    "de.b1.vocab.aufsatz",
+    "de.b1.vocab.bibliotheksausweis",
+    "de.b1.vocab.lehrbuch",
+    "de.b1.vocab.wortschatz"
    ]
   },
   {
    "id": "de.b1.u01.l03",
    "unitId": "de.b1.u01",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Education and learning: words 3",
+    "ar": "التعليم والتعلم: كلمات 3"
+   },
+   "items": [
+    "de.b1.vocab.grammatikregel",
+    "de.b1.vocab.fluessigkeit",
+    "de.b1.vocab.uebersetzung",
+    "de.b1.vocab.einen_fehler_korrigieren",
+    "de.b1.vocab.wiederholung",
+    "de.b1.vocab.abgabefrist",
+    "de.b1.vocab.gruppenarbeit",
+    "de.b1.vocab.quellenangabe",
+    "de.b1.vocab.plagiat",
+    "de.b1.vocab.fernunterricht",
+    "de.b1.vocab.abendkurs",
+    "de.b1.vocab.einstufungstest",
+    "de.b1.vocab.fortschrittsbericht",
+    "de.b1.vocab.selbststudium"
+   ]
+  },
+  {
+   "id": "de.b1.u01.l04",
+   "unitId": "de.b1.u01",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "The Präteritum",
@@ -739,9 +788,9 @@
    ]
   },
   {
-   "id": "de.b1.u01.l04",
+   "id": "de.b1.u01.l05",
    "unitId": "de.b1.u01",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: education and learning",
@@ -754,9 +803,9 @@
    ]
   },
   {
-   "id": "de.b1.u01.l05",
+   "id": "de.b1.u01.l06",
    "unitId": "de.b1.u01",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -764,7 +813,45 @@
    },
    "items": [
     "de.b1.vocab.bestehen",
-    "de.b1.vocab.verbessern"
+    "de.b1.vocab.verbessern",
+    "de.b1.vocab.faehigkeit",
+    "de.b1.vocab.talent",
+    "de.b1.vocab.anstrengung",
+    "de.b1.vocab.motivation",
+    "de.b1.vocab.disziplin",
+    "de.b1.vocab.neugier",
+    "de.b1.vocab.aufmerksamkeit",
+    "de.b1.vocab.strategie",
+    "de.b1.vocab.seminar",
+    "de.b1.vocab.tutor",
+    "de.b1.vocab.absolvieren",
+    "de.b1.vocab.praktisch",
+    "de.b1.vocab.rueckmeldung",
+    "de.b1.vocab.geduld",
+    "de.b1.vocab.sich_konzentrieren",
+    "de.b1.vocab.auswendig_lernen",
+    "de.b1.vocab.notiz",
+    "de.b1.vocab.ehrgeiz",
+    "de.b1.vocab.lehrplan",
+    "de.b1.vocab.bewertung",
+    "de.b1.vocab.aufsatz",
+    "de.b1.vocab.bibliotheksausweis",
+    "de.b1.vocab.lehrbuch",
+    "de.b1.vocab.wortschatz",
+    "de.b1.vocab.grammatikregel",
+    "de.b1.vocab.fluessigkeit",
+    "de.b1.vocab.uebersetzung",
+    "de.b1.vocab.einen_fehler_korrigieren",
+    "de.b1.vocab.wiederholung",
+    "de.b1.vocab.abgabefrist",
+    "de.b1.vocab.gruppenarbeit",
+    "de.b1.vocab.quellenangabe",
+    "de.b1.vocab.plagiat",
+    "de.b1.vocab.fernunterricht",
+    "de.b1.vocab.abendkurs",
+    "de.b1.vocab.einstufungstest",
+    "de.b1.vocab.fortschrittsbericht",
+    "de.b1.vocab.selbststudium"
    ]
   },
   {
@@ -777,7 +864,12 @@
     "ar": "البحث عن شغل والتقديم: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.faehigkeit"
+    "de.b1.vocab.qualifikation",
+    "de.b1.vocab.voraussetzung",
+    "de.b1.vocab.arbeitsbelastung",
+    "de.b1.vocab.berufserfahrung",
+    "de.b1.vocab.gehaltsverhandlung",
+    "de.b1.vocab.unbefristete_vertrag"
    ]
   },
   {
@@ -790,7 +882,12 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.arbeitslos"
+    "de.b1.vocab.ueberstundenverguetung",
+    "de.b1.vocab.fortbildung",
+    "de.b1.vocab.berufsziel",
+    "de.b1.vocab.bewerber",
+    "de.b1.vocab.leistungsbeurteilung",
+    "de.b1.vocab.freiberuflich"
    ]
   },
   {
@@ -836,8 +933,18 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "de.b1.vocab.faehigkeit",
-    "de.b1.vocab.arbeitslos"
+    "de.b1.vocab.qualifikation",
+    "de.b1.vocab.voraussetzung",
+    "de.b1.vocab.arbeitsbelastung",
+    "de.b1.vocab.berufserfahrung",
+    "de.b1.vocab.gehaltsverhandlung",
+    "de.b1.vocab.unbefristete_vertrag",
+    "de.b1.vocab.ueberstundenverguetung",
+    "de.b1.vocab.fortbildung",
+    "de.b1.vocab.berufsziel",
+    "de.b1.vocab.bewerber",
+    "de.b1.vocab.leistungsbeurteilung",
+    "de.b1.vocab.freiberuflich"
    ]
   },
   {
@@ -850,9 +957,16 @@
     "ar": "العيش مع الآخرين: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.mitbewohner",
     "de.b1.vocab.regel",
-    "de.b1.vocab.teilen"
+    "de.b1.vocab.teilen",
+    "de.b1.vocab.respektieren",
+    "de.b1.vocab.sich_beschweren",
+    "de.b1.vocab.konflikt",
+    "de.b1.vocab.lassen",
+    "de.b1.vocab.hausordnung",
+    "de.b1.vocab.ordentlich",
+    "de.b1.vocab.mietanteil",
+    "de.b1.vocab.internetvertrag"
    ]
   },
   {
@@ -865,10 +979,17 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.respektieren",
-    "de.b1.vocab.sich_beschweren",
-    "de.b1.vocab.konflikt",
-    "de.b1.vocab.lassen"
+    "de.b1.vocab.hausarbeit",
+    "de.b1.vocab.sich_streiten_ueber",
+    "de.b1.vocab.toleranz",
+    "de.b1.vocab.besuch",
+    "de.b1.vocab.ruhezeiten",
+    "de.b1.vocab.reparaturmeldung",
+    "de.b1.vocab.untervermieten",
+    "de.b1.vocab.heizkostenrechnung",
+    "de.b1.vocab.muelltrennung",
+    "de.b1.vocab.haushalt",
+    "de.b1.vocab.gemeinsame_verantwortung"
    ]
   },
   {
@@ -914,13 +1035,27 @@
     "ar": "مراجعة الوحدة 3"
    },
    "items": [
-    "de.b1.vocab.mitbewohner",
     "de.b1.vocab.regel",
     "de.b1.vocab.teilen",
     "de.b1.vocab.respektieren",
     "de.b1.vocab.sich_beschweren",
     "de.b1.vocab.konflikt",
-    "de.b1.vocab.lassen"
+    "de.b1.vocab.lassen",
+    "de.b1.vocab.hausordnung",
+    "de.b1.vocab.ordentlich",
+    "de.b1.vocab.mietanteil",
+    "de.b1.vocab.internetvertrag",
+    "de.b1.vocab.hausarbeit",
+    "de.b1.vocab.sich_streiten_ueber",
+    "de.b1.vocab.toleranz",
+    "de.b1.vocab.besuch",
+    "de.b1.vocab.ruhezeiten",
+    "de.b1.vocab.reparaturmeldung",
+    "de.b1.vocab.untervermieten",
+    "de.b1.vocab.heizkostenrechnung",
+    "de.b1.vocab.muelltrennung",
+    "de.b1.vocab.haushalt",
+    "de.b1.vocab.gemeinsame_verantwortung"
    ]
   },
   {
@@ -935,7 +1070,17 @@
    "items": [
     "de.b1.vocab.ausgeben",
     "de.b1.vocab.konto",
-    "de.b1.vocab.schulden"
+    "de.b1.vocab.umtauschen",
+    "de.b1.vocab.wertvoll",
+    "de.b1.vocab.haushaltsplan",
+    "de.b1.vocab.ausgabe",
+    "de.b1.vocab.zinssatz",
+    "de.b1.vocab.rate",
+    "de.b1.vocab.bankkonto",
+    "de.b1.vocab.ueberweisen",
+    "de.b1.vocab.abheben",
+    "de.b1.vocab.geld_wechseln",
+    "de.b1.vocab.schnaeppchen"
    ]
   },
   {
@@ -948,10 +1093,19 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.angebot",
-    "de.b1.vocab.verbraucher",
-    "de.b1.vocab.umtauschen",
-    "de.b1.vocab.wertvoll"
+    "de.b1.vocab.teure_gewohnheit",
+    "de.b1.vocab.schulden_haben",
+    "de.b1.vocab.sich_leisten",
+    "de.b1.vocab.monatsrate",
+    "de.b1.vocab.steuer",
+    "de.b1.vocab.versicherungspolice",
+    "de.b1.vocab.rentenkasse",
+    "de.b1.vocab.investition",
+    "de.b1.vocab.gewinn",
+    "de.b1.vocab.verlust",
+    "de.b1.vocab.belege_aufbewahren",
+    "de.b1.vocab.geldsorgen",
+    "de.b1.vocab.preis_leistungs_verhaeltnis"
    ]
   },
   {
@@ -999,11 +1153,30 @@
    "items": [
     "de.b1.vocab.ausgeben",
     "de.b1.vocab.konto",
-    "de.b1.vocab.schulden",
-    "de.b1.vocab.angebot",
-    "de.b1.vocab.verbraucher",
     "de.b1.vocab.umtauschen",
-    "de.b1.vocab.wertvoll"
+    "de.b1.vocab.wertvoll",
+    "de.b1.vocab.haushaltsplan",
+    "de.b1.vocab.ausgabe",
+    "de.b1.vocab.zinssatz",
+    "de.b1.vocab.rate",
+    "de.b1.vocab.bankkonto",
+    "de.b1.vocab.ueberweisen",
+    "de.b1.vocab.abheben",
+    "de.b1.vocab.geld_wechseln",
+    "de.b1.vocab.schnaeppchen",
+    "de.b1.vocab.teure_gewohnheit",
+    "de.b1.vocab.schulden_haben",
+    "de.b1.vocab.sich_leisten",
+    "de.b1.vocab.monatsrate",
+    "de.b1.vocab.steuer",
+    "de.b1.vocab.versicherungspolice",
+    "de.b1.vocab.rentenkasse",
+    "de.b1.vocab.investition",
+    "de.b1.vocab.gewinn",
+    "de.b1.vocab.verlust",
+    "de.b1.vocab.belege_aufbewahren",
+    "de.b1.vocab.geldsorgen",
+    "de.b1.vocab.preis_leistungs_verhaeltnis"
    ]
   },
   {
@@ -1019,8 +1192,18 @@
     "de.b1.vocab.umwelt",
     "de.b1.vocab.natur",
     "de.b1.vocab.klima",
-    "de.b1.vocab.energie",
-    "de.b1.vocab.verschmutzung"
+    "de.b1.vocab.verschmutzung",
+    "de.b1.vocab.recyceln",
+    "de.b1.vocab.baum",
+    "de.b1.vocab.verschwenden",
+    "de.b1.vocab.zukunft",
+    "de.b1.vocab.erneuerbar",
+    "de.b1.vocab.solaranlage",
+    "de.b1.vocab.windrad",
+    "de.b1.vocab.art",
+    "de.b1.vocab.plastikmuell",
+    "de.b1.vocab.oekologische_fussabdruck",
+    "de.b1.vocab.bewusstsein"
    ]
   },
   {
@@ -1033,17 +1216,56 @@
     "ar": "البيئة والطبيعة: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.schuetzen",
-    "de.b1.vocab.recyceln",
-    "de.b1.vocab.baum",
-    "de.b1.vocab.verschwenden",
-    "de.b1.vocab.zukunft"
+    "de.b1.vocab.kampagne",
+    "de.b1.vocab.protest",
+    "de.b1.vocab.petition",
+    "de.b1.vocab.redakteur",
+    "de.b1.vocab.senden",
+    "de.b1.vocab.falschnachricht",
+    "de.b1.vocab.zensur",
+    "de.b1.vocab.pressefreiheit",
+    "de.b1.vocab.einseitig",
+    "de.b1.vocab.statistik",
+    "de.b1.vocab.umfrage",
+    "de.b1.vocab.gruenflaeche",
+    "de.b1.vocab.luftqualitaet",
+    "de.b1.vocab.kompost",
+    "de.b1.vocab.wasserknappheit",
+    "de.b1.vocab.abholzung"
    ]
   },
   {
    "id": "de.b1.u05.l03",
    "unitId": "de.b1.u05",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Environment and nature: words 3",
+    "ar": "البيئة والطبيعة: كلمات 3"
+   },
+   "items": [
+    "de.b1.vocab.temperaturanstieg",
+    "de.b1.vocab.extremwetter",
+    "de.b1.vocab.insekt",
+    "de.b1.vocab.verhaltensaenderung",
+    "de.b1.vocab.verantwortlich",
+    "de.b1.vocab.aufklaerungskampagne",
+    "de.b1.vocab.aufraeumtag",
+    "de.b1.vocab.wiederverwendbar",
+    "de.b1.vocab.verpackung",
+    "de.b1.vocab.regionale_produkte",
+    "de.b1.vocab.landwirtschaft",
+    "de.b1.vocab.bewaesserung",
+    "de.b1.vocab.staudamm",
+    "de.b1.vocab.solarpark",
+    "de.b1.vocab.windpark",
+    "de.b1.vocab.co2_steuer"
+   ]
+  },
+  {
+   "id": "de.b1.u05.l04",
+   "unitId": "de.b1.u05",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "The passive in all tenses; werden as main verb",
@@ -1059,9 +1281,9 @@
    ]
   },
   {
-   "id": "de.b1.u05.l04",
+   "id": "de.b1.u05.l05",
    "unitId": "de.b1.u05",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: environment and nature",
@@ -1074,9 +1296,9 @@
    ]
   },
   {
-   "id": "de.b1.u05.l05",
+   "id": "de.b1.u05.l06",
    "unitId": "de.b1.u05",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -1086,13 +1308,50 @@
     "de.b1.vocab.umwelt",
     "de.b1.vocab.natur",
     "de.b1.vocab.klima",
-    "de.b1.vocab.energie",
     "de.b1.vocab.verschmutzung",
-    "de.b1.vocab.schuetzen",
     "de.b1.vocab.recyceln",
     "de.b1.vocab.baum",
     "de.b1.vocab.verschwenden",
-    "de.b1.vocab.zukunft"
+    "de.b1.vocab.zukunft",
+    "de.b1.vocab.erneuerbar",
+    "de.b1.vocab.solaranlage",
+    "de.b1.vocab.windrad",
+    "de.b1.vocab.art",
+    "de.b1.vocab.plastikmuell",
+    "de.b1.vocab.oekologische_fussabdruck",
+    "de.b1.vocab.bewusstsein",
+    "de.b1.vocab.kampagne",
+    "de.b1.vocab.protest",
+    "de.b1.vocab.petition",
+    "de.b1.vocab.redakteur",
+    "de.b1.vocab.senden",
+    "de.b1.vocab.falschnachricht",
+    "de.b1.vocab.zensur",
+    "de.b1.vocab.pressefreiheit",
+    "de.b1.vocab.einseitig",
+    "de.b1.vocab.statistik",
+    "de.b1.vocab.umfrage",
+    "de.b1.vocab.gruenflaeche",
+    "de.b1.vocab.luftqualitaet",
+    "de.b1.vocab.kompost",
+    "de.b1.vocab.wasserknappheit",
+    "de.b1.vocab.abholzung",
+    "de.b1.vocab.temperaturanstieg",
+    "de.b1.vocab.extremwetter",
+    "de.b1.vocab.insekt",
+    "de.b1.vocab.verhaltensaenderung",
+    "de.b1.vocab.verantwortlich",
+    "de.b1.vocab.aufklaerungskampagne",
+    "de.b1.vocab.aufraeumtag",
+    "de.b1.vocab.wiederverwendbar",
+    "de.b1.vocab.verpackung",
+    "de.b1.vocab.regionale_produkte",
+    "de.b1.vocab.landwirtschaft",
+    "de.b1.vocab.bewaesserung",
+    "de.b1.vocab.staudamm",
+    "de.b1.vocab.solarpark",
+    "de.b1.vocab.windpark",
+    "de.b1.vocab.co2_steuer"
    ]
   },
   {
@@ -1107,8 +1366,12 @@
    "items": [
     "de.b1.vocab.nachrichten",
     "de.b1.vocab.artikel",
-    "de.b1.vocab.berichten",
-    "de.b1.vocab.journalist"
+    "de.b1.vocab.meinung",
+    "de.b1.vocab.trotzdem",
+    "de.b1.vocab.diagnose",
+    "de.b1.vocab.impfung",
+    "de.b1.vocab.nebenwirkung",
+    "de.b1.vocab.chronisch"
    ]
   },
   {
@@ -1121,10 +1384,14 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.meinung",
-    "de.b1.vocab.behaupten",
-    "de.b1.vocab.trotzdem",
-    "de.b1.vocab.quelle"
+    "de.b1.vocab.ueberweisung",
+    "de.b1.vocab.sucht",
+    "de.b1.vocab.hauptfigur",
+    "de.b1.vocab.kasse",
+    "de.b1.vocab.galerie",
+    "de.b1.vocab.skulptur",
+    "de.b1.vocab.kritik",
+    "de.b1.vocab.auffuehrung"
    ]
   },
   {
@@ -1172,12 +1439,20 @@
    "items": [
     "de.b1.vocab.nachrichten",
     "de.b1.vocab.artikel",
-    "de.b1.vocab.berichten",
-    "de.b1.vocab.journalist",
     "de.b1.vocab.meinung",
-    "de.b1.vocab.behaupten",
     "de.b1.vocab.trotzdem",
-    "de.b1.vocab.quelle"
+    "de.b1.vocab.diagnose",
+    "de.b1.vocab.impfung",
+    "de.b1.vocab.nebenwirkung",
+    "de.b1.vocab.chronisch",
+    "de.b1.vocab.ueberweisung",
+    "de.b1.vocab.sucht",
+    "de.b1.vocab.hauptfigur",
+    "de.b1.vocab.kasse",
+    "de.b1.vocab.galerie",
+    "de.b1.vocab.skulptur",
+    "de.b1.vocab.kritik",
+    "de.b1.vocab.auffuehrung"
    ]
   },
   {
@@ -1272,7 +1547,6 @@
    },
    "items": [
     "de.b1.vocab.kunst",
-    "de.b1.vocab.ausstellung",
     "de.b1.vocab.gemaelde"
    ]
   },
@@ -1287,7 +1561,6 @@
    },
    "items": [
     "de.b1.vocab.kuenstler",
-    "de.b1.vocab.publikum",
     "de.b1.vocab.nachdem",
     "de.b1.vocab.bevor"
    ]
@@ -1336,10 +1609,8 @@
    },
    "items": [
     "de.b1.vocab.kunst",
-    "de.b1.vocab.ausstellung",
     "de.b1.vocab.gemaelde",
     "de.b1.vocab.kuenstler",
-    "de.b1.vocab.publikum",
     "de.b1.vocab.nachdem",
     "de.b1.vocab.bevor"
    ]
@@ -1355,8 +1626,9 @@
    },
    "items": [
     "de.b1.vocab.verkehr",
-    "de.b1.vocab.stau",
-    "de.b1.vocab.verbindung"
+    "de.b1.vocab.verbindung",
+    "de.b1.vocab.oeffentlichen_verkehrsmittel",
+    "de.b1.vocab.wegen"
    ]
   },
   {
@@ -1369,9 +1641,10 @@
     "ar": "السفر والتنقل: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.oeffentlichen_verkehrsmittel",
-    "de.b1.vocab.wegen",
-    "de.b1.vocab.statt"
+    "de.b1.vocab.statt",
+    "de.b1.vocab.gehweg",
+    "de.b1.vocab.kreisverkehr",
+    "de.b1.vocab.geschwindigkeitsbegrenzung"
    ]
   },
   {
@@ -1418,11 +1691,13 @@
    },
    "items": [
     "de.b1.vocab.verkehr",
-    "de.b1.vocab.stau",
     "de.b1.vocab.verbindung",
     "de.b1.vocab.oeffentlichen_verkehrsmittel",
     "de.b1.vocab.wegen",
-    "de.b1.vocab.statt"
+    "de.b1.vocab.statt",
+    "de.b1.vocab.gehweg",
+    "de.b1.vocab.kreisverkehr",
+    "de.b1.vocab.geschwindigkeitsbegrenzung"
    ]
   },
   {
@@ -1435,11 +1710,12 @@
     "ar": "السياسة والمجتمع: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.politik",
     "de.b1.vocab.regierung",
     "de.b1.vocab.wahl",
     "de.b1.vocab.waehlen",
-    "de.b1.vocab.buerger"
+    "de.b1.vocab.buerger",
+    "de.b1.vocab.gleich",
+    "de.b1.vocab.je_desto"
    ]
   },
   {
@@ -1452,11 +1728,13 @@
     "ar": "السياسة والمجتمع: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.gesellschaft",
-    "de.b1.vocab.gesetz",
-    "de.b1.vocab.recht",
-    "de.b1.vocab.gleich",
-    "de.b1.vocab.je_desto"
+    "de.b1.vocab.ratssitzung",
+    "de.b1.vocab.gemeindesteuer",
+    "de.b1.vocab.zuschuss",
+    "de.b1.vocab.sich_beim_rat_beschweren",
+    "de.b1.vocab.wahlversprechen",
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.mitgefuehl"
    ]
   },
   {
@@ -1502,16 +1780,19 @@
     "ar": "مراجعة الوحدة 10"
    },
    "items": [
-    "de.b1.vocab.politik",
     "de.b1.vocab.regierung",
     "de.b1.vocab.wahl",
     "de.b1.vocab.waehlen",
     "de.b1.vocab.buerger",
-    "de.b1.vocab.gesellschaft",
-    "de.b1.vocab.gesetz",
-    "de.b1.vocab.recht",
     "de.b1.vocab.gleich",
-    "de.b1.vocab.je_desto"
+    "de.b1.vocab.je_desto",
+    "de.b1.vocab.ratssitzung",
+    "de.b1.vocab.gemeindesteuer",
+    "de.b1.vocab.zuschuss",
+    "de.b1.vocab.sich_beim_rat_beschweren",
+    "de.b1.vocab.wahlversprechen",
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.mitgefuehl"
    ]
   },
   {
@@ -1527,7 +1808,13 @@
     "de.b1.vocab.gefuehl",
     "de.b1.vocab.wuetend",
     "de.b1.vocab.eifersuechtig",
-    "de.b1.vocab.vertrauen"
+    "de.b1.vocab.vertrauen_2",
+    "de.b1.vocab.warten_auf",
+    "de.b1.vocab.denken_an",
+    "de.b1.vocab.angst_haben_vor",
+    "de.b1.vocab.traeumen_von",
+    "de.b1.vocab.einsamkeit",
+    "de.b1.vocab.eifersucht"
    ]
   },
   {
@@ -1540,10 +1827,16 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.warten_auf",
-    "de.b1.vocab.denken_an",
-    "de.b1.vocab.angst_haben_vor",
-    "de.b1.vocab.traeumen_von"
+    "de.b1.vocab.wut",
+    "de.b1.vocab.hoffnung",
+    "de.b1.vocab.erleichterung",
+    "de.b1.vocab.empathie",
+    "de.b1.vocab.software",
+    "de.b1.vocab.hardware",
+    "de.b1.vocab.digital",
+    "de.b1.vocab.hacker",
+    "de.b1.vocab.sicherheit_im_netz",
+    "de.b1.vocab.aktualisierung"
    ]
   },
   {
@@ -1592,11 +1885,23 @@
     "de.b1.vocab.gefuehl",
     "de.b1.vocab.wuetend",
     "de.b1.vocab.eifersuechtig",
-    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.vertrauen_2",
     "de.b1.vocab.warten_auf",
     "de.b1.vocab.denken_an",
     "de.b1.vocab.angst_haben_vor",
-    "de.b1.vocab.traeumen_von"
+    "de.b1.vocab.traeumen_von",
+    "de.b1.vocab.einsamkeit",
+    "de.b1.vocab.eifersucht",
+    "de.b1.vocab.wut",
+    "de.b1.vocab.hoffnung",
+    "de.b1.vocab.erleichterung",
+    "de.b1.vocab.empathie",
+    "de.b1.vocab.software",
+    "de.b1.vocab.hardware",
+    "de.b1.vocab.digital",
+    "de.b1.vocab.hacker",
+    "de.b1.vocab.sicherheit_im_netz",
+    "de.b1.vocab.aktualisierung"
    ]
   },
   {
@@ -1612,7 +1917,11 @@
     "de.b1.vocab.wissenschaft",
     "de.b1.vocab.erfindung",
     "de.b1.vocab.entwickeln",
-    "de.b1.vocab.geraet"
+    "de.b1.vocab.geraet",
+    "de.b1.vocab.wachsend",
+    "de.b1.vocab.entwickelt",
+    "de.b1.vocab.meisterschaft",
+    "de.b1.vocab.schiedsrichter"
    ]
   },
   {
@@ -1625,11 +1934,15 @@
     "ar": "العلوم والتكنولوجيا: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.daten",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.fortschritt",
-    "de.b1.vocab.wachsend",
-    "de.b1.vocab.entwickelt"
+    "de.b1.vocab.stadion",
+    "de.b1.vocab.mitglied",
+    "de.b1.vocab.ehrenamtliche_arbeit",
+    "de.b1.vocab.auslandssemester",
+    "de.b1.vocab.studiengebuehr",
+    "de.b1.vocab.unterkunft",
+    "de.b1.vocab.kulturschock",
+    "de.b1.vocab.anfrage",
+    "de.b1.vocab.kursdetails"
    ]
   },
   {
@@ -1679,11 +1992,19 @@
     "de.b1.vocab.erfindung",
     "de.b1.vocab.entwickeln",
     "de.b1.vocab.geraet",
-    "de.b1.vocab.daten",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.fortschritt",
     "de.b1.vocab.wachsend",
-    "de.b1.vocab.entwickelt"
+    "de.b1.vocab.entwickelt",
+    "de.b1.vocab.meisterschaft",
+    "de.b1.vocab.schiedsrichter",
+    "de.b1.vocab.stadion",
+    "de.b1.vocab.mitglied",
+    "de.b1.vocab.ehrenamtliche_arbeit",
+    "de.b1.vocab.auslandssemester",
+    "de.b1.vocab.studiengebuehr",
+    "de.b1.vocab.unterkunft",
+    "de.b1.vocab.kulturschock",
+    "de.b1.vocab.anfrage",
+    "de.b1.vocab.kursdetails"
    ]
   },
   {
@@ -1697,7 +2018,9 @@
    },
    "items": [
     "de.b1.vocab.wettbewerb",
-    "de.b1.vocab.sowohl_als_auch"
+    "de.b1.vocab.sowohl_als_auch",
+    "de.b1.vocab.weder_noch",
+    "de.b1.vocab.entweder_oder"
    ]
   },
   {
@@ -1710,8 +2033,10 @@
     "ar": "الرياضة والترفيه: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.weder_noch",
-    "de.b1.vocab.entweder_oder"
+    "de.b1.vocab.bestaetigung",
+    "de.b1.vocab.grussformel",
+    "de.b1.vocab.bewerbungsfrist",
+    "de.b1.vocab.zulassungsvoraussetzung"
    ]
   },
   {
@@ -1760,7 +2085,11 @@
     "de.b1.vocab.wettbewerb",
     "de.b1.vocab.sowohl_als_auch",
     "de.b1.vocab.weder_noch",
-    "de.b1.vocab.entweder_oder"
+    "de.b1.vocab.entweder_oder",
+    "de.b1.vocab.bestaetigung",
+    "de.b1.vocab.grussformel",
+    "de.b1.vocab.bewerbungsfrist",
+    "de.b1.vocab.zulassungsvoraussetzung"
    ]
   },
   {
@@ -1773,9 +2102,8 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
-    "de.b1.vocab.integration"
+    "de.b1.vocab.kultur"
    ]
   },
   {
@@ -1788,8 +2116,6 @@
     "ar": "العيش في الخارج: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.heimweh",
-    "de.b1.vocab.kultur",
     "de.b1.vocab.sich_gewoehnen_an",
     "de.b1.vocab.wahrscheinlich"
    ]
@@ -1837,10 +2163,7 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
-    "de.b1.vocab.auswandern",
     "de.b1.vocab.auslaender",
-    "de.b1.vocab.integration",
-    "de.b1.vocab.heimweh",
     "de.b1.vocab.kultur",
     "de.b1.vocab.sich_gewoehnen_an",
     "de.b1.vocab.wahrscheinlich"
@@ -1856,7 +2179,6 @@
     "ar": "الرسائل والإيميلات الرسمية: كلمات 1"
    },
    "items": [
-    "de.b1.vocab.anfrage",
     "de.b1.vocab.informieren",
     "de.b1.vocab.mit_freundlichen_gruessen",
     "de.b1.vocab.sehr_geehrte_damen_und_herren"
@@ -1921,7 +2243,6 @@
     "ar": "مراجعة الوحدة 15"
    },
    "items": [
-    "de.b1.vocab.anfrage",
     "de.b1.vocab.informieren",
     "de.b1.vocab.mit_freundlichen_gruessen",
     "de.b1.vocab.sehr_geehrte_damen_und_herren",
@@ -1942,35 +2263,35 @@
    },
    "items": [
     "de.b1.vocab.bestehen",
-    "de.b1.vocab.arbeitslos",
-    "de.b1.vocab.teilen",
+    "de.b1.vocab.aufmerksamkeit",
+    "de.b1.vocab.sich_konzentrieren",
+    "de.b1.vocab.lehrbuch",
+    "de.b1.vocab.gruppenarbeit",
+    "de.b1.vocab.qualifikation",
+    "de.b1.vocab.berufsziel",
     "de.b1.vocab.konflikt",
-    "de.b1.vocab.konto",
-    "de.b1.vocab.verbraucher",
-    "de.b1.vocab.umwelt",
-    "de.b1.vocab.energie",
-    "de.b1.vocab.recyceln",
-    "de.b1.vocab.zukunft",
-    "de.b1.vocab.berichten",
-    "de.b1.vocab.behaupten",
-    "de.b1.vocab.patient",
-    "de.b1.vocab.vermeiden",
+    "de.b1.vocab.toleranz",
+    "de.b1.vocab.gemeinsame_verantwortung",
+    "de.b1.vocab.rate",
+    "de.b1.vocab.sich_leisten",
+    "de.b1.vocab.belege_aufbewahren",
+    "de.b1.vocab.baum",
+    "de.b1.vocab.oekologische_fussabdruck",
+    "de.b1.vocab.zensur",
+    "de.b1.vocab.wasserknappheit",
+    "de.b1.vocab.aufraeumtag",
+    "de.b1.vocab.windpark",
+    "de.b1.vocab.nebenwirkung",
+    "de.b1.vocab.kritik",
     "de.b1.vocab.kunst",
-    "de.b1.vocab.kuenstler",
-    "de.b1.vocab.bevor",
-    "de.b1.vocab.verbindung",
-    "de.b1.vocab.statt",
-    "de.b1.vocab.wahl",
-    "de.b1.vocab.gesellschaft",
-    "de.b1.vocab.gleich",
-    "de.b1.vocab.wuetend",
-    "de.b1.vocab.warten_auf",
-    "de.b1.vocab.traeumen_von",
+    "de.b1.vocab.wegen",
+    "de.b1.vocab.buerger",
+    "de.b1.vocab.vertrauen",
+    "de.b1.vocab.angst_haben_vor",
+    "de.b1.vocab.software",
     "de.b1.vocab.entwickeln",
-    "de.b1.vocab.roboter",
-    "de.b1.vocab.entwickelt",
-    "de.b1.vocab.weder_noch",
-    "de.b1.vocab.auslaender"
+    "de.b1.vocab.ehrenamtliche_arbeit",
+    "de.b1.vocab.sowohl_als_auch"
    ]
   },
   {
@@ -2033,52 +2354,896 @@
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "مهارة",
-    "en": "skill"
+    "ar": "قدرة",
+    "en": "ability"
    },
-   "conceptId": "c.b1.skill",
+   "conceptId": "c.b1.ability",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.faehigkeit.audio"
   },
   {
-   "id": "de.b1.vocab.arbeitslos",
-   "lemma": "arbeitslos",
+   "id": "de.b1.vocab.talent",
+   "lemma": "Talent",
+   "article": "das",
+   "plural": "Talente",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موهبة",
+    "en": "talent"
+   },
+   "conceptId": "c.b1.talent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.talent.audio"
+  },
+  {
+   "id": "de.b1.vocab.anstrengung",
+   "lemma": "Anstrengung",
+   "article": "die",
+   "plural": "Anstrengungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجهود",
+    "en": "effort"
+   },
+   "conceptId": "c.b1.effort",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anstrengung.audio"
+  },
+  {
+   "id": "de.b1.vocab.motivation",
+   "lemma": "Motivation",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دافع",
+    "en": "motivation"
+   },
+   "conceptId": "c.b1.motivation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.motivation.audio"
+  },
+  {
+   "id": "de.b1.vocab.disziplin",
+   "lemma": "Disziplin",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انضباط",
+    "en": "discipline"
+   },
+   "conceptId": "c.b1.discipline",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.disziplin.audio"
+  },
+  {
+   "id": "de.b1.vocab.neugier",
+   "lemma": "Neugier",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فضول",
+    "en": "curiosity"
+   },
+   "conceptId": "c.b1.curiosity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.neugier.audio"
+  },
+  {
+   "id": "de.b1.vocab.aufmerksamkeit",
+   "lemma": "Aufmerksamkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتباه",
+    "en": "attention"
+   },
+   "conceptId": "c.b1.attention",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.aufmerksamkeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.strategie",
+   "lemma": "Strategie",
+   "article": "die",
+   "plural": "Strategien",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استراتيجية",
+    "en": "strategy"
+   },
+   "conceptId": "c.b1.strategy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.strategie.audio"
+  },
+  {
+   "id": "de.b1.vocab.seminar",
+   "lemma": "Seminar",
+   "article": "das",
+   "plural": "Seminare",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيمنار",
+    "en": "seminar"
+   },
+   "conceptId": "c.b1.seminar",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.seminar.audio"
+  },
+  {
+   "id": "de.b1.vocab.tutor",
+   "lemma": "Tutor",
+   "article": "der",
+   "plural": "Tutoren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرس خصوصي",
+    "en": "tutor"
+   },
+   "conceptId": "c.b1.tutor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.tutor.audio"
+  },
+  {
+   "id": "de.b1.vocab.absolvieren",
+   "lemma": "absolvieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتخرج",
+    "en": "to graduate"
+   },
+   "conceptId": "c.b1.graduate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.absolvieren.audio"
+  },
+  {
+   "id": "de.b1.vocab.praktisch",
+   "lemma": "praktisch",
    "article": null,
    "plural": null,
    "pos": "adjective",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
+    "ar": "عملي",
+    "en": "practical"
    },
-   "conceptId": "c.b1.unemployed",
+   "conceptId": "c.b1.practical",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.arbeitslos.audio"
+   "audioId": "de.b1.vocab.praktisch.audio"
   },
   {
-   "id": "de.b1.vocab.mitbewohner",
-   "lemma": "Mitbewohner",
-   "article": "der",
-   "plural": "Mitbewohner",
+   "id": "de.b1.vocab.rueckmeldung",
+   "lemma": "Rückmeldung",
+   "article": "die",
+   "plural": "Rückmeldungen",
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "شريك في السكن",
-    "en": "flatmate"
+    "ar": "ملاحظات",
+    "en": "feedback"
    },
-   "conceptId": "c.b1.flatmate",
-   "sentenceIds": [
-    "de.b1.sent.u03_01"
-   ],
+   "conceptId": "c.b1.feedback",
+   "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.mitbewohner.audio"
+   "audioId": "de.b1.vocab.rueckmeldung.audio"
+  },
+  {
+   "id": "de.b1.vocab.geduld",
+   "lemma": "Geduld",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صبر",
+    "en": "patience"
+   },
+   "conceptId": "c.b1.patience",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geduld.audio"
+  },
+  {
+   "id": "de.b1.vocab.sich_konzentrieren",
+   "lemma": "sich konzentrieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يركز",
+    "en": "to concentrate"
+   },
+   "conceptId": "c.b1.concentrate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_konzentrieren.audio"
+  },
+  {
+   "id": "de.b1.vocab.auswendig_lernen",
+   "lemma": "auswendig lernen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ",
+    "en": "to memorise"
+   },
+   "conceptId": "c.b1.memorise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auswendig_lernen.audio"
+  },
+  {
+   "id": "de.b1.vocab.notiz",
+   "lemma": "Notiz",
+   "article": "die",
+   "plural": "Notizen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملاحظة",
+    "en": "note"
+   },
+   "conceptId": "c.b1.note_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.notiz.audio"
+  },
+  {
+   "id": "de.b1.vocab.ehrgeiz",
+   "lemma": "Ehrgeiz",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طموح",
+    "en": "ambition"
+   },
+   "conceptId": "c.b1.ambition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ehrgeiz.audio"
+  },
+  {
+   "id": "de.b1.vocab.lehrplan",
+   "lemma": "Lehrplan",
+   "article": "der",
+   "plural": "Lehrpläne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منهج",
+    "en": "syllabus"
+   },
+   "conceptId": "c.b1.curriculum",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.lehrplan.audio"
+  },
+  {
+   "id": "de.b1.vocab.bewertung",
+   "lemma": "Bewertung",
+   "article": "die",
+   "plural": "Bewertungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقييم",
+    "en": "assessment"
+   },
+   "conceptId": "c.b1.assessment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewertung.audio"
+  },
+  {
+   "id": "de.b1.vocab.aufsatz",
+   "lemma": "Aufsatz",
+   "article": "der",
+   "plural": "Aufsätze",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال",
+    "en": "essay"
+   },
+   "conceptId": "c.b1.essay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.aufsatz.audio"
+  },
+  {
+   "id": "de.b1.vocab.bibliotheksausweis",
+   "lemma": "Bibliotheksausweis",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارنيه مكتبة",
+    "en": "library card"
+   },
+   "conceptId": "c.b1.library_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bibliotheksausweis.audio"
+  },
+  {
+   "id": "de.b1.vocab.lehrbuch",
+   "lemma": "Lehrbuch",
+   "article": "das",
+   "plural": "Lehrbücher",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كتاب دراسي",
+    "en": "textbook"
+   },
+   "conceptId": "c.b1.textbook",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.lehrbuch.audio"
+  },
+  {
+   "id": "de.b1.vocab.wortschatz",
+   "lemma": "Wortschatz",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفردات",
+    "en": "vocabulary"
+   },
+   "conceptId": "c.b1.vocabulary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wortschatz.audio"
+  },
+  {
+   "id": "de.b1.vocab.grammatikregel",
+   "lemma": "Grammatikregel",
+   "article": "die",
+   "plural": "Grammatikregeln",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة نحوية",
+    "en": "grammar rule"
+   },
+   "conceptId": "c.b1.grammar_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.grammatikregel.audio"
+  },
+  {
+   "id": "de.b1.vocab.fluessigkeit",
+   "lemma": "Flüssigkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طلاقة",
+    "en": "fluency"
+   },
+   "conceptId": "c.b1.fluency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fluessigkeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.uebersetzung",
+   "lemma": "Übersetzung",
+   "article": "die",
+   "plural": "Übersetzungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترجمة",
+    "en": "translation"
+   },
+   "conceptId": "c.b1.translation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.uebersetzung.audio"
+  },
+  {
+   "id": "de.b1.vocab.einen_fehler_korrigieren",
+   "lemma": "einen Fehler korrigieren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصحح غلطة",
+    "en": "to correct a mistake"
+   },
+   "conceptId": "c.b1.mistake_correct",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einen_fehler_korrigieren.audio"
+  },
+  {
+   "id": "de.b1.vocab.wiederholung",
+   "lemma": "Wiederholung",
+   "article": "die",
+   "plural": "Wiederholungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراجعة",
+    "en": "revision"
+   },
+   "conceptId": "c.b1.revision",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wiederholung.audio"
+  },
+  {
+   "id": "de.b1.vocab.abgabefrist",
+   "lemma": "Abgabefrist",
+   "article": "die",
+   "plural": "Abgabefristen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موعد التسليم",
+    "en": "submission deadline"
+   },
+   "conceptId": "c.b1.deadline_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.abgabefrist.audio"
+  },
+  {
+   "id": "de.b1.vocab.gruppenarbeit",
+   "lemma": "Gruppenarbeit",
+   "article": "die",
+   "plural": "Gruppenarbeiten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشروع جماعي",
+    "en": "group project"
+   },
+   "conceptId": "c.b1.group_project",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gruppenarbeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.quellenangabe",
+   "lemma": "Quellenangabe",
+   "article": "die",
+   "plural": "Quellenangaben",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرجع",
+    "en": "source reference"
+   },
+   "conceptId": "c.b1.citation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.quellenangabe.audio"
+  },
+  {
+   "id": "de.b1.vocab.plagiat",
+   "lemma": "Plagiat",
+   "article": "das",
+   "plural": "Plagiate",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سرقة علمية",
+    "en": "plagiarism"
+   },
+   "conceptId": "c.b1.plagiarism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.plagiat.audio"
+  },
+  {
+   "id": "de.b1.vocab.fernunterricht",
+   "lemma": "Fernunterricht",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعلم عن بعد",
+    "en": "distance learning"
+   },
+   "conceptId": "c.b1.distance_learning",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fernunterricht.audio"
+  },
+  {
+   "id": "de.b1.vocab.abendkurs",
+   "lemma": "Abendkurs",
+   "article": "der",
+   "plural": "Abendkurse",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حصة مسائية",
+    "en": "evening class"
+   },
+   "conceptId": "c.b1.evening_class",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.abendkurs.audio"
+  },
+  {
+   "id": "de.b1.vocab.einstufungstest",
+   "lemma": "Einstufungstest",
+   "article": "der",
+   "plural": "Einstufungstests",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اختبار تحديد مستوى",
+    "en": "placement test"
+   },
+   "conceptId": "c.b1.level_test",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einstufungstest.audio"
+  },
+  {
+   "id": "de.b1.vocab.fortschrittsbericht",
+   "lemma": "Fortschrittsbericht",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقرير تقدم",
+    "en": "progress report"
+   },
+   "conceptId": "c.b1.progress_report",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fortschrittsbericht.audio"
+  },
+  {
+   "id": "de.b1.vocab.selbststudium",
+   "lemma": "Selbststudium",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة ذاتية",
+    "en": "self-study"
+   },
+   "conceptId": "c.b1.self_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.selbststudium.audio"
+  },
+  {
+   "id": "de.b1.vocab.qualifikation",
+   "lemma": "Qualifikation",
+   "article": "die",
+   "plural": "Qualifikationen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤهل",
+    "en": "qualification"
+   },
+   "conceptId": "c.b1.qualification",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.qualifikation.audio"
+  },
+  {
+   "id": "de.b1.vocab.voraussetzung",
+   "lemma": "Voraussetzung",
+   "article": "die",
+   "plural": "Voraussetzungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرط",
+    "en": "requirement"
+   },
+   "conceptId": "c.b1.requirement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.voraussetzung.audio"
+  },
+  {
+   "id": "de.b1.vocab.arbeitsbelastung",
+   "lemma": "Arbeitsbelastung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حجم الشغل",
+    "en": "workload"
+   },
+   "conceptId": "c.b1.workload",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.arbeitsbelastung.audio"
+  },
+  {
+   "id": "de.b1.vocab.berufserfahrung",
+   "lemma": "Berufserfahrung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خبرة عمل",
+    "en": "work experience"
+   },
+   "conceptId": "c.b1.experience_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.berufserfahrung.audio"
+  },
+  {
+   "id": "de.b1.vocab.gehaltsverhandlung",
+   "lemma": "Gehaltsverhandlung",
+   "article": "die",
+   "plural": "Gehaltsverhandlungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفاوض على المرتب",
+    "en": "salary negotiation"
+   },
+   "conceptId": "c.b1.salary_negotiation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gehaltsverhandlung.audio"
+  },
+  {
+   "id": "de.b1.vocab.unbefristete_vertrag",
+   "lemma": "unbefristete Vertrag",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عقد دائم",
+    "en": "permanent contract"
+   },
+   "conceptId": "c.b1.contract_type",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.unbefristete_vertrag.audio"
+  },
+  {
+   "id": "de.b1.vocab.ueberstundenverguetung",
+   "lemma": "Überstundenvergütung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجر إضافي",
+    "en": "overtime pay"
+   },
+   "conceptId": "c.b1.overtime_pay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ueberstundenverguetung.audio"
+  },
+  {
+   "id": "de.b1.vocab.fortbildung",
+   "lemma": "Fortbildung",
+   "article": "die",
+   "plural": "Fortbildungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تدريب إضافي",
+    "en": "further training"
+   },
+   "conceptId": "c.b1.training_on_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.fortbildung.audio"
+  },
+  {
+   "id": "de.b1.vocab.berufsziel",
+   "lemma": "Berufsziel",
+   "article": "das",
+   "plural": "Berufsziele",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هدف مهني",
+    "en": "career goal"
+   },
+   "conceptId": "c.b1.ambition_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.berufsziel.audio"
+  },
+  {
+   "id": "de.b1.vocab.bewerber",
+   "lemma": "Bewerber",
+   "article": "der",
+   "plural": "Bewerber",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متقدم للوظيفة",
+    "en": "candidate"
+   },
+   "conceptId": "c.b1.candidate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewerber.audio"
+  },
+  {
+   "id": "de.b1.vocab.leistungsbeurteilung",
+   "lemma": "Leistungsbeurteilung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقييم أداء",
+    "en": "performance review"
+   },
+   "conceptId": "c.b1.feedback_work",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.leistungsbeurteilung.audio"
+  },
+  {
+   "id": "de.b1.vocab.freiberuflich",
+   "lemma": "freiberuflich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريلانس",
+    "en": "freelance"
+   },
+   "conceptId": "c.b1.freelance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.freiberuflich.audio"
   },
   {
    "id": "de.b1.vocab.regel",
@@ -2189,6 +3354,276 @@
    "audioId": "de.b1.vocab.lassen.audio"
   },
   {
+   "id": "de.b1.vocab.hausordnung",
+   "lemma": "Hausordnung",
+   "article": "die",
+   "plural": "Hausordnungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة في الشقة",
+    "en": "house rule"
+   },
+   "conceptId": "c.b1.house_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hausordnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.ordentlich",
+   "lemma": "ordentlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتب",
+    "en": "tidy"
+   },
+   "conceptId": "c.b1.tidy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ordentlich.audio"
+  },
+  {
+   "id": "de.b1.vocab.mietanteil",
+   "lemma": "Mietanteil",
+   "article": "der",
+   "plural": "Mietanteile",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نصيب الإيجار",
+    "en": "share of the rent"
+   },
+   "conceptId": "c.b1.rent_share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mietanteil.audio"
+  },
+  {
+   "id": "de.b1.vocab.internetvertrag",
+   "lemma": "Internetvertrag",
+   "article": "der",
+   "plural": "Internetverträge",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عقد إنترنت",
+    "en": "internet contract"
+   },
+   "conceptId": "c.b1.internet_contract",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.internetvertrag.audio"
+  },
+  {
+   "id": "de.b1.vocab.hausarbeit",
+   "lemma": "Hausarbeit",
+   "article": "die",
+   "plural": "Hausarbeiten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل البيت",
+    "en": "chore"
+   },
+   "conceptId": "c.b1.chore",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hausarbeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.sich_streiten_ueber",
+   "lemma": "sich streiten über",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتخانق على",
+    "en": "to argue about"
+   },
+   "conceptId": "c.b1.argue_flat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_streiten_ueber.audio"
+  },
+  {
+   "id": "de.b1.vocab.toleranz",
+   "lemma": "Toleranz",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تسامح",
+    "en": "tolerance"
+   },
+   "conceptId": "c.b1.tolerance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.toleranz.audio"
+  },
+  {
+   "id": "de.b1.vocab.besuch",
+   "lemma": "Besuch",
+   "article": "der",
+   "plural": "Besuche",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زائر",
+    "en": "visitor"
+   },
+   "conceptId": "c.b1.guest_visit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.besuch.audio"
+  },
+  {
+   "id": "de.b1.vocab.ruhezeiten",
+   "lemma": "Ruhezeiten",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساعات الهدوء",
+    "en": "quiet hours"
+   },
+   "conceptId": "c.b1.quiet_hours",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ruhezeiten.audio"
+  },
+  {
+   "id": "de.b1.vocab.reparaturmeldung",
+   "lemma": "Reparaturmeldung",
+   "article": "die",
+   "plural": "Reparaturmeldungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طلب إصلاح",
+    "en": "repair request"
+   },
+   "conceptId": "c.b1.repair_request",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.reparaturmeldung.audio"
+  },
+  {
+   "id": "de.b1.vocab.untervermieten",
+   "lemma": "untervermieten",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يؤجر من الباطن",
+    "en": "to sublet"
+   },
+   "conceptId": "c.b1.sublet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.untervermieten.audio"
+  },
+  {
+   "id": "de.b1.vocab.heizkostenrechnung",
+   "lemma": "Heizkostenrechnung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فاتورة تدفئة",
+    "en": "heating bill"
+   },
+   "conceptId": "c.b1.heating_bill",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.heizkostenrechnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.muelltrennung",
+   "lemma": "Mülltrennung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل الزبالة",
+    "en": "waste separation"
+   },
+   "conceptId": "c.b1.waste_separation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.muelltrennung.audio"
+  },
+  {
+   "id": "de.b1.vocab.haushalt",
+   "lemma": "Haushalt",
+   "article": "der",
+   "plural": "Haushalte",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيت وأسرة",
+    "en": "household"
+   },
+   "conceptId": "c.b1.household",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.haushalt.audio"
+  },
+  {
+   "id": "de.b1.vocab.gemeinsame_verantwortung",
+   "lemma": "gemeinsame Verantwortung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسؤولية مشتركة",
+    "en": "shared responsibility"
+   },
+   "conceptId": "c.b1.responsibility_share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gemeinsame_verantwortung.audio"
+  },
+  {
    "id": "de.b1.vocab.ausgeben",
    "lemma": "ausgeben",
    "article": null,
@@ -2225,60 +3660,6 @@
    "audioId": "de.b1.vocab.konto.audio"
   },
   {
-   "id": "de.b1.vocab.schulden",
-   "lemma": "Schulden",
-   "article": "die",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "دين",
-    "en": "debt"
-   },
-   "conceptId": "c.b1.debt",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.schulden.audio"
-  },
-  {
-   "id": "de.b1.vocab.angebot",
-   "lemma": "Angebot",
-   "article": "das",
-   "plural": "Angebote",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عرض",
-    "en": "offer, deal"
-   },
-   "conceptId": "c.b1.offer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.angebot.audio"
-  },
-  {
-   "id": "de.b1.vocab.verbraucher",
-   "lemma": "Verbraucher",
-   "article": "der",
-   "plural": "Verbraucher",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مستهلك",
-    "en": "consumer"
-   },
-   "conceptId": "c.b1.consumer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.verbraucher.audio"
-  },
-  {
    "id": "de.b1.vocab.umtauschen",
    "lemma": "umtauschen",
    "article": null,
@@ -2313,6 +3694,402 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.wertvoll.audio"
+  },
+  {
+   "id": "de.b1.vocab.haushaltsplan",
+   "lemma": "Haushaltsplan",
+   "article": "der",
+   "plural": "Haushaltspläne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميزانية",
+    "en": "budget"
+   },
+   "conceptId": "c.b1.budget",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.haushaltsplan.audio"
+  },
+  {
+   "id": "de.b1.vocab.ausgabe",
+   "lemma": "Ausgabe",
+   "article": "die",
+   "plural": "Ausgaben",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مصروف",
+    "en": "expense"
+   },
+   "conceptId": "c.b1.expense",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ausgabe.audio"
+  },
+  {
+   "id": "de.b1.vocab.zinssatz",
+   "lemma": "Zinssatz",
+   "article": "der",
+   "plural": "Zinssätze",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سعر فايدة",
+    "en": "interest rate"
+   },
+   "conceptId": "c.b1.interest_rate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zinssatz.audio"
+  },
+  {
+   "id": "de.b1.vocab.rate",
+   "lemma": "Rate",
+   "article": "die",
+   "plural": "Raten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قسط",
+    "en": "instalment"
+   },
+   "conceptId": "c.b1.instalment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.rate.audio"
+  },
+  {
+   "id": "de.b1.vocab.bankkonto",
+   "lemma": "Bankkonto",
+   "article": "das",
+   "plural": "Bankkonten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب بنكي",
+    "en": "bank account"
+   },
+   "conceptId": "c.b1.account_bank",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bankkonto.audio"
+  },
+  {
+   "id": "de.b1.vocab.ueberweisen",
+   "lemma": "überweisen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحوّل فلوس",
+    "en": "to transfer money"
+   },
+   "conceptId": "c.b1.transfer_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ueberweisen.audio"
+  },
+  {
+   "id": "de.b1.vocab.abheben",
+   "lemma": "abheben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسحب كاش",
+    "en": "to withdraw cash"
+   },
+   "conceptId": "c.b1.withdraw",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.abheben.audio"
+  },
+  {
+   "id": "de.b1.vocab.geld_wechseln",
+   "lemma": "Geld wechseln",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصرف عملة",
+    "en": "to exchange currency"
+   },
+   "conceptId": "c.b1.exchange_currency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geld_wechseln.audio"
+  },
+  {
+   "id": "de.b1.vocab.schnaeppchen",
+   "lemma": "Schnäppchen",
+   "article": "das",
+   "plural": "Schnäppchen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حاجة رخيصة",
+    "en": "bargain"
+   },
+   "conceptId": "c.b1.bargain",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schnaeppchen.audio"
+  },
+  {
+   "id": "de.b1.vocab.teure_gewohnheit",
+   "lemma": "teure Gewohnheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عادة مكلفة",
+    "en": "expensive habit"
+   },
+   "conceptId": "c.b1.expensive_habit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.teure_gewohnheit.audio"
+  },
+  {
+   "id": "de.b1.vocab.schulden_haben",
+   "lemma": "Schulden haben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبقى مديون",
+    "en": "to owe money"
+   },
+   "conceptId": "c.b1.owe_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schulden_haben.audio"
+  },
+  {
+   "id": "de.b1.vocab.sich_leisten",
+   "lemma": "sich leisten",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقدر على فلوسه",
+    "en": "to afford"
+   },
+   "conceptId": "c.b1.afford",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_leisten.audio"
+  },
+  {
+   "id": "de.b1.vocab.monatsrate",
+   "lemma": "Monatsrate",
+   "article": "die",
+   "plural": "Monatsraten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "القسط الشهري",
+    "en": "monthly payment"
+   },
+   "conceptId": "c.b1.salary_payment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.monatsrate.audio"
+  },
+  {
+   "id": "de.b1.vocab.steuer",
+   "lemma": "Steuer",
+   "article": "die",
+   "plural": "Steuern",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة",
+    "en": "tax"
+   },
+   "conceptId": "c.b1.tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.steuer.audio"
+  },
+  {
+   "id": "de.b1.vocab.versicherungspolice",
+   "lemma": "Versicherungspolice",
+   "article": "die",
+   "plural": "Versicherungspolicen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وثيقة تأمين",
+    "en": "insurance policy"
+   },
+   "conceptId": "c.b1.insurance_policy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.versicherungspolice.audio"
+  },
+  {
+   "id": "de.b1.vocab.rentenkasse",
+   "lemma": "Rentenkasse",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صندوق معاش",
+    "en": "pension fund"
+   },
+   "conceptId": "c.b1.pension_fund",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.rentenkasse.audio"
+  },
+  {
+   "id": "de.b1.vocab.investition",
+   "lemma": "Investition",
+   "article": "die",
+   "plural": "Investitionen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استثمار",
+    "en": "investment"
+   },
+   "conceptId": "c.b1.investment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.investition.audio"
+  },
+  {
+   "id": "de.b1.vocab.gewinn",
+   "lemma": "Gewinn",
+   "article": "der",
+   "plural": "Gewinne",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكسب",
+    "en": "profit"
+   },
+   "conceptId": "c.b1.profit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gewinn.audio"
+  },
+  {
+   "id": "de.b1.vocab.verlust",
+   "lemma": "Verlust",
+   "article": "der",
+   "plural": "Verluste",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خسارة",
+    "en": "loss"
+   },
+   "conceptId": "c.b1.loss",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verlust.audio"
+  },
+  {
+   "id": "de.b1.vocab.belege_aufbewahren",
+   "lemma": "Belege aufbewahren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ الفواتير",
+    "en": "to keep receipts"
+   },
+   "conceptId": "c.b1.receipt_keep",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.belege_aufbewahren.audio"
+  },
+  {
+   "id": "de.b1.vocab.geldsorgen",
+   "lemma": "Geldsorgen",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشكلة مالية",
+    "en": "financial problem"
+   },
+   "conceptId": "c.b1.financial_problem",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.geldsorgen.audio"
+  },
+  {
+   "id": "de.b1.vocab.preis_leistungs_verhaeltnis",
+   "lemma": "Preis-Leistungs-Verhältnis",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قيمة مقابل الفلوس",
+    "en": "value for money"
+   },
+   "conceptId": "c.b1.value_for_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.preis_leistungs_verhaeltnis.audio"
   },
   {
    "id": "de.b1.vocab.umwelt",
@@ -2373,24 +4150,6 @@
    "audioId": "de.b1.vocab.klima.audio"
   },
   {
-   "id": "de.b1.vocab.energie",
-   "lemma": "Energie",
-   "article": "die",
-   "plural": "Energien",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طاقة",
-    "en": "energy"
-   },
-   "conceptId": "c.b1.energy",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.energie.audio"
-  },
-  {
    "id": "de.b1.vocab.verschmutzung",
    "lemma": "Verschmutzung",
    "article": "die",
@@ -2407,26 +4166,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.verschmutzung.audio"
-  },
-  {
-   "id": "de.b1.vocab.schuetzen",
-   "lemma": "schützen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحمي",
-    "en": "to protect"
-   },
-   "conceptId": "c.b1.protect",
-   "sentenceIds": [
-    "de.b1.sent.u05_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.schuetzen.audio"
   },
   {
    "id": "de.b1.vocab.recyceln",
@@ -2503,6 +4242,708 @@
    "audioId": "de.b1.vocab.zukunft.audio"
   },
   {
+   "id": "de.b1.vocab.erneuerbar",
+   "lemma": "erneuerbar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متجدد",
+    "en": "renewable"
+   },
+   "conceptId": "c.b1.renewable",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erneuerbar.audio"
+  },
+  {
+   "id": "de.b1.vocab.solaranlage",
+   "lemma": "Solaranlage",
+   "article": "die",
+   "plural": "Solaranlagen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خلايا شمسية",
+    "en": "solar panel"
+   },
+   "conceptId": "c.b1.solar_panel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.solaranlage.audio"
+  },
+  {
+   "id": "de.b1.vocab.windrad",
+   "lemma": "Windrad",
+   "article": "das",
+   "plural": "Windräder",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توربينة هواء",
+    "en": "wind turbine"
+   },
+   "conceptId": "c.b1.wind_turbine",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.windrad.audio"
+  },
+  {
+   "id": "de.b1.vocab.art",
+   "lemma": "Art",
+   "article": "die",
+   "plural": "Arten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أنواع",
+    "en": "species"
+   },
+   "conceptId": "c.b1.species",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.art.audio"
+  },
+  {
+   "id": "de.b1.vocab.plastikmuell",
+   "lemma": "Plastikmüll",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخلفات بلاستيك",
+    "en": "plastic waste"
+   },
+   "conceptId": "c.b1.plastic_waste",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.plastikmuell.audio"
+  },
+  {
+   "id": "de.b1.vocab.oekologische_fussabdruck",
+   "lemma": "ökologische Fußabdruck",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أثر كربوني",
+    "en": "carbon footprint"
+   },
+   "conceptId": "c.b1.footprint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.oekologische_fussabdruck.audio"
+  },
+  {
+   "id": "de.b1.vocab.bewusstsein",
+   "lemma": "Bewusstsein",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وعي",
+    "en": "awareness"
+   },
+   "conceptId": "c.b1.awareness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewusstsein.audio"
+  },
+  {
+   "id": "de.b1.vocab.kampagne",
+   "lemma": "Kampagne",
+   "article": "die",
+   "plural": "Kampagnen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حملة",
+    "en": "campaign"
+   },
+   "conceptId": "c.b1.campaign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kampagne.audio"
+  },
+  {
+   "id": "de.b1.vocab.protest",
+   "lemma": "Protest",
+   "article": "der",
+   "plural": "Proteste",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "احتجاج",
+    "en": "protest"
+   },
+   "conceptId": "c.b1.protest",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.protest.audio"
+  },
+  {
+   "id": "de.b1.vocab.petition",
+   "lemma": "Petition",
+   "article": "die",
+   "plural": "Petitionen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عريضة",
+    "en": "petition"
+   },
+   "conceptId": "c.b1.petition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.petition.audio"
+  },
+  {
+   "id": "de.b1.vocab.redakteur",
+   "lemma": "Redakteur",
+   "article": "der",
+   "plural": "Redakteure",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محرر",
+    "en": "editor"
+   },
+   "conceptId": "c.b1.editor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.redakteur.audio"
+  },
+  {
+   "id": "de.b1.vocab.senden",
+   "lemma": "senden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبث",
+    "en": "to broadcast"
+   },
+   "conceptId": "c.b1.broadcast",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.senden.audio"
+  },
+  {
+   "id": "de.b1.vocab.falschnachricht",
+   "lemma": "Falschnachricht",
+   "article": "die",
+   "plural": "Falschnachrichten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار مزيفة",
+    "en": "fake news"
+   },
+   "conceptId": "c.b1.fake_news",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.falschnachricht.audio"
+  },
+  {
+   "id": "de.b1.vocab.zensur",
+   "lemma": "Zensur",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقابة",
+    "en": "censorship"
+   },
+   "conceptId": "c.b1.censorship",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zensur.audio"
+  },
+  {
+   "id": "de.b1.vocab.pressefreiheit",
+   "lemma": "Pressefreiheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حرية الصحافة",
+    "en": "press freedom"
+   },
+   "conceptId": "c.b1.press_freedom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.pressefreiheit.audio"
+  },
+  {
+   "id": "de.b1.vocab.einseitig",
+   "lemma": "einseitig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متحيز",
+    "en": "biased"
+   },
+   "conceptId": "c.b1.biased",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einseitig.audio"
+  },
+  {
+   "id": "de.b1.vocab.statistik",
+   "lemma": "Statistik",
+   "article": "die",
+   "plural": "Statistiken",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إحصاءات",
+    "en": "statistics"
+   },
+   "conceptId": "c.b1.statistics",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.statistik.audio"
+  },
+  {
+   "id": "de.b1.vocab.umfrage",
+   "lemma": "Umfrage",
+   "article": "die",
+   "plural": "Umfragen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استبيان",
+    "en": "survey"
+   },
+   "conceptId": "c.b1.survey",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.umfrage.audio"
+  },
+  {
+   "id": "de.b1.vocab.gruenflaeche",
+   "lemma": "Grünfläche",
+   "article": "die",
+   "plural": "Grünflächen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساحة خضراء",
+    "en": "green space"
+   },
+   "conceptId": "c.b1.green_area",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gruenflaeche.audio"
+  },
+  {
+   "id": "de.b1.vocab.luftqualitaet",
+   "lemma": "Luftqualität",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جودة الهواء",
+    "en": "air quality"
+   },
+   "conceptId": "c.b1.air_quality",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.luftqualitaet.audio"
+  },
+  {
+   "id": "de.b1.vocab.kompost",
+   "lemma": "Kompost",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سماد",
+    "en": "compost"
+   },
+   "conceptId": "c.b1.compost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kompost.audio"
+  },
+  {
+   "id": "de.b1.vocab.wasserknappheit",
+   "lemma": "Wasserknappheit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقص مياه",
+    "en": "water shortage"
+   },
+   "conceptId": "c.b1.water_shortage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wasserknappheit.audio"
+  },
+  {
+   "id": "de.b1.vocab.abholzung",
+   "lemma": "Abholzung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إزالة الغابات",
+    "en": "deforestation"
+   },
+   "conceptId": "c.b1.deforestation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.abholzung.audio"
+  },
+  {
+   "id": "de.b1.vocab.temperaturanstieg",
+   "lemma": "Temperaturanstieg",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ارتفاع الحرارة",
+    "en": "temperature rise"
+   },
+   "conceptId": "c.b1.temperature_rise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.temperaturanstieg.audio"
+  },
+  {
+   "id": "de.b1.vocab.extremwetter",
+   "lemma": "Extremwetter",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طقس متطرف",
+    "en": "extreme weather"
+   },
+   "conceptId": "c.b1.extreme_weather",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.extremwetter.audio"
+  },
+  {
+   "id": "de.b1.vocab.insekt",
+   "lemma": "Insekt",
+   "article": "das",
+   "plural": "Insekten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حشرة",
+    "en": "insect"
+   },
+   "conceptId": "c.b1.insect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.insekt.audio"
+  },
+  {
+   "id": "de.b1.vocab.verhaltensaenderung",
+   "lemma": "Verhaltensänderung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تغيير سلوك",
+    "en": "change in behaviour"
+   },
+   "conceptId": "c.b1.behaviour_change",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verhaltensaenderung.audio"
+  },
+  {
+   "id": "de.b1.vocab.verantwortlich",
+   "lemma": "verantwortlich",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسؤول",
+    "en": "responsible"
+   },
+   "conceptId": "c.b1.responsible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verantwortlich.audio"
+  },
+  {
+   "id": "de.b1.vocab.aufklaerungskampagne",
+   "lemma": "Aufklärungskampagne",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حملة توعية",
+    "en": "awareness campaign"
+   },
+   "conceptId": "c.b1.awareness_campaign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.aufklaerungskampagne.audio"
+  },
+  {
+   "id": "de.b1.vocab.aufraeumtag",
+   "lemma": "Aufräumtag",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم تنظيف",
+    "en": "clean-up day"
+   },
+   "conceptId": "c.b1.volunteer_cleanup",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.aufraeumtag.audio"
+  },
+  {
+   "id": "de.b1.vocab.wiederverwendbar",
+   "lemma": "wiederverwendbar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قابل لإعادة الاستخدام",
+    "en": "reusable"
+   },
+   "conceptId": "c.b1.reusable",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wiederverwendbar.audio"
+  },
+  {
+   "id": "de.b1.vocab.verpackung",
+   "lemma": "Verpackung",
+   "article": "die",
+   "plural": "Verpackungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تغليف",
+    "en": "packaging"
+   },
+   "conceptId": "c.b1.packaging",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.verpackung.audio"
+  },
+  {
+   "id": "de.b1.vocab.regionale_produkte",
+   "lemma": "regionale Produkte",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منتجات محلية",
+    "en": "local produce"
+   },
+   "conceptId": "c.b1.local_produce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.regionale_produkte.audio"
+  },
+  {
+   "id": "de.b1.vocab.landwirtschaft",
+   "lemma": "Landwirtschaft",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زراعة",
+    "en": "agriculture"
+   },
+   "conceptId": "c.b1.agriculture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.landwirtschaft.audio"
+  },
+  {
+   "id": "de.b1.vocab.bewaesserung",
+   "lemma": "Bewässerung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ري",
+    "en": "irrigation"
+   },
+   "conceptId": "c.b1.irrigation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewaesserung.audio"
+  },
+  {
+   "id": "de.b1.vocab.staudamm",
+   "lemma": "Staudamm",
+   "article": "der",
+   "plural": "Staudämme",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سد",
+    "en": "dam"
+   },
+   "conceptId": "c.b1.dams",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.staudamm.audio"
+  },
+  {
+   "id": "de.b1.vocab.solarpark",
+   "lemma": "Solarpark",
+   "article": "der",
+   "plural": "Solarparks",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محطة طاقة شمسية",
+    "en": "solar farm"
+   },
+   "conceptId": "c.b1.solar_park",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.solarpark.audio"
+  },
+  {
+   "id": "de.b1.vocab.windpark",
+   "lemma": "Windpark",
+   "article": "der",
+   "plural": "Windparks",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مزرعة رياح",
+    "en": "wind farm"
+   },
+   "conceptId": "c.b1.wind_farm",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.windpark.audio"
+  },
+  {
+   "id": "de.b1.vocab.co2_steuer",
+   "lemma": "CO2-Steuer",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة كربون",
+    "en": "carbon tax"
+   },
+   "conceptId": "c.b1.carbon_tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.co2_steuer.audio"
+  },
+  {
    "id": "de.b1.vocab.nachrichten",
    "lemma": "Nachrichten",
    "article": "die",
@@ -2541,44 +4982,6 @@
    "audioId": "de.b1.vocab.artikel.audio"
   },
   {
-   "id": "de.b1.vocab.berichten",
-   "lemma": "berichten",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يبلّغ، يغطّي (خبر)",
-    "en": "to report"
-   },
-   "conceptId": "c.b1.report",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.berichten.audio"
-  },
-  {
-   "id": "de.b1.vocab.journalist",
-   "lemma": "Journalist",
-   "article": "der",
-   "plural": "Journalisten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.b1.journalist",
-   "sentenceIds": [
-    "de.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.journalist.audio"
-  },
-  {
    "id": "de.b1.vocab.meinung",
    "lemma": "Meinung",
    "article": "die",
@@ -2595,24 +4998,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.meinung.audio"
-  },
-  {
-   "id": "de.b1.vocab.behaupten",
-   "lemma": "behaupten",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يدّعي",
-    "en": "to claim"
-   },
-   "conceptId": "c.b1.claim",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.behaupten.audio"
   },
   {
    "id": "de.b1.vocab.trotzdem",
@@ -2635,22 +5020,220 @@
    "audioId": "de.b1.vocab.trotzdem.audio"
   },
   {
-   "id": "de.b1.vocab.quelle",
-   "lemma": "Quelle",
+   "id": "de.b1.vocab.diagnose",
+   "lemma": "Diagnose",
    "article": "die",
-   "plural": "Quellen",
+   "plural": "Diagnosen",
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "مصدر",
-    "en": "source"
+    "ar": "تشخيص",
+    "en": "diagnosis"
    },
-   "conceptId": "c.b1.source",
+   "conceptId": "c.b1.diagnosis",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.quelle.audio"
+   "audioId": "de.b1.vocab.diagnose.audio"
+  },
+  {
+   "id": "de.b1.vocab.impfung",
+   "lemma": "Impfung",
+   "article": "die",
+   "plural": "Impfungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تطعيم",
+    "en": "vaccination"
+   },
+   "conceptId": "c.b1.vaccination",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.impfung.audio"
+  },
+  {
+   "id": "de.b1.vocab.nebenwirkung",
+   "lemma": "Nebenwirkung",
+   "article": "die",
+   "plural": "Nebenwirkungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أثر جانبي",
+    "en": "side effect"
+   },
+   "conceptId": "c.b1.side_effect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.nebenwirkung.audio"
+  },
+  {
+   "id": "de.b1.vocab.chronisch",
+   "lemma": "chronisch",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مزمن",
+    "en": "chronic"
+   },
+   "conceptId": "c.b1.chronic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.chronisch.audio"
+  },
+  {
+   "id": "de.b1.vocab.ueberweisung",
+   "lemma": "Überweisung",
+   "article": "die",
+   "plural": "Überweisungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحويل طبي",
+    "en": "referral"
+   },
+   "conceptId": "c.b1.referral",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ueberweisung.audio"
+  },
+  {
+   "id": "de.b1.vocab.sucht",
+   "lemma": "Sucht",
+   "article": "die",
+   "plural": "Süchte",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إدمان",
+    "en": "addiction"
+   },
+   "conceptId": "c.b1.addiction",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sucht.audio"
+  },
+  {
+   "id": "de.b1.vocab.hauptfigur",
+   "lemma": "Hauptfigur",
+   "article": "die",
+   "plural": "Hauptfiguren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الشخصية الرئيسية",
+    "en": "main character"
+   },
+   "conceptId": "c.b1.main_character",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hauptfigur.audio"
+  },
+  {
+   "id": "de.b1.vocab.kasse",
+   "lemma": "Kasse",
+   "article": "die",
+   "plural": "Kassen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شباك تذاكر",
+    "en": "ticket office"
+   },
+   "conceptId": "c.b1.ticket_office",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kasse.audio"
+  },
+  {
+   "id": "de.b1.vocab.galerie",
+   "lemma": "Galerie",
+   "article": "die",
+   "plural": "Galerien",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جاليري",
+    "en": "gallery"
+   },
+   "conceptId": "c.b1.gallery",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.galerie.audio"
+  },
+  {
+   "id": "de.b1.vocab.skulptur",
+   "lemma": "Skulptur",
+   "article": "die",
+   "plural": "Skulpturen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تمثال",
+    "en": "sculpture"
+   },
+   "conceptId": "c.b1.sculpture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.skulptur.audio"
+  },
+  {
+   "id": "de.b1.vocab.kritik",
+   "lemma": "Kritik",
+   "article": "die",
+   "plural": "Kritiken",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقد",
+    "en": "review"
+   },
+   "conceptId": "c.b1.review_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kritik.audio"
+  },
+  {
+   "id": "de.b1.vocab.auffuehrung",
+   "lemma": "Aufführung",
+   "article": "die",
+   "plural": "Aufführungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أداء",
+    "en": "performance"
+   },
+   "conceptId": "c.b1.performance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auffuehrung.audio"
   },
   {
    "id": "de.b1.vocab.patient",
@@ -2785,26 +5368,6 @@
    "audioId": "de.b1.vocab.kunst.audio"
   },
   {
-   "id": "de.b1.vocab.ausstellung",
-   "lemma": "Ausstellung",
-   "article": "die",
-   "plural": "Ausstellungen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "معرض",
-    "en": "exhibition"
-   },
-   "conceptId": "c.b1.exhibition",
-   "sentenceIds": [
-    "de.b1.sent.u08_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.ausstellung.audio"
-  },
-  {
    "id": "de.b1.vocab.gemaelde",
    "lemma": "Gemälde",
    "article": "das",
@@ -2841,24 +5404,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.kuenstler.audio"
-  },
-  {
-   "id": "de.b1.vocab.publikum",
-   "lemma": "Publikum",
-   "article": "das",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "الجمهور",
-    "en": "audience"
-   },
-   "conceptId": "c.b1.audience",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.publikum.audio"
   },
   {
    "id": "de.b1.vocab.nachdem",
@@ -2917,26 +5462,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.verkehr.audio"
-  },
-  {
-   "id": "de.b1.vocab.stau",
-   "lemma": "Stau",
-   "article": "der",
-   "plural": "Staus",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "زحمة",
-    "en": "traffic jam"
-   },
-   "conceptId": "c.b1.traffic_jam",
-   "sentenceIds": [
-    "de.b1.sent.u09_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.stau.audio"
   },
   {
    "id": "de.b1.vocab.verbindung",
@@ -3015,22 +5540,58 @@
    "audioId": "de.b1.vocab.statt.audio"
   },
   {
-   "id": "de.b1.vocab.politik",
-   "lemma": "Politik",
+   "id": "de.b1.vocab.gehweg",
+   "lemma": "Gehweg",
+   "article": "der",
+   "plural": "Gehwege",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رصيف",
+    "en": "footpath"
+   },
+   "conceptId": "c.b1.pavement_wide",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gehweg.audio"
+  },
+  {
+   "id": "de.b1.vocab.kreisverkehr",
+   "lemma": "Kreisverkehr",
+   "article": "der",
+   "plural": "Kreisverkehre",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميدان",
+    "en": "roundabout"
+   },
+   "conceptId": "c.b1.roundabout",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kreisverkehr.audio"
+  },
+  {
+   "id": "de.b1.vocab.geschwindigkeitsbegrenzung",
+   "lemma": "Geschwindigkeitsbegrenzung",
    "article": "die",
    "plural": null,
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "سياسة",
-    "en": "politics"
+    "ar": "سرعة محددة",
+    "en": "speed limit"
    },
-   "conceptId": "c.b1.politics",
+   "conceptId": "c.b1.speed_limit",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.politik.audio"
+   "audioId": "de.b1.vocab.geschwindigkeitsbegrenzung.audio"
   },
   {
    "id": "de.b1.vocab.regierung",
@@ -3109,62 +5670,6 @@
    "audioId": "de.b1.vocab.buerger.audio"
   },
   {
-   "id": "de.b1.vocab.gesellschaft",
-   "lemma": "Gesellschaft",
-   "article": "die",
-   "plural": "Gesellschaften",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مجتمع",
-    "en": "society"
-   },
-   "conceptId": "c.b1.society",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.gesellschaft.audio"
-  },
-  {
-   "id": "de.b1.vocab.gesetz",
-   "lemma": "Gesetz",
-   "article": "das",
-   "plural": "Gesetze",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "قانون",
-    "en": "law"
-   },
-   "conceptId": "c.b1.law",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.gesetz.audio"
-  },
-  {
-   "id": "de.b1.vocab.recht",
-   "lemma": "Recht",
-   "article": "das",
-   "plural": "Rechte",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حق",
-    "en": "right (entitlement)"
-   },
-   "conceptId": "c.b1.right_n",
-   "sentenceIds": [
-    "de.b1.sent.u10_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.recht.audio"
-  },
-  {
    "id": "de.b1.vocab.gleich",
    "lemma": "gleich",
    "article": null,
@@ -3199,6 +5704,132 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.je_desto.audio"
+  },
+  {
+   "id": "de.b1.vocab.ratssitzung",
+   "lemma": "Ratssitzung",
+   "article": "die",
+   "plural": "Ratssitzungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جلسة المجلس",
+    "en": "council meeting"
+   },
+   "conceptId": "c.b1.council_meeting",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ratssitzung.audio"
+  },
+  {
+   "id": "de.b1.vocab.gemeindesteuer",
+   "lemma": "Gemeindesteuer",
+   "article": "die",
+   "plural": "Gemeindesteuern",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة محلية",
+    "en": "local tax"
+   },
+   "conceptId": "c.b1.local_tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.gemeindesteuer.audio"
+  },
+  {
+   "id": "de.b1.vocab.zuschuss",
+   "lemma": "Zuschuss",
+   "article": "der",
+   "plural": "Zuschüsse",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منحة",
+    "en": "grant"
+   },
+   "conceptId": "c.b1.grant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zuschuss.audio"
+  },
+  {
+   "id": "de.b1.vocab.sich_beim_rat_beschweren",
+   "lemma": "sich beim Rat beschweren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشتكي للمجلس",
+    "en": "to complain to the council"
+   },
+   "conceptId": "c.b1.complain_city",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sich_beim_rat_beschweren.audio"
+  },
+  {
+   "id": "de.b1.vocab.wahlversprechen",
+   "lemma": "Wahlversprechen",
+   "article": "das",
+   "plural": "Wahlversprechen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وعد انتخابي",
+    "en": "election promise"
+   },
+   "conceptId": "c.b1.promise_politics",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wahlversprechen.audio"
+  },
+  {
+   "id": "de.b1.vocab.vertrauen",
+   "lemma": "Vertrauen",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ثقة",
+    "en": "confidence"
+   },
+   "conceptId": "c.b1.confidence",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.vertrauen.audio"
+  },
+  {
+   "id": "de.b1.vocab.mitgefuehl",
+   "lemma": "Mitgefühl",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعاطف",
+    "en": "sympathy"
+   },
+   "conceptId": "c.b1.sympathy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mitgefuehl.audio"
   },
   {
    "id": "de.b1.vocab.gefuehl",
@@ -3255,7 +5886,7 @@
    "audioId": "de.b1.vocab.eifersuechtig.audio"
   },
   {
-   "id": "de.b1.vocab.vertrauen",
+   "id": "de.b1.vocab.vertrauen_2",
    "lemma": "vertrauen",
    "article": null,
    "plural": null,
@@ -3270,7 +5901,7 @@
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.vertrauen.audio"
+   "audioId": "de.b1.vocab.vertrauen_2.audio"
   },
   {
    "id": "de.b1.vocab.warten_auf",
@@ -3343,6 +5974,222 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.traeumen_von.audio"
+  },
+  {
+   "id": "de.b1.vocab.einsamkeit",
+   "lemma": "Einsamkeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وحدة",
+    "en": "loneliness"
+   },
+   "conceptId": "c.b1.loneliness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.einsamkeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.eifersucht",
+   "lemma": "Eifersucht",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غيرة",
+    "en": "jealousy"
+   },
+   "conceptId": "c.b1.jealousy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.eifersucht.audio"
+  },
+  {
+   "id": "de.b1.vocab.wut",
+   "lemma": "Wut",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غضب",
+    "en": "anger"
+   },
+   "conceptId": "c.b1.anger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.wut.audio"
+  },
+  {
+   "id": "de.b1.vocab.hoffnung",
+   "lemma": "Hoffnung",
+   "article": "die",
+   "plural": "Hoffnungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمل",
+    "en": "hope"
+   },
+   "conceptId": "c.b1.hope_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hoffnung.audio"
+  },
+  {
+   "id": "de.b1.vocab.erleichterung",
+   "lemma": "Erleichterung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ارتياح",
+    "en": "relief"
+   },
+   "conceptId": "c.b1.relief",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.erleichterung.audio"
+  },
+  {
+   "id": "de.b1.vocab.empathie",
+   "lemma": "Empathie",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعاطف",
+    "en": "empathy"
+   },
+   "conceptId": "c.b1.empathy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.empathie.audio"
+  },
+  {
+   "id": "de.b1.vocab.software",
+   "lemma": "Software",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "برمجيات",
+    "en": "software"
+   },
+   "conceptId": "c.b1.software",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.software.audio"
+  },
+  {
+   "id": "de.b1.vocab.hardware",
+   "lemma": "Hardware",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجهزة",
+    "en": "hardware"
+   },
+   "conceptId": "c.b1.hardware",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hardware.audio"
+  },
+  {
+   "id": "de.b1.vocab.digital",
+   "lemma": "digital",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقمي",
+    "en": "digital"
+   },
+   "conceptId": "c.b1.digital",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.digital.audio"
+  },
+  {
+   "id": "de.b1.vocab.hacker",
+   "lemma": "Hacker",
+   "article": "der",
+   "plural": "Hacker",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هاكر",
+    "en": "hacker"
+   },
+   "conceptId": "c.b1.hacker",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.hacker.audio"
+  },
+  {
+   "id": "de.b1.vocab.sicherheit_im_netz",
+   "lemma": "Sicherheit im Netz",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمان أونلاين",
+    "en": "online security"
+   },
+   "conceptId": "c.b1.security_online",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.sicherheit_im_netz.audio"
+  },
+  {
+   "id": "de.b1.vocab.aktualisierung",
+   "lemma": "Aktualisierung",
+   "article": "die",
+   "plural": "Aktualisierungen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحديث",
+    "en": "update"
+   },
+   "conceptId": "c.b1.update_software",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.aktualisierung.audio"
   },
   {
    "id": "de.b1.vocab.wissenschaft",
@@ -3419,64 +6266,6 @@
    "audioId": "de.b1.vocab.geraet.audio"
   },
   {
-   "id": "de.b1.vocab.daten",
-   "lemma": "Daten",
-   "article": "die",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "بيانات",
-    "en": "data"
-   },
-   "conceptId": "c.b1.data",
-   "sentenceIds": [
-    "de.b1.sent.u12_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.daten.audio"
-  },
-  {
-   "id": "de.b1.vocab.roboter",
-   "lemma": "Roboter",
-   "article": "der",
-   "plural": "Roboter",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "روبوت",
-    "en": "robot"
-   },
-   "conceptId": "c.b1.robot",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.roboter.audio"
-  },
-  {
-   "id": "de.b1.vocab.fortschritt",
-   "lemma": "Fortschritt",
-   "article": "der",
-   "plural": "Fortschritte",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "تقدم",
-    "en": "progress"
-   },
-   "conceptId": "c.b1.progress",
-   "sentenceIds": [
-    "de.b1.sent.u12_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.fortschritt.audio"
-  },
-  {
    "id": "de.b1.vocab.wachsend",
    "lemma": "wachsend",
    "article": null,
@@ -3511,6 +6300,204 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.entwickelt.audio"
+  },
+  {
+   "id": "de.b1.vocab.meisterschaft",
+   "lemma": "Meisterschaft",
+   "article": "die",
+   "plural": "Meisterschaften",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطولة",
+    "en": "championship"
+   },
+   "conceptId": "c.b1.championship",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.meisterschaft.audio"
+  },
+  {
+   "id": "de.b1.vocab.schiedsrichter",
+   "lemma": "Schiedsrichter",
+   "article": "der",
+   "plural": "Schiedsrichter",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حكم",
+    "en": "referee"
+   },
+   "conceptId": "c.b1.referee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.schiedsrichter.audio"
+  },
+  {
+   "id": "de.b1.vocab.stadion",
+   "lemma": "Stadion",
+   "article": "das",
+   "plural": "Stadien",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استاد",
+    "en": "stadium"
+   },
+   "conceptId": "c.b1.stadium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.stadion.audio"
+  },
+  {
+   "id": "de.b1.vocab.mitglied",
+   "lemma": "Mitglied",
+   "article": "das",
+   "plural": "Mitglieder",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عضو",
+    "en": "member"
+   },
+   "conceptId": "c.b1.member",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.mitglied.audio"
+  },
+  {
+   "id": "de.b1.vocab.ehrenamtliche_arbeit",
+   "lemma": "ehrenamtliche Arbeit",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمل تطوعي",
+    "en": "voluntary work"
+   },
+   "conceptId": "c.b1.volunteer_work",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.ehrenamtliche_arbeit.audio"
+  },
+  {
+   "id": "de.b1.vocab.auslandssemester",
+   "lemma": "Auslandssemester",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل دراسي بالخارج",
+    "en": "semester abroad"
+   },
+   "conceptId": "c.b1.abroad_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.auslandssemester.audio"
+  },
+  {
+   "id": "de.b1.vocab.studiengebuehr",
+   "lemma": "Studiengebühr",
+   "article": "die",
+   "plural": "Studiengebühren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسوم دراسة",
+    "en": "tuition fee"
+   },
+   "conceptId": "c.b1.tuition_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.studiengebuehr.audio"
+  },
+  {
+   "id": "de.b1.vocab.unterkunft",
+   "lemma": "Unterkunft",
+   "article": "die",
+   "plural": "Unterkünfte",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سكن",
+    "en": "accommodation"
+   },
+   "conceptId": "c.b1.accommodation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.unterkunft.audio"
+  },
+  {
+   "id": "de.b1.vocab.kulturschock",
+   "lemma": "Kulturschock",
+   "article": "der",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صدمة ثقافية",
+    "en": "culture shock"
+   },
+   "conceptId": "c.b1.culture_shock",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kulturschock.audio"
+  },
+  {
+   "id": "de.b1.vocab.anfrage",
+   "lemma": "Anfrage",
+   "article": "die",
+   "plural": "Anfragen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استفسار",
+    "en": "enquiry"
+   },
+   "conceptId": "c.b1.enquiry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.anfrage.audio"
+  },
+  {
+   "id": "de.b1.vocab.kursdetails",
+   "lemma": "Kursdetails",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفاصيل الكورس",
+    "en": "course details"
+   },
+   "conceptId": "c.b1.course_details",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.kursdetails.audio"
   },
   {
    "id": "de.b1.vocab.wettbewerb",
@@ -3585,22 +6572,76 @@
    "audioId": "de.b1.vocab.entweder_oder.audio"
   },
   {
-   "id": "de.b1.vocab.auswandern",
-   "lemma": "auswandern",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
+   "id": "de.b1.vocab.bestaetigung",
+   "lemma": "Bestätigung",
+   "article": "die",
+   "plural": "Bestätigungen",
+   "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
+    "ar": "تأكيد",
+    "en": "confirmation"
    },
-   "conceptId": "c.b1.abroad_live",
+   "conceptId": "c.b1.confirmation",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.auswandern.audio"
+   "audioId": "de.b1.vocab.bestaetigung.audio"
+  },
+  {
+   "id": "de.b1.vocab.grussformel",
+   "lemma": "Grußformel",
+   "article": "die",
+   "plural": "Grußformeln",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صيغة ختام",
+    "en": "closing formula"
+   },
+   "conceptId": "c.b1.polite_closing",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.grussformel.audio"
+  },
+  {
+   "id": "de.b1.vocab.bewerbungsfrist",
+   "lemma": "Bewerbungsfrist",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "آخر موعد للتقديم",
+    "en": "application deadline"
+   },
+   "conceptId": "c.b1.deadline_apply",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.bewerbungsfrist.audio"
+  },
+  {
+   "id": "de.b1.vocab.zulassungsvoraussetzung",
+   "lemma": "Zulassungsvoraussetzung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرط قبول",
+    "en": "entry requirement"
+   },
+   "conceptId": "c.b1.requirement_entry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.vocab.zulassungsvoraussetzung.audio"
   },
   {
    "id": "de.b1.vocab.auslaender",
@@ -3619,44 +6660,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.auslaender.audio"
-  },
-  {
-   "id": "de.b1.vocab.integration",
-   "lemma": "Integration",
-   "article": "die",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "اندماج",
-    "en": "integration"
-   },
-   "conceptId": "c.b1.integration",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.integration.audio"
-  },
-  {
-   "id": "de.b1.vocab.heimweh",
-   "lemma": "Heimweh",
-   "article": "das",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "الحنين للوطن",
-    "en": "homesickness"
-   },
-   "conceptId": "c.b1.homesickness",
-   "sentenceIds": [
-    "de.b1.sent.u14_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.heimweh.audio"
   },
   {
    "id": "de.b1.vocab.kultur",
@@ -3715,24 +6718,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.wahrscheinlich.audio"
-  },
-  {
-   "id": "de.b1.vocab.anfrage",
-   "lemma": "Anfrage",
-   "article": "die",
-   "plural": "Anfragen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طلب",
-    "en": "request"
-   },
-   "conceptId": "c.b1.request",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.anfrage.audio"
   },
   {
    "id": "de.b1.vocab.informieren",
@@ -5243,7 +8228,7 @@
  "exercises": [
   {
    "id": "de.b1.gram.u01.ex01",
-   "lessonId": "de.b1.u01.l03",
+   "lessonId": "de.b1.u01.l04",
    "unitId": "de.b1.u01",
    "type": "fill_blank",
    "prompt": "Die Lehrerin ___ die Grammatik. (erklären)",
@@ -5254,7 +8239,7 @@
   },
   {
    "id": "de.b1.gram.u01.ex02",
-   "lessonId": "de.b1.u01.l03",
+   "lessonId": "de.b1.u01.l04",
    "unitId": "de.b1.u01",
    "type": "fill_blank",
    "prompt": "Letztes Jahr ___ ich die Prüfung. (bestehen)",
@@ -5265,7 +8250,7 @@
   },
   {
    "id": "de.b1.gram.u01.ex03",
-   "lessonId": "de.b1.u01.l03",
+   "lessonId": "de.b1.u01.l04",
    "unitId": "de.b1.u01",
    "type": "fill_blank",
    "prompt": "Wir ___ nach Hause. (gehen)",
@@ -5276,7 +8261,7 @@
   },
   {
    "id": "de.b1.gram.u01.ex04",
-   "lessonId": "de.b1.u01.l03",
+   "lessonId": "de.b1.u01.l04",
    "unitId": "de.b1.u01",
    "type": "fill_blank",
    "prompt": "Ich ___ nicht kommen. (können)",
@@ -5287,7 +8272,7 @@
   },
   {
    "id": "de.b1.u01.cloze.01",
-   "lessonId": "de.b1.u01.l05",
+   "lessonId": "de.b1.u01.l06",
    "unitId": "de.b1.u01",
    "type": "cloze",
    "prompt": "Ich möchte mein Wissen ____.",
@@ -5385,17 +8370,6 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.b1.u03.cloze.01",
-   "lessonId": "de.b1.u03.l05",
-   "unitId": "de.b1.u03",
-   "type": "cloze",
-   "prompt": "Das ist der ____, mit dem ich die Küche teile.",
-   "answer": "Mitbewohner",
-   "base": "Mitbewohner",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "de.b1.gram.u04.ex01",
    "lessonId": "de.b1.u04.l03",
    "unitId": "de.b1.u04",
@@ -5441,7 +8415,7 @@
   },
   {
    "id": "de.b1.gram.u05.ex01",
-   "lessonId": "de.b1.u05.l03",
+   "lessonId": "de.b1.u05.l04",
    "unitId": "de.b1.u05",
    "type": "fill_blank",
    "prompt": "Jedes Jahr ___ viele Bäume gefällt.",
@@ -5452,7 +8426,7 @@
   },
   {
    "id": "de.b1.gram.u05.ex02",
-   "lessonId": "de.b1.u05.l03",
+   "lessonId": "de.b1.u05.l04",
    "unitId": "de.b1.u05",
    "type": "fill_blank",
    "prompt": "Die Bäume ___ letztes Jahr gefällt. (past)",
@@ -5463,7 +8437,7 @@
   },
   {
    "id": "de.b1.gram.u05.ex03",
-   "lessonId": "de.b1.u05.l03",
+   "lessonId": "de.b1.u05.l04",
    "unitId": "de.b1.u05",
    "type": "fill_blank",
    "prompt": "Die Bäume sind gefällt ___.",
@@ -5474,7 +8448,7 @@
   },
   {
    "id": "de.b1.gram.u05.ex04",
-   "lessonId": "de.b1.u05.l03",
+   "lessonId": "de.b1.u05.l04",
    "unitId": "de.b1.u05",
    "type": "fill_blank",
    "prompt": "Das Klima ___ wärmer.",
@@ -5485,7 +8459,7 @@
   },
   {
    "id": "de.b1.u05.cloze.01",
-   "lessonId": "de.b1.u05.l05",
+   "lessonId": "de.b1.u05.l06",
    "unitId": "de.b1.u05",
    "type": "cloze",
    "prompt": "Das ____ wird wärmer.",
@@ -5496,7 +8470,7 @@
   },
   {
    "id": "de.b1.u05.cloze.02",
-   "lessonId": "de.b1.u05.l05",
+   "lessonId": "de.b1.u05.l06",
    "unitId": "de.b1.u05",
    "type": "cloze",
    "prompt": "Wir müssen die ____ schützen.",
@@ -5554,17 +8528,6 @@
    "lessonId": "de.b1.u06.l05",
    "unitId": "de.b1.u06",
    "type": "cloze",
-   "prompt": "Der ____ sagt, die Nachricht sei wahr.",
-   "answer": "Journalist",
-   "base": "Journalist",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "de.b1.u06.cloze.02",
-   "lessonId": "de.b1.u06.l05",
-   "unitId": "de.b1.u06",
-   "type": "cloze",
    "prompt": "Obwohl es spät war, habe ich den ____ gelesen.",
    "answer": "Artikel",
    "base": "Artikel",
@@ -5572,7 +8535,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.b1.u06.cloze.03",
+   "id": "de.b1.u06.cloze.02",
    "lessonId": "de.b1.u06.l05",
    "unitId": "de.b1.u06",
    "type": "cloze",
@@ -5697,9 +8660,9 @@
    "lessonId": "de.b1.u08.l05",
    "unitId": "de.b1.u08",
    "type": "cloze",
-   "prompt": "Bevor die ____ öffnete, warteten viele Leute.",
-   "answer": "Ausstellung",
-   "base": "Ausstellung",
+   "prompt": "____ die Ausstellung öffnete, warteten viele Leute.",
+   "answer": "Bevor",
+   "base": "bevor",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5946,17 +8909,6 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "de.b1.u12.cloze.02",
-   "lessonId": "de.b1.u12.l05",
-   "unitId": "de.b1.u12",
-   "type": "cloze",
-   "prompt": "Die wachsende Menge an ____ ist ein Problem.",
-   "answer": "Daten",
-   "base": "Daten",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "id": "de.b1.gram.u13.ex01",
    "lessonId": "de.b1.u13.l03",
    "unitId": "de.b1.u13",
@@ -6049,9 +9001,9 @@
    "lessonId": "de.b1.u14.l05",
    "unitId": "de.b1.u14",
    "type": "cloze",
-   "prompt": "Ich werde wahrscheinlich ____ haben.",
-   "answer": "Heimweh",
-   "base": "Heimweh",
+   "prompt": "Ich werde ____ Heimweh haben.",
+   "answer": "wahrscheinlich",
+   "base": "wahrscheinlich",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

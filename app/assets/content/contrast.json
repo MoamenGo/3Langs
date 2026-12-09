@@ -13743,18 +13743,370 @@
    }
   },
   {
-   "id": "x.cognate_unemployed",
+   "id": "x.cognate_talent",
    "kind": "near_cognate",
-   "conceptId": "c.b1.unemployed",
+   "conceptId": "c.b1.talent",
    "level": "B1",
    "forms": {
-    "de": "arbeitslos",
-    "nl": "werkloos",
-    "sv": "arbetslös"
+    "de": "das Talent",
+    "nl": "het talent",
+    "sv": "talangen"
    },
    "note": {
-    "en": "Looks alike in German and Swedish: learn them together. (unemployed)",
-    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (عاطل)"
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (talent)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (موهبة)"
+   }
+  },
+  {
+   "id": "x.cognate_motivation",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.motivation",
+   "level": "B1",
+   "forms": {
+    "de": "die Motivation",
+    "nl": "de motivatie",
+    "sv": "motivationen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (motivation)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (دافع)"
+   }
+  },
+  {
+   "id": "x.cognate_discipline",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.discipline",
+   "level": "B1",
+   "forms": {
+    "de": "die Disziplin",
+    "nl": "de discipline",
+    "sv": "disciplinen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (discipline)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (انضباط)"
+   }
+  },
+  {
+   "id": "x.cognate_strategy",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.strategy",
+   "level": "B1",
+   "forms": {
+    "de": "die Strategie",
+    "nl": "de strategie",
+    "sv": "strategin"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (strategy)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (استراتيجية)"
+   }
+  },
+  {
+   "id": "x.cognate_seminar",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.seminar",
+   "level": "B1",
+   "forms": {
+    "de": "das Seminar",
+    "nl": "het seminar",
+    "sv": "seminariet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (seminar)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (سيمنار)"
+   }
+  },
+  {
+   "id": "x.cognate_practical",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.practical",
+   "level": "B1",
+   "forms": {
+    "de": "praktisch",
+    "nl": "praktisch",
+    "sv": "praktisk"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (practical)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (عملي)"
+   }
+  },
+  {
+   "id": "x.gender_nl_patience",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.patience",
+   "level": "B1",
+   "forms": {
+    "de": "die Geduld",
+    "nl": "het geduld"
+   },
+   "note": {
+    "en": "Different gender: German die Geduld (feminine), Dutch het geduld (neuter).",
+    "ar": "الجنس مختلف: ألماني die Geduld (مؤنث)، هولندي het geduld (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_patience",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.patience",
+   "level": "B1",
+   "forms": {
+    "de": "die Geduld",
+    "nl": "het geduld",
+    "sv": "tålamodet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (patience)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (صبر)"
+   }
+  },
+  {
+   "id": "x.cognate_concentrate",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.concentrate",
+   "level": "B1",
+   "forms": {
+    "de": "sich konzentrieren",
+    "nl": "zich concentreren",
+    "sv": "koncentrera sig"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to concentrate)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يركز)"
+   }
+  },
+  {
+   "id": "x.cognate_ambition",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.ambition",
+   "level": "B1",
+   "forms": {
+    "de": "der Ehrgeiz",
+    "nl": "de ambitie",
+    "sv": "ambitionen"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (ambition)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (طموح)"
+   }
+  },
+  {
+   "id": "x.gender_nl_curriculum",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.curriculum",
+   "level": "B1",
+   "forms": {
+    "de": "der Lehrplan",
+    "nl": "het lesprogramma"
+   },
+   "note": {
+    "en": "Different gender: German der Lehrplan (masculine), Dutch het lesprogramma (neuter).",
+    "ar": "الجنس مختلف: ألماني der Lehrplan (مذكر)، هولندي het lesprogramma (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_essay",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.essay",
+   "level": "B1",
+   "forms": {
+    "de": "der Aufsatz",
+    "nl": "het opstel"
+   },
+   "note": {
+    "en": "Different gender: German der Aufsatz (masculine), Dutch het opstel (neuter).",
+    "ar": "الجنس مختلف: ألماني der Aufsatz (مذكر)، هولندي het opstel (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_vocabulary",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.vocabulary",
+   "level": "B1",
+   "forms": {
+    "de": "der Wortschatz",
+    "nl": "de woordenschat",
+    "sv": "ordförrådet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (vocabulary)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (مفردات)"
+   }
+  },
+  {
+   "id": "x.cognate_grammar_rule",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.grammar_rule",
+   "level": "B1",
+   "forms": {
+    "de": "die Grammatikregel",
+    "nl": "de grammaticaregel",
+    "sv": "grammatikregeln"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (grammar rule)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (قاعدة نحوية)"
+   }
+  },
+  {
+   "id": "x.gender_nl_group_project",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.group_project",
+   "level": "B1",
+   "forms": {
+    "de": "die Gruppenarbeit",
+    "nl": "het groepswerk"
+   },
+   "note": {
+    "en": "Different gender: German die Gruppenarbeit (feminine), Dutch het groepswerk (neuter).",
+    "ar": "الجنس مختلف: ألماني die Gruppenarbeit (مؤنث)، هولندي het groepswerk (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_group_project",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.group_project",
+   "level": "B1",
+   "forms": {
+    "de": "die Gruppenarbeit",
+    "nl": "het groepswerk",
+    "sv": "grupparbetet"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (group project)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (مشروع جماعي)"
+   }
+  },
+  {
+   "id": "x.cognate_plagiarism",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.plagiarism",
+   "level": "B1",
+   "forms": {
+    "de": "das Plagiat",
+    "nl": "het plagiaat",
+    "sv": "plagiatet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (plagiarism)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (سرقة علمية)"
+   }
+  },
+  {
+   "id": "x.gender_nl_distance_learning",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.distance_learning",
+   "level": "B1",
+   "forms": {
+    "de": "der Fernunterricht",
+    "nl": "het afstandsonderwijs"
+   },
+   "note": {
+    "en": "Different gender: German der Fernunterricht (masculine), Dutch het afstandsonderwijs (neuter).",
+    "ar": "الجنس مختلف: ألماني der Fernunterricht (مذكر)، هولندي het afstandsonderwijs (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_level_test",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.level_test",
+   "level": "B1",
+   "forms": {
+    "de": "der Einstufungstest",
+    "nl": "de niveautest",
+    "sv": "nivåtestet"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (placement test)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (اختبار تحديد مستوى)"
+   }
+  },
+  {
+   "id": "x.gender_nl_progress_report",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.progress_report",
+   "level": "B1",
+   "forms": {
+    "de": "der Fortschrittsbericht",
+    "nl": "het voortgangsverslag"
+   },
+   "note": {
+    "en": "Different gender: German der Fortschrittsbericht (masculine), Dutch het voortgangsverslag (neuter).",
+    "ar": "الجنس مختلف: ألماني der Fortschrittsbericht (مذكر)، هولندي het voortgangsverslag (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_self_study",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.self_study",
+   "level": "B1",
+   "forms": {
+    "de": "das Selbststudium",
+    "nl": "de zelfstudie"
+   },
+   "note": {
+    "en": "Different gender: German das Selbststudium (neuter), Dutch de zelfstudie (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Selbststudium (محايد)، هولندي de zelfstudie (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_qualification",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.qualification",
+   "level": "B1",
+   "forms": {
+    "de": "die Qualifikation",
+    "nl": "de kwalificatie",
+    "sv": "kvalifikationen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (qualification)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (مؤهل)"
+   }
+  },
+  {
+   "id": "x.cognate_workload",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.workload",
+   "level": "B1",
+   "forms": {
+    "de": "die Arbeitsbelastung",
+    "nl": "de werkdruk",
+    "sv": "arbetsbelastningen"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (workload)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (حجم الشغل)"
+   }
+  },
+  {
+   "id": "x.gender_nl_contract_type",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.contract_type",
+   "level": "B1",
+   "forms": {
+    "de": "der unbefristete Vertrag",
+    "nl": "het vaste contract"
+   },
+   "note": {
+    "en": "Different gender: German der unbefristete Vertrag (masculine), Dutch het vaste contract (neuter).",
+    "ar": "الجنس مختلف: ألماني der unbefristete Vertrag (مذكر)، هولندي het vaste contract (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_candidate",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.candidate",
+   "level": "B1",
+   "forms": {
+    "de": "der Bewerber",
+    "nl": "de kandidaat",
+    "sv": "kandidaten"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (candidate)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (متقدم للوظيفة)"
    }
   },
   {
@@ -13862,6 +14214,135 @@
    }
   },
   {
+   "id": "x.gender_nl_house_rule",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.house_rule",
+   "level": "B1",
+   "forms": {
+    "de": "die Hausordnung",
+    "nl": "het huisreglement"
+   },
+   "note": {
+    "en": "Different gender: German die Hausordnung (feminine), Dutch het huisreglement (neuter).",
+    "ar": "الجنس مختلف: ألماني die Hausordnung (مؤنث)، هولندي het huisreglement (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_rent_share",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.rent_share",
+   "level": "B1",
+   "forms": {
+    "de": "der Mietanteil",
+    "nl": "het deel van de huur"
+   },
+   "note": {
+    "en": "Different gender: German der Mietanteil (masculine), Dutch het deel van de huur (neuter).",
+    "ar": "الجنس مختلف: ألماني der Mietanteil (مذكر)، هولندي het deel van de huur (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_internet_contract",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.internet_contract",
+   "level": "B1",
+   "forms": {
+    "de": "der Internetvertrag",
+    "nl": "het internetcontract"
+   },
+   "note": {
+    "en": "Different gender: German der Internetvertrag (masculine), Dutch het internetcontract (neuter).",
+    "ar": "الجنس مختلف: ألماني der Internetvertrag (مذكر)، هولندي het internetcontract (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_internet_contract",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.internet_contract",
+   "level": "B1",
+   "forms": {
+    "de": "der Internetvertrag",
+    "nl": "het internetcontract",
+    "sv": "internetavtalet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (internet contract)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (عقد إنترنت)"
+   }
+  },
+  {
+   "id": "x.gender_nl_chore",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.chore",
+   "level": "B1",
+   "forms": {
+    "de": "die Hausarbeit",
+    "nl": "het huishoudelijk werk"
+   },
+   "note": {
+    "en": "Different gender: German die Hausarbeit (feminine), Dutch het huishoudelijk werk (neuter).",
+    "ar": "الجنس مختلف: ألماني die Hausarbeit (مؤنث)، هولندي het huishoudelijk werk (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_tolerance",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.tolerance",
+   "level": "B1",
+   "forms": {
+    "de": "die Toleranz",
+    "nl": "de tolerantie",
+    "sv": "toleransen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (tolerance)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (تسامح)"
+   }
+  },
+  {
+   "id": "x.gender_nl_guest_visit",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.guest_visit",
+   "level": "B1",
+   "forms": {
+    "de": "der Besuch",
+    "nl": "het bezoek"
+   },
+   "note": {
+    "en": "Different gender: German der Besuch (masculine), Dutch het bezoek (neuter).",
+    "ar": "الجنس مختلف: ألماني der Besuch (مذكر)، هولندي het bezoek (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_household",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.household",
+   "level": "B1",
+   "forms": {
+    "de": "der Haushalt",
+    "nl": "het huishouden"
+   },
+   "note": {
+    "en": "Different gender: German der Haushalt (masculine), Dutch het huishouden (neuter).",
+    "ar": "الجنس مختلف: ألماني der Haushalt (مذكر)، هولندي het huishouden (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_household",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.household",
+   "level": "B1",
+   "forms": {
+    "de": "der Haushalt",
+    "nl": "het huishouden",
+    "sv": "hushållet"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (household)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (بيت وأسرة)"
+   }
+  },
+  {
    "id": "x.gender_nl_account",
    "kind": "gender_mismatch",
    "conceptId": "c.b1.account",
@@ -13891,47 +14372,207 @@
    }
   },
   {
-   "id": "x.cognate_debt",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.debt",
-   "level": "B1",
-   "forms": {
-    "de": "die Schulden",
-    "nl": "de schuld",
-    "sv": "en skuld"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (debt)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (دين)"
-   }
-  },
-  {
-   "id": "x.gender_nl_offer",
+   "id": "x.gender_nl_budget",
    "kind": "gender_mismatch",
-   "conceptId": "c.b1.offer",
+   "conceptId": "c.b1.budget",
    "level": "B1",
    "forms": {
-    "de": "das Angebot",
-    "nl": "de aanbieding"
+    "de": "der Haushaltsplan",
+    "nl": "het budget"
    },
    "note": {
-    "en": "Different gender: German das Angebot (neuter), Dutch de aanbieding (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Angebot (محايد)، هولندي de aanbieding (مشترك (de / en))."
+    "en": "Different gender: German der Haushaltsplan (masculine), Dutch het budget (neuter).",
+    "ar": "الجنس مختلف: ألماني der Haushaltsplan (مذكر)، هولندي het budget (محايد)."
    }
   },
   {
-   "id": "x.cognate_consumer",
+   "id": "x.cognate_budget",
    "kind": "near_cognate",
-   "conceptId": "c.b1.consumer",
+   "conceptId": "c.b1.budget",
    "level": "B1",
    "forms": {
-    "de": "der Verbraucher",
-    "nl": "de consument",
-    "sv": "en konsument"
+    "de": "der Haushaltsplan",
+    "nl": "het budget",
+    "sv": "budgeten"
    },
    "note": {
-    "en": "Looks alike in Dutch and Swedish: learn them together. (consumer)",
-    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (مستهلك)"
+    "en": "Looks alike in Dutch and Swedish: learn them together. (budget)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (ميزانية)"
+   }
+  },
+  {
+   "id": "x.gender_nl_account_bank",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.account_bank",
+   "level": "B1",
+   "forms": {
+    "de": "das Bankkonto",
+    "nl": "de bankrekening"
+   },
+   "note": {
+    "en": "Different gender: German das Bankkonto (neuter), Dutch de bankrekening (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Bankkonto (محايد)، هولندي de bankrekening (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_account_bank",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.account_bank",
+   "level": "B1",
+   "forms": {
+    "de": "das Bankkonto",
+    "nl": "de bankrekening",
+    "sv": "bankkontot"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (bank account)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (حساب بنكي)"
+   }
+  },
+  {
+   "id": "x.cognate_exchange_currency",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.exchange_currency",
+   "level": "B1",
+   "forms": {
+    "de": "Geld wechseln",
+    "nl": "geld wisselen",
+    "sv": "växla pengar"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to exchange currency)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يصرف عملة)"
+   }
+  },
+  {
+   "id": "x.gender_nl_bargain",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.bargain",
+   "level": "B1",
+   "forms": {
+    "de": "das Schnäppchen",
+    "nl": "de koopje"
+   },
+   "note": {
+    "en": "Different gender: German das Schnäppchen (neuter), Dutch de koopje (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Schnäppchen (محايد)، هولندي de koopje (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_owe_money",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.owe_money",
+   "level": "B1",
+   "forms": {
+    "de": "Schulden haben",
+    "nl": "schulden hebben",
+    "sv": "vara skyldig pengar"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to owe money)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يبقى مديون)"
+   }
+  },
+  {
+   "id": "x.gender_nl_pension_fund",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.pension_fund",
+   "level": "B1",
+   "forms": {
+    "de": "die Rentenkasse",
+    "nl": "het pensioenfonds"
+   },
+   "note": {
+    "en": "Different gender: German die Rentenkasse (feminine), Dutch het pensioenfonds (neuter).",
+    "ar": "الجنس مختلف: ألماني die Rentenkasse (مؤنث)، هولندي het pensioenfonds (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_pension_fund",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.pension_fund",
+   "level": "B1",
+   "forms": {
+    "de": "die Rentenkasse",
+    "nl": "het pensioenfonds",
+    "sv": "pensionsfonden"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (pension fund)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (صندوق معاش)"
+   }
+  },
+  {
+   "id": "x.cognate_investment",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.investment",
+   "level": "B1",
+   "forms": {
+    "de": "die Investition",
+    "nl": "de investering",
+    "sv": "investeringen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (investment)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (استثمار)"
+   }
+  },
+  {
+   "id": "x.gender_nl_loss",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.loss",
+   "level": "B1",
+   "forms": {
+    "de": "der Verlust",
+    "nl": "het verlies"
+   },
+   "note": {
+    "en": "Different gender: German der Verlust (masculine), Dutch het verlies (neuter).",
+    "ar": "الجنس مختلف: ألماني der Verlust (مذكر)، هولندي het verlies (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_loss",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.loss",
+   "level": "B1",
+   "forms": {
+    "de": "der Verlust",
+    "nl": "het verlies",
+    "sv": "förlusten"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (loss)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (خسارة)"
+   }
+  },
+  {
+   "id": "x.cognate_financial_problem",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.financial_problem",
+   "level": "B1",
+   "forms": {
+    "de": "die Geldsorgen",
+    "nl": "de geldzorgen",
+    "sv": "penningproblemen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (financial problem)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (مشكلة مالية)"
+   }
+  },
+  {
+   "id": "x.gender_nl_value_for_money",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.value_for_money",
+   "level": "B1",
+   "forms": {
+    "de": "das Preis-Leistungs-Verhältnis",
+    "nl": "de prijs-kwaliteitverhouding"
+   },
+   "note": {
+    "en": "Different gender: German das Preis-Leistungs-Verhältnis (neuter), Dutch de prijs-kwaliteitverhouding (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Preis-Leistungs-Verhältnis (محايد)، هولندي de prijs-kwaliteitverhouding (مشترك (de / en))."
    }
   },
   {
@@ -13979,21 +14620,6 @@
    }
   },
   {
-   "id": "x.cognate_energy",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.energy",
-   "level": "B1",
-   "forms": {
-    "de": "die Energie",
-    "nl": "de energie",
-    "sv": "en energi"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (energy)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (طاقة)"
-   }
-  },
-  {
    "id": "x.cognate_recycle",
    "kind": "near_cognate",
    "conceptId": "c.b1.recycle",
@@ -14020,6 +14646,403 @@
    "note": {
     "en": "Different gender: German der Baum (masculine), Swedish ett träd (neuter).",
     "ar": "الجنس مختلف: ألماني der Baum (مذكر)، سويدي ett träd (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_renewable",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.renewable",
+   "level": "B1",
+   "forms": {
+    "de": "erneuerbar",
+    "nl": "hernieuwbaar",
+    "sv": "förnybar"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (renewable)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (متجدد)"
+   }
+  },
+  {
+   "id": "x.gender_nl_solar_panel",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.solar_panel",
+   "level": "B1",
+   "forms": {
+    "de": "die Solaranlage",
+    "nl": "het zonnepaneel"
+   },
+   "note": {
+    "en": "Different gender: German die Solaranlage (feminine), Dutch het zonnepaneel (neuter).",
+    "ar": "الجنس مختلف: ألماني die Solaranlage (مؤنث)، هولندي het zonnepaneel (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_wind_turbine",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.wind_turbine",
+   "level": "B1",
+   "forms": {
+    "de": "das Windrad",
+    "nl": "de windturbine"
+   },
+   "note": {
+    "en": "Different gender: German das Windrad (neuter), Dutch de windturbine (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Windrad (محايد)، هولندي de windturbine (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_species",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.species",
+   "level": "B1",
+   "forms": {
+    "de": "die Art",
+    "nl": "de soort",
+    "sv": "arten"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (species)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (أنواع)"
+   }
+  },
+  {
+   "id": "x.gender_nl_plastic_waste",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.plastic_waste",
+   "level": "B1",
+   "forms": {
+    "de": "der Plastikmüll",
+    "nl": "het plastic afval"
+   },
+   "note": {
+    "en": "Different gender: German der Plastikmüll (masculine), Dutch het plastic afval (neuter).",
+    "ar": "الجنس مختلف: ألماني der Plastikmüll (مذكر)، هولندي het plastic afval (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_awareness",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.awareness",
+   "level": "B1",
+   "forms": {
+    "de": "das Bewusstsein",
+    "nl": "het bewustzijn",
+    "sv": "medvetenheten"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (awareness)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (وعي)"
+   }
+  },
+  {
+   "id": "x.cognate_campaign",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.campaign",
+   "level": "B1",
+   "forms": {
+    "de": "die Kampagne",
+    "nl": "de campagne",
+    "sv": "kampanjen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (campaign)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (حملة)"
+   }
+  },
+  {
+   "id": "x.gender_nl_protest",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.protest",
+   "level": "B1",
+   "forms": {
+    "de": "der Protest",
+    "nl": "het protest"
+   },
+   "note": {
+    "en": "Different gender: German der Protest (masculine), Dutch het protest (neuter).",
+    "ar": "الجنس مختلف: ألماني der Protest (مذكر)، هولندي het protest (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_protest",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.protest",
+   "level": "B1",
+   "forms": {
+    "de": "der Protest",
+    "nl": "het protest",
+    "sv": "protesten"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (protest)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (احتجاج)"
+   }
+  },
+  {
+   "id": "x.cognate_petition",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.petition",
+   "level": "B1",
+   "forms": {
+    "de": "die Petition",
+    "nl": "de petitie",
+    "sv": "namninsamlingen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (petition)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (عريضة)"
+   }
+  },
+  {
+   "id": "x.cognate_editor",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.editor",
+   "level": "B1",
+   "forms": {
+    "de": "der Redakteur",
+    "nl": "de redacteur",
+    "sv": "redaktören"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (editor)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (محرر)"
+   }
+  },
+  {
+   "id": "x.gender_nl_fake_news",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.fake_news",
+   "level": "B1",
+   "forms": {
+    "de": "die Falschnachricht",
+    "nl": "het nepnieuws"
+   },
+   "note": {
+    "en": "Different gender: German die Falschnachricht (feminine), Dutch het nepnieuws (neuter).",
+    "ar": "الجنس مختلف: ألماني die Falschnachricht (مؤنث)، هولندي het nepnieuws (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_censorship",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.censorship",
+   "level": "B1",
+   "forms": {
+    "de": "die Zensur",
+    "nl": "de censuur",
+    "sv": "censuren"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (censorship)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (رقابة)"
+   }
+  },
+  {
+   "id": "x.cognate_press_freedom",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.press_freedom",
+   "level": "B1",
+   "forms": {
+    "de": "die Pressefreiheit",
+    "nl": "de persvrijheid",
+    "sv": "pressfriheten"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (press freedom)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (حرية الصحافة)"
+   }
+  },
+  {
+   "id": "x.cognate_statistics",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.statistics",
+   "level": "B1",
+   "forms": {
+    "de": "die Statistik",
+    "nl": "de statistiek",
+    "sv": "statistiken"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (statistics)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (إحصاءات)"
+   }
+  },
+  {
+   "id": "x.cognate_air_quality",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.air_quality",
+   "level": "B1",
+   "forms": {
+    "de": "die Luftqualität",
+    "nl": "de luchtkwaliteit",
+    "sv": "luftkvaliteten"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (air quality)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (جودة الهواء)"
+   }
+  },
+  {
+   "id": "x.cognate_compost",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.compost",
+   "level": "B1",
+   "forms": {
+    "de": "der Kompost",
+    "nl": "de compost",
+    "sv": "komposten"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (compost)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (سماد)"
+   }
+  },
+  {
+   "id": "x.gender_nl_water_shortage",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.water_shortage",
+   "level": "B1",
+   "forms": {
+    "de": "die Wasserknappheit",
+    "nl": "het watertekort"
+   },
+   "note": {
+    "en": "Different gender: German die Wasserknappheit (feminine), Dutch het watertekort (neuter).",
+    "ar": "الجنس مختلف: ألماني die Wasserknappheit (مؤنث)، هولندي het watertekort (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_temperature_rise",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.temperature_rise",
+   "level": "B1",
+   "forms": {
+    "de": "der Temperaturanstieg",
+    "nl": "de temperatuurstijging",
+    "sv": "temperaturökningen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (temperature rise)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (ارتفاع الحرارة)"
+   }
+  },
+  {
+   "id": "x.cognate_extreme_weather",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.extreme_weather",
+   "level": "B1",
+   "forms": {
+    "de": "das Extremwetter",
+    "nl": "het extreme weer",
+    "sv": "extremvädret"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (extreme weather)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (طقس متطرف)"
+   }
+  },
+  {
+   "id": "x.cognate_insect",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.insect",
+   "level": "B1",
+   "forms": {
+    "de": "das Insekt",
+    "nl": "het insect",
+    "sv": "insekten"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (insect)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (حشرة)"
+   }
+  },
+  {
+   "id": "x.cognate_responsible",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.responsible",
+   "level": "B1",
+   "forms": {
+    "de": "verantwortlich",
+    "nl": "verantwoordelijk",
+    "sv": "ansvarig"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (responsible)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (مسؤول)"
+   }
+  },
+  {
+   "id": "x.cognate_packaging",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.packaging",
+   "level": "B1",
+   "forms": {
+    "de": "die Verpackung",
+    "nl": "de verpakking",
+    "sv": "förpackningen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (packaging)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (تغليف)"
+   }
+  },
+  {
+   "id": "x.cognate_dams",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.dams",
+   "level": "B1",
+   "forms": {
+    "de": "der Staudamm",
+    "nl": "de stuwdam",
+    "sv": "dammen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (dam)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (سد)"
+   }
+  },
+  {
+   "id": "x.gender_nl_solar_park",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.solar_park",
+   "level": "B1",
+   "forms": {
+    "de": "der Solarpark",
+    "nl": "het zonnepark"
+   },
+   "note": {
+    "en": "Different gender: German der Solarpark (masculine), Dutch het zonnepark (neuter).",
+    "ar": "الجنس مختلف: ألماني der Solarpark (مذكر)، هولندي het zonnepark (محايد)."
+   }
+  },
+  {
+   "id": "x.gender_nl_wind_farm",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.wind_farm",
+   "level": "B1",
+   "forms": {
+    "de": "der Windpark",
+    "nl": "het windpark"
+   },
+   "note": {
+    "en": "Different gender: German der Windpark (masculine), Dutch het windpark (neuter).",
+    "ar": "الجنس مختلف: ألماني der Windpark (مذكر)، هولندي het windpark (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_wind_farm",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.wind_farm",
+   "level": "B1",
+   "forms": {
+    "de": "der Windpark",
+    "nl": "het windpark",
+    "sv": "vindkraftsparken"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (wind farm)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (مزرعة رياح)"
    }
   },
   {
@@ -14066,36 +15089,6 @@
    }
   },
   {
-   "id": "x.cognate_report",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.report",
-   "level": "B1",
-   "forms": {
-    "de": "berichten",
-    "nl": "berichten",
-    "sv": "rapportera"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (to report)",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يبلّغ، يغطّي (خبر))"
-   }
-  },
-  {
-   "id": "x.cognate_journalist",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.journalist",
-   "level": "B1",
-   "forms": {
-    "de": "der Journalist",
-    "nl": "de journalist",
-    "sv": "en journalist"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (journalist)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (صحفي)"
-   }
-  },
-  {
    "id": "x.cognate_opinion",
    "kind": "near_cognate",
    "conceptId": "c.b1.opinion",
@@ -14108,6 +15101,125 @@
    "note": {
     "en": "Looks alike in German and Dutch: learn them together. (opinion)",
     "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (رأي)"
+   }
+  },
+  {
+   "id": "x.cognate_diagnosis",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.diagnosis",
+   "level": "B1",
+   "forms": {
+    "de": "die Diagnose",
+    "nl": "de diagnose",
+    "sv": "diagnosen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (diagnosis)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (تشخيص)"
+   }
+  },
+  {
+   "id": "x.cognate_side_effect",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.side_effect",
+   "level": "B1",
+   "forms": {
+    "de": "die Nebenwirkung",
+    "nl": "de bijwerking",
+    "sv": "biverkningen"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (side effect)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (أثر جانبي)"
+   }
+  },
+  {
+   "id": "x.cognate_chronic",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.chronic",
+   "level": "B1",
+   "forms": {
+    "de": "chronisch",
+    "nl": "chronisch",
+    "sv": "kronisk"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (chronic)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (مزمن)"
+   }
+  },
+  {
+   "id": "x.cognate_ticket_office",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.ticket_office",
+   "level": "B1",
+   "forms": {
+    "de": "die Kasse",
+    "nl": "de kassa",
+    "sv": "biljettkassan"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (ticket office)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (شباك تذاكر)"
+   }
+  },
+  {
+   "id": "x.cognate_gallery",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.gallery",
+   "level": "B1",
+   "forms": {
+    "de": "die Galerie",
+    "nl": "de galerie",
+    "sv": "galleriet"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (gallery)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (جاليري)"
+   }
+  },
+  {
+   "id": "x.gender_nl_sculpture",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.sculpture",
+   "level": "B1",
+   "forms": {
+    "de": "die Skulptur",
+    "nl": "het beeldhouwwerk"
+   },
+   "note": {
+    "en": "Different gender: German die Skulptur (feminine), Dutch het beeldhouwwerk (neuter).",
+    "ar": "الجنس مختلف: ألماني die Skulptur (مؤنث)، هولندي het beeldhouwwerk (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_sculpture",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.sculpture",
+   "level": "B1",
+   "forms": {
+    "de": "die Skulptur",
+    "nl": "het beeldhouwwerk",
+    "sv": "skulpturen"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (sculpture)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (تمثال)"
+   }
+  },
+  {
+   "id": "x.cognate_review_n",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.review_n",
+   "level": "B1",
+   "forms": {
+    "de": "die Kritik",
+    "nl": "de recensie",
+    "sv": "recensionen"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (review)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (نقد)"
    }
   },
   {
@@ -14198,35 +15310,6 @@
    }
   },
   {
-   "id": "x.gender_sv_audience",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.audience",
-   "level": "B1",
-   "forms": {
-    "de": "das Publikum",
-    "sv": "en publik"
-   },
-   "note": {
-    "en": "Different gender: German das Publikum (neuter), Swedish en publik (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Publikum (محايد)، سويدي en publik (مشترك (de / en))."
-   }
-  },
-  {
-   "id": "x.cognate_audience",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.audience",
-   "level": "B1",
-   "forms": {
-    "de": "das Publikum",
-    "nl": "het publiek",
-    "sv": "en publik"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (audience)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (الجمهور)"
-   }
-  },
-  {
    "id": "x.gender_nl_traffic",
    "kind": "gender_mismatch",
    "conceptId": "c.b1.traffic",
@@ -14285,18 +15368,17 @@
    }
   },
   {
-   "id": "x.cognate_politics",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.politics",
+   "id": "x.gender_nl_pavement_wide",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.pavement_wide",
    "level": "B1",
    "forms": {
-    "de": "die Politik",
-    "nl": "de politiek",
-    "sv": "en politik"
+    "de": "der Gehweg",
+    "nl": "het voetpad"
    },
    "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (politics)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (سياسة)"
+    "en": "Different gender: German der Gehweg (masculine), Dutch het voetpad (neuter).",
+    "ar": "الجنس مختلف: ألماني der Gehweg (مذكر)، هولندي het voetpad (محايد)."
    }
   },
   {
@@ -14344,74 +15426,32 @@
    }
   },
   {
-   "id": "x.gender_sv_society",
+   "id": "x.gender_nl_promise_politics",
    "kind": "gender_mismatch",
-   "conceptId": "c.b1.society",
+   "conceptId": "c.b1.promise_politics",
    "level": "B1",
    "forms": {
-    "de": "die Gesellschaft",
-    "sv": "ett samhälle"
+    "de": "das Wahlversprechen",
+    "nl": "de verkiezingsbelofte"
    },
    "note": {
-    "en": "Different gender: German die Gesellschaft (feminine), Swedish ett samhälle (neuter).",
-    "ar": "الجنس مختلف: ألماني die Gesellschaft (مؤنث)، سويدي ett samhälle (محايد)."
+    "en": "Different gender: German das Wahlversprechen (neuter), Dutch de verkiezingsbelofte (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Wahlversprechen (محايد)، هولندي de verkiezingsbelofte (مشترك (de / en))."
    }
   },
   {
-   "id": "x.gender_nl_law",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.law",
-   "level": "B1",
-   "forms": {
-    "de": "das Gesetz",
-    "nl": "de wet"
-   },
-   "note": {
-    "en": "Different gender: German das Gesetz (neuter), Dutch de wet (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Gesetz (محايد)، هولندي de wet (مشترك (de / en))."
-   }
-  },
-  {
-   "id": "x.gender_sv_law",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.law",
-   "level": "B1",
-   "forms": {
-    "de": "das Gesetz",
-    "sv": "en lag"
-   },
-   "note": {
-    "en": "Different gender: German das Gesetz (neuter), Swedish en lag (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Gesetz (محايد)، سويدي en lag (مشترك (de / en))."
-   }
-  },
-  {
-   "id": "x.gender_sv_right_n",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.right_n",
-   "level": "B1",
-   "forms": {
-    "de": "das Recht",
-    "sv": "en rättighet"
-   },
-   "note": {
-    "en": "Different gender: German das Recht (neuter), Swedish en rättighet (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Recht (محايد)، سويدي en rättighet (مشترك (de / en))."
-   }
-  },
-  {
-   "id": "x.cognate_right_n",
+   "id": "x.cognate_confidence",
    "kind": "near_cognate",
-   "conceptId": "c.b1.right_n",
+   "conceptId": "c.b1.confidence",
    "level": "B1",
    "forms": {
-    "de": "das Recht",
-    "nl": "het recht",
-    "sv": "en rättighet"
+    "de": "das Vertrauen",
+    "nl": "het vertrouwen",
+    "sv": "förtroendet"
    },
    "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (right (entitlement))",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (حق)"
+    "en": "Looks alike in German and Dutch: learn them together. (confidence)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (ثقة)"
    }
   },
   {
@@ -14456,6 +15496,110 @@
    "note": {
     "en": "Looks alike in German and Dutch: learn them together. (to think of)",
     "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يفكر في)"
+   }
+  },
+  {
+   "id": "x.cognate_loneliness",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.loneliness",
+   "level": "B1",
+   "forms": {
+    "de": "die Einsamkeit",
+    "nl": "de eenzaamheid",
+    "sv": "ensamheten"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (loneliness)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (وحدة)"
+   }
+  },
+  {
+   "id": "x.gender_nl_empathy",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.empathy",
+   "level": "B1",
+   "forms": {
+    "de": "die Empathie",
+    "nl": "het inlevingsvermogen"
+   },
+   "note": {
+    "en": "Different gender: German die Empathie (feminine), Dutch het inlevingsvermogen (neuter).",
+    "ar": "الجنس مختلف: ألماني die Empathie (مؤنث)، هولندي het inlevingsvermogen (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_empathy",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.empathy",
+   "level": "B1",
+   "forms": {
+    "de": "die Empathie",
+    "nl": "het inlevingsvermogen",
+    "sv": "empatin"
+   },
+   "note": {
+    "en": "Looks alike in German and Swedish: learn them together. (empathy)",
+    "ar": "شبه بعض في الألماني والسويدي: احفظهم مع بعض. (تعاطف)"
+   }
+  },
+  {
+   "id": "x.cognate_software",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.software",
+   "level": "B1",
+   "forms": {
+    "de": "die Software",
+    "nl": "de software",
+    "sv": "programvaran"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (software)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (برمجيات)"
+   }
+  },
+  {
+   "id": "x.cognate_hardware",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.hardware",
+   "level": "B1",
+   "forms": {
+    "de": "die Hardware",
+    "nl": "de hardware",
+    "sv": "hårdvaran"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (hardware)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (أجهزة)"
+   }
+  },
+  {
+   "id": "x.cognate_digital",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.digital",
+   "level": "B1",
+   "forms": {
+    "de": "digital",
+    "nl": "digitaal",
+    "sv": "digital"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (digital)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (رقمي)"
+   }
+  },
+  {
+   "id": "x.cognate_hacker",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.hacker",
+   "level": "B1",
+   "forms": {
+    "de": "der Hacker",
+    "nl": "de hacker",
+    "sv": "hackaren"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (hacker)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (هاكر)"
    }
   },
   {
@@ -14518,35 +15662,6 @@
    }
   },
   {
-   "id": "x.cognate_robot",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.robot",
-   "level": "B1",
-   "forms": {
-    "de": "der Roboter",
-    "nl": "de robot",
-    "sv": "en robot"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (robot)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (روبوت)"
-   }
-  },
-  {
-   "id": "x.gender_sv_progress",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.progress",
-   "level": "B1",
-   "forms": {
-    "de": "der Fortschritt",
-    "sv": "ett framsteg"
-   },
-   "note": {
-    "en": "Different gender: German der Fortschritt (masculine), Swedish ett framsteg (neuter).",
-    "ar": "الجنس مختلف: ألماني der Fortschritt (مذكر)، سويدي ett framsteg (محايد)."
-   }
-  },
-  {
    "id": "x.cognate_developed",
    "kind": "near_cognate",
    "conceptId": "c.b1.developed",
@@ -14562,76 +15677,135 @@
    }
   },
   {
-   "id": "x.cognate_abroad_live",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.abroad_live",
-   "level": "B1",
-   "forms": {
-    "de": "auswandern",
-    "nl": "emigreren",
-    "sv": "emigrera"
-   },
-   "note": {
-    "en": "Looks alike in Dutch and Swedish: learn them together. (to emigrate)",
-    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (يهاجر)"
-   }
-  },
-  {
-   "id": "x.cognate_integration",
-   "kind": "near_cognate",
-   "conceptId": "c.b1.integration",
-   "level": "B1",
-   "forms": {
-    "de": "die Integration",
-    "nl": "de integratie",
-    "sv": "en integration"
-   },
-   "note": {
-    "en": "Looks alike in German and Dutch and Swedish: learn them together. (integration)",
-    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (اندماج)"
-   }
-  },
-  {
-   "id": "x.gender_nl_homesickness",
+   "id": "x.gender_nl_championship",
    "kind": "gender_mismatch",
-   "conceptId": "c.b1.homesickness",
+   "conceptId": "c.b1.championship",
    "level": "B1",
    "forms": {
-    "de": "das Heimweh",
-    "nl": "de heimwee"
+    "de": "die Meisterschaft",
+    "nl": "het kampioenschap"
    },
    "note": {
-    "en": "Different gender: German das Heimweh (neuter), Dutch de heimwee (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Heimweh (محايد)، هولندي de heimwee (مشترك (de / en))."
+    "en": "Different gender: German die Meisterschaft (feminine), Dutch het kampioenschap (neuter).",
+    "ar": "الجنس مختلف: ألماني die Meisterschaft (مؤنث)، هولندي het kampioenschap (محايد)."
    }
   },
   {
-   "id": "x.gender_sv_homesickness",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.homesickness",
-   "level": "B1",
-   "forms": {
-    "de": "das Heimweh",
-    "sv": "en hemlängtan"
-   },
-   "note": {
-    "en": "Different gender: German das Heimweh (neuter), Swedish en hemlängtan (common (de / en)).",
-    "ar": "الجنس مختلف: ألماني das Heimweh (محايد)، سويدي en hemlängtan (مشترك (de / en))."
-   }
-  },
-  {
-   "id": "x.cognate_homesickness",
+   "id": "x.cognate_referee",
    "kind": "near_cognate",
-   "conceptId": "c.b1.homesickness",
+   "conceptId": "c.b1.referee",
    "level": "B1",
    "forms": {
-    "de": "das Heimweh",
-    "nl": "de heimwee",
-    "sv": "en hemlängtan"
+    "de": "der Schiedsrichter",
+    "nl": "de scheidsrechter",
+    "sv": "domaren"
    },
    "note": {
-    "en": "Looks alike in German and Dutch: learn them together. (homesickness)",
-    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (الحنين للوطن)"
+    "en": "Looks alike in German and Dutch: learn them together. (referee)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (حكم)"
+   }
+  },
+  {
+   "id": "x.cognate_stadium",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.stadium",
+   "level": "B1",
+   "forms": {
+    "de": "das Stadion",
+    "nl": "het stadion",
+    "sv": "stadion"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (stadium)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (استاد)"
+   }
+  },
+  {
+   "id": "x.gender_nl_volunteer_work",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.volunteer_work",
+   "level": "B1",
+   "forms": {
+    "de": "die ehrenamtliche Arbeit",
+    "nl": "het vrijwilligerswerk"
+   },
+   "note": {
+    "en": "Different gender: German die ehrenamtliche Arbeit (feminine), Dutch het vrijwilligerswerk (neuter).",
+    "ar": "الجنس مختلف: ألماني die ehrenamtliche Arbeit (مؤنث)، هولندي het vrijwilligerswerk (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_abroad_study",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.abroad_study",
+   "level": "B1",
+   "forms": {
+    "de": "das Auslandssemester",
+    "nl": "het buitenlandsemester",
+    "sv": "utbytesterminen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (semester abroad)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (فصل دراسي بالخارج)"
+   }
+  },
+  {
+   "id": "x.gender_nl_tuition_fee",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b1.tuition_fee",
+   "level": "B1",
+   "forms": {
+    "de": "die Studiengebühr",
+    "nl": "het collegegeld"
+   },
+   "note": {
+    "en": "Different gender: German die Studiengebühr (feminine), Dutch het collegegeld (neuter).",
+    "ar": "الجنس مختلف: ألماني die Studiengebühr (مؤنث)، هولندي het collegegeld (محايد)."
+   }
+  },
+  {
+   "id": "x.cognate_culture_shock",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.culture_shock",
+   "level": "B1",
+   "forms": {
+    "de": "der Kulturschock",
+    "nl": "de cultuurschok",
+    "sv": "kulturchocken"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (culture shock)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (صدمة ثقافية)"
+   }
+  },
+  {
+   "id": "x.cognate_course_details",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.course_details",
+   "level": "B1",
+   "forms": {
+    "de": "die Kursdetails",
+    "nl": "de cursusdetails",
+    "sv": "kursdetaljerna"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (course details)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (تفاصيل الكورس)"
+   }
+  },
+  {
+   "id": "x.cognate_confirmation",
+   "kind": "near_cognate",
+   "conceptId": "c.b1.confirmation",
+   "level": "B1",
+   "forms": {
+    "de": "die Bestätigung",
+    "nl": "de bevestiging",
+    "sv": "bekräftelsen"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (confirmation)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (تأكيد)"
    }
   },
   {
@@ -14647,20 +15821,6 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (culture)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (ثقافة)"
-   }
-  },
-  {
-   "id": "x.gender_nl_request",
-   "kind": "gender_mismatch",
-   "conceptId": "c.b1.request",
-   "level": "B1",
-   "forms": {
-    "de": "die Anfrage",
-    "nl": "het verzoek"
-   },
-   "note": {
-    "en": "Different gender: German die Anfrage (feminine), Dutch het verzoek (neuter).",
-    "ar": "الجنس مختلف: ألماني die Anfrage (مؤنث)، هولندي het verzoek (محايد)."
    }
   },
   {
@@ -14915,6 +16075,21 @@
    }
   },
   {
+   "id": "x.cognate_consumer",
+   "kind": "near_cognate",
+   "conceptId": "c.b2.consumer",
+   "level": "B2",
+   "forms": {
+    "de": "der Verbraucher",
+    "nl": "de consument",
+    "sv": "en konsument"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (consumer)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (مستهلك)"
+   }
+  },
+  {
    "id": "x.cognate_rise",
    "kind": "near_cognate",
    "conceptId": "c.b2.rise",
@@ -15047,6 +16222,36 @@
    "note": {
     "en": "Looks alike in Dutch and Swedish: learn them together. (laboratory)",
     "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (معمل)"
+   }
+  },
+  {
+   "id": "x.cognate_report_v",
+   "kind": "near_cognate",
+   "conceptId": "c.b2.report_v",
+   "level": "B2",
+   "forms": {
+    "de": "berichten",
+    "nl": "berichten",
+    "sv": "rapportera om"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (to report)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (يبلّغ عن)"
+   }
+  },
+  {
+   "id": "x.cognate_journalist",
+   "kind": "near_cognate",
+   "conceptId": "c.b2.journalist",
+   "level": "B2",
+   "forms": {
+    "de": "der Journalist",
+    "nl": "de journalist",
+    "sv": "en journalist"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (journalist)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (صحفي)"
    }
   },
   {
@@ -15195,6 +16400,20 @@
    }
   },
   {
+   "id": "x.gender_sv_society",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b2.society",
+   "level": "B2",
+   "forms": {
+    "de": "die Gesellschaft",
+    "sv": "ett samhälle"
+   },
+   "note": {
+    "en": "Different gender: German die Gesellschaft (feminine), Swedish ett samhälle (neuter).",
+    "ar": "الجنس مختلف: ألماني die Gesellschaft (مؤنث)، سويدي ett samhälle (محايد)."
+   }
+  },
+  {
    "id": "x.cognate_generation",
    "kind": "near_cognate",
    "conceptId": "c.b2.generation",
@@ -15207,6 +16426,21 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (generation)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (جيل)"
+   }
+  },
+  {
+   "id": "x.cognate_energy",
+   "kind": "near_cognate",
+   "conceptId": "c.b2.energy",
+   "level": "B2",
+   "forms": {
+    "de": "die Energie",
+    "nl": "de energie",
+    "sv": "en energi"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (energy)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (طاقة)"
    }
   },
   {
@@ -15710,6 +16944,34 @@
    }
   },
   {
+   "id": "x.gender_nl_law",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b2.law",
+   "level": "B2",
+   "forms": {
+    "de": "das Gesetz",
+    "nl": "de wet"
+   },
+   "note": {
+    "en": "Different gender: German das Gesetz (neuter), Dutch de wet (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Gesetz (محايد)، هولندي de wet (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.gender_sv_law",
+   "kind": "gender_mismatch",
+   "conceptId": "c.b2.law",
+   "level": "B2",
+   "forms": {
+    "de": "das Gesetz",
+    "sv": "en lag"
+   },
+   "note": {
+    "en": "Different gender: German das Gesetz (neuter), Swedish en lag (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Gesetz (محايد)، سويدي en lag (مشترك (de / en))."
+   }
+  },
+  {
    "id": "x.cognate_lawyer",
    "kind": "near_cognate",
    "conceptId": "c.b2.lawyer",
@@ -16181,6 +17443,49 @@
    }
   },
   {
+   "id": "x.gender_nl_offer_n",
+   "kind": "gender_mismatch",
+   "conceptId": "c.c1.offer_n",
+   "level": "C1",
+   "forms": {
+    "de": "das Angebot",
+    "nl": "de offerte"
+   },
+   "note": {
+    "en": "Different gender: German das Angebot (neuter), Dutch de offerte (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Angebot (محايد)، هولندي de offerte (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.gender_sv_offer_n",
+   "kind": "gender_mismatch",
+   "conceptId": "c.c1.offer_n",
+   "level": "C1",
+   "forms": {
+    "de": "das Angebot",
+    "sv": "en offert"
+   },
+   "note": {
+    "en": "Different gender: German das Angebot (neuter), Swedish en offert (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Angebot (محايد)، سويدي en offert (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_offer_n",
+   "kind": "near_cognate",
+   "conceptId": "c.c1.offer_n",
+   "level": "C1",
+   "forms": {
+    "de": "das Angebot",
+    "nl": "de offerte",
+    "sv": "en offert"
+   },
+   "note": {
+    "en": "Looks alike in Dutch and Swedish: learn them together. (offer, quote)",
+    "ar": "شبه بعض في الهولندي والسويدي: احفظهم مع بعض. (عرض سعر)"
+   }
+  },
+  {
    "id": "x.gender_nl_compromise",
    "kind": "gender_mismatch",
    "conceptId": "c.c1.compromise",
@@ -16236,6 +17541,20 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (parliament)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (برلمان)"
+   }
+  },
+  {
+   "id": "x.gender_nl_policy",
+   "kind": "gender_mismatch",
+   "conceptId": "c.c1.policy",
+   "level": "C1",
+   "forms": {
+    "de": "die Politik",
+    "nl": "het beleid"
+   },
+   "note": {
+    "en": "Different gender: German die Politik (feminine), Dutch het beleid (neuter).",
+    "ar": "الجنس مختلف: ألماني die Politik (مؤنث)، هولندي het beleid (محايد)."
    }
   },
   {
@@ -16532,6 +17851,50 @@
    }
   },
   {
+   "id": "x.cognate_integration",
+   "kind": "near_cognate",
+   "conceptId": "c.c1.integration",
+   "level": "C1",
+   "forms": {
+    "de": "die Integration",
+    "nl": "de integratie",
+    "sv": "en integration"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (integration)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (اندماج)"
+   }
+  },
+  {
+   "id": "x.gender_sv_homesickness",
+   "kind": "gender_mismatch",
+   "conceptId": "c.c1.homesickness",
+   "level": "C1",
+   "forms": {
+    "de": "das Heimweh",
+    "sv": "en hemlängtan"
+   },
+   "note": {
+    "en": "Different gender: German das Heimweh (neuter), Swedish en hemlängtan (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Heimweh (محايد)، سويدي en hemlängtan (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_homesickness",
+   "kind": "near_cognate",
+   "conceptId": "c.c1.homesickness",
+   "level": "C1",
+   "forms": {
+    "de": "das Heimweh",
+    "nl": "het heimwee",
+    "sv": "en hemlängtan"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch: learn them together. (homesickness)",
+    "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (حنين للوطن)"
+   }
+  },
+  {
    "id": "x.gender_sv_idiom",
    "kind": "gender_mismatch",
    "conceptId": "c.c1.idiom",
@@ -16631,6 +17994,21 @@
    "note": {
     "en": "Looks alike in German and Dutch: learn them together. (artificial intelligence)",
     "ar": "شبه بعض في الألماني والهولندي: احفظهم مع بعض. (ذكاء اصطناعي)"
+   }
+  },
+  {
+   "id": "x.cognate_robot",
+   "kind": "near_cognate",
+   "conceptId": "c.c1.robot",
+   "level": "C1",
+   "forms": {
+    "de": "der Roboter",
+    "nl": "de robot",
+    "sv": "en robot"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (robot)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (روبوت)"
    }
   },
   {
@@ -16911,6 +18289,35 @@
    "note": {
     "en": "Looks alike in German and Dutch and Swedish: learn them together. (regional)",
     "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (إقليمي)"
+   }
+  },
+  {
+   "id": "x.gender_sv_audience",
+   "kind": "gender_mismatch",
+   "conceptId": "c.c1.audience",
+   "level": "C1",
+   "forms": {
+    "de": "das Publikum",
+    "sv": "en publik"
+   },
+   "note": {
+    "en": "Different gender: German das Publikum (neuter), Swedish en publik (common (de / en)).",
+    "ar": "الجنس مختلف: ألماني das Publikum (محايد)، سويدي en publik (مشترك (de / en))."
+   }
+  },
+  {
+   "id": "x.cognate_audience",
+   "kind": "near_cognate",
+   "conceptId": "c.c1.audience",
+   "level": "C1",
+   "forms": {
+    "de": "das Publikum",
+    "nl": "het publiek",
+    "sv": "en publik"
+   },
+   "note": {
+    "en": "Looks alike in German and Dutch and Swedish: learn them together. (audience)",
+    "ar": "شبه بعض في الألماني والهولندي والسويدي: احفظهم مع بعض. (جمهور)"
    }
   },
   {

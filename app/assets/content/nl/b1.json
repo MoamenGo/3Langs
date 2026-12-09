@@ -62,7 +62,8 @@
     "nl.b1.u01.l02",
     "nl.b1.u01.l03",
     "nl.b1.u01.l04",
-    "nl.b1.u01.l05"
+    "nl.b1.u01.l05",
+    "nl.b1.u01.l06"
    ],
    "sharedUnitId": "u.b1.01",
    "exerciseIds": [
@@ -147,8 +148,7 @@
     "nl.b1.gram.u03.ex02",
     "nl.b1.gram.u03.ex03",
     "nl.b1.gram.u03.ex04",
-    "nl.b1.u03.cloze.01",
-    "nl.b1.u03.cloze.02"
+    "nl.b1.u03.cloze.01"
    ],
    "recycleFrom": [
     "nl.b1.u01",
@@ -222,7 +222,8 @@
     "nl.b1.u05.l02",
     "nl.b1.u05.l03",
     "nl.b1.u05.l04",
-    "nl.b1.u05.l05"
+    "nl.b1.u05.l05",
+    "nl.b1.u05.l06"
    ],
    "sharedUnitId": "u.b1.05",
    "exerciseIds": [
@@ -531,8 +532,7 @@
     "nl.b1.gram.u12.ex03",
     "nl.b1.gram.u12.ex04",
     "nl.b1.u12.cloze.01",
-    "nl.b1.u12.cloze.02",
-    "nl.b1.u12.cloze.03"
+    "nl.b1.u12.cloze.02"
    ],
    "recycleFrom": [
     "nl.b1.u09",
@@ -706,7 +706,19 @@
     "ar": "التعليم والتعلم: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.slagen"
+    "nl.b1.vocab.slagen",
+    "nl.b1.vocab.verbeteren",
+    "nl.b1.vocab.vaardigheid",
+    "nl.b1.vocab.talent",
+    "nl.b1.vocab.inspanning",
+    "nl.b1.vocab.motivatie",
+    "nl.b1.vocab.discipline",
+    "nl.b1.vocab.nieuwsgierigheid",
+    "nl.b1.vocab.aandacht",
+    "nl.b1.vocab.strategie",
+    "nl.b1.vocab.seminar",
+    "nl.b1.vocab.begeleider",
+    "nl.b1.vocab.afstuderen"
    ]
   },
   {
@@ -719,13 +731,51 @@
     "ar": "التعليم والتعلم: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.verbeteren"
+    "nl.b1.vocab.praktisch",
+    "nl.b1.vocab.feedback",
+    "nl.b1.vocab.geduld",
+    "nl.b1.vocab.zich_concentreren",
+    "nl.b1.vocab.uit_het_hoofd_leren",
+    "nl.b1.vocab.notitie",
+    "nl.b1.vocab.ambitie",
+    "nl.b1.vocab.lesprogramma",
+    "nl.b1.vocab.beoordeling",
+    "nl.b1.vocab.opstel",
+    "nl.b1.vocab.bibliotheekpas",
+    "nl.b1.vocab.leerboek",
+    "nl.b1.vocab.woordenschat"
    ]
   },
   {
    "id": "nl.b1.u01.l03",
    "unitId": "nl.b1.u01",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Education and learning: words 3",
+    "ar": "التعليم والتعلم: كلمات 3"
+   },
+   "items": [
+    "nl.b1.vocab.grammaticaregel",
+    "nl.b1.vocab.vloeiendheid",
+    "nl.b1.vocab.vertaling",
+    "nl.b1.vocab.een_fout_verbeteren",
+    "nl.b1.vocab.herhaling",
+    "nl.b1.vocab.inleverdatum",
+    "nl.b1.vocab.groepswerk",
+    "nl.b1.vocab.bronvermelding",
+    "nl.b1.vocab.plagiaat",
+    "nl.b1.vocab.afstandsonderwijs",
+    "nl.b1.vocab.avondcursus",
+    "nl.b1.vocab.niveautest",
+    "nl.b1.vocab.voortgangsverslag",
+    "nl.b1.vocab.zelfstudie"
+   ]
+  },
+  {
+   "id": "nl.b1.u01.l04",
+   "unitId": "nl.b1.u01",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "The imperfectum (simple past)",
@@ -741,9 +791,9 @@
    ]
   },
   {
-   "id": "nl.b1.u01.l04",
+   "id": "nl.b1.u01.l05",
    "unitId": "nl.b1.u01",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: education and learning",
@@ -756,9 +806,9 @@
    ]
   },
   {
-   "id": "nl.b1.u01.l05",
+   "id": "nl.b1.u01.l06",
    "unitId": "nl.b1.u01",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -766,7 +816,45 @@
    },
    "items": [
     "nl.b1.vocab.slagen",
-    "nl.b1.vocab.verbeteren"
+    "nl.b1.vocab.verbeteren",
+    "nl.b1.vocab.vaardigheid",
+    "nl.b1.vocab.talent",
+    "nl.b1.vocab.inspanning",
+    "nl.b1.vocab.motivatie",
+    "nl.b1.vocab.discipline",
+    "nl.b1.vocab.nieuwsgierigheid",
+    "nl.b1.vocab.aandacht",
+    "nl.b1.vocab.strategie",
+    "nl.b1.vocab.seminar",
+    "nl.b1.vocab.begeleider",
+    "nl.b1.vocab.afstuderen",
+    "nl.b1.vocab.praktisch",
+    "nl.b1.vocab.feedback",
+    "nl.b1.vocab.geduld",
+    "nl.b1.vocab.zich_concentreren",
+    "nl.b1.vocab.uit_het_hoofd_leren",
+    "nl.b1.vocab.notitie",
+    "nl.b1.vocab.ambitie",
+    "nl.b1.vocab.lesprogramma",
+    "nl.b1.vocab.beoordeling",
+    "nl.b1.vocab.opstel",
+    "nl.b1.vocab.bibliotheekpas",
+    "nl.b1.vocab.leerboek",
+    "nl.b1.vocab.woordenschat",
+    "nl.b1.vocab.grammaticaregel",
+    "nl.b1.vocab.vloeiendheid",
+    "nl.b1.vocab.vertaling",
+    "nl.b1.vocab.een_fout_verbeteren",
+    "nl.b1.vocab.herhaling",
+    "nl.b1.vocab.inleverdatum",
+    "nl.b1.vocab.groepswerk",
+    "nl.b1.vocab.bronvermelding",
+    "nl.b1.vocab.plagiaat",
+    "nl.b1.vocab.afstandsonderwijs",
+    "nl.b1.vocab.avondcursus",
+    "nl.b1.vocab.niveautest",
+    "nl.b1.vocab.voortgangsverslag",
+    "nl.b1.vocab.zelfstudie"
    ]
   },
   {
@@ -779,7 +867,12 @@
     "ar": "البحث عن شغل والتقديم: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.vaardigheid"
+    "nl.b1.vocab.kwalificatie",
+    "nl.b1.vocab.vereiste",
+    "nl.b1.vocab.werkdruk",
+    "nl.b1.vocab.werkervaring",
+    "nl.b1.vocab.salarisonderhandeling",
+    "nl.b1.vocab.vaste_contract"
    ]
   },
   {
@@ -792,7 +885,12 @@
     "ar": "البحث عن شغل والتقديم: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.werkloos"
+    "nl.b1.vocab.overwerkvergoeding",
+    "nl.b1.vocab.bijscholing",
+    "nl.b1.vocab.loopbaandoel",
+    "nl.b1.vocab.kandidaat",
+    "nl.b1.vocab.functioneringsgesprek",
+    "nl.b1.vocab.freelance"
    ]
   },
   {
@@ -838,8 +936,18 @@
     "ar": "مراجعة الوحدة 2"
    },
    "items": [
-    "nl.b1.vocab.vaardigheid",
-    "nl.b1.vocab.werkloos"
+    "nl.b1.vocab.kwalificatie",
+    "nl.b1.vocab.vereiste",
+    "nl.b1.vocab.werkdruk",
+    "nl.b1.vocab.werkervaring",
+    "nl.b1.vocab.salarisonderhandeling",
+    "nl.b1.vocab.vaste_contract",
+    "nl.b1.vocab.overwerkvergoeding",
+    "nl.b1.vocab.bijscholing",
+    "nl.b1.vocab.loopbaandoel",
+    "nl.b1.vocab.kandidaat",
+    "nl.b1.vocab.functioneringsgesprek",
+    "nl.b1.vocab.freelance"
    ]
   },
   {
@@ -852,9 +960,16 @@
     "ar": "العيش مع الآخرين: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.huisgenoot",
     "nl.b1.vocab.regel",
-    "nl.b1.vocab.delen"
+    "nl.b1.vocab.delen",
+    "nl.b1.vocab.respecteren",
+    "nl.b1.vocab.klagen",
+    "nl.b1.vocab.conflict",
+    "nl.b1.vocab.laten",
+    "nl.b1.vocab.huisreglement",
+    "nl.b1.vocab.netjes",
+    "nl.b1.vocab.deel_van_de_huur",
+    "nl.b1.vocab.internetcontract"
    ]
   },
   {
@@ -867,10 +982,17 @@
     "ar": "العيش مع الآخرين: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.respecteren",
-    "nl.b1.vocab.klagen",
-    "nl.b1.vocab.conflict",
-    "nl.b1.vocab.laten"
+    "nl.b1.vocab.huishoudelijk_werk",
+    "nl.b1.vocab.ruziemaken_over",
+    "nl.b1.vocab.tolerantie",
+    "nl.b1.vocab.bezoek",
+    "nl.b1.vocab.stille_uren",
+    "nl.b1.vocab.reparatieaanvraag",
+    "nl.b1.vocab.onderverhuren",
+    "nl.b1.vocab.verwarmingsrekening",
+    "nl.b1.vocab.afvalscheiding",
+    "nl.b1.vocab.huishouden",
+    "nl.b1.vocab.gedeelde_verantwoordelijkheid"
    ]
   },
   {
@@ -916,13 +1038,27 @@
     "ar": "مراجعة الوحدة 3"
    },
    "items": [
-    "nl.b1.vocab.huisgenoot",
     "nl.b1.vocab.regel",
     "nl.b1.vocab.delen",
     "nl.b1.vocab.respecteren",
     "nl.b1.vocab.klagen",
     "nl.b1.vocab.conflict",
-    "nl.b1.vocab.laten"
+    "nl.b1.vocab.laten",
+    "nl.b1.vocab.huisreglement",
+    "nl.b1.vocab.netjes",
+    "nl.b1.vocab.deel_van_de_huur",
+    "nl.b1.vocab.internetcontract",
+    "nl.b1.vocab.huishoudelijk_werk",
+    "nl.b1.vocab.ruziemaken_over",
+    "nl.b1.vocab.tolerantie",
+    "nl.b1.vocab.bezoek",
+    "nl.b1.vocab.stille_uren",
+    "nl.b1.vocab.reparatieaanvraag",
+    "nl.b1.vocab.onderverhuren",
+    "nl.b1.vocab.verwarmingsrekening",
+    "nl.b1.vocab.afvalscheiding",
+    "nl.b1.vocab.huishouden",
+    "nl.b1.vocab.gedeelde_verantwoordelijkheid"
    ]
   },
   {
@@ -937,7 +1073,17 @@
    "items": [
     "nl.b1.vocab.uitgeven",
     "nl.b1.vocab.rekening",
-    "nl.b1.vocab.schuld"
+    "nl.b1.vocab.ruilen",
+    "nl.b1.vocab.waardevol",
+    "nl.b1.vocab.budget",
+    "nl.b1.vocab.uitgave",
+    "nl.b1.vocab.rente",
+    "nl.b1.vocab.termijn",
+    "nl.b1.vocab.bankrekening",
+    "nl.b1.vocab.overmaken",
+    "nl.b1.vocab.opnemen",
+    "nl.b1.vocab.geld_wisselen",
+    "nl.b1.vocab.koopje"
    ]
   },
   {
@@ -950,10 +1096,19 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.aanbieding",
-    "nl.b1.vocab.consument",
-    "nl.b1.vocab.ruilen",
-    "nl.b1.vocab.waardevol"
+    "nl.b1.vocab.dure_gewoonte",
+    "nl.b1.vocab.schulden_hebben",
+    "nl.b1.vocab.zich_veroorloven",
+    "nl.b1.vocab.maandtermijn",
+    "nl.b1.vocab.belasting",
+    "nl.b1.vocab.verzekeringspolis",
+    "nl.b1.vocab.pensioenfonds",
+    "nl.b1.vocab.investering",
+    "nl.b1.vocab.winst",
+    "nl.b1.vocab.verlies",
+    "nl.b1.vocab.bonnen_bewaren",
+    "nl.b1.vocab.geldzorgen",
+    "nl.b1.vocab.prijs_kwaliteitverhouding"
    ]
   },
   {
@@ -1001,11 +1156,30 @@
    "items": [
     "nl.b1.vocab.uitgeven",
     "nl.b1.vocab.rekening",
-    "nl.b1.vocab.schuld",
-    "nl.b1.vocab.aanbieding",
-    "nl.b1.vocab.consument",
     "nl.b1.vocab.ruilen",
-    "nl.b1.vocab.waardevol"
+    "nl.b1.vocab.waardevol",
+    "nl.b1.vocab.budget",
+    "nl.b1.vocab.uitgave",
+    "nl.b1.vocab.rente",
+    "nl.b1.vocab.termijn",
+    "nl.b1.vocab.bankrekening",
+    "nl.b1.vocab.overmaken",
+    "nl.b1.vocab.opnemen",
+    "nl.b1.vocab.geld_wisselen",
+    "nl.b1.vocab.koopje",
+    "nl.b1.vocab.dure_gewoonte",
+    "nl.b1.vocab.schulden_hebben",
+    "nl.b1.vocab.zich_veroorloven",
+    "nl.b1.vocab.maandtermijn",
+    "nl.b1.vocab.belasting",
+    "nl.b1.vocab.verzekeringspolis",
+    "nl.b1.vocab.pensioenfonds",
+    "nl.b1.vocab.investering",
+    "nl.b1.vocab.winst",
+    "nl.b1.vocab.verlies",
+    "nl.b1.vocab.bonnen_bewaren",
+    "nl.b1.vocab.geldzorgen",
+    "nl.b1.vocab.prijs_kwaliteitverhouding"
    ]
   },
   {
@@ -1021,8 +1195,18 @@
     "nl.b1.vocab.milieu",
     "nl.b1.vocab.natuur",
     "nl.b1.vocab.klimaat",
-    "nl.b1.vocab.energie",
-    "nl.b1.vocab.vervuiling"
+    "nl.b1.vocab.vervuiling",
+    "nl.b1.vocab.recyclen",
+    "nl.b1.vocab.boom",
+    "nl.b1.vocab.verspillen",
+    "nl.b1.vocab.toekomst",
+    "nl.b1.vocab.hernieuwbaar",
+    "nl.b1.vocab.zonnepaneel",
+    "nl.b1.vocab.windturbine",
+    "nl.b1.vocab.soort",
+    "nl.b1.vocab.plastic_afval",
+    "nl.b1.vocab.ecologische_voetafdruk",
+    "nl.b1.vocab.bewustzijn"
    ]
   },
   {
@@ -1035,17 +1219,56 @@
     "ar": "البيئة والطبيعة: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.beschermen",
-    "nl.b1.vocab.recyclen",
-    "nl.b1.vocab.boom",
-    "nl.b1.vocab.verspillen",
-    "nl.b1.vocab.toekomst"
+    "nl.b1.vocab.campagne",
+    "nl.b1.vocab.protest",
+    "nl.b1.vocab.petitie",
+    "nl.b1.vocab.redacteur",
+    "nl.b1.vocab.uitzenden",
+    "nl.b1.vocab.nepnieuws",
+    "nl.b1.vocab.censuur",
+    "nl.b1.vocab.persvrijheid",
+    "nl.b1.vocab.eenzijdig",
+    "nl.b1.vocab.statistiek",
+    "nl.b1.vocab.enquete",
+    "nl.b1.vocab.groenvoorziening",
+    "nl.b1.vocab.luchtkwaliteit",
+    "nl.b1.vocab.compost",
+    "nl.b1.vocab.watertekort",
+    "nl.b1.vocab.ontbossing"
    ]
   },
   {
    "id": "nl.b1.u05.l03",
    "unitId": "nl.b1.u05",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Environment and nature: words 3",
+    "ar": "البيئة والطبيعة: كلمات 3"
+   },
+   "items": [
+    "nl.b1.vocab.temperatuurstijging",
+    "nl.b1.vocab.extreme_weer",
+    "nl.b1.vocab.insect",
+    "nl.b1.vocab.gedragsverandering",
+    "nl.b1.vocab.verantwoordelijk",
+    "nl.b1.vocab.bewustwordingscampagne",
+    "nl.b1.vocab.opruimdag",
+    "nl.b1.vocab.herbruikbaar",
+    "nl.b1.vocab.verpakking",
+    "nl.b1.vocab.streekproducten",
+    "nl.b1.vocab.landbouw",
+    "nl.b1.vocab.irrigatie",
+    "nl.b1.vocab.stuwdam",
+    "nl.b1.vocab.zonnepark",
+    "nl.b1.vocab.windpark",
+    "nl.b1.vocab.co2_belasting"
+   ]
+  },
+  {
+   "id": "nl.b1.u05.l04",
+   "unitId": "nl.b1.u05",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "The passive in different tenses; worden",
@@ -1061,9 +1284,9 @@
    ]
   },
   {
-   "id": "nl.b1.u05.l04",
+   "id": "nl.b1.u05.l05",
    "unitId": "nl.b1.u05",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: environment and nature",
@@ -1076,9 +1299,9 @@
    ]
   },
   {
-   "id": "nl.b1.u05.l05",
+   "id": "nl.b1.u05.l06",
    "unitId": "nl.b1.u05",
-   "order": 5,
+   "order": 6,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -1088,13 +1311,50 @@
     "nl.b1.vocab.milieu",
     "nl.b1.vocab.natuur",
     "nl.b1.vocab.klimaat",
-    "nl.b1.vocab.energie",
     "nl.b1.vocab.vervuiling",
-    "nl.b1.vocab.beschermen",
     "nl.b1.vocab.recyclen",
     "nl.b1.vocab.boom",
     "nl.b1.vocab.verspillen",
-    "nl.b1.vocab.toekomst"
+    "nl.b1.vocab.toekomst",
+    "nl.b1.vocab.hernieuwbaar",
+    "nl.b1.vocab.zonnepaneel",
+    "nl.b1.vocab.windturbine",
+    "nl.b1.vocab.soort",
+    "nl.b1.vocab.plastic_afval",
+    "nl.b1.vocab.ecologische_voetafdruk",
+    "nl.b1.vocab.bewustzijn",
+    "nl.b1.vocab.campagne",
+    "nl.b1.vocab.protest",
+    "nl.b1.vocab.petitie",
+    "nl.b1.vocab.redacteur",
+    "nl.b1.vocab.uitzenden",
+    "nl.b1.vocab.nepnieuws",
+    "nl.b1.vocab.censuur",
+    "nl.b1.vocab.persvrijheid",
+    "nl.b1.vocab.eenzijdig",
+    "nl.b1.vocab.statistiek",
+    "nl.b1.vocab.enquete",
+    "nl.b1.vocab.groenvoorziening",
+    "nl.b1.vocab.luchtkwaliteit",
+    "nl.b1.vocab.compost",
+    "nl.b1.vocab.watertekort",
+    "nl.b1.vocab.ontbossing",
+    "nl.b1.vocab.temperatuurstijging",
+    "nl.b1.vocab.extreme_weer",
+    "nl.b1.vocab.insect",
+    "nl.b1.vocab.gedragsverandering",
+    "nl.b1.vocab.verantwoordelijk",
+    "nl.b1.vocab.bewustwordingscampagne",
+    "nl.b1.vocab.opruimdag",
+    "nl.b1.vocab.herbruikbaar",
+    "nl.b1.vocab.verpakking",
+    "nl.b1.vocab.streekproducten",
+    "nl.b1.vocab.landbouw",
+    "nl.b1.vocab.irrigatie",
+    "nl.b1.vocab.stuwdam",
+    "nl.b1.vocab.zonnepark",
+    "nl.b1.vocab.windpark",
+    "nl.b1.vocab.co2_belasting"
    ]
   },
   {
@@ -1109,8 +1369,12 @@
    "items": [
     "nl.b1.vocab.nieuws",
     "nl.b1.vocab.artikel",
-    "nl.b1.vocab.berichten",
-    "nl.b1.vocab.journalist"
+    "nl.b1.vocab.mening",
+    "nl.b1.vocab.toch",
+    "nl.b1.vocab.diagnose",
+    "nl.b1.vocab.vaccinatie",
+    "nl.b1.vocab.bijwerking",
+    "nl.b1.vocab.chronisch"
    ]
   },
   {
@@ -1123,10 +1387,14 @@
     "ar": "الإعلام والأخبار: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.mening",
-    "nl.b1.vocab.beweren",
-    "nl.b1.vocab.toch",
-    "nl.b1.vocab.bron"
+    "nl.b1.vocab.verwijzing",
+    "nl.b1.vocab.verslaving",
+    "nl.b1.vocab.hoofdpersoon",
+    "nl.b1.vocab.kassa",
+    "nl.b1.vocab.galerie",
+    "nl.b1.vocab.beeldhouwwerk",
+    "nl.b1.vocab.recensie",
+    "nl.b1.vocab.voorstelling"
    ]
   },
   {
@@ -1174,12 +1442,20 @@
    "items": [
     "nl.b1.vocab.nieuws",
     "nl.b1.vocab.artikel",
-    "nl.b1.vocab.berichten",
-    "nl.b1.vocab.journalist",
     "nl.b1.vocab.mening",
-    "nl.b1.vocab.beweren",
     "nl.b1.vocab.toch",
-    "nl.b1.vocab.bron"
+    "nl.b1.vocab.diagnose",
+    "nl.b1.vocab.vaccinatie",
+    "nl.b1.vocab.bijwerking",
+    "nl.b1.vocab.chronisch",
+    "nl.b1.vocab.verwijzing",
+    "nl.b1.vocab.verslaving",
+    "nl.b1.vocab.hoofdpersoon",
+    "nl.b1.vocab.kassa",
+    "nl.b1.vocab.galerie",
+    "nl.b1.vocab.beeldhouwwerk",
+    "nl.b1.vocab.recensie",
+    "nl.b1.vocab.voorstelling"
    ]
   },
   {
@@ -1274,7 +1550,6 @@
    },
    "items": [
     "nl.b1.vocab.kunst",
-    "nl.b1.vocab.tentoonstelling",
     "nl.b1.vocab.schilderij_tentoonstelling"
    ]
   },
@@ -1289,7 +1564,6 @@
    },
    "items": [
     "nl.b1.vocab.kunstenaar",
-    "nl.b1.vocab.publiek",
     "nl.b1.vocab.nadat",
     "nl.b1.vocab.voordat"
    ]
@@ -1338,10 +1612,8 @@
    },
    "items": [
     "nl.b1.vocab.kunst",
-    "nl.b1.vocab.tentoonstelling",
     "nl.b1.vocab.schilderij_tentoonstelling",
     "nl.b1.vocab.kunstenaar",
-    "nl.b1.vocab.publiek",
     "nl.b1.vocab.nadat",
     "nl.b1.vocab.voordat"
    ]
@@ -1357,8 +1629,9 @@
    },
    "items": [
     "nl.b1.vocab.verkeer",
-    "nl.b1.vocab.file",
-    "nl.b1.vocab.verbinding"
+    "nl.b1.vocab.verbinding",
+    "nl.b1.vocab.openbaar_vervoer",
+    "nl.b1.vocab.vanwege"
    ]
   },
   {
@@ -1371,9 +1644,10 @@
     "ar": "السفر والتنقل: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.openbaar_vervoer",
-    "nl.b1.vocab.vanwege",
-    "nl.b1.vocab.in_plaats_van"
+    "nl.b1.vocab.in_plaats_van",
+    "nl.b1.vocab.voetpad",
+    "nl.b1.vocab.rotonde",
+    "nl.b1.vocab.maximumsnelheid"
    ]
   },
   {
@@ -1420,11 +1694,13 @@
    },
    "items": [
     "nl.b1.vocab.verkeer",
-    "nl.b1.vocab.file",
     "nl.b1.vocab.verbinding",
     "nl.b1.vocab.openbaar_vervoer",
     "nl.b1.vocab.vanwege",
-    "nl.b1.vocab.in_plaats_van"
+    "nl.b1.vocab.in_plaats_van",
+    "nl.b1.vocab.voetpad",
+    "nl.b1.vocab.rotonde",
+    "nl.b1.vocab.maximumsnelheid"
    ]
   },
   {
@@ -1437,11 +1713,12 @@
     "ar": "السياسة والمجتمع: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.politiek",
     "nl.b1.vocab.regering",
     "nl.b1.vocab.verkiezing",
     "nl.b1.vocab.stemmen",
-    "nl.b1.vocab.burger"
+    "nl.b1.vocab.burger",
+    "nl.b1.vocab.gelijk",
+    "nl.b1.vocab.hoe_hoe"
    ]
   },
   {
@@ -1454,11 +1731,13 @@
     "ar": "السياسة والمجتمع: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.samenleving",
-    "nl.b1.vocab.wet",
-    "nl.b1.vocab.recht",
-    "nl.b1.vocab.gelijk",
-    "nl.b1.vocab.hoe_hoe"
+    "nl.b1.vocab.raadsvergadering",
+    "nl.b1.vocab.gemeentebelasting",
+    "nl.b1.vocab.subsidie",
+    "nl.b1.vocab.bij_de_gemeente_klagen",
+    "nl.b1.vocab.verkiezingsbelofte",
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.medeleven"
    ]
   },
   {
@@ -1504,16 +1783,19 @@
     "ar": "مراجعة الوحدة 10"
    },
    "items": [
-    "nl.b1.vocab.politiek",
     "nl.b1.vocab.regering",
     "nl.b1.vocab.verkiezing",
     "nl.b1.vocab.stemmen",
     "nl.b1.vocab.burger",
-    "nl.b1.vocab.samenleving",
-    "nl.b1.vocab.wet",
-    "nl.b1.vocab.recht",
     "nl.b1.vocab.gelijk",
-    "nl.b1.vocab.hoe_hoe"
+    "nl.b1.vocab.hoe_hoe",
+    "nl.b1.vocab.raadsvergadering",
+    "nl.b1.vocab.gemeentebelasting",
+    "nl.b1.vocab.subsidie",
+    "nl.b1.vocab.bij_de_gemeente_klagen",
+    "nl.b1.vocab.verkiezingsbelofte",
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.medeleven"
    ]
   },
   {
@@ -1529,7 +1811,13 @@
     "nl.b1.vocab.gevoel",
     "nl.b1.vocab.boos",
     "nl.b1.vocab.jaloers",
-    "nl.b1.vocab.vertrouwen"
+    "nl.b1.vocab.vertrouwen_2",
+    "nl.b1.vocab.wachten_op",
+    "nl.b1.vocab.denken_aan",
+    "nl.b1.vocab.bang_zijn_voor",
+    "nl.b1.vocab.dromen_van",
+    "nl.b1.vocab.eenzaamheid",
+    "nl.b1.vocab.jaloezie"
    ]
   },
   {
@@ -1542,10 +1830,16 @@
     "ar": "العلاقات والمشاعر: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.wachten_op",
-    "nl.b1.vocab.denken_aan",
-    "nl.b1.vocab.bang_zijn_voor",
-    "nl.b1.vocab.dromen_van"
+    "nl.b1.vocab.woede",
+    "nl.b1.vocab.hoop",
+    "nl.b1.vocab.opluchting",
+    "nl.b1.vocab.inlevingsvermogen",
+    "nl.b1.vocab.software",
+    "nl.b1.vocab.hardware",
+    "nl.b1.vocab.digitaal",
+    "nl.b1.vocab.hacker",
+    "nl.b1.vocab.online_veiligheid",
+    "nl.b1.vocab.update"
    ]
   },
   {
@@ -1594,11 +1888,23 @@
     "nl.b1.vocab.gevoel",
     "nl.b1.vocab.boos",
     "nl.b1.vocab.jaloers",
-    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.vertrouwen_2",
     "nl.b1.vocab.wachten_op",
     "nl.b1.vocab.denken_aan",
     "nl.b1.vocab.bang_zijn_voor",
-    "nl.b1.vocab.dromen_van"
+    "nl.b1.vocab.dromen_van",
+    "nl.b1.vocab.eenzaamheid",
+    "nl.b1.vocab.jaloezie",
+    "nl.b1.vocab.woede",
+    "nl.b1.vocab.hoop",
+    "nl.b1.vocab.opluchting",
+    "nl.b1.vocab.inlevingsvermogen",
+    "nl.b1.vocab.software",
+    "nl.b1.vocab.hardware",
+    "nl.b1.vocab.digitaal",
+    "nl.b1.vocab.hacker",
+    "nl.b1.vocab.online_veiligheid",
+    "nl.b1.vocab.update"
    ]
   },
   {
@@ -1614,7 +1920,11 @@
     "nl.b1.vocab.wetenschap",
     "nl.b1.vocab.uitvinding",
     "nl.b1.vocab.ontwikkelen",
-    "nl.b1.vocab.apparaat"
+    "nl.b1.vocab.apparaat",
+    "nl.b1.vocab.groeiend",
+    "nl.b1.vocab.ontwikkeld",
+    "nl.b1.vocab.kampioenschap",
+    "nl.b1.vocab.scheidsrechter"
    ]
   },
   {
@@ -1627,11 +1937,15 @@
     "ar": "العلوم والتكنولوجيا: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.gegevens",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.vooruitgang",
-    "nl.b1.vocab.groeiend",
-    "nl.b1.vocab.ontwikkeld"
+    "nl.b1.vocab.stadion",
+    "nl.b1.vocab.lid",
+    "nl.b1.vocab.vrijwilligerswerk",
+    "nl.b1.vocab.buitenlandsemester",
+    "nl.b1.vocab.collegegeld",
+    "nl.b1.vocab.accommodatie",
+    "nl.b1.vocab.cultuurschok",
+    "nl.b1.vocab.navraag",
+    "nl.b1.vocab.cursusdetails"
    ]
   },
   {
@@ -1681,11 +1995,19 @@
     "nl.b1.vocab.uitvinding",
     "nl.b1.vocab.ontwikkelen",
     "nl.b1.vocab.apparaat",
-    "nl.b1.vocab.gegevens",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.vooruitgang",
     "nl.b1.vocab.groeiend",
-    "nl.b1.vocab.ontwikkeld"
+    "nl.b1.vocab.ontwikkeld",
+    "nl.b1.vocab.kampioenschap",
+    "nl.b1.vocab.scheidsrechter",
+    "nl.b1.vocab.stadion",
+    "nl.b1.vocab.lid",
+    "nl.b1.vocab.vrijwilligerswerk",
+    "nl.b1.vocab.buitenlandsemester",
+    "nl.b1.vocab.collegegeld",
+    "nl.b1.vocab.accommodatie",
+    "nl.b1.vocab.cultuurschok",
+    "nl.b1.vocab.navraag",
+    "nl.b1.vocab.cursusdetails"
    ]
   },
   {
@@ -1699,7 +2021,9 @@
    },
    "items": [
     "nl.b1.vocab.wedstrijd_competitie",
-    "nl.b1.vocab.zowel_als"
+    "nl.b1.vocab.zowel_als",
+    "nl.b1.vocab.noch_noch",
+    "nl.b1.vocab.of_of"
    ]
   },
   {
@@ -1712,8 +2036,10 @@
     "ar": "الرياضة والترفيه: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.noch_noch",
-    "nl.b1.vocab.of_of"
+    "nl.b1.vocab.bevestiging",
+    "nl.b1.vocab.slotformule",
+    "nl.b1.vocab.aanmeldingstermijn",
+    "nl.b1.vocab.toelatingseis"
    ]
   },
   {
@@ -1762,7 +2088,11 @@
     "nl.b1.vocab.wedstrijd_competitie",
     "nl.b1.vocab.zowel_als",
     "nl.b1.vocab.noch_noch",
-    "nl.b1.vocab.of_of"
+    "nl.b1.vocab.of_of",
+    "nl.b1.vocab.bevestiging",
+    "nl.b1.vocab.slotformule",
+    "nl.b1.vocab.aanmeldingstermijn",
+    "nl.b1.vocab.toelatingseis"
    ]
   },
   {
@@ -1775,9 +2105,8 @@
     "ar": "العيش في الخارج: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
-    "nl.b1.vocab.integratie"
+    "nl.b1.vocab.cultuur"
    ]
   },
   {
@@ -1790,8 +2119,6 @@
     "ar": "العيش في الخارج: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.heimwee",
-    "nl.b1.vocab.cultuur",
     "nl.b1.vocab.wennen_aan",
     "nl.b1.vocab.waarschijnlijk"
    ]
@@ -1839,10 +2166,7 @@
     "ar": "مراجعة الوحدة 14"
    },
    "items": [
-    "nl.b1.vocab.emigreren",
     "nl.b1.vocab.buitenlander",
-    "nl.b1.vocab.integratie",
-    "nl.b1.vocab.heimwee",
     "nl.b1.vocab.cultuur",
     "nl.b1.vocab.wennen_aan",
     "nl.b1.vocab.waarschijnlijk"
@@ -1858,7 +2182,6 @@
     "ar": "الرسائل والإيميلات الرسمية: كلمات 1"
    },
    "items": [
-    "nl.b1.vocab.verzoek",
     "nl.b1.vocab.informeren",
     "nl.b1.vocab.met_vriendelijke_groet",
     "nl.b1.vocab.geachte_heer"
@@ -1923,7 +2246,6 @@
     "ar": "مراجعة الوحدة 15"
    },
    "items": [
-    "nl.b1.vocab.verzoek",
     "nl.b1.vocab.informeren",
     "nl.b1.vocab.met_vriendelijke_groet",
     "nl.b1.vocab.geachte_heer",
@@ -1944,35 +2266,35 @@
    },
    "items": [
     "nl.b1.vocab.slagen",
-    "nl.b1.vocab.werkloos",
-    "nl.b1.vocab.delen",
+    "nl.b1.vocab.aandacht",
+    "nl.b1.vocab.zich_concentreren",
+    "nl.b1.vocab.leerboek",
+    "nl.b1.vocab.groepswerk",
+    "nl.b1.vocab.kwalificatie",
+    "nl.b1.vocab.loopbaandoel",
     "nl.b1.vocab.conflict",
-    "nl.b1.vocab.rekening",
-    "nl.b1.vocab.consument",
-    "nl.b1.vocab.milieu",
-    "nl.b1.vocab.energie",
-    "nl.b1.vocab.recyclen",
-    "nl.b1.vocab.toekomst",
-    "nl.b1.vocab.berichten",
-    "nl.b1.vocab.beweren",
-    "nl.b1.vocab.patient",
-    "nl.b1.vocab.vermijden",
+    "nl.b1.vocab.tolerantie",
+    "nl.b1.vocab.gedeelde_verantwoordelijkheid",
+    "nl.b1.vocab.termijn",
+    "nl.b1.vocab.zich_veroorloven",
+    "nl.b1.vocab.bonnen_bewaren",
+    "nl.b1.vocab.boom",
+    "nl.b1.vocab.ecologische_voetafdruk",
+    "nl.b1.vocab.censuur",
+    "nl.b1.vocab.watertekort",
+    "nl.b1.vocab.opruimdag",
+    "nl.b1.vocab.windpark",
+    "nl.b1.vocab.bijwerking",
+    "nl.b1.vocab.recensie",
     "nl.b1.vocab.kunst",
-    "nl.b1.vocab.kunstenaar",
-    "nl.b1.vocab.voordat",
-    "nl.b1.vocab.verbinding",
-    "nl.b1.vocab.in_plaats_van",
-    "nl.b1.vocab.verkiezing",
-    "nl.b1.vocab.samenleving",
-    "nl.b1.vocab.gelijk",
-    "nl.b1.vocab.boos",
-    "nl.b1.vocab.wachten_op",
-    "nl.b1.vocab.dromen_van",
+    "nl.b1.vocab.vanwege",
+    "nl.b1.vocab.burger",
+    "nl.b1.vocab.vertrouwen",
+    "nl.b1.vocab.bang_zijn_voor",
+    "nl.b1.vocab.software",
     "nl.b1.vocab.ontwikkelen",
-    "nl.b1.vocab.robot",
-    "nl.b1.vocab.ontwikkeld",
-    "nl.b1.vocab.noch_noch",
-    "nl.b1.vocab.buitenlander"
+    "nl.b1.vocab.vrijwilligerswerk",
+    "nl.b1.vocab.zowel_als"
    ]
   },
   {
@@ -2035,52 +2357,896 @@
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "مهارة",
-    "en": "skill"
+    "ar": "قدرة",
+    "en": "ability"
    },
-   "conceptId": "c.b1.skill",
+   "conceptId": "c.b1.ability",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.vaardigheid.audio"
   },
   {
-   "id": "nl.b1.vocab.werkloos",
-   "lemma": "werkloos",
+   "id": "nl.b1.vocab.talent",
+   "lemma": "talent",
+   "article": "het",
+   "plural": "talenten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موهبة",
+    "en": "talent"
+   },
+   "conceptId": "c.b1.talent",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.talent.audio"
+  },
+  {
+   "id": "nl.b1.vocab.inspanning",
+   "lemma": "inspanning",
+   "article": "de",
+   "plural": "inspanningen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مجهود",
+    "en": "effort"
+   },
+   "conceptId": "c.b1.effort",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.inspanning.audio"
+  },
+  {
+   "id": "nl.b1.vocab.motivatie",
+   "lemma": "motivatie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دافع",
+    "en": "motivation"
+   },
+   "conceptId": "c.b1.motivation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.motivatie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.discipline",
+   "lemma": "discipline",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انضباط",
+    "en": "discipline"
+   },
+   "conceptId": "c.b1.discipline",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.discipline.audio"
+  },
+  {
+   "id": "nl.b1.vocab.nieuwsgierigheid",
+   "lemma": "nieuwsgierigheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فضول",
+    "en": "curiosity"
+   },
+   "conceptId": "c.b1.curiosity",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.nieuwsgierigheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.aandacht",
+   "lemma": "aandacht",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتباه",
+    "en": "attention"
+   },
+   "conceptId": "c.b1.attention",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.aandacht.audio"
+  },
+  {
+   "id": "nl.b1.vocab.strategie",
+   "lemma": "strategie",
+   "article": "de",
+   "plural": "strategieën",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استراتيجية",
+    "en": "strategy"
+   },
+   "conceptId": "c.b1.strategy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.strategie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.seminar",
+   "lemma": "seminar",
+   "article": "het",
+   "plural": "seminars",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سيمنار",
+    "en": "seminar"
+   },
+   "conceptId": "c.b1.seminar",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.seminar.audio"
+  },
+  {
+   "id": "nl.b1.vocab.begeleider",
+   "lemma": "begeleider",
+   "article": "de",
+   "plural": "begeleiders",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مدرس خصوصي",
+    "en": "tutor"
+   },
+   "conceptId": "c.b1.tutor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.begeleider.audio"
+  },
+  {
+   "id": "nl.b1.vocab.afstuderen",
+   "lemma": "afstuderen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتخرج",
+    "en": "to graduate"
+   },
+   "conceptId": "c.b1.graduate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.afstuderen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.praktisch",
+   "lemma": "praktisch",
    "article": null,
    "plural": null,
    "pos": "adjective",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "عاطل",
-    "en": "unemployed"
+    "ar": "عملي",
+    "en": "practical"
    },
-   "conceptId": "c.b1.unemployed",
+   "conceptId": "c.b1.practical",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.werkloos.audio"
+   "audioId": "nl.b1.vocab.praktisch.audio"
   },
   {
-   "id": "nl.b1.vocab.huisgenoot",
-   "lemma": "huisgenoot",
+   "id": "nl.b1.vocab.feedback",
+   "lemma": "feedback",
    "article": "de",
-   "plural": "huisgenoten",
+   "plural": null,
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "شريك في السكن",
-    "en": "flatmate"
+    "ar": "ملاحظات",
+    "en": "feedback"
    },
-   "conceptId": "c.b1.flatmate",
-   "sentenceIds": [
-    "nl.b1.sent.u03_01"
-   ],
+   "conceptId": "c.b1.feedback",
+   "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.huisgenoot.audio"
+   "audioId": "nl.b1.vocab.feedback.audio"
+  },
+  {
+   "id": "nl.b1.vocab.geduld",
+   "lemma": "geduld",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صبر",
+    "en": "patience"
+   },
+   "conceptId": "c.b1.patience",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.geduld.audio"
+  },
+  {
+   "id": "nl.b1.vocab.zich_concentreren",
+   "lemma": "zich concentreren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يركز",
+    "en": "to concentrate"
+   },
+   "conceptId": "c.b1.concentrate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zich_concentreren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.uit_het_hoofd_leren",
+   "lemma": "uit het hoofd leren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ",
+    "en": "to memorise"
+   },
+   "conceptId": "c.b1.memorise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uit_het_hoofd_leren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.notitie",
+   "lemma": "notitie",
+   "article": "de",
+   "plural": "notities",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ملاحظة",
+    "en": "note"
+   },
+   "conceptId": "c.b1.note_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.notitie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.ambitie",
+   "lemma": "ambitie",
+   "article": "de",
+   "plural": "ambities",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طموح",
+    "en": "ambition"
+   },
+   "conceptId": "c.b1.ambition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ambitie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.lesprogramma",
+   "lemma": "lesprogramma",
+   "article": "het",
+   "plural": "lesprogramma's",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منهج",
+    "en": "syllabus"
+   },
+   "conceptId": "c.b1.curriculum",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.lesprogramma.audio"
+  },
+  {
+   "id": "nl.b1.vocab.beoordeling",
+   "lemma": "beoordeling",
+   "article": "de",
+   "plural": "beoordelingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقييم",
+    "en": "assessment"
+   },
+   "conceptId": "c.b1.assessment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.beoordeling.audio"
+  },
+  {
+   "id": "nl.b1.vocab.opstel",
+   "lemma": "opstel",
+   "article": "het",
+   "plural": "opstellen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مقال",
+    "en": "essay"
+   },
+   "conceptId": "c.b1.essay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.opstel.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bibliotheekpas",
+   "lemma": "bibliotheekpas",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كارنيه مكتبة",
+    "en": "library card"
+   },
+   "conceptId": "c.b1.library_card",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bibliotheekpas.audio"
+  },
+  {
+   "id": "nl.b1.vocab.leerboek",
+   "lemma": "leerboek",
+   "article": "het",
+   "plural": "leerboeken",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "كتاب دراسي",
+    "en": "textbook"
+   },
+   "conceptId": "c.b1.textbook",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.leerboek.audio"
+  },
+  {
+   "id": "nl.b1.vocab.woordenschat",
+   "lemma": "woordenschat",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مفردات",
+    "en": "vocabulary"
+   },
+   "conceptId": "c.b1.vocabulary",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.woordenschat.audio"
+  },
+  {
+   "id": "nl.b1.vocab.grammaticaregel",
+   "lemma": "grammaticaregel",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة نحوية",
+    "en": "grammar rule"
+   },
+   "conceptId": "c.b1.grammar_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.grammaticaregel.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vloeiendheid",
+   "lemma": "vloeiendheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طلاقة",
+    "en": "fluency"
+   },
+   "conceptId": "c.b1.fluency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vloeiendheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vertaling",
+   "lemma": "vertaling",
+   "article": "de",
+   "plural": "vertalingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ترجمة",
+    "en": "translation"
+   },
+   "conceptId": "c.b1.translation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vertaling.audio"
+  },
+  {
+   "id": "nl.b1.vocab.een_fout_verbeteren",
+   "lemma": "een fout verbeteren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصحح غلطة",
+    "en": "to correct a mistake"
+   },
+   "conceptId": "c.b1.mistake_correct",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.een_fout_verbeteren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.herhaling",
+   "lemma": "herhaling",
+   "article": "de",
+   "plural": "herhalingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مراجعة",
+    "en": "revision"
+   },
+   "conceptId": "c.b1.revision",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.herhaling.audio"
+  },
+  {
+   "id": "nl.b1.vocab.inleverdatum",
+   "lemma": "inleverdatum",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "موعد التسليم",
+    "en": "submission deadline"
+   },
+   "conceptId": "c.b1.deadline_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.inleverdatum.audio"
+  },
+  {
+   "id": "nl.b1.vocab.groepswerk",
+   "lemma": "groepswerk",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشروع جماعي",
+    "en": "group project"
+   },
+   "conceptId": "c.b1.group_project",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.groepswerk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bronvermelding",
+   "lemma": "bronvermelding",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرجع",
+    "en": "source reference"
+   },
+   "conceptId": "c.b1.citation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bronvermelding.audio"
+  },
+  {
+   "id": "nl.b1.vocab.plagiaat",
+   "lemma": "plagiaat",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سرقة علمية",
+    "en": "plagiarism"
+   },
+   "conceptId": "c.b1.plagiarism",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.plagiaat.audio"
+  },
+  {
+   "id": "nl.b1.vocab.afstandsonderwijs",
+   "lemma": "afstandsonderwijs",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعلم عن بعد",
+    "en": "distance learning"
+   },
+   "conceptId": "c.b1.distance_learning",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.afstandsonderwijs.audio"
+  },
+  {
+   "id": "nl.b1.vocab.avondcursus",
+   "lemma": "avondcursus",
+   "article": "de",
+   "plural": "avondcursussen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حصة مسائية",
+    "en": "evening class"
+   },
+   "conceptId": "c.b1.evening_class",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.avondcursus.audio"
+  },
+  {
+   "id": "nl.b1.vocab.niveautest",
+   "lemma": "niveautest",
+   "article": "de",
+   "plural": "niveautests",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "اختبار تحديد مستوى",
+    "en": "placement test"
+   },
+   "conceptId": "c.b1.level_test",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.niveautest.audio"
+  },
+  {
+   "id": "nl.b1.vocab.voortgangsverslag",
+   "lemma": "voortgangsverslag",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقرير تقدم",
+    "en": "progress report"
+   },
+   "conceptId": "c.b1.progress_report",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.voortgangsverslag.audio"
+  },
+  {
+   "id": "nl.b1.vocab.zelfstudie",
+   "lemma": "zelfstudie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "دراسة ذاتية",
+    "en": "self-study"
+   },
+   "conceptId": "c.b1.self_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zelfstudie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.kwalificatie",
+   "lemma": "kwalificatie",
+   "article": "de",
+   "plural": "kwalificaties",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مؤهل",
+    "en": "qualification"
+   },
+   "conceptId": "c.b1.qualification",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kwalificatie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vereiste",
+   "lemma": "vereiste",
+   "article": "de",
+   "plural": "vereisten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرط",
+    "en": "requirement"
+   },
+   "conceptId": "c.b1.requirement",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vereiste.audio"
+  },
+  {
+   "id": "nl.b1.vocab.werkdruk",
+   "lemma": "werkdruk",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حجم الشغل",
+    "en": "workload"
+   },
+   "conceptId": "c.b1.workload",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.werkdruk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.werkervaring",
+   "lemma": "werkervaring",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خبرة عمل",
+    "en": "work experience"
+   },
+   "conceptId": "c.b1.experience_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.werkervaring.audio"
+  },
+  {
+   "id": "nl.b1.vocab.salarisonderhandeling",
+   "lemma": "salarisonderhandeling",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفاوض على المرتب",
+    "en": "salary negotiation"
+   },
+   "conceptId": "c.b1.salary_negotiation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.salarisonderhandeling.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vaste_contract",
+   "lemma": "vaste contract",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عقد دائم",
+    "en": "permanent contract"
+   },
+   "conceptId": "c.b1.contract_type",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vaste_contract.audio"
+  },
+  {
+   "id": "nl.b1.vocab.overwerkvergoeding",
+   "lemma": "overwerkvergoeding",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجر إضافي",
+    "en": "overtime pay"
+   },
+   "conceptId": "c.b1.overtime_pay",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.overwerkvergoeding.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bijscholing",
+   "lemma": "bijscholing",
+   "article": "de",
+   "plural": "bijscholingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تدريب إضافي",
+    "en": "further training"
+   },
+   "conceptId": "c.b1.training_on_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bijscholing.audio"
+  },
+  {
+   "id": "nl.b1.vocab.loopbaandoel",
+   "lemma": "loopbaandoel",
+   "article": "het",
+   "plural": "loopbaandoelen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هدف مهني",
+    "en": "career goal"
+   },
+   "conceptId": "c.b1.ambition_job",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.loopbaandoel.audio"
+  },
+  {
+   "id": "nl.b1.vocab.kandidaat",
+   "lemma": "kandidaat",
+   "article": "de",
+   "plural": "kandidaten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متقدم للوظيفة",
+    "en": "candidate"
+   },
+   "conceptId": "c.b1.candidate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kandidaat.audio"
+  },
+  {
+   "id": "nl.b1.vocab.functioneringsgesprek",
+   "lemma": "functioneringsgesprek",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقييم أداء",
+    "en": "performance review"
+   },
+   "conceptId": "c.b1.feedback_work",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.functioneringsgesprek.audio"
+  },
+  {
+   "id": "nl.b1.vocab.freelance",
+   "lemma": "freelance",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فريلانس",
+    "en": "freelance"
+   },
+   "conceptId": "c.b1.freelance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.freelance.audio"
   },
   {
    "id": "nl.b1.vocab.regel",
@@ -2193,6 +3359,276 @@
    "audioId": "nl.b1.vocab.laten.audio"
   },
   {
+   "id": "nl.b1.vocab.huisreglement",
+   "lemma": "huisreglement",
+   "article": "het",
+   "plural": "huisreglementen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قاعدة في الشقة",
+    "en": "house rule"
+   },
+   "conceptId": "c.b1.house_rule",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.huisreglement.audio"
+  },
+  {
+   "id": "nl.b1.vocab.netjes",
+   "lemma": "netjes",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مرتب",
+    "en": "tidy"
+   },
+   "conceptId": "c.b1.tidy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.netjes.audio"
+  },
+  {
+   "id": "nl.b1.vocab.deel_van_de_huur",
+   "lemma": "deel van de huur",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نصيب الإيجار",
+    "en": "share of the rent"
+   },
+   "conceptId": "c.b1.rent_share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.deel_van_de_huur.audio"
+  },
+  {
+   "id": "nl.b1.vocab.internetcontract",
+   "lemma": "internetcontract",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عقد إنترنت",
+    "en": "internet contract"
+   },
+   "conceptId": "c.b1.internet_contract",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.internetcontract.audio"
+  },
+  {
+   "id": "nl.b1.vocab.huishoudelijk_werk",
+   "lemma": "huishoudelijk werk",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شغل البيت",
+    "en": "chore"
+   },
+   "conceptId": "c.b1.chore",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.huishoudelijk_werk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.ruziemaken_over",
+   "lemma": "ruziemaken over",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يتخانق على",
+    "en": "to argue about"
+   },
+   "conceptId": "c.b1.argue_flat",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ruziemaken_over.audio"
+  },
+  {
+   "id": "nl.b1.vocab.tolerantie",
+   "lemma": "tolerantie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تسامح",
+    "en": "tolerance"
+   },
+   "conceptId": "c.b1.tolerance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.tolerantie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bezoek",
+   "lemma": "bezoek",
+   "article": "het",
+   "plural": "bezoeken",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زائر",
+    "en": "visitor"
+   },
+   "conceptId": "c.b1.guest_visit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bezoek.audio"
+  },
+  {
+   "id": "nl.b1.vocab.stille_uren",
+   "lemma": "stille uren",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ساعات الهدوء",
+    "en": "quiet hours"
+   },
+   "conceptId": "c.b1.quiet_hours",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.stille_uren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.reparatieaanvraag",
+   "lemma": "reparatieaanvraag",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طلب إصلاح",
+    "en": "repair request"
+   },
+   "conceptId": "c.b1.repair_request",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.reparatieaanvraag.audio"
+  },
+  {
+   "id": "nl.b1.vocab.onderverhuren",
+   "lemma": "onderverhuren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يؤجر من الباطن",
+    "en": "to sublet"
+   },
+   "conceptId": "c.b1.sublet",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.onderverhuren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verwarmingsrekening",
+   "lemma": "verwarmingsrekening",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فاتورة تدفئة",
+    "en": "heating bill"
+   },
+   "conceptId": "c.b1.heating_bill",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verwarmingsrekening.audio"
+  },
+  {
+   "id": "nl.b1.vocab.afvalscheiding",
+   "lemma": "afvalscheiding",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل الزبالة",
+    "en": "waste separation"
+   },
+   "conceptId": "c.b1.waste_separation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.afvalscheiding.audio"
+  },
+  {
+   "id": "nl.b1.vocab.huishouden",
+   "lemma": "huishouden",
+   "article": "het",
+   "plural": "huishoudens",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بيت وأسرة",
+    "en": "household"
+   },
+   "conceptId": "c.b1.household",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.huishouden.audio"
+  },
+  {
+   "id": "nl.b1.vocab.gedeelde_verantwoordelijkheid",
+   "lemma": "gedeelde verantwoordelijkheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسؤولية مشتركة",
+    "en": "shared responsibility"
+   },
+   "conceptId": "c.b1.responsibility_share",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gedeelde_verantwoordelijkheid.audio"
+  },
+  {
    "id": "nl.b1.vocab.uitgeven",
    "lemma": "uitgeven",
    "article": null,
@@ -2229,60 +3665,6 @@
    "audioId": "nl.b1.vocab.rekening.audio"
   },
   {
-   "id": "nl.b1.vocab.schuld",
-   "lemma": "schuld",
-   "article": "de",
-   "plural": "schulden",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "دين",
-    "en": "debt"
-   },
-   "conceptId": "c.b1.debt",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.schuld.audio"
-  },
-  {
-   "id": "nl.b1.vocab.aanbieding",
-   "lemma": "aanbieding",
-   "article": "de",
-   "plural": "aanbiedingen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "عرض",
-    "en": "offer, deal"
-   },
-   "conceptId": "c.b1.offer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.aanbieding.audio"
-  },
-  {
-   "id": "nl.b1.vocab.consument",
-   "lemma": "consument",
-   "article": "de",
-   "plural": "consumenten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مستهلك",
-    "en": "consumer"
-   },
-   "conceptId": "c.b1.consumer",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.consument.audio"
-  },
-  {
    "id": "nl.b1.vocab.ruilen",
    "lemma": "ruilen",
    "article": null,
@@ -2317,6 +3699,402 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.waardevol.audio"
+  },
+  {
+   "id": "nl.b1.vocab.budget",
+   "lemma": "budget",
+   "article": "het",
+   "plural": "budgetten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميزانية",
+    "en": "budget"
+   },
+   "conceptId": "c.b1.budget",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.budget.audio"
+  },
+  {
+   "id": "nl.b1.vocab.uitgave",
+   "lemma": "uitgave",
+   "article": "de",
+   "plural": "uitgaven",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مصروف",
+    "en": "expense"
+   },
+   "conceptId": "c.b1.expense",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uitgave.audio"
+  },
+  {
+   "id": "nl.b1.vocab.rente",
+   "lemma": "rente",
+   "article": "de",
+   "plural": "rentes",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سعر فايدة",
+    "en": "interest rate"
+   },
+   "conceptId": "c.b1.interest_rate",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.rente.audio"
+  },
+  {
+   "id": "nl.b1.vocab.termijn",
+   "lemma": "termijn",
+   "article": "de",
+   "plural": "termijnen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قسط",
+    "en": "instalment"
+   },
+   "conceptId": "c.b1.instalment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.termijn.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bankrekening",
+   "lemma": "bankrekening",
+   "article": "de",
+   "plural": "bankrekeningen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حساب بنكي",
+    "en": "bank account"
+   },
+   "conceptId": "c.b1.account_bank",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bankrekening.audio"
+  },
+  {
+   "id": "nl.b1.vocab.overmaken",
+   "lemma": "overmaken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحوّل فلوس",
+    "en": "to transfer money"
+   },
+   "conceptId": "c.b1.transfer_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.overmaken.audio"
+  },
+  {
+   "id": "nl.b1.vocab.opnemen",
+   "lemma": "opnemen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يسحب كاش",
+    "en": "to withdraw cash"
+   },
+   "conceptId": "c.b1.withdraw",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.opnemen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.geld_wisselen",
+   "lemma": "geld wisselen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يصرف عملة",
+    "en": "to exchange currency"
+   },
+   "conceptId": "c.b1.exchange_currency",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.geld_wisselen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.koopje",
+   "lemma": "koopje",
+   "article": "de",
+   "plural": "koopjes",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حاجة رخيصة",
+    "en": "bargain"
+   },
+   "conceptId": "c.b1.bargain",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.koopje.audio"
+  },
+  {
+   "id": "nl.b1.vocab.dure_gewoonte",
+   "lemma": "dure gewoonte",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عادة مكلفة",
+    "en": "expensive habit"
+   },
+   "conceptId": "c.b1.expensive_habit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.dure_gewoonte.audio"
+  },
+  {
+   "id": "nl.b1.vocab.schulden_hebben",
+   "lemma": "schulden hebben",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبقى مديون",
+    "en": "to owe money"
+   },
+   "conceptId": "c.b1.owe_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.schulden_hebben.audio"
+  },
+  {
+   "id": "nl.b1.vocab.zich_veroorloven",
+   "lemma": "zich veroorloven",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يقدر على فلوسه",
+    "en": "to afford"
+   },
+   "conceptId": "c.b1.afford",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zich_veroorloven.audio"
+  },
+  {
+   "id": "nl.b1.vocab.maandtermijn",
+   "lemma": "maandtermijn",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "القسط الشهري",
+    "en": "monthly payment"
+   },
+   "conceptId": "c.b1.salary_payment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.maandtermijn.audio"
+  },
+  {
+   "id": "nl.b1.vocab.belasting",
+   "lemma": "belasting",
+   "article": "de",
+   "plural": "belastingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة",
+    "en": "tax"
+   },
+   "conceptId": "c.b1.tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.belasting.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verzekeringspolis",
+   "lemma": "verzekeringspolis",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وثيقة تأمين",
+    "en": "insurance policy"
+   },
+   "conceptId": "c.b1.insurance_policy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verzekeringspolis.audio"
+  },
+  {
+   "id": "nl.b1.vocab.pensioenfonds",
+   "lemma": "pensioenfonds",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صندوق معاش",
+    "en": "pension fund"
+   },
+   "conceptId": "c.b1.pension_fund",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.pensioenfonds.audio"
+  },
+  {
+   "id": "nl.b1.vocab.investering",
+   "lemma": "investering",
+   "article": "de",
+   "plural": "investeringen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استثمار",
+    "en": "investment"
+   },
+   "conceptId": "c.b1.investment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.investering.audio"
+  },
+  {
+   "id": "nl.b1.vocab.winst",
+   "lemma": "winst",
+   "article": "de",
+   "plural": "winsten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مكسب",
+    "en": "profit"
+   },
+   "conceptId": "c.b1.profit",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.winst.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verlies",
+   "lemma": "verlies",
+   "article": "het",
+   "plural": "verliezen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خسارة",
+    "en": "loss"
+   },
+   "conceptId": "c.b1.loss",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verlies.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bonnen_bewaren",
+   "lemma": "bonnen bewaren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يحفظ الفواتير",
+    "en": "to keep receipts"
+   },
+   "conceptId": "c.b1.receipt_keep",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bonnen_bewaren.audio"
+  },
+  {
+   "id": "nl.b1.vocab.geldzorgen",
+   "lemma": "geldzorgen",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مشكلة مالية",
+    "en": "financial problem"
+   },
+   "conceptId": "c.b1.financial_problem",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.geldzorgen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.prijs_kwaliteitverhouding",
+   "lemma": "prijs-kwaliteitverhouding",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قيمة مقابل الفلوس",
+    "en": "value for money"
+   },
+   "conceptId": "c.b1.value_for_money",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.prijs_kwaliteitverhouding.audio"
   },
   {
    "id": "nl.b1.vocab.milieu",
@@ -2377,24 +4155,6 @@
    "audioId": "nl.b1.vocab.klimaat.audio"
   },
   {
-   "id": "nl.b1.vocab.energie",
-   "lemma": "energie",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طاقة",
-    "en": "energy"
-   },
-   "conceptId": "c.b1.energy",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.energie.audio"
-  },
-  {
    "id": "nl.b1.vocab.vervuiling",
    "lemma": "vervuiling",
    "article": "de",
@@ -2411,26 +4171,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.vervuiling.audio"
-  },
-  {
-   "id": "nl.b1.vocab.beschermen",
-   "lemma": "beschermen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحمي",
-    "en": "to protect"
-   },
-   "conceptId": "c.b1.protect",
-   "sentenceIds": [
-    "nl.b1.sent.u05_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.beschermen.audio"
   },
   {
    "id": "nl.b1.vocab.recyclen",
@@ -2507,6 +4247,708 @@
    "audioId": "nl.b1.vocab.toekomst.audio"
   },
   {
+   "id": "nl.b1.vocab.hernieuwbaar",
+   "lemma": "hernieuwbaar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متجدد",
+    "en": "renewable"
+   },
+   "conceptId": "c.b1.renewable",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hernieuwbaar.audio"
+  },
+  {
+   "id": "nl.b1.vocab.zonnepaneel",
+   "lemma": "zonnepaneel",
+   "article": "het",
+   "plural": "zonnepanelen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "خلايا شمسية",
+    "en": "solar panel"
+   },
+   "conceptId": "c.b1.solar_panel",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zonnepaneel.audio"
+  },
+  {
+   "id": "nl.b1.vocab.windturbine",
+   "lemma": "windturbine",
+   "article": "de",
+   "plural": "windturbines",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "توربينة هواء",
+    "en": "wind turbine"
+   },
+   "conceptId": "c.b1.wind_turbine",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.windturbine.audio"
+  },
+  {
+   "id": "nl.b1.vocab.soort",
+   "lemma": "soort",
+   "article": "de",
+   "plural": "soorten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أنواع",
+    "en": "species"
+   },
+   "conceptId": "c.b1.species",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.soort.audio"
+  },
+  {
+   "id": "nl.b1.vocab.plastic_afval",
+   "lemma": "plastic afval",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مخلفات بلاستيك",
+    "en": "plastic waste"
+   },
+   "conceptId": "c.b1.plastic_waste",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.plastic_afval.audio"
+  },
+  {
+   "id": "nl.b1.vocab.ecologische_voetafdruk",
+   "lemma": "ecologische voetafdruk",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أثر كربوني",
+    "en": "carbon footprint"
+   },
+   "conceptId": "c.b1.footprint",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ecologische_voetafdruk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bewustzijn",
+   "lemma": "bewustzijn",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وعي",
+    "en": "awareness"
+   },
+   "conceptId": "c.b1.awareness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bewustzijn.audio"
+  },
+  {
+   "id": "nl.b1.vocab.campagne",
+   "lemma": "campagne",
+   "article": "de",
+   "plural": "campagnes",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حملة",
+    "en": "campaign"
+   },
+   "conceptId": "c.b1.campaign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.campagne.audio"
+  },
+  {
+   "id": "nl.b1.vocab.protest",
+   "lemma": "protest",
+   "article": "het",
+   "plural": "protesten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "احتجاج",
+    "en": "protest"
+   },
+   "conceptId": "c.b1.protest",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.protest.audio"
+  },
+  {
+   "id": "nl.b1.vocab.petitie",
+   "lemma": "petitie",
+   "article": "de",
+   "plural": "petities",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عريضة",
+    "en": "petition"
+   },
+   "conceptId": "c.b1.petition",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.petitie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.redacteur",
+   "lemma": "redacteur",
+   "article": "de",
+   "plural": "redacteuren",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محرر",
+    "en": "editor"
+   },
+   "conceptId": "c.b1.editor",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.redacteur.audio"
+  },
+  {
+   "id": "nl.b1.vocab.uitzenden",
+   "lemma": "uitzenden",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يبث",
+    "en": "to broadcast"
+   },
+   "conceptId": "c.b1.broadcast",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.uitzenden.audio"
+  },
+  {
+   "id": "nl.b1.vocab.nepnieuws",
+   "lemma": "nepnieuws",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أخبار مزيفة",
+    "en": "fake news"
+   },
+   "conceptId": "c.b1.fake_news",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.nepnieuws.audio"
+  },
+  {
+   "id": "nl.b1.vocab.censuur",
+   "lemma": "censuur",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقابة",
+    "en": "censorship"
+   },
+   "conceptId": "c.b1.censorship",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.censuur.audio"
+  },
+  {
+   "id": "nl.b1.vocab.persvrijheid",
+   "lemma": "persvrijheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حرية الصحافة",
+    "en": "press freedom"
+   },
+   "conceptId": "c.b1.press_freedom",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.persvrijheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.eenzijdig",
+   "lemma": "eenzijdig",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "متحيز",
+    "en": "biased"
+   },
+   "conceptId": "c.b1.biased",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.eenzijdig.audio"
+  },
+  {
+   "id": "nl.b1.vocab.statistiek",
+   "lemma": "statistiek",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إحصاءات",
+    "en": "statistics"
+   },
+   "conceptId": "c.b1.statistics",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.statistiek.audio"
+  },
+  {
+   "id": "nl.b1.vocab.enquete",
+   "lemma": "enquête",
+   "article": "de",
+   "plural": "enquêtes",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استبيان",
+    "en": "survey"
+   },
+   "conceptId": "c.b1.survey",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.enquete.audio"
+  },
+  {
+   "id": "nl.b1.vocab.groenvoorziening",
+   "lemma": "groenvoorziening",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مساحة خضراء",
+    "en": "green space"
+   },
+   "conceptId": "c.b1.green_area",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.groenvoorziening.audio"
+  },
+  {
+   "id": "nl.b1.vocab.luchtkwaliteit",
+   "lemma": "luchtkwaliteit",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جودة الهواء",
+    "en": "air quality"
+   },
+   "conceptId": "c.b1.air_quality",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.luchtkwaliteit.audio"
+  },
+  {
+   "id": "nl.b1.vocab.compost",
+   "lemma": "compost",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سماد",
+    "en": "compost"
+   },
+   "conceptId": "c.b1.compost",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.compost.audio"
+  },
+  {
+   "id": "nl.b1.vocab.watertekort",
+   "lemma": "watertekort",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقص مياه",
+    "en": "water shortage"
+   },
+   "conceptId": "c.b1.water_shortage",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.watertekort.audio"
+  },
+  {
+   "id": "nl.b1.vocab.ontbossing",
+   "lemma": "ontbossing",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إزالة الغابات",
+    "en": "deforestation"
+   },
+   "conceptId": "c.b1.deforestation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.ontbossing.audio"
+  },
+  {
+   "id": "nl.b1.vocab.temperatuurstijging",
+   "lemma": "temperatuurstijging",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ارتفاع الحرارة",
+    "en": "temperature rise"
+   },
+   "conceptId": "c.b1.temperature_rise",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.temperatuurstijging.audio"
+  },
+  {
+   "id": "nl.b1.vocab.extreme_weer",
+   "lemma": "extreme weer",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "طقس متطرف",
+    "en": "extreme weather"
+   },
+   "conceptId": "c.b1.extreme_weather",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.extreme_weer.audio"
+  },
+  {
+   "id": "nl.b1.vocab.insect",
+   "lemma": "insect",
+   "article": "het",
+   "plural": "insecten",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حشرة",
+    "en": "insect"
+   },
+   "conceptId": "c.b1.insect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.insect.audio"
+  },
+  {
+   "id": "nl.b1.vocab.gedragsverandering",
+   "lemma": "gedragsverandering",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تغيير سلوك",
+    "en": "change in behaviour"
+   },
+   "conceptId": "c.b1.behaviour_change",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gedragsverandering.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verantwoordelijk",
+   "lemma": "verantwoordelijk",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مسؤول",
+    "en": "responsible"
+   },
+   "conceptId": "c.b1.responsible",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verantwoordelijk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bewustwordingscampagne",
+   "lemma": "bewustwordingscampagne",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حملة توعية",
+    "en": "awareness campaign"
+   },
+   "conceptId": "c.b1.awareness_campaign",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bewustwordingscampagne.audio"
+  },
+  {
+   "id": "nl.b1.vocab.opruimdag",
+   "lemma": "opruimdag",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يوم تنظيف",
+    "en": "clean-up day"
+   },
+   "conceptId": "c.b1.volunteer_cleanup",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.opruimdag.audio"
+  },
+  {
+   "id": "nl.b1.vocab.herbruikbaar",
+   "lemma": "herbruikbaar",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "قابل لإعادة الاستخدام",
+    "en": "reusable"
+   },
+   "conceptId": "c.b1.reusable",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.herbruikbaar.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verpakking",
+   "lemma": "verpakking",
+   "article": "de",
+   "plural": "verpakkingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تغليف",
+    "en": "packaging"
+   },
+   "conceptId": "c.b1.packaging",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verpakking.audio"
+  },
+  {
+   "id": "nl.b1.vocab.streekproducten",
+   "lemma": "streekproducten",
+   "article": null,
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منتجات محلية",
+    "en": "local produce"
+   },
+   "conceptId": "c.b1.local_produce",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.streekproducten.audio"
+  },
+  {
+   "id": "nl.b1.vocab.landbouw",
+   "lemma": "landbouw",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "زراعة",
+    "en": "agriculture"
+   },
+   "conceptId": "c.b1.agriculture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.landbouw.audio"
+  },
+  {
+   "id": "nl.b1.vocab.irrigatie",
+   "lemma": "irrigatie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ري",
+    "en": "irrigation"
+   },
+   "conceptId": "c.b1.irrigation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.irrigatie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.stuwdam",
+   "lemma": "stuwdam",
+   "article": "de",
+   "plural": "stuwdammen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سد",
+    "en": "dam"
+   },
+   "conceptId": "c.b1.dams",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.stuwdam.audio"
+  },
+  {
+   "id": "nl.b1.vocab.zonnepark",
+   "lemma": "zonnepark",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "محطة طاقة شمسية",
+    "en": "solar farm"
+   },
+   "conceptId": "c.b1.solar_park",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.zonnepark.audio"
+  },
+  {
+   "id": "nl.b1.vocab.windpark",
+   "lemma": "windpark",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مزرعة رياح",
+    "en": "wind farm"
+   },
+   "conceptId": "c.b1.wind_farm",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.windpark.audio"
+  },
+  {
+   "id": "nl.b1.vocab.co2_belasting",
+   "lemma": "CO2-belasting",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة كربون",
+    "en": "carbon tax"
+   },
+   "conceptId": "c.b1.carbon_tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.co2_belasting.audio"
+  },
+  {
    "id": "nl.b1.vocab.nieuws",
    "lemma": "nieuws",
    "article": "het",
@@ -2547,44 +4989,6 @@
    "audioId": "nl.b1.vocab.artikel.audio"
   },
   {
-   "id": "nl.b1.vocab.berichten",
-   "lemma": "berichten",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يبلّغ، يغطّي (خبر)",
-    "en": "to report"
-   },
-   "conceptId": "c.b1.report",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.berichten.audio"
-  },
-  {
-   "id": "nl.b1.vocab.journalist",
-   "lemma": "journalist",
-   "article": "de",
-   "plural": "journalisten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "صحفي",
-    "en": "journalist"
-   },
-   "conceptId": "c.b1.journalist",
-   "sentenceIds": [
-    "nl.b1.sent.u06_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.journalist.audio"
-  },
-  {
    "id": "nl.b1.vocab.mening",
    "lemma": "mening",
    "article": "de",
@@ -2601,24 +5005,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.mening.audio"
-  },
-  {
-   "id": "nl.b1.vocab.beweren",
-   "lemma": "beweren",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يدّعي",
-    "en": "to claim"
-   },
-   "conceptId": "c.b1.claim",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.beweren.audio"
   },
   {
    "id": "nl.b1.vocab.toch",
@@ -2641,22 +5027,220 @@
    "audioId": "nl.b1.vocab.toch.audio"
   },
   {
-   "id": "nl.b1.vocab.bron",
-   "lemma": "bron",
+   "id": "nl.b1.vocab.diagnose",
+   "lemma": "diagnose",
    "article": "de",
-   "plural": "bronnen",
+   "plural": "diagnoses",
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "مصدر",
-    "en": "source"
+    "ar": "تشخيص",
+    "en": "diagnosis"
    },
-   "conceptId": "c.b1.source",
+   "conceptId": "c.b1.diagnosis",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.bron.audio"
+   "audioId": "nl.b1.vocab.diagnose.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vaccinatie",
+   "lemma": "vaccinatie",
+   "article": "de",
+   "plural": "vaccinaties",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تطعيم",
+    "en": "vaccination"
+   },
+   "conceptId": "c.b1.vaccination",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vaccinatie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bijwerking",
+   "lemma": "bijwerking",
+   "article": "de",
+   "plural": "bijwerkingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أثر جانبي",
+    "en": "side effect"
+   },
+   "conceptId": "c.b1.side_effect",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bijwerking.audio"
+  },
+  {
+   "id": "nl.b1.vocab.chronisch",
+   "lemma": "chronisch",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "مزمن",
+    "en": "chronic"
+   },
+   "conceptId": "c.b1.chronic",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.chronisch.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verwijzing",
+   "lemma": "verwijzing",
+   "article": "de",
+   "plural": "verwijzingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحويل طبي",
+    "en": "referral"
+   },
+   "conceptId": "c.b1.referral",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verwijzing.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verslaving",
+   "lemma": "verslaving",
+   "article": "de",
+   "plural": "verslavingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "إدمان",
+    "en": "addiction"
+   },
+   "conceptId": "c.b1.addiction",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verslaving.audio"
+  },
+  {
+   "id": "nl.b1.vocab.hoofdpersoon",
+   "lemma": "hoofdpersoon",
+   "article": "de",
+   "plural": "hoofdpersonen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "الشخصية الرئيسية",
+    "en": "main character"
+   },
+   "conceptId": "c.b1.main_character",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hoofdpersoon.audio"
+  },
+  {
+   "id": "nl.b1.vocab.kassa",
+   "lemma": "kassa",
+   "article": "de",
+   "plural": "kassa's",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شباك تذاكر",
+    "en": "ticket office"
+   },
+   "conceptId": "c.b1.ticket_office",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kassa.audio"
+  },
+  {
+   "id": "nl.b1.vocab.galerie",
+   "lemma": "galerie",
+   "article": "de",
+   "plural": "galeries",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جاليري",
+    "en": "gallery"
+   },
+   "conceptId": "c.b1.gallery",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.galerie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.beeldhouwwerk",
+   "lemma": "beeldhouwwerk",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تمثال",
+    "en": "sculpture"
+   },
+   "conceptId": "c.b1.sculpture",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.beeldhouwwerk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.recensie",
+   "lemma": "recensie",
+   "article": "de",
+   "plural": "recensies",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "نقد",
+    "en": "review"
+   },
+   "conceptId": "c.b1.review_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.recensie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.voorstelling",
+   "lemma": "voorstelling",
+   "article": "de",
+   "plural": "voorstellingen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أداء",
+    "en": "performance"
+   },
+   "conceptId": "c.b1.performance",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.voorstelling.audio"
   },
   {
    "id": "nl.b1.vocab.patient",
@@ -2791,26 +5375,6 @@
    "audioId": "nl.b1.vocab.kunst.audio"
   },
   {
-   "id": "nl.b1.vocab.tentoonstelling",
-   "lemma": "tentoonstelling",
-   "article": "de",
-   "plural": "tentoonstellingen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "معرض",
-    "en": "exhibition"
-   },
-   "conceptId": "c.b1.exhibition",
-   "sentenceIds": [
-    "nl.b1.sent.u08_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.tentoonstelling.audio"
-  },
-  {
    "id": "nl.b1.vocab.schilderij_tentoonstelling",
    "lemma": "schilderij-tentoonstelling",
    "article": "de",
@@ -2847,24 +5411,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.kunstenaar.audio"
-  },
-  {
-   "id": "nl.b1.vocab.publiek",
-   "lemma": "publiek",
-   "article": "het",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "الجمهور",
-    "en": "audience"
-   },
-   "conceptId": "c.b1.audience",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.publiek.audio"
   },
   {
    "id": "nl.b1.vocab.nadat",
@@ -2923,26 +5469,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.verkeer.audio"
-  },
-  {
-   "id": "nl.b1.vocab.file",
-   "lemma": "file",
-   "article": "de",
-   "plural": "files",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "زحمة",
-    "en": "traffic jam"
-   },
-   "conceptId": "c.b1.traffic_jam",
-   "sentenceIds": [
-    "nl.b1.sent.u09_01"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.file.audio"
   },
   {
    "id": "nl.b1.vocab.verbinding",
@@ -3021,22 +5547,58 @@
    "audioId": "nl.b1.vocab.in_plaats_van.audio"
   },
   {
-   "id": "nl.b1.vocab.politiek",
-   "lemma": "politiek",
+   "id": "nl.b1.vocab.voetpad",
+   "lemma": "voetpad",
+   "article": "het",
+   "plural": "voetpaden",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رصيف",
+    "en": "footpath"
+   },
+   "conceptId": "c.b1.pavement_wide",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.voetpad.audio"
+  },
+  {
+   "id": "nl.b1.vocab.rotonde",
+   "lemma": "rotonde",
+   "article": "de",
+   "plural": "rotondes",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ميدان",
+    "en": "roundabout"
+   },
+   "conceptId": "c.b1.roundabout",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.rotonde.audio"
+  },
+  {
+   "id": "nl.b1.vocab.maximumsnelheid",
+   "lemma": "maximumsnelheid",
    "article": "de",
    "plural": null,
    "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "سياسة",
-    "en": "politics"
+    "ar": "سرعة محددة",
+    "en": "speed limit"
    },
-   "conceptId": "c.b1.politics",
+   "conceptId": "c.b1.speed_limit",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.politiek.audio"
+   "audioId": "nl.b1.vocab.maximumsnelheid.audio"
   },
   {
    "id": "nl.b1.vocab.regering",
@@ -3115,62 +5677,6 @@
    "audioId": "nl.b1.vocab.burger.audio"
   },
   {
-   "id": "nl.b1.vocab.samenleving",
-   "lemma": "samenleving",
-   "article": "de",
-   "plural": "samenlevingen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "مجتمع",
-    "en": "society"
-   },
-   "conceptId": "c.b1.society",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.samenleving.audio"
-  },
-  {
-   "id": "nl.b1.vocab.wet",
-   "lemma": "wet",
-   "article": "de",
-   "plural": "wetten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "قانون",
-    "en": "law"
-   },
-   "conceptId": "c.b1.law",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.wet.audio"
-  },
-  {
-   "id": "nl.b1.vocab.recht",
-   "lemma": "recht",
-   "article": "het",
-   "plural": "rechten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حق",
-    "en": "right (entitlement)"
-   },
-   "conceptId": "c.b1.right_n",
-   "sentenceIds": [
-    "nl.b1.sent.u10_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.recht.audio"
-  },
-  {
    "id": "nl.b1.vocab.gelijk",
    "lemma": "gelijk",
    "article": null,
@@ -3205,6 +5711,132 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.hoe_hoe.audio"
+  },
+  {
+   "id": "nl.b1.vocab.raadsvergadering",
+   "lemma": "raadsvergadering",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "جلسة المجلس",
+    "en": "council meeting"
+   },
+   "conceptId": "c.b1.council_meeting",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.raadsvergadering.audio"
+  },
+  {
+   "id": "nl.b1.vocab.gemeentebelasting",
+   "lemma": "gemeentebelasting",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ضريبة محلية",
+    "en": "local tax"
+   },
+   "conceptId": "c.b1.local_tax",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.gemeentebelasting.audio"
+  },
+  {
+   "id": "nl.b1.vocab.subsidie",
+   "lemma": "subsidie",
+   "article": "de",
+   "plural": "subsidies",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "منحة",
+    "en": "grant"
+   },
+   "conceptId": "c.b1.grant",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.subsidie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.bij_de_gemeente_klagen",
+   "lemma": "bij de gemeente klagen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "يشتكي للمجلس",
+    "en": "to complain to the council"
+   },
+   "conceptId": "c.b1.complain_city",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.bij_de_gemeente_klagen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.verkiezingsbelofte",
+   "lemma": "verkiezingsbelofte",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وعد انتخابي",
+    "en": "election promise"
+   },
+   "conceptId": "c.b1.promise_politics",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.verkiezingsbelofte.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vertrouwen",
+   "lemma": "vertrouwen",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ثقة",
+    "en": "confidence"
+   },
+   "conceptId": "c.b1.confidence",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vertrouwen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.medeleven",
+   "lemma": "medeleven",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعاطف",
+    "en": "sympathy"
+   },
+   "conceptId": "c.b1.sympathy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.medeleven.audio"
   },
   {
    "id": "nl.b1.vocab.gevoel",
@@ -3261,7 +5893,7 @@
    "audioId": "nl.b1.vocab.jaloers.audio"
   },
   {
-   "id": "nl.b1.vocab.vertrouwen",
+   "id": "nl.b1.vocab.vertrouwen_2",
    "lemma": "vertrouwen",
    "article": null,
    "plural": null,
@@ -3276,7 +5908,7 @@
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.vertrouwen.audio"
+   "audioId": "nl.b1.vocab.vertrouwen_2.audio"
   },
   {
    "id": "nl.b1.vocab.wachten_op",
@@ -3349,6 +5981,222 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.dromen_van.audio"
+  },
+  {
+   "id": "nl.b1.vocab.eenzaamheid",
+   "lemma": "eenzaamheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "وحدة",
+    "en": "loneliness"
+   },
+   "conceptId": "c.b1.loneliness",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.eenzaamheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.jaloezie",
+   "lemma": "jaloezie",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غيرة",
+    "en": "jealousy"
+   },
+   "conceptId": "c.b1.jealousy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.jaloezie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.woede",
+   "lemma": "woede",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "غضب",
+    "en": "anger"
+   },
+   "conceptId": "c.b1.anger",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.woede.audio"
+  },
+  {
+   "id": "nl.b1.vocab.hoop",
+   "lemma": "hoop",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمل",
+    "en": "hope"
+   },
+   "conceptId": "c.b1.hope_n",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hoop.audio"
+  },
+  {
+   "id": "nl.b1.vocab.opluchting",
+   "lemma": "opluchting",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "ارتياح",
+    "en": "relief"
+   },
+   "conceptId": "c.b1.relief",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.opluchting.audio"
+  },
+  {
+   "id": "nl.b1.vocab.inlevingsvermogen",
+   "lemma": "inlevingsvermogen",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تعاطف",
+    "en": "empathy"
+   },
+   "conceptId": "c.b1.empathy",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.inlevingsvermogen.audio"
+  },
+  {
+   "id": "nl.b1.vocab.software",
+   "lemma": "software",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "برمجيات",
+    "en": "software"
+   },
+   "conceptId": "c.b1.software",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.software.audio"
+  },
+  {
+   "id": "nl.b1.vocab.hardware",
+   "lemma": "hardware",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أجهزة",
+    "en": "hardware"
+   },
+   "conceptId": "c.b1.hardware",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hardware.audio"
+  },
+  {
+   "id": "nl.b1.vocab.digitaal",
+   "lemma": "digitaal",
+   "article": null,
+   "plural": null,
+   "pos": "adjective",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رقمي",
+    "en": "digital"
+   },
+   "conceptId": "c.b1.digital",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.digitaal.audio"
+  },
+  {
+   "id": "nl.b1.vocab.hacker",
+   "lemma": "hacker",
+   "article": "de",
+   "plural": "hackers",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "هاكر",
+    "en": "hacker"
+   },
+   "conceptId": "c.b1.hacker",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.hacker.audio"
+  },
+  {
+   "id": "nl.b1.vocab.online_veiligheid",
+   "lemma": "online veiligheid",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "أمان أونلاين",
+    "en": "online security"
+   },
+   "conceptId": "c.b1.security_online",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.online_veiligheid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.update",
+   "lemma": "update",
+   "article": "de",
+   "plural": "updates",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تحديث",
+    "en": "update"
+   },
+   "conceptId": "c.b1.update_software",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.update.audio"
   },
   {
    "id": "nl.b1.vocab.wetenschap",
@@ -3425,64 +6273,6 @@
    "audioId": "nl.b1.vocab.apparaat.audio"
   },
   {
-   "id": "nl.b1.vocab.gegevens",
-   "lemma": "gegevens",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "بيانات",
-    "en": "data"
-   },
-   "conceptId": "c.b1.data",
-   "sentenceIds": [
-    "nl.b1.sent.u12_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.gegevens.audio"
-  },
-  {
-   "id": "nl.b1.vocab.robot",
-   "lemma": "robot",
-   "article": "de",
-   "plural": "robots",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "روبوت",
-    "en": "robot"
-   },
-   "conceptId": "c.b1.robot",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.robot.audio"
-  },
-  {
-   "id": "nl.b1.vocab.vooruitgang",
-   "lemma": "vooruitgang",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "تقدم",
-    "en": "progress"
-   },
-   "conceptId": "c.b1.progress",
-   "sentenceIds": [
-    "nl.b1.sent.u12_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.vooruitgang.audio"
-  },
-  {
    "id": "nl.b1.vocab.groeiend",
    "lemma": "groeiend",
    "article": null,
@@ -3517,6 +6307,204 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.ontwikkeld.audio"
+  },
+  {
+   "id": "nl.b1.vocab.kampioenschap",
+   "lemma": "kampioenschap",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "بطولة",
+    "en": "championship"
+   },
+   "conceptId": "c.b1.championship",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.kampioenschap.audio"
+  },
+  {
+   "id": "nl.b1.vocab.scheidsrechter",
+   "lemma": "scheidsrechter",
+   "article": "de",
+   "plural": "scheidsrechters",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "حكم",
+    "en": "referee"
+   },
+   "conceptId": "c.b1.referee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.scheidsrechter.audio"
+  },
+  {
+   "id": "nl.b1.vocab.stadion",
+   "lemma": "stadion",
+   "article": "het",
+   "plural": "stadions",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استاد",
+    "en": "stadium"
+   },
+   "conceptId": "c.b1.stadium",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.stadion.audio"
+  },
+  {
+   "id": "nl.b1.vocab.lid",
+   "lemma": "lid",
+   "article": "het",
+   "plural": "leden",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عضو",
+    "en": "member"
+   },
+   "conceptId": "c.b1.member",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.lid.audio"
+  },
+  {
+   "id": "nl.b1.vocab.vrijwilligerswerk",
+   "lemma": "vrijwilligerswerk",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمل تطوعي",
+    "en": "voluntary work"
+   },
+   "conceptId": "c.b1.volunteer_work",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.vrijwilligerswerk.audio"
+  },
+  {
+   "id": "nl.b1.vocab.buitenlandsemester",
+   "lemma": "buitenlandsemester",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "فصل دراسي بالخارج",
+    "en": "semester abroad"
+   },
+   "conceptId": "c.b1.abroad_study",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.buitenlandsemester.audio"
+  },
+  {
+   "id": "nl.b1.vocab.collegegeld",
+   "lemma": "collegegeld",
+   "article": "het",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "رسوم دراسة",
+    "en": "tuition fee"
+   },
+   "conceptId": "c.b1.tuition_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.collegegeld.audio"
+  },
+  {
+   "id": "nl.b1.vocab.accommodatie",
+   "lemma": "accommodatie",
+   "article": "de",
+   "plural": "accommodaties",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "سكن",
+    "en": "accommodation"
+   },
+   "conceptId": "c.b1.accommodation",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.accommodatie.audio"
+  },
+  {
+   "id": "nl.b1.vocab.cultuurschok",
+   "lemma": "cultuurschok",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صدمة ثقافية",
+    "en": "culture shock"
+   },
+   "conceptId": "c.b1.culture_shock",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.cultuurschok.audio"
+  },
+  {
+   "id": "nl.b1.vocab.navraag",
+   "lemma": "navraag",
+   "article": "de",
+   "plural": "navragen",
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "استفسار",
+    "en": "enquiry"
+   },
+   "conceptId": "c.b1.enquiry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.navraag.audio"
+  },
+  {
+   "id": "nl.b1.vocab.cursusdetails",
+   "lemma": "cursusdetails",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "تفاصيل الكورس",
+    "en": "course details"
+   },
+   "conceptId": "c.b1.course_details",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.cursusdetails.audio"
   },
   {
    "id": "nl.b1.vocab.wedstrijd_competitie",
@@ -3591,22 +6579,76 @@
    "audioId": "nl.b1.vocab.of_of.audio"
   },
   {
-   "id": "nl.b1.vocab.emigreren",
-   "lemma": "emigreren",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
+   "id": "nl.b1.vocab.bevestiging",
+   "lemma": "bevestiging",
+   "article": "de",
+   "plural": "bevestigingen",
+   "pos": "noun",
    "level": "B1",
    "freqRank": null,
    "translations": {
-    "ar": "يهاجر",
-    "en": "to emigrate"
+    "ar": "تأكيد",
+    "en": "confirmation"
    },
-   "conceptId": "c.b1.abroad_live",
+   "conceptId": "c.b1.confirmation",
    "sentenceIds": [],
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.emigreren.audio"
+   "audioId": "nl.b1.vocab.bevestiging.audio"
+  },
+  {
+   "id": "nl.b1.vocab.slotformule",
+   "lemma": "slotformule",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "صيغة ختام",
+    "en": "closing formula"
+   },
+   "conceptId": "c.b1.polite_closing",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.slotformule.audio"
+  },
+  {
+   "id": "nl.b1.vocab.aanmeldingstermijn",
+   "lemma": "aanmeldingstermijn",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "آخر موعد للتقديم",
+    "en": "application deadline"
+   },
+   "conceptId": "c.b1.deadline_apply",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.aanmeldingstermijn.audio"
+  },
+  {
+   "id": "nl.b1.vocab.toelatingseis",
+   "lemma": "toelatingseis",
+   "article": "de",
+   "plural": null,
+   "pos": "noun",
+   "level": "B1",
+   "freqRank": null,
+   "translations": {
+    "ar": "شرط قبول",
+    "en": "entry requirement"
+   },
+   "conceptId": "c.b1.requirement_entry",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.vocab.toelatingseis.audio"
   },
   {
    "id": "nl.b1.vocab.buitenlander",
@@ -3625,44 +6667,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.buitenlander.audio"
-  },
-  {
-   "id": "nl.b1.vocab.integratie",
-   "lemma": "integratie",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "اندماج",
-    "en": "integration"
-   },
-   "conceptId": "c.b1.integration",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.integratie.audio"
-  },
-  {
-   "id": "nl.b1.vocab.heimwee",
-   "lemma": "heimwee",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "الحنين للوطن",
-    "en": "homesickness"
-   },
-   "conceptId": "c.b1.homesickness",
-   "sentenceIds": [
-    "nl.b1.sent.u14_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.heimwee.audio"
   },
   {
    "id": "nl.b1.vocab.cultuur",
@@ -3721,24 +6725,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.waarschijnlijk.audio"
-  },
-  {
-   "id": "nl.b1.vocab.verzoek",
-   "lemma": "verzoek",
-   "article": "het",
-   "plural": "verzoeken",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "طلب",
-    "en": "request"
-   },
-   "conceptId": "c.b1.request",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.verzoek.audio"
   },
   {
    "id": "nl.b1.vocab.informeren",
@@ -5224,7 +8210,7 @@
  "exercises": [
   {
    "id": "nl.b1.gram.u01.ex01",
-   "lessonId": "nl.b1.u01.l03",
+   "lessonId": "nl.b1.u01.l04",
    "unitId": "nl.b1.u01",
    "type": "fill_blank",
    "prompt": "Vorig jaar ___ ik voor het examen. (slagen)",
@@ -5235,7 +8221,7 @@
   },
   {
    "id": "nl.b1.gram.u01.ex02",
-   "lessonId": "nl.b1.u01.l03",
+   "lessonId": "nl.b1.u01.l04",
    "unitId": "nl.b1.u01",
    "type": "fill_blank",
    "prompt": "De lerares ___ de grammatica uit. (uitleggen)",
@@ -5246,7 +8232,7 @@
   },
   {
    "id": "nl.b1.gram.u01.ex03",
-   "lessonId": "nl.b1.u01.l03",
+   "lessonId": "nl.b1.u01.l04",
    "unitId": "nl.b1.u01",
    "type": "fill_blank",
    "prompt": "Wij ___ naar huis. (gaan)",
@@ -5257,7 +8243,7 @@
   },
   {
    "id": "nl.b1.gram.u01.ex04",
-   "lessonId": "nl.b1.u01.l03",
+   "lessonId": "nl.b1.u01.l04",
    "unitId": "nl.b1.u01",
    "type": "fill_blank",
    "prompt": "Hij ___ het niet. (begrijpen)",
@@ -5268,7 +8254,7 @@
   },
   {
    "id": "nl.b1.u01.cloze.01",
-   "lessonId": "nl.b1.u01.l05",
+   "lessonId": "nl.b1.u01.l06",
    "unitId": "nl.b1.u01",
    "type": "cloze",
    "prompt": "Ik wil mijn kennis ____.",
@@ -5370,17 +8356,6 @@
    "lessonId": "nl.b1.u03.l05",
    "unitId": "nl.b1.u03",
    "type": "cloze",
-   "prompt": "Dat is de ____ met wie ik de keuken deel.",
-   "answer": "huisgenoot",
-   "base": "huisgenoot",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.u03.cloze.02",
-   "lessonId": "nl.b1.u03.l05",
-   "unitId": "nl.b1.u03",
-   "type": "cloze",
    "prompt": "De buren ____ over het lawaai.",
    "answer": "klagen",
    "base": "klagen",
@@ -5433,7 +8408,7 @@
   },
   {
    "id": "nl.b1.gram.u05.ex01",
-   "lessonId": "nl.b1.u05.l03",
+   "lessonId": "nl.b1.u05.l04",
    "unitId": "nl.b1.u05",
    "type": "fill_blank",
    "prompt": "Elk jaar ___ veel bomen gekapt.",
@@ -5444,7 +8419,7 @@
   },
   {
    "id": "nl.b1.gram.u05.ex02",
-   "lessonId": "nl.b1.u05.l03",
+   "lessonId": "nl.b1.u05.l04",
    "unitId": "nl.b1.u05",
    "type": "fill_blank",
    "prompt": "Vorig jaar ___ veel bomen gekapt.",
@@ -5455,7 +8430,7 @@
   },
   {
    "id": "nl.b1.gram.u05.ex03",
-   "lessonId": "nl.b1.u05.l03",
+   "lessonId": "nl.b1.u05.l04",
    "unitId": "nl.b1.u05",
    "type": "fill_blank",
    "prompt": "De bomen zijn gekapt ___ de gemeente.",
@@ -5466,7 +8441,7 @@
   },
   {
    "id": "nl.b1.gram.u05.ex04",
-   "lessonId": "nl.b1.u05.l03",
+   "lessonId": "nl.b1.u05.l04",
    "unitId": "nl.b1.u05",
    "type": "fill_blank",
    "prompt": "Het klimaat ___ warmer.",
@@ -5477,7 +8452,7 @@
   },
   {
    "id": "nl.b1.u05.cloze.01",
-   "lessonId": "nl.b1.u05.l05",
+   "lessonId": "nl.b1.u05.l06",
    "unitId": "nl.b1.u05",
    "type": "cloze",
    "prompt": "Het ____ wordt warmer.",
@@ -5488,7 +8463,7 @@
   },
   {
    "id": "nl.b1.u05.cloze.02",
-   "lessonId": "nl.b1.u05.l05",
+   "lessonId": "nl.b1.u05.l06",
    "unitId": "nl.b1.u05",
    "type": "cloze",
    "prompt": "We moeten de ____ beschermen.",
@@ -5689,9 +8664,9 @@
    "lessonId": "nl.b1.u08.l05",
    "unitId": "nl.b1.u08",
    "type": "cloze",
-   "prompt": "Voordat de ____ openging, wachtten veel mensen.",
-   "answer": "tentoonstelling",
-   "base": "tentoonstelling",
+   "prompt": "____ de tentoonstelling openging, wachtten veel mensen.",
+   "answer": "Voordat",
+   "base": "voordat",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5755,9 +8730,9 @@
    "lessonId": "nl.b1.u09.l05",
    "unitId": "nl.b1.u09",
    "type": "cloze",
-   "prompt": "Vanwege de ____ heb ik de trein gemist.",
-   "answer": "file",
-   "base": "file",
+   "prompt": "____ de file heb ik de trein gemist.",
+   "answer": "Vanwege",
+   "base": "vanwege",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -5942,20 +8917,9 @@
    "lessonId": "nl.b1.u12.l05",
    "unitId": "nl.b1.u12",
    "type": "cloze",
-   "prompt": "De groeiende hoeveelheid ____ is een probleem.",
-   "answer": "gegevens",
-   "base": "gegevens",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "nl.b1.u12.cloze.03",
-   "lessonId": "nl.b1.u12.l05",
-   "unitId": "nl.b1.u12",
-   "type": "cloze",
-   "prompt": "Het onderzoek boekt elke dag ____.",
-   "answer": "vooruitgang",
-   "base": "vooruitgang",
+   "prompt": "De ____ hoeveelheid gegevens is een probleem.",
+   "answer": "groeiende",
+   "base": "groeiend",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
@@ -6052,9 +9016,9 @@
    "lessonId": "nl.b1.u14.l05",
    "unitId": "nl.b1.u14",
    "type": "cloze",
-   "prompt": "Ik zal waarschijnlijk ____ hebben.",
-   "answer": "heimwee",
-   "base": "heimwee",
+   "prompt": "Ik zal ____ heimwee hebben.",
+   "answer": "waarschijnlijk",
+   "base": "waarschijnlijk",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
