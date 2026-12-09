@@ -337,16 +337,37 @@ def measure_overflow(pdf: Path, page_mm: float = 270.0) -> list[int]:
     return bad
 
 
-def article_html(w: dict) -> str:
+# each volume teaches its own article system: German has three genders, Dutch
+# (de/het) and Swedish (en/ett) have two, so only the colours that language
+# actually uses appear in the legend and in the table
+ARTICLE_CLASS = {
+    "de": {"der": "der", "die": "die", "das": "das"},
+    "nl": {"de": "der", "het": "das"},
+    "sv": {"en": "der", "ett": "das"},
+}
+ARTICLE_LEGEND = {
+    "de": [("der", "der"), ("die", "die"), ("das", "das")],
+    "nl": [("de", "der"), ("het", "das")],
+    "sv": [("en", "der"), ("ett", "das")],
+}
+GENDER_NOTE = {
+    "de": "أزرق مذكّر، أحمر مؤنّث، أخضر محايد",
+    "nl": "أزرق للكلمات المشتركة (de)، أخضر للمحايد (het)",
+    "sv": "أزرق للكلمات المشتركة (en)، أخضر للمحايد (ett)",
+}
+
+
+def article_html(w: dict, lang: str = "de") -> str:
     art = w.get("article")
     if art:
-        cls = {"der": "der", "die": "die", "das": "das"}.get(art, "")
-        return f'<span class="{cls}">{e(art)}</span> {e(w["lemma"])}'
+        cls = ARTICLE_CLASS.get(lang, ARTICLE_CLASS["de"]).get(art, "")
+        if cls:
+            return f'<span class="{cls}">{e(art)}</span> {e(w["lemma"])}'
     return e(w["lemma"])
 
 
-def word_display(w: dict) -> str:
-    head = f'<span class="word">{article_html(w)}</span>'
+def word_display(w: dict, lang: str = "de") -> str:
+    head = f'<span class="word">{article_html(w, lang)}</span>'
     if w.get("plural"):
         head += f'<br><span class="plural">Pl. {e(w["plural"])}</span>'
     return head
@@ -533,10 +554,11 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 
     # ---------- 3-4. vocabulary ----------
     legend = ('<div style="margin-bottom:2.5mm">'
-              '<span class="ar-s" style="color:#6E7B78">الألوان دي بتفضل معاك في الكتاب كله: '
-              'أزرق مذكّر، أحمر مؤنّث، أخضر محايد &nbsp;</span>'
-              '<span class="lat" style="font-size:8.4pt"><span class="der">der</span> · '
-              '<span class="die">die</span> · <span class="das">das</span></span></div>')
+              f'<span class="ar-s" style="color:#6E7B78">الألوان دي بتفضل معاك في الكتاب كله: '
+              f'{GENDER_NOTE[lang]} &nbsp;</span>'
+              '<span class="lat" style="font-size:8.4pt">'
+              + ' · '.join(f'<span class="{cls}">{e(art)}</span>' for art, cls in ARTICLE_LEGEND[lang])
+              + '</span></div>')
 
     def vocab_table(rows, start):
         # the target column and the sister column both follow the volume's
@@ -552,7 +574,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         for n, w in enumerate(rows, start):
             sib = sister_map.get(w.get("conceptId") or "", {})
             sis = "<br>".join(f'{x.upper()} {e(sib.get(x, "—"))}' for x in others)
-            out.append(f'<tr><td class="num">{n}</td><td>{word_display(w)}</td>'
+            out.append(f'<tr><td class="num">{n}</td><td>{word_display(w, lang)}</td>'
                        f'<td class="mean">{bi(w["translations"]["ar"])}</td>'
                        f'<td class="pos">{e(POS_AR.get(w["pos"], w["pos"]))}</td>'
                        f'<td class="sister">{sis}</td></tr>')
@@ -1067,7 +1089,7 @@ def back_pages(lang: str, level: str, pack: dict, metas: list[dict], start: int)
         for w in vocab[i:i + per]:
             pg = word_pages.get(w["id"], "")
             rows += (f'<tr><td class="p">{pg}</td><td class="mean">{bi(w["translations"]["ar"])}</td>'
-                     f'<td class="w">{article_html(w)}</td></tr>')
+                     f'<td class="w">{article_html(w, lang)}</td></tr>')
         body = f"""
 <div class="kicker">مسرد الكلمات</div>
 <h1 class="ar-h">كل كلمات المستوى {level}</h1>
