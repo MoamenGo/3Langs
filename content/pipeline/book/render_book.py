@@ -389,6 +389,28 @@ except Exception:
     UNIT_SUMMARIES = {}
 
 
+def comparison_pairs(words, sisters, limit: int = 3):
+    """Rows where German, Dutch and Swedish all differ, drawn from this unit's
+    own words. Empty means the unit has nothing worth comparing, and the
+    comparison box is dropped rather than filled."""
+    idx = {l: {w["conceptId"]: w for w in p["vocab"]} for l, p in sisters.items()}
+    rows = []
+    for w in words:
+        cid = w.get("conceptId")
+        nlw = idx["nl"].get(cid)
+        svw = idx["sv"].get(cid)
+        if not (nlw and svw):
+            continue
+        d = w["lemma"]
+        n = nlw["lemma"]
+        sv = svw["lemma"]
+        if len({d.lower(), n.lower(), sv.lower()}) == 3:
+            rows.append((article_html(w, "de"), article_html(nlw, "nl"), article_html(svw, "sv")))
+        if len(rows) >= limit:
+            break
+    return rows
+
+
 def load(lang: str, level: str) -> dict:
     return json.loads((CONTENT / lang / f"{level.lower()}.json").read_text(encoding="utf-8"))
 
@@ -524,15 +546,21 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                      f'<td class="t-page">{lesson_pages[l["id"]]}</td></tr>')
     goals = "".join(f"<li>{bi(g['ar'])}</li>" for g in unit.get("goals", []))
     gram_title = bi(grammar["title"]["ar"]) if grammar else ""
-    notes = [
-        ('ملاحظة', 'الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
-                   'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
-                   'بطريقة مختلفة في الجملة.'),
-        ('عمود المقارنة', 'العمود الرمادي بيوريك نفس الكلمة بالهولندي والسويدي. استغله في المقارنة: '
-                          'كلمات كتير متشابهة (das Haus · het huis · huset)، وكلمات شكلها متشابه '
-                          'ومعناها مختلف — خد بالك منها وانت بتقارن.'),
-    ]
-    note_title, note_body = notes[unit['order'] % len(notes)]
+    note_title = 'ملاحظة'
+    note_body = ('الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
+                 'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
+                 'بطريقة مختلفة في الجملة.')
+    _pairs = comparison_pairs(words, sisters)
+    if _pairs:
+        _rows = "".join(
+            f'<tr><td class="lat">{e(d)}</td><td class="lat">{e(n)}</td><td class="lat">{e(sv)}</td></tr>'
+            for d, n, sv in _pairs)
+        cmp_box = ('<div class="box" style="margin-top:4mm"><h3>عمود المقارنة</h3>'
+                   '<table style="width:100%;border-collapse:collapse;font-size:8.6pt">'
+                   f'<tr><th style="text-align:left">DEUTSCH</th><th style="text-align:left">NEDERLANDS</th>'
+                   f'<th style="text-align:left">SVENSKA</th></tr>{_rows}</table></div>')
+    else:
+        cmp_box = ""
     _s = UNIT_SUMMARIES.get(f"{unit.get('level','')}.{unit['order']}", {})
     if _s:
         unit_band = ('<div class="band" style="margin-top:7mm">' + MOTIF +
@@ -573,6 +601,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
       <div class="stat"><div class="n">{1 if text else 0}</div><div class="l">نص قراءة</div></div>
     </div>
     <div class="box" style="margin-top:4mm"><h3>{note_title}</h3><p style="margin:0">{bi(note_body)}</p></div>
+    {cmp_box}
   </div>
 </div>
 {unit_band}
