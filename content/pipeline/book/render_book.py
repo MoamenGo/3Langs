@@ -41,6 +41,9 @@ TYPE_AR = {
     "reading": "قراءة", "review": "مراجعة", "exam": "امتحان",
 }
 LANG_AR = {"de": "الألمانية", "nl": "الهولندية", "sv": "السويدية"}
+# Runhead label in the volume's own language: the header of a Swedish volume
+# must not say DEUTSCH.
+LANG_UP = {"de": "DEUTSCH", "nl": "NEDERLANDS", "sv": "SVENSKA"}
 TARGET_AR = {"de": "الألماني", "nl": "الهولندي", "sv": "السويدي"}
 EX_LABEL = {"de": ("ÜBUNGEN", "AUFGABEN"), "nl": ("OEFENINGEN", "OPGAVEN"),
             "sv": ("ÖVNINGAR", "UPPGIFTER")}
@@ -455,7 +458,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
   </div>
 </div>
 """
-        pages.append(page(open_pg, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd",
+        pages.append(page(open_pg, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd",
                           unitno=unit_label))
         check_pg = f"""
 <div class="kicker">{e(unit_label)} · قائمة المراجعة</div>
@@ -564,7 +567,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
   </div>
 </div>
 """
-    pages.append(page(opener, folio=first_folio, runhead=f"3LANG · DEUTSCH {level}", side="odd", unitno=unit_label))
+    pages.append(page(opener, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd", unitno=unit_label))
 
     # ---------- 3-4. vocabulary ----------
     legend = ('<div style="margin-bottom:2.5mm">'
@@ -688,7 +691,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 <h2 class="ar-h" style="margin-top:5mm">مساحة الحل</h2>
 {''.join('<div class="dict"></div>' for _ in range(6))}
 """
-    pages.append(page(practice, folio=first_folio + 2 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
+    pages.append(page(practice, folio=first_folio + 2 + len(word_groups), runhead=f"3LANG · {LANG_UP[lang]} {level}",
                       side="odd", unitno=unit_label))
 
     # ---------- 6b. practice from the unit's own sentences ----------
@@ -775,7 +778,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         read_body = ('<div class="kicker">قراءة الوحدة</div><h1 class="ar-h">مساحة حرة</h1>'
                      '<div class="kicker-lat" style="margin-bottom:4mm">NOTIZEN</div>'
                      '<div class="rule"></div>' + '<div class="dict"></div>' * 18)
-    pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
+    pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · {LANG_UP[lang]} {level}",
                       side="odd", unitno=unit_label))
 
     # ---------- 9. review (19) ----------
@@ -869,7 +872,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
 </div>
 """
     if include_back:
-        pages.append(page(back, folio=back_folio, runhead=f"3LANG · DEUTSCH {level}", side="even"))
+        pages.append(page(back, folio=back_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="even"))
 
     meta = {"unit_folio": first_folio, "lesson_pages": lesson_pages,
             "word_pages": word_page_of,
