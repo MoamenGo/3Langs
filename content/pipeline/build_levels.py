@@ -126,12 +126,16 @@ def build_text(lang: str, level: str, key: str, spec: dict, unit_vocab: list[dic
     return tid, record
 
 
+TEXT_BY_UNIT = {}
+
+
 def build_units(lang: str, level: str, data, taken: set, start_order: int, skip: set):
     """Units, lessons, vocab, sentences, grammar and writing for one level."""
     lv = level.lower()
     p = f"{lang}.{lv}."
     col = LANG_COL[lang]
     out = {k: [] for k in ("units", "lessons", "vocab", "sentences", "grammar", "texts", "writingPrompts")}
+    THEME_OF = getattr(data, "THEME_OF", {})
     oul = outline_level(level)
     en_name, ar_name = NAMES[lang]
     for u in data.UNITS:
@@ -158,6 +162,9 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
             lemma, article, plural = parse_word(forms[col], lang)
             e = starter_v2.vocab_entry(lang, level, lemma, article, plural, POS.get(pos, pos),
                                        en, ar, concept, taken)
+            # The theme a row belongs to, so validate.py can fail a row filed
+            # under a unit whose theme it does not match.
+            e["theme"] = THEME_OF.get(concept, order)
             unit_vocab.append(e)
             word_ids.append(e["id"])
         starter_v2.link_sentences(lang, unit_vocab, out["sentences"][-len(sent_ids):])
@@ -178,8 +185,9 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         if out["grammar"][-1]["table"] is None:
             del out["grammar"][-1]["table"]
         text_id = None
-        if u.get("text"):
-            text_id, record = build_text(lang, level, key, u["text"], unit_vocab)
+        text_spec = u.get("text") or TEXT_BY_UNIT.get(key)
+        if text_spec:
+            text_id, record = build_text(lang, level, key, text_spec, unit_vocab)
             out["texts"].append(record)
         # Split the unit's words into lists of at most 20 so a vocabulary page
         # holds a full page and the book gets one printed page per list.

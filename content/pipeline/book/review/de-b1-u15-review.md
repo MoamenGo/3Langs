@@ -1,47 +1,43 @@
 # German B1 · unit 15 · Formal letters and emails
 
-41 words. Check the article, the plural and the two sister forms.
+37 words. Check the article, the plural and the two sister forms.
 
 | # | concept | pos | article | word | plural | Arabic | English | Dutch | Swedish |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | inform | verb |  | informieren |  | يبلّغ | to inform | informeren | informera |
-| 2 | regards | phrase |  | mit freundlichen Grüßen |  | مع خالص التحية | kind regards | met vriendelijke groet | med vänliga hälsningar |
-| 3 | dear_formal | phrase |  | sehr geehrte Damen und Herren |  | السادة الأفاضل | Dear Sir or Madam | geachte heer | till berörda |
-| 4 | confirm | verb |  | bestätigen |  | يأكّد | to confirm | bevestigen | bekräfta |
-| 5 | cancel | verb |  | absagen |  | يلغي | to cancel | afzeggen | ställa in |
-| 6 | registration | noun | die | Anmeldung | Anmeldungen | تسجيل | registration | de aanmelding | en anmälan |
-| 7 | grateful | adjective |  | dankbar |  | ممتن | grateful | dankbaar | tacksam |
-| 8 | cancellation | noun | die | Stornierung | Stornierungen | إلغاء | cancellation | de annulering | avbokningen |
-| 9 | guided_tour | noun | die | Führung | Führungen | جولة بمرشد | guided tour | de rondleiding | rundturen |
-| 10 | festival_b1 | noun | das | Festival | Festivals | مهرجان | festival | het festival | festivalen |
-| 11 | domestic | adjective |  | inländisch |  | داخلي | domestic | binnenlands | inhemsk |
-| 12 | refund_ticket | noun | die | Erstattung | Erstattungen | استرداد | refund | de terugbetaling | återbetalningen |
-| 13 | explore | verb |  | erkunden |  | يستكشف | to explore | verkennen | utforska |
-| 14 | pack_v | verb |  | packen |  | يحزم | to pack | inpakken | packa |
-| 15 | delay_v | verb |  | verschieben |  | يؤجل | to delay | uitstellen | skjuta upp |
-| 16 | adapt | verb |  | sich anpassen |  | يتأقلم | to adapt | zich aanpassen | anpassa sig |
-| 17 | multilingual | adjective |  | mehrsprachig |  | متعدد اللغات | multilingual | meertalig | flerspråkig |
-| 18 | ticket_machine | noun | der | Fahrkartenautomat | Fahrkartenautomaten | ماكينة تذاكر | ticket machine | de kaartautomaat | biljettautomaten |
-| 19 | accommodation2 | noun | die | Pension | Pensionen | بيت ضيافة | guesthouse | het pension | pensionatet |
-| 20 | booking_ref | noun | die | Buchungsnummer | Buchungsnummern | رقم الحجز | booking reference | het boekingsnummer | bokningsnumret |
-| 21 | insurance_travel | noun | die | Reiserücktrittsversicherung |  | تأمين إلغاء | cancellation insurance | de annuleringsverzekering | avbeställningsskyddet |
-| 22 | scenery | noun | die | Landschaft | Landschaften | منظر طبيعي | scenery | het landschap | landskapet |
-| 23 | tradition2 | noun | das | Volksfest | Volksfeste | مهرجان شعبي | folk festival | het volksfeest | folkfesten |
-| 24 | encounter | noun | die | Begegnung | Begegnungen | لقاء | encounter | de ontmoeting | mötet |
-| 25 | layover | noun | der | Zwischenstopp | Zwischenstopps | توقف بين رحلتين | layover | de tussenstop | mellanlandningen |
-| 26 | jet_lag | noun | der | Jetlag |  | إجهاد السفر | jet lag | de jetlag | jetlag |
-| 27 | duty_free | noun | der | Duty-free-Shop | Duty-free-Shops | سوق حرة | duty-free shop | de taxfreewinkel | taxfreebutiken |
-| 28 | homestay | noun | die | Gastfamilie | Gastfamilien | أسرة مضيفة | host family | het gastgezin | värdfamiljen |
-| 29 | cultural_exchange | noun | der | Kulturaustausch |  | تبادل ثقافي | cultural exchange | de culturele uitwisseling | kulturutbytet |
-| 30 | souvenir_shop | noun | der | Souvenirladen | Souvenirläden | محل هدايا | gift shop | de souvenirwinkel | souvenirbutiken |
-| 31 | time_zone | noun | die | Zeitzone | Zeitzonen | منطقة زمنية | time zone | de tijdzone | tidszonen |
-| 32 | peak_season | noun | die | Hochsaison |  | موسم الذروة | peak season | het hoogseizoen | högsäsongen |
-| 33 | off_season | noun | die | Nebensaison |  | موسم هادي | off season | het laagseizoen | lågsäsongen |
-| 34 | itinerary_plan | noun | die | Reiseplanung |  | خطة سفر | travel plan | de reisplanning | reseplaneringen |
-| 35 | stopover | noun | der | Aufenthalt | Aufenthalte | توقف | stopover | de tussenlanding | uppehållet |
-| 36 | transfer_desk | noun | der | Transferschalter | Transferschalter | مكتب تحويل | transfer desk | de balie voor overstappen | transferdisken |
-| 37 | boarding | noun | das | Boarding |  | صعود الطائرة | boarding | het boarden | boardningen |
-| 38 | city_tour | noun | die | Stadtrundfahrt | Stadtrundfahrten | جولة في المدينة | city tour | de stadsrondrit | stadsrundturen |
-| 39 | hiking_trail | noun | der | Wanderweg | Wanderwege | ممر مشي | hiking trail | het wandelpad | vandringsleden |
-| 40 | mountain_range | noun | das | Gebirge | Gebirge | سلسلة جبال | mountain range | het gebergte | bergskedjan |
-| 41 | backpacker | noun | der | Rucksacktourist | Rucksacktouristen | رحالة | backpacker | de backpacker | ryggsäcksresenären |
+| 1 | agenda | noun | die | Tagesordnung | Tagesordnungen | جدول أعمال | agenda | de agenda | dagordningen |
+| 2 | minute_taking | noun | das | Protokoll | Protokolle | محضر اجتماع | minutes | de notulen | protokollet |
+| 3 | nevertheless | adverb |  | trotzdem |  | ومع ذلك | nevertheless | toch | ändå |
+| 4 | avoid | verb |  | vermeiden |  | يتجنّب | to avoid | vermijden | undvika |
+| 5 | in_order_to | conjunction |  | um ... zu |  | عشان (هدف) | in order to | om ... te | för att |
+| 6 | so_that | conjunction |  | damit |  | عشان (يحصل كذا) | so that | zodat | så att |
+| 7 | after_conj | conjunction |  | nachdem |  | بعد ما | after (doing) | nadat | efter att |
+| 8 | before_conj | conjunction |  | bevor |  | قبل ما | before (doing) | voordat | innan |
+| 9 | because_of | preposition |  | wegen |  | بسبب | because of | vanwege | på grund av |
+| 10 | instead_of | preposition |  | statt |  | بدل | instead of | in plaats van | i stället för |
+| 11 | the_more | conjunction |  | je ... desto |  | كل ما ... كل ما | the more ... the more | hoe ... hoe | ju ... desto |
+| 12 | staff_meeting | noun | die | Teambesprechung | Teambesprechungen | اجتماع عمل | staff meeting | de teamvergadering | personalmötet |
+| 13 | workplace_agreement | noun | die | Vereinbarung | Vereinbarungen | اتفاق | agreement | de overeenkomst | överenskommelsen |
+| 14 | instruction_b1 | noun | die | Anweisung | Anweisungen | تعليمات | instruction | de instructie | instruktionen |
+| 15 | settlement | noun | die | Einigung | Einigungen | تسوية | settlement | de schikking | förlikningen |
+| 16 | delegation | noun | die | Delegation | Delegationen | تفويض | delegation | de delegatie | delegeringen |
+| 17 | enquiry | noun | die | Anfrage | Anfragen | استفسار | enquiry | de navraag | förfrågan |
+| 18 | confirmation | noun | die | Bestätigung | Bestätigungen | تأكيد | confirmation | de bevestiging | bekräftelsen |
+| 19 | polite_closing | noun | die | Grußformel | Grußformeln | صيغة ختام | closing formula | de slotformule | avslutningsfrasen |
+| 20 | deadline_apply | noun | die | Bewerbungsfrist |  | آخر موعد للتقديم | application deadline | de aanmeldingstermijn | ansökningstiden |
+| 21 | requirement_entry | noun | die | Zulassungsvoraussetzung |  | شرط قبول | entry requirement | de toelatingseis | behörighetskravet |
+| 22 | inform | verb |  | informieren |  | يبلّغ | to inform | informeren | informera |
+| 23 | regards | phrase |  | mit freundlichen Grüßen |  | مع خالص التحية | kind regards | met vriendelijke groet | med vänliga hälsningar |
+| 24 | dear_formal | phrase |  | sehr geehrte Damen und Herren |  | السادة الأفاضل | Dear Sir or Madam | geachte heer | till berörda |
+| 25 | confirm | verb |  | bestätigen |  | يأكّد | to confirm | bevestigen | bekräfta |
+| 26 | cancel | verb |  | absagen |  | يلغي | to cancel | afzeggen | ställa in |
+| 27 | registration | noun | die | Anmeldung | Anmeldungen | تسجيل | registration | de aanmelding | en anmälan |
+| 28 | grateful | adjective |  | dankbar |  | ممتن | grateful | dankbaar | tacksam |
+| 29 | cancellation | noun | die | Stornierung | Stornierungen | إلغاء | cancellation | de annulering | avbokningen |
+| 30 | salutation | noun | die | Anrede | Anreden | تحية الافتتاح | salutation | de aanhef | hälsningsfrasen |
+| 31 | subject_line | noun | die | Betreffzeile | Betreffzeilen | موضوع الرسالة | subject line | de onderwerpregel | ämnesraden |
+| 32 | signature_n | noun | die | Unterschrift | Unterschriften | توقيع | signature | de handtekening | underskriften |
+| 33 | complaint_letter | noun | der | Beschwerdebrief | Beschwerdebriefe | خطاب شكوى | letter of complaint | de klachtenbrief | klagobrevet |
+| 34 | covering_letter | noun | das | Begleitschreiben | Begleitschreiben | خطاب مرافق | covering letter | de begeleidende brief | följebrevet |
+| 35 | reference_number | noun | das | Aktenzeichen | Aktenzeichen | رقم مرجعي | reference number | het referentienummer | referensnumret |
+| 36 | formal_tone | adjective |  | formell |  | رسمي | formal | formeel | formell |
+| 37 | reply_deadline | noun | die | Antwortfrist | Antwortfristen | آخر ميعاد للرد | reply deadline | de reactietermijn | svarstiden |

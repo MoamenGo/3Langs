@@ -2,17 +2,14 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 1,pass_exam,verb,,slagen,,ينجح,to pass (an exam),slagen,klara,bestehen
 1,improve,verb,,verbeteren,,يحسّن,to improve,verbeteren,förbättra,verbessern
 1,ability,noun,de,vaardigheid,vaardigheden,قدرة,ability,de vaardigheid,förmågan,die Fähigkeit
-1,talent,noun,het,talent,talenten,موهبة,talent,het talent,talangen,das Talent
 1,effort,noun,de,inspanning,inspanningen,مجهود,effort,de inspanning,ansträngningen,die Anstrengung
+1,progress,noun,de,vooruitgang,,تقدم,progress,de vooruitgang,framstegen,der Fortschritt
 1,motivation,noun,de,motivatie,,دافع,motivation,de motivatie,motivationen,die Motivation
 1,discipline,noun,de,discipline,,انضباط,discipline,de discipline,disciplinen,die Disziplin
 1,curiosity,noun,de,nieuwsgierigheid,,فضول,curiosity,de nieuwsgierigheid,nyfikenheten,die Neugier
-1,attention,noun,de,aandacht,,انتباه,attention,de aandacht,uppmärksamheten,die Aufmerksamkeit
-1,strategy,noun,de,strategie,strategieën,استراتيجية,strategy,de strategie,strategin,die Strategie
 1,seminar,noun,het,seminar,seminars,سيمنار,seminar,het seminar,seminariet,das Seminar
 1,tutor,noun,de,begeleider,begeleiders,مدرس خصوصي,tutor,de begeleider,handledaren,der Tutor
 1,graduate,verb,,afstuderen,,يتخرج,to graduate,afstuderen,ta examen,absolvieren
-1,practical,adjective,,praktisch,,عملي,practical,praktisch,praktisk,praktisch
 1,feedback,noun,de,feedback,,ملاحظات,feedback,de feedback,återkopplingen,die Rückmeldung
 1,patience,noun,het,geduld,,صبر,patience,het geduld,tålamodet,die Geduld
 1,concentrate,verb,,zich concentreren,,يركز,to concentrate,zich concentreren,koncentrera sig,sich konzentrieren
@@ -22,24 +19,44 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 1,curriculum,noun,het,lesprogramma,lesprogramma's,منهج,syllabus,het lesprogramma,läroplanen,der Lehrplan
 1,assessment,noun,de,beoordeling,beoordelingen,تقييم,assessment,de beoordeling,bedömningen,die Bewertung
 1,essay,noun,het,opstel,opstellen,مقال,essay,het opstel,uppsatsen,der Aufsatz
-1,library_card,noun,de,bibliotheekpas,,كارنيه مكتبة,library card,de bibliotheekpas,bibliotekskortet,der Bibliotheksausweis
 1,textbook,noun,het,leerboek,leerboeken,كتاب دراسي,textbook,het leerboek,läroboken,das Lehrbuch
 1,vocabulary,noun,de,woordenschat,,مفردات,vocabulary,de woordenschat,ordförrådet,der Wortschatz
 1,grammar_rule,noun,de,grammaticaregel,,قاعدة نحوية,grammar rule,de grammaticaregel,grammatikregeln,die Grammatikregel
 1,fluency,noun,de,vloeiendheid,,طلاقة,fluency,de vloeiendheid,flytet,die Flüssigkeit
 1,translation,noun,de,vertaling,vertalingen,ترجمة,translation,de vertaling,översättningen,die Übersetzung
-1,mistake_correct,verb,,een fout verbeteren,,يصحح غلطة,to correct a mistake,een fout verbeteren,rätta ett fel,einen Fehler korrigieren
 1,revision,noun,de,herhaling,herhalingen,مراجعة,revision,de herhaling,repetitionen,die Wiederholung
-1,deadline_study,noun,de,inleverdatum,,موعد التسليم,submission deadline,de inleverdatum,inlämningsdatumet,die Abgabefrist
-1,group_project,noun,het,groepswerk,,مشروع جماعي,group project,het groepswerk,grupparbetet,die Gruppenarbeit
-1,citation,noun,de,bronvermelding,,مرجع,source reference,de bronvermelding,källhänvisningen,die Quellenangabe
 1,plagiarism,noun,het,plagiaat,,سرقة علمية,plagiarism,het plagiaat,plagiatet,das Plagiat
-1,evening_class,noun,de,avondcursus,avondcursussen,حصة مسائية,evening class,de avondcursus,kvällskursen,der Abendkurs
-1,level_test,noun,de,niveautest,niveautests,اختبار تحديد مستوى,placement test,de niveautest,nivåtestet,der Einstufungstest
-1,progress_report,noun,het,voortgangsverslag,,تقرير تقدم,progress report,het voortgangsverslag,framstegsrapporten,der Fortschrittsbericht
-1,self_study,noun,de,zelfstudie,,دراسة ذاتية,self-study,de zelfstudie,självstudierna,das Selbststudium
+1,distance_learning,noun,het,afstandsonderwijs,,تعلم عن بعد,distance learning,het afstandsonderwijs,distansundervisningen,der Fernunterricht
+1,improvement,noun,de,verbetering,verbeteringen,تحسين,improvement,de verbetering,förbättringen,die Verbesserung
+1,future,noun,de,toekomst,,المستقبل,future,de toekomst,en framtid,die Zukunft
+1,tuition_fee,noun,het,collegegeld,,رسوم دراسة,tuition fee,het collegegeld,studieavgiften,die Studiengebühr
+1,course_details,noun,de,cursusdetails,,تفاصيل الكورس,course details,de cursusdetails,kursdetaljerna,die Kursdetails
+1,enrolment,noun,de,inschrijving,inschrijvingen,تسجيل,enrolment,de inschrijving,inskrivningen,die Einschreibung
+1,attendance,noun,de,aanwezigheid,,حضور,attendance,de aanwezigheid,närvaron,die Anwesenheit
+1,absence_edu,noun,de,afwezigheid,,غياب,absence,de afwezigheid,frånvaron,die Abwesenheit
+1,dropout,noun,de,schoolverlater,schoolverlaters,منقطع عن الدراسة,dropout,de schoolverlater,avhopparen,der Schulabbrecher
+1,literacy,noun,de,geletterdheid,,إلمام بالقراءة,literacy,de geletterdheid,läskunnigheten,die Lesefähigkeit
+1,numeracy,noun,de,rekenvaardigheid,,مهارة حسابية,numeracy,de rekenvaardigheid,räknefärdigheten,die Rechenfähigkeit
+1,vocational,adjective,,beroepsgericht,,مهني,vocational,beroepsgericht,yrkesinriktad,berufsbildend
+1,bilingual,adjective,,tweetalig,,ثنائي اللغة,bilingual,tweetalig,tvåspråkig,zweisprachig
+1,grammar_b1,noun,de,grammatica,,قواعد,grammar,de grammatica,grammatiken,die Grammatik
+1,motivate,verb,,motiveren,,يحفز,to motivate,motiveren,motivera,motivieren
+1,curious,adjective,,nieuwsgierig,,فضولي,curious,nieuwsgierig,nyfiken,neugierig
+1,comprehension,noun,het,begrip,,استيعاب,comprehension,het begrip,förståelsen,das Verständnis
+1,insight,noun,het,inzicht,inzichten,بصيرة,insight,het inzicht,insikten,die Erkenntnis
+1,expectation,noun,de,verwachting,verwachtingen,توقع,expectation,de verwachting,förväntan,die Erwartung
+1,selection,noun,de,selectie,selecties,اختيار,selection,de selectie,urvalet,die Auswahl
+1,planning,noun,de,planning,,تخطيط,planning,de planning,planeringen,die Planung
+1,comparison_edu,noun,de,zelfevaluatie,,تقييم ذاتي,self-assessment,de zelfevaluatie,självskattningen,die Selbsteinschätzung
+1,lecture_hall,noun,de,collegezaal,collegezalen,مدرج,lecture hall,de collegezaal,föreläsningssalen,der Hörsaal
+1,campus,noun,de,campus,campussen,حرم جامعي,campus,de campus,campus,der Campus
+1,student_union,noun,de,studentenraad,,اتحاد طلاب,student council,de studentenraad,studentkåren,der Studierendenausschuss
+1,advanced_course,noun,de,vervolgcursus,vervolgcursussen,دورة متقدمة,advanced course,de vervolgcursus,fortsättningskursen,der Aufbaukurs
+1,tutorial,noun,het,werkcollege,werkcolleges,درس تطبيقي,tutorial,het werkcollege,övningen,die Übung
+1,paragraph,noun,de,alinea,alinea's,فقرة,paragraph,de alinea,stycket,der Absatz
+2,unemployed,adjective,,werkloos,,عاطل,unemployed,werkloos,arbetslös,arbeitslos
 2,qualification,noun,de,kwalificatie,kwalificaties,مؤهل,qualification,de kwalificatie,kvalifikationen,die Qualifikation
-2,requirement,noun,de,vereiste,vereisten,شرط,requirement,de eis,kravet,die Anforderung
+2,requirement,noun,de,vereiste,vereisten,شرط,requirement,de vereiste,förutsättningen,die Voraussetzung
 2,workload,noun,de,werkdruk,,حجم الشغل,workload,de werkdruk,arbetsbelastningen,die Arbeitsbelastung
 2,experience_job,noun,de,werkervaring,,خبرة عمل,work experience,de werkervaring,arbetserfarenheten,die Berufserfahrung
 2,salary_negotiation,noun,de,salarisonderhandeling,,تفاوض على المرتب,salary negotiation,de salarisonderhandeling,löneförhandlingen,die Gehaltsverhandlung
@@ -53,76 +70,49 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 2,shortlist,noun,de,shortlist,shortlists,قائمة مختصرة,shortlist,de shortlist,slutlistan,die Auswahlliste
 2,reference_letter,noun,de,aanbevelingsbrief,,خطاب توصية,reference letter,de aanbevelingsbrief,rekommendationsbrevet,das Empfehlungsschreiben
 2,job_advert,noun,de,vacature,vacatures,إعلان وظيفة,job advert,de vacature,platsannonsen,die Stellenanzeige
-2,part_time_job,noun,de,deeltijdbaan,deeltijdbanen,شغل جزء من الوقت,part-time job,de deeltijdbaan,deltidsjobbet,die Teilzeitstelle
 2,full_time_job,noun,de,fulltimebaan,fulltimebanen,شغل كامل الوقت,full-time job,de fulltimebaan,heltidsjobbet,die Vollzeitstelle
 2,supervisor,noun,de,leidinggevende,leidinggevenden,مشرف,supervisor,de leidinggevende,chefen,der Vorgesetzte
-2,agenda,noun,de,agenda,agenda's,جدول أعمال,agenda,de agenda,dagordningen,die Tagesordnung
-2,minute_taking,noun,de,notulen,,محضر اجتماع,minutes,de notulen,protokollet,das Protokoll
-2,performance,noun,de,prestatie,prestaties,أداء,performance,de voorstelling,föreställningen,die Aufführung
 2,strike_n,noun,de,staking,stakingen,إضراب,strike,de staking,strejken,der Streik
 2,holiday_entitlement,noun,de,vakantiedagen,,رصيد الإجازات,holiday entitlement,de vakantiedagen,semesterdagarna,der Urlaubsanspruch
 2,maternity_leave,noun,het,ouderschapsverlof,,إجازة وضع,parental leave,het ouderschapsverlof,föräldraledigheten,die Elternzeit
 2,workplace,noun,de,werkplek,werkplekken,مكان العمل,workplace,de werkplek,arbetsplatsen,der Arbeitsplatz
-2,negotiation_opinion,noun,de,discussie,discussies,مناقشة,discussion,de discussie,diskussionen,die Diskussion
-2,agreement_partial,noun,de,consensus,,توافق,consensus,de consensus,konsensus,der Konsens
-2,emphasis,noun,de,nadruk,,تأكيد,emphasis,de nadruk,betoningen,die Betonung
-2,clarity,noun,de,duidelijkheid,,وضوح,clarity,de duidelijkheid,tydligheten,die Klarheit
-2,persuasion,noun,de,overtuiging,overtuigingen,إقناع,persuasion,de overtuiging,övertygelsen,die Überzeugung
-2,nuance,noun,de,nuance,nuances,فرق دقيق,nuance,de nuance,nyansen,die Nuance
-2,position_n,noun,de,positie,posities,موقف,position,de positie,positionen,die Position
-2,uncertainty,noun,de,onzekerheid,,عدم يقين,uncertainty,de onzekerheid,osäkerheten,die Unsicherheit
-2,approach_n,noun,de,aanpak,aanpakken,نهج,approach,de aanpak,angreppssättet,die Herangehensweise
-2,tendency2,noun,de,trend,trends,اتجاه عام,trend,de trend,trenden,der Trend
-2,outcome,noun,de,uitkomst,uitkomsten,محصلة,outcome,de uitkomst,utfallet,das Resultat
-2,factor,noun,de,factor,factoren,عامل,factor,de factor,faktorn,der Faktor
-2,implication,noun,de,implicatie,implicaties,تبعات,implication,de implicatie,implikationen,die Implikation
-2,framework,noun,het,kader,kaders,إطار,framework,het kader,ramverket,der Rahmen
-2,criterion,noun,het,criterium,criteria,معيار,criterion,het criterium,kriteriet,das Kriterium
-2,phenomenon,noun,het,verschijnsel,verschijnselen,ظاهرة,phenomenon,het verschijnsel,fenomenet,das Phänomen
-2,scenario,noun,het,scenario,scenario's,سيناريو,scenario,het scenario,scenariot,das Szenario
-2,proportion,noun,het,aandeel,aandelen,نسبة,proportion,het aandeel,andelen,der Anteil
-2,average_n,noun,het,gemiddelde,gemiddelden,متوسط,average,het gemiddelde,genomsnittet,der Durchschnitt
-2,percentage,noun,het,percentage,percentages,نسبة مئوية,percentage,het percentage,procentandelen,der Prozentsatz
-2,perception,noun,de,waarneming,waarnemingen,إدراك,perception,de waarneming,uppfattningen,die Wahrnehmung
-2,commitment,noun,de,toezegging,toezeggingen,التزام,commitment,de toezegging,åtagandet,die Verpflichtung
-2,initiative,noun,het,initiatief,initiatieven,مبادرة,initiative,het initiatief,initiativet,die Initiative
-2,reputation,noun,de,reputatie,,سمعة,reputation,de reputatie,ryktet,der Ruf
-2,recognition,noun,de,erkenning,,تقدير,recognition,de erkenning,erkännandet,die Anerkennung
-2,satisfaction,noun,de,tevredenheid,,رضا,satisfaction,de tevredenheid,nöjdheten,die Zufriedenheit
-2,frustration,noun,de,frustratie,,إحباط,frustration,de frustratie,frustrationen,die Frustration
-2,concept_n,noun,het,begrip,begrippen,مفهوم,concept,het begrip,begreppet,der Begriff
-2,definition,noun,de,definitie,definities,تعريف,definition,de definitie,definitionen,die Definition
-2,counterargument,noun,het,tegenargument,tegenargumenten,حجة مضادة,counterargument,het tegenargument,motargumentet,das Gegenargument
-2,illustration,noun,de,toelichting,toelichtingen,توضيح,illustration,de toelichting,illustrationen,die Veranschaulichung
-2,benchmark,noun,de,maatstaf,maatstaven,مرجع قياس,benchmark,de maatstaf,riktmärket,der Vergleichswert
-2,attempt,noun,de,poging,pogingen,محاولة,attempt,de poging,försöket,der Versuch
-2,difficulty,noun,de,moeilijkheid,moeilijkheden,صعوبة,difficulty,de moeilijkheid,svårigheten,die Schwierigkeit
-2,weakness,noun,de,zwakte,zwaktes,نقطة ضعف,weakness,de zwakte,svagheten,die Schwäche
-2,strength,noun,de,sterkte,sterktes,نقطة قوة,strength,de sterkte,styrkan,die Stärke
-2,possibility,noun,de,mogelijkheid,mogelijkheden,إمكانية,possibility,de mogelijkheid,möjligheten,die Möglichkeit
-2,necessity,noun,de,noodzaak,,ضرورة,necessity,de noodzaak,nödvändigheten,die Notwendigkeit
-2,improvement,noun,de,verbetering,verbeteringen,تحسين,improvement,de verbetering,förbättringen,die Verbesserung
-2,transition,noun,de,overgang,overgangen,انتقال,transition,de overgang,övergången,der Übergang
-2,adjustment,noun,de,aanpassing,aanpassingen,تعديل,adjustment,de aanpassing,anpassningen,die Anpassung
+2,review_n,noun,de,recensie,recensies,نقد,review,de recensie,recensionen,die Kritik
+2,recruitment,noun,de,werving,,استقطاب موظفين,recruitment,de werving,rekryteringen,die Personalbeschaffung
+2,redundancy,noun,het,ontslag om bedrijfsredenen,,تسريح,redundancy,het ontslag om bedrijfsredenen,arbetsbristen,die Personalreduzierung
+2,cover_letter,noun,de,sollicitatiebrief,sollicitatiebrieven,خطاب تقديم,cover letter,de sollicitatiebrief,personliga brevet,das Anschreiben
+2,apprentice,noun,de,stagiair,stagiairs,متدرب مهني,apprentice,de stagiair,lärlingen,der Auszubildende
+2,equipment,noun,de,uitrusting,,معدات,equipment,de uitrusting,utrustningen,die Ausrüstung
+2,flexible_b1,adjective,,flexibel,,مرن,flexible,flexibel,flexibel,flexibel
+2,efficiency_work,noun,de,productiviteit,,إنتاجية,productivity,de productiviteit,produktiviteten,die Produktivität
+2,wage_gap,noun,de,loonkloof,,فجوة الأجور,pay gap,de loonkloof,lönegapet,die Lohnlücke
+2,retirement,noun,het,pensioen,,تقاعد,retirement,het pensioen,pensioneringen,der Ruhestand
+2,seniority,noun,de,anciënniteit,,أقدمية,seniority,de anciënniteit,anställningstiden,das Dienstalter
+2,turnover,noun,het,personeelsverloop,,دوران الموظفين,staff turnover,het personeelsverloop,personalomsättningen,die Personalfluktuation
+2,retention,noun,het,behoud van personeel,,الاحتفاظ بالموظفين,retention,het behoud van personeel,personalbehållet,die Mitarbeiterbindung
+2,promotion_path,noun,het,loopbaantraject,,مسار وظيفي,career path,het loopbaantraject,karriärvägen,die Laufbahn
+2,job_rotation,noun,het,dienstrooster,,جدول ورديات,shift plan,het dienstrooster,skiftschemat,der Schichtplan
+2,mentor,noun,de,mentor,mentoren,مرشد مهني,mentor,de mentor,mentorn,der Mentor
+2,coaching,noun,de,coaching,,تدريب فردي,coaching,de coaching,coachningen,das Coaching
+2,workshop_n,noun,de,workshop,workshops,ورشة عمل,workshop,de workshop,workshoppen,der Workshop
+2,temp_work,noun,het,uitzendwerk,,عمل مؤقت,temporary work,het uitzendwerk,bemanningsarbetet,die Zeitarbeit
+2,shift_work,noun,het,ploegendienst,,عمل بالورديات,shift work,het ploegendienst,skiftarbetet,die Schichtarbeit
+2,redundancy_pay,noun,de,ontslagvergoeding,,تعويض إنهاء خدمة,severance pay,de ontslagvergoeding,avgångsvederlaget,die Abfindung
+2,workload_study,noun,de,studiedruk,,عبء الدراسة,study load,de studiedruk,studiebördan,die Arbeitsbelastung im Studium
+2,qualification_level,noun,het,niveau,niveaus,مستوى,level,het niveau,nivån,das Niveau
+3,flatmate,noun,de,huisgenoot,huisgenoten,شريك في السكن,flatmate,de huisgenoot,en rumskamrat,der Mitbewohner
 3,rule,noun,de,regel,regels,قاعدة,rule,de regel,en regel,die Regel
 3,share,verb,,delen,,يشارك، يقسم,to share,delen,dela,teilen
-3,respect,verb,,respecteren,,يحترم,to respect,respecteren,respektera,respektieren
 3,complain,verb,,klagen,,يشتكي,to complain,klagen,klaga,sich beschweren
 3,conflict,noun,het,conflict,conflicten,خلاف,conflict,het conflict,en konflikt,der Konflikt
 3,let,verb,,laten,,يخلّي,"to let, to have (something done)",laten,låta,lassen
 3,house_rule,noun,het,huisreglement,huisreglementen,قاعدة في الشقة,house rule,het huisreglement,ordningsregeln,die Hausordnung
 3,tidy,adjective,,netjes,,مرتب,tidy,netjes,städad,ordentlich
-3,rent_share,noun,het,deel van de huur,,نصيب الإيجار,share of the rent,het deel van de huur,hyresandelen,der Mietanteil
-3,internet_contract,noun,het,internetcontract,,عقد إنترنت,internet contract,het internetcontract,internetavtalet,der Internetvertrag
 3,chore,noun,het,huishoudelijk werk,,شغل البيت,chore,het huishoudelijk werk,hushållssysslan,die Hausarbeit
 3,argue_flat,verb,,ruziemaken over,,يتخانق على,to argue about,ruziemaken over,gräla om,sich streiten über
-3,tolerance,noun,de,tolerantie,,تسامح,tolerance,de tolerantie,toleransen,die Toleranz
 3,guest_visit,noun,het,bezoek,bezoeken,زائر,visitor,het bezoek,besöket,der Besuch
 3,quiet_hours,noun,de,stille uren,,ساعات الهدوء,quiet hours,de stille uren,tysta timmarna,die Ruhezeiten
 3,repair_request,noun,de,reparatieaanvraag,,طلب إصلاح,repair request,de reparatieaanvraag,reparationsanmälan,die Reparaturmeldung
 3,sublet,verb,,onderverhuren,,يؤجر من الباطن,to sublet,onderverhuren,hyra ut i andra hand,untervermieten
-3,heating_bill,noun,de,verwarmingsrekening,,فاتورة تدفئة,heating bill,de verwarmingsrekening,värmekostnaden,die Heizkostenrechnung
-3,waste_separation,noun,de,afvalscheiding,,فصل الزبالة,waste separation,de afvalscheiding,avfallssorteringen,die Mülltrennung
 3,household,noun,het,huishouden,huishoudens,بيت وأسرة,household,het huishouden,hushållet,der Haushalt
 3,responsibility_share,noun,de,gedeelde verantwoordelijkheid,,مسؤولية مشتركة,shared responsibility,de gedeelde verantwoordelijkheid,det gemensamma ansvaret,die gemeinsame Verantwortung
 3,neighbourly_help,noun,de,burenhulp,,مساعدة الجيران,help from neighbours,de burenhulp,grannhjälpen,die Nachbarschaftshilfe
@@ -137,20 +127,24 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 3,bin_day,noun,de,ophaaldag van het afval,,يوم الزبالة,bin day,de ophaaldag van het afval,sophämtningsdagen,der Müllabfuhrtag
 3,balcony_use,noun,het,gebruik van het balkon,,استخدام البلكونة,balcony use,het gebruik van het balkon,balkonganvändningen,die Balkonnutzung
 3,noise_complaint,noun,de,geluidsoverlastklacht,,شكوى ضوضاء,noise complaint,de geluidsoverlastklacht,bullerstörningen,die Lärmbeschwerde
-3,rent_increase,noun,de,huurverhoging,huurverhogingen,زيادة الإيجار,rent increase,de huurverhoging,hyreshöjningen,die Mieterhöhung
 3,termination_notice,noun,de,opzegging van de huur,,إخطار إخلاء,notice to quit,de opzegging van de huur,uppsägningen av lägenheten,die Kündigung der Wohnung
 3,inventory,noun,de,inspectielijst,,جرد,inventory,de inspectielijst,besiktningsprotokollet,das Übergabeprotokoll
-3,damage_report,noun,de,schademelding,,تقرير ضرر,damage report,de schademelding,skaderapporten,die Schadensmeldung
 3,co_tenant,noun,de,medehuurder,medehuurders,ساكن معاك,co-tenant,de medehuurder,medhyresgästen,der Mitmieter
 3,shared_cost,noun,de,gedeelde kosten,,تكلفة مشتركة,shared cost,de gedeelde kosten,den delade kostnaden,die gemeinsamen Kosten
 3,clean_schedule,noun,het,schoonmaakschema,,جدول تنظيف,cleaning rota,het schoonmaakschema,städschemat,der Putzplan
 3,visitor_rule,noun,de,bezoekregel,,قاعدة الزوار,visitor rule,de bezoekregel,besöksregeln,die Besuchsregel
 3,conflict_mediate,verb,,bemiddelen,,يتوسط,to mediate,bemiddelen,medla,vermitteln
 3,neighbourly,adjective,,attent,,مراعي,considerate,attent,hänsynsfull,rücksichtsvoll
-3,consideration,noun,de,consideratie,,مراعاة,consideration,de consideratie,hänsynen,die Rücksicht
 3,room_size,noun,de,kamergrootte,,مساحة الأوضة,room size,de kamergrootte,rumsstorleken,die Zimmergröße
+3,volunteer_cleanup,noun,de,opruimdag,,يوم تنظيف,clean-up day,de opruimdag,städdagen,der Aufräumtag
+3,rent_control,noun,de,huurprijsbeheersing,,تحديد الإيجار,rent control,de huurprijsbeheersing,hyresregleringen,die Mietpreisbremse
+3,complain_city,verb,,bij de gemeente klagen,,يشتكي للمجلس,to complain to the council,bij de gemeente klagen,klaga hos kommunen,sich beim Rat beschweren
+4,rent_share,noun,het,deel van de huur,,نصيب الإيجار,share of the rent,het deel van de huur,hyresandelen,der Mietanteil
+4,heating_bill,noun,de,verwarmingsrekening,,فاتورة تدفئة,heating bill,de verwarmingsrekening,värmekostnaden,die Heizkostenrechnung
+4,rent_increase,noun,de,huurverhoging,huurverhogingen,زيادة الإيجار,rent increase,de huurverhoging,hyreshöjningen,die Mieterhöhung
 4,spend,verb,,uitgeven,,يصرف,to spend (money),uitgeven,lägga ut,ausgeben
 4,account,noun,de,rekening,rekeningen,حساب بنكي,bank account,de rekening,ett bankkonto,das Konto
+4,debt,noun,de,schuld,schulden,دين,debt,de schuld,en skuld,die Schulden
 4,exchange,verb,,ruilen,,يبدّل، يرجّع,to exchange (goods),ruilen,byta,umtauschen
 4,expensive_b1,adjective,,waardevol,,قيّم، غالي,"costly, valuable",waardevol,värdefull,wertvoll
 4,budget,noun,het,budget,budgetten,ميزانية,budget,het budget,budgeten,der Haushaltsplan
@@ -195,7 +189,12 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 4,debit_card,noun,de,pinpas,pinpassen,كارت خصم,debit card,de pinpas,betalkortet,die EC-Karte
 4,transfer_fee,noun,de,overschrijvingskosten,,رسم تحويل,transfer fee,de overschrijvingskosten,överföringsavgiften,die Überweisungsgebühr
 4,financial_plan,noun,het,financiële plan,,خطة مالية,financial plan,het financiële plan,den ekonomiska planen,der Finanzplan
-4,emergency_fund,noun,het,reservepotje,,احتياطي طوارئ,emergency fund,het reservepotje,bufferten,die Rücklage
+4,mortgage,noun,de,hypotheek,hypotheken,رهن عقاري,mortgage,de hypotheek,bolånet,die Hypothek
+4,local_tax,noun,de,gemeentebelasting,,ضريبة محلية,local tax,de gemeentebelasting,kommunalskatten,die Gemeindesteuer
+4,glossary,noun,de,woordenlijst,woordenlijsten,قائمة مصطلحات,glossary,de woordenlijst,ordlistan,das Glossar
+4,cultural_exchange,noun,de,culturele uitwisseling,,تبادل ثقافي,cultural exchange,de culturele uitwisseling,kulturutbytet,der Kulturaustausch
+5,waste_separation,noun,de,afvalscheiding,,فصل الزبالة,waste separation,de afvalscheiding,avfallssorteringen,die Mülltrennung
+5,damage_report,noun,de,schademelding,,تقرير ضرر,damage report,de schademelding,skaderapporten,die Schadensmeldung
 5,environment,noun,het,milieu,,البيئة,environment,het milieu,en miljö,die Umwelt
 5,nature,noun,de,natuur,,الطبيعة,nature,de natuur,en natur,die Natur
 5,climate,noun,het,klimaat,,المناخ,climate,het klimaat,ett klimat,das Klima
@@ -203,36 +202,21 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 5,recycle,verb,,recyclen,,يعيد التدوير,to recycle,recyclen,återvinna,recyceln
 5,tree,noun,de,boom,bomen,شجرة,tree,de boom,ett träd,der Baum
 5,waste_v,verb,,verspillen,,يهدر,to waste,verspillen,slösa,verschwenden
-5,future,noun,de,toekomst,,المستقبل,future,de toekomst,en framtid,die Zukunft
 5,renewable,adjective,,hernieuwbaar,,متجدد,renewable,hernieuwbaar,förnybar,erneuerbar
 5,solar_panel,noun,het,zonnepaneel,zonnepanelen,خلايا شمسية,solar panel,het zonnepaneel,solpanelen,die Solaranlage
+5,wind_turbine,noun,de,windturbine,windturbines,توربينة هواء,wind turbine,de windturbine,vindkraftverket,das Windrad
 5,species,noun,de,soort,soorten,أنواع,species,de soort,arten,die Art
 5,plastic_waste,noun,het,plastic afval,,مخلفات بلاستيك,plastic waste,het plastic afval,plastavfallet,der Plastikmüll
 5,footprint,noun,de,ecologische voetafdruk,,أثر كربوني,carbon footprint,de ecologische voetafdruk,ekologiska fotavtrycket,der ökologische Fußabdruck
-5,awareness,noun,het,bewustzijn,,وعي,awareness,het bewustzijn,medvetenheten,das Bewusstsein
-5,campaign,noun,de,campagne,campagnes,حملة,campaign,de campagne,kampanjen,die Kampagne
-5,protest,noun,het,protest,protesten,احتجاج,protest,het protest,protesten,der Protest
-5,petition,noun,de,petitie,petities,عريضة,petition,de petitie,namninsamlingen,die Petition
-5,editor,noun,de,redacteur,redacteuren,محرر,editor,de redacteur,redaktören,der Redakteur
-5,broadcast,verb,,uitzenden,,يبث,to broadcast,de uitzending,sändningen,die Sendung
-5,fake_news,noun,het,nepnieuws,,أخبار مزيفة,fake news,het nepnieuws,falska nyheter,die Falschnachricht
-5,censorship,noun,de,censuur,,رقابة,censorship,de censuur,censuren,die Zensur
-5,press_freedom,noun,de,persvrijheid,,حرية الصحافة,press freedom,de persvrijheid,pressfriheten,die Pressefreiheit
-5,biased,adjective,,eenzijdig,,متحيز,biased,eenzijdig,partisk,einseitig
-5,statistics,noun,de,statistiek,,إحصاءات,statistics,de statistiek,statistiken,die Statistik
-5,survey,noun,de,enquête,enquêtes,استبيان,survey,de enquête,undersökningen,die Umfrage
 5,green_area,noun,de,groenvoorziening,,مساحة خضراء,green space,de groenvoorziening,grönområdet,die Grünfläche
 5,air_quality,noun,de,luchtkwaliteit,,جودة الهواء,air quality,de luchtkwaliteit,luftkvaliteten,die Luftqualität
 5,compost,noun,de,compost,,سماد,compost,de compost,komposten,der Kompost
 5,water_shortage,noun,het,watertekort,,نقص مياه,water shortage,het watertekort,vattenbristen,die Wasserknappheit
-5,deforestation,noun,de,ontbossing,,إزالة الغابات,deforestation,de ontbossing,avskogningen,die Abholzung
-5,temperature_rise,noun,de,temperatuurstijging,,ارتفاع الحرارة,temperature rise,de opwarming,uppvärmningen,die Erwärmung
+5,temperature_rise,noun,de,temperatuurstijging,,ارتفاع الحرارة,temperature rise,de temperatuurstijging,temperaturökningen,der Temperaturanstieg
 5,extreme_weather,noun,het,extreme weer,,طقس متطرف,extreme weather,het extreme weer,extremvädret,das Extremwetter
 5,insect,noun,het,insect,insecten,حشرة,insect,het insect,insekten,das Insekt
 5,behaviour_change,noun,de,gedragsverandering,,تغيير سلوك,change in behaviour,de gedragsverandering,beteendeförändringen,die Verhaltensänderung
 5,responsible,adjective,,verantwoordelijk,,مسؤول,responsible,verantwoordelijk,ansvarig,verantwortlich
-5,awareness_campaign,noun,de,bewustwordingscampagne,,حملة توعية,awareness campaign,de bewustwordingscampagne,informationskampanjen,die Aufklärungskampagne
-5,volunteer_cleanup,noun,de,opruimdag,,يوم تنظيف,clean-up day,de opruimdag,städdagen,der Aufräumtag
 5,reusable,adjective,,herbruikbaar,,قابل لإعادة الاستخدام,reusable,herbruikbaar,återanvändbar,wiederverwendbar
 5,packaging,noun,de,verpakking,verpakkingen,تغليف,packaging,de verpakking,förpackningen,die Verpackung
 5,local_produce,noun,,streekproducten,,منتجات محلية,local produce,streekproducten,lokalproducerat,regionale Produkte
@@ -242,21 +226,43 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 5,solar_park,noun,het,zonnepark,,محطة طاقة شمسية,solar farm,het zonnepark,solcellsparken,der Solarpark
 5,wind_farm,noun,het,windpark,,مزرعة رياح,wind farm,het windpark,vindkraftsparken,der Windpark
 5,carbon_tax,noun,de,CO2-belasting,,ضريبة كربون,carbon tax,de CO2-belasting,koldioxidskatten,die CO2-Steuer
+5,carbon,noun,de,koolstof,,كربون,carbon,de koolstof,kolet,der Kohlenstoff
+5,energy_saving,noun,de,energiebesparing,,ترشيد الطاقة,energy saving,de energiebesparing,energibesparingen,die Energieeinsparung
+5,extinction,noun,het,uitsterven,,انقراض,extinction,het uitsterven,utrotningen,das Aussterben
+5,harvest_b1,noun,de,oogst,oogsten,حصاد,harvest,de oogst,skörden,die Ernte
+5,fertiliser,noun,de,kunstmest,,سماد,fertiliser,de kunstmest,gödseln,der Dünger
+5,pesticide,noun,het,bestrijdingsmiddel,,مبيد حشري,pesticide,het bestrijdingsmiddel,bekämpningsmedlet,das Pestizid
+5,greenhouse,noun,de,kas,kassen,صوبة,greenhouse,de kas,växthuset,das Gewächshaus
+5,environmental_impact,noun,de,milieubelasting,,أثر بيئي,environmental impact,de milieubelasting,miljöpåverkan,die Umweltbelastung
+5,increase_v,verb,,verhogen,,يزيد,to increase,verhogen,öka,erhöhen
+5,groundwater,noun,het,grondwater,,مياه جوفية,groundwater,het grondwater,grundvattnet,das Grundwasser
+5,erosion,noun,de,erosie,,تعرية,erosion,de erosie,erosionen,die Erosion
+5,insulation,noun,de,isolatie,,عزل حراري,insulation,de isolatie,isoleringen,die Dämmung
+5,renewable_energy,noun,de,hernieuwbare energie,,طاقة متجددة,renewables,de hernieuwbare energie,förnybar energi,die erneuerbaren Energien
+5,fossil_fuel,noun,de,fossiele brandstof,,وقود أحفوري,fossil fuel,de fossiele brandstof,det fossila bränslet,der fossile Brennstoff
+5,biodiversity,noun,de,biodiversiteit,,تنوع بيولوجي,biodiversity,de biodiversiteit,den biologiska mångfalden,die Artenvielfalt
+5,habitat,noun,het,leefgebied,leefgebieden,موطن طبيعي,habitat,het leefgebied,livsmiljön,der Lebensraum
+5,recycling_rate,noun,het,recyclingpercentage,,نسبة إعادة التدوير,recycling rate,het recyclingpercentage,återvinningsgraden,die Recyclingquote
+5,landfill,noun,de,stortplaats,stortplaatsen,مقلب قمامة,landfill,de stortplaats,soptippen,die Deponie
+5,power_grid,noun,het,stroomnet,stroomnetten,شبكة كهرباء,power grid,het stroomnet,elnätet,das Stromnetz
+5,blackout,noun,de,stroomstoring,stroomstoringen,انقطاع كهرباء,blackout,de stroomstoring,strömavbrottet,der Stromausfall
+5,renovation,noun,de,renovatie,renovaties,تجديد,renovation,de renovatie,renoveringen,die Sanierung
+5,retrofit,noun,de,verduurzaming,,تحديث المباني,retrofitting,de verduurzaming,energieeffektiviseringen,die Gebäudesanierung
+5,hydro_power,noun,de,waterkracht,,طاقة مائية,hydropower,de waterkracht,vattenkraften,die Wasserkraft
+5,energy_mix,noun,de,energiemix,,مزيج الطاقة,energy mix,de energiemix,energimixen,der Energiemix
+5,carbon_offset,noun,de,CO2-compensatie,,تعويض كربوني,carbon offset,de CO2-compensatie,klimatkompensationen,die CO2-Kompensation
+5,compost_bin,noun,de,compostbak,compostbakken,صندوق سماد,compost bin,de compostbak,kompostbehållaren,der Kompostbehälter
+5,digital_footprint,noun,de,digitale voetafdruk,,أثر رقمي,digital footprint,de digitale voetafdruk,det digitala fotavtrycket,der digitale Fußabdruck
+6,editor,noun,de,redacteur,redacteuren,محرر,editor,de redacteur,redaktören,der Redakteur
+6,broadcast,verb,,uitzenden,,يبث,to broadcast,uitzenden,sända,senden
+6,fake_news,noun,het,nepnieuws,,أخبار مزيفة,fake news,het nepnieuws,falska nyheter,die Falschnachricht
+6,censorship,noun,de,censuur,,رقابة,censorship,de censuur,censuren,die Zensur
+6,press_freedom,noun,de,persvrijheid,,حرية الصحافة,press freedom,de persvrijheid,pressfriheten,die Pressefreiheit
+6,biased,adjective,,eenzijdig,,متحيز,biased,eenzijdig,partisk,einseitig
+6,statistics,noun,de,statistiek,,إحصاءات,statistics,de statistiek,statistiken,die Statistik
+6,survey,noun,de,enquête,enquêtes,استبيان,survey,de enquête,undersökningen,die Umfrage
 6,news,noun,het,nieuws,,أخبار,news,het nieuws,nyheter,die Nachrichten
 6,article,noun,het,artikel,artikelen,مقالة,article,het artikel,en artikel,der Artikel
-6,opinion,noun,de,mening,meningen,رأي,opinion,de mening,en åsikt,die Meinung
-6,nevertheless,adverb,,toch,,ومع ذلك,nevertheless,toch,ändå,trotzdem
-6,diagnosis,noun,de,diagnose,diagnoses,تشخيص,diagnosis,de diagnose,diagnosen,die Diagnose
-6,vaccination,noun,de,vaccinatie,vaccinaties,تطعيم,vaccination,de vaccinatie,vaccineringen,die Impfung
-6,side_effect,noun,de,bijwerking,bijwerkingen,أثر جانبي,side effect,de bijwerking,biverkningen,die Nebenwirkung
-6,chronic,adjective,,chronisch,,مزمن,chronic,chronisch,kronisk,chronisch
-6,referral,noun,de,verwijzing,verwijzingen,تحويل طبي,referral,de verwijzing,remissen,die Überweisung
-6,addiction,noun,de,verslaving,verslavingen,إدمان,addiction,de verslaving,beroendet,die Sucht
-6,main_character,noun,de,hoofdpersoon,hoofdpersonen,الشخصية الرئيسية,main character,de hoofdpersoon,huvudpersonen,die Hauptfigur
-6,ticket_office,noun,de,kassa,kassa's,شباك تذاكر,ticket office,de kassa,biljettkassan,die Kasse
-6,gallery,noun,de,galerie,galeries,جاليري,gallery,de galerie,galleriet,die Galerie
-6,sculpture,noun,het,beeldhouwwerk,,تمثال,sculpture,het beeldhouwwerk,skulpturen,die Skulptur
-6,performance,noun,de,voorstelling,voorstellingen,أداء,performance,de voorstelling,föreställningen,die Aufführung
 6,column,noun,de,column,columns,عمود,column,de column,krönikan,die Kolumne
 6,interview_media,noun,het,interview,interviews,مقابلة,interview,het interview,intervjun,das Interview
 6,press_conference,noun,de,persconferentie,,مؤتمر صحفي,press conference,de persconferentie,presskonferensen,die Pressekonferenz
@@ -270,21 +276,18 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 6,rating,noun,de,kijkcijfer,,نسبة مشاهدة,viewer rating,de kijkcijfer,tittarsiffran,die Einschaltquote
 6,blog,noun,de,blog,blogs,بلوج,blog,de blog,bloggen,der Blog
 6,comment_section,noun,de,reactiesectie,,تعليقات,comments section,de reactiesectie,kommentarsfältet,der Kommentarbereich
+6,rumour,noun,het,gerucht,geruchten,شائعة,rumour,het gerucht,ryktet,das Gerücht
 6,quotation,noun,het,citaat,citaten,اقتباس,quotation,het citaat,citatet,das Zitat
 6,fact_check,noun,de,factcheck,,تدقيق معلومات,fact check,de factcheck,faktakontrollen,die Faktenprüfung
 6,misleading,adjective,,misleidend,,مضلل,misleading,misleidend,vilseledande,irreführend
 6,objectivity,noun,de,objectiviteit,,موضوعية,objectivity,de objectiviteit,objektiviteten,die Objektivität
 6,summarise,verb,,samenvatten,,يلخص,to summarise,samenvatten,sammanfatta,zusammenfassen
 6,coverage,noun,de,berichtgeving,,تغطية إعلامية,reporting,de berichtgeving,rapporteringen,die Berichterstattung
-6,broadcast,noun,de,uitzending,uitzendingen,بث,broadcast,de uitzending,sändningen,die Sendung
 6,claim_media,noun,de,beschuldiging,beschuldigingen,اتهام,allegation,de beschuldiging,anklagelsen,der Vorwurf
 6,retraction,noun,de,rectificatie,,تصحيح,correction,de rectificatie,rättelsen,die Richtigstellung
 6,headline_writer,noun,het,hoofdartikel,hoofdartikelen,افتتاحية,editorial,het hoofdartikel,ledaren,der Leitartikel
 6,target_group,noun,de,doelgroep,doelgroepen,جمهور مستهدف,target group,de doelgroep,målgruppen,die Zielgruppe
 6,transparency_media,noun,de,geloofwaardigheid,,مصداقية,credibility,de geloofwaardigheid,trovärdigheten,die Glaubwürdigkeit
-6,genre,noun,het,genre,genres,نوع فني,genre,het genre,genren,die Gattung
-6,satire,noun,de,satire,,ساخر,satire,de satire,satiren,die Satire
-6,parody,noun,de,parodie,parodieën,محاكاة ساخرة,parody,de parodie,parodin,die Parodie
 6,clickbait,noun,de,clickbait,,عنوان مضلل,clickbait,de clickbait,klickbetet,der Klickköder
 6,echo_chamber,noun,de,filterbubbel,,فقاعة معلوماتية,filter bubble,de filterbubbel,filterbubblan,die Filterblase
 6,framing,noun,de,framing,,تأطير,framing,de framing,inramningen,die Rahmung
@@ -295,12 +298,17 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 6,panel_discussion,noun,het,paneldiscussie,,حلقة نقاش,panel discussion,het paneldiscussie,paneldabatten,die Podiumsdiskussion
 6,live_broadcast,noun,de,live-uitzending,,بث مباشر,live broadcast,de live-uitzending,direktsändningen,die Live-Sendung
 6,weekly_newspaper,noun,de,weekkrant,weekkranten,جريدة أسبوعية,weekly paper,de weekkrant,veckotidningen,die Wochenzeitung
+6,newsletter,noun,de,nieuwsbrief,nieuwsbrieven,نشرة بريدية,newsletter,de nieuwsbrief,nyhetsbrevet,der Newsletter
+7,emergency_fund,noun,het,reservepotje,,احتياطي طوارئ,emergency fund,het reservepotje,bufferten,die Rücklage
+7,diagnosis,noun,de,diagnose,diagnoses,تشخيص,diagnosis,de diagnose,diagnosen,die Diagnose
+7,vaccination,noun,de,vaccinatie,vaccinaties,تطعيم,vaccination,de vaccinatie,vaccineringen,die Impfung
+7,side_effect,noun,de,bijwerking,bijwerkingen,أثر جانبي,side effect,de bijwerking,biverkningen,die Nebenwirkung
+7,chronic,adjective,,chronisch,,مزمن,chronic,chronisch,kronisk,chronisch
+7,referral,noun,de,verwijzing,verwijzingen,تحويل طبي,referral,de verwijzing,remissen,die Überweisung
+7,addiction,noun,de,verslaving,verslavingen,إدمان,addiction,de verslaving,beroendet,die Sucht
 7,patient,noun,de,patiënt,patiënten,مريض,patient,de patiënt,en patient,der Patient
 7,emergency,noun,het,noodgeval,noodgevallen,طوارئ,emergency,het noodgeval,en nödsituation,der Notfall
 7,nurse,noun,de,verpleegkundige,verpleegkundigen,ممرض,nurse,de verpleegkundige,en sjuksköterska,die Pflegekraft
-7,avoid,verb,,vermijden,,يتجنّب,to avoid,vermijden,undvika,vermeiden
-7,in_order_to,conjunction,,om ... te,,عشان (هدف),in order to,om ... te,för att,um ... zu
-7,so_that,conjunction,,zodat,,عشان (يحصل كذا),so that,zodat,så att,damit
 7,appointment_hospital,noun,de,ziekenhuisafspraak,,ميعاد في المستشفى,hospital appointment,de ziekenhuisafspraak,sjukhusbesöket,der Kliniktermin
 7,health_centre,noun,het,gezondheidscentrum,,مركز صحي,health centre,het gezondheidscentrum,vårdcentralen,das Gesundheitszentrum
 7,medical_record,noun,het,medisch dossier,,ملف طبي,medical record,het medisch dossier,journalen,die Krankenakte
@@ -331,14 +339,22 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 7,epidemic,noun,de,epidemie,epidemieën,وباء,epidemic,de epidemie,epidemin,die Epidemie
 7,hygiene,noun,de,hygiëne,,نظافة,hygiene,de hygiëne,hygienen,die Hygiene
 7,supplement_n,noun,het,supplement,supplementen,مكمل غذائي,supplement,het supplement,kosttillskottet,das Nahrungsergänzungsmittel
+8,part_time_job,noun,de,deeltijdbaan,deeltijdbanen,شغل جزء من الوقت,part-time job,de deeltijdbaan,deltidsjobbet,die Teilzeitstelle
+8,performance,noun,de,prestatie,prestaties,أداء,performance,de prestatie,prestationen,die Leistung
+8,agreement_partial,noun,de,consensus,,توافق,consensus,de consensus,konsensus,der Konsens
+8,main_character,noun,de,hoofdpersoon,hoofdpersonen,الشخصية الرئيسية,main character,de hoofdpersoon,huvudpersonen,die Hauptfigur
+8,gallery,noun,de,galerie,galeries,جاليري,gallery,de galerie,galleriet,die Galerie
+8,sculpture,noun,het,beeldhouwwerk,,تمثال,sculpture,het beeldhouwwerk,skulpturen,die Skulptur
+8,genre,noun,het,genre,genres,نوع فني,genre,het genre,genren,die Gattung
+8,satire,noun,de,satire,,ساخر,satire,de satire,satiren,die Satire
+8,parody,noun,de,parodie,parodieën,محاكاة ساخرة,parody,de parodie,parodin,die Parodie
 8,art,noun,de,kunst,,فن,art,de kunst,en konst,die Kunst
 8,painting,noun,de,schilderij-tentoonstelling,,لوحة,painting (picture),de schilderij-tentoonstelling,en målning,das Gemälde
 8,artist,noun,de,kunstenaar,kunstenaars,فنان,artist,de kunstenaar,en konstnär,der Künstler
-8,after_conj,conjunction,,nadat,,بعد ما,after (doing),nadat,efter att,nachdem
-8,before_conj,conjunction,,voordat,,قبل ما,before (doing),voordat,innan,bevor
 8,poet,noun,de,dichter,dichters,شاعر,poet,de dichter,poeten,der Dichter
 8,chapter,noun,het,hoofdstuk,hoofdstukken,فصل في كتاب,chapter,het hoofdstuk,kapitlet,das Kapitel
 8,main_role,noun,de,hoofdrol,hoofdrollen,الدور الرئيسي,main role,de hoofdrol,huvudrollen,die Hauptrolle
+8,screenplay,noun,het,scenario,scenario's,سيناريو,screenplay,het scenario,manuset,das Drehbuch
 8,subtitle,noun,de,ondertitel,ondertitels,ترجمة فيلم,subtitle,de ondertitel,undertexten,der Untertitel
 8,soundtrack,noun,de,filmmuziek,,موسيقى الفيلم,soundtrack,de filmmuziek,filmmusiken,die Filmmusik
 8,biography,noun,de,biografie,biografieën,سيرة,biography,de biografie,biografin,die Biografie
@@ -362,7 +378,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 8,contemporary,adjective,,hedendaags,,معاصر,contemporary,hedendaags,samtida,zeitgenössisch
 8,anonymous,adjective,,anoniem,,مجهول,anonymous,anoniem,anonym,anonym
 8,original_adj,adjective,,origineel,,أصلي,original,origineel,originell,ursprünglich
-8,emotional,adjective,,emotioneel,,عاطفي,emotional,emotioneel,känslomässig,emotional
 8,climax,noun,het,hoogtepunt,hoogtepunten,ذروة,climax,het hoogtepunt,höjdpunkten,der Höhepunkt
 8,epilogue,noun,de,epiloog,epilogen,خاتمة,epilogue,de epiloog,epilogen,der Epilog
 8,sequel,noun,het,vervolg,vervolgen,جزء تالٍ,sequel,het vervolg,uppföljaren,die Fortsetzung
@@ -370,96 +385,127 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 8,anthology,noun,de,bloemlezing,bloemlezingen,مختارات,anthology,de bloemlezing,antologin,die Anthologie
 8,manuscript,noun,het,manuscript,manuscripten,مخطوطة,manuscript,het manuscript,manuskriptet,das Manuskript
 8,publisher,noun,de,uitgeverij,uitgeverijen,ناشر,publisher,de uitgeverij,förlaget,der Verlag
+8,festival_b1,noun,het,festival,festivals,مهرجان,festival,het festival,festivalen,das Festival
+8,tradition2,noun,het,volksfeest,volksfeesten,مهرجان شعبي,folk festival,het volksfeest,folkfesten,das Volksfest
+8,encounter,noun,de,ontmoeting,ontmoetingen,لقاء,encounter,de ontmoeting,mötet,die Begegnung
+9,deforestation,noun,de,ontbossing,,إزالة الغابات,deforestation,de ontbossing,avskogningen,die Abholzung
+9,ticket_office,noun,de,kassa,kassa's,شباك تذاكر,ticket office,de kassa,biljettkassan,die Kasse
+9,lane,noun,de,rijstrook,rijstroken,حارة مرور,lane,de rijstrook,körfältet,die Spur
+9,motorway,noun,de,snelweg,snelwegen,طريق سريع,motorway,de snelweg,motorvägen,die Autobahn
+9,pedestrian,noun,de,voetganger,voetgangers,ماشي,pedestrian,de voetganger,fotgängaren,der Fußgänger
+9,cyclist,noun,de,fietser,fietsers,راكب عجلة,cyclist,de fietser,cyklisten,der Radfahrer
+9,season_ticket,noun,de,abonnementkaart,,اشتراك مواصلات,season ticket,de abonnementkaart,periodkortet,die Monatskarte
+9,car_sharing,noun,de,autodelen,,مشاركة عربية,car sharing,de autodelen,bilpoolen,das Carsharing
+9,electric_car,noun,de,elektrische auto,,عربية كهربا,electric car,de elektrische auto,elbilen,das Elektroauto
+9,charging_station,noun,het,laadstation,laadstations,محطة شحن,charging station,het laadstation,laddstationen,die Ladestation
+9,congestion,noun,de,file,files,زحمة مرورية,congestion,de file,köbildningen,der Stau
+9,breakdown,noun,de,pech,,عطل,breakdown,de pech,motorstoppet,die Panne
 9,traffic,noun,het,verkeer,,مرور، زحمة,traffic,het verkeer,en trafik,der Verkehr
 9,connection,noun,de,verbinding,verbindingen,مواصلة,connection (transport),de verbinding,en förbindelse,die Verbindung
 9,public_transport,noun,het,openbaar vervoer,,مواصلات عامة,public transport,het openbaar vervoer,kollektivtrafik,die öffentlichen Verkehrsmittel
-9,because_of,preposition,,vanwege,,بسبب,because of,vanwege,på grund av,wegen
-9,instead_of,preposition,,in plaats van,,بدل,instead of,in plaats van,i stället för,statt
 9,pavement_wide,noun,het,voetpad,voetpaden,رصيف,footpath,het voetpad,gångbanan,der Gehweg
 9,roundabout,noun,de,rotonde,rotondes,ميدان,roundabout,de rotonde,rondellen,der Kreisverkehr
 9,speed_limit,noun,de,maximumsnelheid,,سرعة محددة,speed limit,de maximumsnelheid,hastighetsgränsen,die Geschwindigkeitsbegrenzung
-9,citizenship,noun,het,staatsburgerschap,,مواطنة,citizenship,het staatsburgerschap,medborgarskapet,die Staatsangehörigkeit
-9,housing_benefit,noun,de,huurtoeslag,,دعم سكن,housing benefit,de huurtoeslag,bostadsbidraget,das Wohngeld
-9,poverty,noun,de,armoede,,فقر,poverty,de armoede,fattigdomen,die Armut
-9,inequality,noun,de,ongelijkheid,,عدم مساواة,inequality,de ongelijkheid,ojämlikheten,die Ungleichheit
-9,migration,noun,de,migratie,,هجرة,migration,de migratie,migrationen,die Migration
-9,refugee_b1,noun,de,vluchteling,vluchtelingen,لاجئ,refugee,de vluchteling,flyktingen,der Flüchtling
-9,eviction,noun,de,huisuitzetting,,إخلاء,eviction,de huisuitzetting,vräkningen,die Wohnungskündigung
-9,bureaucracy,noun,de,bureaucratie,,بيروقراطية,bureaucracy,de bureaucratie,byråkratin,die Bürokratie
-9,demonstration_b1,noun,de,demonstratie,demonstraties,مظاهرة,demonstration,de demonstratie,demonstrationen,die Demonstration
-9,minority,noun,de,minderheid,,أقلية,minority,de minderheid,minoriteten,die Minderheit
-9,community_centre,noun,het,buurthuis,,مركز شباب,community centre,het buurthuis,medborgarhuset,das Bürgerhaus
-9,discrimination,noun,de,discriminatie,,تمييز,discrimination,de discriminatie,diskrimineringen,die Diskriminierung
-9,public_opinion,noun,de,publieke opinie,,رأي عام,public opinion,de publieke opinie,den allmänna opinionen,die öffentliche Meinung
-9,civic_duty,noun,de,burgerplicht,,واجب مدني,civic duty,de burgerplicht,medborgerliga plikten,die Bürgerpflicht
-9,entitlement,noun,het,recht,rechten,استحقاق,entitlement,het recht,rätten,der Anspruch
-9,solidarity,noun,de,solidariteit,,تضامن,solidarity,de solidariteit,solidariteten,die Solidarität
-9,inflation,noun,de,inflatie,,تضخم,inflation,de inflatie,inflationen,die Inflation
-9,recession,noun,de,recessie,recessies,كساد,recession,de recessie,lågkonjunkturen,die Rezession
-9,deficit,noun,het,tekort,tekorten,عجز,deficit,het tekort,underskottet,das Defizit
-9,surplus,noun,het,overschot,overschotten,فائض,surplus,het overschot,överskottet,der Überschuss
-9,recruitment,noun,de,werving,,استقطاب موظفين,recruitment,de werving,rekryteringen,die Personalbeschaffung
-9,stereotype,noun,het,stereotype,stereotypen,صورة نمطية,stereotype,het stereotype,stereotypen,das Klischee
-9,suspicion,noun,het,vermoeden,,ريبة,suspicion,het vermoeden,misstanken,der Verdacht
-9,loyalty,noun,de,loyaliteit,,ولاء,loyalty,de loyaliteit,lojaliteten,die Loyalität
-9,liability,noun,de,aansprakelijkheid,,مسؤولية قانونية,liability,de aansprakelijkheid,ansvaret,die Haftung
-9,mediation,noun,de,bemiddeling,,وساطة,mediation,de bemiddeling,medlingen,die Vermittlung
-9,controversy,noun,de,controverse,controverses,جدل,controversy,de controverse,kontroversen,die Kontroverse
-9,wealth,noun,de,welvaart,,ثروة,wealth,de welvaart,välståndet,der Wohlstand
-9,mortgage,noun,de,hypotheek,hypotheken,رهن عقاري,mortgage,de hypotheek,bolånet,die Hypothek
-9,revenue,noun,de,inkomsten,,إيرادات,revenue,de inkomsten,intäkterna,die Einnahmen
-9,funding,noun,de,financiering,,تمويل,funding,de financiering,finansieringen,die Finanzierung
-9,expenditure,noun,de,uitgaven,,إنفاق,expenditure,de uitgaven,utgifterna,die Ausgaben
-9,stability,noun,de,stabiliteit,,استقرار,stability,de stabiliteit,stabiliteten,die Stabilität
 9,mobility,noun,de,mobiliteit,,حركة وتنقل,mobility,de mobiliteit,rörligheten,die Mobilität
+9,cycle_lane,noun,het,fietspad,,حارة دراجات,cycle lane,het fietspad,cykelbanan,der Radweg
+9,accommodation,noun,de,accommodatie,accommodaties,سكن,accommodation,de accommodatie,boendet,die Unterkunft
+9,guided_tour,noun,de,rondleiding,rondleidingen,جولة بمرشد,guided tour,de rondleiding,rundturen,die Führung
+9,domestic,adjective,,binnenlands,,داخلي,domestic,binnenlands,inhemsk,inländisch
+9,refund_ticket,noun,de,terugbetaling,terugbetalingen,استرداد,refund,de terugbetaling,återbetalningen,die Erstattung
+9,explore,verb,,verkennen,,يستكشف,to explore,verkennen,utforska,erkunden
+9,pack_v,verb,,inpakken,,يحزم,to pack,inpakken,packa,packen
+9,delay_v,verb,,uitstellen,,يؤجل,to delay,uitstellen,skjuta upp,verschieben
+9,ticket_machine,noun,de,kaartautomaat,,ماكينة تذاكر,ticket machine,de kaartautomaat,biljettautomaten,der Fahrkartenautomat
+9,accommodation2,noun,het,pension,pensions,بيت ضيافة,guesthouse,het pension,pensionatet,die Pension
+9,booking_ref,noun,het,boekingsnummer,,رقم الحجز,booking reference,het boekingsnummer,bokningsnumret,die Buchungsnummer
+9,insurance_travel,noun,de,annuleringsverzekering,,تأمين إلغاء,cancellation insurance,de annuleringsverzekering,avbeställningsskyddet,die Reiserücktrittsversicherung
+9,scenery,noun,het,landschap,landschappen,منظر طبيعي,scenery,het landschap,landskapet,die Landschaft
+9,layover,noun,de,tussenstop,tussenstops,توقف بين رحلتين,layover,de tussenstop,mellanlandningen,der Zwischenstopp
+9,jet_lag,noun,de,jetlag,,إجهاد السفر,jet lag,de jetlag,jetlag,der Jetlag
+9,duty_free,noun,de,taxfreewinkel,,سوق حرة,duty-free shop,de taxfreewinkel,taxfreebutiken,der Duty-free-Shop
+9,homestay,noun,het,gastgezin,gastgezinnen,أسرة مضيفة,host family,het gastgezin,värdfamiljen,die Gastfamilie
+9,souvenir_shop,noun,de,souvenirwinkel,,محل هدايا,gift shop,de souvenirwinkel,souvenirbutiken,der Souvenirladen
+9,time_zone,noun,de,tijdzone,tijdzones,منطقة زمنية,time zone,de tijdzone,tidszonen,die Zeitzone
+9,peak_season,noun,het,hoogseizoen,,موسم الذروة,peak season,het hoogseizoen,högsäsongen,die Hochsaison
+9,off_season,noun,het,laagseizoen,,موسم هادي,off season,het laagseizoen,lågsäsongen,die Nebensaison
+9,itinerary_plan,noun,de,reisplanning,,خطة سفر,travel plan,de reisplanning,reseplaneringen,die Reiseplanung
+9,stopover,noun,de,tussenlanding,tussenlandingen,توقف,stopover,de tussenlanding,uppehållet,der Aufenthalt
+9,transfer_desk,noun,de,balie voor overstappen,,مكتب تحويل,transfer desk,de balie voor overstappen,transferdisken,der Transferschalter
+9,boarding,noun,het,boarden,,صعود الطائرة,boarding,het boarden,boardningen,das Boarding
+9,city_tour,noun,de,stadsrondrit,stadsrondritten,جولة في المدينة,city tour,de stadsrondrit,stadsrundturen,die Stadtrundfahrt
+9,hiking_trail,noun,het,wandelpad,wandelpaden,ممر مشي,hiking trail,het wandelpad,vandringsleden,der Wanderweg
+9,mountain_range,noun,het,gebergte,gebergten,سلسلة جبال,mountain range,het gebergte,bergskedjan,das Gebirge
+9,backpacker,noun,de,backpacker,backpackers,رحالة,backpacker,de backpacker,ryggsäcksresenären,der Rucksacktourist
+10,negotiation_opinion,noun,de,discussie,discussies,مناقشة,discussion,de discussie,diskussionen,die Diskussion
+10,tendency2,noun,de,trend,trends,اتجاه عام,trend,de trend,trenden,der Trend
+10,outcome,noun,de,uitkomst,uitkomsten,محصلة,outcome,de uitkomst,utfallet,das Resultat
+10,factor,noun,de,factor,factoren,عامل,factor,de factor,faktorn,der Faktor
+10,counterargument,noun,het,tegenargument,tegenargumenten,حجة مضادة,counterargument,het tegenargument,motargumentet,das Gegenargument
+10,awareness,noun,het,bewustzijn,,وعي,awareness,het bewustzijn,medvetenheten,das Bewusstsein
+10,campaign,noun,de,campagne,campagnes,حملة,campaign,de campagne,kampanjen,die Kampagne
+10,protest,noun,het,protest,protesten,احتجاج,protest,het protest,protesten,der Protest
+10,petition,noun,de,petitie,petities,عريضة,petition,de petitie,namninsamlingen,die Petition
+10,awareness_campaign,noun,de,bewustwordingscampagne,,حملة توعية,awareness campaign,de bewustwordingscampagne,informationskampanjen,die Aufklärungskampagne
+10,opinion,noun,de,mening,meningen,رأي,opinion,de mening,en åsikt,die Meinung
+10,mayor,noun,de,burgemeester,burgemeesters,محافظ,mayor,de burgemeester,borgmästaren,der Bürgermeister
+10,council,noun,de,gemeenteraad,gemeenteraden,مجلس محلي,council,de gemeenteraad,kommunfullmäktige,der Stadtrat
+10,public_space,noun,de,openbare ruimte,,مساحة عامة,public space,de openbare ruimte,den offentliga platsen,der öffentliche Raum
+10,infrastructure,noun,de,infrastructuur,,بنية تحتية,infrastructure,de infrastructuur,infrastrukturen,die Infrastruktur
+10,referendum,noun,het,referendum,referenda,استفتاء,referendum,het referendum,folkomröstningen,der Volksentscheid
+10,transparency,noun,de,transparantie,,شفافية,transparency,de transparantie,öppenheten,die Transparenz
+10,corruption,noun,de,corruptie,,فساد,corruption,de corruptie,korruptionen,die Korruption
+10,citizenship,noun,het,staatsburgerschap,,مواطنة,citizenship,het staatsburgerschap,medborgarskapet,die Staatsangehörigkeit
+10,housing_benefit,noun,de,huurtoeslag,,دعم سكن,housing benefit,de huurtoeslag,bostadsbidraget,das Wohngeld
+10,poverty,noun,de,armoede,,فقر,poverty,de armoede,fattigdomen,die Armut
+10,inequality,noun,de,ongelijkheid,,عدم مساواة,inequality,de ongelijkheid,ojämlikheten,die Ungleichheit
+10,migration,noun,de,migratie,,هجرة,migration,de migratie,migrationen,die Migration
+10,refugee_b1,noun,de,vluchteling,vluchtelingen,لاجئ,refugee,de vluchteling,flyktingen,der Flüchtling
+10,eviction,noun,de,huisuitzetting,,إخلاء,eviction,de huisuitzetting,vräkningen,die Wohnungskündigung
+10,bureaucracy,noun,de,bureaucratie,,بيروقراطية,bureaucracy,de bureaucratie,byråkratin,die Bürokratie
+10,demonstration_b1,noun,de,demonstratie,demonstraties,مظاهرة,demonstration,de demonstratie,demonstrationen,die Demonstration
+10,minority,noun,de,minderheid,,أقلية,minority,de minderheid,minoriteten,die Minderheit
+10,community_centre,noun,het,buurthuis,,مركز شباب,community centre,het buurthuis,medborgarhuset,das Bürgerhaus
+10,discrimination,noun,de,discriminatie,,تمييز,discrimination,de discriminatie,diskrimineringen,die Diskriminierung
+10,public_opinion,noun,de,publieke opinie,,رأي عام,public opinion,de publieke opinie,den allmänna opinionen,die öffentliche Meinung
+10,civic_duty,noun,de,burgerplicht,,واجب مدني,civic duty,de burgerplicht,medborgerliga plikten,die Bürgerpflicht
+10,entitlement,noun,het,recht,rechten,استحقاق,entitlement,het recht,rätten,der Anspruch
+10,solidarity,noun,de,solidariteit,,تضامن,solidarity,de solidariteit,solidariteten,die Solidarität
+10,inflation,noun,de,inflatie,,تضخم,inflation,de inflatie,inflationen,die Inflation
+10,recession,noun,de,recessie,recessies,كساد,recession,de recessie,lågkonjunkturen,die Rezession
+10,deficit,noun,het,tekort,tekorten,عجز,deficit,het tekort,underskottet,das Defizit
+10,surplus,noun,het,overschot,overschotten,فائض,surplus,het overschot,överskottet,der Überschuss
+10,stereotype,noun,het,stereotype,stereotypen,صورة نمطية,stereotype,het stereotype,stereotypen,das Klischee
+10,suspicion,noun,het,vermoeden,,ريبة,suspicion,het vermoeden,misstanken,der Verdacht
+10,loyalty,noun,de,loyaliteit,,ولاء,loyalty,de loyaliteit,lojaliteten,die Loyalität
+10,liability,noun,de,aansprakelijkheid,,مسؤولية قانونية,liability,de aansprakelijkheid,ansvaret,die Haftung
+10,mediation,noun,de,bemiddeling,,وساطة,mediation,de bemiddeling,medlingen,die Vermittlung
+10,controversy,noun,de,controverse,controverses,جدل,controversy,de controverse,kontroversen,die Kontroverse
+10,wealth,noun,de,welvaart,,ثروة,wealth,de welvaart,välståndet,der Wohlstand
+10,revenue,noun,de,inkomsten,,إيرادات,revenue,de inkomsten,intäkterna,die Einnahmen
+10,funding,noun,de,financiering,,تمويل,funding,de financiering,finansieringen,die Finanzierung
+10,expenditure,noun,de,uitgaven,,إنفاق,expenditure,de uitgaven,utgifterna,die Ausgaben
+10,stability,noun,de,stabiliteit,,استقرار,stability,de stabiliteit,stabiliteten,die Stabilität
 10,government,noun,de,regering,regeringen,حكومة,government,de regering,en regering,die Regierung
 10,election,noun,de,verkiezing,verkiezingen,انتخابات,election,de verkiezing,ett val,die Wahl
 10,vote,verb,,stemmen,,ينتخب، يصوّت,to vote,stemmen,rösta,wählen
 10,citizen,noun,de,burger,burgers,مواطن,citizen,de burger,en medborgare,der Bürger
 10,equal,adjective,,gelijk,,متساوي,equal,gelijk,lika,gleich
-10,the_more,conjunction,,hoe ... hoe,,كل ما ... كل ما,the more ... the more,hoe ... hoe,ju ... desto,je ... desto
 10,council_meeting,noun,de,raadsvergadering,,جلسة المجلس,council meeting,de raadsvergadering,kommunfullmäktigemötet,die Ratssitzung
-10,local_tax,noun,de,gemeentebelasting,,ضريبة محلية,local tax,de gemeentebelasting,kommunalskatten,die Gemeindesteuer
 10,grant,noun,de,subsidie,subsidies,منحة,grant,de subsidie,anslaget,der Zuschuss
-10,complain_city,verb,,bij de gemeente klagen,,يشتكي للمجلس,to complain to the council,bij de gemeente klagen,klaga hos kommunen,sich beim Rat beschweren
 10,promise_politics,noun,de,verkiezingsbelofte,,وعد انتخابي,election promise,de verkiezingsbelofte,vallöftet,das Wahlversprechen
 10,confidence,noun,het,vertrouwen,,ثقة,confidence,het vertrouwen,förtroendet,das Vertrauen
 10,sympathy,noun,het,medeleven,,تعاطف,sympathy,het medeleven,medkänslan,das Mitgefühl
-10,carbon,noun,de,koolstof,,كربون,carbon,de koolstof,kolet,der Kohlenstoff
-10,energy_saving,noun,de,energiebesparing,,ترشيد الطاقة,energy saving,de energiebesparing,energibesparingen,die Energieeinsparung
-10,extinction,noun,het,uitsterven,,انقراض,extinction,het uitsterven,utrotningen,das Aussterben
-10,harvest_b1,noun,de,oogst,oogsten,حصاد,harvest,de oogst,skörden,die Ernte
-10,fertiliser,noun,de,kunstmest,,سماد,fertiliser,de kunstmest,gödseln,der Dünger
-10,pesticide,noun,het,bestrijdingsmiddel,,مبيد حشري,pesticide,het bestrijdingsmiddel,bekämpningsmedlet,das Pestizid
-10,greenhouse,noun,de,kas,kassen,صوبة,greenhouse,de kas,växthuset,das Gewächshaus
-10,environmental_impact,noun,de,milieubelasting,,أثر بيئي,environmental impact,de milieubelasting,miljöpåverkan,die Umweltbelastung
 10,measure_env,noun,de,maatregel,maatregelen,إجراء,measure,de maatregel,åtgärden,die Maßnahme
-10,increase_v,verb,,verhogen,,يزيد,to increase,verhogen,öka,erhöhen
-10,groundwater,noun,het,grondwater,,مياه جوفية,groundwater,het grondwater,grundvattnet,das Grundwasser
-10,erosion,noun,de,erosie,,تعرية,erosion,de erosie,erosionen,die Erosion
-10,cycle_lane,noun,het,fietspad,,حارة دراجات,cycle lane,het fietspad,cykelbanan,der Radweg
 10,increase_n,noun,de,toename,,زيادة,increase,de toename,ökningen,die Zunahme
 10,decrease_n,noun,de,afname,,نقصان,decrease,de afname,minskningen,die Abnahme
 10,decline_n,noun,de,teruggang,,تراجع,decline,de teruggang,nedgången,der Rückgang
 10,measurement,noun,de,meting,metingen,قياس,measurement,de meting,mätningen,die Messung
 10,threshold,noun,de,grenswaarde,grenswaarden,حد أدنى,threshold,de grenswaarde,gränsvärdet,der Grenzwert
-10,insulation,noun,de,isolatie,,عزل حراري,insulation,de isolatie,isoleringen,die Dämmung
-10,renewable_energy,noun,de,hernieuwbare energie,,طاقة متجددة,renewables,de hernieuwbare energie,förnybar energi,die erneuerbaren Energien
-10,fossil_fuel,noun,de,fossiele brandstof,,وقود أحفوري,fossil fuel,de fossiele brandstof,det fossila bränslet,der fossile Brennstoff
-10,biodiversity,noun,de,biodiversiteit,,تنوع بيولوجي,biodiversity,de biodiversiteit,den biologiska mångfalden,die Artenvielfalt
-10,habitat,noun,het,leefgebied,leefgebieden,موطن طبيعي,habitat,het leefgebied,livsmiljön,der Lebensraum
-10,recycling_rate,noun,het,recyclingpercentage,,نسبة إعادة التدوير,recycling rate,het recyclingpercentage,återvinningsgraden,die Recyclingquote
-10,landfill,noun,de,stortplaats,stortplaatsen,مقلب قمامة,landfill,de stortplaats,soptippen,die Deponie
-10,temperature_rise,noun,de,opwarming,,ارتفاع الحرارة,warming,de opwarming,uppvärmningen,die Erwärmung
 10,incentive,noun,de,stimulans,stimulansen,حافز,incentive,de stimulans,incitamentet,der Anreiz
-10,power_grid,noun,het,stroomnet,stroomnetten,شبكة كهرباء,power grid,het stroomnet,elnätet,das Stromnetz
-10,blackout,noun,de,stroomstoring,stroomstoringen,انقطاع كهرباء,blackout,de stroomstoring,strömavbrottet,der Stromausfall
-10,renovation,noun,de,renovatie,renovaties,تجديد,renovation,de renovatie,renoveringen,die Sanierung
-10,retrofit,noun,de,verduurzaming,,تحديث المباني,retrofitting,de verduurzaming,energieeffektiviseringen,die Gebäudesanierung
-10,hydro_power,noun,de,waterkracht,,طاقة مائية,hydropower,de waterkracht,vattenkraften,die Wasserkraft
-10,energy_mix,noun,de,energiemix,,مزيج الطاقة,energy mix,de energiemix,energimixen,der Energiemix
-10,carbon_offset,noun,de,CO2-compensatie,,تعويض كربوني,carbon offset,de CO2-compensatie,klimatkompensationen,die CO2-Kompensation
-10,compost_bin,noun,de,compostbak,compostbakken,صندوق سماد,compost bin,de compostbak,kompostbehållaren,der Kompostbehälter
+11,respect,verb,,respecteren,,يحترم,to respect,respecteren,respektera,respektieren
+11,tolerance,noun,de,tolerantie,,تسامح,tolerance,de tolerantie,toleransen,die Toleranz
+11,consideration,noun,de,consideratie,,مراعاة,consideration,de consideratie,hänsynen,die Rücksicht
+11,emotional,adjective,,emotioneel,,عاطفي,emotional,emotioneel,känslomässig,emotional
 11,feeling,noun,het,gevoel,gevoelens,إحساس,feeling,het gevoel,en känsla,das Gefühl
 11,angry,adjective,,boos,,متضايق، غضبان,angry,boos,arg,wütend
 11,jealous,adjective,,jaloers,,غيران,jealous,jaloers,svartsjuk,eifersüchtig
@@ -474,184 +520,145 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 11,hope_n,noun,de,hoop,,أمل,hope,de hoop,hoppet,die Hoffnung
 11,relief,noun,de,opluchting,,ارتياح,relief,de opluchting,lättnaden,die Erleichterung
 11,empathy,noun,het,inlevingsvermogen,,تعاطف,empathy,het inlevingsvermogen,empatin,die Empathie
-11,software,noun,de,software,,برمجيات,software,de software,programvaran,die Software
-11,hardware,noun,de,hardware,,أجهزة,hardware,de hardware,hårdvaran,die Hardware
-11,digital,adjective,,digitaal,,رقمي,digital,digitaal,digital,digital
-11,hacker,noun,de,hacker,hackers,هاكر,hacker,de hacker,hackaren,der Hacker
-11,security_online,noun,de,online veiligheid,,أمان أونلاين,online security,de online veiligheid,nätsäkerheten,die Sicherheit im Netz
-11,update_software,noun,de,update,updates,تحديث,update,de update,uppdateringen,die Aktualisierung
-11,staff_meeting,noun,de,teamvergadering,teamvergaderingen,اجتماع عمل,staff meeting,de teamvergadering,personalmötet,die Teambesprechung
-11,redundancy,noun,het,ontslag om bedrijfsredenen,,تسريح,redundancy,het ontslag om bedrijfsredenen,arbetsbristen,die Personalreduzierung
-11,workplace_agreement,noun,de,overeenkomst,overeenkomsten,اتفاق,agreement,de overeenkomst,överenskommelsen,die Vereinbarung
-11,cover_letter,noun,de,sollicitatiebrief,sollicitatiebrieven,خطاب تقديم,cover letter,de sollicitatiebrief,personliga brevet,das Anschreiben
-11,apprentice,noun,de,stagiair,stagiairs,متدرب مهني,apprentice,de stagiair,lärlingen,der Auszubildende
-11,equipment,noun,de,uitrusting,,معدات,equipment,de uitrusting,utrustningen,die Ausrüstung
-11,instruction_b1,noun,de,instructie,instructies,تعليمات,instruction,de instructie,instruktionen,die Anweisung
-11,flexible_b1,adjective,,flexibel,,مرن,flexible,flexibel,flexibel,flexibel
-11,efficiency_work,noun,de,productiviteit,,إنتاجية,productivity,de productiviteit,produktiviteten,die Produktivität
-11,wage_gap,noun,de,loonkloof,,فجوة الأجور,pay gap,de loonkloof,lönegapet,die Lohnlücke
-11,retirement,noun,het,pensioen,,تقاعد,retirement,het pensioen,pensioneringen,der Ruhestand
-11,seniority,noun,de,anciënniteit,,أقدمية,seniority,de anciënniteit,anställningstiden,das Dienstalter
-11,turnover,noun,het,personeelsverloop,,دوران الموظفين,staff turnover,het personeelsverloop,personalomsättningen,die Personalfluktuation
-11,retention,noun,het,behoud van personeel,,الاحتفاظ بالموظفين,retention,het behoud van personeel,personalbehållet,die Mitarbeiterbindung
-11,promotion_path,noun,het,loopbaantraject,,مسار وظيفي,career path,het loopbaantraject,karriärvägen,die Laufbahn
-11,job_rotation,noun,het,dienstrooster,,جدول ورديات,shift plan,het dienstrooster,skiftschemat,der Schichtplan
-11,settlement,noun,de,schikking,schikkingen,تسوية,settlement,de schikking,förlikningen,die Einigung
-11,delegation,noun,de,delegatie,,تفويض,delegation,de delegatie,delegeringen,die Delegation
-11,mentor,noun,de,mentor,mentoren,مرشد مهني,mentor,de mentor,mentorn,der Mentor
-11,coaching,noun,de,coaching,,تدريب فردي,coaching,de coaching,coachningen,das Coaching
-11,workshop_n,noun,de,workshop,workshops,ورشة عمل,workshop,de workshop,workshoppen,der Workshop
-11,temp_work,noun,het,uitzendwerk,,عمل مؤقت,temporary work,het uitzendwerk,bemanningsarbetet,die Zeitarbeit
-11,shift_work,noun,het,ploegendienst,,عمل بالورديات,shift work,het ploegendienst,skiftarbetet,die Schichtarbeit
-11,redundancy_pay,noun,de,ontslagvergoeding,,تعويض إنهاء خدمة,severance pay,de ontslagvergoeding,avgångsvederlaget,die Abfindung
+11,marriage,noun,het,huwelijk,huwelijken,جواز,marriage,het huwelijk,äktenskapet,die Ehe
+11,forgiveness,noun,de,vergeving,,مسامحة,forgiveness,de vergeving,förlåtelsen,die Vergebung
+11,affection,noun,de,genegenheid,,حنان,affection,de genegenheid,tillgivenheten,die Zuneigung
+11,heartbreak,noun,het,liefdesverdriet,,انكسار القلب,heartbreak,het liefdesverdriet,hjärtesorgen,der Liebeskummer
+11,closeness,noun,de,nabijheid,,قرب,closeness,de nabijheid,närheten,die Nähe
+11,in_laws,noun,de,schoonouders,,أهل الزوج,in-laws,de schoonouders,svärföräldrarna,die Schwiegereltern
+11,upbringing,noun,de,opvoeding,,تربية,upbringing,de opvoeding,uppfostran,die Erziehung
+11,to_get_engaged,verb,,zich verloven,,يتخطب,to get engaged,zich verloven,förlova sig,sich verloben
+11,supportive,adjective,,ondersteunend,,داعم,supportive,ondersteunend,stöttande,unterstützend
+11,caring,adjective,,zorgzaam,,حنين,caring,zorgzaam,omtänksam,fürsorglich
+11,distant_adj,adjective,,afstandelijk,,بعيد,distant,afstandelijk,avståndstagande,distanziert
+11,jealousy_n,noun,de,afgunst,,حسد,envy,de afgunst,avundsjukan,der Neid
+12,citation,noun,de,bronvermelding,,مرجع,source reference,de bronvermelding,källhänvisningen,die Quellenangabe
+12,internet_contract,noun,het,internetcontract,,عقد إنترنت,internet contract,het internetcontract,internetavtalet,der Internetvertrag
+12,software,noun,de,software,,برمجيات,software,de software,programvaran,die Software
+12,hardware,noun,de,hardware,,أجهزة,hardware,de hardware,hårdvaran,die Hardware
+12,digital,adjective,,digitaal,,رقمي,digital,digitaal,digital,digital
+12,hacker,noun,de,hacker,hackers,هاكر,hacker,de hacker,hackaren,der Hacker
+12,security_online,noun,de,online veiligheid,,أمان أونلاين,online security,de online veiligheid,nätsäkerheten,die Sicherheit im Netz
+12,update_software,noun,de,update,updates,تحديث,update,de update,uppdateringen,die Aktualisierung
 12,science,noun,de,wetenschap,wetenschappen,علم,science,de wetenschap,en vetenskap,die Wissenschaft
 12,invention,noun,de,uitvinding,uitvindingen,اختراع,invention,de uitvinding,en uppfinning,die Erfindung
 12,develop,verb,,ontwikkelen,,يطوّر,to develop,ontwikkelen,utveckla,entwickeln
 12,device,noun,het,apparaat,apparaten,جهاز,device,het apparaat,en apparat,das Gerät
 12,growing,adjective,,groeiend,,متزايد,growing,groeiend,växande,wachsend
 12,developed,adjective,,ontwikkeld,,متطور,developed,ontwikkeld,utvecklad,entwickelt
-12,championship,noun,het,kampioenschap,,بطولة,championship,het kampioenschap,mästerskapet,die Meisterschaft
-12,referee,noun,de,scheidsrechter,scheidsrechters,حكم,referee,de scheidsrechter,domaren,der Schiedsrichter
-12,stadium,noun,het,stadion,stadions,استاد,stadium,het stadion,stadion,das Stadion
-12,member,noun,het,lid,leden,عضو,member,het lid,medlemmen,das Mitglied
-12,volunteer_work,noun,het,vrijwilligerswerk,,عمل تطوعي,voluntary work,het vrijwilligerswerk,volontärarbetet,die ehrenamtliche Arbeit
-12,abroad_study,noun,het,buitenlandsemester,,فصل دراسي بالخارج,semester abroad,het buitenlandsemester,utbytesterminen,das Auslandssemester
-12,tuition_fee,noun,het,collegegeld,,رسوم دراسة,tuition fee,het collegegeld,studieavgiften,die Studiengebühr
-12,accommodation,noun,de,accommodatie,accommodaties,سكن,accommodation,de accommodatie,boendet,die Unterkunft
-12,culture_shock,noun,de,cultuurschok,,صدمة ثقافية,culture shock,de cultuurschok,kulturchocken,der Kulturschock
-12,enquiry,noun,de,navraag,navragen,استفسار,enquiry,de navraag,förfrågan,die Anfrage
-12,course_details,noun,de,cursusdetails,,تفاصيل الكورس,course details,de cursusdetails,kursdetaljerna,die Kursdetails
-12,enrolment,noun,de,inschrijving,inschrijvingen,تسجيل,enrolment,de inschrijving,inskrivningen,die Einschreibung
-12,attendance,noun,de,aanwezigheid,,حضور,attendance,de aanwezigheid,närvaron,die Anwesenheit
-12,absence_edu,noun,de,afwezigheid,,غياب,absence,de afwezigheid,frånvaron,die Abwesenheit
-12,dropout,noun,de,schoolverlater,schoolverlaters,منقطع عن الدراسة,dropout,de schoolverlater,avhopparen,der Schulabbrecher
-12,literacy,noun,de,geletterdheid,,إلمام بالقراءة,literacy,de geletterdheid,läskunnigheten,die Lesefähigkeit
-12,numeracy,noun,de,rekenvaardigheid,,مهارة حسابية,numeracy,de rekenvaardigheid,räknefärdigheten,die Rechenfähigkeit
-12,vocational,adjective,,beroepsgericht,,مهني,vocational,beroepsgericht,yrkesinriktad,berufsbildend
-12,bilingual,adjective,,tweetalig,,ثنائي اللغة,bilingual,tweetalig,tvåspråkig,zweisprachig
-12,grammar_b1,noun,de,grammatica,,قواعد,grammar,de grammatica,grammatiken,die Grammatik
-12,motivate,verb,,motiveren,,يحفز,to motivate,motiveren,motivera,motivieren
-12,curious,adjective,,nieuwsgierig,,فضولي,curious,nieuwsgierig,nyfiken,neugierig
-12,insight,noun,het,inzicht,inzichten,بصيرة,insight,het inzicht,insikten,die Erkenntnis
-12,expectation,noun,de,verwachting,verwachtingen,توقع,expectation,de verwachting,förväntan,die Erwartung
-12,selection,noun,de,selectie,selecties,اختيار,selection,de selectie,urvalet,die Auswahl
-12,planning,noun,de,planning,,تخطيط,planning,de planning,planeringen,die Planung
-12,comparison_edu,noun,de,zelfevaluatie,,تقييم ذاتي,self-assessment,de zelfevaluatie,självskattningen,die Selbsteinschätzung
 12,academic_writing,noun,het,academisch schrijven,,كتابة أكاديمية,academic writing,het academisch schrijven,akademiskt skrivande,das wissenschaftliche Schreiben
 12,bibliography,noun,de,literatuurlijst,,قائمة مراجع,bibliography,de literatuurlijst,litteraturlistan,das Literaturverzeichnis
-12,lecture_hall,noun,de,collegezaal,collegezalen,مدرج,lecture hall,de collegezaal,föreläsningssalen,der Hörsaal
-12,campus,noun,de,campus,campussen,حرم جامعي,campus,de campus,campus,der Campus
-12,student_union,noun,de,studentenraad,,اتحاد طلاب,student council,de studentenraad,studentkåren,der Studierendenausschuss
-12,workload_study,noun,de,studiedruk,,عبء الدراسة,study load,de studiedruk,studiebördan,die Arbeitsbelastung im Studium
-12,advanced_course,noun,de,vervolgcursus,vervolgcursussen,دورة متقدمة,advanced course,de vervolgcursus,fortsättningskursen,der Aufbaukurs
-12,qualification_level,noun,het,niveau,niveaus,مستوى,level,het niveau,nivån,das Niveau
-12,tutorial,noun,het,werkcollege,werkcolleges,درس تطبيقي,tutorial,het werkcollege,övningen,die Übung
 12,dissertation,noun,de,dissertatie,,أطروحة,dissertation,de dissertatie,avhandlingen,die Dissertation
-12,glossary,noun,de,woordenlijst,woordenlijsten,قائمة مصطلحات,glossary,de woordenlijst,ordlistan,das Glossar
-12,paragraph,noun,de,alinea,alinea's,فقرة,paragraph,de alinea,stycket,der Absatz
 12,methodology,noun,de,methodiek,,منهجية,methodology,de methodiek,metodiken,die Methodik
 12,variable,noun,de,variabele,variabelen,متغير,variable,de variabele,variabeln,die Variable
+12,assess_v,verb,,beoordelen,,يقدر,to assess,beoordelen,bedöma,einschätzen
+12,evaluate_v,verb,,evalueren,,يقيم,to evaluate,evalueren,utvärdera,bewerten
+12,estimate_v,verb,,schatten,,يخمن,to estimate,schatten,uppskatta,schätzen
+12,determine_v,verb,,bepalen,,يحدد,to determine,bepalen,fastställa,bestimmen
+12,distinguish_v,verb,,onderscheiden,,يميز,to distinguish,onderscheiden,skilja,unterscheiden
+12,identify_v,verb,,identificeren,,يتعرف على,to identify,identificeren,identifiera,erkennen
+12,interpret_v,verb,,interpreteren,,يفسر,to interpret,interpreteren,tolka,deuten
+12,obtain_v,verb,,verkrijgen,,يحصل على,to obtain,verkrijgen,erhålla,erlangen
+12,perceive_v,verb,,waarnemen,,يدرك,to perceive,waarnemen,uppfatta,wahrnehmen
+12,reveal_v,verb,,onthullen,,يكشف,to reveal,onthullen,avslöja,aufdecken
+12,specify_v,verb,,specificeren,,يحدد بدقة,to specify,specificeren,precisera,genau angeben
+12,verify_v,verb,,verifiëren,,يتحقق,to verify,verifiëren,verifiera,überprüfen
+12,imply_v,verb,,impliceren,,يستلزم معنى,to imply,impliceren,antyda,andeuten
+12,attribute_v,verb,,toeschrijven,,ينسب,to attribute,toeschrijven,tillskriva,zuschreiben
+12,appropriate,adjective,,passend,,مناسب,appropriate,passend,lämplig,angemessen
+12,adequate,adjective,,toereikend,,كافٍ,adequate,toereikend,tillräcklig,ausreichend
+12,complex_adj,adjective,,complex,,معقد,complex,complex,komplex,komplex
+12,evident,adjective,,blijkbaar,,بديهي,evident,blijkbaar,uppenbar,ersichtlich
+12,essential,adjective,,essentieel,,أساسي,essential,essentieel,väsentlig,wesentlich
+12,frequent,adjective,,frequent,,متكرر,frequent,frequent,frekvent,häufig
+12,diverse,adjective,,divers,,متنوع,diverse,divers,varierad,vielfältig
+12,minor,adjective,,gering,,بسيط,minor,gering,mindre,geringfügig
+12,moderate,adjective,,gematigd,,معتدل,moderate,gematigd,måttlig,mäßig
+12,mutual,adjective,,wederzijds,,متبادل,mutual,wederzijds,ömsesidig,gegenseitig
+12,potential_adj,adjective,,potentieel,,محتمل,potential,potentieel,potentiell,potenziell
+12,typical,adjective,,typisch,,نمطي,typical,typisch,typisk,typisch
+12,vague,adjective,,vaag,,غامض,vague,vaag,vag,vage
+12,widespread,adjective,,wijdverbreid,,منتشر,widespread,wijdverbreid,utbredd,weit verbreitet
+12,search_engine,noun,de,zoekmachine,zoekmachines,محرك بحث,search engine,de zoekmachine,sökmotorn,die Suchmaschine
+12,automation,noun,de,automatisering,,أتمتة,automation,de automatisering,automatiseringen,die Automatisierung
+12,digitalisation,noun,de,digitalisering,,رقمنة,digitalisation,de digitalisering,digitaliseringen,die Digitalisierung
+12,online_banking,noun,het,internetbankieren,,بنك أونلاين,online banking,het internetbankieren,nätbanken,das Onlinebanking
+12,fraud,noun,de,fraude,,نصب,fraud,de fraude,bedrägeriet,der Betrug
+12,digital_skills,noun,de,digitale vaardigheid,,مهارات رقمية,digital skills,de digitale vaardigheid,digital kompetens,die Medienkompetenz
+12,efficiency,noun,de,efficiëntie,,كفاءة,efficiency,de efficiëntie,effektiviteten,die Effizienz
+12,server,noun,de,server,servers,سيرفر,server,de server,servern,der Server
+12,database,noun,de,database,databases,قاعدة بيانات,database,de database,databasen,die Datenbank
+12,platform_digital,noun,het,platform,platforms,منصة إلكترونية,online platform,het platform,plattformen,die Plattform
+12,automation_risk,noun,het,baanverlies,,فقدان وظائف,job loss,het baanverlies,jobbförlusten,der Arbeitsplatzverlust
+12,browser,noun,de,browser,browsers,متصفح,browser,de browser,webbläsaren,der Browser
+12,copyright,noun,het,auteursrecht,,حقوق نشر,copyright,het auteursrecht,upphovsrätten,das Urheberrecht
+12,terms_conditions,noun,de,gebruiksvoorwaarden,,شروط الاستخدام,terms and conditions,de gebruiksvoorwaarden,användarvillkoren,die Nutzungsbedingungen
+13,championship,noun,het,kampioenschap,,بطولة,championship,het kampioenschap,mästerskapet,die Meisterschaft
+13,referee,noun,de,scheidsrechter,scheidsrechters,حكم,referee,de scheidsrechter,domaren,der Schiedsrichter
+13,stadium,noun,het,stadion,stadions,استاد,stadium,het stadion,stadion,das Stadion
+13,member,noun,het,lid,leden,عضو,member,het lid,medlemmen,das Mitglied
+13,volunteer_work,noun,het,vrijwilligerswerk,,عمل تطوعي,voluntary work,het vrijwilligerswerk,volontärarbetet,die ehrenamtliche Arbeit
 13,competition,noun,de,wedstrijd-competitie,,مسابقة,competition,de wedstrijd-competitie,en tävling,der Wettbewerb
 13,both_and,conjunction,,zowel ... als,,سواء ... أو، الاتنين,both ... and,zowel ... als,både ... och,sowohl ... als auch
 13,neither_nor,conjunction,,noch ... noch,,لا ... ولا,neither ... nor,noch ... noch,varken ... eller,weder ... noch
 13,either_or,conjunction,,óf ... óf,,يا ... يا,either ... or,óf ... óf,antingen ... eller,entweder ... oder
-13,confirmation,noun,de,bevestiging,bevestigingen,تأكيد,confirmation,de bevestiging,bekräftelsen,die Bestätigung
-13,polite_closing,noun,de,slotformule,,صيغة ختام,closing formula,de slotformule,avslutningsfrasen,die Grußformel
-13,deadline_apply,noun,de,aanmeldingstermijn,,آخر موعد للتقديم,application deadline,de aanmeldingstermijn,ansökningstiden,die Bewerbungsfrist
-13,requirement_entry,noun,de,toelatingseis,,شرط قبول,entry requirement,de toelatingseis,behörighetskravet,die Zulassungsvoraussetzung
-13,assertion,noun,de,bewering,beweringen,ادعاء,claim,de bewering,påståendet,die Behauptung
-13,certainty,noun,de,zekerheid,,يقين,certainty,de zekerheid,vissheten,die Gewissheit
-13,aspect,noun,het,aspect,aspecten,جانب,aspect,het aspect,aspekten,der Aspekt
-13,perspective,noun,het,perspectief,perspectieven,منظور,perspective,het perspectief,perspektivet,die Perspektive
-13,tendency,noun,de,tendens,tendensen,اتجاه,tendency,de tendens,tendensen,die Tendenz
-13,comparison,noun,de,vergelijking,vergelijkingen,مقارنة,comparison,de vergelijking,jämförelsen,der Vergleich
-13,contrast_b1,noun,de,tegenstelling,tegenstellingen,تضاد,contrast,de tegenstelling,motsatsen,der Gegensatz
-13,exception,noun,de,uitzondering,uitzonderingen,استثناء,exception,de uitzondering,undantaget,die Ausnahme
-13,requirement,noun,de,eis,eisen,متطلب,requirement,de eis,kravet,die Anforderung
-13,priority,noun,de,prioriteit,prioriteiten,أولوية,priority,de prioriteit,prioriteringen,die Priorität
-13,intention,noun,de,bedoeling,bedoelingen,نية,intention,de bedoeling,avsikten,die Absicht
-13,doubt_v,verb,,betwijfelen,,يشك,to doubt,betwijfelen,tvivla,bezweifeln
-13,consider,verb,,beschouwen,,يعتبر,to consider,beschouwen,betrakta,betrachten
-13,reasoning,noun,de,redenering,redeneringen,استدلال,reasoning,de redenering,resonemanget,die Beweisführung
-13,judgement,noun,het,oordeel,oordelen,حكم,judgement,het oordeel,omdömet,das Urteil
-13,viewpoint,noun,het,standpunt,standpunten,وجهة نظر,viewpoint,het standpunt,ståndpunkten,der Standpunkt
-13,basis,noun,de,basis,,أساس,basis,de basis,grunden,die Grundlage
-13,proposal,noun,het,voorstel,voorstellen,اقتراح,proposal,het voorstel,förslaget,der Vorschlag
-13,justification,noun,de,onderbouwing,onderbouwingen,تبرير,justification,de onderbouwing,motiveringen,die Begründung
-13,tendency_arg,noun,de,argumentatie,,صياغة الحجة,argumentation,de argumentatie,argumentationen,die Argumentation
-13,doubt_n2,noun,de,aarzeling,,تردد,hesitation,de aarzeling,tvekan,das Zögern
-13,certainty_n2,noun,de,waarschijnlijkheid,,احتمال,probability,de waarschijnlijkheid,sannolikheten,die Wahrscheinlichkeit
-13,assess_v,verb,,beoordelen,,يقدر,to assess,beoordelen,bedöma,einschätzen
-13,evaluate_v,verb,,evalueren,,يقيم,to evaluate,evalueren,utvärdera,bewerten
-13,estimate_v,verb,,schatten,,يخمن,to estimate,schatten,uppskatta,schätzen
-13,determine_v,verb,,bepalen,,يحدد,to determine,bepalen,fastställa,bestimmen
-13,distinguish_v,verb,,onderscheiden,,يميز,to distinguish,onderscheiden,skilja,unterscheiden
-13,identify_v,verb,,identificeren,,يتعرف على,to identify,identificeren,identifiera,erkennen
-13,interpret_v,verb,,interpreteren,,يفسر,to interpret,interpreteren,tolka,deuten
-13,obtain_v,verb,,verkrijgen,,يحصل على,to obtain,verkrijgen,erhålla,erlangen
-13,perceive_v,verb,,waarnemen,,يدرك,to perceive,waarnemen,uppfatta,wahrnehmen
-13,reveal_v,verb,,onthullen,,يكشف,to reveal,onthullen,avslöja,aufdecken
-13,specify_v,verb,,specificeren,,يحدد بدقة,to specify,specificeren,precisera,genau angeben
-13,verify_v,verb,,verifiëren,,يتحقق,to verify,verifiëren,verifiera,überprüfen
-13,imply_v,verb,,impliceren,,يستلزم معنى,to imply,impliceren,antyda,andeuten
-13,attribute_v,verb,,toeschrijven,,ينسب,to attribute,toeschrijven,tillskriva,zuschreiben
-13,appropriate,adjective,,passend,,مناسب,appropriate,passend,lämplig,angemessen
-13,adequate,adjective,,toereikend,,كافٍ,adequate,toereikend,tillräcklig,ausreichend
-13,complex_adj,adjective,,complex,,معقد,complex,complex,komplex,komplex
-13,evident,adjective,,blijkbaar,,بديهي,evident,blijkbaar,uppenbar,ersichtlich
-13,essential,adjective,,essentieel,,أساسي,essential,essentieel,väsentlig,wesentlich
-13,frequent,adjective,,frequent,,متكرر,frequent,frequent,frekvent,häufig
-13,diverse,adjective,,divers,,متنوع,diverse,divers,varierad,vielfältig
-13,minor,adjective,,gering,,بسيط,minor,gering,mindre,geringfügig
-13,moderate,adjective,,gematigd,,معتدل,moderate,gematigd,måttlig,mäßig
-13,mutual,adjective,,wederzijds,,متبادل,mutual,wederzijds,ömsesidig,gegenseitig
-13,potential_adj,adjective,,potentieel,,محتمل,potential,potentieel,potentiell,potenziell
-13,typical,adjective,,typisch,,نمطي,typical,typisch,typisk,typisch
-13,vague,adjective,,vaag,,غامض,vague,vaag,vag,vage
-13,widespread,adjective,,wijdverbreid,,منتشر,widespread,wijdverbreid,utbredd,weit verbreitet
-13,intuition,noun,de,intuïtie,,حدس,intuition,de intuïtie,intuitionen,die Intuition
-13,ambiguity,noun,de,dubbelzinnigheid,,غموض,ambiguity,de dubbelzinnigheid,tvetydigheten,die Mehrdeutigkeit
-13,consistency,noun,de,consistentie,,اتساق,consistency,de consistentie,konsekvensen,die Konsequenz
-13,coherence,noun,de,samenhang,,ترابط,coherence,de samenhang,sammanhanget,die Kohärenz
-13,validity,noun,de,geldigheid,,صلاحية,validity,de geldigheid,giltigheten,die Gültigkeit
-13,logic,noun,de,logica,,منطق,logic,de logica,logiken,die Logik
+13,workout,noun,de,work-out,work-outs,تمرين,workout,de work-out,träningspasset,das Workout
+13,membership,noun,het,lidmaatschap,lidmaatschappen,عضوية,membership,het lidmaatschap,medlemskapet,die Mitgliedschaft
+13,score_n,noun,de,stand,standen,نتيجة الماتش,score,de stand,ställningen,der Spielstand
+13,tournament,noun,het,toernooi,toernooien,بطولة,tournament,het toernooi,turneringen,das Turnier
+13,league,noun,de,competitie,competities,دوري,league,de competitie,ligan,die Liga
+13,spectator,noun,de,toeschouwer,toeschouwers,متفرج,spectator,de toeschouwer,åskådaren,der Zuschauer
+13,injury_sport,noun,de,blessure,blessures,إصابة,injury,de blessure,skadan,die Verletzung
+13,stretching,noun,de,stretching,,تمدد,stretching,de stretching,stretchingen,das Stretching
+13,swimming,noun,het,zwemmen,,سباحة,swimming,het zwemmen,simningen,das Schwimmen
+13,cycling_n,noun,het,fietsen,,ركوب العجل,cycling,het fietsen,cyklingen,das Radfahren
+13,hiking,noun,het,wandelen,,مشي جبلي,hiking,het wandelen,vandringen,das Wandern
+13,board_game,noun,het,bordspel,bordspellen,لعبة طاولة,board game,het bordspel,brädspelet,das Brettspiel
+13,concert_visit,noun,het,concertbezoek,concertbezoeken,حضور حفلة,concert visit,het concertbezoek,konsertbesöket,der Konzertbesuch
+13,ticket_booking,noun,de,kaartreservering,kaartreserveringen,حجز تذاكر,booking,de kaartreservering,biljettbokningen,die Kartenreservierung
+13,to_train,verb,,trainen,,يتمرن,to train,trainen,träna,trainieren
+13,to_compete,verb,,aan wedstrijden deelnemen,,ينافس,to compete,aan wedstrijden deelnemen,tävla,an Wettkämpfen teilnehmen
+14,abroad_study,noun,het,buitenlandsemester,,فصل دراسي بالخارج,semester abroad,het buitenlandsemester,utbytesterminen,das Auslandssemester
+14,culture_shock,noun,de,cultuurschok,,صدمة ثقافية,culture shock,de cultuurschok,kulturchocken,der Kulturschock
 14,foreigner,noun,de,buitenlander,buitenlanders,أجنبي,foreigner,de buitenlander,en utlänning,der Ausländer
 14,culture,noun,de,cultuur,culturen,ثقافة,culture,de cultuur,en kultur,die Kultur
 14,get_used,verb,,wennen aan,,يتعوّد,to get used to,wennen aan,vänja sig vid,sich gewöhnen an
 14,probably,adverb,,waarschijnlijk,,غالبًا، على الأرجح,probably,waarschijnlijk,förmodligen,wahrscheinlich
-14,search_engine,noun,de,zoekmachine,zoekmachines,محرك بحث,search engine,de zoekmachine,sökmotorn,die Suchmaschine
-14,automation,noun,de,automatisering,,أتمتة,automation,de automatisering,automatiseringen,die Automatisierung
-14,digitalisation,noun,de,digitalisering,,رقمنة,digitalisation,de digitalisering,digitaliseringen,die Digitalisierung
-14,signal_b1,noun,het,signaal,signalen,إشارة,signal,het signaal,signalen,das Signal
-14,fibre,noun,de,glasvezel,,ألياف,fibre,de glasvezel,fibern,die Glasfaser
-14,online_banking,noun,het,internetbankieren,,بنك أونلاين,online banking,het internetbankieren,nätbanken,das Onlinebanking
-14,fraud,noun,de,fraude,,نصب,fraud,de fraude,bedrägeriet,der Betrug
-14,digital_skills,noun,de,digitale vaardigheid,,مهارات رقمية,digital skills,de digitale vaardigheid,digital kompetens,die Medienkompetenz
-14,distraction,noun,de,afleiding,afleidingen,تشتيت,distraction,de afleiding,distraktionen,die Ablenkung
-14,efficiency,noun,de,efficiëntie,,كفاءة,efficiency,de efficiëntie,effektiviteten,die Effizienz
-14,outdated,adjective,,verouderd,,قديم,outdated,verouderd,föråldrad,veraltet
-14,vulnerability,noun,het,lek,lekken,ثغرة أمنية,vulnerability,het lek,säkerhetshålet,die Sicherheitslücke
-14,interface,noun,de,gebruikersinterface,,واجهة,interface,de gebruikersinterface,gränssnittet,die Benutzeroberfläche
-14,reach_n,noun,de,dekking,,تغطية,coverage,de dekking,täckningen,die Abdeckung
-14,server,noun,de,server,servers,سيرفر,server,de server,servern,der Server
-14,database,noun,de,database,databases,قاعدة بيانات,database,de database,databasen,die Datenbank
-14,encryption,noun,de,versleuteling,,تشفير,encryption,de versleuteling,krypteringen,die Verschlüsselung
-14,sensor,noun,de,sensor,sensoren,مستشعر,sensor,de sensor,sensorn,der Sensor
-14,satellite,noun,de,satelliet,satellieten,قمر صناعي,satellite,de satelliet,satelliten,der Satellit
-14,bandwidth,noun,de,bandbreedte,,سرعة الاتصال,bandwidth,de bandbreedte,bandbredden,die Bandbreite
-14,platform_digital,noun,het,platform,platforms,منصة إلكترونية,online platform,het platform,plattformen,die Plattform
-14,digital_footprint,noun,de,digitale voetafdruk,,أثر رقمي,digital footprint,de digitale voetafdruk,det digitala fotavtrycket,der digitale Fußabdruck
-14,automation_risk,noun,het,baanverlies,,فقدان وظائف,job loss,het baanverlies,jobbförlusten,der Arbeitsplatzverlust
-14,innovation,noun,de,innovatie,innovaties,ابتكار,innovation,de innovatie,innovationen,die Innovation
-14,browser,noun,de,browser,browsers,متصفح,browser,de browser,webbläsaren,der Browser
-14,bookmark,noun,de,bladwijzer,bladwijzers,علامة مرجعية,bookmark,de bladwijzer,bokmärket,das Lesezeichen
-14,copyright,noun,het,auteursrecht,,حقوق نشر,copyright,het auteursrecht,upphovsrätten,das Urheberrecht
-14,terms_conditions,noun,de,gebruiksvoorwaarden,,شروط الاستخدام,terms and conditions,de gebruiksvoorwaarden,användarvillkoren,die Nutzungsbedingungen
-14,hashtag,noun,de,hashtag,hashtags,هاشتاج,hashtag,de hashtag,hashtaggen,der Hashtag
-14,meme,noun,de,meme,memes,ميم,meme,de meme,memet,das Meme
-14,viral,adjective,,viral,,منتشر بسرعة,viral,viral,viral,viral
-14,newsletter,noun,de,nieuwsbrief,nieuwsbrieven,نشرة بريدية,newsletter,de nieuwsbrief,nyhetsbrevet,der Newsletter
-14,forum_n,noun,het,forum,forums,منتدى,forum,het forum,forumet,das Forum
+14,adapt,verb,,zich aanpassen,,يتأقلم,to adapt,zich aanpassen,anpassa sig,sich anpassen
+14,multilingual,adjective,,meertalig,,متعدد اللغات,multilingual,meertalig,flerspråkig,mehrsprachig
+14,emigration,noun,de,emigratie,emigraties,هجرة,emigration,de emigratie,emigrationen,die Auswanderung
+14,expat,noun,de,expat,expats,مغترب,expat,de expat,utlandssvensken,der Auswanderer
+14,naturalisation,noun,de,naturalisatie,naturalisaties,تجنيس,naturalisation,de naturalisatie,medborgarskapsprocessen,die Einbürgerung
+14,work_permit,noun,de,werkvergunning,werkvergunningen,تصريح عمل,work permit,de werkvergunning,arbetstillståndet,die Arbeitserlaubnis
+14,embassy,noun,de,ambassade,ambassades,سفارة,embassy,de ambassade,ambassaden,die Botschaft
+14,consulate,noun,het,consulaat,consulaten,قنصلية,consulate,het consulaat,konsulatet,das Konsulat
+14,language_course,noun,de,taalcursus,taalcursussen,كورس لغة,language course,de taalcursus,språkkursen,der Sprachkurs
+14,homesick,adjective,,met heimwee,,مشتاق للبيت,homesick,met heimwee,hemlängtande,heimwehkrank
+14,foreign_language,noun,de,vreemde taal,vreemde talen,لغة أجنبية,foreign language,de vreemde taal,främmande språk,die Fremdsprache
+14,to_return_home,verb,,naar huis terugkeren,,يرجع بلده,to return home,naar huis terugkeren,återvända hem,in die Heimat zurückkehren
+14,paperwork,noun,het,papierwerk,,أوراق رسمية,paperwork,het papierwerk,pappersarbetet,der Papierkram
+14,to_adapt_culture,verb,,wennen,,يتأقلم,to adjust,wennen,vänja sig,sich einleben
+15,agenda,noun,de,agenda,agenda's,جدول أعمال,agenda,de agenda,dagordningen,die Tagesordnung
+15,minute_taking,noun,de,notulen,,محضر اجتماع,minutes,de notulen,protokollet,das Protokoll
+15,nevertheless,adverb,,toch,,ومع ذلك,nevertheless,toch,ändå,trotzdem
+15,avoid,verb,,vermijden,,يتجنّب,to avoid,vermijden,undvika,vermeiden
+15,in_order_to,conjunction,,om ... te,,عشان (هدف),in order to,om ... te,för att,um ... zu
+15,so_that,conjunction,,zodat,,عشان (يحصل كذا),so that,zodat,så att,damit
+15,after_conj,conjunction,,nadat,,بعد ما,after (doing),nadat,efter att,nachdem
+15,before_conj,conjunction,,voordat,,قبل ما,before (doing),voordat,innan,bevor
+15,because_of,preposition,,vanwege,,بسبب,because of,vanwege,på grund av,wegen
+15,instead_of,preposition,,in plaats van,,بدل,instead of,in plaats van,i stället för,statt
+15,the_more,conjunction,,hoe ... hoe,,كل ما ... كل ما,the more ... the more,hoe ... hoe,ju ... desto,je ... desto
+15,staff_meeting,noun,de,teamvergadering,teamvergaderingen,اجتماع عمل,staff meeting,de teamvergadering,personalmötet,die Teambesprechung
+15,workplace_agreement,noun,de,overeenkomst,overeenkomsten,اتفاق,agreement,de overeenkomst,överenskommelsen,die Vereinbarung
+15,instruction_b1,noun,de,instructie,instructies,تعليمات,instruction,de instructie,instruktionen,die Anweisung
+15,settlement,noun,de,schikking,schikkingen,تسوية,settlement,de schikking,förlikningen,die Einigung
+15,delegation,noun,de,delegatie,,تفويض,delegation,de delegatie,delegeringen,die Delegation
+15,enquiry,noun,de,navraag,navragen,استفسار,enquiry,de navraag,förfrågan,die Anfrage
+15,confirmation,noun,de,bevestiging,bevestigingen,تأكيد,confirmation,de bevestiging,bekräftelsen,die Bestätigung
+15,polite_closing,noun,de,slotformule,,صيغة ختام,closing formula,de slotformule,avslutningsfrasen,die Grußformel
+15,deadline_apply,noun,de,aanmeldingstermijn,,آخر موعد للتقديم,application deadline,de aanmeldingstermijn,ansökningstiden,die Bewerbungsfrist
+15,requirement_entry,noun,de,toelatingseis,,شرط قبول,entry requirement,de toelatingseis,behörighetskravet,die Zulassungsvoraussetzung
 15,inform,verb,,informeren,,يبلّغ,to inform,informeren,informera,informieren
 15,regards,phrase,,met vriendelijke groet,,مع خالص التحية,kind regards,met vriendelijke groet,med vänliga hälsningar,mit freundlichen Grüßen
 15,dear_formal,phrase,,geachte heer,mevrouw,السادة الأفاضل,Dear Sir or Madam,geachte heer,till berörda,sehr geehrte Damen und Herren
@@ -660,36 +667,11 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 15,registration,noun,de,aanmelding,aanmeldingen,تسجيل,registration,de aanmelding,en anmälan,die Anmeldung
 15,grateful,adjective,,dankbaar,,ممتن,grateful,dankbaar,tacksam,dankbar
 15,cancellation,noun,de,annulering,annuleringen,إلغاء,cancellation,de annulering,avbokningen,die Stornierung
-15,guided_tour,noun,de,rondleiding,rondleidingen,جولة بمرشد,guided tour,de rondleiding,rundturen,die Führung
-15,festival_b1,noun,het,festival,festivals,مهرجان,festival,het festival,festivalen,das Festival
-15,domestic,adjective,,binnenlands,,داخلي,domestic,binnenlands,inhemsk,inländisch
-15,refund_ticket,noun,de,terugbetaling,terugbetalingen,استرداد,refund,de terugbetaling,återbetalningen,die Erstattung
-15,explore,verb,,verkennen,,يستكشف,to explore,verkennen,utforska,erkunden
-15,pack_v,verb,,inpakken,,يحزم,to pack,inpakken,packa,packen
-15,delay_v,verb,,uitstellen,,يؤجل,to delay,uitstellen,skjuta upp,verschieben
-15,adapt,verb,,zich aanpassen,,يتأقلم,to adapt,zich aanpassen,anpassa sig,sich anpassen
-15,multilingual,adjective,,meertalig,,متعدد اللغات,multilingual,meertalig,flerspråkig,mehrsprachig
-15,ticket_machine,noun,de,kaartautomaat,,ماكينة تذاكر,ticket machine,de kaartautomaat,biljettautomaten,der Fahrkartenautomat
-15,accommodation2,noun,het,pension,pensions,بيت ضيافة,guesthouse,het pension,pensionatet,die Pension
-15,booking_ref,noun,het,boekingsnummer,,رقم الحجز,booking reference,het boekingsnummer,bokningsnumret,die Buchungsnummer
-15,insurance_travel,noun,de,annuleringsverzekering,,تأمين إلغاء,cancellation insurance,de annuleringsverzekering,avbeställningsskyddet,die Reiserücktrittsversicherung
-15,scenery,noun,het,landschap,landschappen,منظر طبيعي,scenery,het landschap,landskapet,die Landschaft
-15,tradition2,noun,het,volksfeest,volksfeesten,مهرجان شعبي,folk festival,het volksfeest,folkfesten,das Volksfest
-15,encounter,noun,de,ontmoeting,ontmoetingen,لقاء,encounter,de ontmoeting,mötet,die Begegnung
-15,layover,noun,de,tussenstop,tussenstops,توقف بين رحلتين,layover,de tussenstop,mellanlandningen,der Zwischenstopp
-15,jet_lag,noun,de,jetlag,,إجهاد السفر,jet lag,de jetlag,jetlag,der Jetlag
-15,duty_free,noun,de,taxfreewinkel,,سوق حرة,duty-free shop,de taxfreewinkel,taxfreebutiken,der Duty-free-Shop
-15,homestay,noun,het,gastgezin,gastgezinnen,أسرة مضيفة,host family,het gastgezin,värdfamiljen,die Gastfamilie
-15,cultural_exchange,noun,de,culturele uitwisseling,,تبادل ثقافي,cultural exchange,de culturele uitwisseling,kulturutbytet,der Kulturaustausch
-15,souvenir_shop,noun,de,souvenirwinkel,,محل هدايا,gift shop,de souvenirwinkel,souvenirbutiken,der Souvenirladen
-15,time_zone,noun,de,tijdzone,tijdzones,منطقة زمنية,time zone,de tijdzone,tidszonen,die Zeitzone
-15,peak_season,noun,het,hoogseizoen,,موسم الذروة,peak season,het hoogseizoen,högsäsongen,die Hochsaison
-15,off_season,noun,het,laagseizoen,,موسم هادي,off season,het laagseizoen,lågsäsongen,die Nebensaison
-15,itinerary_plan,noun,de,reisplanning,,خطة سفر,travel plan,de reisplanning,reseplaneringen,die Reiseplanung
-15,stopover,noun,de,tussenlanding,tussenlandingen,توقف,stopover,de tussenlanding,uppehållet,der Aufenthalt
-15,transfer_desk,noun,de,balie voor overstappen,,مكتب تحويل,transfer desk,de balie voor overstappen,transferdisken,der Transferschalter
-15,boarding,noun,het,boarden,,صعود الطائرة,boarding,het boarden,boardningen,das Boarding
-15,city_tour,noun,de,stadsrondrit,stadsrondritten,جولة في المدينة,city tour,de stadsrondrit,stadsrundturen,die Stadtrundfahrt
-15,hiking_trail,noun,het,wandelpad,wandelpaden,ممر مشي,hiking trail,het wandelpad,vandringsleden,der Wanderweg
-15,mountain_range,noun,het,gebergte,gebergten,سلسلة جبال,mountain range,het gebergte,bergskedjan,das Gebirge
-15,backpacker,noun,de,backpacker,backpackers,رحالة,backpacker,de backpacker,ryggsäcksresenären,der Rucksacktourist
+15,salutation,noun,de,aanhef,aanheffen,تحية الافتتاح,salutation,de aanhef,hälsningsfrasen,die Anrede
+15,subject_line,noun,de,onderwerpregel,onderwerpregels,موضوع الرسالة,subject line,de onderwerpregel,ämnesraden,die Betreffzeile
+15,signature_n,noun,de,handtekening,handtekeningen,توقيع,signature,de handtekening,underskriften,die Unterschrift
+15,complaint_letter,noun,de,klachtenbrief,klachtenbrieven,خطاب شكوى,letter of complaint,de klachtenbrief,klagobrevet,der Beschwerdebrief
+15,covering_letter,noun,de,begeleidende brief,,خطاب مرافق,covering letter,de begeleidende brief,följebrevet,das Begleitschreiben
+15,reference_number,noun,het,referentienummer,referentienummers,رقم مرجعي,reference number,het referentienummer,referensnumret,das Aktenzeichen
+15,formal_tone,adjective,,formeel,,رسمي,formal,formeel,formell,formell
+15,reply_deadline,noun,de,reactietermijn,reactietermijnen,آخر ميعاد للرد,reply deadline,de reactietermijn,svarstiden,die Antwortfrist
