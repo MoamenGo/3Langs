@@ -718,7 +718,6 @@
     "ar": "التعليم والتعلم: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.kennis",
     "nl.b1.vocab.verbeteren"
    ]
   },
@@ -766,7 +765,6 @@
    },
    "items": [
     "nl.b1.vocab.slagen",
-    "nl.b1.vocab.kennis",
     "nl.b1.vocab.verbeteren"
    ]
   },
@@ -937,9 +935,8 @@
    },
    "items": [
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.sparen",
-    "nl.b1.vocab.rekening",
-    "nl.b1.vocab.schuld"
+    "nl.b1.vocab.schuld",
+    "nl.b1.vocab.aanbieding"
    ]
   },
   {
@@ -952,7 +949,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
     "nl.b1.vocab.ruilen",
     "nl.b1.vocab.waardevol"
@@ -1002,8 +998,6 @@
    },
    "items": [
     "nl.b1.vocab.uitgeven",
-    "nl.b1.vocab.sparen",
-    "nl.b1.vocab.rekening",
     "nl.b1.vocab.schuld",
     "nl.b1.vocab.aanbieding",
     "nl.b1.vocab.consument",
@@ -1128,7 +1122,6 @@
    "items": [
     "nl.b1.vocab.mening",
     "nl.b1.vocab.beweren",
-    "nl.b1.vocab.hoewel",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
    ]
@@ -1182,7 +1175,6 @@
     "nl.b1.vocab.journalist",
     "nl.b1.vocab.mening",
     "nl.b1.vocab.beweren",
-    "nl.b1.vocab.hoewel",
     "nl.b1.vocab.toch",
     "nl.b1.vocab.bron"
    ]
@@ -1198,8 +1190,7 @@
    },
    "items": [
     "nl.b1.vocab.patient",
-    "nl.b1.vocab.noodgeval",
-    "nl.b1.vocab.verpleegkundige"
+    "nl.b1.vocab.noodgeval"
    ]
   },
   {
@@ -1262,7 +1253,6 @@
    "items": [
     "nl.b1.vocab.patient",
     "nl.b1.vocab.noodgeval",
-    "nl.b1.vocab.verpleegkundige",
     "nl.b1.vocab.vermijden",
     "nl.b1.vocab.om_te",
     "nl.b1.vocab.zodat"
@@ -1955,10 +1945,9 @@
    },
    "items": [
     "nl.b1.vocab.slagen",
-    "nl.b1.vocab.vaardigheid",
-    "nl.b1.vocab.regel",
-    "nl.b1.vocab.klagen",
-    "nl.b1.vocab.uitgeven",
+    "nl.b1.vocab.werkloos",
+    "nl.b1.vocab.delen",
+    "nl.b1.vocab.conflict",
     "nl.b1.vocab.schuld",
     "nl.b1.vocab.ruilen",
     "nl.b1.vocab.natuur",
@@ -1966,24 +1955,25 @@
     "nl.b1.vocab.boom",
     "nl.b1.vocab.nieuws",
     "nl.b1.vocab.journalist",
-    "nl.b1.vocab.hoewel",
-    "nl.b1.vocab.patient",
-    "nl.b1.vocab.vermijden",
-    "nl.b1.vocab.kunst",
-    "nl.b1.vocab.kunstenaar",
-    "nl.b1.vocab.voordat",
-    "nl.b1.vocab.verbinding",
-    "nl.b1.vocab.in_plaats_van",
-    "nl.b1.vocab.verkiezing",
-    "nl.b1.vocab.samenleving",
-    "nl.b1.vocab.gelijk",
-    "nl.b1.vocab.gelukkig",
-    "nl.b1.vocab.vertrouwen",
-    "nl.b1.vocab.bang_zijn_voor",
-    "nl.b1.vocab.uitvinding",
-    "nl.b1.vocab.gegevens",
-    "nl.b1.vocab.groeiend",
-    "nl.b1.vocab.wedstrijd_competitie"
+    "nl.b1.vocab.toch",
+    "nl.b1.vocab.noodgeval",
+    "nl.b1.vocab.zodat",
+    "nl.b1.vocab.schilderij_tentoonstelling",
+    "nl.b1.vocab.nadat",
+    "nl.b1.vocab.file",
+    "nl.b1.vocab.vanwege",
+    "nl.b1.vocab.regering",
+    "nl.b1.vocab.burger",
+    "nl.b1.vocab.recht",
+    "nl.b1.vocab.gevoel",
+    "nl.b1.vocab.jaloers",
+    "nl.b1.vocab.denken_aan",
+    "nl.b1.vocab.wetenschap",
+    "nl.b1.vocab.apparaat",
+    "nl.b1.vocab.vooruitgang",
+    "nl.b1.vocab.training",
+    "nl.b1.vocab.noch_noch",
+    "nl.b1.vocab.buitenlander"
    ]
   },
   {
@@ -2016,26 +2006,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.slagen.audio"
-  },
-  {
-   "id": "nl.b1.vocab.kennis",
-   "lemma": "kennis",
-   "article": "de",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "معرفة",
-    "en": "knowledge"
-   },
-   "conceptId": "c.b1.knowledge",
-   "sentenceIds": [
-    "nl.b1.sent.u01_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.kennis.audio"
   },
   {
    "id": "nl.b1.vocab.verbeteren",
@@ -2240,42 +2210,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.uitgeven.audio"
-  },
-  {
-   "id": "nl.b1.vocab.sparen",
-   "lemma": "sparen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.sparen.audio"
-  },
-  {
-   "id": "nl.b1.vocab.rekening",
-   "lemma": "rekening",
-   "article": "de",
-   "plural": "rekeningen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.rekening.audio"
   },
   {
    "id": "nl.b1.vocab.schuld",
@@ -2670,26 +2604,6 @@
    "audioId": "nl.b1.vocab.beweren.audio"
   },
   {
-   "id": "nl.b1.vocab.hoewel",
-   "lemma": "hoewel",
-   "article": null,
-   "plural": null,
-   "pos": "conjunction",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "رغم إن",
-    "en": "although"
-   },
-   "conceptId": "c.b1.although",
-   "sentenceIds": [
-    "nl.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.hoewel.audio"
-  },
-  {
    "id": "nl.b1.vocab.toch",
    "lemma": "toch",
    "article": null,
@@ -2764,26 +2678,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b1.vocab.noodgeval.audio"
-  },
-  {
-   "id": "nl.b1.vocab.verpleegkundige",
-   "lemma": "verpleegkundige",
-   "article": "de",
-   "plural": "verpleegkundigen",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممرض",
-    "en": "nurse"
-   },
-   "conceptId": "c.b1.nurse",
-   "sentenceIds": [
-    "nl.b1.sent.u07_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b1.vocab.verpleegkundige.audio"
   },
   {
    "id": "nl.b1.vocab.vermijden",
@@ -5394,9 +5288,9 @@
    "lessonId": "nl.b1.u01.l05",
    "unitId": "nl.b1.u01",
    "type": "cloze",
-   "prompt": "Ik wil mijn ____ verbeteren.",
-   "answer": "kennis",
-   "base": "kennis",
+   "prompt": "Ik wil mijn kennis ____.",
+   "answer": "verbeteren",
+   "base": "verbeteren",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },

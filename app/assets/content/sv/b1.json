@@ -271,8 +271,7 @@
     "sv.b1.gram.u06.ex02",
     "sv.b1.gram.u06.ex03",
     "sv.b1.gram.u06.ex04",
-    "sv.b1.u06.cloze.01",
-    "sv.b1.u06.cloze.02"
+    "sv.b1.u06.cloze.01"
    ],
    "recycleFrom": [
     "sv.b1.u03",
@@ -714,7 +713,6 @@
     "ar": "التعليم والتعلم: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.kunskap",
     "sv.b1.vocab.foerbaettra"
    ]
   },
@@ -762,7 +760,6 @@
    },
    "items": [
     "sv.b1.vocab.klara",
-    "sv.b1.vocab.kunskap",
     "sv.b1.vocab.foerbaettra"
    ]
   },
@@ -933,9 +930,8 @@
    },
    "items": [
     "sv.b1.vocab.laegga_ut",
-    "sv.b1.vocab.spara",
-    "sv.b1.vocab.bankkonto",
-    "sv.b1.vocab.skuld"
+    "sv.b1.vocab.skuld",
+    "sv.b1.vocab.erbjudande"
    ]
   },
   {
@@ -948,7 +944,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "sv.b1.vocab.erbjudande",
     "sv.b1.vocab.konsument",
     "sv.b1.vocab.byta",
     "sv.b1.vocab.vaerdefull"
@@ -998,8 +993,6 @@
    },
    "items": [
     "sv.b1.vocab.laegga_ut",
-    "sv.b1.vocab.spara",
-    "sv.b1.vocab.bankkonto",
     "sv.b1.vocab.skuld",
     "sv.b1.vocab.erbjudande",
     "sv.b1.vocab.konsument",
@@ -1124,7 +1117,6 @@
    "items": [
     "sv.b1.vocab.asikt",
     "sv.b1.vocab.pasta",
-    "sv.b1.vocab.fast",
     "sv.b1.vocab.aenda",
     "sv.b1.vocab.kaella"
    ]
@@ -1178,7 +1170,6 @@
     "sv.b1.vocab.journalist",
     "sv.b1.vocab.asikt",
     "sv.b1.vocab.pasta",
-    "sv.b1.vocab.fast",
     "sv.b1.vocab.aenda",
     "sv.b1.vocab.kaella"
    ]
@@ -1194,8 +1185,7 @@
    },
    "items": [
     "sv.b1.vocab.patient",
-    "sv.b1.vocab.noedsituation",
-    "sv.b1.vocab.sjukskoeterska"
+    "sv.b1.vocab.noedsituation"
    ]
   },
   {
@@ -1258,7 +1248,6 @@
    "items": [
     "sv.b1.vocab.patient",
     "sv.b1.vocab.noedsituation",
-    "sv.b1.vocab.sjukskoeterska",
     "sv.b1.vocab.undvika",
     "sv.b1.vocab.foer_att",
     "sv.b1.vocab.sa_att"
@@ -1951,10 +1940,9 @@
    },
    "items": [
     "sv.b1.vocab.klara",
-    "sv.b1.vocab.faerdighet",
-    "sv.b1.vocab.regel",
-    "sv.b1.vocab.klaga",
-    "sv.b1.vocab.laegga_ut",
+    "sv.b1.vocab.arbetsloes",
+    "sv.b1.vocab.dela",
+    "sv.b1.vocab.konflikt",
     "sv.b1.vocab.skuld",
     "sv.b1.vocab.byta",
     "sv.b1.vocab.natur",
@@ -1962,24 +1950,25 @@
     "sv.b1.vocab.traed",
     "sv.b1.vocab.nyheter",
     "sv.b1.vocab.journalist",
-    "sv.b1.vocab.fast",
-    "sv.b1.vocab.patient",
-    "sv.b1.vocab.undvika",
-    "sv.b1.vocab.konst",
-    "sv.b1.vocab.konstnaer",
-    "sv.b1.vocab.innan",
-    "sv.b1.vocab.foerbindelse",
-    "sv.b1.vocab.i_staellet_foer",
-    "sv.b1.vocab.val",
-    "sv.b1.vocab.samhaelle",
-    "sv.b1.vocab.lika",
-    "sv.b1.vocab.lycklig",
-    "sv.b1.vocab.lita_pa",
-    "sv.b1.vocab.vara_raedd_foer",
-    "sv.b1.vocab.uppfinning",
-    "sv.b1.vocab.data",
-    "sv.b1.vocab.vaexande",
-    "sv.b1.vocab.taevling"
+    "sv.b1.vocab.aenda",
+    "sv.b1.vocab.noedsituation",
+    "sv.b1.vocab.sa_att",
+    "sv.b1.vocab.malning",
+    "sv.b1.vocab.efter_att",
+    "sv.b1.vocab.koe",
+    "sv.b1.vocab.pa_grund_av",
+    "sv.b1.vocab.regering",
+    "sv.b1.vocab.medborgare",
+    "sv.b1.vocab.raettighet",
+    "sv.b1.vocab.kaensla",
+    "sv.b1.vocab.svartsjuk",
+    "sv.b1.vocab.taenka_pa",
+    "sv.b1.vocab.vetenskap",
+    "sv.b1.vocab.apparat",
+    "sv.b1.vocab.framsteg",
+    "sv.b1.vocab.traening",
+    "sv.b1.vocab.varken_eller",
+    "sv.b1.vocab.utlaenning"
    ]
   },
   {
@@ -2014,26 +2003,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.klara.audio"
-  },
-  {
-   "id": "sv.b1.vocab.kunskap",
-   "lemma": "kunskap",
-   "article": "en",
-   "plural": "kunskaper",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "معرفة",
-    "en": "knowledge"
-   },
-   "conceptId": "c.b1.knowledge",
-   "sentenceIds": [
-    "sv.b1.sent.u01_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.kunskap.audio"
   },
   {
    "id": "sv.b1.vocab.foerbaettra",
@@ -2242,42 +2211,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.laegga_ut.audio"
-  },
-  {
-   "id": "sv.b1.vocab.spara",
-   "lemma": "spara",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.spara.audio"
-  },
-  {
-   "id": "sv.b1.vocab.bankkonto",
-   "lemma": "bankkonto",
-   "article": "ett",
-   "plural": "bankkonton",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.bankkonto.audio"
   },
   {
    "id": "sv.b1.vocab.skuld",
@@ -2670,26 +2603,6 @@
    "audioId": "sv.b1.vocab.pasta.audio"
   },
   {
-   "id": "sv.b1.vocab.fast",
-   "lemma": "fast",
-   "article": null,
-   "plural": null,
-   "pos": "conjunction",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "رغم إن",
-    "en": "although"
-   },
-   "conceptId": "c.b1.although",
-   "sentenceIds": [
-    "sv.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.fast.audio"
-  },
-  {
    "id": "sv.b1.vocab.aenda",
    "lemma": "ändå",
    "article": null,
@@ -2764,26 +2677,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b1.vocab.noedsituation.audio"
-  },
-  {
-   "id": "sv.b1.vocab.sjukskoeterska",
-   "lemma": "sjuksköterska",
-   "article": "en",
-   "plural": "sjuksköterskor",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممرض",
-    "en": "nurse"
-   },
-   "conceptId": "c.b1.nurse",
-   "sentenceIds": [
-    "sv.b1.sent.u07_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b1.vocab.sjukskoeterska.audio"
   },
   {
    "id": "sv.b1.vocab.undvika",
@@ -5679,17 +5572,6 @@
   },
   {
    "id": "sv.b1.u06.cloze.01",
-   "lessonId": "sv.b1.u06.l05",
-   "unitId": "sv.b1.u06",
-   "type": "cloze",
-   "prompt": "____ det var sent läste jag artikeln.",
-   "answer": "Fast",
-   "base": "fast",
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": "sv.b1.u06.cloze.02",
    "lessonId": "sv.b1.u06.l05",
    "unitId": "sv.b1.u06",
    "type": "cloze",

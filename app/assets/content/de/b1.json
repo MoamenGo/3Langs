@@ -717,7 +717,6 @@
     "ar": "التعليم والتعلم: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.wissen",
     "de.b1.vocab.verbessern"
    ]
   },
@@ -765,7 +764,6 @@
    },
    "items": [
     "de.b1.vocab.bestehen",
-    "de.b1.vocab.wissen",
     "de.b1.vocab.verbessern"
    ]
   },
@@ -936,9 +934,8 @@
    },
    "items": [
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.sparen",
-    "de.b1.vocab.konto",
-    "de.b1.vocab.schulden"
+    "de.b1.vocab.schulden",
+    "de.b1.vocab.angebot"
    ]
   },
   {
@@ -951,7 +948,6 @@
     "ar": "الاستهلاك والفلوس: كلمات 2"
    },
    "items": [
-    "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
     "de.b1.vocab.umtauschen",
     "de.b1.vocab.wertvoll"
@@ -1001,8 +997,6 @@
    },
    "items": [
     "de.b1.vocab.ausgeben",
-    "de.b1.vocab.sparen",
-    "de.b1.vocab.konto",
     "de.b1.vocab.schulden",
     "de.b1.vocab.angebot",
     "de.b1.vocab.verbraucher",
@@ -1127,7 +1121,6 @@
    "items": [
     "de.b1.vocab.meinung",
     "de.b1.vocab.behaupten",
-    "de.b1.vocab.obwohl",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
    ]
@@ -1181,7 +1174,6 @@
     "de.b1.vocab.journalist",
     "de.b1.vocab.meinung",
     "de.b1.vocab.behaupten",
-    "de.b1.vocab.obwohl",
     "de.b1.vocab.trotzdem",
     "de.b1.vocab.quelle"
    ]
@@ -1197,8 +1189,7 @@
    },
    "items": [
     "de.b1.vocab.patient",
-    "de.b1.vocab.notfall",
-    "de.b1.vocab.pflegekraft"
+    "de.b1.vocab.notfall"
    ]
   },
   {
@@ -1261,7 +1252,6 @@
    "items": [
     "de.b1.vocab.patient",
     "de.b1.vocab.notfall",
-    "de.b1.vocab.pflegekraft",
     "de.b1.vocab.vermeiden",
     "de.b1.vocab.um_zu",
     "de.b1.vocab.damit"
@@ -1954,10 +1944,9 @@
    },
    "items": [
     "de.b1.vocab.bestehen",
-    "de.b1.vocab.faehigkeit",
-    "de.b1.vocab.regel",
-    "de.b1.vocab.sich_beschweren",
-    "de.b1.vocab.ausgeben",
+    "de.b1.vocab.arbeitslos",
+    "de.b1.vocab.teilen",
+    "de.b1.vocab.konflikt",
     "de.b1.vocab.schulden",
     "de.b1.vocab.umtauschen",
     "de.b1.vocab.natur",
@@ -1965,24 +1954,25 @@
     "de.b1.vocab.baum",
     "de.b1.vocab.nachrichten",
     "de.b1.vocab.journalist",
-    "de.b1.vocab.obwohl",
-    "de.b1.vocab.patient",
-    "de.b1.vocab.vermeiden",
-    "de.b1.vocab.kunst",
-    "de.b1.vocab.kuenstler",
-    "de.b1.vocab.bevor",
-    "de.b1.vocab.verbindung",
-    "de.b1.vocab.statt",
-    "de.b1.vocab.wahl",
-    "de.b1.vocab.gesellschaft",
-    "de.b1.vocab.gleich",
-    "de.b1.vocab.gluecklich",
-    "de.b1.vocab.vertrauen",
-    "de.b1.vocab.angst_haben_vor",
-    "de.b1.vocab.erfindung",
-    "de.b1.vocab.daten",
-    "de.b1.vocab.wachsend",
-    "de.b1.vocab.wettbewerb"
+    "de.b1.vocab.trotzdem",
+    "de.b1.vocab.notfall",
+    "de.b1.vocab.damit",
+    "de.b1.vocab.gemaelde",
+    "de.b1.vocab.nachdem",
+    "de.b1.vocab.stau",
+    "de.b1.vocab.wegen",
+    "de.b1.vocab.regierung",
+    "de.b1.vocab.buerger",
+    "de.b1.vocab.recht",
+    "de.b1.vocab.gefuehl",
+    "de.b1.vocab.eifersuechtig",
+    "de.b1.vocab.denken_an",
+    "de.b1.vocab.wissenschaft",
+    "de.b1.vocab.geraet",
+    "de.b1.vocab.fortschritt",
+    "de.b1.vocab.training",
+    "de.b1.vocab.weder_noch",
+    "de.b1.vocab.auslaender"
    ]
   },
   {
@@ -2015,26 +2005,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.bestehen.audio"
-  },
-  {
-   "id": "de.b1.vocab.wissen",
-   "lemma": "Wissen",
-   "article": "das",
-   "plural": null,
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "معرفة",
-    "en": "knowledge"
-   },
-   "conceptId": "c.b1.knowledge",
-   "sentenceIds": [
-    "de.b1.sent.u01_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.wissen.audio"
   },
   {
    "id": "de.b1.vocab.verbessern",
@@ -2237,42 +2207,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.ausgeben.audio"
-  },
-  {
-   "id": "de.b1.vocab.sparen",
-   "lemma": "sparen",
-   "article": null,
-   "plural": null,
-   "pos": "verb",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "يحوّش",
-    "en": "to save (money)"
-   },
-   "conceptId": "c.b1.save",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.sparen.audio"
-  },
-  {
-   "id": "de.b1.vocab.konto",
-   "lemma": "Konto",
-   "article": "das",
-   "plural": "Konten",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "حساب بنكي",
-    "en": "bank account"
-   },
-   "conceptId": "c.b1.account",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.konto.audio"
   },
   {
    "id": "de.b1.vocab.schulden",
@@ -2665,26 +2599,6 @@
    "audioId": "de.b1.vocab.behaupten.audio"
   },
   {
-   "id": "de.b1.vocab.obwohl",
-   "lemma": "obwohl",
-   "article": null,
-   "plural": null,
-   "pos": "conjunction",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "رغم إن",
-    "en": "although"
-   },
-   "conceptId": "c.b1.although",
-   "sentenceIds": [
-    "de.b1.sent.u06_02"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.obwohl.audio"
-  },
-  {
    "id": "de.b1.vocab.trotzdem",
    "lemma": "trotzdem",
    "article": null,
@@ -2759,26 +2673,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b1.vocab.notfall.audio"
-  },
-  {
-   "id": "de.b1.vocab.pflegekraft",
-   "lemma": "Pflegekraft",
-   "article": "die",
-   "plural": "Pflegekräfte",
-   "pos": "noun",
-   "level": "B1",
-   "freqRank": null,
-   "translations": {
-    "ar": "ممرض",
-    "en": "nurse"
-   },
-   "conceptId": "c.b1.nurse",
-   "sentenceIds": [
-    "de.b1.sent.u07_03"
-   ],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b1.vocab.pflegekraft.audio"
   },
   {
    "id": "de.b1.vocab.vermeiden",
@@ -5414,9 +5308,9 @@
    "lessonId": "de.b1.u01.l05",
    "unitId": "de.b1.u01",
    "type": "cloze",
-   "prompt": "Ich möchte mein ____ verbessern.",
-   "answer": "Wissen",
-   "base": "Wissen",
+   "prompt": "Ich möchte mein Wissen ____.",
+   "answer": "verbessern",
+   "base": "verbessern",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
   },
