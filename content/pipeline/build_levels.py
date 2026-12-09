@@ -28,7 +28,7 @@ sys.path.insert(0, str(ROOT / "content" / "data"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import starter_v2  # noqa: E402
-from levels import a1_topup  # noqa: E402
+from levels import a1_topup, c1_topup  # noqa: E402
 import enrich as enrich_mod  # noqa: E402
 
 LANGS = ("de", "nl", "sv")
@@ -146,9 +146,12 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         shared = next(x for x in oul["units"] if x["order"] == order)
         theme = shared["theme"]
         uid = f"{p}{key}"
+        # C1 carries extra rows and sentences in c1_topup.py.
+        extra_w = c1_topup.TOPUP.get(key, "") if level == "C1" else ""
+        extra_s = c1_topup.SENTENCES.get(key, "") if level == "C1" else ""
         # Sentences.
         sent_ids = []
-        for i, (en, ar, *forms) in enumerate(rows(u["sentences"], 5), start=1):
+        for i, (en, ar, *forms) in enumerate(rows(u["sentences"] + extra_s, 5), start=1):
             sid = f"{p}sent.{key}_{i:02d}"
             out["sentences"].append({
                 "id": sid, "text": forms[col], "translations": {"ar": ar, "en": en},
@@ -158,7 +161,7 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         # Words.
         word_ids = []
         unit_vocab = []
-        for concept, pos, en, ar, *forms in [r for r in rows(u["words"], 7) if r[0] not in skip]:
+        for concept, pos, en, ar, *forms in [r for r in rows(u["words"] + extra_w, 7) if r[0] not in skip]:
             lemma, article, plural = parse_word(forms[col], lang)
             e = starter_v2.vocab_entry(lang, level, lemma, article, plural, POS.get(pos, pos),
                                        en, ar, concept, taken)
