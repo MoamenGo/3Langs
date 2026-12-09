@@ -103,7 +103,8 @@
     "nl.b1.u02.l04",
     "nl.b1.u02.l05",
     "nl.b1.u02.l06",
-    "nl.b1.u02.l07"
+    "nl.b1.u02.l07",
+    "nl.b1.u02.l08"
    ],
    "sharedUnitId": "u.b1.02",
    "exerciseIds": [
@@ -288,7 +289,8 @@
     "nl.b1.u06.l03",
     "nl.b1.u06.l04",
     "nl.b1.u06.l05",
-    "nl.b1.u06.l06"
+    "nl.b1.u06.l06",
+    "nl.b1.u06.l07"
    ],
    "sharedUnitId": "u.b1.06",
    "exerciseIds": [
@@ -437,7 +439,8 @@
     "nl.b1.u09.l03",
     "nl.b1.u09.l04",
     "nl.b1.u09.l05",
-    "nl.b1.u09.l06"
+    "nl.b1.u09.l06",
+    "nl.b1.u09.l07"
    ],
    "sharedUnitId": "u.b1.09",
    "exerciseIds": [
@@ -576,7 +579,8 @@
     "nl.b1.u12.l03",
     "nl.b1.u12.l04",
     "nl.b1.u12.l05",
-    "nl.b1.u12.l06"
+    "nl.b1.u12.l06",
+    "nl.b1.u12.l07"
    ],
    "sharedUnitId": "u.b1.12",
    "exerciseIds": [
@@ -720,7 +724,8 @@
     "nl.b1.u15.l03",
     "nl.b1.u15.l04",
     "nl.b1.u15.l05",
-    "nl.b1.u15.l06"
+    "nl.b1.u15.l06",
+    "nl.b1.u15.l07"
    ],
    "sharedUnitId": "u.b1.15",
    "exerciseIds": [
@@ -1095,6 +1100,18 @@
    "id": "nl.b1.u02.l07",
    "unitId": "nl.b1.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Job search and applications",
+    "ar": "قراءة: البحث عن شغل والتقديم"
+   },
+   "items": [],
+   "textId": "nl.b1.text.car_or_no_car"
+  },
+  {
+   "id": "nl.b1.u02.l08",
+   "unitId": "nl.b1.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1838,6 +1855,18 @@
    "id": "nl.b1.u06.l06",
    "unitId": "nl.b1.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media and news",
+    "ar": "قراءة: الإعلام والأخبار"
+   },
+   "items": [],
+   "textId": "nl.b1.text.how_i_read_the_news"
+  },
+  {
+   "id": "nl.b1.u06.l07",
+   "unitId": "nl.b1.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -2335,6 +2364,18 @@
    "id": "nl.b1.u09.l06",
    "unitId": "nl.b1.u09",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Travel and mobility",
+    "ar": "قراءة: السفر والتنقل"
+   },
+   "items": [],
+   "textId": "nl.b1.text.one_form_three_weeks"
+  },
+  {
+   "id": "nl.b1.u09.l07",
+   "unitId": "nl.b1.u09",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2872,6 +2913,18 @@
    "id": "nl.b1.u12.l06",
    "unitId": "nl.b1.u12",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and technology",
+    "ar": "قراءة: العلوم والتكنولوجيا"
+   },
+   "items": [],
+   "textId": "nl.b1.text.starting_school_again"
+  },
+  {
+   "id": "nl.b1.u12.l07",
+   "unitId": "nl.b1.u12",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 12 review",
@@ -3438,6 +3491,18 @@
    "id": "nl.b1.u15.l06",
    "unitId": "nl.b1.u15",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Formal letters and emails",
+    "ar": "قراءة: الرسائل والإيميلات الرسمية"
+   },
+   "items": [],
+   "textId": "nl.b1.text.three_days_in_lisbon"
+  },
+  {
+   "id": "nl.b1.u15.l07",
+   "unitId": "nl.b1.u15",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 15 review",
@@ -18792,7 +18857,250 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "nl.b1.text.car_or_no_car",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Hebben we de auto nog nodig?",
+   "body": "In mijn stad gaat het gesprek vaak over de auto. Volgens mij hebben de meeste mensen in de stad geen eigen auto nodig. De belangrijkste factor is de ruimte: parkeerplaatsen kosten de stad veel geld en de lucht wordt slechter. Een tegenargument is dat gezinnen op het platteland een auto nodig hebben. Dat klopt, maar in de stad zijn er bussen, trams en fietspaden. De trend laat zien: steeds meer jonge mensen gaan met de fiets naar het werk. De uitkomst is duidelijk: minder verkeer, minder lawaai en meer ruimte voor mensen.",
+   "translation": {
+    "en": "In my city the car is often the topic of discussion. In my opinion most people in the city do not need their own car. The most important factor is space: parking spaces cost the city a lot of money, and the air gets worse. A counterargument is that families in the countryside need a car. That is true, but in the city there are buses, trams and cycle lanes. The trend shows: more and more young people cycle to work. The outcome is clear: less traffic, less noise and more space for people.",
+    "ar": "في مدينتي الكلام كتير عن العربية. في رأيي معظم الناس في المدينة مش محتاجين عربية خاصة. أهم عامل هو المساحة: الجراجات بتكلف المدينة فلوس كتير، والهوا بيبقى أوحش. في حجة مضادة إن الأسر في الريف محتاجة عربية. ده صح، بس في المدينة فيه أتوبيسات وترامات وحارات دراجات. الاتجاه بيوضح إن الشباب بقوا بيروحوا الشغل بالعجلة. النتيجة واضحة: مرور أقل، دوشة أقل، ومساحة أكتر للناس."
+   },
+   "glossary": [
+    "nl.b1.vocab.aanpak",
+    "nl.b1.vocab.factor",
+    "nl.b1.vocab.tegenargument",
+    "nl.b1.vocab.trend",
+    "nl.b1.vocab.uitkomst"
+   ],
+   "questions": [
+    {
+     "question": "Wat is volgens de tekst de belangrijkste factor?",
+     "options": [
+      "De prijs",
+      "De ruimte",
+      "De snelheid"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat zegt de tekst over jonge mensen?",
+     "options": [
+      "Ze rijden meer auto",
+      "Ze fietsen",
+      "Ze nemen alleen de bus"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Welk tegenargument noemt de tekst?",
+     "options": [
+      "Gezinnen op het platteland hebben een auto nodig",
+      "Auto's zijn te duur",
+      "Bussen zijn te langzaam"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.text.car_or_no_car.audio",
+   "wordCount": 92
+  },
+  {
+   "id": "nl.b1.text.how_i_read_the_news",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Hoe ik het nieuws lees",
+   "body": "Vroeger kocht ik elke ochtend een krant. Tegenwoordig lees ik het nieuws online, maar ik ben voorzichtiger geworden. Veel koppen zijn misleidend en sommige artikelen noemen hun bronnen niet. Daarom controleer ik een bericht in twee verschillende kranten. Als beide hetzelfde cijfer noemen, is de informatie waarschijnlijk juist. Vooral de berichtgeving over politiek is belangrijk: een krant zonder duidelijke bronnen verliest snel haar geloofwaardigheid. Mijn regel is simpel: eerst controleren, dan delen.",
+   "translation": {
+    "en": "In the past I bought a newspaper every morning. Today I read the news online, but I have become more careful. Many headlines are misleading, and some articles do not name their sources. That is why I check a piece of news in two different newspapers. If both name the same figure, the information is probably correct. Reporting on politics is especially important: a newspaper without clear sources quickly loses its credibility. My rule is simple: check first, then share.",
+    "ar": "زمان كنت بشتري جرانة كل صباح. النهاردة بقرا الأخبار أونلاين، بس بقيت أحوط أكتر. عناوين كتير مضللة، ومقالات كتير مش بتذكر مصادرها. عشان كده براجع الخبر في جرانتين مختلفتين. لو الاتنين ذكروا نفس الرقم، المعلومة غالبا صح. التغطية السياسية مهمة بشكل خاص: جرانة من غير مصادر واضحة بتفقد مصداقيتها بسرعة. قاعدتي بسيطة: راجع الأول، وبعدين شير."
+   },
+   "glossary": [
+    "nl.b1.vocab.berichtgeving",
+    "nl.b1.vocab.geloofwaardigheid"
+   ],
+   "questions": [
+    {
+     "question": "Waar leest de verteller tegenwoordig het nieuws?",
+     "options": [
+      "In de krant",
+      "Online",
+      "Op de radio"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat doet hij om een bericht te controleren?",
+     "options": [
+      "Hij vraagt een vriend",
+      "Hij leest twee kranten",
+      "Hij wacht een dag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat verliest een krant zonder duidelijke bronnen?",
+     "options": [
+      "Geld",
+      "Lezers",
+      "Geloofwaardigheid"
+     ],
+     "answer": 2
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.text.how_i_read_the_news.audio",
+   "wordCount": 72
+  },
+  {
+   "id": "nl.b1.text.one_form_three_weeks",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Eén formulier, drie weken",
+   "body": "Toen ik naar het nieuwe appartement verhuisde, had ik een verblijfsvergunning nodig. De ambtenaar gaf me een formulier en zei: de deadline is drie weken. Ik vulde het aanvraagformulier 's avonds in en bracht alle papieren naar de instantie. Na twee weken kwam er een brief: er ontbrak een document. Ik was gefrustreerd, maar de vrouw aan de balie hielp me. Uiteindelijk duurde alles vijf weken. Vandaag weet ik: bureaucratie is traag, maar met geduld en duidelijke kopieën werkt het.",
+   "translation": {
+    "en": "When I moved into the new flat I needed a residence permit. The official gave me a form and said: the deadline is three weeks. I filled in the application form in the evening and took all the papers to the authority. After two weeks a letter arrived: one document was missing. I was frustrated, but the woman at the counter helped me. In the end everything took five weeks. Today I know: bureaucracy is slow, but with patience and clear copies it works.",
+    "ar": "لما عزلت الشقة الجديدة كنت محتاج إقامة. الموظف إداني استمارة وقال: آخر ميعاد تلات أسابيع. مليت الاستمارة بالليل ووديت كل الورق للجهة. بعد أسبوعين وصل جواب: ناقص مستند. اتضايقت، بس الست اللي على الشباك ساعدتني. في الآخر كله خد خمس أسابيع. النهاردة عارف إن البيروقراطية بطيئة، بس بالصبر والصور الواضحة بتشتغل."
+   },
+   "glossary": [
+    "nl.b1.vocab.bureaucratie"
+   ],
+   "questions": [
+    {
+     "question": "Wat had de verteller nodig?",
+     "options": [
+      "Een werkvergunning",
+      "Een verblijfsvergunning",
+      "Een visum"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Hoe lang was de deadline?",
+     "options": [
+      "Twee weken",
+      "Drie weken",
+      "Vijf weken"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Waarom kwam er na twee weken een brief?",
+     "options": [
+      "Er ontbrak een document",
+      "De aanvraag was te laat",
+      "Het formulier was fout"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.text.one_form_three_weeks.audio",
+   "wordCount": 80
+  },
+  {
+   "id": "nl.b1.text.starting_school_again",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Waarom ik opnieuw ben begonnen",
+   "body": "Op mijn zeventiende verliet ik de school zonder diploma. Ik werkte in een magazijn en verdiende weinig. Op mijn vijfentwintigste schreef ik me in voor een avondcursus. De lessen waren zwaar: overdag werk, 's avonds colleges. Mijn aanwezigheid was niet altijd perfect en één keer slaagde ik niet voor een examen. Maar de feedback van mijn lerares was duidelijk: je leert langzaam, maar je leert het goed. Na twee semesters had ik mijn certificaat. Onderwijs is geen wedstrijd.",
+   "translation": {
+    "en": "At seventeen I left school without a qualification. I worked in a warehouse and earned little. At twenty-five I signed up for an evening course. The lessons were hard: work during the day, lectures in the evening. My attendance was not always perfect, and once I failed an exam. But my teacher's feedback was clear: you learn slowly, but you learn it properly. After two semesters I had my certificate. Education is not a race.",
+    "ar": "في سبعتاشر سنة سبت المدرسة من غير شهادة. اشتغلت في مخزن وكنت بقبض قليل. في خمسة وعشرين سنة سجلت في كورس مسائي. الدروس كانت تعب: شغل بالنهار ومحاضرات بالليل. حضوري مكانش دايما كامل، ومرة م نجحتش في امتحان. بس ملاحظات المدرسة كانت واضحة: بتتعلم ببطء، بس بتتعلم صح. بعد ترمين أخدت الشهادة. التعليم مش سباق."
+   },
+   "glossary": [
+    "nl.b1.vocab.aanwezigheid"
+   ],
+   "questions": [
+    {
+     "question": "Hoe oud was hij toen hij de school verliet?",
+     "options": [
+      "Vijftien",
+      "Zeventien",
+      "Vijfentwintig"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wanneer had hij les?",
+     "options": [
+      "In de ochtend",
+      "In de avond",
+      "In het weekend"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat zei de lerares?",
+     "options": [
+      "Je leert te langzaam",
+      "Je leert langzaam, maar goed",
+      "Je moet stoppen"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.text.starting_school_again.audio",
+   "wordCount": 78
+  },
+  {
+   "id": "nl.b1.text.three_days_in_lisbon",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Drie dagen in Lissabon",
+   "body": "Onze reis begon met een tussenstop in Madrid. De overstap was krap en onze bagage kwam pas de volgende dag. In Lissabon woonden we in een klein pension in de oude wijk. De eerste ochtend maakten we een rondleiding door de oude stad; de gids vertelde ons de geschiedenis van elke straat. De tweede dag namen we de tram naar de kust. De laatste avond aten we in een klein restaurant en luisterden naar fado. Conclusie: de vertraging was vervelend, maar de reis was het waard.",
+   "translation": {
+    "en": "Our trip began with a layover in Madrid. The connection was tight, and our luggage only arrived the next day. In Lisbon we stayed in a small guesthouse in the old quarter. On the first morning we took a guided tour of the old town; the guide told us the history of every street. On the second day we took the tram to the coast. On the last evening we ate in a small restaurant and listened to fado. Verdict: the delay was annoying, but the trip was worth it.",
+    "ar": "رحلتنا بدأت بتوقف في مدريد. الربط كان ضيق، وعفشنا وصل تاني يوم. في لشبونة قعدنا في بيت ضيافة صغير في الحي القديم. أول صباح عملنا جولة في البلدة القديمة؛ المرشد حكالنا تاريخ كل شارع. تاني يوم أخدنا الترام للساحل. آخر ليلة أكلنا في مطعم صغير وسمعنا فادو. الخلاصة: التأخير كان مزعج، بس الرحلة كانت تستاهل."
+   },
+   "glossary": [
+    "nl.b1.vocab.tussenstop",
+    "nl.b1.vocab.rondleiding",
+    "nl.b1.vocab.tussenlanding"
+   ],
+   "questions": [
+    {
+     "question": "Waar was de tussenstop?",
+     "options": [
+      "In Lissabon",
+      "In Madrid",
+      "In Porto"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wanneer kwam de bagage?",
+     "options": [
+      "Op de eerste dag",
+      "De volgende dag",
+      "Helemaal niet"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat deden ze de laatste avond?",
+     "options": [
+      "Ze gingen naar het museum",
+      "Ze luisterden naar fado",
+      "Ze gingen naar de kust"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b1.text.three_days_in_lisbon.audio",
+   "wordCount": 86
+  }
+ ],
  "writingPrompts": [
   {
    "id": "nl.b1.write.u01",
@@ -19038,7 +19346,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.01",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "Volgens mij heeft deze ____ meer voordelen dan nadelen.",
@@ -19049,7 +19357,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.02",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "De ____ laat zien dat jongeren minder kranten lezen.",
@@ -19060,7 +19368,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.03",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "De uitkomst van de ____ was een duidelijk compromis.",
@@ -19071,7 +19379,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.04",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "Een belangrijke ____ is de prijs.",
@@ -19082,7 +19390,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.05",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "Geef me alsjeblieft één voorbeeld en één ____.",
@@ -19093,7 +19401,7 @@
   },
   {
    "id": "nl.b1.u02.cloze.06",
-   "lessonId": "nl.b1.u02.l07",
+   "lessonId": "nl.b1.u02.l08",
    "unitId": "nl.b1.u02",
    "type": "cloze",
    "prompt": "Het concept is duidelijk, maar de ____ is nog vaag.",
@@ -19434,7 +19742,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.01",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "De journalist zegt dat het ____ waar is.",
@@ -19445,7 +19753,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.02",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "Hoewel het laat was, heb ik het ____ gelezen.",
@@ -19456,7 +19764,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.03",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "Het regende; ____ zijn we naar buiten gegaan.",
@@ -19467,7 +19775,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.04",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "De kop was misleidend en het ____ had geen bronnen.",
@@ -19478,7 +19786,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.05",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "De krant publiceerde een rectificatie op de ____.",
@@ -19489,7 +19797,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.06",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "Dit ____ films is populair bij een jong publiek.",
@@ -19500,7 +19808,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.07",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "____ kan de politiek bekritiseren zonder onbeleefd te zijn.",
@@ -19511,7 +19819,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.08",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "Het ____ kwam twee uur voor de deadline.",
@@ -19522,7 +19830,7 @@
   },
   {
    "id": "nl.b1.u06.cloze.09",
-   "lessonId": "nl.b1.u06.l06",
+   "lessonId": "nl.b1.u06.l07",
    "unitId": "nl.b1.u06",
    "type": "cloze",
    "prompt": "Ik controleer de ____ van twee verschillende kranten.",
@@ -19830,7 +20138,7 @@
   },
   {
    "id": "nl.b1.u09.cloze.01",
-   "lessonId": "nl.b1.u09.l06",
+   "lessonId": "nl.b1.u09.l07",
    "unitId": "nl.b1.u09",
    "type": "cloze",
    "prompt": "____ de file heb ik de trein gemist.",
@@ -19841,7 +20149,7 @@
   },
   {
    "id": "nl.b1.u09.cloze.02",
-   "lessonId": "nl.b1.u09.l06",
+   "lessonId": "nl.b1.u09.l07",
    "unitId": "nl.b1.u09",
    "type": "cloze",
    "prompt": "____ de auto neem ik de fiets.",
@@ -19852,7 +20160,7 @@
   },
   {
    "id": "nl.b1.u09.cloze.03",
-   "lessonId": "nl.b1.u09.l06",
+   "lessonId": "nl.b1.u09.l07",
    "unitId": "nl.b1.u09",
    "type": "cloze",
    "prompt": "De ____ helpt gezinnen met een laag inkomen.",
@@ -19863,7 +20171,7 @@
   },
   {
    "id": "nl.b1.u09.cloze.04",
-   "lessonId": "nl.b1.u09.l06",
+   "lessonId": "nl.b1.u09.l07",
    "unitId": "nl.b1.u09",
    "type": "cloze",
    "prompt": "____ en werkloosheid zijn de belangrijkste onderwerpen van het debat.",
@@ -20105,7 +20413,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.01",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "Het nieuw ontwikkelde ____ is heel snel.",
@@ -20116,7 +20424,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.02",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "De ____ hoeveelheid gegevens is een probleem.",
@@ -20127,7 +20435,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.03",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "De beurs dekt het ____ voor één semester.",
@@ -20138,7 +20446,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.04",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "____ is een voorwaarde voor het examen.",
@@ -20149,7 +20457,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.05",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "Ik heb je feedback nodig op de eerste ____ van mijn opstel.",
@@ -20160,7 +20468,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.06",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "Ze studeerde af met een goede graad en een certificaat in ____.",
@@ -20171,7 +20479,7 @@
   },
   {
    "id": "nl.b1.u12.cloze.07",
-   "lessonId": "nl.b1.u12.l06",
+   "lessonId": "nl.b1.u12.l07",
    "unitId": "nl.b1.u12",
    "type": "cloze",
    "prompt": "Tweetalige leerlingen bereiken vaak een hoog niveau in ____.",
@@ -20424,7 +20732,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.01",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "Ik zou u ____ zijn voor een snel antwoord.",
@@ -20435,7 +20743,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.02",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "Ik wil graag mijn aanmelding ____.",
@@ -20446,7 +20754,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.03",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "We hadden een ____ van drie uur in Istanbul.",
@@ -20457,7 +20765,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.04",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "De ____ maakte me twee dagen moe.",
@@ -20468,7 +20776,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.05",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "De ____ is naast de gate.",
@@ -20479,7 +20787,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.06",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "We boekten een ____ en een uitstapje naar de kust.",
@@ -20490,7 +20798,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.07",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "De reisgids raadt een ____ langs het gebergte aan.",
@@ -20501,7 +20809,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.08",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "In het ____ staat de kust vol backpackers.",
@@ -20512,7 +20820,7 @@
   },
   {
    "id": "nl.b1.u15.cloze.09",
-   "lessonId": "nl.b1.u15.l06",
+   "lessonId": "nl.b1.u15.l07",
    "unitId": "nl.b1.u15",
    "type": "cloze",
    "prompt": "De ____ veranderde twee uur tijdens de vlucht.",

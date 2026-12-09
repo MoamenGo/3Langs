@@ -104,7 +104,8 @@
     "de.b1.u02.l04",
     "de.b1.u02.l05",
     "de.b1.u02.l06",
-    "de.b1.u02.l07"
+    "de.b1.u02.l07",
+    "de.b1.u02.l08"
    ],
    "sharedUnitId": "u.b1.02",
    "exerciseIds": [
@@ -290,7 +291,8 @@
     "de.b1.u06.l03",
     "de.b1.u06.l04",
     "de.b1.u06.l05",
-    "de.b1.u06.l06"
+    "de.b1.u06.l06",
+    "de.b1.u06.l07"
    ],
    "sharedUnitId": "u.b1.06",
    "exerciseIds": [
@@ -438,7 +440,8 @@
     "de.b1.u09.l03",
     "de.b1.u09.l04",
     "de.b1.u09.l05",
-    "de.b1.u09.l06"
+    "de.b1.u09.l06",
+    "de.b1.u09.l07"
    ],
    "sharedUnitId": "u.b1.09",
    "exerciseIds": [
@@ -576,7 +579,8 @@
     "de.b1.u12.l03",
     "de.b1.u12.l04",
     "de.b1.u12.l05",
-    "de.b1.u12.l06"
+    "de.b1.u12.l06",
+    "de.b1.u12.l07"
    ],
    "sharedUnitId": "u.b1.12",
    "exerciseIds": [
@@ -718,7 +722,8 @@
     "de.b1.u15.l03",
     "de.b1.u15.l04",
     "de.b1.u15.l05",
-    "de.b1.u15.l06"
+    "de.b1.u15.l06",
+    "de.b1.u15.l07"
    ],
    "sharedUnitId": "u.b1.15",
    "exerciseIds": [
@@ -1093,6 +1098,18 @@
    "id": "de.b1.u02.l07",
    "unitId": "de.b1.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Job search and applications",
+    "ar": "قراءة: البحث عن شغل والتقديم"
+   },
+   "items": [],
+   "textId": "de.b1.text.car_or_no_car"
+  },
+  {
+   "id": "de.b1.u02.l08",
+   "unitId": "de.b1.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1836,6 +1853,18 @@
    "id": "de.b1.u06.l06",
    "unitId": "de.b1.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media and news",
+    "ar": "قراءة: الإعلام والأخبار"
+   },
+   "items": [],
+   "textId": "de.b1.text.how_i_read_the_news"
+  },
+  {
+   "id": "de.b1.u06.l07",
+   "unitId": "de.b1.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -2333,6 +2362,18 @@
    "id": "de.b1.u09.l06",
    "unitId": "de.b1.u09",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Travel and mobility",
+    "ar": "قراءة: السفر والتنقل"
+   },
+   "items": [],
+   "textId": "de.b1.text.one_form_three_weeks"
+  },
+  {
+   "id": "de.b1.u09.l07",
+   "unitId": "de.b1.u09",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2870,6 +2911,18 @@
    "id": "de.b1.u12.l06",
    "unitId": "de.b1.u12",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and technology",
+    "ar": "قراءة: العلوم والتكنولوجيا"
+   },
+   "items": [],
+   "textId": "de.b1.text.starting_school_again"
+  },
+  {
+   "id": "de.b1.u12.l07",
+   "unitId": "de.b1.u12",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 12 review",
@@ -3436,6 +3489,18 @@
    "id": "de.b1.u15.l06",
    "unitId": "de.b1.u15",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Formal letters and emails",
+    "ar": "قراءة: الرسائل والإيميلات الرسمية"
+   },
+   "items": [],
+   "textId": "de.b1.text.three_days_in_lisbon"
+  },
+  {
+   "id": "de.b1.u15.l07",
+   "unitId": "de.b1.u15",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 15 review",
@@ -18815,7 +18880,250 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "de.b1.text.car_or_no_car",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Brauchen wir das Auto noch?",
+   "body": "In meiner Stadt wird oft über das Auto diskutiert. Meiner Meinung nach brauchen die meisten Menschen in der Stadt kein eigenes Auto. Der wichtigste Faktor ist der Platz: Parkplätze kosten die Stadt viel Geld, und die Luft wird schlechter. Ein Gegenargument ist, dass Familien auf dem Land ein Auto brauchen. Das stimmt, aber in der Stadt gibt es Busse, Straßenbahnen und Radwege. Der Trend zeigt: Immer mehr junge Leute fahren mit dem Rad zur Arbeit. Das Ergebnis ist klar - weniger Verkehr, weniger Lärm und mehr Platz für Menschen.",
+   "translation": {
+    "en": "In my city the car is often the topic of discussion. In my opinion most people in the city do not need their own car. The most important factor is space: parking spaces cost the city a lot of money, and the air gets worse. A counterargument is that families in the countryside need a car. That is true, but in the city there are buses, trams and cycle lanes. The trend shows: more and more young people cycle to work. The outcome is clear: less traffic, less noise and more space for people.",
+    "ar": "في مدينتي الكلام كتير عن العربية. في رأيي معظم الناس في المدينة مش محتاجين عربية خاصة. أهم عامل هو المساحة: الجراجات بتكلف المدينة فلوس كتير، والهوا بيبقى أوحش. في حجة مضادة إن الأسر في الريف محتاجة عربية. ده صح، بس في المدينة فيه أتوبيسات وترامات وحارات دراجات. الاتجاه بيوضح إن الشباب بقوا بيروحوا الشغل بالعجلة. النتيجة واضحة: مرور أقل، دوشة أقل، ومساحة أكتر للناس."
+   },
+   "glossary": [
+    "de.b1.vocab.herangehensweise",
+    "de.b1.vocab.faktor",
+    "de.b1.vocab.gegenargument",
+    "de.b1.vocab.trend",
+    "de.b1.vocab.resultat"
+   ],
+   "questions": [
+    {
+     "question": "Was ist laut dem Text der wichtigste Faktor?",
+     "options": [
+      "Der Preis",
+      "Der Platz",
+      "Die Geschwindigkeit"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was sagt der Text über junge Leute?",
+     "options": [
+      "Sie fahren mehr Auto",
+      "Sie fahren mit dem Rad",
+      "Sie fahren nur Bus"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Welches Gegenargument nennt der Text?",
+     "options": [
+      "Familien auf dem Land brauchen ein Auto",
+      "Autos sind zu teuer",
+      "Busse sind zu langsam"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.text.car_or_no_car.audio",
+   "wordCount": 89
+  },
+  {
+   "id": "de.b1.text.how_i_read_the_news",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Wie ich Nachrichten lese",
+   "body": "Früher habe ich jeden Morgen eine Zeitung gekauft. Heute lese ich die Nachrichten online, aber ich bin vorsichtiger geworden. Viele Schlagzeilen sind irreführend, und manche Artikel nennen ihre Quellen nicht. Deshalb prüfe ich eine Nachricht in zwei verschiedenen Zeitungen. Wenn beide dieselbe Zahl nennen, ist die Information wahrscheinlich richtig. Besonders wichtig ist die Berichterstattung über Politik: Eine Zeitung ohne klare Quellen verliert schnell ihre Glaubwürdigkeit. Meine Regel ist einfach - erst prüfen, dann teilen.",
+   "translation": {
+    "en": "In the past I bought a newspaper every morning. Today I read the news online, but I have become more careful. Many headlines are misleading, and some articles do not name their sources. That is why I check a piece of news in two different newspapers. If both name the same figure, the information is probably correct. Reporting on politics is especially important: a newspaper without clear sources quickly loses its credibility. My rule is simple: check first, then share.",
+    "ar": "زمان كنت بشتري جرانة كل صباح. النهاردة بقرا الأخبار أونلاين، بس بقيت أحوط أكتر. عناوين كتير مضللة، ومقالات كتير مش بتذكر مصادرها. عشان كده براجع الخبر في جرانتين مختلفتين. لو الاتنين ذكروا نفس الرقم، المعلومة غالبا صح. التغطية السياسية مهمة بشكل خاص: جرانة من غير مصادر واضحة بتفقد مصداقيتها بسرعة. قاعدتي بسيطة: راجع الأول، وبعدين شير."
+   },
+   "glossary": [
+    "de.b1.vocab.berichterstattung",
+    "de.b1.vocab.glaubwuerdigkeit"
+   ],
+   "questions": [
+    {
+     "question": "Wo liest der Erzähler heute die Nachrichten?",
+     "options": [
+      "In der Zeitung",
+      "Online",
+      "Im Radio"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was macht er, wenn er eine Nachricht prüfen will?",
+     "options": [
+      "Er fragt einen Freund",
+      "Er liest zwei Zeitungen",
+      "Er wartet einen Tag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was verliert eine Zeitung ohne klare Quellen?",
+     "options": [
+      "Geld",
+      "Leser",
+      "Glaubwürdigkeit"
+     ],
+     "answer": 2
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.text.how_i_read_the_news.audio",
+   "wordCount": 74
+  },
+  {
+   "id": "de.b1.text.one_form_three_weeks",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Ein Formular, drei Wochen",
+   "body": "Als ich in die neue Wohnung zog, brauchte ich eine Aufenthaltserlaubnis. Der Beamte gab mir ein Formular und sagte: Die Frist ist drei Wochen. Ich füllte das Antragsformular am Abend aus und brachte alle Papiere zur Behörde. Nach zwei Wochen kam ein Brief: Ein Dokument fehlte. Ich war frustriert, aber die Frau am Schalter half mir. Am Ende dauerte alles fünf Wochen. Heute weiß ich: Bürokratie ist langsam, aber mit Geduld und klaren Kopien funktioniert sie.",
+   "translation": {
+    "en": "When I moved into the new flat I needed a residence permit. The official gave me a form and said: the deadline is three weeks. I filled in the application form in the evening and took all the papers to the authority. After two weeks a letter arrived: one document was missing. I was frustrated, but the woman at the counter helped me. In the end everything took five weeks. Today I know: bureaucracy is slow, but with patience and clear copies it works.",
+    "ar": "لما عزلت الشقة الجديدة كنت محتاج إقامة. الموظف إداني استمارة وقال: آخر ميعاد تلات أسابيع. مليت الاستمارة بالليل ووديت كل الورق للجهة. بعد أسبوعين وصل جواب: ناقص مستند. اتضايقت، بس الست اللي على الشباك ساعدتني. في الآخر كله خد خمس أسابيع. النهاردة عارف إن البيروقراطية بطيئة، بس بالصبر والصور الواضحة بتشتغل."
+   },
+   "glossary": [
+    "de.b1.vocab.buerokratie"
+   ],
+   "questions": [
+    {
+     "question": "Was brauchte der Erzähler?",
+     "options": [
+      "Eine Arbeitserlaubnis",
+      "Eine Aufenthaltserlaubnis",
+      "Ein Visum"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wie lange war die Frist?",
+     "options": [
+      "Zwei Wochen",
+      "Drei Wochen",
+      "Fünf Wochen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Warum kam nach zwei Wochen ein Brief?",
+     "options": [
+      "Ein Dokument fehlte",
+      "Der Antrag war zu spät",
+      "Das Formular war falsch"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.text.one_form_three_weeks.audio",
+   "wordCount": 76
+  },
+  {
+   "id": "de.b1.text.starting_school_again",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Warum ich noch einmal angefangen habe",
+   "body": "Mit siebzehn habe ich die Schule ohne Abschluss verlassen. Ich arbeitete in einem Lager und verdiente wenig. Mit fünfundzwanzig habe ich mich für einen Abendkurs angemeldet. Der Unterricht war anstrengend: tagsüber Arbeit, abends Vorlesungen. Meine Anwesenheit war nicht immer perfekt, und einmal habe ich eine Prüfung nicht bestanden. Aber die Rückmeldung meiner Lehrerin war klar: Du lernst langsam, aber du lernst richtig. Nach zwei Semestern hatte ich mein Zertifikat. Bildung ist kein Wettlauf.",
+   "translation": {
+    "en": "At seventeen I left school without a qualification. I worked in a warehouse and earned little. At twenty-five I signed up for an evening course. The lessons were hard: work during the day, lectures in the evening. My attendance was not always perfect, and once I failed an exam. But my teacher's feedback was clear: you learn slowly, but you learn it properly. After two semesters I had my certificate. Education is not a race.",
+    "ar": "في سبعتاشر سنة سبت المدرسة من غير شهادة. اشتغلت في مخزن وكنت بقبض قليل. في خمسة وعشرين سنة سجلت في كورس مسائي. الدروس كانت تعب: شغل بالنهار ومحاضرات بالليل. حضوري مكانش دايما كامل، ومرة م نجحتش في امتحان. بس ملاحظات المدرسة كانت واضحة: بتتعلم ببطء، بس بتتعلم صح. بعد ترمين أخدت الشهادة. التعليم مش سباق."
+   },
+   "glossary": [
+    "de.b1.vocab.anwesenheit"
+   ],
+   "questions": [
+    {
+     "question": "Mit wie vielen Jahren verließ er die Schule?",
+     "options": [
+      "Mit fünfzehn",
+      "Mit siebzehn",
+      "Mit fünfundzwanzig"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wann hatte er Unterricht?",
+     "options": [
+      "Am Morgen",
+      "Am Abend",
+      "Am Wochenende"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was sagte die Lehrerin?",
+     "options": [
+      "Du lernst zu langsam",
+      "Du lernst langsam, aber richtig",
+      "Du solltest aufhören"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.text.starting_school_again.audio",
+   "wordCount": 73
+  },
+  {
+   "id": "de.b1.text.three_days_in_lisbon",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Drei Tage in Lissabon",
+   "body": "Unsere Reise begann mit einem Zwischenstopp in Madrid. Der Anschluss war knapp, und unser Gepäck kam erst am nächsten Tag. In Lissabon wohnten wir in einer kleinen Pension im alten Viertel. Am ersten Morgen machten wir eine Führung durch die Altstadt; der Reiseführer erklärte uns die Geschichte jeder Straße. Am zweiten Tag fuhren wir mit der Straßenbahn an die Küste. Am letzten Abend aßen wir in einem kleinen Restaurant und hörten Fado. Fazit: Die Verspätung war ärgerlich, aber die Reise war es wert.",
+   "translation": {
+    "en": "Our trip began with a layover in Madrid. The connection was tight, and our luggage only arrived the next day. In Lisbon we stayed in a small guesthouse in the old quarter. On the first morning we took a guided tour of the old town; the guide told us the history of every street. On the second day we took the tram to the coast. On the last evening we ate in a small restaurant and listened to fado. Verdict: the delay was annoying, but the trip was worth it.",
+    "ar": "رحلتنا بدأت بتوقف في مدريد. الربط كان ضيق، وعفشنا وصل تاني يوم. في لشبونة قعدنا في بيت ضيافة صغير في الحي القديم. أول صباح عملنا جولة في البلدة القديمة؛ المرشد حكالنا تاريخ كل شارع. تاني يوم أخدنا الترام للساحل. آخر ليلة أكلنا في مطعم صغير وسمعنا فادو. الخلاصة: التأخير كان مزعج، بس الرحلة كانت تستاهل."
+   },
+   "glossary": [
+    "de.b1.vocab.zwischenstopp",
+    "de.b1.vocab.fuehrung",
+    "de.b1.vocab.aufenthalt"
+   ],
+   "questions": [
+    {
+     "question": "Wo war der Zwischenstopp?",
+     "options": [
+      "In Lissabon",
+      "In Madrid",
+      "In Porto"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wann kam das Gepäck?",
+     "options": [
+      "Am ersten Tag",
+      "Am nächsten Tag",
+      "Gar nicht"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was machten sie am letzten Abend?",
+     "options": [
+      "Sie gingen ins Museum",
+      "Sie hörten Fado",
+      "Sie fuhren an die Küste"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b1.text.three_days_in_lisbon.audio",
+   "wordCount": 83
+  }
+ ],
  "writingPrompts": [
   {
    "id": "de.b1.write.u01",
@@ -19072,7 +19380,7 @@
   },
   {
    "id": "de.b1.u02.cloze.01",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Meiner Meinung nach hat diese ____ mehr Vorteile als Nachteile.",
@@ -19083,7 +19391,7 @@
   },
   {
    "id": "de.b1.u02.cloze.02",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Der ____ zeigt, dass junge Leute weniger Zeitungen lesen.",
@@ -19094,7 +19402,7 @@
   },
   {
    "id": "de.b1.u02.cloze.03",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Das Resultat der ____ war ein klarer Kompromiss.",
@@ -19105,7 +19413,7 @@
   },
   {
    "id": "de.b1.u02.cloze.04",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Ein wichtiger ____ ist der Preis.",
@@ -19116,7 +19424,7 @@
   },
   {
    "id": "de.b1.u02.cloze.05",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Gib mir bitte ein Beispiel und ein ____.",
@@ -19127,7 +19435,7 @@
   },
   {
    "id": "de.b1.u02.cloze.06",
-   "lessonId": "de.b1.u02.l07",
+   "lessonId": "de.b1.u02.l08",
    "unitId": "de.b1.u02",
    "type": "cloze",
    "prompt": "Das Konzept ist klar, aber die ____ ist noch vage.",
@@ -19479,7 +19787,7 @@
   },
   {
    "id": "de.b1.u06.cloze.01",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Obwohl es spät war, habe ich den ____ gelesen.",
@@ -19490,7 +19798,7 @@
   },
   {
    "id": "de.b1.u06.cloze.02",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Es regnete; ____ sind wir hinausgegangen.",
@@ -19501,7 +19809,7 @@
   },
   {
    "id": "de.b1.u06.cloze.03",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Die Schlagzeile war irreführend, und der ____ hatte keine Quellen.",
@@ -19512,7 +19820,7 @@
   },
   {
    "id": "de.b1.u06.cloze.04",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Die Zeitung veröffentlichte eine Richtigstellung auf der ____.",
@@ -19523,7 +19831,7 @@
   },
   {
    "id": "de.b1.u06.cloze.05",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Diese ____ von Filmen ist beim jungen Publikum beliebt.",
@@ -19534,7 +19842,7 @@
   },
   {
    "id": "de.b1.u06.cloze.06",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "____ kann Politik kritisieren, ohne unhöflich zu sein.",
@@ -19545,7 +19853,7 @@
   },
   {
    "id": "de.b1.u06.cloze.07",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Die ____ kam zwei Stunden vor der Frist.",
@@ -19556,7 +19864,7 @@
   },
   {
    "id": "de.b1.u06.cloze.08",
-   "lessonId": "de.b1.u06.l06",
+   "lessonId": "de.b1.u06.l07",
    "unitId": "de.b1.u06",
    "type": "cloze",
    "prompt": "Ich prüfe die ____ zweier verschiedener Zeitungen.",
@@ -19864,7 +20172,7 @@
   },
   {
    "id": "de.b1.u09.cloze.01",
-   "lessonId": "de.b1.u09.l06",
+   "lessonId": "de.b1.u09.l07",
    "unitId": "de.b1.u09",
    "type": "cloze",
    "prompt": "____ des Staus habe ich den Zug verpasst.",
@@ -19875,7 +20183,7 @@
   },
   {
    "id": "de.b1.u09.cloze.02",
-   "lessonId": "de.b1.u09.l06",
+   "lessonId": "de.b1.u09.l07",
    "unitId": "de.b1.u09",
    "type": "cloze",
    "prompt": "____ des Autos nehme ich das Fahrrad.",
@@ -19886,7 +20194,7 @@
   },
   {
    "id": "de.b1.u09.cloze.03",
-   "lessonId": "de.b1.u09.l06",
+   "lessonId": "de.b1.u09.l07",
    "unitId": "de.b1.u09",
    "type": "cloze",
    "prompt": "Das ____ hilft Familien mit niedrigem Einkommen.",
@@ -19897,7 +20205,7 @@
   },
   {
    "id": "de.b1.u09.cloze.04",
-   "lessonId": "de.b1.u09.l06",
+   "lessonId": "de.b1.u09.l07",
    "unitId": "de.b1.u09",
    "type": "cloze",
    "prompt": "____ und Arbeitslosigkeit sind die Hauptthemen der Debatte.",
@@ -20128,7 +20436,7 @@
   },
   {
    "id": "de.b1.u12.cloze.01",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Das neu entwickelte ____ ist sehr schnell.",
@@ -20139,7 +20447,7 @@
   },
   {
    "id": "de.b1.u12.cloze.02",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Das Stipendium deckt die ____ für ein Semester.",
@@ -20150,7 +20458,7 @@
   },
   {
    "id": "de.b1.u12.cloze.03",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Die ____ ist eine Voraussetzung für die Prüfung.",
@@ -20161,7 +20469,7 @@
   },
   {
    "id": "de.b1.u12.cloze.04",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Ich brauche deine Rückmeldung zum ersten ____ meines Aufsatzes.",
@@ -20172,7 +20480,7 @@
   },
   {
    "id": "de.b1.u12.cloze.05",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Sie schloss mit einem guten Abschluss und einem Zertifikat in ____ ab.",
@@ -20183,7 +20491,7 @@
   },
   {
    "id": "de.b1.u12.cloze.06",
-   "lessonId": "de.b1.u12.l06",
+   "lessonId": "de.b1.u12.l07",
    "unitId": "de.b1.u12",
    "type": "cloze",
    "prompt": "Zweisprachige Schüler erreichen oft ein hohes Niveau in der ____.",
@@ -20425,7 +20733,7 @@
   },
   {
    "id": "de.b1.u15.cloze.01",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Für eine schnelle Antwort wäre ich Ihnen ____.",
@@ -20436,7 +20744,7 @@
   },
   {
    "id": "de.b1.u15.cloze.02",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Ich möchte meine Anmeldung ____.",
@@ -20447,7 +20755,7 @@
   },
   {
    "id": "de.b1.u15.cloze.03",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Wir hatten einen dreistündigen ____ in Istanbul.",
@@ -20458,7 +20766,7 @@
   },
   {
    "id": "de.b1.u15.cloze.04",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Der ____ machte mich zwei Tage lang müde.",
@@ -20469,7 +20777,7 @@
   },
   {
    "id": "de.b1.u15.cloze.05",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Der ____ ist neben dem Gate.",
@@ -20480,7 +20788,7 @@
   },
   {
    "id": "de.b1.u15.cloze.06",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Wir buchten eine ____ und einen Ausflug an die Küste.",
@@ -20491,7 +20799,7 @@
   },
   {
    "id": "de.b1.u15.cloze.07",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Der Reiseführer empfiehlt einen ____ entlang des Gebirges.",
@@ -20502,7 +20810,7 @@
   },
   {
    "id": "de.b1.u15.cloze.08",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "In der ____ ist die Küste voller Rucksacktouristen.",
@@ -20513,7 +20821,7 @@
   },
   {
    "id": "de.b1.u15.cloze.09",
-   "lessonId": "de.b1.u15.l06",
+   "lessonId": "de.b1.u15.l07",
    "unitId": "de.b1.u15",
    "type": "cloze",
    "prompt": "Die ____ änderte sich während des Flugs um zwei Stunden.",

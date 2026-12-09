@@ -106,7 +106,8 @@
     "sv.b1.u02.l04",
     "sv.b1.u02.l05",
     "sv.b1.u02.l06",
-    "sv.b1.u02.l07"
+    "sv.b1.u02.l07",
+    "sv.b1.u02.l08"
    ],
    "sharedUnitId": "u.b1.02",
    "exerciseIds": [
@@ -291,7 +292,8 @@
     "sv.b1.u06.l03",
     "sv.b1.u06.l04",
     "sv.b1.u06.l05",
-    "sv.b1.u06.l06"
+    "sv.b1.u06.l06",
+    "sv.b1.u06.l07"
    ],
    "sharedUnitId": "u.b1.06",
    "exerciseIds": [
@@ -435,7 +437,8 @@
     "sv.b1.u09.l03",
     "sv.b1.u09.l04",
     "sv.b1.u09.l05",
-    "sv.b1.u09.l06"
+    "sv.b1.u09.l06",
+    "sv.b1.u09.l07"
    ],
    "sharedUnitId": "u.b1.09",
    "exerciseIds": [
@@ -571,7 +574,8 @@
     "sv.b1.u12.l03",
     "sv.b1.u12.l04",
     "sv.b1.u12.l05",
-    "sv.b1.u12.l06"
+    "sv.b1.u12.l06",
+    "sv.b1.u12.l07"
    ],
    "sharedUnitId": "u.b1.12",
    "exerciseIds": [
@@ -710,7 +714,8 @@
     "sv.b1.u15.l03",
     "sv.b1.u15.l04",
     "sv.b1.u15.l05",
-    "sv.b1.u15.l06"
+    "sv.b1.u15.l06",
+    "sv.b1.u15.l07"
    ],
    "sharedUnitId": "u.b1.15",
    "exerciseIds": [
@@ -1083,6 +1088,18 @@
    "id": "sv.b1.u02.l07",
    "unitId": "sv.b1.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Job search and applications",
+    "ar": "قراءة: البحث عن شغل والتقديم"
+   },
+   "items": [],
+   "textId": "sv.b1.text.car_or_no_car"
+  },
+  {
+   "id": "sv.b1.u02.l08",
+   "unitId": "sv.b1.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -1826,6 +1843,18 @@
    "id": "sv.b1.u06.l06",
    "unitId": "sv.b1.u06",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Media and news",
+    "ar": "قراءة: الإعلام والأخبار"
+   },
+   "items": [],
+   "textId": "sv.b1.text.how_i_read_the_news"
+  },
+  {
+   "id": "sv.b1.u06.l07",
+   "unitId": "sv.b1.u06",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -2323,6 +2352,18 @@
    "id": "sv.b1.u09.l06",
    "unitId": "sv.b1.u09",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Travel and mobility",
+    "ar": "قراءة: السفر والتنقل"
+   },
+   "items": [],
+   "textId": "sv.b1.text.one_form_three_weeks"
+  },
+  {
+   "id": "sv.b1.u09.l07",
+   "unitId": "sv.b1.u09",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2860,6 +2901,18 @@
    "id": "sv.b1.u12.l06",
    "unitId": "sv.b1.u12",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Science and technology",
+    "ar": "قراءة: العلوم والتكنولوجيا"
+   },
+   "items": [],
+   "textId": "sv.b1.text.starting_school_again"
+  },
+  {
+   "id": "sv.b1.u12.l07",
+   "unitId": "sv.b1.u12",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 12 review",
@@ -3426,6 +3479,18 @@
    "id": "sv.b1.u15.l06",
    "unitId": "sv.b1.u15",
    "order": 6,
+   "type": "reading",
+   "title": {
+    "en": "Read: Formal letters and emails",
+    "ar": "قراءة: الرسائل والإيميلات الرسمية"
+   },
+   "items": [],
+   "textId": "sv.b1.text.three_days_in_lisbon"
+  },
+  {
+   "id": "sv.b1.u15.l07",
+   "unitId": "sv.b1.u15",
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 15 review",
@@ -18770,7 +18835,250 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "sv.b1.text.car_or_no_car",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Behöver vi bilen ännu?",
+   "body": "I min stad handlar diskussionen ofta om bilen. Enligt min mening behöver de flesta i staden ingen egen bil. Den viktigaste faktorn är utrymmet: parkeringsplatser kostar staden mycket pengar och luften blir sämre. Ett motargument är att familjer på landsbygden behöver en bil. Det stämmer, men i staden finns bussar, spårvagnar och cykelbanor. Trenden visar: allt fler unga cyklar till jobbet. Utfallet är tydligt: mindre trafik, mindre buller och mer plats för människor.",
+   "translation": {
+    "en": "In my city the car is often the topic of discussion. In my opinion most people in the city do not need their own car. The most important factor is space: parking spaces cost the city a lot of money, and the air gets worse. A counterargument is that families in the countryside need a car. That is true, but in the city there are buses, trams and cycle lanes. The trend shows: more and more young people cycle to work. The outcome is clear: less traffic, less noise and more space for people.",
+    "ar": "في مدينتي الكلام كتير عن العربية. في رأيي معظم الناس في المدينة مش محتاجين عربية خاصة. أهم عامل هو المساحة: الجراجات بتكلف المدينة فلوس كتير، والهوا بيبقى أوحش. في حجة مضادة إن الأسر في الريف محتاجة عربية. ده صح، بس في المدينة فيه أتوبيسات وترامات وحارات دراجات. الاتجاه بيوضح إن الشباب بقوا بيروحوا الشغل بالعجلة. النتيجة واضحة: مرور أقل، دوشة أقل، ومساحة أكتر للناس."
+   },
+   "glossary": [
+    "sv.b1.vocab.angreppssaettet",
+    "sv.b1.vocab.faktorn",
+    "sv.b1.vocab.motargumentet",
+    "sv.b1.vocab.trenden",
+    "sv.b1.vocab.utfallet"
+   ],
+   "questions": [
+    {
+     "question": "Vad är enligt texten den viktigaste faktorn?",
+     "options": [
+      "Priset",
+      "Utrymmet",
+      "Hastigheten"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad säger texten om unga människor?",
+     "options": [
+      "De kör mer bil",
+      "De cyklar",
+      "De åker bara buss"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vilket motargument nämner texten?",
+     "options": [
+      "Familjer på landsbygden behöver bil",
+      "Bilar är för dyra",
+      "Bussar är för långsamma"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.text.car_or_no_car.audio",
+   "wordCount": 73
+  },
+  {
+   "id": "sv.b1.text.how_i_read_the_news",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Hur jag läser nyheterna",
+   "body": "Förr köpte jag en tidning varje morgon. I dag läser jag nyheterna online, men jag har blivit försiktigare. Många rubriker är vilseledande och en del artiklar anger inte sina källor. Därför kontrollerar jag en nyhet i två olika tidningar. Om båda nämner samma siffra är informationen troligen riktig. Särskilt viktig är rapporteringen om politik: en tidning utan tydliga källor förlorar snabbt sin trovärdighet. Min regel är enkel: först kontrollera, sedan dela.",
+   "translation": {
+    "en": "In the past I bought a newspaper every morning. Today I read the news online, but I have become more careful. Many headlines are misleading, and some articles do not name their sources. That is why I check a piece of news in two different newspapers. If both name the same figure, the information is probably correct. Reporting on politics is especially important: a newspaper without clear sources quickly loses its credibility. My rule is simple: check first, then share.",
+    "ar": "زمان كنت بشتري جرانة كل صباح. النهاردة بقرا الأخبار أونلاين، بس بقيت أحوط أكتر. عناوين كتير مضللة، ومقالات كتير مش بتذكر مصادرها. عشان كده براجع الخبر في جرانتين مختلفتين. لو الاتنين ذكروا نفس الرقم، المعلومة غالبا صح. التغطية السياسية مهمة بشكل خاص: جرانة من غير مصادر واضحة بتفقد مصداقيتها بسرعة. قاعدتي بسيطة: راجع الأول، وبعدين شير."
+   },
+   "glossary": [
+    "sv.b1.vocab.rapporteringen",
+    "sv.b1.vocab.trovaerdigheten"
+   ],
+   "questions": [
+    {
+     "question": "Var läser berättaren nyheterna i dag?",
+     "options": [
+      "I tidningen",
+      "Online",
+      "I radion"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad gör han för att kontrollera en nyhet?",
+     "options": [
+      "Han frågar en vän",
+      "Han läser två tidningar",
+      "Han väntar en dag"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad förlorar en tidning utan tydliga källor?",
+     "options": [
+      "Pengar",
+      "Läsare",
+      "Trovärdighet"
+     ],
+     "answer": 2
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.text.how_i_read_the_news.audio",
+   "wordCount": 71
+  },
+  {
+   "id": "sv.b1.text.one_form_three_weeks",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Ett formulär, tre veckor",
+   "body": "När jag flyttade till den nya lägenheten behövde jag ett uppehållstillstånd. Tjänstemannen gav mig ett formulär och sade: tidsfristen är tre veckor. Jag fyllde i ansökningsformuläret på kvällen och lämnade alla papper till myndigheten. Efter två veckor kom ett brev: ett dokument saknades. Jag var frustrerad, men kvinnan i luckan hjälpte mig. Till slut tog allt fem veckor. I dag vet jag: byråkratin är långsam, men med tålamod och tydliga kopior fungerar den.",
+   "translation": {
+    "en": "When I moved into the new flat I needed a residence permit. The official gave me a form and said: the deadline is three weeks. I filled in the application form in the evening and took all the papers to the authority. After two weeks a letter arrived: one document was missing. I was frustrated, but the woman at the counter helped me. In the end everything took five weeks. Today I know: bureaucracy is slow, but with patience and clear copies it works.",
+    "ar": "لما عزلت الشقة الجديدة كنت محتاج إقامة. الموظف إداني استمارة وقال: آخر ميعاد تلات أسابيع. مليت الاستمارة بالليل ووديت كل الورق للجهة. بعد أسبوعين وصل جواب: ناقص مستند. اتضايقت، بس الست اللي على الشباك ساعدتني. في الآخر كله خد خمس أسابيع. النهاردة عارف إن البيروقراطية بطيئة، بس بالصبر والصور الواضحة بتشتغل."
+   },
+   "glossary": [
+    "sv.b1.vocab.byrakratin"
+   ],
+   "questions": [
+    {
+     "question": "Vad behövde berättaren?",
+     "options": [
+      "Arbetstillstånd",
+      "Uppehållstillstånd",
+      "Visum"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Hur lång var tidsfristen?",
+     "options": [
+      "Två veckor",
+      "Tre veckor",
+      "Fem veckor"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Varför kom ett brev efter två veckor?",
+     "options": [
+      "Ett dokument saknades",
+      "Ansökan var för sen",
+      "Formuläret var fel"
+     ],
+     "answer": 0
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.text.one_form_three_weeks.audio",
+   "wordCount": 73
+  },
+  {
+   "id": "sv.b1.text.starting_school_again",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Varför jag började om",
+   "body": "När jag var sjutton lämnade jag skolan utan betyg. Jag arbetade på ett lager och tjänade lite. När jag var tjugofem anmälde jag mig till en kvällskurs. Undervisningen var tuff: arbete på dagen, föreläsningar på kvällen. Min närvaro var inte alltid perfekt och en gång klarade jag inte en tenta. Men min lärares återkoppling var tydlig: du lär dig långsamt, men du lär dig rätt. Efter två terminer hade jag mitt intyg. Utbildning är inget lopp.",
+   "translation": {
+    "en": "At seventeen I left school without a qualification. I worked in a warehouse and earned little. At twenty-five I signed up for an evening course. The lessons were hard: work during the day, lectures in the evening. My attendance was not always perfect, and once I failed an exam. But my teacher's feedback was clear: you learn slowly, but you learn it properly. After two semesters I had my certificate. Education is not a race.",
+    "ar": "في سبعتاشر سنة سبت المدرسة من غير شهادة. اشتغلت في مخزن وكنت بقبض قليل. في خمسة وعشرين سنة سجلت في كورس مسائي. الدروس كانت تعب: شغل بالنهار ومحاضرات بالليل. حضوري مكانش دايما كامل، ومرة م نجحتش في امتحان. بس ملاحظات المدرسة كانت واضحة: بتتعلم ببطء، بس بتتعلم صح. بعد ترمين أخدت الشهادة. التعليم مش سباق."
+   },
+   "glossary": [
+    "sv.b1.vocab.naervaron"
+   ],
+   "questions": [
+    {
+     "question": "Hur gammal var han när han lämnade skolan?",
+     "options": [
+      "Femton",
+      "Sjutton",
+      "Tjugofem"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "När hade han lektioner?",
+     "options": [
+      "På morgonen",
+      "På kvällen",
+      "På helgen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad sade läraren?",
+     "options": [
+      "Du lär dig för långsamt",
+      "Du lär dig långsamt men rätt",
+      "Du borde sluta"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.text.starting_school_again.audio",
+   "wordCount": 76
+  },
+  {
+   "id": "sv.b1.text.three_days_in_lisbon",
+   "level": "B1",
+   "kind": "reading",
+   "title": "Tre dagar i Lissabon",
+   "body": "Vår resa började med ett mellanlandning i Madrid. Byten var knapp och vårt bagage kom först nästa dag. I Lissabon bodde vi på ett litet pensionat i den gamla stadsdelen. Första morgonen gjorde vi en rundtur i gamla stan; guiden berättade historien bakom varje gata. Andra dagen tog vi spårvagnen till kusten. Sista kvällen åt vi på en liten restaurang och lyssnade på fado. Slutsats: förseningen var irriterande, men resan var värd det.",
+   "translation": {
+    "en": "Our trip began with a layover in Madrid. The connection was tight, and our luggage only arrived the next day. In Lisbon we stayed in a small guesthouse in the old quarter. On the first morning we took a guided tour of the old town; the guide told us the history of every street. On the second day we took the tram to the coast. On the last evening we ate in a small restaurant and listened to fado. Verdict: the delay was annoying, but the trip was worth it.",
+    "ar": "رحلتنا بدأت بتوقف في مدريد. الربط كان ضيق، وعفشنا وصل تاني يوم. في لشبونة قعدنا في بيت ضيافة صغير في الحي القديم. أول صباح عملنا جولة في البلدة القديمة؛ المرشد حكالنا تاريخ كل شارع. تاني يوم أخدنا الترام للساحل. آخر ليلة أكلنا في مطعم صغير وسمعنا فادو. الخلاصة: التأخير كان مزعج، بس الرحلة كانت تستاهل."
+   },
+   "glossary": [
+    "sv.b1.vocab.mellanlandningen",
+    "sv.b1.vocab.rundturen",
+    "sv.b1.vocab.uppehallet"
+   ],
+   "questions": [
+    {
+     "question": "Var var mellanlandningen?",
+     "options": [
+      "I Lissabon",
+      "I Madrid",
+      "I Porto"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "När kom bagaget?",
+     "options": [
+      "Första dagen",
+      "Nästa dag",
+      "Aldrig"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad gjorde de sista kvällen?",
+     "options": [
+      "De gick på museum",
+      "De lyssnade på fado",
+      "De åkte till kusten"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b1.text.three_days_in_lisbon.audio",
+   "wordCount": 73
+  }
+ ],
  "writingPrompts": [
   {
    "id": "sv.b1.write.u01",
@@ -19049,7 +19357,7 @@
   },
   {
    "id": "sv.b1.u02.cloze.01",
-   "lessonId": "sv.b1.u02.l07",
+   "lessonId": "sv.b1.u02.l08",
    "unitId": "sv.b1.u02",
    "type": "cloze",
    "prompt": "Enligt min mening har det här ____ fler fördelar än nackdelar.",
@@ -19060,7 +19368,7 @@
   },
   {
    "id": "sv.b1.u02.cloze.02",
-   "lessonId": "sv.b1.u02.l07",
+   "lessonId": "sv.b1.u02.l08",
    "unitId": "sv.b1.u02",
    "type": "cloze",
    "prompt": "____ visar att unga läser färre tidningar.",
@@ -19071,7 +19379,7 @@
   },
   {
    "id": "sv.b1.u02.cloze.03",
-   "lessonId": "sv.b1.u02.l07",
+   "lessonId": "sv.b1.u02.l08",
    "unitId": "sv.b1.u02",
    "type": "cloze",
    "prompt": "Utfallet av ____ var en tydlig kompromiss.",
@@ -19082,7 +19390,7 @@
   },
   {
    "id": "sv.b1.u02.cloze.04",
-   "lessonId": "sv.b1.u02.l07",
+   "lessonId": "sv.b1.u02.l08",
    "unitId": "sv.b1.u02",
    "type": "cloze",
    "prompt": "Konceptet är tydligt men ____ är fortfarande vag.",
@@ -19445,7 +19753,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.01",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Fast det var sent läste jag ____.",
@@ -19456,7 +19764,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.02",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Det regnade; ____ gick vi ut.",
@@ -19467,7 +19775,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.03",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Rubriken var vilseledande och ____ hade inga källor.",
@@ -19478,7 +19786,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.04",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Tidningen publicerade en rättelse på ____.",
@@ -19489,7 +19797,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.05",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Den här ____ av film är populär bland unga.",
@@ -19500,7 +19808,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.06",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "____ kom två timmar före tidsfristen.",
@@ -19511,7 +19819,7 @@
   },
   {
    "id": "sv.b1.u06.cloze.07",
-   "lessonId": "sv.b1.u06.l06",
+   "lessonId": "sv.b1.u06.l07",
    "unitId": "sv.b1.u06",
    "type": "cloze",
    "prompt": "Jag granskar ____ i två olika tidningar.",
@@ -19786,7 +20094,7 @@
   },
   {
    "id": "sv.b1.u09.cloze.01",
-   "lessonId": "sv.b1.u09.l06",
+   "lessonId": "sv.b1.u09.l07",
    "unitId": "sv.b1.u09",
    "type": "cloze",
    "prompt": "____ kön missade jag tåget.",
@@ -19797,7 +20105,7 @@
   },
   {
    "id": "sv.b1.u09.cloze.02",
-   "lessonId": "sv.b1.u09.l06",
+   "lessonId": "sv.b1.u09.l07",
    "unitId": "sv.b1.u09",
    "type": "cloze",
    "prompt": "____ bilen tar jag cykeln.",
@@ -19808,7 +20116,7 @@
   },
   {
    "id": "sv.b1.u09.cloze.03",
-   "lessonId": "sv.b1.u09.l06",
+   "lessonId": "sv.b1.u09.l07",
    "unitId": "sv.b1.u09",
    "type": "cloze",
    "prompt": "____ hjälper familjer med låg inkomst.",
@@ -20028,7 +20336,7 @@
   },
   {
    "id": "sv.b1.u12.cloze.01",
-   "lessonId": "sv.b1.u12.l06",
+   "lessonId": "sv.b1.u12.l07",
    "unitId": "sv.b1.u12",
    "type": "cloze",
    "prompt": "Den nyutvecklade ____ är mycket snabb.",
@@ -20039,7 +20347,7 @@
   },
   {
    "id": "sv.b1.u12.cloze.02",
-   "lessonId": "sv.b1.u12.l06",
+   "lessonId": "sv.b1.u12.l07",
    "unitId": "sv.b1.u12",
    "type": "cloze",
    "prompt": "Den ____ mängden data är ett problem.",
@@ -20050,7 +20358,7 @@
   },
   {
    "id": "sv.b1.u12.cloze.03",
-   "lessonId": "sv.b1.u12.l06",
+   "lessonId": "sv.b1.u12.l07",
    "unitId": "sv.b1.u12",
    "type": "cloze",
    "prompt": "Stipendiet täcker ____ för en termin.",
@@ -20061,7 +20369,7 @@
   },
   {
    "id": "sv.b1.u12.cloze.04",
-   "lessonId": "sv.b1.u12.l06",
+   "lessonId": "sv.b1.u12.l07",
    "unitId": "sv.b1.u12",
    "type": "cloze",
    "prompt": "Jag behöver din återkoppling på första ____ i min uppsats.",
@@ -20072,7 +20380,7 @@
   },
   {
    "id": "sv.b1.u12.cloze.05",
-   "lessonId": "sv.b1.u12.l06",
+   "lessonId": "sv.b1.u12.l07",
    "unitId": "sv.b1.u12",
    "type": "cloze",
    "prompt": "____ elever når ofta en hög nivå av läskunnighet.",
@@ -20292,7 +20600,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.01",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "Jag vore ____ för ett snabbt svar.",
@@ -20303,7 +20611,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.02",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "Jag vill ____ min anmälan.",
@@ -20314,7 +20622,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.03",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "____ gjorde mig trött i två dagar.",
@@ -20325,7 +20633,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.04",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "____ ligger bredvid gaten.",
@@ -20336,7 +20644,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.05",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "Reseguiden rekommenderar en vandringsled längs ____.",
@@ -20347,7 +20655,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.06",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "Under ____ är havskusten full av ryggsäcksresenärer.",
@@ -20358,7 +20666,7 @@
   },
   {
    "id": "sv.b1.u15.cloze.07",
-   "lessonId": "sv.b1.u15.l06",
+   "lessonId": "sv.b1.u15.l07",
    "unitId": "sv.b1.u15",
    "type": "cloze",
    "prompt": "____ ändrades två timmar under flyget.",

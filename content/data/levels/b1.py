@@ -198,6 +198,32 @@ Please give me one example and one counterargument. | اديني مثال واح
 The concept is clear, but the definition is still vague. | المفهوم واضح، بس التعريف لسه غامض. | Das Konzept ist klar, aber die Definition ist noch vage. | Het concept is duidelijk, maar de definitie is nog vaag. | Konceptet är tydligt men definitionen är fortfarande vag.
 On average, the proportion of women in this job is rising. | في المتوسط، نسبة الستات في الشغل ده بتزيد. | Im Durchschnitt steigt der Anteil der Frauen in diesem Beruf. | Gemiddeld stijgt het aandeel vrouwen in dit beroep. | I genomsnitt ökar andelen kvinnor i det här yrket.
 """,
+        "text": {'slug': 'car_or_no_car',
+ 'title': {'de': 'Brauchen wir das Auto noch?', 'nl': 'Hebben we de auto nog nodig?', 'sv': 'Behöver vi bilen ännu?'},
+ 'body': {'de': 'In meiner Stadt wird oft über das Auto diskutiert. Meiner Meinung nach brauchen die meisten Menschen in der Stadt kein eigenes Auto. Der wichtigste Faktor ist der Platz: Parkplätze '
+                'kosten die Stadt viel Geld, und die Luft wird schlechter. Ein Gegenargument ist, dass Familien auf dem Land ein Auto brauchen. Das stimmt, aber in der Stadt gibt es Busse, '
+                'Straßenbahnen und Radwege. Der Trend zeigt: Immer mehr junge Leute fahren mit dem Rad zur Arbeit. Das Ergebnis ist klar - weniger Verkehr, weniger Lärm und mehr Platz für Menschen.',
+          'nl': 'In mijn stad gaat het gesprek vaak over de auto. Volgens mij hebben de meeste mensen in de stad geen eigen auto nodig. De belangrijkste factor is de ruimte: parkeerplaatsen kosten '
+                'de stad veel geld en de lucht wordt slechter. Een tegenargument is dat gezinnen op het platteland een auto nodig hebben. Dat klopt, maar in de stad zijn er bussen, trams en '
+                'fietspaden. De trend laat zien: steeds meer jonge mensen gaan met de fiets naar het werk. De uitkomst is duidelijk: minder verkeer, minder lawaai en meer ruimte voor mensen.',
+          'sv': 'I min stad handlar diskussionen ofta om bilen. Enligt min mening behöver de flesta i staden ingen egen bil. Den viktigaste faktorn är utrymmet: parkeringsplatser kostar staden '
+                'mycket pengar och luften blir sämre. Ett motargument är att familjer på landsbygden behöver en bil. Det stämmer, men i staden finns bussar, spårvagnar och cykelbanor. Trenden visar: '
+                'allt fler unga cyklar till jobbet. Utfallet är tydligt: mindre trafik, mindre buller och mer plats för människor.'},
+ 'en': 'In my city the car is often the topic of discussion. In my opinion most people in the city do not need their own car. The most important factor is space: parking spaces cost the city a lot '
+       'of money, and the air gets worse. A counterargument is that families in the countryside need a car. That is true, but in the city there are buses, trams and cycle lanes. The trend shows: '
+       'more and more young people cycle to work. The outcome is clear: less traffic, less noise and more space for people.',
+ 'ar': 'في مدينتي الكلام كتير عن العربية. في رأيي معظم الناس في المدينة مش محتاجين عربية خاصة. أهم عامل هو المساحة: الجراجات بتكلف المدينة فلوس كتير، والهوا بيبقى أوحش. في حجة مضادة إن الأسر في '
+       'الريف محتاجة عربية. ده صح، بس في المدينة فيه أتوبيسات وترامات وحارات دراجات. الاتجاه بيوضح إن الشباب بقوا بيروحوا الشغل بالعجلة. النتيجة واضحة: مرور أقل، دوشة أقل، ومساحة أكتر للناس.',
+ 'glossary': ['approach_n', 'factor', 'counterargument', 'tendency2', 'outcome'],
+ 'questions': {'de': [('Was ist laut dem Text der wichtigste Faktor?', ['Der Preis', 'Der Platz', 'Die Geschwindigkeit'], 1),
+                      ('Was sagt der Text über junge Leute?', ['Sie fahren mehr Auto', 'Sie fahren mit dem Rad', 'Sie fahren nur Bus'], 1),
+                      ('Welches Gegenargument nennt der Text?', ['Familien auf dem Land brauchen ein Auto', 'Autos sind zu teuer', 'Busse sind zu langsam'], 0)],
+               'nl': [('Wat is volgens de tekst de belangrijkste factor?', ['De prijs', 'De ruimte', 'De snelheid'], 1),
+                      ('Wat zegt de tekst over jonge mensen?', ['Ze rijden meer auto', 'Ze fietsen', 'Ze nemen alleen de bus'], 1),
+                      ('Welk tegenargument noemt de tekst?', ['Gezinnen op het platteland hebben een auto nodig', "Auto's zijn te duur", 'Bussen zijn te langzaam'], 0)],
+               'sv': [('Vad är enligt texten den viktigaste faktorn?', ['Priset', 'Utrymmet', 'Hastigheten'], 1),
+                      ('Vad säger texten om unga människor?', ['De kör mer bil', 'De cyklar', 'De åker bara buss'], 1),
+                      ('Vilket motargument nämner texten?', ['Familjer på landsbygden behöver bil', 'Bilar är för dyra', 'Bussar är för långsamma'], 0)]}},
         "grammar": {
             "de": G(("Relative clauses (nominative, accusative)", "الجمل الموصولة (فاعل ومفعول)"),
                     ("A relative clause describes a noun and sends the verb to the end. The relative pronoun has the gender of the noun and the case of its role in the clause.\n\nNominative: der, die, das, die (pl.): Der Mann, der mich interviewt hat, ... Accusative: den, die, das, die: Der Vertrag, den ich unterschrieben habe, ...",
@@ -544,6 +570,32 @@ The press release arrived two hours before the deadline. | البيان الصح
 I check the reporting of two different newspapers. | براجع تغطية جرانتين مختلفتين. | Ich prüfe die Berichterstattung zweier verschiedener Zeitungen. | Ik controleer de berichtgeving van twee verschillende kranten. | Jag granskar rapporteringen i två olika tidningar.
 The interview lasted an hour and was broadcast live. | المقابلة استمرت ساعة واتذاعت على الهوا. | Das Interview dauerte eine Stunde und wurde live gesendet. | Het interview duurde een uur en werd live uitgezonden. | Intervjun varade en timme och sändes live.
 """,
+        "text": {'slug': 'how_i_read_the_news',
+ 'title': {'de': 'Wie ich Nachrichten lese', 'nl': 'Hoe ik het nieuws lees', 'sv': 'Hur jag läser nyheterna'},
+ 'body': {'de': 'Früher habe ich jeden Morgen eine Zeitung gekauft. Heute lese ich die Nachrichten online, aber ich bin vorsichtiger geworden. Viele Schlagzeilen sind irreführend, und manche Artikel '
+                'nennen ihre Quellen nicht. Deshalb prüfe ich eine Nachricht in zwei verschiedenen Zeitungen. Wenn beide dieselbe Zahl nennen, ist die Information wahrscheinlich richtig. Besonders '
+                'wichtig ist die Berichterstattung über Politik: Eine Zeitung ohne klare Quellen verliert schnell ihre Glaubwürdigkeit. Meine Regel ist einfach - erst prüfen, dann teilen.',
+          'nl': 'Vroeger kocht ik elke ochtend een krant. Tegenwoordig lees ik het nieuws online, maar ik ben voorzichtiger geworden. Veel koppen zijn misleidend en sommige artikelen noemen hun '
+                'bronnen niet. Daarom controleer ik een bericht in twee verschillende kranten. Als beide hetzelfde cijfer noemen, is de informatie waarschijnlijk juist. Vooral de berichtgeving over '
+                'politiek is belangrijk: een krant zonder duidelijke bronnen verliest snel haar geloofwaardigheid. Mijn regel is simpel: eerst controleren, dan delen.',
+          'sv': 'Förr köpte jag en tidning varje morgon. I dag läser jag nyheterna online, men jag har blivit försiktigare. Många rubriker är vilseledande och en del artiklar anger inte sina källor. '
+                'Därför kontrollerar jag en nyhet i två olika tidningar. Om båda nämner samma siffra är informationen troligen riktig. Särskilt viktig är rapporteringen om politik: en tidning utan '
+                'tydliga källor förlorar snabbt sin trovärdighet. Min regel är enkel: först kontrollera, sedan dela.'},
+ 'en': 'In the past I bought a newspaper every morning. Today I read the news online, but I have become more careful. Many headlines are misleading, and some articles do not name their sources. That '
+       'is why I check a piece of news in two different newspapers. If both name the same figure, the information is probably correct. Reporting on politics is especially important: a newspaper '
+       'without clear sources quickly loses its credibility. My rule is simple: check first, then share.',
+ 'ar': 'زمان كنت بشتري جرانة كل صباح. النهاردة بقرا الأخبار أونلاين، بس بقيت أحوط أكتر. عناوين كتير مضللة، ومقالات كتير مش بتذكر مصادرها. عشان كده براجع الخبر في جرانتين مختلفتين. لو الاتنين ذكروا '
+       'نفس الرقم، المعلومة غالبا صح. التغطية السياسية مهمة بشكل خاص: جرانة من غير مصادر واضحة بتفقد مصداقيتها بسرعة. قاعدتي بسيطة: راجع الأول، وبعدين شير.',
+ 'glossary': ['headline', 'source_n', 'coverage', 'editor', 'transparency_media'],
+ 'questions': {'de': [('Wo liest der Erzähler heute die Nachrichten?', ['In der Zeitung', 'Online', 'Im Radio'], 1),
+                      ('Was macht er, wenn er eine Nachricht prüfen will?', ['Er fragt einen Freund', 'Er liest zwei Zeitungen', 'Er wartet einen Tag'], 1),
+                      ('Was verliert eine Zeitung ohne klare Quellen?', ['Geld', 'Leser', 'Glaubwürdigkeit'], 2)],
+               'nl': [('Waar leest de verteller tegenwoordig het nieuws?', ['In de krant', 'Online', 'Op de radio'], 1),
+                      ('Wat doet hij om een bericht te controleren?', ['Hij vraagt een vriend', 'Hij leest twee kranten', 'Hij wacht een dag'], 1),
+                      ('Wat verliest een krant zonder duidelijke bronnen?', ['Geld', 'Lezers', 'Geloofwaardigheid'], 2)],
+               'sv': [('Var läser berättaren nyheterna i dag?', ['I tidningen', 'Online', 'I radion'], 1),
+                      ('Vad gör han för att kontrollera en nyhet?', ['Han frågar en vän', 'Han läser två tidningar', 'Han väntar en dag'], 1),
+                      ('Vad förlorar en tidning utan tydliga källor?', ['Pengar', 'Läsare', 'Trovärdighet'], 2)]}},
         "grammar": {
             "de": G(("obwohl vs. trotzdem; indirect speech (intro)", "obwohl ولا trotzdem؛ الكلام المنقول (مقدمة)"),
                     ("obwohl (although) starts a subordinate clause, verb at the end: Obwohl es spät war, ... trotzdem (nevertheless) is an adverb in position 1 or 3, followed by the verb: Es regnete. Trotzdem sind wir hinausgegangen.\n\nNews reports use Konjunktiv I for reported speech, mainly er sei / er habe: Er sagt, die Nachricht sei wahr. In speech, dass + indicative is fine.",
@@ -814,6 +866,32 @@ Inflation and unemployment are the main topics of the debate. | التضخم و�
 The authority sent me the application form by post. | الجهة الرسمية بعتتلي الاستمارة بالبريد. | Die Behörde schickte mir das Antragsformular per Post. | De instantie stuurde me het aanvraagformulier per post. | Myndigheten skickade ansökningsformuläret med posten.
 The deadline for the residence permit is next Friday. | آخر ميعاد للإقامة الجمعة الجاية. | Die Frist für die Aufenthaltserlaubnis ist nächsten Freitag. | De deadline voor de verblijfsvergunning is volgende vrijdag. | Tidsfristen för uppehållstillståndet är nästa fredag.
 """,
+        "text": {'slug': 'one_form_three_weeks',
+ 'title': {'de': 'Ein Formular, drei Wochen', 'nl': 'Eén formulier, drie weken', 'sv': 'Ett formulär, tre veckor'},
+ 'body': {'de': 'Als ich in die neue Wohnung zog, brauchte ich eine Aufenthaltserlaubnis. Der Beamte gab mir ein Formular und sagte: Die Frist ist drei Wochen. Ich füllte das Antragsformular am '
+                'Abend aus und brachte alle Papiere zur Behörde. Nach zwei Wochen kam ein Brief: Ein Dokument fehlte. Ich war frustriert, aber die Frau am Schalter half mir. Am Ende dauerte alles '
+                'fünf Wochen. Heute weiß ich: Bürokratie ist langsam, aber mit Geduld und klaren Kopien funktioniert sie.',
+          'nl': 'Toen ik naar het nieuwe appartement verhuisde, had ik een verblijfsvergunning nodig. De ambtenaar gaf me een formulier en zei: de deadline is drie weken. Ik vulde het '
+                "aanvraagformulier 's avonds in en bracht alle papieren naar de instantie. Na twee weken kwam er een brief: er ontbrak een document. Ik was gefrustreerd, maar de vrouw aan de balie "
+                'hielp me. Uiteindelijk duurde alles vijf weken. Vandaag weet ik: bureaucratie is traag, maar met geduld en duidelijke kopieën werkt het.',
+          'sv': 'När jag flyttade till den nya lägenheten behövde jag ett uppehållstillstånd. Tjänstemannen gav mig ett formulär och sade: tidsfristen är tre veckor. Jag fyllde i '
+                'ansökningsformuläret på kvällen och lämnade alla papper till myndigheten. Efter två veckor kom ett brev: ett dokument saknades. Jag var frustrerad, men kvinnan i luckan hjälpte mig. '
+                'Till slut tog allt fem veckor. I dag vet jag: byråkratin är långsam, men med tålamod och tydliga kopior fungerar den.'},
+ 'en': 'When I moved into the new flat I needed a residence permit. The official gave me a form and said: the deadline is three weeks. I filled in the application form in the evening and took all '
+       'the papers to the authority. After two weeks a letter arrived: one document was missing. I was frustrated, but the woman at the counter helped me. In the end everything took five weeks. '
+       'Today I know: bureaucracy is slow, but with patience and clear copies it works.',
+ 'ar': 'لما عزلت الشقة الجديدة كنت محتاج إقامة. الموظف إداني استمارة وقال: آخر ميعاد تلات أسابيع. مليت الاستمارة بالليل ووديت كل الورق للجهة. بعد أسبوعين وصل جواب: ناقص مستند. اتضايقت، بس الست اللي '
+       'على الشباك ساعدتني. في الآخر كله خد خمس أسابيع. النهاردة عارف إن البيروقراطية بطيئة، بس بالصبر والصور الواضحة بتشتغل.',
+ 'glossary': ['residence_permit', 'application_form_b1', 'deadline_b1', 'authority_body', 'bureaucracy'],
+ 'questions': {'de': [('Was brauchte der Erzähler?', ['Eine Arbeitserlaubnis', 'Eine Aufenthaltserlaubnis', 'Ein Visum'], 1),
+                      ('Wie lange war die Frist?', ['Zwei Wochen', 'Drei Wochen', 'Fünf Wochen'], 1),
+                      ('Warum kam nach zwei Wochen ein Brief?', ['Ein Dokument fehlte', 'Der Antrag war zu spät', 'Das Formular war falsch'], 0)],
+               'nl': [('Wat had de verteller nodig?', ['Een werkvergunning', 'Een verblijfsvergunning', 'Een visum'], 1),
+                      ('Hoe lang was de deadline?', ['Twee weken', 'Drie weken', 'Vijf weken'], 1),
+                      ('Waarom kwam er na twee weken een brief?', ['Er ontbrak een document', 'De aanvraag was te laat', 'Het formulier was fout'], 0)],
+               'sv': [('Vad behövde berättaren?', ['Arbetstillstånd', 'Uppehållstillstånd', 'Visum'], 1),
+                      ('Hur lång var tidsfristen?', ['Två veckor', 'Tre veckor', 'Fem veckor'], 1),
+                      ('Varför kom ett brev efter två veckor?', ['Ett dokument saknades', 'Ansökan var för sen', 'Formuläret var fel'], 0)]}},
         "grammar": {
             "de": G(("Genitive and genitive prepositions", "الجينيتيف وحروف الجر بتاعته"),
                     ("wegen (because of), während (during), statt (instead of), trotz (despite) take the genitive in writing: wegen des Staus, während der Fahrt, statt des Autos, trotz des Regens. Masculine and neuter nouns add -(e)s.\n\nIn speech you often hear the dative: wegen dem Stau.",
@@ -1081,6 +1159,32 @@ She graduated with a good degree and a certificate in numeracy. | هي اتخر�
 Bilingual pupils often reach a high level of literacy. | التلامذة اللي بيتكلموا لغتين بيوصلوا لمستوى عالي في القراءة. | Zweisprachige Schüler erreichen oft ein hohes Niveau in der Lesefähigkeit. | Tweetalige leerlingen bereiken vaak een hoog niveau in geletterdheid. | Tvåspråkiga elever når ofta en hög nivå av läskunnighet.
 To improve your pronunciation, practise ten minutes a day. | عشان تحسن نطقك، اتمرن عشر دقايق كل يوم. | Um deine Aussprache zu verbessern, übe täglich zehn Minuten. | Om je uitspraak te verbeteren, oefen je tien minuten per dag. | För att förbättra ditt uttal, öva tio minuter om dagen.
 """,
+        "text": {'slug': 'starting_school_again',
+ 'title': {'de': 'Warum ich noch einmal angefangen habe', 'nl': 'Waarom ik opnieuw ben begonnen', 'sv': 'Varför jag började om'},
+ 'body': {'de': 'Mit siebzehn habe ich die Schule ohne Abschluss verlassen. Ich arbeitete in einem Lager und verdiente wenig. Mit fünfundzwanzig habe ich mich für einen Abendkurs angemeldet. Der '
+                'Unterricht war anstrengend: tagsüber Arbeit, abends Vorlesungen. Meine Anwesenheit war nicht immer perfekt, und einmal habe ich eine Prüfung nicht bestanden. Aber die Rückmeldung '
+                'meiner Lehrerin war klar: Du lernst langsam, aber du lernst richtig. Nach zwei Semestern hatte ich mein Zertifikat. Bildung ist kein Wettlauf.',
+          'nl': 'Op mijn zeventiende verliet ik de school zonder diploma. Ik werkte in een magazijn en verdiende weinig. Op mijn vijfentwintigste schreef ik me in voor een avondcursus. De lessen '
+                "waren zwaar: overdag werk, 's avonds colleges. Mijn aanwezigheid was niet altijd perfect en één keer slaagde ik niet voor een examen. Maar de feedback van mijn lerares was "
+                'duidelijk: je leert langzaam, maar je leert het goed. Na twee semesters had ik mijn certificaat. Onderwijs is geen wedstrijd.',
+          'sv': 'När jag var sjutton lämnade jag skolan utan betyg. Jag arbetade på ett lager och tjänade lite. När jag var tjugofem anmälde jag mig till en kvällskurs. Undervisningen var tuff: '
+                'arbete på dagen, föreläsningar på kvällen. Min närvaro var inte alltid perfekt och en gång klarade jag inte en tenta. Men min lärares återkoppling var tydlig: du lär dig långsamt, '
+                'men du lär dig rätt. Efter två terminer hade jag mitt intyg. Utbildning är inget lopp.'},
+ 'en': 'At seventeen I left school without a qualification. I worked in a warehouse and earned little. At twenty-five I signed up for an evening course. The lessons were hard: work during the day, '
+       "lectures in the evening. My attendance was not always perfect, and once I failed an exam. But my teacher's feedback was clear: you learn slowly, but you learn it properly. After two "
+       'semesters I had my certificate. Education is not a race.',
+ 'ar': 'في سبعتاشر سنة سبت المدرسة من غير شهادة. اشتغلت في مخزن وكنت بقبض قليل. في خمسة وعشرين سنة سجلت في كورس مسائي. الدروس كانت تعب: شغل بالنهار ومحاضرات بالليل. حضوري مكانش دايما كامل، ومرة م '
+       'نجحتش في امتحان. بس ملاحظات المدرسة كانت واضحة: بتتعلم ببطء، بس بتتعلم صح. بعد ترمين أخدت الشهادة. التعليم مش سباق.',
+ 'glossary': ['attendance', 'exam_b1', 'feedback_edu', 'semester', 'certificate'],
+ 'questions': {'de': [('Mit wie vielen Jahren verließ er die Schule?', ['Mit fünfzehn', 'Mit siebzehn', 'Mit fünfundzwanzig'], 1),
+                      ('Wann hatte er Unterricht?', ['Am Morgen', 'Am Abend', 'Am Wochenende'], 1),
+                      ('Was sagte die Lehrerin?', ['Du lernst zu langsam', 'Du lernst langsam, aber richtig', 'Du solltest aufhören'], 1)],
+               'nl': [('Hoe oud was hij toen hij de school verliet?', ['Vijftien', 'Zeventien', 'Vijfentwintig'], 1),
+                      ('Wanneer had hij les?', ['In de ochtend', 'In de avond', 'In het weekend'], 1),
+                      ('Wat zei de lerares?', ['Je leert te langzaam', 'Je leert langzaam, maar goed', 'Je moet stoppen'], 1)],
+               'sv': [('Hur gammal var han när han lämnade skolan?', ['Femton', 'Sjutton', 'Tjugofem'], 1),
+                      ('När hade han lektioner?', ['På morgonen', 'På kvällen', 'På helgen'], 1),
+                      ('Vad sade läraren?', ['Du lär dig för långsamt', 'Du lär dig långsamt men rätt', 'Du borde sluta'], 1)]}},
         "grammar": {
             "de": G(("Participles as adjectives", "اسم الفاعل واسم المفعول كصفات"),
                     ("Present participle = infinitive + d, describes something happening: wachsen → wachsend: die wachsende Menge. Past participle describes something done: entwickeln → entwickelt: das entwickelte Gerät.\n\nBefore a noun both take normal adjective endings: ein schnell wachsender Markt, die neu entwickelten Geräte.",
@@ -1347,6 +1451,32 @@ In peak season the seaside is full of backpackers. | في موسم الذروة 
 The time zone changed by two hours during the flight. | المنطقة الزمنية اتغيرت ساعتين في الرحلة. | Die Zeitzone änderte sich während des Flugs um zwei Stunden. | De tijdzone veranderde twee uur tijdens de vlucht. | Tidszonen ändrades två timmar under flyget.
 Our host family cooked a local dish for us. | الأسرة المضيفة طبختلنا أكلة بلدية. | Unsere Gastfamilie kochte ein lokales Gericht für uns. | Ons gastgezin kookte een lokaal gerecht voor ons. | Vår värdfamilj lagade en lokal rätt åt oss.
 """,
+        "text": {'slug': 'three_days_in_lisbon',
+ 'title': {'de': 'Drei Tage in Lissabon', 'nl': 'Drie dagen in Lissabon', 'sv': 'Tre dagar i Lissabon'},
+ 'body': {'de': 'Unsere Reise begann mit einem Zwischenstopp in Madrid. Der Anschluss war knapp, und unser Gepäck kam erst am nächsten Tag. In Lissabon wohnten wir in einer kleinen Pension im alten '
+                'Viertel. Am ersten Morgen machten wir eine Führung durch die Altstadt; der Reiseführer erklärte uns die Geschichte jeder Straße. Am zweiten Tag fuhren wir mit der Straßenbahn an die '
+                'Küste. Am letzten Abend aßen wir in einem kleinen Restaurant und hörten Fado. Fazit: Die Verspätung war ärgerlich, aber die Reise war es wert.',
+          'nl': 'Onze reis begon met een tussenstop in Madrid. De overstap was krap en onze bagage kwam pas de volgende dag. In Lissabon woonden we in een klein pension in de oude wijk. De eerste '
+                'ochtend maakten we een rondleiding door de oude stad; de gids vertelde ons de geschiedenis van elke straat. De tweede dag namen we de tram naar de kust. De laatste avond aten we in '
+                'een klein restaurant en luisterden naar fado. Conclusie: de vertraging was vervelend, maar de reis was het waard.',
+          'sv': 'Vår resa började med ett mellanlandning i Madrid. Byten var knapp och vårt bagage kom först nästa dag. I Lissabon bodde vi på ett litet pensionat i den gamla stadsdelen. Första '
+                'morgonen gjorde vi en rundtur i gamla stan; guiden berättade historien bakom varje gata. Andra dagen tog vi spårvagnen till kusten. Sista kvällen åt vi på en liten restaurang och '
+                'lyssnade på fado. Slutsats: förseningen var irriterande, men resan var värd det.'},
+ 'en': 'Our trip began with a layover in Madrid. The connection was tight, and our luggage only arrived the next day. In Lisbon we stayed in a small guesthouse in the old quarter. On the first '
+       'morning we took a guided tour of the old town; the guide told us the history of every street. On the second day we took the tram to the coast. On the last evening we ate in a small '
+       'restaurant and listened to fado. Verdict: the delay was annoying, but the trip was worth it.',
+ 'ar': 'رحلتنا بدأت بتوقف في مدريد. الربط كان ضيق، وعفشنا وصل تاني يوم. في لشبونة قعدنا في بيت ضيافة صغير في الحي القديم. أول صباح عملنا جولة في البلدة القديمة؛ المرشد حكالنا تاريخ كل شارع. تاني يوم '
+       'أخدنا الترام للساحل. آخر ليلة أكلنا في مطعم صغير وسمعنا فادو. الخلاصة: التأخير كان مزعج، بس الرحلة كانت تستاهل.',
+ 'glossary': ['layover', 'guided_tour', 'seaside', 'excursion_n', 'stopover'],
+ 'questions': {'de': [('Wo war der Zwischenstopp?', ['In Lissabon', 'In Madrid', 'In Porto'], 1),
+                      ('Wann kam das Gepäck?', ['Am ersten Tag', 'Am nächsten Tag', 'Gar nicht'], 1),
+                      ('Was machten sie am letzten Abend?', ['Sie gingen ins Museum', 'Sie hörten Fado', 'Sie fuhren an die Küste'], 1)],
+               'nl': [('Waar was de tussenstop?', ['In Lissabon', 'In Madrid', 'In Porto'], 1),
+                      ('Wanneer kwam de bagage?', ['Op de eerste dag', 'De volgende dag', 'Helemaal niet'], 1),
+                      ('Wat deden ze de laatste avond?', ['Ze gingen naar het museum', 'Ze luisterden naar fado', 'Ze gingen naar de kust'], 1)],
+               'sv': [('Var var mellanlandningen?', ['I Lissabon', 'I Madrid', 'I Porto'], 1),
+                      ('När kom bagaget?', ['Första dagen', 'Nästa dag', 'Aldrig'], 1),
+                      ('Vad gjorde de sista kvällen?', ['De gick på museum', 'De lyssnade på fado', 'De åkte till kusten'], 1)]}},
         "grammar": {
             "de": G(("Formal register and nominal style", "الأسلوب الرسمي والأسلوب الاسمي"),
                     ("Formal letters use Sie, Ihnen, Ihr with capitals, and open with Sehr geehrte Damen und Herren, / Sehr geehrter Herr Weber, / Sehr geehrte Frau Klein, and close with Mit freundlichen Grüßen.\n\nWritten German likes nouns instead of verbs: anmelden → die Anmeldung, antworten → die Antwort: Für eine schnelle Antwort wäre ich dankbar (instead of: wenn Sie schnell antworten). Polite forms: Ich möchte ..., Könnten Sie ...?, Ich wäre Ihnen dankbar, wenn ...",
