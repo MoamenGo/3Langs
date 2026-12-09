@@ -281,7 +281,7 @@ Turnover grew, and every shareholder got a share. | حجم المبيعات كب
             },
             "en": "A twelve-euro T-shirt has a long supply chain. The cotton grows in India, the fabric is woven in Turkey, and it is sewn in Bangladesh. Every stage lowers the price and raises the pressure on the people who work there. Tariffs and subsidies decide too: where a state supports its farming, cotton stays expensive. The brands' turnover grows anyway, because we want to buy cheaply. Anyone who wants to change the price has to understand the supply chain first.",
             "ar": "تيشيرت بـ١٢ يورو وراه سلسلة توريد طويلة. القطن بيزرع في الهند، والقماش بيتنسج في تركيا، والخياطة في بنجلاديش. كل مرحلة بتقلل السعر وبتزود الضغط على الناس اللي بتشتغل هناك. التعريفة الجمركية والدعم الحكومي بيدخلوا في القرار: البلد اللي بيدعم زراعته القطن فيها بيفضل غالي. حجم مبيعات الماركات بيكبر برضه، لأننا عايزين نشتري رخيص. اللي عايز يغيّر السعر لازم يفهم سلسلة التوريد الأول.",
-            "glossary": ["supply_chain", "tariff", "subsidy", "turnover"],
+            "glossary": ["supply_chain", "turnover", "merger", "brand"],
             "questions": {
                 "de": [("Wo wird der Stoff gewebt?", ["In Indien", "In der Türkei", "In Bangladesch"], 1),
                        ("Was hält den Baumwollpreis hoch?", ["Der Zoll", "Die Subventionen für die Landwirtschaft", "Der Umsatz"], 1),
