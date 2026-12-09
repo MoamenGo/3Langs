@@ -113,7 +113,8 @@
     "sv.b2.u02.l04",
     "sv.b2.u02.l05",
     "sv.b2.u02.l06",
-    "sv.b2.u02.l07"
+    "sv.b2.u02.l07",
+    "sv.b2.u02.l08"
    ],
    "sharedUnitId": "u.b2.02",
    "exerciseIds": [
@@ -1017,6 +1018,18 @@
    "id": "sv.b2.u02.l07",
    "unitId": "sv.b2.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Economy and globalisation",
+    "ar": "قراءة: الاقتصاد والعولمة"
+   },
+   "items": [],
+   "textId": "sv.b2.text.what_is_in_a_tshirt"
+  },
+  {
+   "id": "sv.b2.u02.l08",
+   "unitId": "sv.b2.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -18631,7 +18644,56 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "sv.b2.text.what_is_in_a_tshirt",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Vad finns i en t-shirt?",
+   "body": "En t-shirt för tolv euro har en lång leveranskedja. Bomullen odlas i Indien, tyget vävs i Turkiet, det sys i Bangladesh. Varje steg sänker priset och ökar pressen på människorna som arbetar där. Tullen och subventionerna är med och avgör: där en stat stöder sitt jordbruk blir bomullen dyr. Varumärkenas omsättning växer ändå, eftersom vi vill köpa billigt. Den som vill ändra priset måste först förstå leveranskedjan.",
+   "translation": {
+    "en": "A twelve-euro T-shirt has a long supply chain. The cotton grows in India, the fabric is woven in Turkey, and it is sewn in Bangladesh. Every stage lowers the price and raises the pressure on the people who work there. Tariffs and subsidies decide too: where a state supports its farming, cotton stays expensive. The brands' turnover grows anyway, because we want to buy cheaply. Anyone who wants to change the price has to understand the supply chain first.",
+    "ar": "تيشيرت بـ١٢ يورو وراه سلسلة توريد طويلة. القطن بيزرع في الهند، والقماش بيتنسج في تركيا، والخياطة في بنجلاديش. كل مرحلة بتقلل السعر وبتزود الضغط على الناس اللي بتشتغل هناك. التعريفة الجمركية والدعم الحكومي بيدخلوا في القرار: البلد اللي بيدعم زراعته القطن فيها بيفضل غالي. حجم مبيعات الماركات بيكبر برضه، لأننا عايزين نشتري رخيص. اللي عايز يغيّر السعر لازم يفهم سلسلة التوريد الأول."
+   },
+   "glossary": [
+    "sv.b2.vocab.leveranskedjan",
+    "sv.b2.vocab.omsaettningen"
+   ],
+   "questions": [
+    {
+     "question": "Var vävs tyget?",
+     "options": [
+      "I Indien",
+      "I Turkiet",
+      "I Bangladesh"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Vad håller bomullspriset högt?",
+     "options": [
+      "Tullen",
+      "Subventionerna för jordbruket",
+      "Omsättningen"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Varför växer varumärkenas omsättning?",
+     "options": [
+      "Eftersom priserna stiger",
+      "Eftersom kunderna vill köpa billigt",
+      "Eftersom tullen är lägre"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.text.what_is_in_a_tshirt.audio",
+   "wordCount": 67
+  }
+ ],
  "writingPrompts": [
   {
    "id": "sv.b2.write.u01",
@@ -18914,7 +18976,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.01",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "De ____ priserna oroar konsumenterna.",
@@ -18925,7 +18987,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.02",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "____ växte efter krisen.",
@@ -18936,7 +18998,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.03",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "Tyskland ____ många bilar.",
@@ -18947,7 +19009,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.04",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "Leveranskedjan bröt samman under ____.",
@@ -18958,7 +19020,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.05",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "De investerade i ____ och i utbildning.",
@@ -18969,7 +19031,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.06",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "____ av de två bankerna blev känd i går.",
@@ -18980,7 +19042,7 @@
   },
   {
    "id": "sv.b2.u02.cloze.07",
-   "lessonId": "sv.b2.u02.l07",
+   "lessonId": "sv.b2.u02.l08",
    "unitId": "sv.b2.u02",
    "type": "cloze",
    "prompt": "Företaget ____ i tv för den nya produkten.",

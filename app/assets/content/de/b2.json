@@ -114,7 +114,8 @@
     "de.b2.u02.l04",
     "de.b2.u02.l05",
     "de.b2.u02.l06",
-    "de.b2.u02.l07"
+    "de.b2.u02.l07",
+    "de.b2.u02.l08"
    ],
    "sharedUnitId": "u.b2.02",
    "exerciseIds": [
@@ -1018,6 +1019,18 @@
    "id": "de.b2.u02.l07",
    "unitId": "de.b2.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Economy and globalisation",
+    "ar": "قراءة: الاقتصاد والعولمة"
+   },
+   "items": [],
+   "textId": "de.b2.text.what_is_in_a_tshirt"
+  },
+  {
+   "id": "de.b2.u02.l08",
+   "unitId": "de.b2.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -18689,7 +18702,56 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "de.b2.text.what_is_in_a_tshirt",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Was steckt in einem T-Shirt?",
+   "body": "Ein T-Shirt für zwölf Euro hat eine lange Lieferkette. Die Baumwolle wächst in Indien, der Stoff wird in der Türkei gewebt, genäht wird in Bangladesch. Jede Station senkt den Preis und erhöht den Druck auf die Menschen, die dort arbeiten. Der Zoll und die Subventionen entscheiden mit: Wo ein Staat seine Landwirtschaft stützt, bleibt Baumwolle teuer. Der Umsatz der Marken wächst trotzdem, weil wir billig kaufen wollen. Wer den Preis ändern will, muss zuerst die Lieferkette verstehen.",
+   "translation": {
+    "en": "A twelve-euro T-shirt has a long supply chain. The cotton grows in India, the fabric is woven in Turkey, and it is sewn in Bangladesh. Every stage lowers the price and raises the pressure on the people who work there. Tariffs and subsidies decide too: where a state supports its farming, cotton stays expensive. The brands' turnover grows anyway, because we want to buy cheaply. Anyone who wants to change the price has to understand the supply chain first.",
+    "ar": "تيشيرت بـ١٢ يورو وراه سلسلة توريد طويلة. القطن بيزرع في الهند، والقماش بيتنسج في تركيا، والخياطة في بنجلاديش. كل مرحلة بتقلل السعر وبتزود الضغط على الناس اللي بتشتغل هناك. التعريفة الجمركية والدعم الحكومي بيدخلوا في القرار: البلد اللي بيدعم زراعته القطن فيها بيفضل غالي. حجم مبيعات الماركات بيكبر برضه، لأننا عايزين نشتري رخيص. اللي عايز يغيّر السعر لازم يفهم سلسلة التوريد الأول."
+   },
+   "glossary": [
+    "de.b2.vocab.lieferkette",
+    "de.b2.vocab.umsatz"
+   ],
+   "questions": [
+    {
+     "question": "Wo wird der Stoff gewebt?",
+     "options": [
+      "In Indien",
+      "In der Türkei",
+      "In Bangladesch"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Was hält den Baumwollpreis hoch?",
+     "options": [
+      "Der Zoll",
+      "Die Subventionen für die Landwirtschaft",
+      "Der Umsatz"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Warum wächst der Umsatz der Marken?",
+     "options": [
+      "Weil die Preise steigen",
+      "Weil die Kunden billig kaufen wollen",
+      "Weil es weniger Zoll gibt"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.text.what_is_in_a_tshirt.audio",
+   "wordCount": 77
+  }
+ ],
  "writingPrompts": [
   {
    "id": "de.b2.write.u01",
@@ -18983,7 +19045,7 @@
   },
   {
    "id": "de.b2.u02.cloze.01",
-   "lessonId": "de.b2.u02.l07",
+   "lessonId": "de.b2.u02.l08",
    "unitId": "de.b2.u02",
    "type": "cloze",
    "prompt": "Die steigenden Preise beunruhigen die ____.",
@@ -18994,7 +19056,7 @@
   },
   {
    "id": "de.b2.u02.cloze.02",
-   "lessonId": "de.b2.u02.l07",
+   "lessonId": "de.b2.u02.l08",
    "unitId": "de.b2.u02",
    "type": "cloze",
    "prompt": "Die ____ ist nach der Krise gewachsen.",
@@ -19005,7 +19067,7 @@
   },
   {
    "id": "de.b2.u02.cloze.03",
-   "lessonId": "de.b2.u02.l07",
+   "lessonId": "de.b2.u02.l08",
    "unitId": "de.b2.u02",
    "type": "cloze",
    "prompt": "Die Lieferkette brach während der ____ zusammen.",
@@ -19016,7 +19078,7 @@
   },
   {
    "id": "de.b2.u02.cloze.04",
-   "lessonId": "de.b2.u02.l07",
+   "lessonId": "de.b2.u02.l08",
    "unitId": "de.b2.u02",
    "type": "cloze",
    "prompt": "Sie investierten in den ____ und in Schulungen.",
@@ -19027,7 +19089,7 @@
   },
   {
    "id": "de.b2.u02.cloze.05",
-   "lessonId": "de.b2.u02.l07",
+   "lessonId": "de.b2.u02.l08",
    "unitId": "de.b2.u02",
    "type": "cloze",
    "prompt": "Die ____ der beiden Banken wurde gestern bekannt.",

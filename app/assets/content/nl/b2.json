@@ -114,7 +114,8 @@
     "nl.b2.u02.l04",
     "nl.b2.u02.l05",
     "nl.b2.u02.l06",
-    "nl.b2.u02.l07"
+    "nl.b2.u02.l07",
+    "nl.b2.u02.l08"
    ],
    "sharedUnitId": "u.b2.02",
    "exerciseIds": [
@@ -1021,6 +1022,18 @@
    "id": "nl.b2.u02.l07",
    "unitId": "nl.b2.u02",
    "order": 7,
+   "type": "reading",
+   "title": {
+    "en": "Read: Economy and globalisation",
+    "ar": "قراءة: الاقتصاد والعولمة"
+   },
+   "items": [],
+   "textId": "nl.b2.text.what_is_in_a_tshirt"
+  },
+  {
+   "id": "nl.b2.u02.l08",
+   "unitId": "nl.b2.u02",
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 2 review",
@@ -18666,7 +18679,56 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "texts": [],
+ "texts": [
+  {
+   "id": "nl.b2.text.what_is_in_a_tshirt",
+   "level": "B2",
+   "kind": "reading",
+   "title": "Wat zit er in een T-shirt?",
+   "body": "Een T-shirt van twaalf euro heeft een lange toeleveringsketen. Het katoen groeit in India, de stof wordt in Turkije geweven, genaaid wordt in Bangladesh. Elke stap verlaagt de prijs en verhoogt de druk op de mensen die daar werken. Het tarief en de subsidies beslissen mee: waar een staat zijn landbouw steunt, blijft katoen duur. De omzet van de merken groeit toch, omdat we goedkoop willen kopen. Wie de prijs wil veranderen, moet eerst de toeleveringsketen begrijpen.",
+   "translation": {
+    "en": "A twelve-euro T-shirt has a long supply chain. The cotton grows in India, the fabric is woven in Turkey, and it is sewn in Bangladesh. Every stage lowers the price and raises the pressure on the people who work there. Tariffs and subsidies decide too: where a state supports its farming, cotton stays expensive. The brands' turnover grows anyway, because we want to buy cheaply. Anyone who wants to change the price has to understand the supply chain first.",
+    "ar": "تيشيرت بـ١٢ يورو وراه سلسلة توريد طويلة. القطن بيزرع في الهند، والقماش بيتنسج في تركيا، والخياطة في بنجلاديش. كل مرحلة بتقلل السعر وبتزود الضغط على الناس اللي بتشتغل هناك. التعريفة الجمركية والدعم الحكومي بيدخلوا في القرار: البلد اللي بيدعم زراعته القطن فيها بيفضل غالي. حجم مبيعات الماركات بيكبر برضه، لأننا عايزين نشتري رخيص. اللي عايز يغيّر السعر لازم يفهم سلسلة التوريد الأول."
+   },
+   "glossary": [
+    "nl.b2.vocab.toeleveringsketen",
+    "nl.b2.vocab.omzet"
+   ],
+   "questions": [
+    {
+     "question": "Waar wordt de stof geweven?",
+     "options": [
+      "In India",
+      "In Turkije",
+      "In Bangladesh"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Wat houdt de katoenprijs hoog?",
+     "options": [
+      "Het tarief",
+      "De subsidies voor de landbouw",
+      "De omzet"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Waarom groeit de omzet van de merken?",
+     "options": [
+      "Omdat de prijzen stijgen",
+      "Omdat klanten goedkoop willen kopen",
+      "Omdat er minder tarief is"
+     ],
+     "answer": 1
+    }
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.text.what_is_in_a_tshirt.audio",
+   "wordCount": 77
+  }
+ ],
  "writingPrompts": [
   {
    "id": "nl.b2.write.u01",
@@ -18960,7 +19022,7 @@
   },
   {
    "id": "nl.b2.u02.cloze.01",
-   "lessonId": "nl.b2.u02.l07",
+   "lessonId": "nl.b2.u02.l08",
    "unitId": "nl.b2.u02",
    "type": "cloze",
    "prompt": "De stijgende prijzen maken de ____ ongerust.",
@@ -18971,7 +19033,7 @@
   },
   {
    "id": "nl.b2.u02.cloze.02",
-   "lessonId": "nl.b2.u02.l07",
+   "lessonId": "nl.b2.u02.l08",
    "unitId": "nl.b2.u02",
    "type": "cloze",
    "prompt": "De ____ is na de crisis gegroeid.",
@@ -18982,7 +19044,7 @@
   },
   {
    "id": "nl.b2.u02.cloze.03",
-   "lessonId": "nl.b2.u02.l07",
+   "lessonId": "nl.b2.u02.l08",
    "unitId": "nl.b2.u02",
    "type": "cloze",
    "prompt": "De toeleveringsketen viel stil tijdens de ____.",
@@ -18993,7 +19055,7 @@
   },
   {
    "id": "nl.b2.u02.cloze.04",
-   "lessonId": "nl.b2.u02.l07",
+   "lessonId": "nl.b2.u02.l08",
    "unitId": "nl.b2.u02",
    "type": "cloze",
    "prompt": "Ze investeerden in de ____ en in training.",
@@ -19004,7 +19066,7 @@
   },
   {
    "id": "nl.b2.u02.cloze.05",
-   "lessonId": "nl.b2.u02.l07",
+   "lessonId": "nl.b2.u02.l08",
    "unitId": "nl.b2.u02",
    "type": "cloze",
    "prompt": "De ____ van de twee banken werd gisteren bekend.",

@@ -248,6 +248,29 @@ They export machines and import raw materials. | بيصدّروا ماكينات
 Competition and rising prices changed the whole trade. | المنافسة والأسعار اللي بتزيد غيرت التجارة كلها. | Die Konkurrenz und steigende Preise veränderten den ganzen Handel. | De concurrentie en stijgende prijzen veranderden de hele handel. | Konkurrensen och stigande priser förändrade hela handeln.
 Turnover grew, and every shareholder got a share. | حجم المبيعات كبر، وكل مساهم خد نصيبه. | Der Umsatz wuchs, und jeder Aktionär bekam seinen Anteil. | De omzet groeide en elke aandeelhouder kreeg zijn deel. | Omsättningen växte och varje aktieägare fick sin del.
 """,
+        "text": {
+            "slug": "what_is_in_a_tshirt",
+            "title": {"de": "Was steckt in einem T-Shirt?", "nl": "Wat zit er in een T-shirt?", "sv": "Vad finns i en t-shirt?"},
+            "body": {
+                "de": "Ein T-Shirt für zwölf Euro hat eine lange Lieferkette. Die Baumwolle wächst in Indien, der Stoff wird in der Türkei gewebt, genäht wird in Bangladesch. Jede Station senkt den Preis und erhöht den Druck auf die Menschen, die dort arbeiten. Der Zoll und die Subventionen entscheiden mit: Wo ein Staat seine Landwirtschaft stützt, bleibt Baumwolle teuer. Der Umsatz der Marken wächst trotzdem, weil wir billig kaufen wollen. Wer den Preis ändern will, muss zuerst die Lieferkette verstehen.",
+                "nl": "Een T-shirt van twaalf euro heeft een lange toeleveringsketen. Het katoen groeit in India, de stof wordt in Turkije geweven, genaaid wordt in Bangladesh. Elke stap verlaagt de prijs en verhoogt de druk op de mensen die daar werken. Het tarief en de subsidies beslissen mee: waar een staat zijn landbouw steunt, blijft katoen duur. De omzet van de merken groeit toch, omdat we goedkoop willen kopen. Wie de prijs wil veranderen, moet eerst de toeleveringsketen begrijpen.",
+                "sv": "En t-shirt för tolv euro har en lång leveranskedja. Bomullen odlas i Indien, tyget vävs i Turkiet, det sys i Bangladesh. Varje steg sänker priset och ökar pressen på människorna som arbetar där. Tullen och subventionerna är med och avgör: där en stat stöder sitt jordbruk blir bomullen dyr. Varumärkenas omsättning växer ändå, eftersom vi vill köpa billigt. Den som vill ändra priset måste först förstå leveranskedjan.",
+            },
+            "en": "A twelve-euro T-shirt has a long supply chain. The cotton grows in India, the fabric is woven in Turkey, and it is sewn in Bangladesh. Every stage lowers the price and raises the pressure on the people who work there. Tariffs and subsidies decide too: where a state supports its farming, cotton stays expensive. The brands' turnover grows anyway, because we want to buy cheaply. Anyone who wants to change the price has to understand the supply chain first.",
+            "ar": "تيشيرت بـ١٢ يورو وراه سلسلة توريد طويلة. القطن بيزرع في الهند، والقماش بيتنسج في تركيا، والخياطة في بنجلاديش. كل مرحلة بتقلل السعر وبتزود الضغط على الناس اللي بتشتغل هناك. التعريفة الجمركية والدعم الحكومي بيدخلوا في القرار: البلد اللي بيدعم زراعته القطن فيها بيفضل غالي. حجم مبيعات الماركات بيكبر برضه، لأننا عايزين نشتري رخيص. اللي عايز يغيّر السعر لازم يفهم سلسلة التوريد الأول.",
+            "glossary": ["supply_chain", "tariff", "subsidy", "turnover"],
+            "questions": {
+                "de": [("Wo wird der Stoff gewebt?", ["In Indien", "In der Türkei", "In Bangladesch"], 1),
+                       ("Was hält den Baumwollpreis hoch?", ["Der Zoll", "Die Subventionen für die Landwirtschaft", "Der Umsatz"], 1),
+                       ("Warum wächst der Umsatz der Marken?", ["Weil die Preise steigen", "Weil die Kunden billig kaufen wollen", "Weil es weniger Zoll gibt"], 1)],
+                "nl": [("Waar wordt de stof geweven?", ["In India", "In Turkije", "In Bangladesh"], 1),
+                       ("Wat houdt de katoenprijs hoog?", ["Het tarief", "De subsidies voor de landbouw", "De omzet"], 1),
+                       ("Waarom groeit de omzet van de merken?", ["Omdat de prijzen stijgen", "Omdat klanten goedkoop willen kopen", "Omdat er minder tarief is"], 1)],
+                "sv": [("Var vävs tyget?", ["I Indien", "I Turkiet", "I Bangladesh"], 1),
+                       ("Vad håller bomullspriset högt?", ["Tullen", "Subventionerna för jordbruket", "Omsättningen"], 1),
+                       ("Varför växer varumärkenas omsättning?", ["Eftersom priserna stiger", "Eftersom kunderna vill köpa billigt", "Eftersom tullen är lägre"], 1)],
+            },
+        },
         "grammar": {
             "de": G(("Extended participle attributes", "الصفة الممتدة بالـ Partizip"),
                     ("Written German packs a whole relative clause before the noun, using a participle as an adjective:\n- Partizip I (active, ongoing): die steigenden Preise = die Preise, die steigen\n- Partizip II (passive or completed): das im Ausland produzierte Auto = das Auto, das im Ausland produziert wurde\n\nEverything between the article and the noun belongs to the attribute: die seit Jahren stark wachsende Wirtschaft. The participle takes normal adjective endings.",
