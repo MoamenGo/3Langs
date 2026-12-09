@@ -66,7 +66,8 @@
     "sv.b2.u01.l03",
     "sv.b2.u01.l04",
     "sv.b2.u01.l05",
-    "sv.b2.u01.l06"
+    "sv.b2.u01.l06",
+    "sv.b2.u01.l07"
    ],
    "sharedUnitId": "u.b2.01",
    "exerciseIds": [
@@ -784,10 +785,7 @@
     "sv.b2.vocab.ledarskapskompetens",
     "sv.b2.vocab.praktiken",
     "sv.b2.vocab.malsaettningen",
-    "sv.b2.vocab.delegera",
-    "sv.b2.vocab.oevervaka",
-    "sv.b2.vocab.understaelld",
-    "sv.b2.vocab.hierarkin"
+    "sv.b2.vocab.delegera"
    ]
   },
   {
@@ -800,6 +798,9 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
+    "sv.b2.vocab.oevervaka",
+    "sv.b2.vocab.understaelld",
+    "sv.b2.vocab.hierarkin",
     "sv.b2.vocab.anstaellningsavtalet",
     "sv.b2.vocab.tjaenstepensionen",
     "sv.b2.vocab.flextiden",
@@ -809,19 +810,39 @@
     "sv.b2.vocab.beloena",
     "sv.b2.vocab.utlaeggen",
     "sv.b2.vocab.tidrapporten",
-    "sv.b2.vocab.teamledaren",
-    "sv.b2.vocab.arbetsrotationen",
-    "sv.b2.vocab.ansoekningsformulaeret",
-    "sv.b2.vocab.konflikten_pa_jobbet",
-    "sv.b2.vocab.karriaerbytet",
-    "sv.b2.vocab.loeneintervallet",
-    "sv.b2.vocab.arbetsmoralen"
+    "sv.b2.vocab.teamledaren"
    ]
   },
   {
    "id": "sv.b2.u01.l03",
    "unitId": "sv.b2.u01",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Work and careers: words 3",
+    "ar": "الشغل والمسار المهني: كلمات 3"
+   },
+   "items": [
+    "sv.b2.vocab.arbetsrotationen",
+    "sv.b2.vocab.ansoekningsformulaeret",
+    "sv.b2.vocab.konflikten_pa_jobbet",
+    "sv.b2.vocab.karriaerbytet",
+    "sv.b2.vocab.loeneintervallet",
+    "sv.b2.vocab.arbetsmoralen",
+    "sv.b2.vocab.utlaning",
+    "sv.b2.vocab.rekryteringsavgift",
+    "sv.b2.vocab.loeneadministration",
+    "sv.b2.vocab.tjaenstepension",
+    "sv.b2.vocab.sabbatsar",
+    "sv.b2.vocab.mentorskap",
+    "sv.b2.vocab.intressent",
+    "sv.b2.vocab.jaemfoerelsetal"
+   ]
+  },
+  {
+   "id": "sv.b2.u01.l04",
+   "unitId": "sv.b2.u01",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Nominalisation",
@@ -837,9 +858,9 @@
    ]
   },
   {
-   "id": "sv.b2.u01.l04",
+   "id": "sv.b2.u01.l05",
    "unitId": "sv.b2.u01",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: work and careers",
@@ -859,9 +880,9 @@
    ]
   },
   {
-   "id": "sv.b2.u01.l05",
+   "id": "sv.b2.u01.l06",
    "unitId": "sv.b2.u01",
-   "order": 5,
+   "order": 6,
    "type": "reading",
    "title": {
     "en": "Read: Work and careers",
@@ -871,9 +892,9 @@
    "textId": "sv.b2.text.a_year_without_a_plan"
   },
   {
-   "id": "sv.b2.u01.l06",
+   "id": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -911,7 +932,15 @@
     "sv.b2.vocab.konflikten_pa_jobbet",
     "sv.b2.vocab.karriaerbytet",
     "sv.b2.vocab.loeneintervallet",
-    "sv.b2.vocab.arbetsmoralen"
+    "sv.b2.vocab.arbetsmoralen",
+    "sv.b2.vocab.utlaning",
+    "sv.b2.vocab.rekryteringsavgift",
+    "sv.b2.vocab.loeneadministration",
+    "sv.b2.vocab.tjaenstepension",
+    "sv.b2.vocab.sabbatsar",
+    "sv.b2.vocab.mentorskap",
+    "sv.b2.vocab.intressent",
+    "sv.b2.vocab.jaemfoerelsetal"
    ]
   },
   {
@@ -3296,35 +3325,35 @@
    },
    "items": [
     "sv.b2.vocab.karriaer",
-    "sv.b2.vocab.ambitioes",
-    "sv.b2.vocab.leveranskedjan",
-    "sv.b2.vocab.foermoegenhetsklyftan",
-    "sv.b2.vocab.prislappen",
-    "sv.b2.vocab.observationen",
-    "sv.b2.vocab.noggrannheten",
-    "sv.b2.vocab.kaella",
+    "sv.b2.vocab.beloena",
+    "sv.b2.vocab.importera",
+    "sv.b2.vocab.insolvent",
+    "sv.b2.vocab.balansraekningen",
+    "sv.b2.vocab.statistiskt",
+    "sv.b2.vocab.formeln",
+    "sv.b2.vocab.maetcylindern",
     "sv.b2.vocab.mediet",
-    "sv.b2.vocab.jaemstaelldhet",
-    "sv.b2.vocab.normen",
-    "sv.b2.vocab.jubileumstraditionen",
-    "sv.b2.vocab.transportnaetet",
-    "sv.b2.vocab.oeversvaemningsrisken",
-    "sv.b2.vocab.hantera",
-    "sv.b2.vocab.balansen_mellan_arbete_och_fritid",
-    "sv.b2.vocab.fred",
-    "sv.b2.vocab.grundlagen",
-    "sv.b2.vocab.adlig",
-    "sv.b2.vocab.graensfoeraendringen",
-    "sv.b2.vocab.tonen",
-    "sv.b2.vocab.omslaget",
-    "sv.b2.vocab.goera_ansprak",
-    "sv.b2.vocab.uppsaegelsebrevet",
-    "sv.b2.vocab.riktade_annonser",
-    "sv.b2.vocab.prenumeranten",
-    "sv.b2.vocab.oartig",
-    "sv.b2.vocab.komplimangen",
-    "sv.b2.vocab.hoera_fel",
-    "sv.b2.vocab.logiken"
+    "sv.b2.vocab.tradition",
+    "sv.b2.vocab.tabut",
+    "sv.b2.vocab.skoerdetiden",
+    "sv.b2.vocab.riva",
+    "sv.b2.vocab.reningsverket",
+    "sv.b2.vocab.utmattningen",
+    "sv.b2.vocab.blodtrycket",
+    "sv.b2.vocab.republiken",
+    "sv.b2.vocab.decenniet",
+    "sv.b2.vocab.jaernvaegen",
+    "sv.b2.vocab.symboliken",
+    "sv.b2.vocab.bibliotekarien",
+    "sv.b2.vocab.skyldig",
+    "sv.b2.vocab.oevertraedelsen",
+    "sv.b2.vocab.trollningen",
+    "sv.b2.vocab.det_digitala_ryktet",
+    "sv.b2.vocab.tangentbordslayouten",
+    "sv.b2.vocab.aktivt_lyssnande",
+    "sv.b2.vocab.vara_av_annan_asikt",
+    "sv.b2.vocab.felslutningen",
+    "sv.b2.vocab.strukturen"
    ]
   },
   {
@@ -4008,6 +4037,160 @@
    "license": "CC BY-SA 4.0",
    "theme": 1,
    "audioId": "sv.b2.vocab.arbetsmoralen.audio"
+  },
+  {
+   "id": "sv.b2.vocab.utlaning",
+   "lemma": "utlåning",
+   "article": "en",
+   "plural": "utlåningar",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتقال مؤقت لمنصب",
+    "en": "secondment"
+   },
+   "conceptId": "c.b2.secondment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.utlaning.audio"
+  },
+  {
+   "id": "sv.b2.vocab.rekryteringsavgift",
+   "lemma": "rekryteringsavgift",
+   "article": "en",
+   "plural": "rekryteringsavgifter",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمولة توظيف",
+    "en": "recruitment fee"
+   },
+   "conceptId": "c.b2.recruitment_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.rekryteringsavgift.audio"
+  },
+  {
+   "id": "sv.b2.vocab.loeneadministration",
+   "lemma": "löneadministration",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف الرواتب",
+    "en": "payroll"
+   },
+   "conceptId": "c.b2.payroll",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.loeneadministration.audio"
+  },
+  {
+   "id": "sv.b2.vocab.tjaenstepension",
+   "lemma": "tjänstepension",
+   "article": "en",
+   "plural": "tjänstepensioner",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نظام معاش",
+    "en": "pension scheme"
+   },
+   "conceptId": "c.b2.pension_scheme",
+   "sentenceIds": [
+    "sv.b2.sent.u01_16"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.tjaenstepension.audio"
+  },
+  {
+   "id": "sv.b2.vocab.sabbatsar",
+   "lemma": "sabbatsår",
+   "article": "en",
+   "plural": "sabbatsår",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة تفرغ",
+    "en": "sabbatical"
+   },
+   "conceptId": "c.b2.sabbatical",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.sabbatsar.audio"
+  },
+  {
+   "id": "sv.b2.vocab.mentorskap",
+   "lemma": "mentorskap",
+   "article": "en",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إرشاد مهني",
+    "en": "mentoring"
+   },
+   "conceptId": "c.b2.mentoring",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.mentorskap.audio"
+  },
+  {
+   "id": "sv.b2.vocab.intressent",
+   "lemma": "intressent",
+   "article": "en",
+   "plural": "intressenter",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحب مصلحة",
+    "en": "stakeholder"
+   },
+   "conceptId": "c.b2.stakeholder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.intressent.audio"
+  },
+  {
+   "id": "sv.b2.vocab.jaemfoerelsetal",
+   "lemma": "jämförelsetal",
+   "article": "en",
+   "plural": "jämförelsetal",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "معيار مقارنة",
+    "en": "benchmark"
+   },
+   "conceptId": "c.b2.benchmark",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "sv.b2.vocab.jaemfoerelsetal.audio"
   },
   {
    "id": "sv.b2.vocab.ekonomi",
@@ -18928,7 +19111,7 @@
  "exercises": [
   {
    "id": "sv.b2.gram.u01.ex01",
-   "lessonId": "sv.b2.u01.l03",
+   "lessonId": "sv.b2.u01.l04",
    "unitId": "sv.b2.u01",
    "type": "fill_blank",
    "prompt": "utveckla -> en ___",
@@ -18939,7 +19122,7 @@
   },
   {
    "id": "sv.b2.gram.u01.ex02",
-   "lessonId": "sv.b2.u01.l03",
+   "lessonId": "sv.b2.u01.l04",
    "unitId": "sv.b2.u01",
    "type": "fill_blank",
    "prompt": "besluta -> ett ___",
@@ -18950,7 +19133,7 @@
   },
   {
    "id": "sv.b2.gram.u01.ex03",
-   "lessonId": "sv.b2.u01.l03",
+   "lessonId": "sv.b2.u01.l04",
    "unitId": "sv.b2.u01",
    "type": "fill_blank",
    "prompt": "Hon vill ___ mycket i sin karriär. (achieve)",
@@ -18961,7 +19144,7 @@
   },
   {
    "id": "sv.b2.gram.u01.ex04",
-   "lessonId": "sv.b2.u01.l03",
+   "lessonId": "sv.b2.u01.l04",
    "unitId": "sv.b2.u01",
    "type": "fill_blank",
    "prompt": "Personalens ___ är viktig. (utveckla)",
@@ -18972,7 +19155,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.01",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Beslutet om min ____ kommer nästa vecka.",
@@ -18983,7 +19166,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.02",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Personalens ____ är viktig för oss.",
@@ -18994,7 +19177,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.03",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Hon vill uppnå mycket i sin ____.",
@@ -19005,7 +19188,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.04",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Min arbetsbelastning har ökat sedan ____.",
@@ -19016,7 +19199,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.05",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Hon vill ____ om flextid.",
@@ -19027,7 +19210,7 @@
   },
   {
    "id": "sv.b2.u01.cloze.06",
-   "lessonId": "sv.b2.u01.l06",
+   "lessonId": "sv.b2.u01.l07",
    "unitId": "sv.b2.u01",
    "type": "cloze",
    "prompt": "Han bär ____ för hela projektet.",
@@ -20493,8 +20676,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يستورد",
-   "answer": "importera",
+   "prompt": "Skriv det svenska ordet för: إجازة تفرغ",
+   "answer": "sabbatsår",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20504,8 +20687,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: مادة خام",
-   "answer": "råvaran",
+   "prompt": "Skriv det svenska ordet för: مكسب في الكفاءة",
+   "answer": "effektivitetsvinsten",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20515,8 +20698,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: جين",
-   "answer": "genen",
+   "prompt": "Skriv det svenska ordet för: مراجعة علمية",
+   "answer": "peer review-granskningen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20526,8 +20709,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: ليزر",
-   "answer": "lasern",
+   "prompt": "Skriv det svenska ordet för: خلية",
+   "answer": "cellen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20537,8 +20720,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: دورة الأخبار",
-   "answer": "nyhetscykeln",
+   "prompt": "Skriv det svenska ordet för: يراجع المصدر",
+   "answer": "kontrollera källan",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20548,8 +20731,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تقدمي",
-   "answer": "progressiv",
+   "prompt": "Skriv det svenska ordet för: إيمان",
+   "answer": "tron",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20559,8 +20742,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: شبكة مواصلات",
-   "answer": "transportnätet",
+   "prompt": "Skriv det svenska ordet för: طاقة شمسية",
+   "answer": "solenergi",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20570,8 +20753,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: ضغط عصبي",
-   "answer": "stress",
+   "prompt": "Skriv det svenska ordet för: جنينة في المدينة",
+   "answer": "stadsodlingen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20581,8 +20764,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: أكل متوازن",
-   "answer": "den balanserade kosten",
+   "prompt": "Skriv det svenska ordet för: تغذية",
+   "answer": "näringen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20592,8 +20775,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تصنيع",
-   "answer": "industrialiseringen",
+   "prompt": "Skriv det svenska ordet för: احتلال",
+   "answer": "ockupationen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20603,8 +20786,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: عيلة أرستقراطية",
-   "answer": "adelsätten",
+   "prompt": "Skriv det svenska ordet för: سكة حديد",
+   "answer": "järnvägen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20614,8 +20797,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: أمين مكتبة",
-   "answer": "bibliotekarien",
+   "prompt": "Skriv det svenska ordet för: يمهد لحدث",
+   "answer": "förebåda",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20625,8 +20808,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: لاغي",
-   "answer": "ogiltig",
+   "prompt": "Skriv det svenska ordet för: شروط وأحكام",
+   "answer": "villkoren",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20636,8 +20819,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: إعلانات موجهة",
-   "answer": "riktade annonser",
+   "prompt": "Skriv det svenska ordet för: خطاب كراهية",
+   "answer": "hatpropagandan",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20647,8 +20830,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يلغي الاشتراك",
-   "answer": "avregistrera",
+   "prompt": "Skriv det svenska ordet för: إعدادات الحساب",
+   "answer": "kontoinställningarna",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20658,8 +20841,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: تنغيم",
-   "answer": "intonationen",
+   "prompt": "Skriv det svenska ordet för: طلب بلطف",
+   "answer": "den vänliga förfrågan",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20669,8 +20852,8 @@
    "lessonId": "sv.b2.u14.l02",
    "unitId": "sv.b2.u14",
    "type": "fill_blank",
-   "prompt": "Skriv det svenska ordet för: يعيد الصياغة",
-   "answer": "parafrasera",
+   "prompt": "Skriv det svenska ordet för: من ناحية تانية",
+   "answer": "å andra sidan",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

@@ -66,7 +66,8 @@
     "de.b2.u01.l03",
     "de.b2.u01.l04",
     "de.b2.u01.l05",
-    "de.b2.u01.l06"
+    "de.b2.u01.l06",
+    "de.b2.u01.l07"
    ],
    "sharedUnitId": "u.b2.01",
    "exerciseIds": [
@@ -785,10 +786,7 @@
     "de.b2.vocab.fuehrungskompetenz",
     "de.b2.vocab.praktikum",
     "de.b2.vocab.vorhaben",
-    "de.b2.vocab.delegieren",
-    "de.b2.vocab.beaufsichtigen",
-    "de.b2.vocab.untergebene",
-    "de.b2.vocab.hierarchie"
+    "de.b2.vocab.delegieren"
    ]
   },
   {
@@ -801,6 +799,9 @@
     "ar": "الشغل والمسار المهني: كلمات 2"
    },
    "items": [
+    "de.b2.vocab.beaufsichtigen",
+    "de.b2.vocab.untergebene",
+    "de.b2.vocab.hierarchie",
     "de.b2.vocab.arbeitsvertrag",
     "de.b2.vocab.betriebsrente",
     "de.b2.vocab.gleitzeit",
@@ -810,19 +811,39 @@
     "de.b2.vocab.belohnen",
     "de.b2.vocab.auslagen",
     "de.b2.vocab.stundenzettel",
-    "de.b2.vocab.teamleiter",
-    "de.b2.vocab.jobrotation",
-    "de.b2.vocab.bewerbungsformular",
-    "de.b2.vocab.konflikt_am_arbeitsplatz",
-    "de.b2.vocab.berufswechsel",
-    "de.b2.vocab.gehaltsstufe",
-    "de.b2.vocab.arbeitsmoral"
+    "de.b2.vocab.teamleiter"
    ]
   },
   {
    "id": "de.b2.u01.l03",
    "unitId": "de.b2.u01",
    "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Work and careers: words 3",
+    "ar": "الشغل والمسار المهني: كلمات 3"
+   },
+   "items": [
+    "de.b2.vocab.jobrotation",
+    "de.b2.vocab.bewerbungsformular",
+    "de.b2.vocab.konflikt_am_arbeitsplatz",
+    "de.b2.vocab.berufswechsel",
+    "de.b2.vocab.gehaltsstufe",
+    "de.b2.vocab.arbeitsmoral",
+    "de.b2.vocab.abordnung",
+    "de.b2.vocab.vermittlungsgebuehr",
+    "de.b2.vocab.lohnbuchhaltung",
+    "de.b2.vocab.betriebliche_altersvorsorge",
+    "de.b2.vocab.sabbatjahr",
+    "de.b2.vocab.mentorenschaft",
+    "de.b2.vocab.stakeholder",
+    "de.b2.vocab.vergleichswert"
+   ]
+  },
+  {
+   "id": "de.b2.u01.l04",
+   "unitId": "de.b2.u01",
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "Nominalisation",
@@ -838,9 +859,9 @@
    ]
   },
   {
-   "id": "de.b2.u01.l04",
+   "id": "de.b2.u01.l05",
    "unitId": "de.b2.u01",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: work and careers",
@@ -860,9 +881,9 @@
    ]
   },
   {
-   "id": "de.b2.u01.l05",
+   "id": "de.b2.u01.l06",
    "unitId": "de.b2.u01",
-   "order": 5,
+   "order": 6,
    "type": "reading",
    "title": {
     "en": "Read: Work and careers",
@@ -872,9 +893,9 @@
    "textId": "de.b2.text.a_year_without_a_plan"
   },
   {
-   "id": "de.b2.u01.l06",
+   "id": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -912,7 +933,15 @@
     "de.b2.vocab.konflikt_am_arbeitsplatz",
     "de.b2.vocab.berufswechsel",
     "de.b2.vocab.gehaltsstufe",
-    "de.b2.vocab.arbeitsmoral"
+    "de.b2.vocab.arbeitsmoral",
+    "de.b2.vocab.abordnung",
+    "de.b2.vocab.vermittlungsgebuehr",
+    "de.b2.vocab.lohnbuchhaltung",
+    "de.b2.vocab.betriebliche_altersvorsorge",
+    "de.b2.vocab.sabbatjahr",
+    "de.b2.vocab.mentorenschaft",
+    "de.b2.vocab.stakeholder",
+    "de.b2.vocab.vergleichswert"
    ]
   },
   {
@@ -3297,35 +3326,35 @@
    },
    "items": [
     "de.b2.vocab.karriere",
-    "de.b2.vocab.ehrgeizig",
-    "de.b2.vocab.lieferkette",
-    "de.b2.vocab.vermoegensschere",
-    "de.b2.vocab.preisschild",
-    "de.b2.vocab.beobachtung",
-    "de.b2.vocab.genauigkeit",
-    "de.b2.vocab.quelle",
+    "de.b2.vocab.belohnen",
+    "de.b2.vocab.importieren",
+    "de.b2.vocab.ueberschuldet",
+    "de.b2.vocab.bilanz",
+    "de.b2.vocab.statistisch",
+    "de.b2.vocab.formel",
+    "de.b2.vocab.messzylinder",
     "de.b2.vocab.medium",
-    "de.b2.vocab.gleichberechtigung",
-    "de.b2.vocab.norm",
-    "de.b2.vocab.jahrestagstradition",
-    "de.b2.vocab.verkehrsnetz",
-    "de.b2.vocab.hochwassergefahr",
-    "de.b2.vocab.bewaeltigen",
-    "de.b2.vocab.work_life_balance",
-    "de.b2.vocab.frieden",
-    "de.b2.vocab.verfassung",
-    "de.b2.vocab.adlig",
-    "de.b2.vocab.grenzverschiebung",
-    "de.b2.vocab.ton",
-    "de.b2.vocab.umschlag",
-    "de.b2.vocab.einen_anspruch_geltend_machen",
-    "de.b2.vocab.kuendigungsschreiben",
-    "de.b2.vocab.personalisierte_werbung",
-    "de.b2.vocab.abonnent",
-    "de.b2.vocab.unhoeflich",
-    "de.b2.vocab.kompliment",
-    "de.b2.vocab.falsch_verstehen",
-    "de.b2.vocab.logik"
+    "de.b2.vocab.tradition",
+    "de.b2.vocab.tabu",
+    "de.b2.vocab.erntezeit",
+    "de.b2.vocab.abreissen",
+    "de.b2.vocab.klaeranlage",
+    "de.b2.vocab.erschoepfung",
+    "de.b2.vocab.blutdruck",
+    "de.b2.vocab.republik",
+    "de.b2.vocab.jahrzehnt",
+    "de.b2.vocab.eisenbahn",
+    "de.b2.vocab.symbolik",
+    "de.b2.vocab.bibliothekar",
+    "de.b2.vocab.schuldig",
+    "de.b2.vocab.verstoss",
+    "de.b2.vocab.trolling",
+    "de.b2.vocab.ruf_im_netz",
+    "de.b2.vocab.tastaturlayout",
+    "de.b2.vocab.aktive_zuhoeren",
+    "de.b2.vocab.widersprechen",
+    "de.b2.vocab.fehlschluss",
+    "de.b2.vocab.aufbau"
    ]
   },
   {
@@ -4020,6 +4049,158 @@
    "license": "CC BY-SA 4.0",
    "theme": 1,
    "audioId": "de.b2.vocab.arbeitsmoral.audio"
+  },
+  {
+   "id": "de.b2.vocab.abordnung",
+   "lemma": "Abordnung",
+   "article": "die",
+   "plural": "Abordnungen",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "انتقال مؤقت لمنصب",
+    "en": "secondment"
+   },
+   "conceptId": "c.b2.secondment",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.abordnung.audio"
+  },
+  {
+   "id": "de.b2.vocab.vermittlungsgebuehr",
+   "lemma": "Vermittlungsgebühr",
+   "article": "die",
+   "plural": "Vermittlungsgebühren",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "عمولة توظيف",
+    "en": "recruitment fee"
+   },
+   "conceptId": "c.b2.recruitment_fee",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.vermittlungsgebuehr.audio"
+  },
+  {
+   "id": "de.b2.vocab.lohnbuchhaltung",
+   "lemma": "Lohnbuchhaltung",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "كشف الرواتب",
+    "en": "payroll"
+   },
+   "conceptId": "c.b2.payroll",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.lohnbuchhaltung.audio"
+  },
+  {
+   "id": "de.b2.vocab.betriebliche_altersvorsorge",
+   "lemma": "betriebliche Altersvorsorge",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "نظام معاش",
+    "en": "pension scheme"
+   },
+   "conceptId": "c.b2.pension_scheme",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.betriebliche_altersvorsorge.audio"
+  },
+  {
+   "id": "de.b2.vocab.sabbatjahr",
+   "lemma": "Sabbatjahr",
+   "article": "das",
+   "plural": "Sabbatjahre",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إجازة تفرغ",
+    "en": "sabbatical"
+   },
+   "conceptId": "c.b2.sabbatical",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.sabbatjahr.audio"
+  },
+  {
+   "id": "de.b2.vocab.mentorenschaft",
+   "lemma": "Mentorenschaft",
+   "article": "die",
+   "plural": null,
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "إرشاد مهني",
+    "en": "mentoring"
+   },
+   "conceptId": "c.b2.mentoring",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.mentorenschaft.audio"
+  },
+  {
+   "id": "de.b2.vocab.stakeholder",
+   "lemma": "Stakeholder",
+   "article": "der",
+   "plural": "Stakeholder",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "صاحب مصلحة",
+    "en": "stakeholder"
+   },
+   "conceptId": "c.b2.stakeholder",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.stakeholder.audio"
+  },
+  {
+   "id": "de.b2.vocab.vergleichswert",
+   "lemma": "Vergleichswert",
+   "article": "der",
+   "plural": "Vergleichswerte",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "معيار مقارنة",
+    "en": "benchmark"
+   },
+   "conceptId": "c.b2.benchmark",
+   "sentenceIds": [],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "theme": 1,
+   "audioId": "de.b2.vocab.vergleichswert.audio"
   },
   {
    "id": "de.b2.vocab.wirtschaft",
@@ -18984,7 +19165,7 @@
  "exercises": [
   {
    "id": "de.b2.gram.u01.ex01",
-   "lessonId": "de.b2.u01.l03",
+   "lessonId": "de.b2.u01.l04",
    "unitId": "de.b2.u01",
    "type": "fill_blank",
    "prompt": "entscheiden -> die ___",
@@ -18995,7 +19176,7 @@
   },
   {
    "id": "de.b2.gram.u01.ex02",
-   "lessonId": "de.b2.u01.l03",
+   "lessonId": "de.b2.u01.l04",
    "unitId": "de.b2.u01",
    "type": "fill_blank",
    "prompt": "befördern -> die ___",
@@ -19006,7 +19187,7 @@
   },
   {
    "id": "de.b2.gram.u01.ex03",
-   "lessonId": "de.b2.u01.l03",
+   "lessonId": "de.b2.u01.l04",
    "unitId": "de.b2.u01",
    "type": "fill_blank",
    "prompt": "möglich -> die ___",
@@ -19017,7 +19198,7 @@
   },
   {
    "id": "de.b2.gram.u01.ex04",
-   "lessonId": "de.b2.u01.l03",
+   "lessonId": "de.b2.u01.l04",
    "unitId": "de.b2.u01",
    "type": "fill_blank",
    "prompt": "die Entwicklung ___ Firma (genitive)",
@@ -19028,7 +19209,7 @@
   },
   {
    "id": "de.b2.u01.cloze.01",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Die Entscheidung über meine ____ kommt nächste Woche.",
@@ -19039,7 +19220,7 @@
   },
   {
    "id": "de.b2.u01.cloze.02",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Die ____ der Belegschaft ist uns wichtig.",
@@ -19050,7 +19231,7 @@
   },
   {
    "id": "de.b2.u01.cloze.03",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie möchte in ihrer ____ viel erreichen.",
@@ -19061,7 +19242,7 @@
   },
   {
    "id": "de.b2.u01.cloze.04",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Meine Arbeitsbelastung ist seit der ____ gestiegen.",
@@ -19072,7 +19253,7 @@
   },
   {
    "id": "de.b2.u01.cloze.05",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie möchte flexible Arbeitszeiten ____.",
@@ -19083,7 +19264,7 @@
   },
   {
    "id": "de.b2.u01.cloze.06",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Er trägt die ____ für das ganze Projekt.",
@@ -19094,7 +19275,7 @@
   },
   {
    "id": "de.b2.u01.cloze.07",
-   "lessonId": "de.b2.u01.l06",
+   "lessonId": "de.b2.u01.l07",
    "unitId": "de.b2.u01",
    "type": "cloze",
    "prompt": "Sie macht ein ____ bei einer Bank.",
@@ -20560,8 +20741,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يستورد",
-   "answer": "importieren",
+   "prompt": "Schreibe das deutsche Wort für: إجازة تفرغ",
+   "answer": "Sabbatjahr",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20571,8 +20752,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: مادة خام",
-   "answer": "Rohstoff",
+   "prompt": "Schreibe das deutsche Wort für: مكسب في الكفاءة",
+   "answer": "Effizienzgewinn",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20582,8 +20763,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: جين",
-   "answer": "Gen",
+   "prompt": "Schreibe das deutsche Wort für: مراجعة علمية",
+   "answer": "Begutachtung durch Fachkollegen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20593,8 +20774,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: ليزر",
-   "answer": "Laser",
+   "prompt": "Schreibe das deutsche Wort für: خلية",
+   "answer": "Zelle",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20604,8 +20785,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: دورة الأخبار",
-   "answer": "Nachrichtenzyklus",
+   "prompt": "Schreibe das deutsche Wort für: يراجع المصدر",
+   "answer": "Quelle prüfen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20615,8 +20796,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: تقدمي",
-   "answer": "fortschrittlich",
+   "prompt": "Schreibe das deutsche Wort für: إيمان",
+   "answer": "Glaube",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20626,8 +20807,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: شبكة مواصلات",
-   "answer": "Verkehrsnetz",
+   "prompt": "Schreibe das deutsche Wort für: طاقة شمسية",
+   "answer": "Solarenergie",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20637,8 +20818,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: ضغط عصبي",
-   "answer": "Stress",
+   "prompt": "Schreibe das deutsche Wort für: جنينة في المدينة",
+   "answer": "Stadtgarten",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20648,8 +20829,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: أكل متوازن",
-   "answer": "ausgewogene Ernährung",
+   "prompt": "Schreibe das deutsche Wort für: تغذية",
+   "answer": "Ernährung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20659,8 +20840,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: تصنيع",
-   "answer": "Industrialisierung",
+   "prompt": "Schreibe das deutsche Wort für: احتلال",
+   "answer": "Besatzung",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20670,8 +20851,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: عيلة أرستقراطية",
-   "answer": "Adelsgeschlecht",
+   "prompt": "Schreibe das deutsche Wort für: سكة حديد",
+   "answer": "Eisenbahn",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20681,8 +20862,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: أمين مكتبة",
-   "answer": "Bibliothekar",
+   "prompt": "Schreibe das deutsche Wort für: يمهد لحدث",
+   "answer": "vorausdeuten",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20692,8 +20873,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: لاغي",
-   "answer": "ungültig",
+   "prompt": "Schreibe das deutsche Wort für: شروط وأحكام",
+   "answer": "Geschäftsbedingungen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20703,8 +20884,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: إعلانات موجهة",
-   "answer": "personalisierte Werbung",
+   "prompt": "Schreibe das deutsche Wort für: خطاب كراهية",
+   "answer": "Hassrede",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20714,8 +20895,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يلغي الاشتراك",
-   "answer": "abbestellen",
+   "prompt": "Schreibe das deutsche Wort für: إعدادات الحساب",
+   "answer": "Kontoeinstellungen",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20725,8 +20906,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: تنغيم",
-   "answer": "Satzmelodie",
+   "prompt": "Schreibe das deutsche Wort für: طلب بلطف",
+   "answer": "höfliche Bitte",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"
@@ -20736,8 +20917,8 @@
    "lessonId": "de.b2.u14.l02",
    "unitId": "de.b2.u14",
    "type": "fill_blank",
-   "prompt": "Schreibe das deutsche Wort für: يعيد الصياغة",
-   "answer": "umformulieren",
+   "prompt": "Schreibe das deutsche Wort für: من ناحية تانية",
+   "answer": "andererseits",
    "base": "",
    "source": "3lang-original",
    "license": "CC BY-SA 4.0"

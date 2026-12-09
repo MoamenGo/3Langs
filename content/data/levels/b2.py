@@ -106,6 +106,14 @@ overtime_pay | n | overtime pay | أجر إضافي | die Überstundenvergütung
 work_ethic | n | work ethic | انضباط في الشغل | die Arbeitsmoral | de arbeidsmoraal | arbetsmoralen
 payslip | n | payslip | قسيمة راتب | die Gehaltsabrechnung, Gehaltsabrechnungen | de loonstrook, loonstroken | lönespecifikationen, lönespecifikationer
 desk_job | n | desk | مكتب | der Schreibtisch, Schreibtische | het bureau, bureaus | skrivbordet, skrivbord
+secondment | n | secondment | انتقال مؤقت لمنصب | die Abordnung, Abordnungen | de detachering, detacheringen | en utlåning, utlåningar
+recruitment_fee | n | recruitment fee | عمولة توظيف | die Vermittlungsgebühr, Vermittlungsgebühren | de wervingskosten | en rekryteringsavgift, rekryteringsavgifter
+payroll | n | payroll | كشف الرواتب | die Lohnbuchhaltung | de loonadministratie | en löneadministration
+pension_scheme | n | pension scheme | نظام معاش | die betriebliche Altersvorsorge | de pensioenregeling, pensioenregelingen | en tjänstepension, tjänstepensioner
+sabbatical | n | sabbatical | إجازة تفرغ | das Sabbatjahr, Sabbatjahre | het sabbatical, sabbatsicals | en sabbatsår, sabbatsår
+mentoring | n | mentoring | إرشاد مهني | die Mentorenschaft | de mentoring | en mentorskap
+stakeholder | n | stakeholder | صاحب مصلحة | der Stakeholder, Stakeholder | de belanghebbende, belanghebbenden | en intressent, intressenter
+benchmark | n | benchmark | معيار مقارنة | der Vergleichswert, Vergleichswerte | de benchmark, benchmarks | en jämförelsetal, jämförelsetal
 """,
         "sentences": """
 The decision about my promotion comes next week. | القرار بتاع ترقيتي هيطلع الأسبوع الجاي. | Die Entscheidung über meine Beförderung kommt nächste Woche. | De beslissing over mijn promotie komt volgende week. | Beslutet om min befordran kommer nästa vecka.
