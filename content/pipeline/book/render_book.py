@@ -381,6 +381,14 @@ def word_display(w: dict, lang: str = "de") -> str:
     return head
 
 
+import json as _json
+_SUM_FILE = Path(__file__).resolve().parents[2] / "data" / "levels" / "unit_summaries.json"
+try:
+    UNIT_SUMMARIES = _json.loads(_SUM_FILE.read_text(encoding="utf-8"))
+except Exception:
+    UNIT_SUMMARIES = {}
+
+
 def load(lang: str, level: str) -> dict:
     return json.loads((CONTENT / lang / f"{level.lower()}.json").read_text(encoding="utf-8"))
 
@@ -525,6 +533,14 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                           'ومعناها مختلف — خد بالك منها وانت بتقارن.'),
     ]
     note_title, note_body = notes[unit['order'] % len(notes)]
+    _s = UNIT_SUMMARIES.get(f"{unit.get('level','')}.{unit['order']}", {})
+    if _s:
+        unit_band = ('<div class="band" style="margin-top:7mm">' + MOTIF +
+                     '<div class="txt"><h3 class="ar-h">الوحدة في سطر</h3>'
+                     f'<p class="lat" style="margin:0;font-size:10pt">{e(_s.get(lang, ""))}</p>'
+                     f'<p class="ar" style="margin:1mm 0 0">{bi(_s.get("ar", ""))}</p></div></div>')
+    else:
+        unit_band = ""
     opener = f"""
 <div class="kicker">{e(unit_label)}</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
@@ -559,13 +575,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
     <div class="box" style="margin-top:4mm"><h3>{note_title}</h3><p style="margin:0">{bi(note_body)}</p></div>
   </div>
 </div>
-<div class="band" style="margin-top:7mm">
-  {MOTIF}
-  <div class="txt">
-    <h3 class="ar-h">الوحدة في سطر</h3>
-    <p class="ar" style="margin:0">{bi('الوحدة دي بتفتح باب الكلام عن نفسك: تحيّي، تعرّف نفسك، وتسأل غيرك. وكل كلمة فيها هترجع تاني في الوحدات 3 و6 و9، فمش مطلوب تحفظها من أول مرة.')}</p>
-  </div>
-</div>
+{unit_band}
 """
     pages.append(page(opener, folio=first_folio, runhead=f"3LANG · {LANG_UP[lang]} {level}", side="odd", unitno=unit_label))
 
