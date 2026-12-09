@@ -665,6 +665,11 @@ bus_shelter | n | bus shelter | مظلة موقف | das Wartehäuschen, Wartehä
 By then we will have reduced our consumption. | ساعتها هنكون قللنا استهلاكنا. | Bis dahin werden wir unseren Verbrauch verringert haben. | Tegen die tijd zullen we ons verbruik verminderd hebben. | Till dess kommer vi att ha minskat vår förbrukning.
 Solar energy is sustainable. | الطاقة الشمسية مستدامة. | Solarenergie ist nachhaltig. | Zonne-energie is duurzaam. | Solenergi är hållbar.
 Nobody can predict the future exactly. | محدش يقدر يتوقع المستقبل بالظبط. | Niemand kann die Zukunft genau vorhersagen. | Niemand kan de toekomst precies voorspellen. | Ingen kan förutsäga framtiden exakt.
+The city wants to cut car traffic in the centre. | المدينة عايزة تقلل العربيات في الوسط. | Die Stadt will den Autoverkehr im Zentrum verringern. | De stad wil het autoverkeer in het centrum verminderen. | Staden vill minska biltrafiken i centrum.
+Rent has risen faster than income. | الإيجار زاد أسرع من الدخل. | Die Miete ist schneller gestiegen als das Einkommen. | De huur is sneller gestegen dan het inkomen. | Hyran har stigit snabbare än inkomsten.
+They planted trees along the new cycle lane. | زرعوا شجر جنب حارة الدراجات الجديدة. | Sie pflanzten Bäume entlang des neuen Radwegs. | Ze plantten bomen langs het nieuwe fietspad. | De planterade träd längs den nya cykelbanan.
+The building was renovated instead of demolished. | المبنى اتجدد بدل ما يتهد. | Das Gebäude wurde renoviert statt abgerissen. | Het gebouw werd gerenoveerd in plaats van gesloopt. | Byggnaden renoverades i stället för att rivas.
+Heatwaves are a growing risk for old districts. | موجات الحر خطر متزايد على الأحياء القديمة. | Hitzewellen sind ein wachsendes Risiko für alte Viertel. | Hittegolven zijn een groeiend risico voor oude wijken. | Värmeböljor är en växande risk för gamla stadsdelar.
 """,
         "grammar": {
             "de": G(("Future II and assumptions", "المستقبل التام والتخمين"),
@@ -771,6 +776,11 @@ plaster | n | plaster | بلاستر | das Pflaster, Pflaster | de pleister, ple
 He must be very stressed. | أكيد عنده ضغط جامد. | Er muss sehr gestresst sein. | Hij moet erg gestrest zijn. | Han måste vara mycket stressad.
 Therapy can help with anxiety. | العلاج النفسي ممكن يساعد في القلق. | Eine Therapie kann bei Angst helfen. | Therapie kan helpen bij angst. | Terapi kan hjälpa mot ångest.
 She is said to have a lot of self-confidence. | بيقولوا عندها ثقة بالنفس كبيرة. | Sie soll viel Selbstvertrauen haben. | Ze schijnt veel zelfvertrouwen te hebben. | Hon lär ha mycket självförtroende.
+He could not sleep for a week and went to the doctor. | ما قدرش ينام أسبوع وراح للدكتور. | Er konnte eine Woche nicht schlafen und ging zum Arzt. | Hij kon een week niet slapen en ging naar de dokter. | Han kunde inte sova på en vecka och gick till läkaren.
+The therapy helped her cope with the pressure at work. | العلاج ساعدها تتعامل مع ضغط الشغل. | Die Therapie half ihr, mit dem Druck bei der Arbeit umzugehen. | De therapie hielp haar om te gaan met de druk op het werk. | Terapin hjälpte henne att hantera pressen på jobbet.
+Burnout is not laziness, it is exhaustion. | الاحتراق النفسي مش كسل، ده إنهاك. | Burnout ist keine Faulheit, sondern Erschöpfung. | Burn-out is geen luiheid, maar uitputting. | Utbrändhet är inte lathet, det är utmattning.
+The waiting list for a place is six months. | قائمة الانتظار لمكان ست شهور. | Die Warteliste für einen Platz ist sechs Monate lang. | De wachtlijst voor een plek is zes maanden. | Väntelistan för en plats är sex månader.
+He takes a painkiller but no prescription. | بياخد مسكن بس من غير روشتة. | Er nimmt ein Schmerzmittel, aber kein Rezept. | Hij neemt een pijnstiller, maar geen recept. | Han tar ett smärtstillande medel men inget recept.
 """,
         "grammar": {
             "de": G(("Subjective use of modal verbs", "الاستخدام التقديري لأفعال الوجه"),
@@ -876,6 +886,11 @@ old_map | n | old map | خريطة قديمة | die alte Karte, alte Karten | de
 In the last century there was a long war. | في القرن اللي فات كان فيه حرب طويلة. | Im letzten Jahrhundert gab es einen langen Krieg. | In de vorige eeuw was er een lange oorlog. | Under förra århundradet var det ett långt krig.
 Many people fled across the border. | ناس كتير هربوا عبر الحدود. | Viele Menschen flohen über die Grenze. | Veel mensen vluchtten over de grens. | Många människor flydde över gränsen.
 After the revolution the king was gone. | بعد الثورة الملك كان مشي. | Nach der Revolution war der König weg. | Na de revolutie was de koning weg. | Efter revolutionen var kungen borta.
+The treaty was signed after ten years of war. | المعاهدة اتوقعت بعد عشر سنين حرب. | Der Vertrag wurde nach zehn Jahren Krieg unterzeichnet. | Het verdrag werd ondertekend na tien jaar oorlog. | Fördraget undertecknades efter tio års krig.
+The exhibition shows objects from the excavation. | المعرض بيعرض قطع من الحفريات. | Die Ausstellung zeigt Funde aus der Ausgrabung. | De tentoonstelling toont vondsten uit de opgraving. | Utställningen visar föremål från utgrävningen.
+Nobody commemorated the anniversary for years. | محدش كان بيحيي الذكرى لسنين. | Jahrelang gedachte niemand des Jahrestags. | Jarenlang herdacht niemand de verjaardag. | I flera år högtidlighöll ingen årsdagen.
+The census of 1900 lists her family in the village. | تعداد ١٩٠٠ بيسجل عيلتها في القرية. | Die Volkszählung von 1900 führt ihre Familie im Dorf auf. | De volkstelling van 1900 vermeldt haar familie in het dorp. | Folkräkningen 1900 listar hennes familj i byn.
+He wrote about the war from exile. | كتب عن الحرب من المنفى. | Er schrieb aus dem Exil über den Krieg. | Hij schreef vanuit ballingschap over de oorlog. | Han skrev om kriget från exilen.
 """,
         "grammar": {
             "de": G(("Präteritum in narrative texts", "الـ Präteritum في الحكي"),
@@ -976,6 +991,11 @@ reading_lamp | n | reading lamp | لمبة قراءة | die Leselampe, Leselampe
 The author published her first novel last year. | المؤلفة نشرت أول رواية ليها السنة اللي فاتت. | Die Autorin veröffentlichte letztes Jahr ihren ersten Roman. | De auteur publiceerde vorig jaar haar eerste roman. | Författaren publicerade sin första roman förra året.
 The poem describes a sad character. | القصيدة بتوصف شخصية حزينة. | Das Gedicht beschreibt eine traurige Figur. | Het gedicht beschrijft een droevig personage. | Dikten beskriver en ledsen karaktär.
 This painting is a masterpiece. | اللوحة دي تحفة فنية. | Dieses Bild ist ein Meisterwerk. | Dit schilderij is een meesterwerk. | Den här målningen är ett mästerverk.
+The novel has three narrators and no chapters. | الرواية فيها تلات رواة ومفيش فصول. | Der Roman hat drei Erzähler und keine Kapitel. | De roman heeft drie vertellers en geen hoofdstukken. | Romanen har tre berättare och inga kapitel.
+The translator kept the rhythm of the original. | المترجم حافظ على إيقاع الأصل. | Der Übersetzer bewahrte den Rhythmus des Originals. | De vertaler behield het ritme van het origineel. | Översättaren behöll originalets rytm.
+The critic praised the imagery, not the plot. | الناقد مدح الصور البلاغية مش الحبكة. | Der Kritiker lobte die Bildsprache, nicht die Handlung. | De criticus prees de beeldspraak, niet de verhaallijn. | Kritikern berömde bildspråket, inte handlingen.
+She read the whole book in two evenings. | قرأت الكتاب كله في ليلتين. | Sie las das ganze Buch an zwei Abenden. | Ze las het hele boek in twee avonden. | Hon läste hela boken på två kvällar.
+The theatre put on a new production of the play. | المسرح قدّم عرض جديد للمسرحية. | Das Theater brachte eine neue Aufführung des Stücks. | Het theater bracht een nieuwe voorstelling van het stuk. | Teatern satte upp en ny föreställning av pjäsen.
 """,
         "grammar": {
             "de": G(("Word formation: prefixes and suffixes", "تكوين الكلمات: سوابق ولواحق"),
@@ -1084,6 +1104,11 @@ keys_handover | n | key handover | تسليم مفاتيح | die Schlüsselüber
 Despite the rain the court case took place. | رغم المطر القضية اتعملت. | Trotz des Regens fand die Verhandlung statt. | Ondanks de regen vond de rechtszaak plaats. | Trots regnet hölls rättegången.
 Due to the noise I made a complaint. | بسبب الدوشة قدمت شكوى. | Aufgrund des Lärms habe ich eine Beschwerde eingereicht. | Wegens het lawaai heb ik een klacht ingediend. | Till följd av oväsendet lämnade jag in ett klagomål.
 Every tenant has rights and obligations. | كل ساكن ليه حقوق وعليه واجبات. | Jeder Mieter hat Rechte und Pflichten. | Elke huurder heeft rechten en plichten. | Varje hyresgäst har rättigheter och skyldigheter.
+The landlord kept the deposit without a reason. | صاحب السكن خد التأمين من غير سبب. | Der Vermieter behielt die Kaution ohne Grund. | De verhuurder hield de borg zonder reden. | Hyresvärden behöll depositionen utan skäl.
+The contract has a notice period of three months. | العقد فيه مدة إشعار تلات شهور. | Der Vertrag hat eine Kündigungsfrist von drei Monaten. | Het contract heeft een opzegtermijn van drie maanden. | Avtalet har en uppsägningstid på tre månader.
+She filed a complaint and got a refund. | عملت شكوى وخدت فلوسها. | Sie reichte eine Beschwerde ein und bekam ihr Geld zurück. | Ze diende een klacht in en kreeg haar geld terug. | Hon lämnade in ett klagomål och fick pengarna tillbaka.
+The terms and conditions are hard to read. | الشروط والأحكام صعب تتقري. | Die Geschäftsbedingungen sind schwer zu lesen. | De algemene voorwaarden zijn moeilijk te lezen. | Villkoren är svåra att läsa.
+An ombudsman can help before you go to court. | جهة الشكاوى بتساعد قبل ما تروح المحكمة. | Ein Ombudsmann kann helfen, bevor man vor Gericht geht. | Een ombudsman kan helpen voordat je naar de rechter gaat. | En ombudsman kan hjälpa innan man går till domstol.
 """,
         "grammar": {
             "de": G(("Prepositions with the genitive", "حروف الجر مع حالة الإضافة"),

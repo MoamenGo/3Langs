@@ -513,6 +513,15 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                      f'<td class="t-page">{lesson_pages[l["id"]]}</td></tr>')
     goals = "".join(f"<li>{bi(g['ar'])}</li>" for g in unit.get("goals", []))
     gram_title = bi(grammar["title"]["ar"]) if grammar else ""
+    notes = [
+        ('ملاحظة', 'الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
+                   'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
+                   'بطريقة مختلفة في الجملة.'),
+        ('عمود المقارنة', 'العمود الرمادي بيوريك نفس الكلمة بالهولندي والسويدي. استغله في المقارنة: '
+                          'كلمات كتير متشابهة (das Haus · het huis · huset)، وكلمات شكلها متشابه '
+                          'ومعناها مختلف — خد بالك منها وانت بتقارن.'),
+    ]
+    note_title, note_body = notes[unit['order'] % len(notes)]
     opener = f"""
 <div class="kicker">{e(unit_label)}</div>
 <h1 class="ar-h">{bi(theme_ar)}</h1>
@@ -544,6 +553,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
       <div class="stat"><div class="n">{len(sentences)}</div><div class="l">جملة استماع</div></div>
       <div class="stat"><div class="n">{1 if text else 0}</div><div class="l">نص قراءة</div></div>
     </div>
+    <div class="box" style="margin-top:4mm"><h3>{note_title}</h3><p style="margin:0">{bi(note_body)}</p></div>
   </div>
 </div>
 <div class="band" style="margin-top:7mm">
@@ -589,14 +599,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         out.append("</table>")
         return "".join(out)
 
-    notes = [
-        ('ملاحظة', 'الكلمات اللي معاها أداة تعريف اتكتبت بالأداة بتاعتها، والجمع جنبها. '
-                   'اللي مش معاها أداة يبقى مش اسم (فعل أو صفة أو تعبير)، وده اللي بيخليه يتصرف '
-                   'بطريقة مختلفة في الجملة.'),
-        ('عمود المقارنة', 'العمود الرمادي بيوريك نفس الكلمة بالهولندي والسويدي. استغله في المقارنة: '
-                          'كلمات كتير متشابهة (das Haus · het huis · huset)، وكلمات شكلها متشابه '
-                          'ومعناها مختلف — خد بالك منها وانت بتقارن.'),
-    ]
     contrast = json.loads((CONTENT / "contrast.json").read_text(encoding="utf-8"))
     ff = next((x for x in contrast["entries"] if x.get("level") == level and x["kind"] == "false_friend"
                and "de" in x.get("forms", {})), None)
@@ -605,7 +607,6 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         folio = first_folio + 1 + gi
         title = bi(vocab_lessons[gi]["title"]["ar"])
         n_title = vocab_lessons[gi]["title"]["en"]
-        note_title, note_body = notes[gi % len(notes)]
         extra = ""
         if gi == 0 and ff and len(group) <= 16:
             forms = " · ".join(f"{k.upper()} {v}" for k, v in ff["forms"].items())
@@ -614,8 +615,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
                      f'<p style="margin:0;font-size:8.8pt;line-height:1.5">{bi(ff["note"]["ar"])}</p></div>')
         # a long list fills the type area on its own, so the tip box only goes on
         # the shorter lists rather than pushing the table into the folio
-        note_html = (f'<div class="box" style="margin-top:3mm"><h3>{note_title}</h3>'
-                     f'<p style="margin:0">{bi(note_body)}</p></div>' if len(group) <= 10 else "")
+        note_html = ""
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
