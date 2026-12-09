@@ -259,8 +259,6 @@ phone_call | n | phone call | مكالمة | der Anruf, Anrufe | het telefoontje
 date_n | n | date (romantic) | موعد | die Verabredung, Verabredungen | het afspraakje, afspraakjes | en dejt, dejter
 quarrel | n | quarrel | خناقة | der Streit, Streite | de ruzie, ruzies | ett gräl, gräl
 advice | n | advice | نصيحة | der Rat, Ratschläge | het advies, adviezen | ett råd, råd
-agree | v | to agree | يوافق | zustimmen | het eens zijn | hålla med
-disagree | v | to disagree | يختلف | widersprechen | het oneens zijn | inte hålla med
 support | v | to support | يدعم | unterstützen | steunen | stötta
 borrow | v | to borrow | يستلف | leihen | lenen | låna
 lend | v | to lend | يسلف | verleihen | uitlenen | låna ut
@@ -561,7 +559,6 @@ interesting | adj | interesting | ممتع، مثير للاهتمام | interes
 boss | n | boss | المدير | der Chef, Chefs | de baas, bazen | en chef, chefer
 manager | n | manager | مدير الإدارة | der Manager, Manager | de manager, managers | en chef, chefer
 department | n | department | قسم | die Abteilung, Abteilungen | de afdeling, afdelingen | en avdelning, avdelningar
-staff | n | staff | الموظفين | die Belegschaft | het personeel | personal, personal
 salary | n | salary | راتب | das Gehalt, Gehälter | het salaris, salarissen | en lön, löner
 wage | n | hourly wage | أجر بالساعة | der Lohn, Löhne | het uurloon, uurloonen | en timlön, timlöner
 bonus | n | bonus | بونص | der Bonus, Boni | de bonus, bonussen | en bonus, bonusar
@@ -592,21 +589,17 @@ warehouse | n | warehouse | مخزن بضائع | das Lager, Lager | het magazij
 driver | n | driver | سواق | der Fahrer, Fahrer | de chauffeur, chauffeurs | en chaufför, chaufförer
 nurse | n | nurse | ممرضة | die Krankenschwester, Krankenschwestern | de verpleegkundige, verpleegkundigen | en sjuksköterska, sjuksköterskor
 engineer | n | engineer | مهندس | der Ingenieur, Ingenieure | de ingenieur, ingenieurs | en ingenjör, ingenjörer
-lawyer | n | lawyer | محامي | der Anwalt, Anwälte | de advocaat, advocaten | en advokat, advokater
 accountant | n | accountant | محاسب | der Buchhalter, Buchhalter | de accountant, accountants | en revisor, revisorer
 chef | n | chef | شيف | der Koch, Köche | de kok, koks | en kock, kockar
 mechanic | n | mechanic | ميكانيكي | der Mechaniker, Mechaniker | de monteur, monteurs | en mekaniker, mekaniker
 farmer | n | farmer | فلاح | der Bauer, Bauern | de boer, boeren | en bonde, bönder
 raise | n | pay rise | زيادة | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | en löneförhöjning, löneförhöjningar
-promotion | n | promotion | ترقية | die Beförderung, Beförderungen | de promotie, promoties | en befordran, befordringar
-career | n | career | مسار مهني | die Karriere, Karrieren | de carrière, carrières | en karriär, karriärer
 skills | n | skills | مهارات | die Fähigkeiten | de vaardigheden | färdigheter, färdigheter
 training | n | training | تدريب | die Schulung, Schulungen | de training, trainingen | en utbildning, utbildningar
 certificate | n | certificate | شهادة معتمدة | das Zertifikat, Zertifikate | het certificaat, certificaten | ett certifikat, certifikat
 internship | n | internship | تدريب عملي | das Praktikum, Praktika | de stage, stages | en praktik, praktiker
 volunteer | v | to volunteer | يتطوع | sich ehrenamtlich engagieren | vrijwilligerswerk doen | volontärarbeta
 teamwork | n | teamwork | عمل جماعي | die Teamarbeit | het teamwork | teamwork, teamwork
-responsibility | n | responsibility | مسؤولية | die Verantwortung, Verantwortungen | de verantwoordelijkheid, verantwoordelijkheden | ett ansvar, ansvar
 pressure | n | pressure | ضغط | der Druck | de druk | press, press
 stress | n | stress | توتر | der Stress | de stress | stress, stress
 remote_work | n | remote work | شغل من البيت | die Heimarbeit | het thuiswerken | distansarbete, distansarbete
@@ -711,7 +704,6 @@ episode | n | episode | حلقة | die Folge, Folgen | de aflevering, aflevering
 documentary | n | documentary | فيلم وثائقي | die Dokumentation, Dokumentationen | de documentaire, documentaires | en dokumentär, dokumentärer
 newspaper | n | newspaper | جريدة | die Zeitung, Zeitungen | de krant, kranten | en tidning, tidningar
 magazine | n | magazine | مجلة | die Zeitschrift, Zeitschriften | het tijdschrift, tijdschriften | en tidskrift, tidskrifter
-headline | n | headline | عنوان الخبر | die Schlagzeile, Schlagzeilen | de kop, koppen | en rubrik, rubriker
 advertisement | n | advertisement | إعلان | die Werbung, Werbungen | de advertentie, advertenties | en annons, annonser
 subscription | n | subscription | اشتراك | das Abo, Abos | het abonnement, abonnementen | en prenumeration, prenumerationer
 channel | n | channel | قناة | der Kanal, Kanäle | het kanaal, kanalen | en kanal, kanaler
@@ -836,7 +828,6 @@ wound | n | wound | جرح | die Wunde, Wunden | de wond, wonder | ett sår, så
 recover | v | to recover | يتعافى | sich erholen | herstellen | återhämta sig
 prevention | n | prevention | وقاية | die Vorbeugung | de preventie | förebyggande, förebyggande
 mental_health | n | mental health | صحة نفسية | die psychische Gesundheit | de geestelijke gezondheid | psykisk hälsa, psykisk hälsa
-relax | v | to relax | يسترخى | sich entspannen | ontspannen | koppla av
 quit_smoking | v | to quit smoking | يبطل سجاير | mit dem Rauchen aufhören | stoppen met roken | sluta röka
 alcohol | n | alcohol | كحول | der Alkohol | de alcohol | alkohol, alkohol
 sleep_well | v | to sleep well | ينام كويس | gut schlafen | goed slapen | sova gott
