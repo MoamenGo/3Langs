@@ -1,6 +1,6 @@
 # Swedish A2 · unit 3 · Clothes and appearance
 
-51 words. Check the article, the plural and the two sister forms.
+50 words. Check the article, the plural and the two sister forms.
 
 | # | concept | pos | article | word | plural | Arabic | English | Dutch | Swedish |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,11 +47,10 @@
 | 41 | leather | noun |  | läder | läder | جلد | leather | het leer | läder |
 | 42 | second_hand | adjective |  | begagnad |  | مستعمل | second-hand | tweedehands | begagnad |
 | 43 | sale | noun | en | rea | reor | تخفيضات | sale | de uitverkoop | en rea |
-| 44 | refund | noun | en | återbetalning | återbetalningar | استرجاع فلوس | refund | de terugbetaling | en återbetalning |
-| 45 | shop_assistant | noun | en | expedit | expediter | البياع | shop assistant | de verkoper | en expedit |
-| 46 | mirror | noun | en | spegel | speglar | مراية | mirror | de spiegel | en spegel |
-| 47 | haircut | noun | en | frisyr | frisyrer | قصة شعر | haircut | het kapsel | en frisyr |
-| 48 | beard | noun | ett | skägg | skägg | دقن | beard | de baard | ett skägg |
-| 49 | curly | adjective |  | lockig |  | مجعد | curly | krullend | lockig |
-| 50 | bald | adjective |  | flintskallig |  | أصلع | bald | kaal | flintskallig |
-| 51 | slim | adjective |  | smal |  | رفيع | slim | slank | smal |
+| 44 | shop_assistant | noun | en | expedit | expediter | البياع | shop assistant | de verkoper | en expedit |
+| 45 | mirror | noun | en | spegel | speglar | مراية | mirror | de spiegel | en spegel |
+| 46 | haircut | noun | en | frisyr | frisyrer | قصة شعر | haircut | het kapsel | en frisyr |
+| 47 | beard | noun | ett | skägg | skägg | دقن | beard | de baard | ett skägg |
+| 48 | curly | adjective |  | lockig |  | مجعد | curly | krullend | lockig |
+| 49 | bald | adjective |  | flintskallig |  | أصلع | bald | kaal | flintskallig |
+| 50 | slim | adjective |  | smal |  | رفيع | slim | slank | smal |

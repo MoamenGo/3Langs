@@ -1,6 +1,6 @@
 # Dutch A2 · unit 3 · Clothes and appearance
 
-51 words. Check the article, the plural and the two sister forms.
+50 words. Check the article, the plural and the two sister forms.
 
 | # | concept | pos | article | word | plural | Arabic | English | Dutch | Swedish |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,11 +47,10 @@
 | 41 | leather | noun | het | leer |  | جلد | leather | het leer | läder |
 | 42 | second_hand | adjective |  | tweedehands |  | مستعمل | second-hand | tweedehands | begagnad |
 | 43 | sale | noun | de | uitverkoop | uitverkopen | تخفيضات | sale | de uitverkoop | en rea |
-| 44 | refund | noun | de | terugbetaling | terugbetalingen | استرجاع فلوس | refund | de terugbetaling | en återbetalning |
-| 45 | shop_assistant | noun | de | verkoper | verkopers | البياع | shop assistant | de verkoper | en expedit |
-| 46 | mirror | noun | de | spiegel | spiegels | مراية | mirror | de spiegel | en spegel |
-| 47 | haircut | noun | het | kapsel | kapsels | قصة شعر | haircut | het kapsel | en frisyr |
-| 48 | beard | noun | de | baard | baarden | دقن | beard | de baard | ett skägg |
-| 49 | curly | adjective |  | krullend |  | مجعد | curly | krullend | lockig |
-| 50 | bald | adjective |  | kaal |  | أصلع | bald | kaal | flintskallig |
-| 51 | slim | adjective |  | slank |  | رفيع | slim | slank | smal |
+| 44 | shop_assistant | noun | de | verkoper | verkopers | البياع | shop assistant | de verkoper | en expedit |
+| 45 | mirror | noun | de | spiegel | spiegels | مراية | mirror | de spiegel | en spegel |
+| 46 | haircut | noun | het | kapsel | kapsels | قصة شعر | haircut | het kapsel | en frisyr |
+| 47 | beard | noun | de | baard | baarden | دقن | beard | de baard | ett skägg |
+| 48 | curly | adjective |  | krullend |  | مجعد | curly | krullend | lockig |
+| 49 | bald | adjective |  | kaal |  | أصلع | bald | kaal | flintskallig |
+| 50 | slim | adjective |  | slank |  | رفيع | slim | slank | smal |
