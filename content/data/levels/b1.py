@@ -78,6 +78,11 @@ self_study | n | self-study | دراسة ذاتية | das Selbststudium | de zel
 Last year I passed the exam. | السنة اللي فاتت نجحت في الامتحان. | Letztes Jahr bestand ich die Prüfung. | Vorig jaar slaagde ik voor het examen. | Förra året klarade jag tentan.
 The teacher explained the grammar very well. | المدرس شرح القواعد كويس جدًا. | Die Lehrerin erklärte die Grammatik sehr gut. | De lerares legde de grammatica heel goed uit. | Läraren förklarade grammatiken mycket bra.
 I want to improve my knowledge. | عايز أحسّن معرفتي. | Ich möchte mein Wissen verbessern. | Ik wil mijn kennis verbeteren. | Jag vill förbättra mina kunskaper.
+I passed the exam and now I study at university. | نجحت في الامتحان ودلوقتي بدرس في الجامعة. | Ich habe die Prüfung bestanden und studiere jetzt an der Universität. | Ik ben geslaagd voor het examen en studeer nu aan de universiteit. | Jag klarade tentan och studerar nu på universitetet.
+This course improves your ability to explain your ideas. | الكورس ده بيحسن قدرتك على شرح أفكارك. | Dieser Kurs verbessert deine Fähigkeit, deine Ideen zu erklären. | Deze cursus verbetert je vermogen om je ideeën uit te leggen. | Den här kursen förbättrar din förmåga att förklara dina idéer.
+My favourite subject is history, but I find the exams difficult. | مادتي المفضلة التاريخ، بس الامتحانات صعبة عندي. | Mein Lieblingsfach ist Geschichte, aber ich finde die Prüfungen schwierig. | Mijn favoriete vak is geschiedenis, maar ik vind de examens moeilijk. | Mitt favoritämne är historia men jag tycker att tentorna är svåra.
+Education gives young people better chances. | التعليم بيدي للشباب فرص أحسن. | Bildung gibt jungen Menschen bessere Chancen. | Onderwijs geeft jongeren betere kansen. | Utbildning ger unga bättre möjligheter.
+I do not understand this exercise; can you explain it again? | مش فاهم التمرين ده، تقدر تشرحه تاني؟ | Ich verstehe diese Übung nicht; kannst du sie noch einmal erklären? | Ik begrijp deze oefening niet; kun je die nog eens uitleggen? | Jag förstår inte den här övningen; kan du förklara den igen?
 """,
         "grammar": {
             "de": G(("The Präteritum", "الماضي البسيط (Präteritum)"),
@@ -138,11 +143,60 @@ holiday_entitlement | n | holiday entitlement | رصيد الإجازات | der 
 maternity_leave | n | parental leave | إجازة وضع | die Elternzeit | het ouderschapsverlof | föräldraledigheten
 workplace | n | workplace | مكان العمل | der Arbeitsplatz, Arbeitsplätze | de werkplek, werkplekken | arbetsplatsen
 safety_at_work | n | safety at work | سلامة العمل | die Arbeitssicherheit | de veiligheid op het werk | arbetssäkerheten
+negotiation_opinion | n | discussion | مناقشة | die Diskussion, Diskussionen | de discussie, discussies | diskussionen
+agreement_partial | n | consensus | توافق | der Konsens, Konsense | de consensus | konsensus
+emphasis | n | emphasis | تأكيد | die Betonung, Betonungen | de nadruk | betoningen
+clarity | n | clarity | وضوح | die Klarheit | de duidelijkheid | tydligheten
+persuasion | n | persuasion | إقناع | die Überzeugung, Überzeugungen | de overtuiging, overtuigingen | övertygelsen
+nuance | n | nuance | فرق دقيق | die Nuance, Nuancen | de nuance, nuances | nyansen
+position_n | n | position | موقف | die Position, Positionen | de positie, posities | positionen
+uncertainty | n | uncertainty | عدم يقين | die Unsicherheit, Unsicherheiten | de onzekerheid | osäkerheten
+approach_n | n | approach | نهج | die Herangehensweise, Herangehensweisen | de aanpak, aanpakken | angreppssättet
+tendency2 | n | trend | اتجاه عام | der Trend, Trends | de trend, trends | trenden
+outcome | n | outcome | محصلة | das Resultat, Resultate | de uitkomst, uitkomsten | utfallet
+factor | n | factor | عامل | der Faktor, Faktoren | de factor, factoren | faktorn
+implication | n | implication | تبعات | die Implikation, Implikationen | de implicatie, implicaties | implikationen
+framework | n | framework | إطار | der Rahmen, Rahmen | het kader, kaders | ramverket
+criterion | n | criterion | معيار | das Kriterium, Kriterien | het criterium, criteria | kriteriet
+phenomenon | n | phenomenon | ظاهرة | das Phänomen, Phänomene | het verschijnsel, verschijnselen | fenomenet
+scenario | n | scenario | سيناريو | das Szenario, Szenarien | het scenario, scenario's | scenariot
+proportion | n | proportion | نسبة | der Anteil, Anteile | het aandeel, aandelen | andelen
+average_n | n | average | متوسط | der Durchschnitt, Durchschnitte | het gemiddelde, gemiddelden | genomsnittet
+percentage | n | percentage | نسبة مئوية | der Prozentsatz, Prozentsätze | het percentage, percentages | procentandelen
+perception | n | perception | إدراك | die Wahrnehmung, Wahrnehmungen | de waarneming, waarnemingen | uppfattningen
+commitment | n | commitment | التزام | die Verpflichtung, Verpflichtungen | de toezegging, toezeggingen | åtagandet
+initiative | n | initiative | مبادرة | die Initiative, Initiativen | het initiatief, initiatieven | initiativet
+reputation | n | reputation | سمعة | der Ruf | de reputatie | ryktet
+recognition | n | recognition | تقدير | die Anerkennung | de erkenning | erkännandet
+satisfaction | n | satisfaction | رضا | die Zufriedenheit | de tevredenheid | nöjdheten
+frustration | n | frustration | إحباط | die Frustration | de frustratie | frustrationen
+concept_n | n | concept | مفهوم | der Begriff, Begriffe | het begrip, begrippen | begreppet
+definition | n | definition | تعريف | die Definition, Definitionen | de definitie, definities | definitionen
+counterargument | n | counterargument | حجة مضادة | das Gegenargument, Gegenargumente | het tegenargument, tegenargumenten | motargumentet
+illustration | n | illustration | توضيح | die Veranschaulichung, Veranschaulichungen | de toelichting, toelichtingen | illustrationen
+benchmark | n | benchmark | مرجع قياس | der Vergleichswert, Vergleichswerte | de maatstaf, maatstaven | riktmärket
+attempt | n | attempt | محاولة | der Versuch, Versuche | de poging, pogingen | försöket
+difficulty | n | difficulty | صعوبة | die Schwierigkeit, Schwierigkeiten | de moeilijkheid, moeilijkheden | svårigheten
+weakness | n | weakness | نقطة ضعف | die Schwäche, Schwächen | de zwakte, zwaktes | svagheten
+strength | n | strength | نقطة قوة | die Stärke, Stärken | de sterkte, sterktes | styrkan
+possibility | n | possibility | إمكانية | die Möglichkeit, Möglichkeiten | de mogelijkheid, mogelijkheden | möjligheten
+necessity | n | necessity | ضرورة | die Notwendigkeit, Notwendigkeiten | de noodzaak | nödvändigheten
+improvement | n | improvement | تحسين | die Verbesserung, Verbesserungen | de verbetering, verbeteringen | förbättringen
+transition | n | transition | انتقال | der Übergang, Übergänge | de overgang, overgangen | övergången
+adjustment | n | adjustment | تعديل | die Anpassung, Anpassungen | de aanpassing, aanpassingen | anpassningen
 """,
         "sentences": """
 I am applying for a job that suits me. | بقدّم على شغلانة تناسبني. | Ich bewerbe mich um eine Stelle, die zu mir passt. | Ik solliciteer naar een functie die bij me past. | Jag söker en tjänst som passar mig.
 The man who interviewed me was very friendly. | الراجل اللي عمل معايا الانترفيو كان لطيف جدًا. | Der Mann, der mich interviewt hat, war sehr freundlich. | De man die me interviewde, was heel vriendelijk. | Mannen som intervjuade mig var mycket vänlig.
 This is the contract that I signed. | ده العقد اللي مضيته. | Das ist der Vertrag, den ich unterschrieben habe. | Dit is het contract dat ik heb ondertekend. | Det här är kontraktet som jag skrev under.
+In my opinion, this approach has more advantages than disadvantages. | في رأيي، النهج ده له مميزات أكتر من عيوبه. | Meiner Meinung nach hat diese Herangehensweise mehr Vorteile als Nachteile. | Volgens mij heeft deze aanpak meer voordelen dan nadelen. | Enligt min mening har det här angreppssättet fler fördelar än nackdelar.
+The trend shows that young people read fewer newspapers. | الاتجاه بيوضح إن الشباب بيقروا جرانل أقل. | Der Trend zeigt, dass junge Leute weniger Zeitungen lesen. | De trend laat zien dat jongeren minder kranten lezen. | Trenden visar att unga läser färre tidningar.
+The outcome of the discussion was a clear compromise. | محصلة المناقشة كانت حل وسط واضح. | Das Resultat der Diskussion war ein klarer Kompromiss. | De uitkomst van de discussie was een duidelijk compromis. | Utfallet av diskussionen var en tydlig kompromiss.
+One important factor is the price. | عامل مهم واحد هو السعر. | Ein wichtiger Faktor ist der Preis. | Een belangrijke factor is de prijs. | En viktig faktor är priset.
+I understand your argument, but I see the problem from another perspective. | فاهم حجتك، بس شايف المشكلة من منظور تاني. | Ich verstehe dein Argument, aber ich sehe das Problem aus einer anderen Perspektive. | Ik begrijp je argument, maar ik zie het probleem vanuit een ander perspectief. | Jag förstår ditt argument men jag ser problemet ur ett annat perspektiv.
+Please give me one example and one counterargument. | اديني مثال واحد وحجة مضادة واحدة. | Gib mir bitte ein Beispiel und ein Gegenargument. | Geef me alsjeblieft één voorbeeld en één tegenargument. | Ge mig ett exempel och ett motargument.
+The concept is clear, but the definition is still vague. | المفهوم واضح، بس التعريف لسه غامض. | Das Konzept ist klar, aber die Definition ist noch vage. | Het concept is duidelijk, maar de definitie is nog vaag. | Konceptet är tydligt men definitionen är fortfarande vag.
+On average, the proportion of women in this job is rising. | في المتوسط، نسبة الستات في الشغل ده بتزيد. | Im Durchschnitt steigt der Anteil der Frauen in diesem Beruf. | Gemiddeld stijgt het aandeel vrouwen in dit beroep. | I genomsnitt ökar andelen kvinnor i det här yrket.
 """,
         "grammar": {
             "de": G(("Relative clauses (nominative, accusative)", "الجمل الموصولة (فاعل ومفعول)"),
@@ -222,6 +276,11 @@ room_size | n | room size | مساحة الأوضة | die Zimmergröße, Zimmerg
 That is the flatmate with whom I share the kitchen. | ده الشريك اللي بقسم معاه المطبخ. | Das ist der Mitbewohner, mit dem ich die Küche teile. | Dat is de huisgenoot met wie ik de keuken deel. | Det är rumskamraten som jag delar köket med.
 I am having my bike repaired. | بصلّح العجلة (عند حد). | Ich lasse mein Fahrrad reparieren. | Ik laat mijn fiets repareren. | Jag låter reparera min cykel.
 The neighbours complain about the noise. | الجيران بيشتكوا من الدوشة. | Die Nachbarn beschweren sich über den Lärm. | De buren klagen over het lawaai. | Grannarna klagar på oväsendet.
+My flatmate and I share the rent and the cleaning. | أنا وشريكي في السكن بنقسم الإيجار والنضافة. | Mein Mitbewohner und ich teilen uns die Miete und das Putzen. | Mijn huisgenoot en ik delen de huur en het schoonmaken. | Min rumskamrat och jag delar hyran och städningen.
+The house rule says the rubbish goes out on Monday. | قاعدة البيت بتقول الزبالة بتطلع يوم الاتنين. | Die Hausordnung sagt, dass der Müll am Montag rausgeht. | De huisregel zegt dat het afval op maandag buiten gaat. | Husregeln säger att soporna ställs ut på måndag.
+We had a conflict about the noise at night. | كان عندنا خلاف على الدوشة بالليل. | Wir hatten einen Konflikt wegen des Lärms in der Nacht. | We hadden een conflict over de herrie 's nachts. | Vi hade en konflikt om bullret på natten.
+I complained to the landlord, but nothing changed. | اشتكيت لصاحب العقار، بس مفيش حاجة اتغيرت. | Ich beschwerte mich beim Vermieter, aber nichts änderte sich. | Ik klaagde bij de verhuurder, maar er veranderde niets. | Jag klagade hos hyresvärden men inget förändrades.
+You have to respect the quiet hours in the building. | لازم تحترم ساعات الهدوء في العمارة. | Du musst die Ruhezeiten im Haus respektieren. | Je moet de stille uren in het gebouw respecteren. | Du måste respektera de tysta timmarna i huset.
 """,
         "grammar": {
             "de": G(("Relative clauses with prepositions; lassen", "الجمل الموصولة مع حروف الجر؛ lassen"),
@@ -302,6 +361,14 @@ emergency_fund | n | emergency fund | احتياطي طوارئ | die Rücklage,
 The product can be exchanged. | المنتج ممكن يتبدّل. | Das Produkt kann umgetauscht werden. | Het product kan worden geruild. | Produkten kan bytas.
 I spend too much money on clothes. | بصرف فلوس كتير أوي على الهدوم. | Ich gebe zu viel Geld für Kleidung aus. | Ik geef te veel geld uit aan kleding. | Jag lägger ut för mycket pengar på kläder.
 The customer wants to speak to the manager. | الزبون عايز يكلم المدير. | Der Kunde möchte mit dem Chef sprechen. | De klant wil de manager spreken. | Kunden vill prata med chefen.
+I need a bank statement for the visa application. | محتاج كشف حساب للتأشيرة. | Ich brauche einen Kontoauszug für den Visumantrag. | Ik heb een bankafschrift nodig voor de visumaanvraag. | Jag behöver ett kontoutdrag för visumansökan.
+The cash machine at the station is out of order. | ماكينة الصراف في المحطة عطلانة. | Der Geldautomat am Bahnhof ist außer Betrieb. | De geldautomaat op het station is buiten werking. | Bankomaten på stationen är ur funktion.
+My standing order leaves the account on the first of the month. | الخصم التلقائي بيخرج من الحساب أول الشهر. | Mein Dauerauftrag verlässt das Konto am Ersten des Monats. | Mijn automatische incasso gaat op de eerste van de maand van de rekening. | Mitt autogiro dras den första i månaden.
+The bank charges a fee for every transfer. | البنك بياخد رسم على كل تحويل. | Die Bank verlangt eine Gebühr für jede Überweisung. | De bank rekent een vergoeding voor elke overschrijving. | Banken tar en avgift för varje överföring.
+We agreed on an instalment plan of six months. | اتفقنا على تقسيط ست شهور. | Wir haben einen Ratenplan über sechs Monate vereinbart. | We zijn een afbetalingsplan van zes maanden overeengekomen. | Vi kom överens om en avbetalningsplan på sex månader.
+Please check the refund policy before you pay. | بص على سياسة الاسترداد قبل ما تدفع. | Bitte prüfe die Rückgaberegelung, bevor du bezahlst. | Controleer het terugbetalingsbeleid voordat je betaalt. | Kontrollera återbetalningsvillkoren innan du betalar.
+The price increase was higher than we expected. | غلاء الأسعار كان أعلى من اللي توقعناه. | Die Preiserhöhung war höher als erwartet. | De prijsverhoging was hoger dan verwacht. | Prishöjningen var högre än väntat.
+I keep every receipt in a folder. | بحتفظ بكل إيصال في فولدر. | Ich bewahre jeden Beleg in einem Ordner auf. | Ik bewaar elke bon in een map. | Jag sparar varje kvitto i en mapp.
 """,
         "grammar": {
             "de": G(("Passive with modal verbs; n-declension", "المجهول مع أفعال الوجه؛ تصريف n"),
@@ -377,6 +444,11 @@ carbon_tax | n | carbon tax | ضريبة كربون | die CO2-Steuer | de CO2-be
 Every year many trees are cut down. | كل سنة شجر كتير بيتقطع. | Jedes Jahr werden viele Bäume gefällt. | Elk jaar worden veel bomen gekapt. | Varje år huggs många träd ner.
 The climate is getting warmer. | المناخ بيسخن. | Das Klima wird wärmer. | Het klimaat wordt warmer. | Klimatet blir varmare.
 We must protect nature. | لازم نحمي الطبيعة. | Wir müssen die Natur schützen. | We moeten de natuur beschermen. | Vi måste skydda naturen.
+We recycle paper and glass to protect the environment. | بنعيد تدوير الورق والزجاج عشان نحمي البيئة. | Wir recyceln Papier und Glas, um die Umwelt zu schützen. | We recyclen papier en glas om het milieu te beschermen. | Vi återvinner papper och glas för att skydda miljön.
+Pollution in the city is bad for nature and for our health. | التلوث في المدينة وحش على الطبيعة وعلى صحتنا. | Die Verschmutzung in der Stadt ist schlecht für die Natur und für unsere Gesundheit. | De vervuiling in de stad is slecht voor de natuur en voor onze gezondheid. | Föroreningen i staden är dålig för naturen och för vår hälsa.
+Renewable energy from the sun and the wind is cheaper now. | الطاقة المتجددة من الشمس والريح بقت أرخص. | Erneuerbare Energie aus Sonne und Wind ist jetzt billiger. | Hernieuwbare energie uit zon en wind is nu goedkoper. | Förnybar energi från sol och vind är billigare nu.
+They put a solar panel on the roof and a wind turbine in the field. | حطوا خلايا شمسية على السطح وتوربينة هواء في الأرض. | Sie bauten eine Solaranlage aufs Dach und ein Windrad aufs Feld. | Ze zetten een zonnepaneel op het dak en een windturbine in het veld. | De satte en solpanel på taket och ett vindkraftverk på fältet.
+Do not waste water; the climate is getting drier. | متضيعش المية؛ المناخ بيبقى أنشف. | Verschwende kein Wasser; das Klima wird trockener. | Verspil geen water; het klimaat wordt droger. | Slösa inte med vatten; klimatet blir torrare.
 """,
         "grammar": {
             "de": G(("The passive in all tenses; werden as main verb", "المجهول في كل الأزمنة؛ werden كفعل أساسي"),
@@ -438,11 +510,39 @@ fact_check | n | fact check | تدقيق معلومات | die Faktenprüfung | d
 misleading | adj | misleading | مضلل | irreführend | misleidend | vilseledande
 objectivity | n | objectivity | موضوعية | die Objektivität | de objectiviteit | objektiviteten
 summarise | v | to summarise | يلخص | zusammenfassen | samenvatten | sammanfatta
+coverage | n | reporting | تغطية إعلامية | die Berichterstattung | de berichtgeving | rapporteringen
+broadcast | n | broadcast | بث | die Sendung, Sendungen | de uitzending, uitzendingen | sändningen
+claim_media | n | allegation | اتهام | der Vorwurf, Vorwürfe | de beschuldiging, beschuldigingen | anklagelsen
+retraction | n | correction | تصحيح | die Richtigstellung, Richtigstellungen | de rectificatie | rättelsen
+headline_writer | n | editorial | افتتاحية | der Leitartikel, Leitartikel | het hoofdartikel, hoofdartikelen | ledaren
+target_group | n | target group | جمهور مستهدف | die Zielgruppe, Zielgruppen | de doelgroep, doelgroepen | målgruppen
+transparency_media | n | credibility | مصداقية | die Glaubwürdigkeit | de geloofwaardigheid | trovärdigheten
+genre | n | genre | نوع فني | die Gattung, Gattungen | het genre, genres | genren
+satire | n | satire | ساخر | die Satire, Satiren | de satire | satiren
+parody | n | parody | محاكاة ساخرة | die Parodie, Parodien | de parodie, parodieën | parodin
+clickbait | n | clickbait | عنوان مضلل | der Klickköder, Klickköder | de clickbait | klickbetet
+echo_chamber | n | filter bubble | فقاعة معلوماتية | die Filterblase, Filterblasen | de filterbubbel | filterbubblan
+framing | n | framing | تأطير | die Rahmung, Rahmungen | de framing | inramningen
+source_check | n | cross-check | تحقق متقاطع | die Gegenprüfung, Gegenprüfungen | de tegencontrole | korsvis kontroll
+eye_witness | n | eyewitness | شاهد عيان | der Augenzeuge, Augenzeugen | de ooggetuige, ooggetuigen | ögonvittnet
+headline_analysis | n | caption | تعليق مصور | die Bildunterschrift, Bildunterschriften | het onderschrift, onderschriften | bildtexten
+press_release | n | press release | بيان صحفي | die Pressemitteilung, Pressemitteilungen | het persbericht, persberichten | pressmeddelandet
+panel_discussion | n | panel discussion | حلقة نقاش | die Podiumsdiskussion, Podiumsdiskussionen | het paneldiscussie | paneldabatten
+live_broadcast | n | live broadcast | بث مباشر | die Live-Sendung, Live-Sendungen | de live-uitzending | direktsändningen
+weekly_newspaper | n | weekly paper | جريدة أسبوعية | die Wochenzeitung, Wochenzeitungen | de weekkrant, weekkranten | veckotidningen
 """,
         "sentences": """
 The journalist says that the news is true. | الصحفي بيقول إن الخبر صح. | Der Journalist sagt, die Nachricht sei wahr. | De journalist zegt dat het nieuws waar is. | Journalisten säger att nyheten är sann.
 Although it was late, I read the article. | رغم إن الوقت كان متأخر، قريت المقالة. | Obwohl es spät war, habe ich den Artikel gelesen. | Hoewel het laat was, heb ik het artikel gelezen. | Fast det var sent läste jag artikeln.
 It was raining; nevertheless we went out. | كانت بتمطر؛ ومع ذلك خرجنا. | Es regnete; trotzdem sind wir hinausgegangen. | Het regende; toch zijn we naar buiten gegaan. | Det regnade; ändå gick vi ut.
+The headline was misleading and the article had no sources. | العنوان كان مضلل والمقال مفيهوش مصادر. | Die Schlagzeile war irreführend, und der Artikel hatte keine Quellen. | De kop was misleidend en het artikel had geen bronnen. | Rubriken var vilseledande och artikeln hade inga källor.
+The newspaper published a correction on the front page. | الجرانة نشرت تصحيح في الصفحة الأولى. | Die Zeitung veröffentlichte eine Richtigstellung auf der Titelseite. | De krant publiceerde een rectificatie op de voorpagina. | Tidningen publicerade en rättelse på förstasidan.
+The editor refused to name the source. | المحرر رفض يذكر المصدر. | Der Redakteur weigerte sich, die Quelle zu nennen. | De redacteur weigerde de bron te noemen. | Redaktören vägrade ange källan.
+This genre of film is popular with a young audience. | النوع ده من الأفلام محبوب عند الجمهور الشاب. | Diese Gattung von Filmen ist beim jungen Publikum beliebt. | Dit genre films is populair bij een jong publiek. | Den här genren av film är populär bland unga.
+Satire can criticise politics without being rude. | السخرية تقدر تنتقد السياسة من غير وقاحة. | Satire kann Politik kritisieren, ohne unhöflich zu sein. | Satire kan de politiek bekritiseren zonder onbeleefd te zijn. | Satir kan kritisera politik utan att vara ohövlig.
+The press release arrived two hours before the deadline. | البيان الصحفي وصل قبل الموعد بساعتين. | Die Pressemitteilung kam zwei Stunden vor der Frist. | Het persbericht kwam twee uur voor de deadline. | Pressmeddelandet kom två timmar före tidsfristen.
+I check the reporting of two different newspapers. | براجع تغطية جرانتين مختلفتين. | Ich prüfe die Berichterstattung zweier verschiedener Zeitungen. | Ik controleer de berichtgeving van twee verschillende kranten. | Jag granskar rapporteringen i två olika tidningar.
+The interview lasted an hour and was broadcast live. | المقابلة استمرت ساعة واتذاعت على الهوا. | Das Interview dauerte eine Stunde und wurde live gesendet. | Het interview duurde een uur en werd live uitgezonden. | Intervjun varade en timme och sändes live.
 """,
         "grammar": {
             "de": G(("obwohl vs. trotzdem; indirect speech (intro)", "obwohl ولا trotzdem؛ الكلام المنقول (مقدمة)"),
@@ -504,11 +604,34 @@ swelling | n | swelling | تورم | die Schwellung, Schwellungen | de zwelling,
 first_aid | n | first aid | إسعافات أولية | die Erste Hilfe | de eerste hulp | första hjälpen
 medical_leave | n | sick note | إجازة مرضية | die Arbeitsunfähigkeitsbescheinigung | de ziekmelding | sjukintyget
 rehabilitation | n | rehabilitation | تأهيل | die Rehabilitation | de revalidatie | rehabiliteringen
+immunity | n | immunity | مناعة | die Immunität | de immuniteit | immuniteten
+anaesthetic | n | anaesthetic | تخدير | die Betäubung, Betäubungen | de verdoving, verdovingen | bedövningen
+chronic_pain | n | chronic pain | ألم مزمن | der Dauerschmerz | de chronische pijn | den kroniska värken
+therapy_session | n | counselling | استشارة نفسية | die Beratung, Beratungen | de begeleiding | rådgivningen
+medical_certificate | n | medical certificate | شهادة طبية | das ärztliche Attest, ärztliche Atteste | de medische verklaring | det medicinska intyget
+paramedic | n | paramedic | مسعف | der Sanitäter, Sanitäter | de ambulancemedewerker | ambulanssjukvårdaren
+rehabilitation_n | n | physiotherapy | علاج طبيعي | die Physiotherapie | de fysiotherapie | sjukgymnastiken
+wellbeing | n | wellbeing | عافية | das Wohlbefinden | het welzijn | välbefinnandet
+vaccine | n | vaccine | لقاح | der Impfstoff, Impfstoffe | het vaccin, vaccins | vaccinet
+booster | n | booster | جرعة تنشيطية | die Auffrischungsimpfung, Auffrischungsimpfungen | de boosterprik, boosterprikken | påfyllnadsdosen
+contagious | adj | contagious | معدي | ansteckend | besmettelijk | smittsam
+quarantine | n | quarantine | حجر صحي | die Quarantäne, Quarantänen | de quarantaine | karantänen
+epidemic | n | epidemic | وباء | die Epidemie, Epidemien | de epidemie, epidemieën | epidemin
+hygiene | n | hygiene | نظافة | die Hygiene | de hygiëne | hygienen
+supplement_n | n | supplement | مكمل غذائي | das Nahrungsergänzungsmittel | het supplement, supplementen | kosttillskottet
 """,
         "sentences": """
 I go to the doctor in order to get a prescription. | بروح للدكتور عشان آخد روشتة. | Ich gehe zum Arzt, um ein Rezept zu bekommen. | Ik ga naar de dokter om een recept te krijgen. | Jag går till läkaren för att få ett recept.
 It is important to have health insurance. | مهم يكون عندك تأمين صحي. | Es ist wichtig, eine Krankenversicherung zu haben. | Het is belangrijk om een zorgverzekering te hebben. | Det är viktigt att ha en sjukförsäkring.
 The nurse explains it so that the patient understands. | الممرضة بتشرح عشان المريض يفهم. | Die Pflegekraft erklärt es, damit der Patient es versteht. | De verpleegkundige legt het uit, zodat de patiënt het begrijpt. | Sjuksköterskan förklarar så att patienten förstår.
+The doctor gave me a prescription for a painkiller. | الدكتور كتبلي روشتة مسكن. | Der Arzt gab mir ein Rezept für ein Schmerzmittel. | De dokter gaf me een recept voor een pijnstiller. | Läkaren gav mig ett recept på smärtstillande.
+I have to collect the medicine from the pharmacy. | لازم أستلم الدوا من الصيدلية. | Ich muss das Medikament aus der Apotheke holen. | Ik moet het medicijn bij de apotheek ophalen. | Jag måste hämta medicinen på apoteket.
+The treatment lasted three weeks and the recovery was slow. | العلاج استمر تلات أسابيع والتعافي كان بطيء. | Die Behandlung dauerte drei Wochen, und die Genesung war langsam. | De behandeling duurde drie weken en het herstel was traag. | Behandlingen varade i tre veckor och återhämtningen var långsam.
+My sister has an appointment at the health centre tomorrow. | أختي عندها ميعاد في المركز الصحي بكرة. | Meine Schwester hat morgen einen Termin im Gesundheitszentrum. | Mijn zus heeft morgen een afspraak in het gezondheidscentrum. | Min syster har en tid på vårdcentralen i morgon.
+The side effects of this tablet are dizziness and nausea. | الأعراض الجانبية للقرص ده دوخة وغثيان. | Die Nebenwirkungen dieser Tablette sind Schwindel und Übelkeit. | De bijwerkingen van deze tablet zijn duizeligheid en misselijkheid. | Biverkningarna av den här tabletten är yrsel och illamående.
+The vaccination protects children against this infection. | التطعيم بيحمي الأطفال من العدوى دي. | Die Impfung schützt Kinder vor dieser Infektion. | De vaccinatie beschermt kinderen tegen deze infectie. | Vaccinationen skyddar barn mot den här infektionen.
+He had to stay in quarantine for a week. | كان لازم يقعد في حجر صحي أسبوع. | Er musste eine Woche in Quarantäne bleiben. | Hij moest een week in quarantaine blijven. | Han måste stanna i karantän en vecka.
+The waiting time at the clinic was two hours. | وقت الانتظار في العيادة كان ساعتين. | Die Wartezeit in der Praxis betrug zwei Stunden. | De wachttijd in de praktijk was twee uur. | Väntetiden på vårdcentralen var två timmar.
 """,
         "grammar": {
             "de": G(("zu + infinitive; um ... zu and damit", "zu + مصدر؛ um ... zu وdamit"),
@@ -559,11 +682,41 @@ choir | n | choir | كورال | der Chor, Chöre | het koor, koren | kören, k�
 sculpture_b1 | n | sculpture | تمثال | die Skulptur, Skulpturen | het beeld, beelden | skulpturen
 gallery_b1 | n | gallery | جاليري | die Galerie, Galerien | de galerie, galeries | galleriet
 art_critic | n | art review | نقد فني | die Kunstkritik, Kunstkritiken | de kunstrecensie | konstrecensionen
+plot_twist | n | narrative | سرد | die Erzählung, Erzählungen | het verhaal, verhalen | berättelsen
+review_culture | n | review | مراجعة عمل فني | die Rezension, Rezensionen | de recensie, recensies | recensionen
+literature | n | literature | أدب | die Literatur | de literatuur | litteraturen
+aesthetic | n | aesthetic | جماليات | die Ästhetik | de esthetiek | estetiken
+motif | n | motif | فكرة متكررة | das Motiv, Motive | het motief, motieven | motivet
+interpretation | n | interpretation | تأويل | die Deutung, Deutungen | de interpretatie, interpretaties | tolkningen
+adaptation_film | n | adaptation | اقتباس فني | die Verfilmung, Verfilmungen | de verfilming, verfilmingen | filmatiseringen
+premiere | n | premiere | عرض أول | die Premiere, Premieren | de première, premières | premiären
+curator | n | curator | أمين معرض | der Kurator, Kuratoren | de curator, curatoren | curatorn
+craft_n | n | craft | حرفة | das Handwerk | het ambacht | hantverket
+classic_n | n | classic | عمل كلاسيكي | der Klassiker, Klassiker | de klassieker, klassiekers | klassikern
+contemporary | adj | contemporary | معاصر | zeitgenössisch | hedendaags | samtida
+anonymous | adj | anonymous | مجهول | anonym | anoniem | anonym
+original_adj | adj | original | أصلي | ursprünglich | origineel | originell
+emotional | adj | emotional | عاطفي | emotional | emotioneel | känslomässig
+climax | n | climax | ذروة | der Höhepunkt, Höhepunkte | het hoogtepunt, hoogtepunten | höjdpunkten
+epilogue | n | epilogue | خاتمة | der Epilog, Epiloge | de epiloog, epilogen | epilogen
+sequel | n | sequel | جزء تالٍ | die Fortsetzung, Fortsetzungen | het vervolg, vervolgen | uppföljaren
+bestseller | n | bestseller | الأكثر مبيعا | der Bestseller, Bestseller | de bestseller, bestsellers | bästsäljaren
+anthology | n | anthology | مختارات | die Anthologie, Anthologien | de bloemlezing, bloemlezingen | antologin
+manuscript | n | manuscript | مخطوطة | das Manuskript, Manuskripte | het manuscript, manuscripten | manuskriptet
+publisher | n | publisher | ناشر | der Verlag, Verlage | de uitgeverij, uitgeverijen | förlaget
 """,
         "sentences": """
 After we had eaten, we went to the concert. | بعد ما كنا أكلنا، رحنا الحفلة. | Nachdem wir gegessen hatten, gingen wir ins Konzert. | Nadat we hadden gegeten, gingen we naar het concert. | Efter att vi hade ätit gick vi på konserten.
 Before the exhibition opened, many people were waiting. | قبل ما المعرض يفتح، ناس كتير كانوا مستنيين. | Bevor die Ausstellung öffnete, warteten viele Leute. | Voordat de tentoonstelling openging, wachtten veel mensen. | Innan utställningen öppnade väntade många människor.
 The artist is very famous. | الفنان مشهور جدًا. | Der Künstler ist sehr berühmt. | De kunstenaar is heel beroemd. | Konstnären är mycket berömd.
+The curator explained the idea behind the exhibition. | أمين المعرض شرح الفكرة ورا المعرض. | Der Kurator erklärte die Idee hinter der Ausstellung. | De curator legde het idee achter de tentoonstelling uit. | Curatorn förklarade idén bakom utställningen.
+The novel has a surprising climax and a short epilogue. | الرواية فيها ذروة مفاجئة وخاتمة قصيرة. | Der Roman hat einen überraschenden Höhepunkt und einen kurzen Epilog. | De roman heeft een verrassend hoogtepunt en een korte epiloog. | Romanen har en överraskande höjdpunkt och en kort epilog.
+The sequel was weaker than the first film. | الجزء التاني كان أضعف من الفيلم الأول. | Die Fortsetzung war schwächer als der erste Film. | Het vervolg was zwakker dan de eerste film. | Uppföljaren var svagare än den första filmen.
+The publisher sent the manuscript back with comments. | الناشر رجّع المخطوطة بملاحظات. | Der Verlag schickte das Manuskript mit Anmerkungen zurück. | De uitgeverij stuurde het manuscript met opmerkingen terug. | Förlaget skickade tillbaka manuskriptet med kommentarer.
+We read a poem from an anthology in class. | قرينا قصيدة من مختارات في الكلاس. | Wir lasen im Unterricht ein Gedicht aus einer Anthologie. | We lazen in de les een gedicht uit een bloemlezing. | Vi läste en dikt ur en antologi på lektionen.
+The painting is a classic of contemporary art. | اللوحة دي كلاسيكي في الفن المعاصر. | Das Gemälde ist ein Klassiker der zeitgenössischen Kunst. | Het schilderij is een klassieker van de hedendaagse kunst. | Målningen är en klassiker inom samtida konst.
+The author stayed anonymous for many years. | المؤلف فضل يبقى مجهول سنين. | Der Autor blieb viele Jahre anonym. | De auteur bleef vele jaren anoniem. | Författaren var anonym i många år.
+The orchestra rehearsed the soundtrack for three days. | الأوركسترا اتمرنت على موسيقى الفيلم تلات أيام. | Das Orchester probte die Filmmusik drei Tage lang. | Het orkest oefende drie dagen op de filmmuziek. | Orkestern repeterade filmmusiken i tre dagar.
 """,
         "grammar": {
             "de": G(("Plusquamperfekt; nachdem, bevor", "الماضي الأسبق (Plusquamperfekt)؛ nachdem وbevor"),
@@ -610,11 +763,56 @@ pavement_wide | n | footpath | رصيف | der Gehweg, Gehwege | het voetpad, voe
 roundabout | n | roundabout | ميدان | der Kreisverkehr, Kreisverkehre | de rotonde, rotondes | rondellen
 speed_limit | n | speed limit | سرعة محددة | die Geschwindigkeitsbegrenzung | de maximumsnelheid | hastighetsgränsen
 mayor | n | mayor | محافظ | der Bürgermeister, Bürgermeister | de burgemeester, burgemeesters | borgmästaren
+citizenship | n | citizenship | مواطنة | die Staatsangehörigkeit | het staatsburgerschap | medborgarskapet
+public_transport_b1 | n | public transport | مواصلات عامة | der Nahverkehr | het openbaar vervoer | kollektivtrafiken
+housing_benefit | n | housing benefit | دعم سكن | das Wohngeld | de huurtoeslag | bostadsbidraget
+poverty | n | poverty | فقر | die Armut | de armoede | fattigdomen
+inequality | n | inequality | عدم مساواة | die Ungleichheit, Ungleichheiten | de ongelijkheid | ojämlikheten
+migration | n | migration | هجرة | die Migration, Migrationen | de migratie | migrationen
+refugee_b1 | n | refugee | لاجئ | der Flüchtling, Flüchtlinge | de vluchteling, vluchtelingen | flyktingen
+eviction | n | eviction | إخلاء | die Wohnungskündigung, Wohnungskündigungen | de huisuitzetting | vräkningen
+bureaucracy | n | bureaucracy | بيروقراطية | die Bürokratie | de bureaucratie | byråkratin
+demonstration_b1 | n | demonstration | مظاهرة | die Demonstration, Demonstrationen | de demonstratie, demonstraties | demonstrationen
+candidate_politics | n | candidate | مرشح | der Kandidat, Kandidaten | de kandidaat, kandidaten | kandidaten
+minority | n | minority | أقلية | die Minderheit, Minderheiten | de minderheid | minoriteten
+community_centre | n | community centre | مركز شباب | das Bürgerhaus, Bürgerhäuser | het buurthuis | medborgarhuset
+discrimination | n | discrimination | تمييز | die Diskriminierung | de discriminatie | diskrimineringen
+public_opinion | n | public opinion | رأي عام | die öffentliche Meinung | de publieke opinie | den allmänna opinionen
+civic_duty | n | civic duty | واجب مدني | die Bürgerpflicht, Bürgerpflichten | de burgerplicht | medborgerliga plikten
+entitlement | n | entitlement | استحقاق | der Anspruch, Ansprüche | het recht, rechten | rätten
+solidarity | n | solidarity | تضامن | die Solidarität | de solidariteit | solidariteten
+inflation | n | inflation | تضخم | die Inflation | de inflatie | inflationen
+recession | n | recession | كساد | die Rezession, Rezessionen | de recessie, recessies | lågkonjunkturen
+deficit | n | deficit | عجز | das Defizit, Defizite | het tekort, tekorten | underskottet
+surplus | n | surplus | فائض | der Überschuss, Überschüsse | het overschot, overschotten | överskottet
+recruitment | n | recruitment | استقطاب موظفين | die Personalbeschaffung | de werving | rekryteringen
+stereotype | n | stereotype | صورة نمطية | das Klischee, Klischees | het stereotype, stereotypen | stereotypen
+suspicion | n | suspicion | ريبة | der Verdacht | het vermoeden | misstanken
+loyalty | n | loyalty | ولاء | die Loyalität | de loyaliteit | lojaliteten
+liability | n | liability | مسؤولية قانونية | die Haftung | de aansprakelijkheid | ansvaret
+mediation | n | mediation | وساطة | die Vermittlung, Vermittlungen | de bemiddeling | medlingen
+controversy | n | controversy | جدل | die Kontroverse, Kontroversen | de controverse, controverses | kontroversen
+welfare | n | welfare | رفاهية | die Fürsorge | het welzijn | välfärden
+wealth | n | wealth | ثروة | der Wohlstand | de welvaart | välståndet
+mortgage | n | mortgage | رهن عقاري | die Hypothek, Hypotheken | de hypotheek, hypotheken | bolånet
+revenue | n | revenue | إيرادات | die Einnahmen | de inkomsten | intäkterna
+funding | n | funding | تمويل | die Finanzierung, Finanzierungen | de financiering | finansieringen
+expenditure | n | expenditure | إنفاق | die Ausgaben | de uitgaven | utgifterna
+stability | n | stability | استقرار | die Stabilität | de stabiliteit | stabiliteten
+mobility | n | mobility | حركة وتنقل | die Mobilität | de mobiliteit | rörligheten
 """,
         "sentences": """
 Because of the traffic jam I missed the train. | بسبب الزحمة فوّت القطر. | Wegen des Staus habe ich den Zug verpasst. | Vanwege de file heb ik de trein gemist. | På grund av kön missade jag tåget.
 During the journey the train had a delay. | خلال الرحلة القطر اتأخر. | Während der Fahrt hatte der Zug Verspätung. | Tijdens de reis had de trein vertraging. | Under resan var tåget försenat.
 Instead of the car I take the bike. | بدل العربية باخد العجلة. | Statt des Autos nehme ich das Fahrrad. | In plaats van de auto neem ik de fiets. | I stället för bilen tar jag cykeln.
+Housing benefit helps families with a low income. | دعم السكن بيساعد الأسر اللي دخلها قليل. | Das Wohngeld hilft Familien mit niedrigem Einkommen. | De huurtoeslag helpt gezinnen met een laag inkomen. | Bostadsbidraget hjälper familjer med låg inkomst.
+The tenant signed a tenancy agreement for two years. | المستأجر وقع عقد إيجار لسنتين. | Der Mieter unterschrieb einen Mietvertrag für zwei Jahre. | De huurder ondertekende een huurcontract voor twee jaar. | Hyresgästen skrev under ett hyresavtal på två år.
+The petition against the rent increase collected three thousand signatures. | العريضة ضد زيادة الإيجار جمعت تلات آلاف توقيع. | Die Petition gegen die Mieterhöhung sammelte dreitausend Unterschriften. | De petitie tegen de huurverhoging verzamelde drieduizend handtekeningen. | Namninsamlingen mot hyreshöjningen samlade tre tusen underskrifter.
+Before the election, every candidate promised more transparency. | قبل الانتخابات كل مرشح وعد بشفافية أكتر. | Vor der Wahl versprach jeder Kandidat mehr Transparenz. | Voor de verkiezing beloofde elke kandidaat meer transparantie. | Före valet lovade varje kandidat mer transparens.
+The majority voted for the new regulation. | الأغلبية صوتت للائحة الجديدة. | Die Mehrheit stimmte für die neue Verordnung. | De meerderheid stemde voor de nieuwe verordening. | Majoriteten röstade för den nya förordningen.
+Inflation and unemployment are the main topics of the debate. | التضخم والبطالة أهم مواضيع المناقشة. | Inflation und Arbeitslosigkeit sind die Hauptthemen der Debatte. | Inflatie en werkloosheid zijn de belangrijkste onderwerpen van het debat. | Inflation och arbetslöshet är debattens huvudämnen.
+The authority sent me the application form by post. | الجهة الرسمية بعتتلي الاستمارة بالبريد. | Die Behörde schickte mir das Antragsformular per Post. | De instantie stuurde me het aanvraagformulier per post. | Myndigheten skickade ansökningsformuläret med posten.
+The deadline for the residence permit is next Friday. | آخر ميعاد للإقامة الجمعة الجاية. | Die Frist für die Aufenthaltserlaubnis ist nächsten Freitag. | De deadline voor de verblijfsvergunning is volgende vrijdag. | Tidsfristen för uppehållstillståndet är nästa fredag.
 """,
         "grammar": {
             "de": G(("Genitive and genitive prepositions", "الجينيتيف وحروف الجر بتاعته"),
@@ -657,11 +855,59 @@ complain_city | v | to complain to the council | يشتكي للمجلس | sich 
 promise_politics | n | election promise | وعد انتخابي | das Wahlversprechen, Wahlversprechen | de verkiezingsbelofte | vallöftet
 confidence | n | confidence | ثقة | das Vertrauen | het vertrouwen | förtroendet
 sympathy | n | sympathy | تعاطف | das Mitgefühl | het medeleven | medkänslan
+carbon | n | carbon | كربون | der Kohlenstoff | de koolstof | kolet
+wind_turbine | n | wind turbine | توربينة هواء | die Windkraftanlage, Windkraftanlagen | de windturbine, windturbines | vindkraftverket
+energy_saving | n | energy saving | ترشيد الطاقة | die Energieeinsparung | de energiebesparing | energibesparingen
+extinction | n | extinction | انقراض | das Aussterben | het uitsterven | utrotningen
+harvest_b1 | n | harvest | حصاد | die Ernte, Ernten | de oogst, oogsten | skörden
+fertiliser | n | fertiliser | سماد | der Dünger | de kunstmest | gödseln
+pesticide | n | pesticide | مبيد حشري | das Pestizid, Pestizide | het bestrijdingsmiddel | bekämpningsmedlet
+greenhouse | n | greenhouse | صوبة | das Gewächshaus, Gewächshäuser | de kas, kassen | växthuset
+environmental_impact | n | environmental impact | أثر بيئي | die Umweltbelastung | de milieubelasting | miljöpåverkan
+measure_env | n | measure | إجراء | die Maßnahme, Maßnahmen | de maatregel, maatregelen | åtgärden
+increase_v | v | to increase | يزيد | erhöhen | verhogen | öka
+groundwater | n | groundwater | مياه جوفية | das Grundwasser | het grondwater | grundvattnet
+erosion | n | erosion | تعرية | die Erosion | de erosie | erosionen
+cycle_lane | n | cycle lane | حارة دراجات | der Radweg, Radwege | het fietspad | cykelbanan
+impact_n | n | impact | أثر | die Auswirkung, Auswirkungen | de uitwerking, uitwerkingen | effekten
+increase_n | n | increase | زيادة | die Zunahme, Zunahmen | de toename | ökningen
+decrease_n | n | decrease | نقصان | die Abnahme, Abnahmen | de afname | minskningen
+decline_n | n | decline | تراجع | der Rückgang | de teruggang | nedgången
+burden | n | burden | عبء | die Belastung, Belastungen | de belasting, belastingen | belastningen
+demand_n | n | demand | طلب كبير | die Nachfrage, Nachfragen | de vraag | efterfrågan
+measurement | n | measurement | قياس | die Messung, Messungen | de meting, metingen | mätningen
+threshold | n | threshold | حد أدنى | der Grenzwert, Grenzwerte | de grenswaarde, grenswaarden | gränsvärdet
+insulation | n | insulation | عزل حراري | die Dämmung, Dämmungen | de isolatie | isoleringen
+renewable_energy | n | renewables | طاقة متجددة | die erneuerbaren Energien | de hernieuwbare energie | förnybar energi
+fossil_fuel | n | fossil fuel | وقود أحفوري | der fossile Brennstoff, fossile Brennstoffe | de fossiele brandstof | det fossila bränslet
+biodiversity | n | biodiversity | تنوع بيولوجي | die Artenvielfalt | de biodiversiteit | den biologiska mångfalden
+habitat | n | habitat | موطن طبيعي | der Lebensraum, Lebensräume | het leefgebied, leefgebieden | livsmiljön
+recycling_rate | n | recycling rate | نسبة إعادة التدوير | die Recyclingquote, Recyclingquoten | het recyclingpercentage | återvinningsgraden
+landfill | n | landfill | مقلب قمامة | die Deponie, Deponien | de stortplaats, stortplaatsen | soptippen
+temperature_rise | n | warming | ارتفاع الحرارة | die Erwärmung | de opwarming | uppvärmningen
+carbon_tax_n | n | levy | رسم بيئي | die Abgabe, Abgaben | de heffing, heffingen | avgiften
+incentive | n | incentive | حافز | der Anreiz, Anreize | de stimulans, stimulansen | incitamentet
+power_grid | n | power grid | شبكة كهرباء | das Stromnetz, Stromnetze | het stroomnet, stroomnetten | elnätet
+blackout | n | blackout | انقطاع كهرباء | der Stromausfall, Stromausfälle | de stroomstoring, stroomstoringen | strömavbrottet
+renovation | n | renovation | تجديد | die Sanierung, Sanierungen | de renovatie, renovaties | renoveringen
+retrofit | n | retrofitting | تحديث المباني | die Gebäudesanierung | de verduurzaming | energieeffektiviseringen
+hydro_power | n | hydropower | طاقة مائية | die Wasserkraft | de waterkracht | vattenkraften
+energy_mix | n | energy mix | مزيج الطاقة | der Energiemix | de energiemix | energimixen
+carbon_offset | n | carbon offset | تعويض كربوني | die CO2-Kompensation | de CO2-compensatie | klimatkompensationen
+compost_bin | n | compost bin | صندوق سماد | der Kompostbehälter, Kompostbehälter | de compostbak, compostbakken | kompostbehållaren
 """,
         "sentences": """
 If I had voted, the result would have been different. | لو كنت صوّت، النتيجة كانت هتبقى مختلفة. | Wenn ich gewählt hätte, wäre das Ergebnis anders gewesen. | Als ik had gestemd, was de uitslag anders geweest. | Om jag hade röstat hade resultatet blivit annorlunda.
 The more people vote, the better. | كل ما الناس تصوّت أكتر، كل ما يبقى أحسن. | Je mehr Menschen wählen, desto besser. | Hoe meer mensen stemmen, hoe beter. | Ju fler som röstar, desto bättre.
 All citizens have equal rights. | كل المواطنين ليهم حقوق متساوية. | Alle Bürger haben gleiche Rechte. | Alle burgers hebben gelijke rechten. | Alla medborgare har lika rättigheter.
+The government wants to reduce emissions by half. | الحكومة عايزة تقلل الانبعاثات للنص. | Die Regierung will die Emissionen halbieren. | De regering wil de uitstoot halveren. | Regeringen vill halvera utsläppen.
+Solar power and wind power are renewable energies. | الطاقة الشمسية وطاقة الرياح طاقات متجددة. | Sonnenenergie und Windkraft sind erneuerbare Energien. | Zonne-energie en windenergie zijn hernieuwbare energie. | Solenergi och vindkraft är förnybar energi.
+The drought destroyed the harvest in the south. | الجفاف دمر الحصاد في الجنوب. | Die Dürre zerstörte die Ernte im Süden. | De droogte verwoestte de oogst in het zuiden. | Torkan förstörde skörden i söder.
+We separate our waste and recycle the packaging. | بنفصل القمامة وبنعيد تدوير التغليف. | Wir trennen unseren Abfall und recyceln die Verpackung. | We scheiden ons afval en recyclen de verpakking. | Vi sorterar vårt avfall och återvinner förpackningen.
+Several species are in danger of extinction. | كذا فصيلة في خطر الانقراض. | Mehrere Arten sind vom Aussterben bedroht. | Verschillende soorten worden met uitsterven bedreigd. | Flera arter är hotade av utrotning.
+The air quality in the city centre is poor. | جودة الهواء في وسط البلد ضعيفة. | Die Luftqualität im Stadtzentrum ist schlecht. | De luchtkwaliteit in het stadscentrum is slecht. | Luftkvaliteten i stadskärnan är dålig.
+A new cycle lane makes the road safer for pedestrians. | حارة دراجات جديدة بتخلي الطريق أأمن للماشي. | Ein neuer Radweg macht die Straße für Fußgänger sicherer. | Een nieuw fietspad maakt de weg veiliger voor voetgangers. | En ny cykelbana gör vägen säkrare för fotgängare.
+The power grid failed and the whole district had a blackout. | شبكة الكهرباء وقعت والحي كله قطع. | Das Stromnetz fiel aus, und der ganze Bezirk hatte einen Stromausfall. | Het stroomnet viel uit en de hele wijk had een stroomstoring. | Elnätet föll och hela stadsdelen fick strömavbrott.
 """,
         "grammar": {
             "de": G(("Konjunktiv II past; je ... desto", "الـ Konjunktiv II في الماضي؛ je ... desto"),
@@ -707,11 +953,45 @@ digital | adj | digital | رقمي | digital | digitaal | digital
 hacker | n | hacker | هاكر | der Hacker, Hacker | de hacker, hackers | hackaren
 security_online | n | online security | أمان أونلاين | die Sicherheit im Netz | de online veiligheid | nätsäkerheten
 update_software | n | update | تحديث | die Aktualisierung, Aktualisierungen | de update, updates | uppdateringen
+staff_meeting | n | staff meeting | اجتماع عمل | die Teambesprechung, Teambesprechungen | de teamvergadering, teamvergaderingen | personalmötet
+redundancy | n | redundancy | تسريح | die Personalreduzierung, Personalreduzierungen | het ontslag om bedrijfsredenen | arbetsbristen
+workplace_agreement | n | agreement | اتفاق | die Vereinbarung, Vereinbarungen | de overeenkomst, overeenkomsten | överenskommelsen
+cover_letter | n | cover letter | خطاب تقديم | das Anschreiben, Anschreiben | de sollicitatiebrief, sollicitatiebrieven | personliga brevet
+apprentice | n | apprentice | متدرب مهني | der Auszubildende, Auszubildenden | de stagiair, stagiairs | lärlingen
+equipment | n | equipment | معدات | die Ausrüstung, Ausrüstungen | de uitrusting | utrustningen
+instruction_b1 | n | instruction | تعليمات | die Anweisung, Anweisungen | de instructie, instructies | instruktionen
+flexible_b1 | adj | flexible | مرن | flexibel | flexibel | flexibel
+brief_n | n | briefing | تعليمات مختصرة | die Einweisung, Einweisungen | de instructie, instructies | genomgången
+review_n | n | appraisal | تقييم أداء | die Beurteilung, Beurteilungen | de beoordeling, beoordelingen | medarbetarsamtalet
+efficiency_work | n | productivity | إنتاجية | die Produktivität | de productiviteit | produktiviteten
+wage_gap | n | pay gap | فجوة الأجور | die Lohnlücke, Lohnlücken | de loonkloof | lönegapet
+retirement | n | retirement | تقاعد | der Ruhestand | het pensioen | pensioneringen
+seniority | n | seniority | أقدمية | das Dienstalter | de anciënniteit | anställningstiden
+turnover | n | staff turnover | دوران الموظفين | die Personalfluktuation | het personeelsverloop | personalomsättningen
+retention | n | retention | الاحتفاظ بالموظفين | die Mitarbeiterbindung | het behoud van personeel | personalbehållet
+promotion_path | n | career path | مسار وظيفي | die Laufbahn, Laufbahnen | het loopbaantraject | karriärvägen
+job_rotation | n | shift plan | جدول ورديات | der Schichtplan, Schichtpläne | het dienstrooster | skiftschemat
+settlement | n | settlement | تسوية | die Einigung, Einigungen | de schikking, schikkingen | förlikningen
+delegation | n | delegation | تفويض | die Delegation, Delegationen | de delegatie | delegeringen
+mentor | n | mentor | مرشد مهني | der Mentor, Mentoren | de mentor, mentoren | mentorn
+coaching | n | coaching | تدريب فردي | das Coaching | de coaching | coachningen
+workshop_n | n | workshop | ورشة عمل | der Workshop, Workshops | de workshop, workshops | workshoppen
+temp_work | n | temporary work | عمل مؤقت | die Zeitarbeit | het uitzendwerk | bemanningsarbetet
+shift_work | n | shift work | عمل بالورديات | die Schichtarbeit | het ploegendienst | skiftarbetet
+redundancy_pay | n | severance pay | تعويض إنهاء خدمة | die Abfindung, Abfindungen | de ontslagvergoeding | avgångsvederlaget
 """,
         "sentences": """
 I often think of my family. | بفكر في عيلتي كتير. | Ich denke oft an meine Familie. | Ik denk vaak aan mijn familie. | Jag tänker ofta på min familj.
 What are you waiting for? – For the bus. | مستني إيه؟ – الأتوبيس. | Worauf wartest du? – Auf den Bus. | Waarop wacht je? – Op de bus. | Vad väntar du på? – På bussen.
 She dreams of a house by the sea. | بتحلم ببيت على البحر. | Sie träumt von einem Haus am Meer. | Ze droomt van een huis aan zee. | Hon drömmer om ett hus vid havet.
+My supervisor asked me to join the staff meeting. | المشرف طلب مني أحضر اجتماع العمل. | Mein Vorgesetzter bat mich, an der Teambesprechung teilzunehmen. | Mijn leidinggevende vroeg me om de teamvergadering bij te wonen. | Min chef bad mig delta i personalmötet.
+I work overtime twice a month. | بعمل عمل إضافي مرتين في الشهر. | Ich mache zweimal im Monat Überstunden. | Ik werk twee keer per maand over. | Jag jobbar övertid två gånger i månaden.
+The notice period in my contract is three months. | فترة الإشعار في عقدي تلات شهور. | Die Kündigungsfrist in meinem Vertrag beträgt drei Monate. | De opzegtermijn in mijn contract is drie maanden. | Uppsägningstiden i mitt avtal är tre månader.
+The trade union started a negotiation about the workload. | النقابة بدأت مفاوضات عن حجم العمل. | Die Gewerkschaft begann eine Verhandlung über die Arbeitsbelastung. | De vakbond begon een onderhandeling over de werkdruk. | Facket inledde en förhandling om arbetsbelastningen.
+He sent his cover letter and his reference to the department. | بعت خطاب التقديم والتوصية للقسم. | Er schickte sein Anschreiben und sein Zeugnis an die Abteilung. | Hij stuurde zijn sollicitatiebrief en zijn referentie naar de afdeling. | Han skickade sitt personliga brev och sin referens till avdelningen.
+The training course is part of my qualification. | الدورة التدريبية جزء من مؤهلي. | Der Lehrgang ist Teil meiner Qualifikation. | De cursus is een deel van mijn kwalificatie. | Utbildningen är en del av min kvalifikation.
+After the internship she got a full-time job, and later a promotion. | بعد التدريب أخدت شغل دوام كامل وبعدين ترقية. | Nach dem Praktikum bekam sie eine Vollzeitstelle und später eine Beförderung. | Na de stage kreeg ze een fulltimebaan en later promotie. | Efter praktiken fick hon en heltidstjänst och senare befordran.
+Remote work is flexible, but it needs good teamwork. | العمل عن بعد مرن، بس محتاج عمل جماعي كويس. | Heimarbeit ist flexibel, braucht aber gute Teamarbeit. | Thuiswerken is flexibel, maar het vraagt goed teamwork. | Distansarbete är flexibelt men kräver bra lagarbete.
 """,
         "grammar": {
             "de": G(("Verbs with prepositions; da- and wo- words", "أفعال مع حروف جر؛ كلمات da- وwo-"),
@@ -752,11 +1032,54 @@ accommodation | n | accommodation | سكن | die Unterkunft, Unterkünfte | de a
 culture_shock | n | culture shock | صدمة ثقافية | der Kulturschock | de cultuurschok | kulturchocken
 enquiry | n | enquiry | استفسار | die Anfrage, Anfragen | de navraag, navragen | förfrågan
 course_details | n | course details | تفاصيل الكورس | die Kursdetails | de cursusdetails | kursdetaljerna
+academic_supervisor | n | supervisor | مشرف أكاديمي | der Betreuer, Betreuer | de begeleider, begeleiders | handledaren
+enrolment | n | enrolment | تسجيل | die Einschreibung, Einschreibungen | de inschrijving, inschrijvingen | inskrivningen
+attendance | n | attendance | حضور | die Anwesenheit | de aanwezigheid | närvaron
+absence_edu | n | absence | غياب | die Abwesenheit, Abwesenheiten | de afwezigheid | frånvaron
+graduate_v | v | to graduate | يتخرج | abschließen | afstuderen | ta examen
+dropout | n | dropout | منقطع عن الدراسة | der Schulabbrecher, Schulabbrecher | de schoolverlater, schoolverlaters | avhopparen
+literacy | n | literacy | إلمام بالقراءة | die Lesefähigkeit | de geletterdheid | läskunnigheten
+numeracy | n | numeracy | مهارة حسابية | die Rechenfähigkeit | de rekenvaardigheid | räknefärdigheten
+distance_learning | n | distance learning | تعليم عن بعد | das Fernstudium | het afstandsonderwijs | distansutbildningen
+vocational | adj | vocational | مهني | berufsbildend | beroepsgericht | yrkesinriktad
+bilingual | adj | bilingual | ثنائي اللغة | zweisprachig | tweetalig | tvåspråkig
+grammar_b1 | n | grammar | قواعد | die Grammatik, Grammatiken | de grammatica | grammatiken
+motivate | v | to motivate | يحفز | motivieren | motiveren | motivera
+curious | adj | curious | فضولي | neugierig | nieuwsgierig | nyfiken
+comprehension | n | comprehension | استيعاب | das Verständnis | het begrip | förståelsen
+knowledge_b1 | n | knowledge | معرفة | die Kenntnis, Kenntnisse | de kennis | kunskapen
+insight | n | insight | بصيرة | die Erkenntnis, Erkenntnisse | het inzicht, inzichten | insikten
+expectation | n | expectation | توقع | die Erwartung, Erwartungen | de verwachting, verwachtingen | förväntan
+selection | n | selection | اختيار | die Auswahl, Auswahlen | de selectie, selecties | urvalet
+planning | n | planning | تخطيط | die Planung, Planungen | de planning | planeringen
+comparison_edu | n | self-assessment | تقييم ذاتي | die Selbsteinschätzung, Selbsteinschätzungen | de zelfevaluatie | självskattningen
+academic_writing | n | academic writing | كتابة أكاديمية | das wissenschaftliche Schreiben | het academisch schrijven | akademiskt skrivande
+bibliography | n | bibliography | قائمة مراجع | das Literaturverzeichnis, Literaturverzeichnisse | de literatuurlijst | litteraturlistan
+lecture_hall | n | lecture hall | مدرج | der Hörsaal, Hörsäle | de collegezaal, collegezalen | föreläsningssalen
+campus | n | campus | حرم جامعي | der Campus, Campus | de campus, campussen | campus
+student_union | n | student council | اتحاد طلاب | der Studierendenausschuss | de studentenraad | studentkåren
+workload_study | n | study load | عبء الدراسة | die Arbeitsbelastung im Studium | de studiedruk | studiebördan
+advanced_course | n | advanced course | دورة متقدمة | der Aufbaukurs, Aufbaukurse | de vervolgcursus, vervolgcursussen | fortsättningskursen
+qualification_level | n | level | مستوى | das Niveau, Niveaus | het niveau, niveaus | nivån
+tutorial | n | tutorial | درس تطبيقي | die Übung, Übungen | het werkcollege, werkcolleges | övningen
+dissertation | n | dissertation | أطروحة | die Dissertation, Dissertationen | de dissertatie | avhandlingen
+glossary | n | glossary | قائمة مصطلحات | das Glossar, Glossare | de woordenlijst, woordenlijsten | ordlistan
+paragraph | n | paragraph | فقرة | der Absatz, Absätze | de alinea, alinea's | stycket
+methodology | n | methodology | منهجية | die Methodik, Methodiken | de methodiek | metodiken
+variable | n | variable | متغير | die Variable, Variablen | de variabele, variabelen | variabeln
 """,
         "sentences": """
 The newly developed device is very fast. | الجهاز اللي اتطور جديد سريع جدًا. | Das neu entwickelte Gerät ist sehr schnell. | Het nieuw ontwikkelde apparaat is heel snel. | Den nyutvecklade apparaten är mycket snabb.
 The growing amount of data is a problem. | كمية البيانات المتزايدة مشكلة. | Die wachsende Menge an Daten ist ein Problem. | De groeiende hoeveelheid gegevens is een probleem. | Den växande mängden data är ett problem.
 Research makes progress every day. | البحث بيتقدم كل يوم. | Die Forschung macht jeden Tag Fortschritte. | Het onderzoek boekt elke dag vooruitgang. | Forskningen gör framsteg varje dag.
+The lecture starts at nine and the seminar at eleven. | المحاضرة بتبدأ تسعة والسيمينار حداشر. | Die Vorlesung beginnt um neun und das Seminar um elf. | Het college begint om negen en het seminar om elf. | Föreläsningen börjar nio och seminariet elva.
+The scholarship covers the tuition fee for one semester. | المنحة بتغطي مصاريف الدراسة لترم واحد. | Das Stipendium deckt die Studiengebühr für ein Semester. | De beurs dekt het collegegeld voor één semester. | Stipendiet täcker studieavgiften för en termin.
+Attendance is a prerequisite for the exam. | الحضور شرط مسبق للامتحان. | Die Anwesenheit ist eine Voraussetzung für die Prüfung. | Aanwezigheid is een voorwaarde voor het examen. | Närvaro är ett förkunskapskrav för tentan.
+I need your feedback on the first paragraph of my essay. | محتاج ملاحظاتك على الفقرة الأولى في مقالي. | Ich brauche deine Rückmeldung zum ersten Absatz meines Aufsatzes. | Ik heb je feedback nodig op de eerste alinea van mijn opstel. | Jag behöver din återkoppling på första stycket i min uppsats.
+The timetable for the second semester is online. | جدول الترم التاني أونلاين. | Der Stundenplan für das zweite Semester ist online. | Het rooster voor het tweede semester staat online. | Schemat för andra terminen finns online.
+She graduated with a good degree and a certificate in numeracy. | هي اتخرجت بدرجة كويسة وشهادة في المهارات الحسابية. | Sie schloss mit einem guten Abschluss und einem Zertifikat in Rechenfähigkeit ab. | Ze studeerde af met een goede graad en een certificaat in rekenvaardigheid. | Hon tog examen med bra betyg och ett intyg i räknefärdighet.
+Bilingual pupils often reach a high level of literacy. | التلامذة اللي بيتكلموا لغتين بيوصلوا لمستوى عالي في القراءة. | Zweisprachige Schüler erreichen oft ein hohes Niveau in der Lesefähigkeit. | Tweetalige leerlingen bereiken vaak een hoog niveau in geletterdheid. | Tvåspråkiga elever når ofta en hög nivå av läskunnighet.
+To improve your pronunciation, practise ten minutes a day. | عشان تحسن نطقك، اتمرن عشر دقايق كل يوم. | Um deine Aussprache zu verbessern, übe täglich zehn Minuten. | Om je uitspraak te verbeteren, oefen je tien minuten per dag. | För att förbättra ditt uttal, öva tio minuter om dagen.
 """,
         "grammar": {
             "de": G(("Participles as adjectives", "اسم الفاعل واسم المفعول كصفات"),
@@ -793,11 +1116,80 @@ confirmation | n | confirmation | تأكيد | die Bestätigung, Bestätigungen 
 polite_closing | n | closing formula | صيغة ختام | die Grußformel, Grußformeln | de slotformule | avslutningsfrasen
 deadline_apply | n | application deadline | آخر موعد للتقديم | die Bewerbungsfrist | de aanmeldingstermijn | ansökningstiden
 requirement_entry | n | entry requirement | شرط قبول | die Zulassungsvoraussetzung | de toelatingseis | behörighetskravet
+assertion | n | claim | ادعاء | die Behauptung, Behauptungen | de bewering, beweringen | påståendet
+certainty | n | certainty | يقين | die Gewissheit | de zekerheid | vissheten
+aspect | n | aspect | جانب | der Aspekt, Aspekte | het aspect, aspecten | aspekten
+perspective | n | perspective | منظور | die Perspektive, Perspektiven | het perspectief, perspectieven | perspektivet
+tendency | n | tendency | اتجاه | die Tendenz, Tendenzen | de tendens, tendensen | tendensen
+comparison | n | comparison | مقارنة | der Vergleich, Vergleiche | de vergelijking, vergelijkingen | jämförelsen
+contrast_b1 | n | contrast | تضاد | der Gegensatz, Gegensätze | de tegenstelling, tegenstellingen | motsatsen
+exception | n | exception | استثناء | die Ausnahme, Ausnahmen | de uitzondering, uitzonderingen | undantaget
+requirement | n | requirement | متطلب | die Anforderung, Anforderungen | de eis, eisen | kravet
+priority | n | priority | أولوية | die Priorität, Prioritäten | de prioriteit, prioriteiten | prioriteringen
+intention | n | intention | نية | die Absicht, Absichten | de bedoeling, bedoelingen | avsikten
+doubt_v | v | to doubt | يشك | bezweifeln | betwijfelen | tvivla
+consider | v | to consider | يعتبر | betrachten | beschouwen | betrakta
+reasoning | n | reasoning | استدلال | die Beweisführung, Beweisführungen | de redenering, redeneringen | resonemanget
+judgement | n | judgement | حكم | das Urteil, Urteile | het oordeel, oordelen | omdömet
+viewpoint | n | viewpoint | وجهة نظر | der Standpunkt, Standpunkte | het standpunt, standpunten | ståndpunkten
+basis | n | basis | أساس | die Grundlage, Grundlagen | de basis | grunden
+proposal | n | proposal | اقتراح | der Vorschlag, Vorschläge | het voorstel, voorstellen | förslaget
+justification | n | justification | تبرير | die Begründung, Begründungen | de onderbouwing, onderbouwingen | motiveringen
+reaction | n | reaction | رد فعل | die Reaktion, Reaktionen | de reactie, reacties | reaktionen
+tendency_arg | n | argumentation | صياغة الحجة | die Argumentation, Argumentationen | de argumentatie | argumentationen
+doubt_n2 | n | hesitation | تردد | das Zögern | de aarzeling | tvekan
+certainty_n2 | n | probability | احتمال | die Wahrscheinlichkeit, Wahrscheinlichkeiten | de waarschijnlijkheid | sannolikheten
+assess_v | v | to assess | يقدر | einschätzen | beoordelen | bedöma
+evaluate_v | v | to evaluate | يقيم | bewerten | evalueren | utvärdera
+estimate_v | v | to estimate | يخمن | schätzen | schatten | uppskatta
+determine_v | v | to determine | يحدد | bestimmen | bepalen | fastställa
+distinguish_v | v | to distinguish | يميز | unterscheiden | onderscheiden | skilja
+identify_v | v | to identify | يتعرف على | erkennen | identificeren | identifiera
+interpret_v | v | to interpret | يفسر | deuten | interpreteren | tolka
+obtain_v | v | to obtain | يحصل على | erlangen | verkrijgen | erhålla
+perceive_v | v | to perceive | يدرك | wahrnehmen | waarnemen | uppfatta
+require_v | v | to require | يستلزم | erfordern | vereisen | kräva
+reveal_v | v | to reveal | يكشف | aufdecken | onthullen | avslöja
+specify_v | v | to specify | يحدد بدقة | genau angeben | specificeren | precisera
+verify_v | v | to verify | يتحقق | überprüfen | verifiëren | verifiera
+imply_v | v | to imply | يستلزم معنى | andeuten | impliceren | antyda
+attribute_v | v | to attribute | ينسب | zuschreiben | toeschrijven | tillskriva
+respond_v | v | to respond | يستجيب | reagieren | reageren | svara
+appropriate | adj | appropriate | مناسب | angemessen | passend | lämplig
+adequate | adj | adequate | كافٍ | ausreichend | toereikend | tillräcklig
+complex_adj | adj | complex | معقد | komplex | complex | komplex
+distinct | adj | distinct | متميز | deutlich | duidelijk | tydlig
+evident | adj | evident | بديهي | ersichtlich | blijkbaar | uppenbar
+essential | adj | essential | أساسي | wesentlich | essentieel | väsentlig
+frequent | adj | frequent | متكرر | häufig | frequent | frekvent
+diverse | adj | diverse | متنوع | vielfältig | divers | varierad
+minor | adj | minor | بسيط | geringfügig | gering | mindre
+moderate | adj | moderate | معتدل | mäßig | gematigd | måttlig
+mutual | adj | mutual | متبادل | gegenseitig | wederzijds | ömsesidig
+potential_adj | adj | potential | محتمل | potenziell | potentieel | potentiell
+precise | adj | precise | دقيق | präzise | precies | precis
+typical | adj | typical | نمطي | typisch | typisch | typisk
+vague | adj | vague | غامض | vage | vaag | vag
+widespread | adj | widespread | منتشر | weit verbreitet | wijdverbreid | utbredd
+intuition | n | intuition | حدس | die Intuition, Intuitionen | de intuïtie | intuitionen
+ambiguity | n | ambiguity | غموض | die Mehrdeutigkeit, Mehrdeutigkeiten | de dubbelzinnigheid | tvetydigheten
+consistency | n | consistency | اتساق | die Konsequenz, Konsequenzen | de consistentie | konsekvensen
+coherence | n | coherence | ترابط | die Kohärenz | de samenhang | sammanhanget
+validity | n | validity | صلاحية | die Gültigkeit | de geldigheid | giltigheten
+logic | n | logic | منطق | die Logik | de logica | logiken
 """,
         "sentences": """
 I like both football and tennis. | بحب الكورة والتنس الاتنين. | Ich mag sowohl Fußball als auch Tennis. | Ik hou zowel van voetbal als van tennis. | Jag gillar både fotboll och tennis.
 Our team neither won nor lost. | فريقنا لا كسب ولا خسر. | Unsere Mannschaft hat weder gewonnen noch verloren. | Ons team heeft noch gewonnen noch verloren. | Vårt lag varken vann eller förlorade.
 Either we train today or tomorrow. | يا نتمرن النهاردة يا بكرة. | Entweder trainieren wir heute oder morgen. | Óf we trainen vandaag, óf morgen. | Antingen tränar vi i dag eller i morgon.
+We can assume that the figures are correct. | نقدر نفترض إن الأرقام صح. | Wir können annehmen, dass die Zahlen stimmen. | We kunnen aannemen dat de cijfers kloppen. | Vi kan anta att siffrorna stämmer.
+The report assesses the environmental impact of the project. | التقرير بيقيم الأثر البيئي للمشروع. | Der Bericht bewertet die Umweltbelastung des Projekts. | Het rapport beoordeelt de milieubelasting van het project. | Rapporten bedömer projektets miljöpåverkan.
+It is difficult to distinguish between the two definitions. | صعب تفرق بين التعريفين. | Es ist schwierig, zwischen den beiden Definitionen zu unterscheiden. | Het is moeilijk om onderscheid te maken tussen de twee definities. | Det är svårt att skilja mellan de två definitionerna.
+Please specify the exact date in your proposal. | حدد التاريخ بالظبط في اقتراحك. | Bitte gib das genaue Datum in deinem Vorschlag an. | Geef de exacte datum in je voorstel. | Ange det exakta datumet i ditt förslag.
+The results reveal a clear trend. | النتايج بتكشف اتجاه واضح. | Die Ergebnisse zeigen einen klaren Trend. | De resultaten onthullen een duidelijke trend. | Resultaten visar en tydlig trend.
+There is no evidence for this claim, so we cannot verify it. | مفيش دليل على الادعاء ده، فمش نقدر نتحققه. | Für diese Behauptung gibt es keine Belege, deshalb können wir sie nicht überprüfen. | Er is geen bewijs voor deze bewering, dus we kunnen die niet verifiëren. | Det finns inga bevis för påståendet, så vi kan inte verifiera det.
+A precise answer requires a complex calculation. | الإجابة الدقيقة محتاجة حساب معقد. | Eine präzise Antwort erfordert eine komplexe Berechnung. | Een precies antwoord vereist een complexe berekening. | Ett exakt svar kräver en komplex beräkning.
+Mutual respect is essential for a good discussion. | الاحترام المتبادل أساسي لمناقشة كويسة. | Gegenseitiger Respekt ist wesentlich für eine gute Diskussion. | Wederzijds respect is essentieel voor een goede discussie. | Ömsesidig respekt är väsentligt för en bra diskussion.
 """,
         "grammar": {
             "de": G(("Two-part conjunctions", "أدوات الربط المزدوجة"),
@@ -827,11 +1219,54 @@ get_used | v | to get used to | يتعوّد | sich gewöhnen an | wennen aan | 
 plan_v | v | to plan | يخطط | planen | plannen | planera
 visa | n | visa | فيزا | das Visum, Visa | het visum, visa | ett visum, visum
 probably | adv | probably | غالبًا، على الأرجح | wahrscheinlich | waarschijnlijk | förmodligen
+search_engine | n | search engine | محرك بحث | die Suchmaschine, Suchmaschinen | de zoekmachine, zoekmachines | sökmotorn
+automation | n | automation | أتمتة | die Automatisierung | de automatisering | automatiseringen
+digitalisation | n | digitalisation | رقمنة | die Digitalisierung | de digitalisering | digitaliseringen
+signal_b1 | n | signal | إشارة | das Signal, Signale | het signaal, signalen | signalen
+fibre | n | fibre | ألياف | die Glasfaser, Glasfasern | de glasvezel | fibern
+online_banking | n | online banking | بنك أونلاين | das Onlinebanking | het internetbankieren | nätbanken
+fraud | n | fraud | نصب | der Betrug | de fraude | bedrägeriet
+digital_skills | n | digital skills | مهارات رقمية | die Medienkompetenz | de digitale vaardigheid | digital kompetens
+distraction | n | distraction | تشتيت | die Ablenkung, Ablenkungen | de afleiding, afleidingen | distraktionen
+efficiency | n | efficiency | كفاءة | die Effizienz | de efficiëntie | effektiviteten
+outdated | adj | outdated | قديم | veraltet | verouderd | föråldrad
+vulnerability | n | vulnerability | ثغرة أمنية | die Sicherheitslücke, Sicherheitslücken | het lek, lekken | säkerhetshålet
+setting_n | n | setting | إعداد | die Einstellung, Einstellungen | de instelling, instellingen | inställningen
+interface | n | interface | واجهة | die Benutzeroberfläche, Benutzeroberflächen | de gebruikersinterface | gränssnittet
+reach_n | n | coverage | تغطية | die Abdeckung | de dekking | täckningen
+consent | n | consent | موافقة | die Einwilligung, Einwilligungen | de toestemming | samtycket
+server | n | server | سيرفر | der Server, Server | de server, servers | servern
+database | n | database | قاعدة بيانات | die Datenbank, Datenbanken | de database, databases | databasen
+encryption | n | encryption | تشفير | die Verschlüsselung | de versleuteling | krypteringen
+sensor | n | sensor | مستشعر | der Sensor, Sensoren | de sensor, sensoren | sensorn
+satellite | n | satellite | قمر صناعي | der Satellit, Satelliten | de satelliet, satellieten | satelliten
+bandwidth | n | bandwidth | سرعة الاتصال | die Bandbreite | de bandbreedte | bandbredden
+platform_digital | n | online platform | منصة إلكترونية | die Plattform, Plattformen | het platform, platforms | plattformen
+digital_footprint | n | digital footprint | أثر رقمي | der digitale Fußabdruck | de digitale voetafdruk | det digitala fotavtrycket
+automation_risk | n | job loss | فقدان وظائف | der Arbeitsplatzverlust, Arbeitsplatzverluste | het baanverlies | jobbförlusten
+innovation | n | innovation | ابتكار | die Innovation, Innovationen | de innovatie, innovaties | innovationen
+browser | n | browser | متصفح | der Browser, Browser | de browser, browsers | webbläsaren
+bookmark | n | bookmark | علامة مرجعية | das Lesezeichen, Lesezeichen | de bladwijzer, bladwijzers | bokmärket
+copyright | n | copyright | حقوق نشر | das Urheberrecht | het auteursrecht | upphovsrätten
+terms_conditions | n | terms and conditions | شروط الاستخدام | die Nutzungsbedingungen | de gebruiksvoorwaarden | användarvillkoren
+hashtag | n | hashtag | هاشتاج | der Hashtag, Hashtags | de hashtag, hashtags | hashtaggen
+meme | n | meme | ميم | das Meme, Memes | de meme, memes | memet
+viral | adj | viral | منتشر بسرعة | viral | viral | viral
+newsletter | n | newsletter | نشرة بريدية | der Newsletter, Newsletter | de nieuwsbrief, nieuwsbrieven | nyhetsbrevet
+forum_n | n | forum | منتدى | das Forum, Foren | het forum, forums | forumet
 """,
         "sentences": """
 Next year I will move to Sweden. | السنة الجاية هعزّل السويد. | Nächstes Jahr werde ich nach Schweden ziehen. | Volgend jaar ga ik naar Zweden verhuizen. | Nästa år ska jag flytta till Sverige.
 I will probably have homesickness. | غالبًا هيوحشني بلدي. | Ich werde wahrscheinlich Heimweh haben. | Ik zal waarschijnlijk heimwee hebben. | Jag kommer förmodligen att ha hemlängtan.
 You get used to a new culture. | الواحد بيتعوّد على ثقافة جديدة. | Man gewöhnt sich an eine neue Kultur. | Je went aan een nieuwe cultuur. | Man vänjer sig vid en ny kultur.
+My browser asks for the password every time I log in. | المتصفح بيطلب كلمة السر كل مرة أدخل. | Mein Browser fragt bei jeder Anmeldung nach dem Passwort. | Mijn browser vraagt bij elke inlog naar het wachtwoord. | Min webbläsare frågar efter lösenordet varje gång jag loggar in.
+The data is stored on a server and backed up every night. | البيانات محفوظة على سيرفر وبتتعمل نسخة احتياطية كل ليلة. | Die Daten liegen auf einem Server und werden jede Nacht gesichert. | De gegevens staan op een server en worden elke nacht geback-upt. | Uppgifterna ligger på en server och säkerhetskopieras varje natt.
+Encryption protects your data when you pay online. | التشفير بيحمي بياناتك لما تدفع أونلاين. | Die Verschlüsselung schützt deine Daten, wenn du online bezahlst. | De versleuteling beschermt je gegevens als je online betaalt. | Krypteringen skyddar dina uppgifter när du betalar online.
+The app sends a notification when the update is ready. | التطبيق بيبعت إشعار لما التحديث يبقى جاهز. | Die App schickt eine Benachrichtigung, wenn die Aktualisierung fertig ist. | De app stuurt een melding wanneer de update klaar is. | Appen skickar en avisering när uppdateringen är klar.
+Check the privacy settings in the settings menu. | بص على إعدادات الخصوصية في قائمة الإعدادات. | Prüfe die Privatsphäre in den Einstellungen. | Controleer de privacy in de instellingen. | Kontrollera integriteten i inställningarna.
+The platform stores a copy of every message in its database. | المنصة بتحفظ نسخة من كل رسالة في قاعدة البيانات. | Die Plattform speichert eine Kopie jeder Nachricht in ihrer Datenbank. | Het platform bewaart een kopie van elk bericht in zijn database. | Plattformen sparar en kopia av varje meddelande i sin databas.
+A hacker tried to get access to my account. | هاكر حاول يوصل لحسابي. | Ein Hacker versuchte, Zugang zu meinem Konto zu bekommen. | Een hacker probeerde toegang tot mijn account te krijgen. | En hacker försökte få åtkomst till mitt konto.
+Digital skills are part of media literacy. | المهارات الرقمية جزء من الوعي الإعلامي. | Medienkompetenz gehört zu den digitalen Fähigkeiten. | Digitale vaardigheid hoort bij mediageletterdheid. | Digital kompetens hör till mediekunnigheten.
 """,
         "grammar": {
             "de": G(("The future with werden", "المستقبل بـ werden"),
@@ -864,11 +1299,53 @@ confirm | v | to confirm | يأكّد | bestätigen | bevestigen | bekräfta
 cancel | v | to cancel | يلغي | absagen | afzeggen | ställa in
 registration | n | registration | تسجيل | die Anmeldung, Anmeldungen | de aanmelding, aanmeldingen | en anmälan, anmälningar
 grateful | adj | grateful | ممتن | dankbar | dankbaar | tacksam
+cancellation | n | cancellation | إلغاء | die Stornierung, Stornierungen | de annulering, annuleringen | avbokningen
+guided_tour | n | guided tour | جولة بمرشد | die Führung, Führungen | de rondleiding, rondleidingen | rundturen
+festival_b1 | n | festival | مهرجان | das Festival, Festivals | het festival, festivals | festivalen
+domestic | adj | domestic | داخلي | inländisch | binnenlands | inhemsk
+refund_ticket | n | refund | استرداد | die Erstattung, Erstattungen | de terugbetaling, terugbetalingen | återbetalningen
+explore | v | to explore | يستكشف | erkunden | verkennen | utforska
+pack_v | v | to pack | يحزم | packen | inpakken | packa
+delay_v | v | to delay | يؤجل | verschieben | uitstellen | skjuta upp
+adapt | v | to adapt | يتأقلم | sich anpassen | zich aanpassen | anpassa sig
+multilingual | adj | multilingual | متعدد اللغات | mehrsprachig | meertalig | flerspråkig
+ticket_machine | n | ticket machine | ماكينة تذاكر | der Fahrkartenautomat, Fahrkartenautomaten | de kaartautomaat | biljettautomaten
+accommodation2 | n | guesthouse | بيت ضيافة | die Pension, Pensionen | het pension, pensions | pensionatet
+booking_ref | n | booking reference | رقم الحجز | die Buchungsnummer, Buchungsnummern | het boekingsnummer | bokningsnumret
+insurance_travel | n | cancellation insurance | تأمين إلغاء | die Reiserücktrittsversicherung | de annuleringsverzekering | avbeställningsskyddet
+scenery | n | scenery | منظر طبيعي | die Landschaft, Landschaften | het landschap, landschappen | landskapet
+tradition2 | n | folk festival | مهرجان شعبي | das Volksfest, Volksfeste | het volksfeest, volksfeesten | folkfesten
+encounter | n | encounter | لقاء | die Begegnung, Begegnungen | de ontmoeting, ontmoetingen | mötet
+layover | n | layover | توقف بين رحلتين | der Zwischenstopp, Zwischenstopps | de tussenstop, tussenstops | mellanlandningen
+jet_lag | n | jet lag | إجهاد السفر | der Jetlag | de jetlag | jetlag
+duty_free | n | duty-free shop | سوق حرة | der Duty-free-Shop, Duty-free-Shops | de taxfreewinkel | taxfreebutiken
+homestay | n | host family | أسرة مضيفة | die Gastfamilie, Gastfamilien | het gastgezin, gastgezinnen | värdfamiljen
+cultural_exchange | n | cultural exchange | تبادل ثقافي | der Kulturaustausch | de culturele uitwisseling | kulturutbytet
+souvenir_shop | n | gift shop | محل هدايا | der Souvenirladen, Souvenirläden | de souvenirwinkel | souvenirbutiken
+time_zone | n | time zone | منطقة زمنية | die Zeitzone, Zeitzonen | de tijdzone, tijdzones | tidszonen
+peak_season | n | peak season | موسم الذروة | die Hochsaison | het hoogseizoen | högsäsongen
+off_season | n | off season | موسم هادي | die Nebensaison | het laagseizoen | lågsäsongen
+itinerary_plan | n | travel plan | خطة سفر | die Reiseplanung | de reisplanning | reseplaneringen
+stopover | n | stopover | توقف | der Aufenthalt, Aufenthalte | de tussenlanding, tussenlandingen | uppehållet
+transfer_desk | n | transfer desk | مكتب تحويل | der Transferschalter, Transferschalter | de balie voor overstappen | transferdisken
+boarding | n | boarding | صعود الطائرة | das Boarding | het boarden | boardningen
+city_tour | n | city tour | جولة في المدينة | die Stadtrundfahrt, Stadtrundfahrten | de stadsrondrit, stadsrondritten | stadsrundturen
+hiking_trail | n | hiking trail | ممر مشي | der Wanderweg, Wanderwege | het wandelpad, wandelpaden | vandringsleden
+mountain_range | n | mountain range | سلسلة جبال | das Gebirge, Gebirge | het gebergte, gebergten | bergskedjan
+backpacker | n | backpacker | رحالة | der Rucksacktourist, Rucksacktouristen | de backpacker, backpackers | ryggsäcksresenären
 """,
         "sentences": """
 I would be grateful for a quick reply. | أكون ممتن لو رديتوا بسرعة. | Für eine schnelle Antwort wäre ich Ihnen dankbar. | Ik zou u dankbaar zijn voor een snel antwoord. | Jag vore tacksam för ett snabbt svar.
 Please find my CV attached. | مرفق السي في بتاعي. | Im Anhang finden Sie meinen Lebenslauf. | Bijgevoegd vindt u mijn cv. | Bifogat finns mitt cv.
 I would like to confirm my registration. | حابب أأكد تسجيلي. | Ich möchte meine Anmeldung bestätigen. | Ik wil graag mijn aanmelding bevestigen. | Jag vill bekräfta min anmälan.
+We had a three-hour layover in Istanbul. | كان عندنا توقف تلات ساعات في إسطنبول. | Wir hatten einen dreistündigen Zwischenstopp in Istanbul. | We hadden een tussenstop van drie uur in Istanbul. | Vi hade ett tre timmar långt mellanlandning i Istanbul.
+Jet lag made me tired for two days. | إجهاد السفر خلاني تعبان يومين. | Der Jetlag machte mich zwei Tage lang müde. | De jetlag maakte me twee dagen moe. | Jetlaggen gjorde mig trött i två dagar.
+The duty-free shop is next to the gate. | السوق الحرة جنب البوابة. | Der Duty-free-Shop ist neben dem Gate. | De taxfreewinkel is naast de gate. | Taxfreebutiken ligger bredvid gaten.
+We booked a guided tour and an excursion to the coast. | حجزنا جولة بمرشد ورحلة للساحل. | Wir buchten eine Führung und einen Ausflug an die Küste. | We boekten een rondleiding en een uitstapje naar de kust. | Vi bokade en rundtur och en utflykt till kusten.
+The guidebook recommends a hiking trail along the mountain range. | الدليل السياحي بينصح بممر مشي على سلسلة الجبال. | Der Reiseführer empfiehlt einen Wanderweg entlang des Gebirges. | De reisgids raadt een wandelpad langs het gebergte aan. | Reseguiden rekommenderar en vandringsled längs bergskedjan.
+In peak season the seaside is full of backpackers. | في موسم الذروة الساحل مليان رحالة. | In der Hochsaison ist die Küste voller Rucksacktouristen. | In het hoogseizoen staat de kust vol backpackers. | Under högsäsongen är havskusten full av ryggsäcksresenärer.
+The time zone changed by two hours during the flight. | المنطقة الزمنية اتغيرت ساعتين في الرحلة. | Die Zeitzone änderte sich während des Flugs um zwei Stunden. | De tijdzone veranderde twee uur tijdens de vlucht. | Tidszonen ändrades två timmar under flyget.
+Our host family cooked a local dish for us. | الأسرة المضيفة طبختلنا أكلة بلدية. | Unsere Gastfamilie kochte ein lokales Gericht für uns. | Ons gastgezin kookte een lokaal gerecht voor ons. | Vår värdfamilj lagade en lokal rätt åt oss.
 """,
         "grammar": {
             "de": G(("Formal register and nominal style", "الأسلوب الرسمي والأسلوب الاسمي"),
