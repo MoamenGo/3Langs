@@ -19,7 +19,7 @@ def G(title, text, exercises, table=None):
 
 
 UNITS = [
-    {
+{
         "key": "u01",
         "write_en": "where you were born, where you grew up and what you did",
         "write_ar": "اتولدت فين واتربيت فين وعملت إيه",
@@ -229,7 +229,7 @@ My wish is a quiet life near my family. | أمنيتي حياة هادية قر�
             },
         },
     },
-    {
+{
         "key": "u02",
         "write_en": "your best friend and how you met",
         "write_ar": "أقرب صاحب ليك وإزاي اتعرفتوا",
@@ -377,118 +377,8 @@ The phone call was short; she promised to text me later. | المكالمة كا
             },
         },
     },
-    {
+{
         "key": "u03",
-        "write_en": "what you are wearing today and your favourite clothes",
-        "write_ar": "لابس إيه النهاردة وإيه هدومك المفضلة",
-        "words": """
-clothes | n | clothes | هدوم | die Kleidung | de kleding | kläder
-shoe | n | shoe | جزمة | der Schuh, Schuhe | de schoen, schoenen | en sko, skor
-colour | n | colour | لون | die Farbe, Farben | de kleur, kleuren | en färg, färger
-red | adj | red | أحمر | rot | rood | röd
-blue | adj | blue | أزرق | blau | blauw | blå
-black | adj | black | أسود | schwarz | zwart | svart
-blouse | n | blouse | بلوزة | die Bluse, Blusen | de blouse, blouses | en blus, blusar
-sweater | n | sweater | بلوفر | der Pullover, Pullover | de trui, truien | en tröja, tröjor
-jacket | n | jacket | جاكيت | die Jacke, Jacken | het jasje, jasjes | en jacka, jackor
-coat | n | coat | بالطو | der Mantel, Mäntel | de jas, jassen | en rock, rockar
-trousers | n | trousers | بنطلون | die Hose, Hosen | de broek, broeken | en byxa, byxor
-jeans | n | jeans | جينز | die Jeans, Jeans | de spijkerbroek, spijkerbroeken | en jeans, jeans
-skirt | n | skirt | جيبة | der Rock, Röcke | de rok, rokken | en kjol, kjolar
-dress | n | dress | فستان | das Kleid, Kleider | de jurk, jurken | en klänning, klänningar
-suit | n | suit | بدلة | der Anzug, Anzüge | het pak, pakken | en kostym, kostymer
-tie | n | tie | كرافة | die Krawatte, Krawatten | de stropdas, stropdassen | en slips, slipsar
-scarf | n | scarf | سكارف | der Schal, Schals | de sjaal, sjaals | en halsduk, halsdukar
-gloves | n | gloves | جوانتي | die Handschuhe | de handschoenen | en handske, handskar 
-hat | n | hat | قبعة | der Hut, Hüte | de hoed, hoeden | en hatt, hattar
-cap | n | cap | كاب | die Mütze, Mützen | de pet, petten | en keps, kepsar
-boots | n | boots | بوت | die Stiefel | de laarzen | en stövel, stövlar 
-shoes | n | shoes | جزمة | die Schuhe | de schoenen | en sko, skor 
-socks | n | socks | شراب | die Socken | de sokken | en strumpa, strumpor 
-belt | n | belt | حزام | der Gürtel, Gürtel | de riem, riemen | en bälte, bälten
-bag | n | bag | شنطة | die Tasche, Taschen | de tas, tassen | en väska, väskor
-wallet | n | wallet | محفظة | die Geldbörse, Geldbörsen | de portemonnee, portemonnees | en plånbok, plånböcker
-watch | n | watch | ساعة يد | die Armbanduhr, Armbanduhren | het horloge, horloges | en klocka, klockor
-ring | n | ring | خاتم | der Ring, Ringe | de ring, ringen | en ring, ringar
-earring | n | earring | حلق | der Ohrring, Ohrringe | de oorbel, oorbellen | en örhänge, örhängen
-necklace | n | necklace | عقد | die Halskette, Halsketten | de ketting, kettingen | en halsband, halsband
-glasses | n | glasses | نضارة | die Brille, Brillen | de bril, brillen | en glasögon, glasögon
-sunglasses | n | sunglasses | نضارة شمس | die Sonnenbrille, Sonnenbrillen | de zonnebril, zonnebrillen | en solglasögon, solglasögon
-size | n | size | مقاس | die Größe, Größen | de maat, maten | en storlek, storlekar
-fitting_room | n | fitting room | غرفة القياس | die Umkleidekabine, Umkleidekabinen | de paskamer, paskamers | en provhytt, provhytter
-try_on | v | to try on | يقيس | anprobieren | passen | prova
-wear | v | to wear | يلبس | tragen | dragen | ha på sig
-put_on | v | to put on | يلبس (حاجة) | anziehen | aantrekken | ta på sig
-take_off | v | to take off | يقلع | ausziehen | uittrekken | ta av sig
-fit_v | v | to fit | على مقاسه | passen | passen | passa
-match_v | v | to match | يمشي مع | passen zu | bijpassen | passa ihop
-fashion | n | fashion | موضة | die Mode | de mode | mode, mode
-style | n | style | ستايل | der Stil, Stile | de stijl, stijlen | en stil, stilar
-trendy | adj | trendy | مودرن | modisch | modieus | modern
-old_fashioned | adj | old-fashioned | قديم | altmodisch | ouderwets | gammaldags
-pattern | n | pattern | نقشة | das Muster, Muster | het patroon, patronen | ett mönster, mönster
-striped | adj | striped | مقلّم | gestreift | gestreept | randig
-plain | adj | plain (no pattern) | سادة | einfarbig | effen | enfärgad
-tight | adj | tight | ضيق | eng | strak | trång
-loose | adj | loose | واسع | weit | los | vid
-comfortable | adj | comfortable | مريح | bequem | comfortabel | bekväm
-cotton | n | cotton | قطن | die Baumwolle | het katoen | bomull, bomull
-wool | n | wool | صوف | die Wolle | de wol | ull, ull
-leather | n | leather | جلد | das Leder | het leer | läder, läder
-second_hand | adj | second-hand | مستعمل | gebraucht | tweedehands | begagnad
-sale | n | sale | تخفيضات | der Schlussverkauf, Schlussverkäufe | de uitverkoop, uitverkopen | en rea, reor
-discount | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | en rabatt, rabatter
-refund | n | refund | استرجاع فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
-shop_assistant | n | shop assistant | البياع | der Verkäufer, Verkäufer | de verkoper, verkopers | en expedit, expediter
-wardrobe | n | wardrobe | دولاب هدوم | der Kleiderschrank, Kleiderschränke | de kledingkast, kledingkasten | en garderob, garderober
-mirror | n | mirror | مراية | der Spiegel, Spiegel | de spiegel, spiegels | en spegel, speglar
-haircut | n | haircut | قصة شعر | der Haarschnitt, Haarschnitte | het kapsel, kapsels | en klippning, klippningar 
-beard | n | beard | دقن | der Bart, Bärte | de baard, baarden | ett skägg, skägg
-curly | adj | curly | مجعد | lockig | krullend | lockig
-bald | adj | bald | أصلع | kahl | kaal | flintskallig
-slim | adj | slim | رفيع | schlank | slank | smal
-""",
-        "sentences": """
-I am wearing a blue jacket. | لابس جاكيت أزرق. | Ich trage eine blaue Jacke. | Ik draag een blauwe jas. | Jag har på mig en blå jacka.
-Can I try on the black trousers? | ممكن أقيس البنطلون الأسود؟ | Kann ich die schwarze Hose anprobieren? | Mag ik de zwarte broek passen? | Kan jag prova de svarta byxorna?
-Which size do you need? | محتاج مقاس كام؟ | Welche Größe brauchen Sie? | Welke maat heeft u nodig? | Vilken storlek behöver ni?
-This red dress is very nice. | الفستان الأحمر ده حلو جدًا. | Dieses rote Kleid ist sehr schön. | Deze rode jurk is heel mooi. | Den här röda klänningen är mycket fin.
-I am trying on the blue jacket in the fitting room. | بجرب الجاكيت الأزرق في غرفة القياس. | Ich probiere die blaue Jacke in der Umkleidekabine an. | Ik pas het blauwe jasje in de paskamer. | Jag provar den blå jackan i provhytten.
-The trousers are too tight; do you have them in a bigger size? | البنطلون ضيق أوي؛ عندكم مقاس أكبر؟ | Die Hose ist zu eng; haben Sie sie in einer größeren Größe? | De broek is te strak; hebt u hem in een grotere maat? | Byxorna är för trånga, har ni dem i en större storlek?
-This sweater is comfortable and it matches my shoes. | البلوفر ده مريح ويمشي مع جزمتي. | Dieser Pullover ist bequem und passt zu meinen Schuhen. | Deze trui is comfortabel en past bij mijn schoenen. | Den här tröjan är bekväm och passar ihop med mina skor.
-She wears a scarf, gloves and a hat in winter. | بتلبس سكارف وجوانتي وقبعة في الشتا. | Sie trägt im Winter einen Schal, Handschuhe und einen Hut. | Ze draagt in de winter een sjaal, handschoenen en een hoed. | Hon har halsduk, handskar och en hatt på vintern. 
-I would like to exchange this shirt, here is the receipt. | عايز أستبدل القميص ده، ودي الفاتورة. | Ich möchte dieses Hemd umtauschen, hier ist der Kassenzettel. | Ik wil dit overhemd omruilen, hier is de bon. | Jag vill byta den här skjortan, här är kvittot.
-The wool coat is in the sale with a big discount. | البالطو الصوف في التخفيضات بخصم كبير. | Der Wollmantel ist im Schlussverkauf mit großem Rabatt. | De wollen jas is in de uitverkoop met veel korting. | Yllekappan är på rea med stor rabatt.
-He is bald and has a beard, so he looks older. | هو أصلع وعنده دقن، فشكله أكبر. | Er ist kahl und hat einen Bart, deshalb sieht er älter aus. | Hij is kaal en heeft een baard, dus hij ziet er ouder uit. | Han är flintskallig och har skägg, så han ser äldre ut.
-I like plain clothes, but my sister likes striped patterns. | أنا بحب الهدوم السادة، بس أختي بتحب النقشات المقلّمة. | Ich mag einfarbige Kleidung, aber meine Schwester mag gestreifte Muster. | Ik houd van effen kleding, maar mijn zus houdt van gestreepte patronen. | Jag gillar enfärgade kläder men min syster gillar randiga mönster.
-Second-hand clothes are cheaper, but they do not always fit. | الهدوم المستعملة أرخص، بس مش دايمًا على المقاس. | Gebrauchte Kleidung ist billiger, aber sie passt nicht immer. | Tweedehandskleding is goedkoper, maar het past niet altijd. | Begagnade kläder är billigare men de passar inte alltid.
-The shop assistant showed me a leather bag and a necklace. | البياع وراني شنطة جلد وعقد. | Der Verkäufer hat mir eine Ledertasche und eine Halskette gezeigt. | De verkoper liet me een leren tas en een ketting zien. | Expediten visade mig en läderväska och ett halsband.
-My wardrobe is full, so I put the old shoes in a bag. | الدولاب مليان، فبحط الجزم القديمة في شنطة. | Mein Kleiderschrank ist voll, deshalb lege ich die alten Schuhe in eine Tasche. | Mijn kledingkast is vol, dus ik doe de oude schoenen in een tas. | Min garderob är full, så jag lägger de gamla skorna i en väska.
-She looked in the mirror and took off her sunglasses. | بصّت في المراية وقلعت النضارة الشمس. | Sie hat in den Spiegel geschaut und die Sonnenbrille abgenommen. | Ze keek in de spiegel en zette haar zonnebril af. | Hon tittade i spegeln och tog av sig solglasögonen.
-That suit is old-fashioned, but the style suits you. | البدلة دي قديمة، بس الستايل جايب معاك. | Der Anzug ist altmodisch, aber der Stil steht dir. | Dat pak is ouderwets, maar de stijl staat je goed. | Den kostymen är gammaldags men stilen passar dig.
-""",
-        "grammar": {
-            "de": G(("Adjective endings and welch-, dies-", "نهايات الصفات وwelch- وdies-"),
-                    ("Before a noun, an adjective takes an ending. After der/die/das (and dies-, welch-): -e in the nominative singular, -en almost everywhere else: der rote Schuh, die blaue Jacke, das rote Kleid, den roten Schuh.\n\nAfter ein/kein/mein the adjective shows the gender itself: ein roter Schuh, eine blaue Jacke, ein rotes Kleid, einen roten Schuh.\n\ndieser/diese/dieses = this; welcher/welche/welches = which.",
-                     "الصفة قبل الاسم بتاخد نهاية. بعد der/die/das (وdies- وwelch-): ‎-e في الفاعل المفرد، و‎-en تقريبًا في أي حتة تانية: der rote Schuh، die blaue Jacke، das rote Kleid، den roten Schuh.\n\nبعد ein/kein/mein الصفة هي اللي بتوضح الجنس: ein roter Schuh، eine blaue Jacke، ein rotes Kleid، einen roten Schuh.\n\ndieser/diese/dieses = ده/دي؛ welcher/welche/welches = أنهي."),
-                    [("Ich trage eine ___ Jacke. (blau)", "blaue", "blau"), ("Das ist ein ___ Kleid. (rot)", "rotes", "rot"),
-                     ("Ich kaufe den ___ Schuh. (schwarz)", "schwarzen", "schwarz"), ("___ Größe brauchen Sie?", "Welche", "welch-")],
-                    [["", "masc.", "fem.", "neut."], ["der + adj (nom.)", "der rote", "die rote", "das rote"], ["ein + adj (nom.)", "ein roter", "eine rote", "ein rotes"], ["accusative", "den/einen roten", "die/eine rote", "das rote / ein rotes"]]),
-            "nl": G(("Adjective -e and deze, die, welke", "الـ ‎-e في الصفات وdeze وdie وwelke"),
-                    ("Dutch adjective rule is short: add -e before a noun, except with a singular het-word after een, geen or no article: een blauwe jas, de zwarte broek, but een rood kostuum, een mooi huis.\n\nSpelling: rood → rode, blauw → blauwe, zwart → zwarte.\n\nthis/these: deze (de-words and plurals), dit (het-words). that: die / dat. which: welke (welk with a het-word).",
-                     "قاعدة الصفة في الهولندي قصيرة: زوّد ‎-e قبل الاسم، إلا مع كلمة het مفرد بعد een أو geen أو من غير أداة: een blauwe jas، de zwarte broek، بس een rood kostuum، een mooi huis.\n\nالإملا: rood ← rode، blauw ← blauwe، zwart ← zwarte.\n\nده/دول: deze (لكلمات de والجمع)، dit (لكلمات het). داك: die / dat. أنهي: welke (welk مع كلمة het)."),
-                    [("Ik draag een ___ jas. (blauw)", "blauwe", "blauw"), ("___ jurk is heel mooi. (this)", "Deze", "deze / dit"),
-                     ("Een ___ huis. (mooi)", "mooi", "mooi"), ("___ maat heeft u nodig?", "Welke", "welk / welke")]),
-            "sv": {"title": ("Adjective agreement and den här", "مطابقة الصفة وden här"),
- "text": ("Adjectives agree with the noun: en röd jacka (en word), ett rött hus (ett word adds -t), röda skor (plural adds -a).\n\nWith the definite form you use den / det / de + adjective in -a + noun with ending: den röda klänningen, det röda huset, de svarta byxorna. This is called double definiteness.\n\nden här / det här / de här = this, these: den här jackan, det här huset.",
-          "الصفة بتمشي مع الاسم: en röd jacka (كلمة en)، ett rött hus (كلمة ett بتزود ‎-t)، röda skor (الجمع بيزود ‎-a).\n\nمع التعريف بنستخدم den / det / de + الصفة بـ ‎-a + الاسم بنهاية التعريف: den röda klänningen، det röda huset، de svarta byxorna. ده اسمه التعريف المزدوج.\n\nden här / det här / de här = ده، دي، دول: den här jackan، det här huset."),
- "exercises": [("Jag har på mig en ___ jacka. (blå)", "blå", "blå"), ("Kan jag prova de ___ byxorna? (svart)", "svarta", "svart"),
-               ("___ här klänningen är fin. (en klänning)", "Den", "den / det"), ("Det är ett ___ hus. (röd)", "rött", "röd")],
- "table": [["", "en word", "ett word", "plural / definite"], ["röd", "röd", "rött", "röda"], ["stor", "stor", "stort", "stora"], ["blå", "blå", "blått", "blå(a)"]]},
-        },
-    },
-    {
-        "key": "u04",
         "write_en": "your dream flat and where you would put the furniture",
         "write_ar": "شقة أحلامك وهتحط العفش فين",
         "words": """
@@ -658,7 +548,117 @@ The view from the top floor is beautiful, and there is a parking space. | الم
             },
         },
     },
-    {
+{
+        "key": "u04",
+        "write_en": "what you are wearing today and your favourite clothes",
+        "write_ar": "لابس إيه النهاردة وإيه هدومك المفضلة",
+        "words": """
+clothes | n | clothes | هدوم | die Kleidung | de kleding | kläder
+shoe | n | shoe | جزمة | der Schuh, Schuhe | de schoen, schoenen | en sko, skor
+colour | n | colour | لون | die Farbe, Farben | de kleur, kleuren | en färg, färger
+red | adj | red | أحمر | rot | rood | röd
+blue | adj | blue | أزرق | blau | blauw | blå
+black | adj | black | أسود | schwarz | zwart | svart
+blouse | n | blouse | بلوزة | die Bluse, Blusen | de blouse, blouses | en blus, blusar
+sweater | n | sweater | بلوفر | der Pullover, Pullover | de trui, truien | en tröja, tröjor
+jacket | n | jacket | جاكيت | die Jacke, Jacken | het jasje, jasjes | en jacka, jackor
+coat | n | coat | بالطو | der Mantel, Mäntel | de jas, jassen | en rock, rockar
+trousers | n | trousers | بنطلون | die Hose, Hosen | de broek, broeken | en byxa, byxor
+jeans | n | jeans | جينز | die Jeans, Jeans | de spijkerbroek, spijkerbroeken | en jeans, jeans
+skirt | n | skirt | جيبة | der Rock, Röcke | de rok, rokken | en kjol, kjolar
+dress | n | dress | فستان | das Kleid, Kleider | de jurk, jurken | en klänning, klänningar
+suit | n | suit | بدلة | der Anzug, Anzüge | het pak, pakken | en kostym, kostymer
+tie | n | tie | كرافة | die Krawatte, Krawatten | de stropdas, stropdassen | en slips, slipsar
+scarf | n | scarf | سكارف | der Schal, Schals | de sjaal, sjaals | en halsduk, halsdukar
+gloves | n | gloves | جوانتي | die Handschuhe | de handschoenen | en handske, handskar 
+hat | n | hat | قبعة | der Hut, Hüte | de hoed, hoeden | en hatt, hattar
+cap | n | cap | كاب | die Mütze, Mützen | de pet, petten | en keps, kepsar
+boots | n | boots | بوت | die Stiefel | de laarzen | en stövel, stövlar 
+shoes | n | shoes | جزمة | die Schuhe | de schoenen | en sko, skor 
+socks | n | socks | شراب | die Socken | de sokken | en strumpa, strumpor 
+belt | n | belt | حزام | der Gürtel, Gürtel | de riem, riemen | en bälte, bälten
+bag | n | bag | شنطة | die Tasche, Taschen | de tas, tassen | en väska, väskor
+wallet | n | wallet | محفظة | die Geldbörse, Geldbörsen | de portemonnee, portemonnees | en plånbok, plånböcker
+watch | n | watch | ساعة يد | die Armbanduhr, Armbanduhren | het horloge, horloges | en klocka, klockor
+ring | n | ring | خاتم | der Ring, Ringe | de ring, ringen | en ring, ringar
+earring | n | earring | حلق | der Ohrring, Ohrringe | de oorbel, oorbellen | en örhänge, örhängen
+necklace | n | necklace | عقد | die Halskette, Halsketten | de ketting, kettingen | en halsband, halsband
+glasses | n | glasses | نضارة | die Brille, Brillen | de bril, brillen | en glasögon, glasögon
+sunglasses | n | sunglasses | نضارة شمس | die Sonnenbrille, Sonnenbrillen | de zonnebril, zonnebrillen | en solglasögon, solglasögon
+size | n | size | مقاس | die Größe, Größen | de maat, maten | en storlek, storlekar
+fitting_room | n | fitting room | غرفة القياس | die Umkleidekabine, Umkleidekabinen | de paskamer, paskamers | en provhytt, provhytter
+try_on | v | to try on | يقيس | anprobieren | passen | prova
+wear | v | to wear | يلبس | tragen | dragen | ha på sig
+put_on | v | to put on | يلبس (حاجة) | anziehen | aantrekken | ta på sig
+take_off | v | to take off | يقلع | ausziehen | uittrekken | ta av sig
+fit_v | v | to fit | على مقاسه | passen | passen | passa
+match_v | v | to match | يمشي مع | passen zu | bijpassen | passa ihop
+fashion | n | fashion | موضة | die Mode | de mode | mode, mode
+style | n | style | ستايل | der Stil, Stile | de stijl, stijlen | en stil, stilar
+trendy | adj | trendy | مودرن | modisch | modieus | modern
+old_fashioned | adj | old-fashioned | قديم | altmodisch | ouderwets | gammaldags
+pattern | n | pattern | نقشة | das Muster, Muster | het patroon, patronen | ett mönster, mönster
+striped | adj | striped | مقلّم | gestreift | gestreept | randig
+plain | adj | plain (no pattern) | سادة | einfarbig | effen | enfärgad
+tight | adj | tight | ضيق | eng | strak | trång
+loose | adj | loose | واسع | weit | los | vid
+comfortable | adj | comfortable | مريح | bequem | comfortabel | bekväm
+cotton | n | cotton | قطن | die Baumwolle | het katoen | bomull, bomull
+wool | n | wool | صوف | die Wolle | de wol | ull, ull
+leather | n | leather | جلد | das Leder | het leer | läder, läder
+second_hand | adj | second-hand | مستعمل | gebraucht | tweedehands | begagnad
+sale | n | sale | تخفيضات | der Schlussverkauf, Schlussverkäufe | de uitverkoop, uitverkopen | en rea, reor
+discount | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | en rabatt, rabatter
+refund | n | refund | استرجاع فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
+shop_assistant | n | shop assistant | البياع | der Verkäufer, Verkäufer | de verkoper, verkopers | en expedit, expediter
+wardrobe | n | wardrobe | دولاب هدوم | der Kleiderschrank, Kleiderschränke | de kledingkast, kledingkasten | en garderob, garderober
+mirror | n | mirror | مراية | der Spiegel, Spiegel | de spiegel, spiegels | en spegel, speglar
+haircut | n | haircut | قصة شعر | der Haarschnitt, Haarschnitte | het kapsel, kapsels | en klippning, klippningar 
+beard | n | beard | دقن | der Bart, Bärte | de baard, baarden | ett skägg, skägg
+curly | adj | curly | مجعد | lockig | krullend | lockig
+bald | adj | bald | أصلع | kahl | kaal | flintskallig
+slim | adj | slim | رفيع | schlank | slank | smal
+""",
+        "sentences": """
+I am wearing a blue jacket. | لابس جاكيت أزرق. | Ich trage eine blaue Jacke. | Ik draag een blauwe jas. | Jag har på mig en blå jacka.
+Can I try on the black trousers? | ممكن أقيس البنطلون الأسود؟ | Kann ich die schwarze Hose anprobieren? | Mag ik de zwarte broek passen? | Kan jag prova de svarta byxorna?
+Which size do you need? | محتاج مقاس كام؟ | Welche Größe brauchen Sie? | Welke maat heeft u nodig? | Vilken storlek behöver ni?
+This red dress is very nice. | الفستان الأحمر ده حلو جدًا. | Dieses rote Kleid ist sehr schön. | Deze rode jurk is heel mooi. | Den här röda klänningen är mycket fin.
+I am trying on the blue jacket in the fitting room. | بجرب الجاكيت الأزرق في غرفة القياس. | Ich probiere die blaue Jacke in der Umkleidekabine an. | Ik pas het blauwe jasje in de paskamer. | Jag provar den blå jackan i provhytten.
+The trousers are too tight; do you have them in a bigger size? | البنطلون ضيق أوي؛ عندكم مقاس أكبر؟ | Die Hose ist zu eng; haben Sie sie in einer größeren Größe? | De broek is te strak; hebt u hem in een grotere maat? | Byxorna är för trånga, har ni dem i en större storlek?
+This sweater is comfortable and it matches my shoes. | البلوفر ده مريح ويمشي مع جزمتي. | Dieser Pullover ist bequem und passt zu meinen Schuhen. | Deze trui is comfortabel en past bij mijn schoenen. | Den här tröjan är bekväm och passar ihop med mina skor.
+She wears a scarf, gloves and a hat in winter. | بتلبس سكارف وجوانتي وقبعة في الشتا. | Sie trägt im Winter einen Schal, Handschuhe und einen Hut. | Ze draagt in de winter een sjaal, handschoenen en een hoed. | Hon har halsduk, handskar och en hatt på vintern. 
+I would like to exchange this shirt, here is the receipt. | عايز أستبدل القميص ده، ودي الفاتورة. | Ich möchte dieses Hemd umtauschen, hier ist der Kassenzettel. | Ik wil dit overhemd omruilen, hier is de bon. | Jag vill byta den här skjortan, här är kvittot.
+The wool coat is in the sale with a big discount. | البالطو الصوف في التخفيضات بخصم كبير. | Der Wollmantel ist im Schlussverkauf mit großem Rabatt. | De wollen jas is in de uitverkoop met veel korting. | Yllekappan är på rea med stor rabatt.
+He is bald and has a beard, so he looks older. | هو أصلع وعنده دقن، فشكله أكبر. | Er ist kahl und hat einen Bart, deshalb sieht er älter aus. | Hij is kaal en heeft een baard, dus hij ziet er ouder uit. | Han är flintskallig och har skägg, så han ser äldre ut.
+I like plain clothes, but my sister likes striped patterns. | أنا بحب الهدوم السادة، بس أختي بتحب النقشات المقلّمة. | Ich mag einfarbige Kleidung, aber meine Schwester mag gestreifte Muster. | Ik houd van effen kleding, maar mijn zus houdt van gestreepte patronen. | Jag gillar enfärgade kläder men min syster gillar randiga mönster.
+Second-hand clothes are cheaper, but they do not always fit. | الهدوم المستعملة أرخص، بس مش دايمًا على المقاس. | Gebrauchte Kleidung ist billiger, aber sie passt nicht immer. | Tweedehandskleding is goedkoper, maar het past niet altijd. | Begagnade kläder är billigare men de passar inte alltid.
+The shop assistant showed me a leather bag and a necklace. | البياع وراني شنطة جلد وعقد. | Der Verkäufer hat mir eine Ledertasche und eine Halskette gezeigt. | De verkoper liet me een leren tas en een ketting zien. | Expediten visade mig en läderväska och ett halsband.
+My wardrobe is full, so I put the old shoes in a bag. | الدولاب مليان، فبحط الجزم القديمة في شنطة. | Mein Kleiderschrank ist voll, deshalb lege ich die alten Schuhe in eine Tasche. | Mijn kledingkast is vol, dus ik doe de oude schoenen in een tas. | Min garderob är full, så jag lägger de gamla skorna i en väska.
+She looked in the mirror and took off her sunglasses. | بصّت في المراية وقلعت النضارة الشمس. | Sie hat in den Spiegel geschaut und die Sonnenbrille abgenommen. | Ze keek in de spiegel en zette haar zonnebril af. | Hon tittade i spegeln och tog av sig solglasögonen.
+That suit is old-fashioned, but the style suits you. | البدلة دي قديمة، بس الستايل جايب معاك. | Der Anzug ist altmodisch, aber der Stil steht dir. | Dat pak is ouderwets, maar de stijl staat je goed. | Den kostymen är gammaldags men stilen passar dig.
+""",
+        "grammar": {
+            "de": G(("Adjective endings and welch-, dies-", "نهايات الصفات وwelch- وdies-"),
+                    ("Before a noun, an adjective takes an ending. After der/die/das (and dies-, welch-): -e in the nominative singular, -en almost everywhere else: der rote Schuh, die blaue Jacke, das rote Kleid, den roten Schuh.\n\nAfter ein/kein/mein the adjective shows the gender itself: ein roter Schuh, eine blaue Jacke, ein rotes Kleid, einen roten Schuh.\n\ndieser/diese/dieses = this; welcher/welche/welches = which.",
+                     "الصفة قبل الاسم بتاخد نهاية. بعد der/die/das (وdies- وwelch-): ‎-e في الفاعل المفرد، و‎-en تقريبًا في أي حتة تانية: der rote Schuh، die blaue Jacke، das rote Kleid، den roten Schuh.\n\nبعد ein/kein/mein الصفة هي اللي بتوضح الجنس: ein roter Schuh، eine blaue Jacke، ein rotes Kleid، einen roten Schuh.\n\ndieser/diese/dieses = ده/دي؛ welcher/welche/welches = أنهي."),
+                    [("Ich trage eine ___ Jacke. (blau)", "blaue", "blau"), ("Das ist ein ___ Kleid. (rot)", "rotes", "rot"),
+                     ("Ich kaufe den ___ Schuh. (schwarz)", "schwarzen", "schwarz"), ("___ Größe brauchen Sie?", "Welche", "welch-")],
+                    [["", "masc.", "fem.", "neut."], ["der + adj (nom.)", "der rote", "die rote", "das rote"], ["ein + adj (nom.)", "ein roter", "eine rote", "ein rotes"], ["accusative", "den/einen roten", "die/eine rote", "das rote / ein rotes"]]),
+            "nl": G(("Adjective -e and deze, die, welke", "الـ ‎-e في الصفات وdeze وdie وwelke"),
+                    ("Dutch adjective rule is short: add -e before a noun, except with a singular het-word after een, geen or no article: een blauwe jas, de zwarte broek, but een rood kostuum, een mooi huis.\n\nSpelling: rood → rode, blauw → blauwe, zwart → zwarte.\n\nthis/these: deze (de-words and plurals), dit (het-words). that: die / dat. which: welke (welk with a het-word).",
+                     "قاعدة الصفة في الهولندي قصيرة: زوّد ‎-e قبل الاسم، إلا مع كلمة het مفرد بعد een أو geen أو من غير أداة: een blauwe jas، de zwarte broek، بس een rood kostuum، een mooi huis.\n\nالإملا: rood ← rode، blauw ← blauwe، zwart ← zwarte.\n\nده/دول: deze (لكلمات de والجمع)، dit (لكلمات het). داك: die / dat. أنهي: welke (welk مع كلمة het)."),
+                    [("Ik draag een ___ jas. (blauw)", "blauwe", "blauw"), ("___ jurk is heel mooi. (this)", "Deze", "deze / dit"),
+                     ("Een ___ huis. (mooi)", "mooi", "mooi"), ("___ maat heeft u nodig?", "Welke", "welk / welke")]),
+            "sv": {"title": ("Adjective agreement and den här", "مطابقة الصفة وden här"),
+ "text": ("Adjectives agree with the noun: en röd jacka (en word), ett rött hus (ett word adds -t), röda skor (plural adds -a).\n\nWith the definite form you use den / det / de + adjective in -a + noun with ending: den röda klänningen, det röda huset, de svarta byxorna. This is called double definiteness.\n\nden här / det här / de här = this, these: den här jackan, det här huset.",
+          "الصفة بتمشي مع الاسم: en röd jacka (كلمة en)، ett rött hus (كلمة ett بتزود ‎-t)، röda skor (الجمع بيزود ‎-a).\n\nمع التعريف بنستخدم den / det / de + الصفة بـ ‎-a + الاسم بنهاية التعريف: den röda klänningen، det röda huset، de svarta byxorna. ده اسمه التعريف المزدوج.\n\nden här / det här / de här = ده، دي، دول: den här jackan، det här huset."),
+ "exercises": [("Jag har på mig en ___ jacka. (blå)", "blå", "blå"), ("Kan jag prova de ___ byxorna? (svart)", "svarta", "svart"),
+               ("___ här klänningen är fin. (en klänning)", "Den", "den / det"), ("Det är ett ___ hus. (röd)", "rött", "röd")],
+ "table": [["", "en word", "ett word", "plural / definite"], ["röd", "röd", "rött", "röda"], ["stor", "stor", "stort", "stora"], ["blå", "blå", "blått", "blå(a)"]]},
+        },
+    },
+{
         "key": "u05",
         "write_en": "your job or the job you would like, and why",
         "write_ar": "شغلك أو الشغل اللي نفسك فيه وليه",
@@ -763,115 +763,8 @@ Unemployment is high, so the boss does not hire new staff. | البطالة عا
                ("Jag ___ vilja tjäna mer.", "skulle", "skulle"), ("Han säger att han ___ kommer. (not)", "inte", "inte")]},
         },
     },
-    {
+{
         "key": "u06",
-        "write_en": "how you use your phone and the internet",
-        "write_ar": "بتستخدم الموبايل والإنترنت إزاي",
-        "words": """
-phone | n | mobile phone | موبايل | das Handy, Handys | de mobiel, mobielen | en mobil, mobiler
-internet | n | internet | إنترنت | das Internet | het internet | internet
-send | v | to send | يبعت | schicken | sturen | skicka
-fast | adj | fast | سريع | schnell | snel | snabb
-better | adj | better | أحسن | besser | beter | bättre
-if_cond | conj | if, whenever | لو، لما | wenn | als | om
-than | conj | than | من (للمقارنة) | als | dan | än
-smartphone | n | smartphone | موبايل | das Smartphone, Smartphones | de smartphone, smartphones | en smartphone, smartphonar
-laptop | n | laptop | لابتوب | der Laptop, Laptops | de laptop, laptops | en laptop, laptopar
-tablet | n | tablet | تابلت | das Tablet, Tablets | de tablet, tablets | en surfplatta, surfplattor
-screen | n | screen | شاشة | der Bildschirm, Bildschirme | het scherm, schermen | en skärm, skärmar
-keyboard | n | keyboard | كيبورد | die Tastatur, Tastaturen | het toetsenbord, toetsenborden | ett tangentbord, tangentbord
-charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opladers | en laddare, laddare
-battery | n | battery | بطارية | der Akku, Akkus | de batterij, batterijen | ett batteri, batterier
-wifi | n | wifi | واي فاي | das WLAN | de wifi | wifi, wifi
-password | n | password | باسورد | das Passwort, Passwörter | het wachtwoord, wachtwoorden | ett lösenord, lösenord
-app | n | app | تطبيق | die App, Apps | de app, apps | en app, appar
-download | v | to download | ينزّل | herunterladen | downloaden | ladda ner
-upload | v | to upload | يرفع | hochladen | uploaden | ladda upp
-install | v | to install | يثبّت | installieren | installeren | installera
-update | v | to update | يحدّث | aktualisieren | bijwerken | uppdatera
-save | v | to save (a file) | يحفظ | speichern | opslaan | spara
-delete | v | to delete | يمسح | löschen | verwijderen | radera
-file | n | file | ملف | die Datei, Dateien | het bestand, bestanden | en fil, filer
-folder | n | folder | فولدر | der Ordner, Ordner | de map, mappen | en mapp, mappar
-cloud | n | cloud storage | تخزين سحابي | die Cloud | de cloud | molnet, molnet
-backup | n | backup | نسخة احتياطية | die Sicherung, Sicherungen | de back-up, back-ups | en säkerhetskopia, säkerhetskopior
-virus | n | virus | فيروس | der Virus, Viren | het virus, virussen | ett virus, virus
-spam | n | spam | سبام | der Spam | de spam | skräppost, skräppost
-notification | n | notification | إشعار | die Benachrichtigung, Benachrichtigungen | de melding, meldingen | en avisering, aviseringar
-email_address | n | email address | إيميل | die E-Mail-Adresse, E-Mail-Adressen | het e-mailadres, e-mailadressen | en e-postadress, e-postadresser
-social_media | n | social media | سوشيال ميديا | die sozialen Medien | de sociale media | sociala medier
-post_n | n | post | بوست | der Beitrag, Beiträge | de post, posts | ett inlägg, inlägg
-comment | n | comment | كومنت | der Kommentar, Kommentare | de reactie, reacties | en kommentar, kommentarer
-like_v | v | to like (online) | يعمل لايك | liken | liken | gilla
-follower | n | follower | متابع | der Follower, Follower | de volger, volgers | en följare, följare
-influencer | n | influencer | مؤثر | der Influencer, Influencer | de influencer, influencers | en influerare, influerare
-stream | v | to stream | يشغّل أونلاين | streamen | streamen | streama
-series | n | series | مسلسل | die Serie, Serien | de serie, series | en serie, serier
-episode | n | episode | حلقة | die Folge, Folgen | de aflevering, afleveringen | ett avsnitt, avsnitt
-documentary | n | documentary | فيلم وثائقي | die Dokumentation, Dokumentationen | de documentaire, documentaires | en dokumentär, dokumentärer
-newspaper | n | newspaper | جريدة | die Zeitung, Zeitungen | de krant, kranten | en tidning, tidningar
-magazine | n | magazine | مجلة | die Zeitschrift, Zeitschriften | het tijdschrift, tijdschriften | en tidskrift, tidskrifter
-advertisement | n | advertisement | إعلان | die Werbung, Werbungen | de advertentie, advertenties | en annons, annonser
-subscription | n | subscription | اشتراك | das Abo, Abos | het abonnement, abonnementen | en prenumeration, prenumerationer
-channel | n | channel | قناة | der Kanal, Kanäle | het kanaal, kanalen | en kanal, kanaler
-podcast | n | podcast | بودكاست | der Podcast, Podcasts | de podcast, podcasts | en podd, poddar
-headphones | n | headphones | هيدفون | die Kopfhörer | de koptelefoon, koptelefoons | hörlurar, hörlurar
-speaker | n | speaker | سماعة | der Lautsprecher, Lautsprecher | de luidspreker, luidsprekers | en högtalare, högtalare
-camera | n | camera | كاميرا | die Kamera, Kameras | de camera, camera's | en kamera, kameror
-console | n | games console | جهاز ألعاب | die Konsole, Konsolen | de console, consoles | en konsol, konsoler
-privacy | n | privacy | خصوصية | die Privatsphäre | de privacy | integritet, integritet
-settings | n | settings | إعدادات | die Einstellungen | de instellingen | inställningar, inställningar
-log_in | v | to log in | يدخل على الحساب | sich anmelden | inloggen | logga in
-log_out | v | to log out | يطلع من الحساب | sich abmelden | uitloggen | logga ut
-search_v | v | to search | يدوّر | suchen | zoeken | söka
-screen_time | n | screen time | وقت الشاشة | die Bildschirmzeit | de schermtijd | skärmtid, skärmtid
-smart_home | n | smart home | بيت ذكي | das Smart Home | het slimme huis | smarta hem, smarta hem
-cable | n | cable | كابل | das Kabel, Kabel | de kabel, kabels | en kabel, kablar
-plug | n | plug | فيشة | der Stecker, Stecker | de stekker, stekkers | en kontakt, kontakter
-""",
-        "sentences": """
-My new phone is faster than the old one. | موبايلي الجديد أسرع من القديم. | Mein neues Handy ist schneller als das alte. | Mijn nieuwe mobiel is sneller dan de oude. | Min nya mobil är snabbare än den gamla.
-If I have time, I'll send you a message. | لو عندي وقت هبعتلك رسالة. | Wenn ich Zeit habe, schicke ich dir eine Nachricht. | Als ik tijd heb, stuur ik je een bericht. | Om jag har tid skickar jag ett meddelande till dig.
-I read the newspaper on the internet. | بقرا الجرنال على النت. | Ich lese die Zeitung im Internet. | Ik lees de krant op internet. | Jag läser tidningen på internet.
-This is the best computer. | ده أحسن كمبيوتر. | Das ist der beste Computer. | Dit is de beste computer. | Det här är den bästa datorn.
-My smartphone, my laptop and my tablet are all on the same account. | الموبايل واللابتوب والتابلت كلهم على نفس الحساب. | Mein Smartphone, mein Laptop und mein Tablet sind alle im selben Konto. | Mijn smartphone, mijn laptop en mijn tablet zitten allemaal op hetzelfde account. | Min smartphone, min laptop och min surfplatta är alla på samma konto.
-The battery is empty, where is the charger and the cable? | البطارية فاضية، فين الشاحن والكابل؟ | Der Akku ist leer, wo sind das Ladegerät und das Kabel? | De batterij is leeg, waar zijn de oplader en de kabel? | Batteriet är tomt, var är laddaren och kabeln?
-I forgot my password, so I cannot log in to the app. | نسيت الباسورد، فمش قادر أدخل على التطبيق. | Ich habe mein Passwort vergessen, deshalb kann ich mich nicht in der App anmelden. | Ik ben mijn wachtwoord vergeten, dus ik kan niet inloggen in de app. | Jag har glömt mitt lösenord, så jag kan inte logga in i appen.
-Download the file, save it in a folder and make a backup in the cloud. | نزّل الملف، احفظه في فولدر، واعمل نسخة احتياطية في السحابة. | Lade die Datei herunter, speichere sie in einem Ordner und mache eine Sicherung in der Cloud. | Download het bestand, sla het op in een map en maak een back-up in de cloud. | Ladda ner filen, spara den i en mapp och gör en säkerhetskopia i molnet.
-Do not open that email; it has a virus and a lot of spam. | متفتحش الإيميل ده؛ فيه فيروس وسبام كتير. | Öffne diese E-Mail nicht; sie hat einen Virus und viel Spam. | Open die e-mail niet; er zit een virus en veel spam in. | Öppna inte det mejlet, det har ett virus och mycket skräppost.
-Turn off the notifications and check the settings of your email address. | اقفل الإشعارات وكشف على إعدادات الإيميل بتاعك. | Schalte die Benachrichtigungen aus und prüfe die Einstellungen deiner E-Mail-Adresse. | Zet de meldingen uit en controleer de instellingen van je e-mailadres. | Stäng av aviseringarna och kontrollera inställningarna för din e-postadress.
-On social media she posts a photo every day and reads every comment. | على السوشيال ميديا بتنزل صورة كل يوم وتقرا كل كومنت. | In den sozialen Medien postet sie jeden Tag ein Foto und liest jeden Kommentar. | Op sociale media plaatst ze elke dag een foto en leest ze elke reactie. | På sociala medier lägger hon upp ett foto varje dag och läser varje kommentar.
-I like her post; she has a lot of followers and she is an influencer. | عملت لايك للبوست بتاعها؛ عندها متابعين كتير وهي مؤثرة. | Ich like ihren Beitrag; sie hat viele Follower und ist Influencerin. | Ik like haar post; ze heeft veel volgers en ze is influencer. | Jag gillar hennes inlägg, hon har många följare och hon är influerare.
-We stream a series every evening, one episode at a time. | بنشغّل مسلسل كل ليلة، حلقة كل مرة. | Wir streamen jeden Abend eine Serie, Folge für Folge. | We streamen elke avond een serie, aflevering voor aflevering. | Vi streamar en serie varje kväll, ett avsnitt i taget.
-The documentary is on channel two after the news. | الفيلم الوثائقي على القناة التانية بعد الأخبار. | Die Dokumentation läuft auf Kanal zwei nach den Nachrichten. | De documentaire is op kanaal twee na het nieuws. | Dokumentären är på kanal två efter nyheterna.
-The journalist wrote an article with a strong headline in the newspaper. | الصحفي كتب مقال بعنوان قوي في الجريدة. | Der Journalist hat einen Artikel mit einer starken Schlagzeile in der Zeitung geschrieben. | De journalist schreef een artikel met een sterke kop in de krant. | Journalisten skrev en artikel med en stark rubrik i tidningen.
-I read a magazine on my tablet, and I listen to a podcast with headphones. | بقرا مجلة على التابلت، وبسمع بودكاست بالهيدفون. | Ich lese eine Zeitschrift auf dem Tablet und höre einen Podcast mit Kopfhörern. | Ik lees een tijdschrift op mijn tablet en ik luister naar een podcast met een koptelefoon. | Jag läser en tidskrift på surfplattan och lyssnar på en podd med hörlurar.
-The advertisement offers a cheap subscription for the speaker and the camera. | الإعلان بيعرض اشتراك رخيص للسماعة والكاميرا. | Die Werbung bietet ein günstiges Abo für den Lautsprecher und die Kamera. | De advertentie biedt een goedkoop abonnement voor de luidspreker en de camera. | Annonsen erbjuder en billig prenumeration för högtalaren och kameran.
-My screen time is too high because I play on the console every night. | وقت الشاشة عندي عالي أوي عشان بلعب على جهاز الألعاب كل ليلة. | Meine Bildschirmzeit ist zu hoch, weil ich jeden Abend an der Konsole spiele. | Mijn schermtijd is te hoog omdat ik elke avond op de console speel. | Min skärmtid är för hög eftersom jag spelar på konsolen varje kväll.
-Privacy matters: use a long password and log out on shared screens. | الخصوصية مهمة: استخدم باسورد طويل واطلع من الحساب على الشاشات المشتركة. | Datenschutz ist wichtig: Benutze ein langes Passwort und melde dich an geteilten Bildschirmen ab. | Privacy is belangrijk: gebruik een lang wachtwoord en log uit op gedeelde schermen. | Integritet är viktigt: använd ett långt lösenord och logga ut på delade skärmar.
-I search for the file, plug in the keyboard and update the smart home app. | بدوّر على الملف، بوصل الكيبورد، وبحدّث تطبيق البيت الذكي. | Ich suche die Datei, stecke die Tastatur ein und aktualisiere die Smart-Home-App. | Ik zoek het bestand, sluit het toetsenbord aan en werk de slimme-huis-app bij. | Jag söker filen, kopplar in tangentbordet och uppdaterar appen för smarta hem.
-""",
-        "grammar": {
-            "de": G(("Comparative, superlative and wenn", "المقارنة والتفضيل وwenn"),
-                    ("Comparative: adjective + -er + als: schneller als. Superlative: am + -sten (am schnellsten) or der/die/das + -ste (der schnellste). Short words often add an umlaut: alt → älter, groß → größer. Irregular: gut → besser → am besten, viel → mehr → am meisten.\n\nwenn (if, whenever) sends the verb to the end; the main clause then starts with its verb: Wenn ich Zeit habe, schicke ich dir eine Nachricht.",
-                     "المقارنة: الصفة + ‎-er + als: schneller als. والتفضيل: am + ‎-sten (am schnellsten) أو der/die/das + ‎-ste (der schnellste). الكلمات القصيرة غالبًا بتاخد أوملاوت: alt ← älter، groß ← größer. والشاذ: gut ← besser ← am besten، viel ← mehr ← am meisten.\n\nwenn (لو/لما) بتبعت الفعل للآخر، والجملة الأساسية تبدأ بفعلها: Wenn ich Zeit habe, schicke ich dir eine Nachricht."),
-                    [("Mein Handy ist ___ als das alte. (schnell)", "schneller", "schnell"), ("Das ist der ___ Computer. (gut)", "beste", "gut"),
-                     ("Wenn ich Zeit ___, schreibe ich dir.", "habe", "haben"), ("Er ist ___ als ich. (alt)", "älter", "alt")]),
-            "nl": G(("Comparative with dan, and als (if)", "المقارنة بـ dan، وals (لو)"),
-                    ("Comparative: adjective + -er + dan: sneller dan. Superlative: -st: het snelst, de snelste. After r add -der: duur → duurder. Irregular: goed → beter → best, veel → meer → meest.\n\nCareful: German als (than) = Dutch dan; Dutch als = if/when: Als ik tijd heb, stuur ik je een bericht. The main clause after it starts with the verb.",
-                     "المقارنة: الصفة + ‎-er + dan: sneller dan. والتفضيل: ‎-st: het snelst، de snelste. بعد r زوّد ‎-der: duur ← duurder. والشاذ: goed ← beter ← best، veel ← meer ← meest.\n\nخلي بالك: als الألمانية (من، للمقارنة) = dan بالهولندي؛ وals الهولندية = لو/لما: Als ik tijd heb, stuur ik je een bericht. والجملة الأساسية بعدها تبدأ بالفعل."),
-                    [("Mijn mobiel is sneller ___ de oude.", "dan", "dan"), ("Dit is de ___ computer. (goed)", "beste", "goed"),
-                     ("___ ik tijd heb, stuur ik je een bericht.", "Als", "als"), ("Hij is ___ dan ik. (oud)", "ouder", "oud")]),
-            "sv": {"title": ("Comparative, superlative and om", "المقارنة والتفضيل وom"),
- "text": ("Comparative: adjective + -are: snabb → snabbare. Superlative: + -ast: snabbast. Irregular: bra → bättre → bäst, stor → större → störst, gammal → äldre → äldst.\n\nthan = än: Min nya mobil är snabbare än den gamla.\n\nom = if: Om jag har tid skickar jag ett meddelande. The main clause after the om-clause starts with the verb.",
-          "المقارنة: صفة + ‎-are: snabb ← snabbare (أسرع). التفضيل: + ‎-ast: snabbast (الأسرع). الشاذ: bra ← bättre ← bäst، stor ← större ← störst، gammal ← äldre ← äldst.\n\n«من» في المقارنة = än: Min nya mobil är snabbare än den gamla.\n\nom = لو: Om jag har tid skickar jag ett meddelande. والجملة الرئيسية بعد جملة om بتبدأ بالفعل."),
- "exercises": [("Mobilen är ___ än den gamla. (snabb)", "snabbare", "snabb"), ("Det här är den ___ datorn. (bra)", "bästa", "bra"),
-               ("___ jag har tid skickar jag ett meddelande. (if)", "Om", "om"), ("Min mobil är bättre ___ din.", "än", "än")],
- "table": [["", "comparative", "superlative"], ["snabb", "snabbare", "snabbast"], ["bra", "bättre", "bäst"], ["stor", "större", "störst"], ["gammal", "äldre", "äldst"]]},
-        },
-    },
-    {
-        "key": "u07",
         "write_en": "what you do to stay healthy",
         "write_ar": "بتعمل إيه عشان تفضل صحتك كويسة",
         "words": """
@@ -975,8 +868,8 @@ My stomach ache and toothache are gone, but I still have pain in my back. | وج
  "table": [["", "känna sig"], ["jag", "känner mig"], ["du", "känner dig"], ["han / hon", "känner sig"], ["vi", "känner oss"], ["ni", "känner er"], ["de", "känner sig"]]},
         },
     },
-    {
-        "key": "u08",
+{
+        "key": "u07",
         "write_en": "your last holiday: where you stayed and what you saw",
         "write_ar": "آخر إجازة: نزلت فين وشفت إيه",
         "words": """
@@ -1087,8 +980,8 @@ My missing luggage is still at the airport, and the trip abroad starts tomorrow.
                ("I bergen ___ det mycket. (regna, past)", "regnade", "regna"), ("___ regnar i dag.", "Det", "det")]},
         },
     },
-    {
-        "key": "u09",
+{
+        "key": "u08",
         "write_en": "a dish from your country and how to make it",
         "write_ar": "أكلة من بلدك وإزاي تتعمل",
         "words": """
@@ -1268,182 +1161,8 @@ I bought a packet of lentils, a litre of milk and some organic vegetables. | ا�
             },
         },
     },
-    {
-        "key": "u10",
-        "write_en": "a visit to an office: what you needed and what happened",
-        "write_ar": "زيارة لمصلحة: كنت محتاج إيه وإيه اللي حصل",
-        "words": """
-form | n | form | استمارة | das Formular, Formulare | het formulier, formulieren | en blankett, blanketter
-sign | v | to sign | يمضي | unterschreiben | ondertekenen | skriva under
-office_authority | n | public office, authority | مصلحة حكومية | das Amt, Ämter | het gemeentehuis, gemeentehuizen | en myndighet, myndigheter
-address | n | address | عنوان | die Adresse, Adressen | het adres, adressen | en adress, adresser
-documents | n | document | ورقة رسمية، مستند | das Dokument, Dokumente | het document, documenten | ett dokument, dokument
-wait | v | to wait | يستنى | warten | wachten | vänta
-question_ask | v | to ask | يسأل | fragen | vragen | fråga
-whether | conj | whether, if | إذا كان | ob | of | om
-open_adj | adj | open | مفتوح | geöffnet | open | öppen
-closed | adj | closed | مقفول | geschlossen | gesloten | stängd
-authority_office | n | public authority | مصلحة حكومية | die Behörde, Behörden | de overheidsdienst, overheidsdiensten | myndigheten, myndigheterna
-service_desk | n | service desk | شباك الخدمة | der Schalter, Schalter | het loket, loketten | disken, diskarna
-application_form | n | application form | استمارة طلب | das Antragsformular, Antragsformulare | het aanvraagformulier, aanvraagformulieren | ansökningsblanketten, ansökningsblanketterna
-id_card | n | identity card | بطاقة هوية | der Personalausweis, Personalausweise | de identiteitskaart, identiteitskaarten | id-kortet, id-korten
-residence_permit | n | residence permit | إقامة | die Aufenthaltsgenehmigung, Aufenthaltsgenehmigungen | de verblijfsvergunning, verblijfsvergunningen | uppehållstillståndet, uppehållstillstånden
-waiting_number | n | waiting number | رقم الانتظار | die Wartenummer, Wartenummern | het wachtnummer, wachtnummers | könumer, könumren
-queue | n | queue | طابور | die Warteschlange, Warteschlangen | de wachtrij, wachtrijen | kön, köerna
-waiting_room | n | waiting room | قاعة انتظار | das Wartezimmer, Wartezimmer | de wachtkamer, wachtkamers | väntrummet, väntrummen
-fee | n | fee | رسوم | die Gebühr, Gebühren | de administratiekosten | avgiften, avgifterna
-extension | n | extension | تمديد | die Verlängerung, Verlängerungen | de verlenging, verlengingen | förlängningen, förlängningarna
-rejection | n | rejection | رفض | die Ablehnung, Ablehnungen | de afwijzing, afwijzingen | avslaget, avslagen
-decision_letter | n | official decision | قرار رسمي | der Bescheid, Bescheide | de beschikking, beschikkingen | beslutet, besluten
-objection | n | objection | اعتراض | der Widerspruch, Widersprüche | het bezwaar, bezwaren | överklagandet, överklagandena
-penalty_fine | n | fine | غرامة | das Bußgeld, Bußgelder | de boete, boetes | en bot, böter 
-police_station | n | police station | قسم شرطة | die Polizeiwache, Polizeiwachen | het politiebureau, politiebureaus | polisstationen, polisstationerna
-official_n | n | official | موظف حكومي | der Beamte, Beamten | de ambtenaar, ambtenaren | tjänstemannen, tjänstemännen
-report_crime | v | to report a crime | يبلّغ عن جريمة | anzeigen | aangeven | anmäla
-theft | n | theft | سرقة | der Diebstahl, Diebstähle | de diefstal, diefstallen | stölden, stölderna
-lost_property | n | lost property office | مكتب المفقودات | das Fundbüro, Fundbüros | de balie gevonden voorwerpen | hittegodset
-tax_office | n | tax office | مصلحة الضرائب | das Finanzamt, Finanzämter | de belastingdienst | skatteverket
-tax_return | n | tax return | إقرار ضريبي | die Steuererklärung, Steuererklärungen | de belastingaangifte, belastingaangiften | deklarationen, deklarationerna
-town_hall | n | town hall | مبنى المحافظة | das Rathaus, Rathäuser | het stadhuis, stadhuizen | stadshuset, stadshusen
-civil_registry | n | civil registry | السجل المدني | das Standesamt, Standesämter | de burgerlijke stand | folkbokföringen
-border_control | n | border control | نقطة الحدود | die Grenzkontrolle, Grenzkontrollen | de grenscontrole, grenscontroles | gränskontrollen, gränskontrollerna
-customs_declaration | n | customs declaration | إقرار جمركي | die Zollerklärung, Zollerklärungen | de douaneaangifte, douaneaangiften | tulldeklarationen, tulldeklarationerna
-driving_licence | n | driving licence | رخصة سواقة | der Führerschein, Führerscheine | het rijbewijs, rijbewijzen | körkortet, körkorten
-vehicle_papers | n | vehicle registration | رخصة عربية | der Fahrzeugschein, Fahrzeugscheine | het kentekenbewijs, kentekenbewijzen | registreringsbeviset, registreringsbevisen
-parking_ticket | n | parking ticket | مخالفة انتظار | der Strafzettel, Strafzettel | de parkeerbon, parkeerbonnen | parkeringsboten, parkeringsboterna
-speeding | n | speeding | سرعة زيادة | die Geschwindigkeitsüberschreitung, Geschwindigkeitsüberschreitungen | de snelheidsovertreding, snelheidsovertredingen | fortkörningen, fortkörningarna
-accident | n | accident | حادثة | der Unfall, Unfälle | het ongeval, ongevallen | olyckan, olyckorna
-emergency_number | n | emergency number | رقم الطوارئ | der Notruf, Notrufe | het alarmnummer, alarmnummers | nödnumret, nödnumren
-fire_brigade | n | fire brigade | مطافي | die Feuerwehr | de brandweer | brandkåren
-permission | n | permission | تصريح | die Genehmigung, Genehmigungen | de toestemming, toestemmingen | tillståndet, tillstånden
-ban | n | ban | حظر | das Verbot, Verbote | het verbod, verboden | förbudet, förbuden
-regulation | n | regulation | لائحة | die Vorschrift, Vorschriften | het voorschrift, voorschriften | föreskriften, föreskrifterna
-small_print | n | small print | الشروط الصغيرة | das Kleingedruckte | de kleine lettertjes | det finstilta
-certified_translation | n | certified translation | ترجمة معتمدة | die beglaubigte Übersetzung | de beëdigde vertaling | den bestyrkta översättningen
-certify | v | to certify | يصادق على | beglaubigen | legaliseren | bestyrka
-submit | v | to submit | يقدّم | einreichen | indienen | lämna in
-fill_in | v | to fill in | يملا | ausfüllen | invullen | fylla i
-enclose | v | to enclose | يرفق | beilegen | bijvoegen | bifoga
-receipt_confirmation | n | acknowledgement of receipt | إيصال استلام | die Eingangsbestätigung, Eingangsbestätigungen | de ontvangstbevestiging, ontvangstbevestigingen | mottagningsbeviset, mottagningsbevisen
-reminder_letter | n | reminder letter | خطاب تنبيه | die Mahnung, Mahnungen | de aanmaning, aanmaningen | påminnelsen, påminnelserna
-overdue | adj | overdue | متأخر عن الميعاد | überfällig | achterstallig | försenad
-residence | n | place of residence | محل الإقامة | der Wohnsitz, Wohnsitze | de woonplaats, woonplaatsen | hemvisten, hemvisterna
-neighbour_dispute | n | neighbour dispute | خلاف مع الجيران | der Nachbarschaftsstreit, Nachbarschaftsstreite | het burenconflict, burenconflicten | grannbråket, grannbråken
-appointment_slot | n | appointment slot | ميعاد في المصلحة | der Termin beim Amt | de afspraak bij de instantie | tiden hos myndigheten
-form_field | n | form field | خانة في الاستمارة | das Formularfeld, Formularfelder | het formulierveld, formuliervelden | formulärfältet, formulärfälten
-record | n | record | سجل | die Akte, Akten | het dossier, dossiers | akten, akterna
-stamp | n | stamp | ختم | der Stempel, Stempel | de stempel, stempels | stämpeln, stämplarna
-resident | n | resident | مقيم | der Einwohner, Einwohner | de inwoner, inwoners | invånaren, invånarna
-subsidy | n | subsidy | دعم | die Beihilfe, Beihilfen | de toeslag, toeslagen | bidraget, bidragen
-employment_office | n | employment office | مكتب العمل | das Arbeitsamt, Arbeitsämter | het arbeidsbureau, arbeidsbureaus | arbetsförmedlingen
-benefit | n | benefit | إعانة | die Sozialhilfe | de bijstand | socialbidraget
-family_allowance | n | child benefit | إعانة أطفال | das Kindergeld | de kinderbijslag | barnbidraget
-application_status | n | application status | حالة الطلب | der Bearbeitungsstand | de status van de aanvraag | handläggningsstatus
-processing_time | n | processing time | مدة المعالجة | die Bearbeitungszeit, Bearbeitungszeiten | de verwerkingstijd, verwerkingstijden | handläggningstiden
-authority_letter | n | official letter | خطاب رسمي | das Behördenschreiben, Behördenschreiben | de overheidsbrief, overheidsbrieven | myndighetsbrevet, myndighetsbreven
-signed_copy | n | signed copy | نسخة موقعة | die unterzeichnete Kopie | de ondertekende kopie | den signerade kopian
-valid | adj | valid | ساري | gültig | geldig | giltig
-expired | adj | expired | منتهي | abgelaufen | verlopen | utgången
-urgent | adj | urgent | مستعجل | dringend | dringend | brådskande
-responsibility | n | responsibility | مسؤولية | die Zuständigkeit, Zuständigkeiten | de bevoegdheid, bevoegdheden | ansvarsområdet
-ombudsman | n | ombudsman | جهة تظلم | die Ombudsstelle, Ombudsstellen | de ombudsdienst | ombudsmannen
-registration_number | n | registration number | رقم قيد | die Aktenzeichen, Aktenzeichen | het dossiernummer, dossiernummers | diarienumret, diarienumren
-opening_hours_office | n | office hours | مواعيد العمل | die Öffnungszeiten der Behörde | de openingstijden van de instantie | myndighetens öppettider
-identity_check | n | identity check | تحقيق شخصية | die Identitätsprüfung, Identitätsprüfungen | de identiteitscontrole, identiteitscontroles | identitetskontrollen
-power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakterna
-notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarierna
-community | n | community | مجتمع محلي | die Gemeinde, Gemeinden | de gemeenschap, gemeenschappen | samfundet, samfunden
-rights | n | rights | حقوق | die Rechte | de rechten | rättigheterna
-charity | n | charity | جمعية خيرية | die Wohltätigkeit | het goede doel | välgörenheten
-public | adj | public | عام | öffentlich | openbaar | offentlig
-private | adj | private | خاص | privat | privé | privat
-security | n | security | أمن | die Sicherheit | de veiligheid | säkerheten
-safety | n | safety | سلامة | die Sicherheit am Arbeitsplatz | de veiligheid op het werk | säkerheten på jobbet
-plastic | n | plastic | بلاستيك | der Kunststoff, Kunststoffe | het plastic | plasten
-waste_n | n | waste | هدر | der Abfall | het afval | avfallet
-website | n | website | موقع | die Webseite, Webseiten | de website, websites | webbplatsen, webbplatserna
-link_n | n | link | لينك | der Link, Links | de link, links | länken, länkarna
-online | adj | online | أونلاين | online | online | online
-foreign | adj | foreign | أجنبي | ausländisch | buitenlands | utländsk
-currency | n | currency | عملة | die Währung, Währungen | de munteenheid, munteenheden | valutan, valutorna
-exchange_rate | n | exchange rate | سعر الصرف | der Wechselkurs, Wechselkurse | de wisselkoers, wisselkoersen | växelkursen, växelkurserna
-tour_guide | n | tour guide | مرشد سياحي | der Reiseleiter, Reiseleiter | de gids, gidsen | reseledaren, reseledarna
-""",
-        "sentences": """
-Please fill in the form. | من فضلك املا الاستمارة. | Bitte füllen Sie das Formular aus. | Vult u alstublieft het formulier in. | Var snäll och fyll i blanketten.
-Can you tell me whether the office is open? | ممكن تقولي إذا كانت المصلحة فاتحة؟ | Können Sie mir sagen, ob das Amt geöffnet ist? | Kunt u me zeggen of het gemeentehuis open is? | Kan ni säga mig om myndigheten är öppen?
-The form is signed here. | الاستمارة بتتمضي هنا. | Das Formular wird hier unterschrieben. | Het formulier wordt hier ondertekend. | Blanketten skrivs under här.
-I don't know where I have to wait. | مش عارف لازم أستنى فين. | Ich weiß nicht, wo ich warten muss. | Ik weet niet waar ik moet wachten. | Jag vet inte var jag måste vänta.
-I went to the public authority, took a waiting number and waited in the queue. | رحت المصلحة الحكومية وخدت رقم انتظار واستنيت في الطابور. | Ich bin zur Behörde gegangen, habe eine Wartenummer gezogen und in der Warteschlange gewartet. | Ik ging naar de overheidsdienst, nam een wachtnummer en wachtte in de wachtrij. | Jag gick till myndigheten, tog en könumer och väntade i kön.
-Fill in the application form and sign it at the service desk. | املا استمارة الطلب ووقعها عند شباك الخدمة. | Füll das Antragsformular aus und unterschreib es am Schalter. | Vul het aanvraagformulier in en onderteken het bij het loket. | Fyll i ansökningsblanketten och skriv under vid disken.
-You must enclose a photocopy of your identity card as proof. | لازم ترفق صورة من بطاقة الهوية كإثبات. | Du musst eine Kopie deines Personalausweises als Nachweis beilegen. | Je moet een kopie van je identiteitskaart als bewijs bijvoegen. | Du måste bifoga en kopia av ditt id-kort som bevis.
-My residence permit is valid until March, and the extension costs a fee. | إقامتي سارية لحد مارس، والتمديد بفلوس. | Meine Aufenthaltsgenehmigung ist bis März gültig, und die Verlängerung kostet eine Gebühr. | Mijn verblijfsvergunning is geldig tot maart en de verlenging kost administratiekosten. | Mitt uppehållstillstånd är giltigt till mars och förlängningen kostar en avgift.
-The deadline is Friday, and the processing time is six weeks. | آخر ميعاد الجمعة، ومدة المعالجة ست أسابيع. | Die Frist ist am Freitag, und die Bearbeitungszeit beträgt sechs Wochen. | De termijn is vrijdag en de verwerkingstijd is zes weken. | Tidsfristen är på fredag och handläggningstiden är sex veckor.
-The rejection came with a decision letter, so I filed an objection. | الرفض جه مع قرار رسمي، فقدمت اعتراض. | Die Ablehnung kam mit einem Bescheid, deshalb habe ich Widerspruch eingelegt. | De afwijzing kwam met een beschikking, dus ik diende bezwaar in. | Avslaget kom med ett beslut, så jag överklagade.
-At the police station I reported the theft and gave the officer my details. | في قسم الشرطة بلغت عن السرقة وديّت بياناتي للظابط. | Auf der Polizeiwache habe ich den Diebstahl angezeigt und dem Beamten meine Daten gegeben. | Op het politiebureau gaf ik de diefstal aan en gaf de ambtenaar mijn gegevens. | På polisstationen anmälde jag stölden och gav tjänstemannen mina uppgifter.
-The witness described the accident, and the ambulance came in five minutes. | الشاهد وصف الحادثة والإسعاف جه في خمس دقايق. | Der Zeuge hat den Unfall beschrieben, und der Krankenwagen kam in fünf Minuten. | De getuige beschreef het ongeval en de ambulance kwam binnen vijf minuten. | Vittnet beskrev olyckan och ambulansen kom inom fem minuter.
-I left my bag on the tram, so I asked at the lost property office. | سيبت شنطتي في الترام، فسألت في مكتب المفقودات. | Ich habe meine Tasche in der Straßenbahn liegen lassen, deshalb habe ich beim Fundbüro gefragt. | Ik liet mijn tas in de tram liggen, dus ik vroeg bij de balie gevonden voorwerpen. | Jag lämnade min väska på spårvagnen, så jag frågade på hittegodset.
-The tax office sent a reminder letter because the tax return is overdue. | مصلحة الضرائب بعتت خطاب تنبيه لأن الإقرار الضريبي متأخر. | Das Finanzamt hat eine Mahnung geschickt, weil die Steuererklärung überfällig ist. | De belastingdienst stuurde een aanmaning omdat de belastingaangifte achterstallig is. | Skatteverket skickade en påminnelse eftersom deklarationen är försenad.
-The town hall and the civil registry are in the same building. | مبنى المحافظة والسجل المدني في نفس العمارة. | Das Rathaus und das Standesamt sind im selben Gebäude. | Het stadhuis en de burgerlijke stand zijn in hetzelfde gebouw. | Stadshuset och folkbokföringen ligger i samma byggnad.
-At border control they asked for my visa and the customs declaration. | في نقطة الحدود طلبوا الفيزا والإقرار الجمركي. | Bei der Grenzkontrolle haben sie mein Visum und die Zollerklärung verlangt. | Bij de grenscontrole vroegen ze naar mijn visum en de douaneaangifte. | Vid gränskontrollen frågade de efter mitt visum och tulldeklarationen.
-I got a parking ticket, and my driving licence was in the vehicle papers. | خدت مخالفة انتظار، ورخصة السواقة كانت مع رخصة العربية. | Ich habe einen Strafzettel bekommen, und mein Führerschein lag bei den Fahrzeugscheinen. | Ik kreeg een parkeerbon en mijn rijbewijs lag bij de kentekenbewijzen. | Jag fick en parkeringsbot och mitt körkort låg bland registreringsbevisen.
- Speeding is banned in some streets, and the regulation is strict. | السرعة الزيادة ممنوعة في شوارع معينة، واللائحة صارمة. | Geschwindigkeitsüberschreitung ist in manchen Straßen verboten, und die Vorschrift ist streng. | Snelheidsovertreding is in sommige straten verboden en het voorschrift is streng. | Fortkörning är förbjudet på vissa gator och föreskriften är sträng.
-The lawyer read the small print in the contract and asked for a certified translation. | المحامي قرا الشروط الصغيرة في العقد وطلب ترجمة معتمدة. | Der Anwalt hat das Kleingedruckte im Vertrag gelesen und eine beglaubigte Übersetzung verlangt. | De advocaat las de kleine lettertjes in het contract en vroeg een beëdigde vertaling. | Advokaten läste det finstilta i kontraktet och bad om en bestyrkt översättning.
-You must submit the documents before the deadline and keep the acknowledgement of receipt. | لازم تقدم المستندات قبل آخر ميعاد وتحتفظ بإيصال الاستلام. | Du musst die Unterlagen vor der Frist einreichen und die Eingangsbestätigung aufbewahren. | Je moet de documenten voor de termijn indienen en de ontvangstbevestiging bewaren. | Du måste lämna in handlingarna före tidsfristen och spara mottagningsbeviset.
-""",
-        "grammar": {
-            "de": G(("Indirect questions with ob, wo; passive (intro)", "الأسئلة غير المباشرة بـ ob وwo؛ المبني للمجهول"),
-                    ("A yes/no question inside a sentence starts with ob, and the verb goes to the end: Können Sie mir sagen, ob das Amt geöffnet ist? With a question word: Ich weiß nicht, wo ich warten muss.\n\nPresent passive = werden + participle: Das Formular wird hier unterschrieben. Die Formulare werden geprüft.",
-                     "سؤال الإجابة عليه أيوه/لأ لما يبقى جوه جملة بيبدأ بـ ob والفعل بيروح للآخر: Können Sie mir sagen, ob das Amt geöffnet ist? ومع أداة سؤال: Ich weiß nicht, wo ich warten muss.\n\nالمبني للمجهول في المضارع = werden + اسم المفعول: Das Formular wird hier unterschrieben. Die Formulare werden geprüft."),
-                    [("Wissen Sie, ___ das Amt offen ist?", "ob", "ob"), ("Ich weiß nicht, wo ich warten ___.", "muss", "müssen"),
-                     ("Das Formular ___ hier unterschrieben.", "wird", "werden"), ("Bitte füllen Sie das Formular ___.", "aus", "ausfüllen")]),
-            "nl": G(("of in indirect questions; passive with worden", "of في الأسئلة غير المباشرة؛ المجهول بـ worden"),
-                    ("Indirect yes/no questions use of (not als!): Kunt u me zeggen of het gemeentehuis open is? The verb goes to the end: Ik weet niet waar ik moet wachten.\n\nPresent passive: worden + participle: Het formulier wordt hier ondertekend. De documenten worden gecontroleerd.\n\ninvullen splits: Vult u het formulier in.",
-                     "الأسئلة غير المباشرة أيوه/لأ بـ of (مش als!): Kunt u me zeggen of het gemeentehuis open is? والفعل بيروح للآخر: Ik weet niet waar ik moet wachten.\n\nالمجهول في المضارع: worden + اسم المفعول: Het formulier wordt hier ondertekend. De documenten worden gecontroleerd.\n\ninvullen بينفصل: Vult u het formulier in."),
-                    [("Weet u ___ het open is?", "of", "of"), ("Het formulier ___ hier ondertekend.", "wordt", "worden"),
-                     ("Vult u het formulier ___.", "in", "invullen"), ("Ik weet niet waar ik ___ wachten.", "moet", "moeten")]),
-            "sv": {"title": ("Indirect questions and the -s passive", "السؤال غير المباشر والمبني للمجهول بـ ‎-s"),
- "text": ("Indirect yes/no questions use om: Kan ni säga mig om myndigheten är öppen? With question words keep the word: Jag vet inte var jag måste vänta. inte goes before the verb: Jag vet inte om han inte kommer.\n\nPassive: add -s to the verb: Blanketten skrivs under här (is signed). Det talas svenska här.\n\nPolite request: Var snäll och fyll i blanketten.",
-          "السؤال غير المباشر أيوه/لأ بـ om: Kan ni säga mig om myndigheten är öppen? (ممكن تقولي لو المصلحة فاتحة؟) ومع أدوات السؤال خليها: Jag vet inte var jag måste vänta. وinte بتيجي قبل الفعل.\n\nالمبني للمجهول: زوّد ‎-s للفعل: Blanketten skrivs under här (الاستمارة بتتمضي هنا). Det talas svenska här (هنا بيتكلموا سويدي).\n\nالطلب المؤدب: Var snäll och fyll i blanketten (لو سمحت املا الاستمارة)."),
- "exercises": [("Kan ni säga mig ___ kontoret är öppet? (whether)", "om", "om"), ("Blanketten ___ under här. (skriva, passive)", "skrivs", "skriva"),
-               ("Jag vet inte ___ jag måste vänta. (where)", "var", "var"), ("Var snäll och ___ i blanketten. (fylla)", "fyll", "fylla")]},
-        },
-        "text": {
-            "slug": 'at_the_office',
-            "title": {
-                'de': 'Ein Tag beim Amt',
-                'nl': 'Een dag bij de instantie',
-                'sv': 'En dag hos myndigheten',
-            },
-            "body": {
-                'de': 'Am Montag bin ich früh zum Amt gegangen, weil ich einen neuen Ausweis brauchte. Vor der Tür stand eine lange Schlange. Ich habe eine Wartenummer gezogen und im Wartezimmer eine halbe Stunde gewartet. Die Beamtin war freundlich, aber sie hat gesagt: Sie brauchen noch eine Kopie und ein Foto. Zum Glück hatte ich alles dabei. Ich habe das Formular ausgefüllt, unterschrieben und die Gebühr bezahlt. Die Bearbeitung dauert zwei Wochen. Wenn der Bescheid kommt, muss ich ihn abholen und gut aufbewahren, denn ohne diesen Nachweis kann ich nichts anderes beantragen.',
-                'nl': 'Op maandag ben ik vroeg naar de instantie gegaan omdat ik een nieuwe identiteitskaart nodig had. Voor de deur stond een lange rij. Ik nam een wachtnummer en wachtte een half uur in de wachtkamer. De ambtenaar was vriendelijk, maar ze zei: u hebt nog een kopie en een foto nodig. Gelukkig had ik alles bij me. Ik heb het formulier ingevuld, ondertekend en de administratiekosten betaald. De verwerking duurt twee weken. Als de beschikking komt, moet ik die ophalen en goed bewaren, want zonder dat bewijs kan ik niets anders aanvragen.',
-                'sv': 'På måndagen gick jag tidigt till myndigheten eftersom jag behövde ett nytt id-kort. Framför dörren stod en lång kö. Jag tog en könumer och väntade en halvtimme i väntrummet. Tjänstemannen var vänlig men hon sa: du behöver en kopia och ett foto till. Lyckligtvis hade jag allt med mig. Jag fyllde i blanketten, skrev under och betalade avgiften. Handläggningen tar två veckor. När beslutet kommer måste jag hämta det och förvara det väl, för utan det beviset kan jag inte ansöka om något annat.',
-            },
-            "en": 'On Monday I went to the authority early because I needed a new identity card. There was a long queue in front of the door. I took a waiting number and waited half an hour in the waiting room. The official was friendly, but she said: you still need a copy and a photo. Luckily I had everything with me. I filled in the form, signed it and paid the fee. Processing takes two weeks. When the decision comes, I have to collect it and keep it safe, because without that proof I cannot apply for anything else.',
-            "ar": 'يوم الاتنين رحت المصلحة بدري عشان كنت محتاج بطاقة هوية جديدة. كان في طابور طويل قدام الباب. خدت رقم انتظار واستنيت نص ساعة في قاعة الانتظار. الموظفة كانت لطيفة، بس قالت لي: لسه محتاج صورة ونسخة. لحسن الحظ كان معايا كل حاجة. ملايت الاستمارة ووقّعتها ودفعت الرسوم. المعالجة بتاخد أسبوعين. لما القرار يجي لازم أستلمه وأحفظه كويس، لأن من غير الإثبات ده مش هقدر أقدم على أي حاجة تانية.',
-            "glossary": [],
-            "questions": {
-                'de': [
-                    ('Warum ist der Erzähler zum Amt gegangen?', ['Für einen neuen Ausweis', 'Für einen Termin beim Arzt', 'Für eine Wohnung'], 0),
-                    ('Wie lange hat er gewartet?', ['Zehn Minuten', 'Eine halbe Stunde', 'Zwei Stunden'], 1),
-                    ('Wie lange dauert die Bearbeitung?', ['Zwei Tage', 'Zwei Wochen', 'Zwei Monate'], 1),
-                ],
-                'nl': [
-                    ('Waarom ging de verteller naar de instantie?', ['Voor een nieuwe identiteitskaart', 'Voor een doktersafspraak', 'Voor een woning'], 0),
-                    ('Hoe lang heeft hij gewacht?', ['Tien minuten', 'Een half uur', 'Twee uur'], 1),
-                    ('Hoe lang duurt de verwerking?', ['Twee dagen', 'Twee weken', 'Twee maanden'], 1),
-                ],
-                'sv': [
-                    ('Varför gick berättaren till myndigheten?', ['För ett nytt id-kort', 'För en läkartid', 'För en bostad'], 0),
-                    ('Hur länge väntade han?', ['Tio minuter', 'En halvtimme', 'Två timmar'], 1),
-                    ('Hur länge tar handläggningen?', ['Två dagar', 'Två veckor', 'Två månader'], 1),
-                ],
-            },
-        },
-    },
-    {
-        "key": "u11",
+{
+        "key": "u09",
         "write_en": "your favourite celebration and how you celebrate it",
         "write_ar": "أحب مناسبة ليك وبتحتفل بيها إزاي",
         "words": """
@@ -1679,4 +1398,285 @@ The train delay was long, so I checked the timetable and asked for compensation.
                ("Grattis ___ bröllopet!", "till", "till"), ("Gästerna har ___ sig presenter.", "med", "ha med sig")]},
         },
     },
+{
+        "key": "u10",
+        "write_en": "a visit to an office: what you needed and what happened",
+        "write_ar": "زيارة لمصلحة: كنت محتاج إيه وإيه اللي حصل",
+        "words": """
+form | n | form | استمارة | das Formular, Formulare | het formulier, formulieren | en blankett, blanketter
+sign | v | to sign | يمضي | unterschreiben | ondertekenen | skriva under
+office_authority | n | public office, authority | مصلحة حكومية | das Amt, Ämter | het gemeentehuis, gemeentehuizen | en myndighet, myndigheter
+address | n | address | عنوان | die Adresse, Adressen | het adres, adressen | en adress, adresser
+documents | n | document | ورقة رسمية، مستند | das Dokument, Dokumente | het document, documenten | ett dokument, dokument
+wait | v | to wait | يستنى | warten | wachten | vänta
+question_ask | v | to ask | يسأل | fragen | vragen | fråga
+whether | conj | whether, if | إذا كان | ob | of | om
+open_adj | adj | open | مفتوح | geöffnet | open | öppen
+closed | adj | closed | مقفول | geschlossen | gesloten | stängd
+authority_office | n | public authority | مصلحة حكومية | die Behörde, Behörden | de overheidsdienst, overheidsdiensten | myndigheten, myndigheterna
+service_desk | n | service desk | شباك الخدمة | der Schalter, Schalter | het loket, loketten | disken, diskarna
+application_form | n | application form | استمارة طلب | das Antragsformular, Antragsformulare | het aanvraagformulier, aanvraagformulieren | ansökningsblanketten, ansökningsblanketterna
+id_card | n | identity card | بطاقة هوية | der Personalausweis, Personalausweise | de identiteitskaart, identiteitskaarten | id-kortet, id-korten
+residence_permit | n | residence permit | إقامة | die Aufenthaltsgenehmigung, Aufenthaltsgenehmigungen | de verblijfsvergunning, verblijfsvergunningen | uppehållstillståndet, uppehållstillstånden
+waiting_number | n | waiting number | رقم الانتظار | die Wartenummer, Wartenummern | het wachtnummer, wachtnummers | könumer, könumren
+queue | n | queue | طابور | die Warteschlange, Warteschlangen | de wachtrij, wachtrijen | kön, köerna
+waiting_room | n | waiting room | قاعة انتظار | das Wartezimmer, Wartezimmer | de wachtkamer, wachtkamers | väntrummet, väntrummen
+fee | n | fee | رسوم | die Gebühr, Gebühren | de administratiekosten | avgiften, avgifterna
+extension | n | extension | تمديد | die Verlängerung, Verlängerungen | de verlenging, verlengingen | förlängningen, förlängningarna
+rejection | n | rejection | رفض | die Ablehnung, Ablehnungen | de afwijzing, afwijzingen | avslaget, avslagen
+decision_letter | n | official decision | قرار رسمي | der Bescheid, Bescheide | de beschikking, beschikkingen | beslutet, besluten
+objection | n | objection | اعتراض | der Widerspruch, Widersprüche | het bezwaar, bezwaren | överklagandet, överklagandena
+penalty_fine | n | fine | غرامة | das Bußgeld, Bußgelder | de boete, boetes | en bot, böter 
+police_station | n | police station | قسم شرطة | die Polizeiwache, Polizeiwachen | het politiebureau, politiebureaus | polisstationen, polisstationerna
+official_n | n | official | موظف حكومي | der Beamte, Beamten | de ambtenaar, ambtenaren | tjänstemannen, tjänstemännen
+report_crime | v | to report a crime | يبلّغ عن جريمة | anzeigen | aangeven | anmäla
+theft | n | theft | سرقة | der Diebstahl, Diebstähle | de diefstal, diefstallen | stölden, stölderna
+lost_property | n | lost property office | مكتب المفقودات | das Fundbüro, Fundbüros | de balie gevonden voorwerpen | hittegodset
+tax_office | n | tax office | مصلحة الضرائب | das Finanzamt, Finanzämter | de belastingdienst | skatteverket
+tax_return | n | tax return | إقرار ضريبي | die Steuererklärung, Steuererklärungen | de belastingaangifte, belastingaangiften | deklarationen, deklarationerna
+town_hall | n | town hall | مبنى المحافظة | das Rathaus, Rathäuser | het stadhuis, stadhuizen | stadshuset, stadshusen
+civil_registry | n | civil registry | السجل المدني | das Standesamt, Standesämter | de burgerlijke stand | folkbokföringen
+border_control | n | border control | نقطة الحدود | die Grenzkontrolle, Grenzkontrollen | de grenscontrole, grenscontroles | gränskontrollen, gränskontrollerna
+customs_declaration | n | customs declaration | إقرار جمركي | die Zollerklärung, Zollerklärungen | de douaneaangifte, douaneaangiften | tulldeklarationen, tulldeklarationerna
+driving_licence | n | driving licence | رخصة سواقة | der Führerschein, Führerscheine | het rijbewijs, rijbewijzen | körkortet, körkorten
+vehicle_papers | n | vehicle registration | رخصة عربية | der Fahrzeugschein, Fahrzeugscheine | het kentekenbewijs, kentekenbewijzen | registreringsbeviset, registreringsbevisen
+parking_ticket | n | parking ticket | مخالفة انتظار | der Strafzettel, Strafzettel | de parkeerbon, parkeerbonnen | parkeringsboten, parkeringsboterna
+speeding | n | speeding | سرعة زيادة | die Geschwindigkeitsüberschreitung, Geschwindigkeitsüberschreitungen | de snelheidsovertreding, snelheidsovertredingen | fortkörningen, fortkörningarna
+accident | n | accident | حادثة | der Unfall, Unfälle | het ongeval, ongevallen | olyckan, olyckorna
+emergency_number | n | emergency number | رقم الطوارئ | der Notruf, Notrufe | het alarmnummer, alarmnummers | nödnumret, nödnumren
+fire_brigade | n | fire brigade | مطافي | die Feuerwehr | de brandweer | brandkåren
+permission | n | permission | تصريح | die Genehmigung, Genehmigungen | de toestemming, toestemmingen | tillståndet, tillstånden
+ban | n | ban | حظر | das Verbot, Verbote | het verbod, verboden | förbudet, förbuden
+regulation | n | regulation | لائحة | die Vorschrift, Vorschriften | het voorschrift, voorschriften | föreskriften, föreskrifterna
+small_print | n | small print | الشروط الصغيرة | das Kleingedruckte | de kleine lettertjes | det finstilta
+certified_translation | n | certified translation | ترجمة معتمدة | die beglaubigte Übersetzung | de beëdigde vertaling | den bestyrkta översättningen
+certify | v | to certify | يصادق على | beglaubigen | legaliseren | bestyrka
+submit | v | to submit | يقدّم | einreichen | indienen | lämna in
+fill_in | v | to fill in | يملا | ausfüllen | invullen | fylla i
+enclose | v | to enclose | يرفق | beilegen | bijvoegen | bifoga
+receipt_confirmation | n | acknowledgement of receipt | إيصال استلام | die Eingangsbestätigung, Eingangsbestätigungen | de ontvangstbevestiging, ontvangstbevestigingen | mottagningsbeviset, mottagningsbevisen
+reminder_letter | n | reminder letter | خطاب تنبيه | die Mahnung, Mahnungen | de aanmaning, aanmaningen | påminnelsen, påminnelserna
+overdue | adj | overdue | متأخر عن الميعاد | überfällig | achterstallig | försenad
+residence | n | place of residence | محل الإقامة | der Wohnsitz, Wohnsitze | de woonplaats, woonplaatsen | hemvisten, hemvisterna
+neighbour_dispute | n | neighbour dispute | خلاف مع الجيران | der Nachbarschaftsstreit, Nachbarschaftsstreite | het burenconflict, burenconflicten | grannbråket, grannbråken
+appointment_slot | n | appointment slot | ميعاد في المصلحة | der Termin beim Amt | de afspraak bij de instantie | tiden hos myndigheten
+form_field | n | form field | خانة في الاستمارة | das Formularfeld, Formularfelder | het formulierveld, formuliervelden | formulärfältet, formulärfälten
+record | n | record | سجل | die Akte, Akten | het dossier, dossiers | akten, akterna
+stamp | n | stamp | ختم | der Stempel, Stempel | de stempel, stempels | stämpeln, stämplarna
+resident | n | resident | مقيم | der Einwohner, Einwohner | de inwoner, inwoners | invånaren, invånarna
+subsidy | n | subsidy | دعم | die Beihilfe, Beihilfen | de toeslag, toeslagen | bidraget, bidragen
+employment_office | n | employment office | مكتب العمل | das Arbeitsamt, Arbeitsämter | het arbeidsbureau, arbeidsbureaus | arbetsförmedlingen
+benefit | n | benefit | إعانة | die Sozialhilfe | de bijstand | socialbidraget
+family_allowance | n | child benefit | إعانة أطفال | das Kindergeld | de kinderbijslag | barnbidraget
+application_status | n | application status | حالة الطلب | der Bearbeitungsstand | de status van de aanvraag | handläggningsstatus
+processing_time | n | processing time | مدة المعالجة | die Bearbeitungszeit, Bearbeitungszeiten | de verwerkingstijd, verwerkingstijden | handläggningstiden
+authority_letter | n | official letter | خطاب رسمي | das Behördenschreiben, Behördenschreiben | de overheidsbrief, overheidsbrieven | myndighetsbrevet, myndighetsbreven
+signed_copy | n | signed copy | نسخة موقعة | die unterzeichnete Kopie | de ondertekende kopie | den signerade kopian
+valid | adj | valid | ساري | gültig | geldig | giltig
+expired | adj | expired | منتهي | abgelaufen | verlopen | utgången
+urgent | adj | urgent | مستعجل | dringend | dringend | brådskande
+responsibility | n | responsibility | مسؤولية | die Zuständigkeit, Zuständigkeiten | de bevoegdheid, bevoegdheden | ansvarsområdet
+ombudsman | n | ombudsman | جهة تظلم | die Ombudsstelle, Ombudsstellen | de ombudsdienst | ombudsmannen
+registration_number | n | registration number | رقم قيد | die Aktenzeichen, Aktenzeichen | het dossiernummer, dossiernummers | diarienumret, diarienumren
+opening_hours_office | n | office hours | مواعيد العمل | die Öffnungszeiten der Behörde | de openingstijden van de instantie | myndighetens öppettider
+identity_check | n | identity check | تحقيق شخصية | die Identitätsprüfung, Identitätsprüfungen | de identiteitscontrole, identiteitscontroles | identitetskontrollen
+power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakterna
+notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarierna
+community | n | community | مجتمع محلي | die Gemeinde, Gemeinden | de gemeenschap, gemeenschappen | samfundet, samfunden
+rights | n | rights | حقوق | die Rechte | de rechten | rättigheterna
+charity | n | charity | جمعية خيرية | die Wohltätigkeit | het goede doel | välgörenheten
+public | adj | public | عام | öffentlich | openbaar | offentlig
+private | adj | private | خاص | privat | privé | privat
+security | n | security | أمن | die Sicherheit | de veiligheid | säkerheten
+safety | n | safety | سلامة | die Sicherheit am Arbeitsplatz | de veiligheid op het werk | säkerheten på jobbet
+plastic | n | plastic | بلاستيك | der Kunststoff, Kunststoffe | het plastic | plasten
+waste_n | n | waste | هدر | der Abfall | het afval | avfallet
+website | n | website | موقع | die Webseite, Webseiten | de website, websites | webbplatsen, webbplatserna
+link_n | n | link | لينك | der Link, Links | de link, links | länken, länkarna
+online | adj | online | أونلاين | online | online | online
+foreign | adj | foreign | أجنبي | ausländisch | buitenlands | utländsk
+currency | n | currency | عملة | die Währung, Währungen | de munteenheid, munteenheden | valutan, valutorna
+exchange_rate | n | exchange rate | سعر الصرف | der Wechselkurs, Wechselkurse | de wisselkoers, wisselkoersen | växelkursen, växelkurserna
+tour_guide | n | tour guide | مرشد سياحي | der Reiseleiter, Reiseleiter | de gids, gidsen | reseledaren, reseledarna
+""",
+        "sentences": """
+Please fill in the form. | من فضلك املا الاستمارة. | Bitte füllen Sie das Formular aus. | Vult u alstublieft het formulier in. | Var snäll och fyll i blanketten.
+Can you tell me whether the office is open? | ممكن تقولي إذا كانت المصلحة فاتحة؟ | Können Sie mir sagen, ob das Amt geöffnet ist? | Kunt u me zeggen of het gemeentehuis open is? | Kan ni säga mig om myndigheten är öppen?
+The form is signed here. | الاستمارة بتتمضي هنا. | Das Formular wird hier unterschrieben. | Het formulier wordt hier ondertekend. | Blanketten skrivs under här.
+I don't know where I have to wait. | مش عارف لازم أستنى فين. | Ich weiß nicht, wo ich warten muss. | Ik weet niet waar ik moet wachten. | Jag vet inte var jag måste vänta.
+I went to the public authority, took a waiting number and waited in the queue. | رحت المصلحة الحكومية وخدت رقم انتظار واستنيت في الطابور. | Ich bin zur Behörde gegangen, habe eine Wartenummer gezogen und in der Warteschlange gewartet. | Ik ging naar de overheidsdienst, nam een wachtnummer en wachtte in de wachtrij. | Jag gick till myndigheten, tog en könumer och väntade i kön.
+Fill in the application form and sign it at the service desk. | املا استمارة الطلب ووقعها عند شباك الخدمة. | Füll das Antragsformular aus und unterschreib es am Schalter. | Vul het aanvraagformulier in en onderteken het bij het loket. | Fyll i ansökningsblanketten och skriv under vid disken.
+You must enclose a photocopy of your identity card as proof. | لازم ترفق صورة من بطاقة الهوية كإثبات. | Du musst eine Kopie deines Personalausweises als Nachweis beilegen. | Je moet een kopie van je identiteitskaart als bewijs bijvoegen. | Du måste bifoga en kopia av ditt id-kort som bevis.
+My residence permit is valid until March, and the extension costs a fee. | إقامتي سارية لحد مارس، والتمديد بفلوس. | Meine Aufenthaltsgenehmigung ist bis März gültig, und die Verlängerung kostet eine Gebühr. | Mijn verblijfsvergunning is geldig tot maart en de verlenging kost administratiekosten. | Mitt uppehållstillstånd är giltigt till mars och förlängningen kostar en avgift.
+The deadline is Friday, and the processing time is six weeks. | آخر ميعاد الجمعة، ومدة المعالجة ست أسابيع. | Die Frist ist am Freitag, und die Bearbeitungszeit beträgt sechs Wochen. | De termijn is vrijdag en de verwerkingstijd is zes weken. | Tidsfristen är på fredag och handläggningstiden är sex veckor.
+The rejection came with a decision letter, so I filed an objection. | الرفض جه مع قرار رسمي، فقدمت اعتراض. | Die Ablehnung kam mit einem Bescheid, deshalb habe ich Widerspruch eingelegt. | De afwijzing kwam met een beschikking, dus ik diende bezwaar in. | Avslaget kom med ett beslut, så jag överklagade.
+At the police station I reported the theft and gave the officer my details. | في قسم الشرطة بلغت عن السرقة وديّت بياناتي للظابط. | Auf der Polizeiwache habe ich den Diebstahl angezeigt und dem Beamten meine Daten gegeben. | Op het politiebureau gaf ik de diefstal aan en gaf de ambtenaar mijn gegevens. | På polisstationen anmälde jag stölden och gav tjänstemannen mina uppgifter.
+The witness described the accident, and the ambulance came in five minutes. | الشاهد وصف الحادثة والإسعاف جه في خمس دقايق. | Der Zeuge hat den Unfall beschrieben, und der Krankenwagen kam in fünf Minuten. | De getuige beschreef het ongeval en de ambulance kwam binnen vijf minuten. | Vittnet beskrev olyckan och ambulansen kom inom fem minuter.
+I left my bag on the tram, so I asked at the lost property office. | سيبت شنطتي في الترام، فسألت في مكتب المفقودات. | Ich habe meine Tasche in der Straßenbahn liegen lassen, deshalb habe ich beim Fundbüro gefragt. | Ik liet mijn tas in de tram liggen, dus ik vroeg bij de balie gevonden voorwerpen. | Jag lämnade min väska på spårvagnen, så jag frågade på hittegodset.
+The tax office sent a reminder letter because the tax return is overdue. | مصلحة الضرائب بعتت خطاب تنبيه لأن الإقرار الضريبي متأخر. | Das Finanzamt hat eine Mahnung geschickt, weil die Steuererklärung überfällig ist. | De belastingdienst stuurde een aanmaning omdat de belastingaangifte achterstallig is. | Skatteverket skickade en påminnelse eftersom deklarationen är försenad.
+The town hall and the civil registry are in the same building. | مبنى المحافظة والسجل المدني في نفس العمارة. | Das Rathaus und das Standesamt sind im selben Gebäude. | Het stadhuis en de burgerlijke stand zijn in hetzelfde gebouw. | Stadshuset och folkbokföringen ligger i samma byggnad.
+At border control they asked for my visa and the customs declaration. | في نقطة الحدود طلبوا الفيزا والإقرار الجمركي. | Bei der Grenzkontrolle haben sie mein Visum und die Zollerklärung verlangt. | Bij de grenscontrole vroegen ze naar mijn visum en de douaneaangifte. | Vid gränskontrollen frågade de efter mitt visum och tulldeklarationen.
+I got a parking ticket, and my driving licence was in the vehicle papers. | خدت مخالفة انتظار، ورخصة السواقة كانت مع رخصة العربية. | Ich habe einen Strafzettel bekommen, und mein Führerschein lag bei den Fahrzeugscheinen. | Ik kreeg een parkeerbon en mijn rijbewijs lag bij de kentekenbewijzen. | Jag fick en parkeringsbot och mitt körkort låg bland registreringsbevisen.
+ Speeding is banned in some streets, and the regulation is strict. | السرعة الزيادة ممنوعة في شوارع معينة، واللائحة صارمة. | Geschwindigkeitsüberschreitung ist in manchen Straßen verboten, und die Vorschrift ist streng. | Snelheidsovertreding is in sommige straten verboden en het voorschrift is streng. | Fortkörning är förbjudet på vissa gator och föreskriften är sträng.
+The lawyer read the small print in the contract and asked for a certified translation. | المحامي قرا الشروط الصغيرة في العقد وطلب ترجمة معتمدة. | Der Anwalt hat das Kleingedruckte im Vertrag gelesen und eine beglaubigte Übersetzung verlangt. | De advocaat las de kleine lettertjes in het contract en vroeg een beëdigde vertaling. | Advokaten läste det finstilta i kontraktet och bad om en bestyrkt översättning.
+You must submit the documents before the deadline and keep the acknowledgement of receipt. | لازم تقدم المستندات قبل آخر ميعاد وتحتفظ بإيصال الاستلام. | Du musst die Unterlagen vor der Frist einreichen und die Eingangsbestätigung aufbewahren. | Je moet de documenten voor de termijn indienen en de ontvangstbevestiging bewaren. | Du måste lämna in handlingarna före tidsfristen och spara mottagningsbeviset.
+""",
+        "grammar": {
+            "de": G(("Indirect questions with ob, wo; passive (intro)", "الأسئلة غير المباشرة بـ ob وwo؛ المبني للمجهول"),
+                    ("A yes/no question inside a sentence starts with ob, and the verb goes to the end: Können Sie mir sagen, ob das Amt geöffnet ist? With a question word: Ich weiß nicht, wo ich warten muss.\n\nPresent passive = werden + participle: Das Formular wird hier unterschrieben. Die Formulare werden geprüft.",
+                     "سؤال الإجابة عليه أيوه/لأ لما يبقى جوه جملة بيبدأ بـ ob والفعل بيروح للآخر: Können Sie mir sagen, ob das Amt geöffnet ist? ومع أداة سؤال: Ich weiß nicht, wo ich warten muss.\n\nالمبني للمجهول في المضارع = werden + اسم المفعول: Das Formular wird hier unterschrieben. Die Formulare werden geprüft."),
+                    [("Wissen Sie, ___ das Amt offen ist?", "ob", "ob"), ("Ich weiß nicht, wo ich warten ___.", "muss", "müssen"),
+                     ("Das Formular ___ hier unterschrieben.", "wird", "werden"), ("Bitte füllen Sie das Formular ___.", "aus", "ausfüllen")]),
+            "nl": G(("of in indirect questions; passive with worden", "of في الأسئلة غير المباشرة؛ المجهول بـ worden"),
+                    ("Indirect yes/no questions use of (not als!): Kunt u me zeggen of het gemeentehuis open is? The verb goes to the end: Ik weet niet waar ik moet wachten.\n\nPresent passive: worden + participle: Het formulier wordt hier ondertekend. De documenten worden gecontroleerd.\n\ninvullen splits: Vult u het formulier in.",
+                     "الأسئلة غير المباشرة أيوه/لأ بـ of (مش als!): Kunt u me zeggen of het gemeentehuis open is? والفعل بيروح للآخر: Ik weet niet waar ik moet wachten.\n\nالمجهول في المضارع: worden + اسم المفعول: Het formulier wordt hier ondertekend. De documenten worden gecontroleerd.\n\ninvullen بينفصل: Vult u het formulier in."),
+                    [("Weet u ___ het open is?", "of", "of"), ("Het formulier ___ hier ondertekend.", "wordt", "worden"),
+                     ("Vult u het formulier ___.", "in", "invullen"), ("Ik weet niet waar ik ___ wachten.", "moet", "moeten")]),
+            "sv": {"title": ("Indirect questions and the -s passive", "السؤال غير المباشر والمبني للمجهول بـ ‎-s"),
+ "text": ("Indirect yes/no questions use om: Kan ni säga mig om myndigheten är öppen? With question words keep the word: Jag vet inte var jag måste vänta. inte goes before the verb: Jag vet inte om han inte kommer.\n\nPassive: add -s to the verb: Blanketten skrivs under här (is signed). Det talas svenska här.\n\nPolite request: Var snäll och fyll i blanketten.",
+          "السؤال غير المباشر أيوه/لأ بـ om: Kan ni säga mig om myndigheten är öppen? (ممكن تقولي لو المصلحة فاتحة؟) ومع أدوات السؤال خليها: Jag vet inte var jag måste vänta. وinte بتيجي قبل الفعل.\n\nالمبني للمجهول: زوّد ‎-s للفعل: Blanketten skrivs under här (الاستمارة بتتمضي هنا). Det talas svenska här (هنا بيتكلموا سويدي).\n\nالطلب المؤدب: Var snäll och fyll i blanketten (لو سمحت املا الاستمارة)."),
+ "exercises": [("Kan ni säga mig ___ kontoret är öppet? (whether)", "om", "om"), ("Blanketten ___ under här. (skriva, passive)", "skrivs", "skriva"),
+               ("Jag vet inte ___ jag måste vänta. (where)", "var", "var"), ("Var snäll och ___ i blanketten. (fylla)", "fyll", "fylla")]},
+        },
+        "text": {
+            "slug": 'at_the_office',
+            "title": {
+                'de': 'Ein Tag beim Amt',
+                'nl': 'Een dag bij de instantie',
+                'sv': 'En dag hos myndigheten',
+            },
+            "body": {
+                'de': 'Am Montag bin ich früh zum Amt gegangen, weil ich einen neuen Ausweis brauchte. Vor der Tür stand eine lange Schlange. Ich habe eine Wartenummer gezogen und im Wartezimmer eine halbe Stunde gewartet. Die Beamtin war freundlich, aber sie hat gesagt: Sie brauchen noch eine Kopie und ein Foto. Zum Glück hatte ich alles dabei. Ich habe das Formular ausgefüllt, unterschrieben und die Gebühr bezahlt. Die Bearbeitung dauert zwei Wochen. Wenn der Bescheid kommt, muss ich ihn abholen und gut aufbewahren, denn ohne diesen Nachweis kann ich nichts anderes beantragen.',
+                'nl': 'Op maandag ben ik vroeg naar de instantie gegaan omdat ik een nieuwe identiteitskaart nodig had. Voor de deur stond een lange rij. Ik nam een wachtnummer en wachtte een half uur in de wachtkamer. De ambtenaar was vriendelijk, maar ze zei: u hebt nog een kopie en een foto nodig. Gelukkig had ik alles bij me. Ik heb het formulier ingevuld, ondertekend en de administratiekosten betaald. De verwerking duurt twee weken. Als de beschikking komt, moet ik die ophalen en goed bewaren, want zonder dat bewijs kan ik niets anders aanvragen.',
+                'sv': 'På måndagen gick jag tidigt till myndigheten eftersom jag behövde ett nytt id-kort. Framför dörren stod en lång kö. Jag tog en könumer och väntade en halvtimme i väntrummet. Tjänstemannen var vänlig men hon sa: du behöver en kopia och ett foto till. Lyckligtvis hade jag allt med mig. Jag fyllde i blanketten, skrev under och betalade avgiften. Handläggningen tar två veckor. När beslutet kommer måste jag hämta det och förvara det väl, för utan det beviset kan jag inte ansöka om något annat.',
+            },
+            "en": 'On Monday I went to the authority early because I needed a new identity card. There was a long queue in front of the door. I took a waiting number and waited half an hour in the waiting room. The official was friendly, but she said: you still need a copy and a photo. Luckily I had everything with me. I filled in the form, signed it and paid the fee. Processing takes two weeks. When the decision comes, I have to collect it and keep it safe, because without that proof I cannot apply for anything else.',
+            "ar": 'يوم الاتنين رحت المصلحة بدري عشان كنت محتاج بطاقة هوية جديدة. كان في طابور طويل قدام الباب. خدت رقم انتظار واستنيت نص ساعة في قاعة الانتظار. الموظفة كانت لطيفة، بس قالت لي: لسه محتاج صورة ونسخة. لحسن الحظ كان معايا كل حاجة. ملايت الاستمارة ووقّعتها ودفعت الرسوم. المعالجة بتاخد أسبوعين. لما القرار يجي لازم أستلمه وأحفظه كويس، لأن من غير الإثبات ده مش هقدر أقدم على أي حاجة تانية.',
+            "glossary": [],
+            "questions": {
+                'de': [
+                    ('Warum ist der Erzähler zum Amt gegangen?', ['Für einen neuen Ausweis', 'Für einen Termin beim Arzt', 'Für eine Wohnung'], 0),
+                    ('Wie lange hat er gewartet?', ['Zehn Minuten', 'Eine halbe Stunde', 'Zwei Stunden'], 1),
+                    ('Wie lange dauert die Bearbeitung?', ['Zwei Tage', 'Zwei Wochen', 'Zwei Monate'], 1),
+                ],
+                'nl': [
+                    ('Waarom ging de verteller naar de instantie?', ['Voor een nieuwe identiteitskaart', 'Voor een doktersafspraak', 'Voor een woning'], 0),
+                    ('Hoe lang heeft hij gewacht?', ['Tien minuten', 'Een half uur', 'Twee uur'], 1),
+                    ('Hoe lang duurt de verwerking?', ['Twee dagen', 'Twee weken', 'Twee maanden'], 1),
+                ],
+                'sv': [
+                    ('Varför gick berättaren till myndigheten?', ['För ett nytt id-kort', 'För en läkartid', 'För en bostad'], 0),
+                    ('Hur länge väntade han?', ['Tio minuter', 'En halvtimme', 'Två timmar'], 1),
+                    ('Hur länge tar handläggningen?', ['Två dagar', 'Två veckor', 'Två månader'], 1),
+                ],
+            },
+        },
+    },
+{
+        "key": "u11",
+        "write_en": "how you use your phone and the internet",
+        "write_ar": "بتستخدم الموبايل والإنترنت إزاي",
+        "words": """
+phone | n | mobile phone | موبايل | das Handy, Handys | de mobiel, mobielen | en mobil, mobiler
+internet | n | internet | إنترنت | das Internet | het internet | internet
+send | v | to send | يبعت | schicken | sturen | skicka
+fast | adj | fast | سريع | schnell | snel | snabb
+better | adj | better | أحسن | besser | beter | bättre
+if_cond | conj | if, whenever | لو، لما | wenn | als | om
+than | conj | than | من (للمقارنة) | als | dan | än
+smartphone | n | smartphone | موبايل | das Smartphone, Smartphones | de smartphone, smartphones | en smartphone, smartphonar
+laptop | n | laptop | لابتوب | der Laptop, Laptops | de laptop, laptops | en laptop, laptopar
+tablet | n | tablet | تابلت | das Tablet, Tablets | de tablet, tablets | en surfplatta, surfplattor
+screen | n | screen | شاشة | der Bildschirm, Bildschirme | het scherm, schermen | en skärm, skärmar
+keyboard | n | keyboard | كيبورد | die Tastatur, Tastaturen | het toetsenbord, toetsenborden | ett tangentbord, tangentbord
+charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opladers | en laddare, laddare
+battery | n | battery | بطارية | der Akku, Akkus | de batterij, batterijen | ett batteri, batterier
+wifi | n | wifi | واي فاي | das WLAN | de wifi | wifi, wifi
+password | n | password | باسورد | das Passwort, Passwörter | het wachtwoord, wachtwoorden | ett lösenord, lösenord
+app | n | app | تطبيق | die App, Apps | de app, apps | en app, appar
+download | v | to download | ينزّل | herunterladen | downloaden | ladda ner
+upload | v | to upload | يرفع | hochladen | uploaden | ladda upp
+install | v | to install | يثبّت | installieren | installeren | installera
+update | v | to update | يحدّث | aktualisieren | bijwerken | uppdatera
+save | v | to save (a file) | يحفظ | speichern | opslaan | spara
+delete | v | to delete | يمسح | löschen | verwijderen | radera
+file | n | file | ملف | die Datei, Dateien | het bestand, bestanden | en fil, filer
+folder | n | folder | فولدر | der Ordner, Ordner | de map, mappen | en mapp, mappar
+cloud | n | cloud storage | تخزين سحابي | die Cloud | de cloud | molnet, molnet
+backup | n | backup | نسخة احتياطية | die Sicherung, Sicherungen | de back-up, back-ups | en säkerhetskopia, säkerhetskopior
+virus | n | virus | فيروس | der Virus, Viren | het virus, virussen | ett virus, virus
+spam | n | spam | سبام | der Spam | de spam | skräppost, skräppost
+notification | n | notification | إشعار | die Benachrichtigung, Benachrichtigungen | de melding, meldingen | en avisering, aviseringar
+email_address | n | email address | إيميل | die E-Mail-Adresse, E-Mail-Adressen | het e-mailadres, e-mailadressen | en e-postadress, e-postadresser
+social_media | n | social media | سوشيال ميديا | die sozialen Medien | de sociale media | sociala medier
+post_n | n | post | بوست | der Beitrag, Beiträge | de post, posts | ett inlägg, inlägg
+comment | n | comment | كومنت | der Kommentar, Kommentare | de reactie, reacties | en kommentar, kommentarer
+like_v | v | to like (online) | يعمل لايك | liken | liken | gilla
+follower | n | follower | متابع | der Follower, Follower | de volger, volgers | en följare, följare
+influencer | n | influencer | مؤثر | der Influencer, Influencer | de influencer, influencers | en influerare, influerare
+stream | v | to stream | يشغّل أونلاين | streamen | streamen | streama
+series | n | series | مسلسل | die Serie, Serien | de serie, series | en serie, serier
+episode | n | episode | حلقة | die Folge, Folgen | de aflevering, afleveringen | ett avsnitt, avsnitt
+documentary | n | documentary | فيلم وثائقي | die Dokumentation, Dokumentationen | de documentaire, documentaires | en dokumentär, dokumentärer
+newspaper | n | newspaper | جريدة | die Zeitung, Zeitungen | de krant, kranten | en tidning, tidningar
+magazine | n | magazine | مجلة | die Zeitschrift, Zeitschriften | het tijdschrift, tijdschriften | en tidskrift, tidskrifter
+advertisement | n | advertisement | إعلان | die Werbung, Werbungen | de advertentie, advertenties | en annons, annonser
+subscription | n | subscription | اشتراك | das Abo, Abos | het abonnement, abonnementen | en prenumeration, prenumerationer
+channel | n | channel | قناة | der Kanal, Kanäle | het kanaal, kanalen | en kanal, kanaler
+podcast | n | podcast | بودكاست | der Podcast, Podcasts | de podcast, podcasts | en podd, poddar
+headphones | n | headphones | هيدفون | die Kopfhörer | de koptelefoon, koptelefoons | hörlurar, hörlurar
+speaker | n | speaker | سماعة | der Lautsprecher, Lautsprecher | de luidspreker, luidsprekers | en högtalare, högtalare
+camera | n | camera | كاميرا | die Kamera, Kameras | de camera, camera's | en kamera, kameror
+console | n | games console | جهاز ألعاب | die Konsole, Konsolen | de console, consoles | en konsol, konsoler
+privacy | n | privacy | خصوصية | die Privatsphäre | de privacy | integritet, integritet
+settings | n | settings | إعدادات | die Einstellungen | de instellingen | inställningar, inställningar
+log_in | v | to log in | يدخل على الحساب | sich anmelden | inloggen | logga in
+log_out | v | to log out | يطلع من الحساب | sich abmelden | uitloggen | logga ut
+search_v | v | to search | يدوّر | suchen | zoeken | söka
+screen_time | n | screen time | وقت الشاشة | die Bildschirmzeit | de schermtijd | skärmtid, skärmtid
+smart_home | n | smart home | بيت ذكي | das Smart Home | het slimme huis | smarta hem, smarta hem
+cable | n | cable | كابل | das Kabel, Kabel | de kabel, kabels | en kabel, kablar
+plug | n | plug | فيشة | der Stecker, Stecker | de stekker, stekkers | en kontakt, kontakter
+""",
+        "sentences": """
+My new phone is faster than the old one. | موبايلي الجديد أسرع من القديم. | Mein neues Handy ist schneller als das alte. | Mijn nieuwe mobiel is sneller dan de oude. | Min nya mobil är snabbare än den gamla.
+If I have time, I'll send you a message. | لو عندي وقت هبعتلك رسالة. | Wenn ich Zeit habe, schicke ich dir eine Nachricht. | Als ik tijd heb, stuur ik je een bericht. | Om jag har tid skickar jag ett meddelande till dig.
+I read the newspaper on the internet. | بقرا الجرنال على النت. | Ich lese die Zeitung im Internet. | Ik lees de krant op internet. | Jag läser tidningen på internet.
+This is the best computer. | ده أحسن كمبيوتر. | Das ist der beste Computer. | Dit is de beste computer. | Det här är den bästa datorn.
+My smartphone, my laptop and my tablet are all on the same account. | الموبايل واللابتوب والتابلت كلهم على نفس الحساب. | Mein Smartphone, mein Laptop und mein Tablet sind alle im selben Konto. | Mijn smartphone, mijn laptop en mijn tablet zitten allemaal op hetzelfde account. | Min smartphone, min laptop och min surfplatta är alla på samma konto.
+The battery is empty, where is the charger and the cable? | البطارية فاضية، فين الشاحن والكابل؟ | Der Akku ist leer, wo sind das Ladegerät und das Kabel? | De batterij is leeg, waar zijn de oplader en de kabel? | Batteriet är tomt, var är laddaren och kabeln?
+I forgot my password, so I cannot log in to the app. | نسيت الباسورد، فمش قادر أدخل على التطبيق. | Ich habe mein Passwort vergessen, deshalb kann ich mich nicht in der App anmelden. | Ik ben mijn wachtwoord vergeten, dus ik kan niet inloggen in de app. | Jag har glömt mitt lösenord, så jag kan inte logga in i appen.
+Download the file, save it in a folder and make a backup in the cloud. | نزّل الملف، احفظه في فولدر، واعمل نسخة احتياطية في السحابة. | Lade die Datei herunter, speichere sie in einem Ordner und mache eine Sicherung in der Cloud. | Download het bestand, sla het op in een map en maak een back-up in de cloud. | Ladda ner filen, spara den i en mapp och gör en säkerhetskopia i molnet.
+Do not open that email; it has a virus and a lot of spam. | متفتحش الإيميل ده؛ فيه فيروس وسبام كتير. | Öffne diese E-Mail nicht; sie hat einen Virus und viel Spam. | Open die e-mail niet; er zit een virus en veel spam in. | Öppna inte det mejlet, det har ett virus och mycket skräppost.
+Turn off the notifications and check the settings of your email address. | اقفل الإشعارات وكشف على إعدادات الإيميل بتاعك. | Schalte die Benachrichtigungen aus und prüfe die Einstellungen deiner E-Mail-Adresse. | Zet de meldingen uit en controleer de instellingen van je e-mailadres. | Stäng av aviseringarna och kontrollera inställningarna för din e-postadress.
+On social media she posts a photo every day and reads every comment. | على السوشيال ميديا بتنزل صورة كل يوم وتقرا كل كومنت. | In den sozialen Medien postet sie jeden Tag ein Foto und liest jeden Kommentar. | Op sociale media plaatst ze elke dag een foto en leest ze elke reactie. | På sociala medier lägger hon upp ett foto varje dag och läser varje kommentar.
+I like her post; she has a lot of followers and she is an influencer. | عملت لايك للبوست بتاعها؛ عندها متابعين كتير وهي مؤثرة. | Ich like ihren Beitrag; sie hat viele Follower und ist Influencerin. | Ik like haar post; ze heeft veel volgers en ze is influencer. | Jag gillar hennes inlägg, hon har många följare och hon är influerare.
+We stream a series every evening, one episode at a time. | بنشغّل مسلسل كل ليلة، حلقة كل مرة. | Wir streamen jeden Abend eine Serie, Folge für Folge. | We streamen elke avond een serie, aflevering voor aflevering. | Vi streamar en serie varje kväll, ett avsnitt i taget.
+The documentary is on channel two after the news. | الفيلم الوثائقي على القناة التانية بعد الأخبار. | Die Dokumentation läuft auf Kanal zwei nach den Nachrichten. | De documentaire is op kanaal twee na het nieuws. | Dokumentären är på kanal två efter nyheterna.
+The journalist wrote an article with a strong headline in the newspaper. | الصحفي كتب مقال بعنوان قوي في الجريدة. | Der Journalist hat einen Artikel mit einer starken Schlagzeile in der Zeitung geschrieben. | De journalist schreef een artikel met een sterke kop in de krant. | Journalisten skrev en artikel med en stark rubrik i tidningen.
+I read a magazine on my tablet, and I listen to a podcast with headphones. | بقرا مجلة على التابلت، وبسمع بودكاست بالهيدفون. | Ich lese eine Zeitschrift auf dem Tablet und höre einen Podcast mit Kopfhörern. | Ik lees een tijdschrift op mijn tablet en ik luister naar een podcast met een koptelefoon. | Jag läser en tidskrift på surfplattan och lyssnar på en podd med hörlurar.
+The advertisement offers a cheap subscription for the speaker and the camera. | الإعلان بيعرض اشتراك رخيص للسماعة والكاميرا. | Die Werbung bietet ein günstiges Abo für den Lautsprecher und die Kamera. | De advertentie biedt een goedkoop abonnement voor de luidspreker en de camera. | Annonsen erbjuder en billig prenumeration för högtalaren och kameran.
+My screen time is too high because I play on the console every night. | وقت الشاشة عندي عالي أوي عشان بلعب على جهاز الألعاب كل ليلة. | Meine Bildschirmzeit ist zu hoch, weil ich jeden Abend an der Konsole spiele. | Mijn schermtijd is te hoog omdat ik elke avond op de console speel. | Min skärmtid är för hög eftersom jag spelar på konsolen varje kväll.
+Privacy matters: use a long password and log out on shared screens. | الخصوصية مهمة: استخدم باسورد طويل واطلع من الحساب على الشاشات المشتركة. | Datenschutz ist wichtig: Benutze ein langes Passwort und melde dich an geteilten Bildschirmen ab. | Privacy is belangrijk: gebruik een lang wachtwoord en log uit op gedeelde schermen. | Integritet är viktigt: använd ett långt lösenord och logga ut på delade skärmar.
+I search for the file, plug in the keyboard and update the smart home app. | بدوّر على الملف، بوصل الكيبورد، وبحدّث تطبيق البيت الذكي. | Ich suche die Datei, stecke die Tastatur ein und aktualisiere die Smart-Home-App. | Ik zoek het bestand, sluit het toetsenbord aan en werk de slimme-huis-app bij. | Jag söker filen, kopplar in tangentbordet och uppdaterar appen för smarta hem.
+""",
+        "grammar": {
+            "de": G(("Comparative, superlative and wenn", "المقارنة والتفضيل وwenn"),
+                    ("Comparative: adjective + -er + als: schneller als. Superlative: am + -sten (am schnellsten) or der/die/das + -ste (der schnellste). Short words often add an umlaut: alt → älter, groß → größer. Irregular: gut → besser → am besten, viel → mehr → am meisten.\n\nwenn (if, whenever) sends the verb to the end; the main clause then starts with its verb: Wenn ich Zeit habe, schicke ich dir eine Nachricht.",
+                     "المقارنة: الصفة + ‎-er + als: schneller als. والتفضيل: am + ‎-sten (am schnellsten) أو der/die/das + ‎-ste (der schnellste). الكلمات القصيرة غالبًا بتاخد أوملاوت: alt ← älter، groß ← größer. والشاذ: gut ← besser ← am besten، viel ← mehr ← am meisten.\n\nwenn (لو/لما) بتبعت الفعل للآخر، والجملة الأساسية تبدأ بفعلها: Wenn ich Zeit habe, schicke ich dir eine Nachricht."),
+                    [("Mein Handy ist ___ als das alte. (schnell)", "schneller", "schnell"), ("Das ist der ___ Computer. (gut)", "beste", "gut"),
+                     ("Wenn ich Zeit ___, schreibe ich dir.", "habe", "haben"), ("Er ist ___ als ich. (alt)", "älter", "alt")]),
+            "nl": G(("Comparative with dan, and als (if)", "المقارنة بـ dan، وals (لو)"),
+                    ("Comparative: adjective + -er + dan: sneller dan. Superlative: -st: het snelst, de snelste. After r add -der: duur → duurder. Irregular: goed → beter → best, veel → meer → meest.\n\nCareful: German als (than) = Dutch dan; Dutch als = if/when: Als ik tijd heb, stuur ik je een bericht. The main clause after it starts with the verb.",
+                     "المقارنة: الصفة + ‎-er + dan: sneller dan. والتفضيل: ‎-st: het snelst، de snelste. بعد r زوّد ‎-der: duur ← duurder. والشاذ: goed ← beter ← best، veel ← meer ← meest.\n\nخلي بالك: als الألمانية (من، للمقارنة) = dan بالهولندي؛ وals الهولندية = لو/لما: Als ik tijd heb, stuur ik je een bericht. والجملة الأساسية بعدها تبدأ بالفعل."),
+                    [("Mijn mobiel is sneller ___ de oude.", "dan", "dan"), ("Dit is de ___ computer. (goed)", "beste", "goed"),
+                     ("___ ik tijd heb, stuur ik je een bericht.", "Als", "als"), ("Hij is ___ dan ik. (oud)", "ouder", "oud")]),
+            "sv": {"title": ("Comparative, superlative and om", "المقارنة والتفضيل وom"),
+ "text": ("Comparative: adjective + -are: snabb → snabbare. Superlative: + -ast: snabbast. Irregular: bra → bättre → bäst, stor → större → störst, gammal → äldre → äldst.\n\nthan = än: Min nya mobil är snabbare än den gamla.\n\nom = if: Om jag har tid skickar jag ett meddelande. The main clause after the om-clause starts with the verb.",
+          "المقارنة: صفة + ‎-are: snabb ← snabbare (أسرع). التفضيل: + ‎-ast: snabbast (الأسرع). الشاذ: bra ← bättre ← bäst، stor ← större ← störst، gammal ← äldre ← äldst.\n\n«من» في المقارنة = än: Min nya mobil är snabbare än den gamla.\n\nom = لو: Om jag har tid skickar jag ett meddelande. والجملة الرئيسية بعد جملة om بتبدأ بالفعل."),
+ "exercises": [("Mobilen är ___ än den gamla. (snabb)", "snabbare", "snabb"), ("Det här är den ___ datorn. (bra)", "bästa", "bra"),
+               ("___ jag har tid skickar jag ett meddelande. (if)", "Om", "om"), ("Min mobil är bättre ___ din.", "än", "än")],
+ "table": [["", "comparative", "superlative"], ["snabb", "snabbare", "snabbast"], ["bra", "bättre", "bäst"], ["stor", "större", "störst"], ["gammal", "äldre", "äldst"]]},
+        },
+    }
 ]
