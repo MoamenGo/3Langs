@@ -158,6 +158,7 @@
     "nl.a1.u03.v01",
     "nl.a1.u03.v02",
     "nl.a1.u03.v03",
+    "nl.a1.u03.v04",
     "nl.a1.u03.l03",
     "nl.a1.u03.l04",
     "nl.a1.u03.l05",
@@ -212,6 +213,7 @@
     "nl.a1.u04.v01",
     "nl.a1.u04.v02",
     "nl.a1.u04.v03",
+    "nl.a1.u04.v04",
     "nl.a1.u04.l03",
     "nl.a1.u04.l04",
     "nl.a1.u04.l05",
@@ -268,7 +270,8 @@
     "nl.a1.u05.l03",
     "nl.a1.u05.l04",
     "nl.a1.u05.l05",
-    "nl.a1.u05.l06"
+    "nl.a1.u05.l06",
+    "nl.a1.u05.l07"
    ],
    "sharedUnitId": "u.a1.05",
    "exerciseIds": [
@@ -318,7 +321,8 @@
     "nl.a1.u06.l04",
     "nl.a1.u06.l05",
     "nl.a1.u06.l06",
-    "nl.a1.u06.l07"
+    "nl.a1.u06.l07",
+    "nl.a1.u06.l08"
    ],
    "sharedUnitId": "u.a1.06",
    "exerciseIds": [
@@ -366,7 +370,8 @@
     "nl.a1.u07.l04",
     "nl.a1.u07.l05",
     "nl.a1.u07.l06",
-    "nl.a1.u07.l07"
+    "nl.a1.u07.l07",
+    "nl.a1.u07.l08"
    ],
    "sharedUnitId": "u.a1.07",
    "exerciseIds": [
@@ -418,7 +423,8 @@
     "nl.a1.u08.l04",
     "nl.a1.u08.l05",
     "nl.a1.u08.l06",
-    "nl.a1.u08.l07"
+    "nl.a1.u08.l07",
+    "nl.a1.u08.l08"
    ],
    "sharedUnitId": "u.a1.08",
    "exerciseIds": [
@@ -471,7 +477,8 @@
     "nl.a1.u09.l04",
     "nl.a1.u09.l05",
     "nl.a1.u09.l06",
-    "nl.a1.u09.l07"
+    "nl.a1.u09.l07",
+    "nl.a1.u09.l08"
    ],
    "sharedUnitId": "u.a1.09",
    "exerciseIds": [
@@ -573,7 +580,8 @@
     "nl.a1.u11.l03",
     "nl.a1.u11.l04",
     "nl.a1.u11.l05",
-    "nl.a1.u11.l06"
+    "nl.a1.u11.l06",
+    "nl.a1.u11.l07"
    ],
    "sharedUnitId": "u.a1.11",
    "exerciseIds": [
@@ -1056,12 +1064,7 @@
     "nl.a1.vocab.groot",
     "nl.a1.vocab.klein",
     "nl.a1.vocab.mooi",
-    "nl.a1.vocab.tafel",
-    "nl.a1.vocab.stoel",
-    "nl.a1.vocab.bed",
-    "nl.a1.vocab.bank",
-    "nl.a1.vocab.kast",
-    "nl.a1.vocab.lamp"
+    "nl.a1.vocab.tafel"
    ]
   },
   {
@@ -1074,6 +1077,11 @@
     "ar": "البيت والسكن: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.stoel",
+    "nl.a1.vocab.bed",
+    "nl.a1.vocab.bank",
+    "nl.a1.vocab.kast",
+    "nl.a1.vocab.lamp",
     "nl.a1.vocab.raam",
     "nl.a1.vocab.deur",
     "nl.a1.vocab.nieuw",
@@ -1082,16 +1090,7 @@
     "nl.a1.vocab.licht",
     "nl.a1.vocab.kelder",
     "nl.a1.vocab.gang",
-    "nl.a1.vocab.garage",
-    "nl.a1.vocab.plank",
-    "nl.a1.vocab.tapijt",
-    "nl.a1.vocab.gordijn",
-    "nl.a1.vocab.kussen",
-    "nl.a1.vocab.deken",
-    "nl.a1.vocab.handdoek",
-    "nl.a1.vocab.zeep",
-    "nl.a1.vocab.tandenborstel",
-    "nl.a1.vocab.koelkast"
+    "nl.a1.vocab.garage"
    ]
   },
   {
@@ -1104,11 +1103,32 @@
     "ar": "البيت والسكن: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.plank",
+    "nl.a1.vocab.tapijt",
+    "nl.a1.vocab.gordijn",
+    "nl.a1.vocab.kussen",
+    "nl.a1.vocab.deken",
+    "nl.a1.vocab.handdoek",
+    "nl.a1.vocab.zeep",
+    "nl.a1.vocab.tandenborstel",
+    "nl.a1.vocab.koelkast",
     "nl.a1.vocab.fornuis",
     "nl.a1.vocab.oven",
     "nl.a1.vocab.wasmachine",
     "nl.a1.vocab.stofzuiger",
-    "nl.a1.vocab.vaat",
+    "nl.a1.vocab.vaat"
+   ]
+  },
+  {
+   "id": "nl.a1.u03.v04",
+   "unitId": "nl.a1.u03",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Home and living: words 4",
+    "ar": "البيت والسكن: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.afval",
     "nl.a1.vocab.stopcontact",
     "nl.a1.vocab.licht_2",
@@ -1128,7 +1148,7 @@
   {
    "id": "nl.a1.u03.l03",
    "unitId": "nl.a1.u03",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "de ولا het؟",
@@ -1150,7 +1170,7 @@
   {
    "id": "nl.a1.u03.l04",
    "unitId": "nl.a1.u03",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: في البيت",
@@ -1170,7 +1190,7 @@
   {
    "id": "nl.a1.u03.l05",
    "unitId": "nl.a1.u03",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: شقة سارة الجديدة",
@@ -1182,7 +1202,7 @@
   {
    "id": "nl.a1.u03.l06",
    "unitId": "nl.a1.u03",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 3",
@@ -1269,12 +1289,7 @@
     "nl.a1.vocab.rijst",
     "nl.a1.vocab.aardappel",
     "nl.a1.vocab.water",
-    "nl.a1.vocab.koffie",
-    "nl.a1.vocab.thee",
-    "nl.a1.vocab.melk",
-    "nl.a1.vocab.sap",
-    "nl.a1.vocab.eten",
-    "nl.a1.vocab.drinken"
+    "nl.a1.vocab.koffie"
    ]
   },
   {
@@ -1287,6 +1302,11 @@
     "ar": "الأكل والشرب: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.thee",
+    "nl.a1.vocab.melk",
+    "nl.a1.vocab.sap",
+    "nl.a1.vocab.eten",
+    "nl.a1.vocab.drinken",
     "nl.a1.vocab.willen",
     "nl.a1.vocab.ontbijt",
     "nl.a1.vocab.lunch",
@@ -1296,16 +1316,7 @@
     "nl.a1.vocab.dorst",
     "nl.a1.vocab.lepel",
     "nl.a1.vocab.vork",
-    "nl.a1.vocab.mes",
-    "nl.a1.vocab.bord",
-    "nl.a1.vocab.kopje",
-    "nl.a1.vocab.glas",
-    "nl.a1.vocab.servet",
-    "nl.a1.vocab.soep",
-    "nl.a1.vocab.ham",
-    "nl.a1.vocab.honing",
-    "nl.a1.vocab.jam",
-    "nl.a1.vocab.yoghurt"
+    "nl.a1.vocab.mes"
    ]
   },
   {
@@ -1318,11 +1329,32 @@
     "ar": "الأكل والشرب: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.bord",
+    "nl.a1.vocab.kopje",
+    "nl.a1.vocab.glas",
+    "nl.a1.vocab.servet",
+    "nl.a1.vocab.soep",
+    "nl.a1.vocab.ham",
+    "nl.a1.vocab.honing",
+    "nl.a1.vocab.jam",
+    "nl.a1.vocab.yoghurt",
     "nl.a1.vocab.ijs",
     "nl.a1.vocab.wijn",
     "nl.a1.vocab.bier",
     "nl.a1.vocab.cola",
-    "nl.a1.vocab.mineraalwater",
+    "nl.a1.vocab.mineraalwater"
+   ]
+  },
+  {
+   "id": "nl.a1.u04.v04",
+   "unitId": "nl.a1.u04",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Food and drink: words 4",
+    "ar": "الأكل والشرب: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.peper",
     "nl.a1.vocab.azijn",
     "nl.a1.vocab.saus",
@@ -1343,7 +1375,7 @@
   {
    "id": "nl.a1.u04.l03",
    "unitId": "nl.a1.u04",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "عايز قهوة، و geen",
@@ -1365,7 +1397,7 @@
   {
    "id": "nl.a1.u04.l04",
    "unitId": "nl.a1.u04",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: طلب الأكل",
@@ -1385,7 +1417,7 @@
   {
    "id": "nl.a1.u04.l05",
    "unitId": "nl.a1.u04",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: في الكافيه",
@@ -1397,7 +1429,7 @@
   {
    "id": "nl.a1.u04.l06",
    "unitId": "nl.a1.u04",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 4",
@@ -1489,15 +1521,7 @@
     "nl.a1.vocab.markt",
     "nl.a1.vocab.kiosk",
     "nl.a1.vocab.boekhandel",
-    "nl.a1.vocab.warenhuis",
-    "nl.a1.vocab.boter",
-    "nl.a1.vocab.kip",
-    "nl.a1.vocab.pasta",
-    "nl.a1.vocab.suiker",
-    "nl.a1.vocab.zout",
-    "nl.a1.vocab.olie",
-    "nl.a1.vocab.ui",
-    "nl.a1.vocab.salade"
+    "nl.a1.vocab.warenhuis"
    ]
   },
   {
@@ -1510,6 +1534,14 @@
     "ar": "التسوق والأسعار: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.boter",
+    "nl.a1.vocab.kip",
+    "nl.a1.vocab.pasta",
+    "nl.a1.vocab.suiker",
+    "nl.a1.vocab.zout",
+    "nl.a1.vocab.olie",
+    "nl.a1.vocab.ui",
+    "nl.a1.vocab.salade",
     "nl.a1.vocab.taart",
     "nl.a1.vocab.kilo",
     "nl.a1.vocab.liter",
@@ -1517,7 +1549,19 @@
     "nl.a1.vocab.pakje",
     "nl.a1.vocab.stuk",
     "nl.a1.vocab.half",
-    "nl.a1.vocab.contant_geld",
+    "nl.a1.vocab.contant_geld"
+   ]
+  },
+  {
+   "id": "nl.a1.u05.l03",
+   "unitId": "nl.a1.u05",
+   "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Shopping and prices: words 3",
+    "ar": "التسوق والأسعار: كلمات 3"
+   },
+   "items": [
     "nl.a1.vocab.kaart",
     "nl.a1.vocab.wisselgeld",
     "nl.a1.vocab.bon",
@@ -1537,9 +1581,9 @@
    ]
   },
   {
-   "id": "nl.a1.u05.l03",
+   "id": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
-   "order": 3,
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "geen or niet with prices and shopping",
@@ -1555,9 +1599,9 @@
    ]
   },
   {
-   "id": "nl.a1.u05.l04",
+   "id": "nl.a1.u05.l05",
    "unitId": "nl.a1.u05",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: shopping and prices",
@@ -1577,9 +1621,9 @@
    ]
   },
   {
-   "id": "nl.a1.u05.l05",
+   "id": "nl.a1.u05.l06",
    "unitId": "nl.a1.u05",
-   "order": 5,
+   "order": 6,
    "type": "reading",
    "title": {
     "en": "Read: Shopping and prices",
@@ -1589,9 +1633,9 @@
    "textId": "nl.a1.text.markt"
   },
   {
-   "id": "nl.a1.u05.l06",
+   "id": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -1675,13 +1719,7 @@
     "nl.a1.vocab.wachten",
     "nl.a1.vocab.helpen",
     "nl.a1.vocab.bellen",
-    "nl.a1.vocab.sturen",
-    "nl.a1.vocab.antwoorden",
-    "nl.a1.vocab.vragen",
-    "nl.a1.vocab.zeggen",
-    "nl.a1.vocab.horen",
-    "nl.a1.vocab.zien",
-    "nl.a1.vocab.geven"
+    "nl.a1.vocab.sturen"
    ]
   },
   {
@@ -1694,6 +1732,12 @@
     "ar": "الروتين اليومي والوقت: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.antwoorden",
+    "nl.a1.vocab.vragen",
+    "nl.a1.vocab.zeggen",
+    "nl.a1.vocab.horen",
+    "nl.a1.vocab.zien",
+    "nl.a1.vocab.geven",
     "nl.a1.vocab.schoonmaken",
     "nl.a1.vocab.wassen",
     "nl.a1.vocab.boodschappen_doen",
@@ -1705,19 +1749,7 @@
     "nl.a1.vocab.blijven",
     "nl.a1.vocab.gaan",
     "nl.a1.vocab.lopen",
-    "nl.a1.vocab.zitten",
-    "nl.a1.vocab.staan",
-    "nl.a1.vocab.liggen",
-    "nl.a1.vocab.dragen",
-    "nl.a1.vocab.zoeken",
-    "nl.a1.vocab.vinden",
-    "nl.a1.vocab.vergeten",
-    "nl.a1.vocab.begrijpen",
-    "nl.a1.vocab.herhalen",
-    "nl.a1.vocab.oefenen",
-    "nl.a1.vocab.uitleggen",
-    "nl.a1.vocab.minuut",
-    "nl.a1.vocab.nacht"
+    "nl.a1.vocab.zitten"
    ]
   },
   {
@@ -1730,12 +1762,36 @@
     "ar": "الروتين اليومي والوقت: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.staan",
+    "nl.a1.vocab.liggen",
+    "nl.a1.vocab.dragen",
+    "nl.a1.vocab.zoeken",
+    "nl.a1.vocab.vinden",
+    "nl.a1.vocab.vergeten",
+    "nl.a1.vocab.begrijpen",
+    "nl.a1.vocab.herhalen",
+    "nl.a1.vocab.oefenen",
+    "nl.a1.vocab.uitleggen",
+    "nl.a1.vocab.minuut",
+    "nl.a1.vocab.nacht",
     "nl.a1.vocab.namiddag",
     "nl.a1.vocab.pauze",
     "nl.a1.vocab.afspraak",
     "nl.a1.vocab.wekker",
     "nl.a1.vocab.kalender",
-    "nl.a1.vocab.plan",
+    "nl.a1.vocab.plan"
+   ]
+  },
+  {
+   "id": "nl.a1.u06.l04",
+   "unitId": "nl.a1.u06",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Daily routine and time: words 4",
+    "ar": "الروتين اليومي والوقت: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.mobiel",
     "nl.a1.vocab.computer",
     "nl.a1.vocab.internet",
@@ -1757,9 +1813,9 @@
    ]
   },
   {
-   "id": "nl.a1.u06.l04",
+   "id": "nl.a1.u06.l05",
    "unitId": "nl.a1.u06",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Separable verbs and inversion",
@@ -1775,9 +1831,9 @@
    ]
   },
   {
-   "id": "nl.a1.u06.l05",
+   "id": "nl.a1.u06.l06",
    "unitId": "nl.a1.u06",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: daily routine and time",
@@ -1797,9 +1853,9 @@
    ]
   },
   {
-   "id": "nl.a1.u06.l06",
+   "id": "nl.a1.u06.l07",
    "unitId": "nl.a1.u06",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Daily routine and time",
@@ -1809,9 +1865,9 @@
    "textId": "nl.a1.text.tagesablauf"
   },
   {
-   "id": "nl.a1.u06.l07",
+   "id": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -1918,13 +1974,7 @@
     "nl.a1.vocab.zingen",
     "nl.a1.vocab.dansen",
     "nl.a1.vocab.schilderen",
-    "nl.a1.vocab.tekenen",
-    "nl.a1.vocab.fotograferen",
-    "nl.a1.vocab.fietsen",
-    "nl.a1.vocab.joggen",
-    "nl.a1.vocab.sport",
-    "nl.a1.vocab.club",
-    "nl.a1.vocab.team"
+    "nl.a1.vocab.tekenen"
    ]
   },
   {
@@ -1937,6 +1987,12 @@
     "ar": "وقت الفراغ والهوايات: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.fotograferen",
+    "nl.a1.vocab.fietsen",
+    "nl.a1.vocab.joggen",
+    "nl.a1.vocab.sport",
+    "nl.a1.vocab.club",
+    "nl.a1.vocab.team",
     "nl.a1.vocab.spel",
     "nl.a1.vocab.winnen",
     "nl.a1.vocab.verliezen",
@@ -1948,18 +2004,7 @@
     "nl.a1.vocab.strand",
     "nl.a1.vocab.meer",
     "nl.a1.vocab.bos",
-    "nl.a1.vocab.berg",
-    "nl.a1.vocab.dier",
-    "nl.a1.vocab.hond",
-    "nl.a1.vocab.kat",
-    "nl.a1.vocab.vogel",
-    "nl.a1.vocab.fiets",
-    "nl.a1.vocab.bal",
-    "nl.a1.vocab.roman",
-    "nl.a1.vocab.krant",
-    "nl.a1.vocab.tijdschrift",
-    "nl.a1.vocab.lied",
-    "nl.a1.vocab.vrije_tijd"
+    "nl.a1.vocab.berg"
    ]
   },
   {
@@ -1972,12 +2017,35 @@
     "ar": "وقت الفراغ والهوايات: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.dier",
+    "nl.a1.vocab.hond",
+    "nl.a1.vocab.kat",
+    "nl.a1.vocab.vogel",
+    "nl.a1.vocab.fiets",
+    "nl.a1.vocab.bal",
+    "nl.a1.vocab.roman",
+    "nl.a1.vocab.krant",
+    "nl.a1.vocab.tijdschrift",
+    "nl.a1.vocab.lied",
+    "nl.a1.vocab.vrije_tijd",
     "nl.a1.vocab.feest",
     "nl.a1.vocab.uitnodiging",
     "nl.a1.vocab.uitnodigen",
     "nl.a1.vocab.vieren",
     "nl.a1.vocab.cadeau_doen",
-    "nl.a1.vocab.cadeau",
+    "nl.a1.vocab.cadeau"
+   ]
+  },
+  {
+   "id": "nl.a1.u07.l04",
+   "unitId": "nl.a1.u07",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Free time and hobbies: words 4",
+    "ar": "وقت الفراغ والهوايات: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.meenemen",
     "nl.a1.vocab.samen",
     "nl.a1.vocab.alleen",
@@ -1999,9 +2067,9 @@
    ]
   },
   {
-   "id": "nl.a1.u07.l04",
+   "id": "nl.a1.u07.l05",
    "unitId": "nl.a1.u07",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "graag and the modal verbs kunnen, willen",
@@ -2017,9 +2085,9 @@
    ]
   },
   {
-   "id": "nl.a1.u07.l05",
+   "id": "nl.a1.u07.l06",
    "unitId": "nl.a1.u07",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: free time and hobbies",
@@ -2039,9 +2107,9 @@
    ]
   },
   {
-   "id": "nl.a1.u07.l06",
+   "id": "nl.a1.u07.l07",
    "unitId": "nl.a1.u07",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Free time and hobbies",
@@ -2051,9 +2119,9 @@
    "textId": "nl.a1.text.wochenende"
   },
   {
-   "id": "nl.a1.u07.l07",
+   "id": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 7 review",
@@ -2158,13 +2226,7 @@
     "nl.a1.vocab.universiteit",
     "nl.a1.vocab.bibliotheek",
     "nl.a1.vocab.restaurant",
-    "nl.a1.vocab.cafe",
-    "nl.a1.vocab.post",
-    "nl.a1.vocab.politie",
-    "nl.a1.vocab.plein",
-    "nl.a1.vocab.brug",
-    "nl.a1.vocab.hoek",
-    "nl.a1.vocab.gebouw"
+    "nl.a1.vocab.cafe"
    ]
   },
   {
@@ -2177,6 +2239,12 @@
     "ar": "في المدينة: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.post",
+    "nl.a1.vocab.politie",
+    "nl.a1.vocab.plein",
+    "nl.a1.vocab.brug",
+    "nl.a1.vocab.hoek",
+    "nl.a1.vocab.gebouw",
     "nl.a1.vocab.ingang",
     "nl.a1.vocab.uitgang",
     "nl.a1.vocab.verdieping",
@@ -2188,19 +2256,7 @@
     "nl.a1.vocab.centrum",
     "nl.a1.vocab.buitenwijk",
     "nl.a1.vocab.plattegrond",
-    "nl.a1.vocab.adres",
-    "nl.a1.vocab.huisnummer",
-    "nl.a1.vocab.weg",
-    "nl.a1.vocab.richting",
-    "nl.a1.vocab.halte",
-    "nl.a1.vocab.metro",
-    "nl.a1.vocab.tram",
-    "nl.a1.vocab.afslaan",
-    "nl.a1.vocab.oversteken",
-    "nl.a1.vocab.volgen",
-    "nl.a1.vocab.huren",
-    "nl.a1.vocab.verhuizen",
-    "nl.a1.vocab.bouwen"
+    "nl.a1.vocab.adres"
    ]
   },
   {
@@ -2213,12 +2269,36 @@
     "ar": "في المدينة: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.huisnummer",
+    "nl.a1.vocab.weg",
+    "nl.a1.vocab.richting",
+    "nl.a1.vocab.halte",
+    "nl.a1.vocab.metro",
+    "nl.a1.vocab.tram",
+    "nl.a1.vocab.afslaan",
+    "nl.a1.vocab.oversteken",
+    "nl.a1.vocab.volgen",
+    "nl.a1.vocab.huren",
+    "nl.a1.vocab.verhuizen",
+    "nl.a1.vocab.bouwen",
     "nl.a1.vocab.tonen",
     "nl.a1.vocab.halen",
     "nl.a1.vocab.in_de_buurt",
     "nl.a1.vocab.boven",
     "nl.a1.vocab.beneden",
-    "nl.a1.vocab.binnen",
+    "nl.a1.vocab.binnen"
+   ]
+  },
+  {
+   "id": "nl.a1.u08.l04",
+   "unitId": "nl.a1.u08",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "In the city: words 4",
+    "ar": "في المدينة: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.buiten",
     "nl.a1.vocab.tussen",
     "nl.a1.vocab.naast",
@@ -2240,9 +2320,9 @@
    ]
   },
   {
-   "id": "nl.a1.u08.l04",
+   "id": "nl.a1.u08.l05",
    "unitId": "nl.a1.u08",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "The imperative and asking the way",
@@ -2258,9 +2338,9 @@
    ]
   },
   {
-   "id": "nl.a1.u08.l05",
+   "id": "nl.a1.u08.l06",
    "unitId": "nl.a1.u08",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: in the city",
@@ -2280,9 +2360,9 @@
    ]
   },
   {
-   "id": "nl.a1.u08.l06",
+   "id": "nl.a1.u08.l07",
    "unitId": "nl.a1.u08",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: In the city",
@@ -2292,9 +2372,9 @@
    "textId": "nl.a1.text.meine_stadt"
   },
   {
-   "id": "nl.a1.u08.l07",
+   "id": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2398,12 +2478,7 @@
     "nl.a1.vocab.spoor",
     "nl.a1.vocab.dienstregeling",
     "nl.a1.vocab.vertraging",
-    "nl.a1.vocab.aankomst",
-    "nl.a1.vocab.aansluiting",
-    "nl.a1.vocab.retourtje",
-    "nl.a1.vocab.zitplaats",
-    "nl.a1.vocab.bagage",
-    "nl.a1.vocab.paspoort"
+    "nl.a1.vocab.aankomst"
    ]
   },
   {
@@ -2416,6 +2491,11 @@
     "ar": "السفر والمواصلات: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.aansluiting",
+    "nl.a1.vocab.retourtje",
+    "nl.a1.vocab.zitplaats",
+    "nl.a1.vocab.bagage",
+    "nl.a1.vocab.paspoort",
     "nl.a1.vocab.identiteitskaart",
     "nl.a1.vocab.visum",
     "nl.a1.vocab.grens",
@@ -2425,17 +2505,7 @@
     "nl.a1.vocab.piloot",
     "nl.a1.vocab.passagier",
     "nl.a1.vocab.bestuurder",
-    "nl.a1.vocab.reservering",
-    "nl.a1.vocab.boeken",
-    "nl.a1.vocab.annuleren",
-    "nl.a1.vocab.missen",
-    "nl.a1.vocab.aankomen",
-    "nl.a1.vocab.vertrekken",
-    "nl.a1.vocab.reisbureau",
-    "nl.a1.vocab.reis",
-    "nl.a1.vocab.toer",
-    "nl.a1.vocab.bezienswaardigheid",
-    "nl.a1.vocab.gids"
+    "nl.a1.vocab.reservering"
    ]
   },
   {
@@ -2448,11 +2518,33 @@
     "ar": "السفر والمواصلات: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.boeken",
+    "nl.a1.vocab.annuleren",
+    "nl.a1.vocab.missen",
+    "nl.a1.vocab.aankomen",
+    "nl.a1.vocab.vertrekken",
+    "nl.a1.vocab.reisbureau",
+    "nl.a1.vocab.reis",
+    "nl.a1.vocab.toer",
+    "nl.a1.vocab.bezienswaardigheid",
+    "nl.a1.vocab.gids",
     "nl.a1.vocab.groep",
     "nl.a1.vocab.in_het_buitenland",
     "nl.a1.vocab.dorp",
     "nl.a1.vocab.hoofdstad",
-    "nl.a1.vocab.eiland",
+    "nl.a1.vocab.eiland"
+   ]
+  },
+  {
+   "id": "nl.a1.u09.l04",
+   "unitId": "nl.a1.u09",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and transport: words 4",
+    "ar": "السفر والمواصلات: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.kust",
     "nl.a1.vocab.noorden",
     "nl.a1.vocab.zuiden",
@@ -2471,9 +2563,9 @@
    ]
   },
   {
-   "id": "nl.a1.u09.l04",
+   "id": "nl.a1.u09.l05",
    "unitId": "nl.a1.u09",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "moeten, mogen and travelling met",
@@ -2489,9 +2581,9 @@
    ]
   },
   {
-   "id": "nl.a1.u09.l05",
+   "id": "nl.a1.u09.l06",
    "unitId": "nl.a1.u09",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: travel and transport",
@@ -2511,9 +2603,9 @@
    ]
   },
   {
-   "id": "nl.a1.u09.l06",
+   "id": "nl.a1.u09.l07",
    "unitId": "nl.a1.u09",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Travel and transport",
@@ -2523,9 +2615,9 @@
    "textId": "nl.a1.text.hamburg"
   },
   {
-   "id": "nl.a1.u09.l07",
+   "id": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2816,13 +2908,7 @@
     "nl.a1.vocab.contract",
     "nl.a1.vocab.werktijd",
     "nl.a1.vocab.overwerk",
-    "nl.a1.vocab.deeltijd",
-    "nl.a1.vocab.voltijd",
-    "nl.a1.vocab.opleiding",
-    "nl.a1.vocab.ervaring",
-    "nl.a1.vocab.sollicitatie",
-    "nl.a1.vocab.solliciteren",
-    "nl.a1.vocab.sollicitatiegespraech"
+    "nl.a1.vocab.deeltijd"
    ]
   },
   {
@@ -2835,6 +2921,12 @@
     "ar": "الشغل والمدرسة: كلمات 2"
    },
    "items": [
+    "nl.a1.vocab.voltijd",
+    "nl.a1.vocab.opleiding",
+    "nl.a1.vocab.ervaring",
+    "nl.a1.vocab.sollicitatie",
+    "nl.a1.vocab.solliciteren",
+    "nl.a1.vocab.sollicitatiegespraech",
     "nl.a1.vocab.cv",
     "nl.a1.vocab.werkgever",
     "nl.a1.vocab.werknemer",
@@ -2846,19 +2938,7 @@
     "nl.a1.vocab.telefoongesprek",
     "nl.a1.vocab.klant",
     "nl.a1.vocab.bestelling",
-    "nl.a1.vocab.personeel",
-    "nl.a1.vocab.afdeling",
-    "nl.a1.vocab.verdienen",
-    "nl.a1.vocab.aannemen",
-    "nl.a1.vocab.ontslaan",
-    "nl.a1.vocab.ontslag_nemen",
-    "nl.a1.vocab.met_pensioen_gaan",
-    "nl.a1.vocab.organiseren",
-    "nl.a1.vocab.plannen",
-    "nl.a1.vocab.beslissen",
-    "nl.a1.vocab.discussieren",
-    "nl.a1.vocab.instemmen",
-    "nl.a1.vocab.vertalen"
+    "nl.a1.vocab.personeel"
    ]
   },
   {
@@ -2871,12 +2951,36 @@
     "ar": "الشغل والمدرسة: كلمات 3"
    },
    "items": [
+    "nl.a1.vocab.afdeling",
+    "nl.a1.vocab.verdienen",
+    "nl.a1.vocab.aannemen",
+    "nl.a1.vocab.ontslaan",
+    "nl.a1.vocab.ontslag_nemen",
+    "nl.a1.vocab.met_pensioen_gaan",
+    "nl.a1.vocab.organiseren",
+    "nl.a1.vocab.plannen",
+    "nl.a1.vocab.beslissen",
+    "nl.a1.vocab.discussieren",
+    "nl.a1.vocab.instemmen",
+    "nl.a1.vocab.vertalen",
     "nl.a1.vocab.printen",
     "nl.a1.vocab.kopieren",
     "nl.a1.vocab.studeren",
     "nl.a1.vocab.lesgeven",
     "nl.a1.vocab.examen",
-    "nl.a1.vocab.cijfer",
+    "nl.a1.vocab.cijfer"
+   ]
+  },
+  {
+   "id": "nl.a1.u11.l04",
+   "unitId": "nl.a1.u11",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Work and school: words 4",
+    "ar": "الشغل والمدرسة: كلمات 4"
+   },
+   "items": [
     "nl.a1.vocab.huiswerk",
     "nl.a1.vocab.cursus",
     "nl.a1.vocab.vak",
@@ -2898,9 +3002,9 @@
    ]
   },
   {
-   "id": "nl.a1.u11.l04",
+   "id": "nl.a1.u11.l05",
    "unitId": "nl.a1.u11",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect tense with hebben",
@@ -2916,9 +3020,9 @@
    ]
   },
   {
-   "id": "nl.a1.u11.l05",
+   "id": "nl.a1.u11.l06",
    "unitId": "nl.a1.u11",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: work and school",
@@ -2938,9 +3042,9 @@
    ]
   },
   {
-   "id": "nl.a1.u11.l06",
+   "id": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 11 review",
@@ -19885,7 +19989,7 @@
   },
   {
    "id": "nl.a1.gram.u05.ex01",
-   "lessonId": "nl.a1.u05.l03",
+   "lessonId": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
    "type": "fill_blank",
    "prompt": "Ik heb ___ geld.",
@@ -19896,7 +20000,7 @@
   },
   {
    "id": "nl.a1.gram.u05.ex02",
-   "lessonId": "nl.a1.u05.l03",
+   "lessonId": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
    "type": "fill_blank",
    "prompt": "Het overhemd is ___ duur.",
@@ -19907,7 +20011,7 @@
   },
   {
    "id": "nl.a1.gram.u05.ex03",
-   "lessonId": "nl.a1.u05.l03",
+   "lessonId": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
    "type": "fill_blank",
    "prompt": "___ kost de tas?",
@@ -19918,7 +20022,7 @@
   },
   {
    "id": "nl.a1.gram.u05.ex04",
-   "lessonId": "nl.a1.u05.l03",
+   "lessonId": "nl.a1.u05.l04",
    "unitId": "nl.a1.u05",
    "type": "fill_blank",
    "prompt": "Dat is ___ supermarkt.",
@@ -19929,7 +20033,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.01",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "Het overhemd kost twintig ____.",
@@ -19940,7 +20044,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.02",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "Ik heb geen ____.",
@@ -19951,7 +20055,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.03",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "Kan ik met de kaart ____?",
@@ -19962,7 +20066,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.04",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "De apotheek is ____ tot acht uur.",
@@ -19973,7 +20077,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.05",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "Is de ____ vandaag gesloten?",
@@ -19984,7 +20088,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.06",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "Een ____ tomaten, alstublieft.",
@@ -19995,7 +20099,7 @@
   },
   {
    "id": "nl.a1.u05.cloze.07",
-   "lessonId": "nl.a1.u05.l06",
+   "lessonId": "nl.a1.u05.l07",
    "unitId": "nl.a1.u05",
    "type": "cloze",
    "prompt": "De koffie is vandaag ____.",
@@ -20006,7 +20110,7 @@
   },
   {
    "id": "nl.a1.gram.u06.ex01",
-   "lessonId": "nl.a1.u06.l04",
+   "lessonId": "nl.a1.u06.l05",
    "unitId": "nl.a1.u06",
    "type": "fill_blank",
    "prompt": "Ik ___ om zeven uur op.",
@@ -20017,7 +20121,7 @@
   },
   {
    "id": "nl.a1.gram.u06.ex02",
-   "lessonId": "nl.a1.u06.l04",
+   "lessonId": "nl.a1.u06.l05",
    "unitId": "nl.a1.u06",
    "type": "fill_blank",
    "prompt": "Hij staat om zes uur ___.",
@@ -20028,7 +20132,7 @@
   },
   {
    "id": "nl.a1.gram.u06.ex03",
-   "lessonId": "nl.a1.u06.l04",
+   "lessonId": "nl.a1.u06.l05",
    "unitId": "nl.a1.u06",
    "type": "fill_blank",
    "prompt": "Vandaag ___ ik tot vijf uur.",
@@ -20039,7 +20143,7 @@
   },
   {
    "id": "nl.a1.gram.u06.ex04",
-   "lessonId": "nl.a1.u06.l04",
+   "lessonId": "nl.a1.u06.l05",
    "unitId": "nl.a1.u06",
    "type": "fill_blank",
    "prompt": "'s Avonds ___ zij vaak laat.",
@@ -20050,7 +20154,7 @@
   },
   {
    "id": "nl.a1.u06.cloze.01",
-   "lessonId": "nl.a1.u06.l07",
+   "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
    "prompt": "Hoe ____ is het?",
@@ -20061,7 +20165,7 @@
   },
   {
    "id": "nl.a1.u06.cloze.02",
-   "lessonId": "nl.a1.u06.l07",
+   "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
    "prompt": "'s Avonds slaap ik ____ laat.",
@@ -20072,7 +20176,7 @@
   },
   {
    "id": "nl.a1.u06.cloze.03",
-   "lessonId": "nl.a1.u06.l07",
+   "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
    "prompt": "Ik word om zes uur ____.",
@@ -20083,7 +20187,7 @@
   },
   {
    "id": "nl.a1.u06.cloze.04",
-   "lessonId": "nl.a1.u06.l07",
+   "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
    "prompt": "Kunt u mij ____?",
@@ -20094,7 +20198,7 @@
   },
   {
    "id": "nl.a1.u06.cloze.05",
-   "lessonId": "nl.a1.u06.l07",
+   "lessonId": "nl.a1.u06.l08",
    "unitId": "nl.a1.u06",
    "type": "cloze",
    "prompt": "Ik bel elke ____ mijn moeder.",
@@ -20105,7 +20209,7 @@
   },
   {
    "id": "nl.a1.gram.u07.ex01",
-   "lessonId": "nl.a1.u07.l04",
+   "lessonId": "nl.a1.u07.l05",
    "unitId": "nl.a1.u07",
    "type": "fill_blank",
    "prompt": "Ik lees ___ boeken.",
@@ -20116,7 +20220,7 @@
   },
   {
    "id": "nl.a1.gram.u07.ex02",
-   "lessonId": "nl.a1.u07.l04",
+   "lessonId": "nl.a1.u07.l05",
    "unitId": "nl.a1.u07",
    "type": "fill_blank",
    "prompt": "___ jij zwemmen?",
@@ -20127,7 +20231,7 @@
   },
   {
    "id": "nl.a1.gram.u07.ex03",
-   "lessonId": "nl.a1.u07.l04",
+   "lessonId": "nl.a1.u07.l05",
    "unitId": "nl.a1.u07",
    "type": "fill_blank",
    "prompt": "Wij ___ een film zien.",
@@ -20138,7 +20242,7 @@
   },
   {
    "id": "nl.a1.gram.u07.ex04",
-   "lessonId": "nl.a1.u07.l04",
+   "lessonId": "nl.a1.u07.l05",
    "unitId": "nl.a1.u07",
    "type": "fill_blank",
    "prompt": "Hij ___ goed koken.",
@@ -20149,7 +20253,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.01",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Ik lees ____ boeken.",
@@ -20160,7 +20264,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.02",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Kun jij ____?",
@@ -20171,7 +20275,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.03",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "In het weekend speel ik ____ met vrienden.",
@@ -20182,7 +20286,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.04",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "We willen een ____ zien.",
@@ -20193,7 +20297,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.05",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Ik speel graag ____ met mijn team.",
@@ -20204,7 +20308,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.06",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "We ____ vandaag de wedstrijd.",
@@ -20215,7 +20319,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.07",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Soms ga ik naar de ____.",
@@ -20226,7 +20330,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.08",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Wil je naar het ____ komen?",
@@ -20237,7 +20341,7 @@
   },
   {
    "id": "nl.a1.u07.cloze.09",
-   "lessonId": "nl.a1.u07.l07",
+   "lessonId": "nl.a1.u07.l08",
    "unitId": "nl.a1.u07",
    "type": "cloze",
    "prompt": "Ik nodig mijn vrienden uit voor het ____.",
@@ -20248,7 +20352,7 @@
   },
   {
    "id": "nl.a1.gram.u08.ex01",
-   "lessonId": "nl.a1.u08.l04",
+   "lessonId": "nl.a1.u08.l05",
    "unitId": "nl.a1.u08",
    "type": "fill_blank",
    "prompt": "___ rechtdoor! (gaan)",
@@ -20259,7 +20363,7 @@
   },
   {
    "id": "nl.a1.gram.u08.ex02",
-   "lessonId": "nl.a1.u08.l04",
+   "lessonId": "nl.a1.u08.l05",
    "unitId": "nl.a1.u08",
    "type": "fill_blank",
    "prompt": "De apotheek is ___ de bank. (next to)",
@@ -20270,7 +20374,7 @@
   },
   {
    "id": "nl.a1.gram.u08.ex03",
-   "lessonId": "nl.a1.u08.l04",
+   "lessonId": "nl.a1.u08.l05",
    "unitId": "nl.a1.u08",
    "type": "fill_blank",
    "prompt": "___ is het station?",
@@ -20281,7 +20385,7 @@
   },
   {
    "id": "nl.a1.gram.u08.ex04",
-   "lessonId": "nl.a1.u08.l04",
+   "lessonId": "nl.a1.u08.l05",
    "unitId": "nl.a1.u08",
    "type": "fill_blank",
    "prompt": "___ de bus! (nemen)",
@@ -20292,7 +20396,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.01",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Pardon, waar is het ____?",
@@ -20303,7 +20407,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.02",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Ga rechtdoor en dan ____.",
@@ -20314,7 +20418,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.03",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "De apotheek is ____ de bank.",
@@ -20325,7 +20429,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.04",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Is het ____ ver? Nee, het is dichtbij.",
@@ -20336,7 +20440,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.05",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Waar is het ____, alstublieft?",
@@ -20347,7 +20451,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.06",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Het ziekenhuis is dicht bij het ____.",
@@ -20358,7 +20462,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.07",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Sla linksaf bij het ____.",
@@ -20369,7 +20473,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.08",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "De ____ is op de tweede verdieping.",
@@ -20380,7 +20484,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.09",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Is er een lift in het ____?",
@@ -20391,7 +20495,7 @@
   },
   {
    "id": "nl.a1.u08.cloze.10",
-   "lessonId": "nl.a1.u08.l07",
+   "lessonId": "nl.a1.u08.l08",
    "unitId": "nl.a1.u08",
    "type": "cloze",
    "prompt": "Het café is tegenover de ____.",
@@ -20402,7 +20506,7 @@
   },
   {
    "id": "nl.a1.gram.u09.ex01",
-   "lessonId": "nl.a1.u09.l04",
+   "lessonId": "nl.a1.u09.l05",
    "unitId": "nl.a1.u09",
    "type": "fill_blank",
    "prompt": "We ___ een kaartje kopen.",
@@ -20413,7 +20517,7 @@
   },
   {
    "id": "nl.a1.gram.u09.ex02",
-   "lessonId": "nl.a1.u09.l04",
+   "lessonId": "nl.a1.u09.l05",
    "unitId": "nl.a1.u09",
    "type": "fill_blank",
    "prompt": "Ik ga ___ de trein.",
@@ -20424,7 +20528,7 @@
   },
   {
    "id": "nl.a1.gram.u09.ex03",
-   "lessonId": "nl.a1.u09.l04",
+   "lessonId": "nl.a1.u09.l05",
    "unitId": "nl.a1.u09",
    "type": "fill_blank",
    "prompt": "Hier ___ je niet roken.",
@@ -20435,7 +20539,7 @@
   },
   {
    "id": "nl.a1.gram.u09.ex04",
-   "lessonId": "nl.a1.u09.l04",
+   "lessonId": "nl.a1.u09.l05",
    "unitId": "nl.a1.u09",
    "type": "fill_blank",
    "prompt": "Hij ___ naar Utrecht. (drive)",
@@ -20446,7 +20550,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.01",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "Ik ga met de ____ naar mijn werk.",
@@ -20457,7 +20561,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.02",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "We ____ een kaartje kopen.",
@@ -20468,7 +20572,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.03",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "In de vakantie ____ we naar Zweden.",
@@ -20479,7 +20583,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.04",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "De vlucht naar Berlijn heeft ____.",
@@ -20490,7 +20594,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.05",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "Ik boek een ____ naar Stockholm.",
@@ -20501,7 +20605,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.06",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "Waar is het perron voor de ____?",
@@ -20512,7 +20616,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.07",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "Uw ____, alstublieft.",
@@ -20523,7 +20627,7 @@
   },
   {
    "id": "nl.a1.u09.cloze.08",
-   "lessonId": "nl.a1.u09.l07",
+   "lessonId": "nl.a1.u09.l08",
    "unitId": "nl.a1.u09",
    "type": "cloze",
    "prompt": "Het ____ is koud en het regt.",
@@ -20688,7 +20792,7 @@
   },
   {
    "id": "nl.a1.gram.u11.ex01",
-   "lessonId": "nl.a1.u11.l04",
+   "lessonId": "nl.a1.u11.l05",
    "unitId": "nl.a1.u11",
    "type": "fill_blank",
    "prompt": "Ik ___ veel gewerkt.",
@@ -20699,7 +20803,7 @@
   },
   {
    "id": "nl.a1.gram.u11.ex02",
-   "lessonId": "nl.a1.u11.l04",
+   "lessonId": "nl.a1.u11.l05",
    "unitId": "nl.a1.u11",
    "type": "fill_blank",
    "prompt": "Wat heb je ___? (doen)",
@@ -20710,7 +20814,7 @@
   },
   {
    "id": "nl.a1.gram.u11.ex03",
-   "lessonId": "nl.a1.u11.l04",
+   "lessonId": "nl.a1.u11.l05",
    "unitId": "nl.a1.u11",
    "type": "fill_blank",
    "prompt": "Hij heeft een e-mail ___. (schrijven)",
@@ -20721,7 +20825,7 @@
   },
   {
    "id": "nl.a1.gram.u11.ex04",
-   "lessonId": "nl.a1.u11.l04",
+   "lessonId": "nl.a1.u11.l05",
    "unitId": "nl.a1.u11",
    "type": "fill_blank",
    "prompt": "Wij hebben Nederlands ___. (leren)",
@@ -20732,7 +20836,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.01",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "Mijn ____ heeft een e-mail geschreven.",
@@ -20743,7 +20847,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.02",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "Ik ____ in een bedrijf met veertig werknemers.",
@@ -20754,7 +20858,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.03",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "Mijn ____ is goed en de werktijden zijn lang.",
@@ -20765,7 +20869,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.04",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "De ____ is om tien uur in de projectruimte.",
@@ -20776,7 +20880,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.05",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "Ik solliciteer vandaag naar een nieuwe ____.",
@@ -20787,7 +20891,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.06",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "De ____ is vrijdag, ik heb het rapport nodig.",
@@ -20798,7 +20902,7 @@
   },
   {
    "id": "nl.a1.u11.cloze.07",
-   "lessonId": "nl.a1.u11.l06",
+   "lessonId": "nl.a1.u11.l07",
    "unitId": "nl.a1.u11",
    "type": "cloze",
    "prompt": "Ze schrijft de klant een ____.",

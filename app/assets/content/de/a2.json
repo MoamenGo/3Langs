@@ -64,7 +64,8 @@
     "de.a2.u01.l04",
     "de.a2.u01.l05",
     "de.a2.u01.l06",
-    "de.a2.u01.l07"
+    "de.a2.u01.l07",
+    "de.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -551,12 +552,7 @@
     "de.a2.vocab.kindergarten",
     "de.a2.vocab.zeugnis",
     "de.a2.vocab.stipendium",
-    "de.a2.vocab.professor",
-    "de.a2.vocab.herausforderung",
-    "de.a2.vocab.schicht",
-    "de.a2.vocab.verlobung",
-    "de.a2.vocab.scheidung",
-    "de.a2.vocab.verwandte"
+    "de.a2.vocab.professor"
    ]
   },
   {
@@ -569,6 +565,11 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
+    "de.a2.vocab.herausforderung",
+    "de.a2.vocab.schicht",
+    "de.a2.vocab.verlobung",
+    "de.a2.vocab.scheidung",
+    "de.a2.vocab.verwandte",
     "de.a2.vocab.begraebnis",
     "de.a2.vocab.schwanger",
     "de.a2.vocab.erziehen",
@@ -577,17 +578,7 @@
     "de.a2.vocab.stolz",
     "de.a2.vocab.nervoes",
     "de.a2.vocab.hoffen",
-    "de.a2.vocab.bereuen",
-    "de.a2.vocab.vorfahre",
-    "de.a2.vocab.unterschrift",
-    "de.a2.vocab.ersparnis",
-    "de.a2.vocab.kredit",
-    "de.a2.vocab.einkommen",
-    "de.a2.vocab.tagebuch",
-    "de.a2.vocab.fotoalbum",
-    "de.a2.vocab.zeuge",
-    "de.a2.vocab.meilenstein",
-    "de.a2.vocab.wendepunkt"
+    "de.a2.vocab.bereuen"
    ]
   },
   {
@@ -600,10 +591,32 @@
     "ar": "قصة حياتي: كلمات 3"
    },
    "items": [
+    "de.a2.vocab.vorfahre",
+    "de.a2.vocab.unterschrift",
+    "de.a2.vocab.ersparnis",
+    "de.a2.vocab.kredit",
+    "de.a2.vocab.einkommen",
+    "de.a2.vocab.tagebuch",
+    "de.a2.vocab.fotoalbum",
+    "de.a2.vocab.zeuge",
+    "de.a2.vocab.meilenstein",
+    "de.a2.vocab.wendepunkt",
     "de.a2.vocab.herkunft",
     "de.a2.vocab.erben",
     "de.a2.vocab.erbe",
-    "de.a2.vocab.testament",
+    "de.a2.vocab.testament"
+   ]
+  },
+  {
+   "id": "de.a2.u01.l04",
+   "unitId": "de.a2.u01",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
     "de.a2.vocab.witwe",
     "de.a2.vocab.zwillinge",
     "de.a2.vocab.mitschueler",
@@ -622,9 +635,9 @@
    ]
   },
   {
-   "id": "de.a2.u01.l04",
+   "id": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect with sein; war and hatte",
@@ -640,9 +653,9 @@
    ]
   },
   {
-   "id": "de.a2.u01.l05",
+   "id": "de.a2.u01.l06",
    "unitId": "de.a2.u01",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -662,9 +675,9 @@
    ]
   },
   {
-   "id": "de.a2.u01.l06",
+   "id": "de.a2.u01.l07",
    "unitId": "de.a2.u01",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -674,9 +687,9 @@
    "textId": "de.a2.text.biography"
   },
   {
-   "id": "de.a2.u01.l07",
+   "id": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -5240,7 +5253,7 @@
  "exercises": [
   {
    "id": "de.a2.gram.u01.ex01",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Wir ___ nach Alexandria umgezogen.",
@@ -5251,7 +5264,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex02",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Ich ___ ein Kind. (past)",
@@ -5262,7 +5275,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex03",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "Er ___ viel Arbeit. (past)",
@@ -5273,7 +5286,7 @@
   },
   {
    "id": "de.a2.gram.u01.ex04",
-   "lessonId": "de.a2.u01.l04",
+   "lessonId": "de.a2.u01.l05",
    "unitId": "de.a2.u01",
    "type": "fill_blank",
    "prompt": "___ zwei Jahren bin ich gekommen.",
@@ -5284,7 +5297,7 @@
   },
   {
    "id": "de.a2.u01.cloze.01",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "____ ich ein Kind war, sind wir nach Alexandria umgezogen.",
@@ -5295,7 +5308,7 @@
   },
   {
    "id": "de.a2.u01.cloze.02",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Ich erinnere mich an meinen ersten Tag im ____.",
@@ -5306,7 +5319,7 @@
   },
   {
    "id": "de.a2.u01.cloze.03",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "____ Schüler hatte ich immer gute Noten.",
@@ -5317,7 +5330,7 @@
   },
   {
    "id": "de.a2.u01.cloze.04",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Am ersten Schultag war ich sehr ____.",
@@ -5328,7 +5341,7 @@
   },
   {
    "id": "de.a2.u01.cloze.05",
-   "lessonId": "de.a2.u01.l07",
+   "lessonId": "de.a2.u01.l08",
    "unitId": "de.a2.u01",
    "type": "cloze",
    "prompt": "Ein Professor hat mir geholfen, ein ____ zu bekommen.",

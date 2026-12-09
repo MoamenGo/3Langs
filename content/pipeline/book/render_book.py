@@ -24,6 +24,7 @@ import argparse
 import html
 import json
 import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -108,6 +109,11 @@ td.num { font-family: "Liberation Sans", sans-serif; font-size: 7pt; color: #b3b
 .plural { font-family: "Noto Serif", serif; font-size: 7.8pt; color: #8a9693; direction: ltr; unicode-bidi: isolate; }
 .pos { font-family: "Noto Naskh Arabic", serif; font-size: 7.8pt; color: #8a9693; }
 .mean { font-family: "Noto Naskh Arabic", serif; font-size: 9.8pt; }
+.vt td { padding: 0.55mm 1.5mm; }
+.vt .word { line-height: 1.15; }
+.vt .plural { line-height: 1.05; }
+.vt .sister { line-height: 1.12; }
+.vt .mean { line-height: 1.15; }
 .sister { font-family: "Noto Serif", serif; font-size: 7.2pt; color: #9aa5a2; direction: ltr;
           unicode-bidi: isolate; line-height: 1.4; }
 
@@ -278,6 +284,41 @@ def page(inner: str, folio: int | None = None, runhead: str = "", runhead_ar: bo
         furniture += f'<div class="folio">{folio}{extra}</div>'
     return (f'<section class="{cls}">{bleed}<div class="trim">'
             f'<div class="inner">{inner}</div>{furniture}</div>{MARKS}</section>')
+
+
+def apply_zoom(pages: list[str], zooms: dict) -> list[str]:
+    """Shrink the type area of individual pages that would otherwise run past the
+    bottom margin. zoom scales every length inside .inner, so the box is widened by
+    the same factor to keep the live area on the same grid."""
+    out = []
+    for i, pg in enumerate(pages, 1):
+        z = float(zooms.get(str(i), 1.0))
+        if z != 1.0:
+            pg = pg.replace(
+                '<div class="inner">',
+                f'<div class="inner" style="zoom:{z};width:calc(100% / {z});height:calc(100% / {z})">',
+                1)
+        out.append(pg)
+    return out
+
+
+def measure_overflow(pdf: Path, page_mm: float = 270.0) -> list[int]:
+    """Pages whose body text runs into the folio band or past the bottom margin.
+
+    The folio and the unit number live 25mm above the trim edge, so they are
+    excluded by position; any other word reaching below 697pt means the page
+    overflowed its type area."""
+    html = subprocess.run(["pdftotext", "-bbox-layout", str(pdf), "-"],
+                          capture_output=True, text=True, check=True).stdout
+    band_top = 698.0  # pt from the top: the folio band starts here
+    body_limit = 697.0
+    bad = []
+    for i, chunk in enumerate(re.split(r"<page ", html)[1:], 1):
+        words = re.findall(r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)"', chunk)
+        body = [float(ymax) for ymin, ymax in words if float(ymin) < band_top]
+        if body and max(body) > body_limit:
+            bad.append(i)
+    return bad
 
 
 def article_html(w: dict) -> str:
@@ -482,7 +523,7 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
               '<span class="die">die</span> · <span class="das">das</span></span></div>')
 
     def vocab_table(rows, start):
-        out = ['<table><tr><th style="width:9mm"></th><th style="width:50mm">الألماني</th>'
+        out = ['<table class="vt"><tr><th style="width:9mm"></th><th style="width:50mm">الألماني</th>'
                '<th style="width:42mm">العربية</th><th style="width:13mm">النوع</th>'
                '<th>بالهولندي والسويدي</th></tr>']
         for n, w in enumerate(rows, start):
@@ -512,18 +553,22 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
         n_title = vocab_lessons[gi]["title"]["en"]
         note_title, note_body = notes[gi % len(notes)]
         extra = ""
-        if gi == 0 and ff:
+        if gi == 0 and ff and len(group) <= 16:
             forms = " · ".join(f"{k.upper()} {v}" for k, v in ff["forms"].items())
             extra = (f'<div class="box orange" style="margin-top:2.5mm;padding:2.6mm 3.6mm"><h3>مصيدة بين اللغات</h3>'
                      f'<p class="lat" style="font-size:8pt;color:#8a5a1e;margin-bottom:1.5mm">{e(forms)}</p>'
                      f'<p style="margin:0;font-size:8.8pt;line-height:1.5">{bi(ff["note"]["ar"])}</p></div>')
+        # a long list fills the type area on its own, so the tip box only goes on
+        # the shorter lists rather than pushing the table into the folio
+        note_html = (f'<div class="box" style="margin-top:3mm"><h3>{note_title}</h3>'
+                     f'<p style="margin:0">{bi(note_body)}</p></div>' if len(group) <= 14 else "")
         body = f"""
 <div class="kicker">كلمات الوحدة · {gi + 1}</div>
 <h1 class="ar-h">{title}</h1>
 <div class="kicker-lat" style="margin-bottom:2.5mm">{e(n_title)} · {len(group)} WÖRTER</div>
 {legend}
 {vocab_table(group, sum(len(g) for g in word_groups[:gi]) + 1)}
-<div class="box" style="margin-top:3mm"><h3>{note_title}</h3><p style="margin:0">{bi(note_body)}</p></div>
+{note_html}
 {extra}
 """
         pages.append(page(body, folio=folio, runhead=theme_ar, runhead_ar=True,
@@ -676,6 +721,10 @@ def build(lang: str, level: str, unit_order: int, first_folio: int = 13,
   <p style="margin:0">{bi(text['translation']['ar'])}</p>
 </div>
 """
+    if not text:
+        read_body = ('<div class="kicker">قراءة الوحدة</div><h1 class="ar-h">مساحة حرة</h1>'
+                     '<div class="kicker-lat" style="margin-bottom:4mm">NOTIZEN</div>'
+                     '<div class="rule"></div>' + '<div class="dict"></div>' * 18)
     pages.append(page(read_body, folio=first_folio + 5 + len(word_groups), runhead=f"3LANG · DEUTSCH {level}",
                       side="odd", unitno=unit_label))
 
@@ -988,7 +1037,7 @@ def back_pages(lang: str, level: str, pack: dict, metas: list[dict], start: int)
     for m in metas:
         word_pages.update(m.get("word_pages", {}))
     vocab = sorted(pack["vocab"], key=lambda w: (w["lemma"].lower(), w["id"]))
-    per = 40
+    per = 24  # rows are tall (Arabic + article + lemma): 40 and 34 both ran into the footer
     for i in range(0, len(vocab), per):
         rows = ""
         for w in vocab[i:i + per]:
@@ -1063,7 +1112,7 @@ def back_pages(lang: str, level: str, pack: dict, metas: list[dict], start: int)
     return out
 
 
-def render_volume(lang: str, level: str) -> tuple[str, list[str]]:
+def render_volume(lang: str, level: str, zooms: dict | None = None) -> tuple[str, list[str]]:
     """Whole volume: front matter, every unit, back matter."""
     pack = load(lang, level)
     units = sorted(pack["units"], key=lambda u: u["order"])
@@ -1085,6 +1134,8 @@ def render_volume(lang: str, level: str) -> tuple[str, list[str]]:
     front = front_pages(lang, level, pack, unit_folios)
     back = back_pages(lang, level, pack, [m for _u, _f, _p, m in rendered], folio)
     pages = front + [pg for _u, _f, pgs, _m in rendered for pg in pgs] + back
+    if zooms:
+        pages = apply_zoom(pages, zooms)
     title = f"3Lang {LANG_AR[lang]} {level} · كتاب الطالب"
     return assemble(pages, lang, level, title), pages
 
@@ -1096,6 +1147,9 @@ def main() -> None:
     ap.add_argument("--unit", type=int, default=None, help="render one unit as a sample")
     ap.add_argument("--out", default=str(OUT_DIR))
     ap.add_argument("--pdf", action="store_true", help="also print the HTML to PDF with headless Chrome")
+    ap.add_argument("--fit", action="store_true",
+                    help="measure the rendered PDF and shrink any page that runs past the bottom margin")
+    ap.add_argument("--fit-map", default=None, help="JSON map of page number to zoom to apply")
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -1105,7 +1159,8 @@ def main() -> None:
                         f"3Lang {LANG_AR[args.lang]} {args.level} · unit {args.unit}")
         name = f"{args.lang}-{args.level}-u{args.unit:02d}-sample"
     else:
-        html, _pages = render_volume(args.lang, args.level)
+        zooms = json.loads(Path(args.fit_map).read_text()) if args.fit_map else {}
+        html, _pages = render_volume(args.lang, args.level, zooms)
         name = f"{args.lang}-{args.level}-book"
     target = out / f"{name}.html"
     target.write_text(html, encoding="utf-8")
@@ -1118,6 +1173,25 @@ def main() -> None:
                         f"--print-to-pdf={pdf}", str(target)], check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         print(pdf)
+        if args.fit:
+            zooms = zooms if not args.unit else {}
+            for _round in range(6):
+                bad = measure_overflow(pdf)
+                if not bad:
+                    print(f"fit: clean, {len(zooms)} page(s) scaled")
+                    break
+                print(f"fit round {_round + 1}: {len(bad)} page(s) over the bottom margin {bad[:12]}")
+                for pg in bad:
+                    zooms[str(pg)] = round(max(0.86, zooms.get(str(pg), 1.0) - 0.03), 3)
+                html, _pages = render_volume(args.lang, args.level, zooms)
+                target.write_text(html, encoding="utf-8")
+                subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",
+                                "--no-pdf-header-footer", "--virtual-time-budget=8000",
+                                f"--print-to-pdf={pdf}", str(target)], check=True,
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            else:
+                print("fit: still over the margin after 6 rounds")
+            (out / f"{name}-fit.json").write_text(json.dumps(zooms, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

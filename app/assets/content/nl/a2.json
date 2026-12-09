@@ -64,7 +64,8 @@
     "nl.a2.u01.l04",
     "nl.a2.u01.l05",
     "nl.a2.u01.l06",
-    "nl.a2.u01.l07"
+    "nl.a2.u01.l07",
+    "nl.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -551,12 +552,7 @@
     "nl.a2.vocab.kleuterschool",
     "nl.a2.vocab.diploma",
     "nl.a2.vocab.beurs",
-    "nl.a2.vocab.professor",
-    "nl.a2.vocab.uitdaging",
-    "nl.a2.vocab.dienst",
-    "nl.a2.vocab.verloving",
-    "nl.a2.vocab.scheiding",
-    "nl.a2.vocab.familielid"
+    "nl.a2.vocab.professor"
    ]
   },
   {
@@ -569,6 +565,11 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
+    "nl.a2.vocab.uitdaging",
+    "nl.a2.vocab.dienst",
+    "nl.a2.vocab.verloving",
+    "nl.a2.vocab.scheiding",
+    "nl.a2.vocab.familielid",
     "nl.a2.vocab.begrafenis",
     "nl.a2.vocab.zwanger",
     "nl.a2.vocab.opvoeden",
@@ -577,17 +578,7 @@
     "nl.a2.vocab.trots",
     "nl.a2.vocab.nerveus",
     "nl.a2.vocab.hopen",
-    "nl.a2.vocab.betreuren",
-    "nl.a2.vocab.voorouder",
-    "nl.a2.vocab.handtekening",
-    "nl.a2.vocab.spaargeld",
-    "nl.a2.vocab.lening",
-    "nl.a2.vocab.inkomen",
-    "nl.a2.vocab.dagboek",
-    "nl.a2.vocab.fotoalbum",
-    "nl.a2.vocab.getuige",
-    "nl.a2.vocab.mijlpaal",
-    "nl.a2.vocab.keerpunt"
+    "nl.a2.vocab.betreuren"
    ]
   },
   {
@@ -600,10 +591,32 @@
     "ar": "قصة حياتي: كلمات 3"
    },
    "items": [
+    "nl.a2.vocab.voorouder",
+    "nl.a2.vocab.handtekening",
+    "nl.a2.vocab.spaargeld",
+    "nl.a2.vocab.lening",
+    "nl.a2.vocab.inkomen",
+    "nl.a2.vocab.dagboek",
+    "nl.a2.vocab.fotoalbum",
+    "nl.a2.vocab.getuige",
+    "nl.a2.vocab.mijlpaal",
+    "nl.a2.vocab.keerpunt",
     "nl.a2.vocab.afkomst",
     "nl.a2.vocab.erven",
     "nl.a2.vocab.erfenis",
-    "nl.a2.vocab.testament",
+    "nl.a2.vocab.testament"
+   ]
+  },
+  {
+   "id": "nl.a2.u01.l04",
+   "unitId": "nl.a2.u01",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
     "nl.a2.vocab.weduwe",
     "nl.a2.vocab.tweeling",
     "nl.a2.vocab.klasgenoot",
@@ -622,9 +635,9 @@
    ]
   },
   {
-   "id": "nl.a2.u01.l04",
+   "id": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect with zijn; was and had",
@@ -640,9 +653,9 @@
    ]
   },
   {
-   "id": "nl.a2.u01.l05",
+   "id": "nl.a2.u01.l06",
    "unitId": "nl.a2.u01",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -662,9 +675,9 @@
    ]
   },
   {
-   "id": "nl.a2.u01.l06",
+   "id": "nl.a2.u01.l07",
    "unitId": "nl.a2.u01",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -674,9 +687,9 @@
    "textId": "nl.a2.text.biography"
   },
   {
-   "id": "nl.a2.u01.l07",
+   "id": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -5180,7 +5193,7 @@
  "exercises": [
   {
    "id": "nl.a2.gram.u01.ex01",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "We ___ naar Alexandrië verhuisd.",
@@ -5191,7 +5204,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex02",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "Ik ___ een kind. (past)",
@@ -5202,7 +5215,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex03",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "Twee jaar ___ ben ik gekomen.",
@@ -5213,7 +5226,7 @@
   },
   {
    "id": "nl.a2.gram.u01.ex04",
-   "lessonId": "nl.a2.u01.l04",
+   "lessonId": "nl.a2.u01.l05",
    "unitId": "nl.a2.u01",
    "type": "fill_blank",
    "prompt": "___ ik klein was, woonde ik in Caïro.",
@@ -5224,7 +5237,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.01",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "____ ik een kind was, zijn we naar Alexandrië verhuisd.",
@@ -5235,7 +5248,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.02",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Ik herinner me mijn eerste dag op de ____.",
@@ -5246,7 +5259,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.03",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Als ____ haalde ik altijd goede cijfers.",
@@ -5257,7 +5270,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.04",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Op mijn eerste schooldag was ik erg ____.",
@@ -5268,7 +5281,7 @@
   },
   {
    "id": "nl.a2.u01.cloze.05",
-   "lessonId": "nl.a2.u01.l07",
+   "lessonId": "nl.a2.u01.l08",
    "unitId": "nl.a2.u01",
    "type": "cloze",
    "prompt": "Een professor heeft me geholpen om een ____ te krijgen.",

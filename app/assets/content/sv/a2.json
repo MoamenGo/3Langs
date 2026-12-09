@@ -64,7 +64,8 @@
     "sv.a2.u01.l04",
     "sv.a2.u01.l05",
     "sv.a2.u01.l06",
-    "sv.a2.u01.l07"
+    "sv.a2.u01.l07",
+    "sv.a2.u01.l08"
    ],
    "sharedUnitId": "u.a2.01",
    "exerciseIds": [
@@ -544,12 +545,7 @@
     "sv.a2.vocab.foerskola",
     "sv.a2.vocab.diplom",
     "sv.a2.vocab.stipendium",
-    "sv.a2.vocab.professor",
-    "sv.a2.vocab.utmaning",
-    "sv.a2.vocab.skift",
-    "sv.a2.vocab.foerlovning",
-    "sv.a2.vocab.skilsmaessa",
-    "sv.a2.vocab.slaekting"
+    "sv.a2.vocab.professor"
    ]
   },
   {
@@ -562,6 +558,11 @@
     "ar": "قصة حياتي: كلمات 2"
    },
    "items": [
+    "sv.a2.vocab.utmaning",
+    "sv.a2.vocab.skift",
+    "sv.a2.vocab.foerlovning",
+    "sv.a2.vocab.skilsmaessa",
+    "sv.a2.vocab.slaekting",
     "sv.a2.vocab.begravning",
     "sv.a2.vocab.gravid",
     "sv.a2.vocab.uppfostra",
@@ -570,17 +571,7 @@
     "sv.a2.vocab.stolt",
     "sv.a2.vocab.nervoes",
     "sv.a2.vocab.hoppas",
-    "sv.a2.vocab.angra",
-    "sv.a2.vocab.foerfader",
-    "sv.a2.vocab.underskrift",
-    "sv.a2.vocab.besparing",
-    "sv.a2.vocab.lan",
-    "sv.a2.vocab.inkomst",
-    "sv.a2.vocab.dagbok",
-    "sv.a2.vocab.fotoalbum",
-    "sv.a2.vocab.vittne",
-    "sv.a2.vocab.milstolpe",
-    "sv.a2.vocab.vaendpunkt"
+    "sv.a2.vocab.angra"
    ]
   },
   {
@@ -593,10 +584,32 @@
     "ar": "قصة حياتي: كلمات 3"
    },
    "items": [
+    "sv.a2.vocab.foerfader",
+    "sv.a2.vocab.underskrift",
+    "sv.a2.vocab.besparing",
+    "sv.a2.vocab.lan",
+    "sv.a2.vocab.inkomst",
+    "sv.a2.vocab.dagbok",
+    "sv.a2.vocab.fotoalbum",
+    "sv.a2.vocab.vittne",
+    "sv.a2.vocab.milstolpe",
+    "sv.a2.vocab.vaendpunkt",
     "sv.a2.vocab.haerkomst",
     "sv.a2.vocab.aerva",
     "sv.a2.vocab.arv",
-    "sv.a2.vocab.testamente",
+    "sv.a2.vocab.testamente"
+   ]
+  },
+  {
+   "id": "sv.a2.u01.l04",
+   "unitId": "sv.a2.u01",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "My life story: words 4",
+    "ar": "قصة حياتي: كلمات 4"
+   },
+   "items": [
     "sv.a2.vocab.aenka",
     "sv.a2.vocab.tvilling",
     "sv.a2.vocab.klasskamrat",
@@ -615,9 +628,9 @@
    ]
   },
   {
-   "id": "sv.a2.u01.l04",
+   "id": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "The past tense and för ... sedan",
@@ -633,9 +646,9 @@
    ]
   },
   {
-   "id": "sv.a2.u01.l05",
+   "id": "sv.a2.u01.l06",
    "unitId": "sv.a2.u01",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: my life story",
@@ -655,9 +668,9 @@
    ]
   },
   {
-   "id": "sv.a2.u01.l06",
+   "id": "sv.a2.u01.l07",
    "unitId": "sv.a2.u01",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: My life story",
@@ -667,9 +680,9 @@
    "textId": "sv.a2.text.biography"
   },
   {
-   "id": "sv.a2.u01.l07",
+   "id": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 1 review",
@@ -5313,7 +5326,7 @@
  "exercises": [
   {
    "id": "sv.a2.gram.u01.ex01",
-   "lessonId": "sv.a2.u01.l04",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "När jag ___ barn flyttade vi. (vara)",
@@ -5324,7 +5337,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex02",
-   "lessonId": "sv.a2.u01.l04",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "För två år ___ åkte jag till Tyskland.",
@@ -5335,7 +5348,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex03",
-   "lessonId": "sv.a2.u01.l04",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "Mina föräldrar ___ sig 1990. (gifta)",
@@ -5346,7 +5359,7 @@
   },
   {
    "id": "sv.a2.gram.u01.ex04",
-   "lessonId": "sv.a2.u01.l04",
+   "lessonId": "sv.a2.u01.l05",
    "unitId": "sv.a2.u01",
    "type": "fill_blank",
    "prompt": "Jag ___ i Kairo. (födas)",
@@ -5357,7 +5370,7 @@
   },
   {
    "id": "sv.a2.u01.cloze.01",
-   "lessonId": "sv.a2.u01.l07",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
    "prompt": "Som ____ fick jag alltid bra betyg.",
@@ -5368,7 +5381,7 @@
   },
   {
    "id": "sv.a2.u01.cloze.02",
-   "lessonId": "sv.a2.u01.l07",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
    "prompt": "Min första skoldag var jag mycket ____.",
@@ -5379,7 +5392,7 @@
   },
   {
    "id": "sv.a2.u01.cloze.03",
-   "lessonId": "sv.a2.u01.l07",
+   "lessonId": "sv.a2.u01.l08",
    "unitId": "sv.a2.u01",
    "type": "cloze",
    "prompt": "En professor hjälpte mig att få ett ____.",

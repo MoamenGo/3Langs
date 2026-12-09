@@ -160,6 +160,7 @@
     "de.a1.u03.v01",
     "de.a1.u03.v02",
     "de.a1.u03.v03",
+    "de.a1.u03.v04",
     "de.a1.u03.l03",
     "de.a1.u03.l04",
     "de.a1.u03.l05",
@@ -214,6 +215,7 @@
     "de.a1.u04.v01",
     "de.a1.u04.v02",
     "de.a1.u04.v03",
+    "de.a1.u04.v04",
     "de.a1.u04.l03",
     "de.a1.u04.l04",
     "de.a1.u04.l05",
@@ -271,7 +273,8 @@
     "de.a1.u05.l03",
     "de.a1.u05.l04",
     "de.a1.u05.l05",
-    "de.a1.u05.l06"
+    "de.a1.u05.l06",
+    "de.a1.u05.l07"
    ],
    "sharedUnitId": "u.a1.05",
    "exerciseIds": [
@@ -321,7 +324,8 @@
     "de.a1.u06.l04",
     "de.a1.u06.l05",
     "de.a1.u06.l06",
-    "de.a1.u06.l07"
+    "de.a1.u06.l07",
+    "de.a1.u06.l08"
    ],
    "sharedUnitId": "u.a1.06",
    "exerciseIds": [
@@ -369,7 +373,8 @@
     "de.a1.u07.l04",
     "de.a1.u07.l05",
     "de.a1.u07.l06",
-    "de.a1.u07.l07"
+    "de.a1.u07.l07",
+    "de.a1.u07.l08"
    ],
    "sharedUnitId": "u.a1.07",
    "exerciseIds": [
@@ -421,7 +426,8 @@
     "de.a1.u08.l04",
     "de.a1.u08.l05",
     "de.a1.u08.l06",
-    "de.a1.u08.l07"
+    "de.a1.u08.l07",
+    "de.a1.u08.l08"
    ],
    "sharedUnitId": "u.a1.08",
    "exerciseIds": [
@@ -474,7 +480,8 @@
     "de.a1.u09.l04",
     "de.a1.u09.l05",
     "de.a1.u09.l06",
-    "de.a1.u09.l07"
+    "de.a1.u09.l07",
+    "de.a1.u09.l08"
    ],
    "sharedUnitId": "u.a1.09",
    "exerciseIds": [
@@ -577,7 +584,8 @@
     "de.a1.u11.l03",
     "de.a1.u11.l04",
     "de.a1.u11.l05",
-    "de.a1.u11.l06"
+    "de.a1.u11.l06",
+    "de.a1.u11.l07"
    ],
    "sharedUnitId": "u.a1.11",
    "exerciseIds": [
@@ -1060,12 +1068,7 @@
     "de.a1.vocab.gross",
     "de.a1.vocab.klein",
     "de.a1.vocab.schoen",
-    "de.a1.vocab.tisch",
-    "de.a1.vocab.stuhl",
-    "de.a1.vocab.bett",
-    "de.a1.vocab.sofa",
-    "de.a1.vocab.schrank",
-    "de.a1.vocab.lampe"
+    "de.a1.vocab.tisch"
    ]
   },
   {
@@ -1078,6 +1081,11 @@
     "ar": "البيت والسكن: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.stuhl",
+    "de.a1.vocab.bett",
+    "de.a1.vocab.sofa",
+    "de.a1.vocab.schrank",
+    "de.a1.vocab.lampe",
     "de.a1.vocab.fenster",
     "de.a1.vocab.tuer",
     "de.a1.vocab.neu",
@@ -1086,16 +1094,7 @@
     "de.a1.vocab.hell",
     "de.a1.vocab.keller",
     "de.a1.vocab.flur",
-    "de.a1.vocab.garage",
-    "de.a1.vocab.regal",
-    "de.a1.vocab.teppich",
-    "de.a1.vocab.vorhang",
-    "de.a1.vocab.kissen",
-    "de.a1.vocab.decke",
-    "de.a1.vocab.handtuch",
-    "de.a1.vocab.seife",
-    "de.a1.vocab.zahnbuerste",
-    "de.a1.vocab.kuehlschrank"
+    "de.a1.vocab.garage"
    ]
   },
   {
@@ -1108,11 +1107,32 @@
     "ar": "البيت والسكن: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.regal",
+    "de.a1.vocab.teppich",
+    "de.a1.vocab.vorhang",
+    "de.a1.vocab.kissen",
+    "de.a1.vocab.decke",
+    "de.a1.vocab.handtuch",
+    "de.a1.vocab.seife",
+    "de.a1.vocab.zahnbuerste",
+    "de.a1.vocab.kuehlschrank",
     "de.a1.vocab.herd",
     "de.a1.vocab.ofen",
     "de.a1.vocab.waschmaschine",
     "de.a1.vocab.staubsauger",
-    "de.a1.vocab.geschirr",
+    "de.a1.vocab.geschirr"
+   ]
+  },
+  {
+   "id": "de.a1.u03.v04",
+   "unitId": "de.a1.u03",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Home and living: words 4",
+    "ar": "البيت والسكن: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.muell",
     "de.a1.vocab.steckdose",
     "de.a1.vocab.licht",
@@ -1132,7 +1152,7 @@
   {
    "id": "de.a1.u03.l03",
    "unitId": "de.a1.u03",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "der ولا die ولا das؟",
@@ -1154,7 +1174,7 @@
   {
    "id": "de.a1.u03.l04",
    "unitId": "de.a1.u03",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: في البيت",
@@ -1174,7 +1194,7 @@
   {
    "id": "de.a1.u03.l05",
    "unitId": "de.a1.u03",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: شقة سارة الجديدة",
@@ -1186,7 +1206,7 @@
   {
    "id": "de.a1.u03.l06",
    "unitId": "de.a1.u03",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 3",
@@ -1273,12 +1293,7 @@
     "de.a1.vocab.reis",
     "de.a1.vocab.kartoffel",
     "de.a1.vocab.wasser",
-    "de.a1.vocab.kaffee",
-    "de.a1.vocab.tee",
-    "de.a1.vocab.milch",
-    "de.a1.vocab.saft",
-    "de.a1.vocab.essen",
-    "de.a1.vocab.trinken"
+    "de.a1.vocab.kaffee"
    ]
   },
   {
@@ -1291,6 +1306,11 @@
     "ar": "الأكل والشرب: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.tee",
+    "de.a1.vocab.milch",
+    "de.a1.vocab.saft",
+    "de.a1.vocab.essen",
+    "de.a1.vocab.trinken",
     "de.a1.vocab.moechten",
     "de.a1.vocab.fruehstueck",
     "de.a1.vocab.mittagessen",
@@ -1300,17 +1320,7 @@
     "de.a1.vocab.durst",
     "de.a1.vocab.loeffel",
     "de.a1.vocab.gabel",
-    "de.a1.vocab.messer",
-    "de.a1.vocab.teller",
-    "de.a1.vocab.tasse",
-    "de.a1.vocab.glas",
-    "de.a1.vocab.serviette",
-    "de.a1.vocab.suppe",
-    "de.a1.vocab.sandwich",
-    "de.a1.vocab.schinken",
-    "de.a1.vocab.honig",
-    "de.a1.vocab.marmelade",
-    "de.a1.vocab.joghurt"
+    "de.a1.vocab.messer"
    ]
   },
   {
@@ -1323,11 +1333,33 @@
     "ar": "الأكل والشرب: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.teller",
+    "de.a1.vocab.tasse",
+    "de.a1.vocab.glas",
+    "de.a1.vocab.serviette",
+    "de.a1.vocab.suppe",
+    "de.a1.vocab.sandwich",
+    "de.a1.vocab.schinken",
+    "de.a1.vocab.honig",
+    "de.a1.vocab.marmelade",
+    "de.a1.vocab.joghurt",
     "de.a1.vocab.eis",
     "de.a1.vocab.wein",
     "de.a1.vocab.bier",
     "de.a1.vocab.cola",
-    "de.a1.vocab.mineralwasser",
+    "de.a1.vocab.mineralwasser"
+   ]
+  },
+  {
+   "id": "de.a1.u04.v04",
+   "unitId": "de.a1.u04",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Food and drink: words 4",
+    "ar": "الأكل والشرب: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.pfeffer",
     "de.a1.vocab.essig",
     "de.a1.vocab.sosse",
@@ -1348,7 +1380,7 @@
   {
    "id": "de.a1.u04.l03",
    "unitId": "de.a1.u04",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "عايز قهوة لو سمحت",
@@ -1370,7 +1402,7 @@
   {
    "id": "de.a1.u04.l04",
    "unitId": "de.a1.u04",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: طلب الأكل",
@@ -1390,7 +1422,7 @@
   {
    "id": "de.a1.u04.l05",
    "unitId": "de.a1.u04",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: في الكافيه",
@@ -1402,7 +1434,7 @@
   {
    "id": "de.a1.u04.l06",
    "unitId": "de.a1.u04",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 4",
@@ -1495,15 +1527,7 @@
     "de.a1.vocab.markt",
     "de.a1.vocab.kiosk",
     "de.a1.vocab.buchhandlung",
-    "de.a1.vocab.kaufhaus",
-    "de.a1.vocab.butter",
-    "de.a1.vocab.haehnchen",
-    "de.a1.vocab.nudeln",
-    "de.a1.vocab.zucker",
-    "de.a1.vocab.salz",
-    "de.a1.vocab.oel",
-    "de.a1.vocab.zwiebel",
-    "de.a1.vocab.salat"
+    "de.a1.vocab.kaufhaus"
    ]
   },
   {
@@ -1516,6 +1540,14 @@
     "ar": "التسوق والأسعار: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.butter",
+    "de.a1.vocab.haehnchen",
+    "de.a1.vocab.nudeln",
+    "de.a1.vocab.zucker",
+    "de.a1.vocab.salz",
+    "de.a1.vocab.oel",
+    "de.a1.vocab.zwiebel",
+    "de.a1.vocab.salat",
     "de.a1.vocab.kuchen",
     "de.a1.vocab.kilo",
     "de.a1.vocab.liter",
@@ -1523,7 +1555,19 @@
     "de.a1.vocab.packung",
     "de.a1.vocab.stueck",
     "de.a1.vocab.halb",
-    "de.a1.vocab.bargeld",
+    "de.a1.vocab.bargeld"
+   ]
+  },
+  {
+   "id": "de.a1.u05.l03",
+   "unitId": "de.a1.u05",
+   "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Shopping and prices: words 3",
+    "ar": "التسوق والأسعار: كلمات 3"
+   },
+   "items": [
     "de.a1.vocab.karte",
     "de.a1.vocab.kleingeld",
     "de.a1.vocab.rechnung",
@@ -1543,9 +1587,9 @@
    ]
   },
   {
-   "id": "de.a1.u05.l03",
+   "id": "de.a1.u05.l04",
    "unitId": "de.a1.u05",
-   "order": 3,
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "kein or nicht?",
@@ -1561,9 +1605,9 @@
    ]
   },
   {
-   "id": "de.a1.u05.l04",
+   "id": "de.a1.u05.l05",
    "unitId": "de.a1.u05",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: shopping and prices",
@@ -1583,9 +1627,9 @@
    ]
   },
   {
-   "id": "de.a1.u05.l05",
+   "id": "de.a1.u05.l06",
    "unitId": "de.a1.u05",
-   "order": 5,
+   "order": 6,
    "type": "reading",
    "title": {
     "en": "Read: Shopping and prices",
@@ -1595,9 +1639,9 @@
    "textId": "de.a1.text.markt"
   },
   {
-   "id": "de.a1.u05.l06",
+   "id": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -1681,13 +1725,7 @@
     "de.a1.vocab.warten",
     "de.a1.vocab.helfen",
     "de.a1.vocab.anrufen",
-    "de.a1.vocab.schicken",
-    "de.a1.vocab.antworten",
-    "de.a1.vocab.fragen",
-    "de.a1.vocab.sagen",
-    "de.a1.vocab.hoeren",
-    "de.a1.vocab.sehen",
-    "de.a1.vocab.geben"
+    "de.a1.vocab.schicken"
    ]
   },
   {
@@ -1700,6 +1738,12 @@
     "ar": "الروتين اليومي والوقت: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.antworten",
+    "de.a1.vocab.fragen",
+    "de.a1.vocab.sagen",
+    "de.a1.vocab.hoeren",
+    "de.a1.vocab.sehen",
+    "de.a1.vocab.geben",
     "de.a1.vocab.putzen",
     "de.a1.vocab.waschen",
     "de.a1.vocab.einkaufen",
@@ -1711,19 +1755,7 @@
     "de.a1.vocab.bleiben",
     "de.a1.vocab.gehen",
     "de.a1.vocab.laufen",
-    "de.a1.vocab.sitzen",
-    "de.a1.vocab.stehen",
-    "de.a1.vocab.liegen",
-    "de.a1.vocab.tragen",
-    "de.a1.vocab.suchen",
-    "de.a1.vocab.finden",
-    "de.a1.vocab.vergessen",
-    "de.a1.vocab.verstehen",
-    "de.a1.vocab.wiederholen",
-    "de.a1.vocab.ueben",
-    "de.a1.vocab.erklaeren",
-    "de.a1.vocab.minute",
-    "de.a1.vocab.nacht"
+    "de.a1.vocab.sitzen"
    ]
   },
   {
@@ -1736,12 +1768,36 @@
     "ar": "الروتين اليومي والوقت: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.stehen",
+    "de.a1.vocab.liegen",
+    "de.a1.vocab.tragen",
+    "de.a1.vocab.suchen",
+    "de.a1.vocab.finden",
+    "de.a1.vocab.vergessen",
+    "de.a1.vocab.verstehen",
+    "de.a1.vocab.wiederholen",
+    "de.a1.vocab.ueben",
+    "de.a1.vocab.erklaeren",
+    "de.a1.vocab.minute",
+    "de.a1.vocab.nacht",
     "de.a1.vocab.nachmittag",
     "de.a1.vocab.pause",
     "de.a1.vocab.termin",
     "de.a1.vocab.wecker",
     "de.a1.vocab.kalender",
-    "de.a1.vocab.plan",
+    "de.a1.vocab.plan"
+   ]
+  },
+  {
+   "id": "de.a1.u06.l04",
+   "unitId": "de.a1.u06",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Daily routine and time: words 4",
+    "ar": "الروتين اليومي والوقت: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.handy",
     "de.a1.vocab.computer",
     "de.a1.vocab.internet",
@@ -1763,9 +1819,9 @@
    ]
   },
   {
-   "id": "de.a1.u06.l04",
+   "id": "de.a1.u06.l05",
    "unitId": "de.a1.u06",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Separable verbs and verb second",
@@ -1781,9 +1837,9 @@
    ]
   },
   {
-   "id": "de.a1.u06.l05",
+   "id": "de.a1.u06.l06",
    "unitId": "de.a1.u06",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: daily routine and time",
@@ -1803,9 +1859,9 @@
    ]
   },
   {
-   "id": "de.a1.u06.l06",
+   "id": "de.a1.u06.l07",
    "unitId": "de.a1.u06",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Daily routine and time",
@@ -1815,9 +1871,9 @@
    "textId": "de.a1.text.tagesablauf"
   },
   {
-   "id": "de.a1.u06.l07",
+   "id": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -1924,13 +1980,7 @@
     "de.a1.vocab.singen",
     "de.a1.vocab.tanzen",
     "de.a1.vocab.malen",
-    "de.a1.vocab.zeichnen",
-    "de.a1.vocab.fotografieren",
-    "de.a1.vocab.rad_fahren",
-    "de.a1.vocab.joggen",
-    "de.a1.vocab.sport",
-    "de.a1.vocab.verein",
-    "de.a1.vocab.mannschaft"
+    "de.a1.vocab.zeichnen"
    ]
   },
   {
@@ -1943,6 +1993,12 @@
     "ar": "وقت الفراغ والهوايات: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.fotografieren",
+    "de.a1.vocab.rad_fahren",
+    "de.a1.vocab.joggen",
+    "de.a1.vocab.sport",
+    "de.a1.vocab.verein",
+    "de.a1.vocab.mannschaft",
     "de.a1.vocab.spiel",
     "de.a1.vocab.gewinnen",
     "de.a1.vocab.verlieren",
@@ -1954,18 +2010,7 @@
     "de.a1.vocab.strand",
     "de.a1.vocab.see",
     "de.a1.vocab.wald",
-    "de.a1.vocab.berg",
-    "de.a1.vocab.tier",
-    "de.a1.vocab.hund",
-    "de.a1.vocab.katze",
-    "de.a1.vocab.vogel",
-    "de.a1.vocab.fahrrad",
-    "de.a1.vocab.ball",
-    "de.a1.vocab.roman",
-    "de.a1.vocab.zeitung",
-    "de.a1.vocab.zeitschrift",
-    "de.a1.vocab.lied",
-    "de.a1.vocab.freizeit"
+    "de.a1.vocab.berg"
    ]
   },
   {
@@ -1978,12 +2023,35 @@
     "ar": "وقت الفراغ والهوايات: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.tier",
+    "de.a1.vocab.hund",
+    "de.a1.vocab.katze",
+    "de.a1.vocab.vogel",
+    "de.a1.vocab.fahrrad",
+    "de.a1.vocab.ball",
+    "de.a1.vocab.roman",
+    "de.a1.vocab.zeitung",
+    "de.a1.vocab.zeitschrift",
+    "de.a1.vocab.lied",
+    "de.a1.vocab.freizeit",
     "de.a1.vocab.fest",
     "de.a1.vocab.einladung",
     "de.a1.vocab.einladen",
     "de.a1.vocab.feiern",
     "de.a1.vocab.schenken",
-    "de.a1.vocab.geschenk",
+    "de.a1.vocab.geschenk"
+   ]
+  },
+  {
+   "id": "de.a1.u07.l04",
+   "unitId": "de.a1.u07",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Free time and hobbies: words 4",
+    "ar": "وقت الفراغ والهوايات: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.mitbringen",
     "de.a1.vocab.zusammen",
     "de.a1.vocab.allein",
@@ -2005,9 +2073,9 @@
    ]
   },
   {
-   "id": "de.a1.u07.l04",
+   "id": "de.a1.u07.l05",
    "unitId": "de.a1.u07",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "gern and the modal verbs können, wollen",
@@ -2023,9 +2091,9 @@
    ]
   },
   {
-   "id": "de.a1.u07.l05",
+   "id": "de.a1.u07.l06",
    "unitId": "de.a1.u07",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: free time and hobbies",
@@ -2045,9 +2113,9 @@
    ]
   },
   {
-   "id": "de.a1.u07.l06",
+   "id": "de.a1.u07.l07",
    "unitId": "de.a1.u07",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Free time and hobbies",
@@ -2057,9 +2125,9 @@
    "textId": "de.a1.text.wochenende"
   },
   {
-   "id": "de.a1.u07.l07",
+   "id": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 7 review",
@@ -2164,13 +2232,7 @@
     "de.a1.vocab.universitaet",
     "de.a1.vocab.bibliothek",
     "de.a1.vocab.restaurant",
-    "de.a1.vocab.cafe",
-    "de.a1.vocab.post",
-    "de.a1.vocab.polizei",
-    "de.a1.vocab.platz",
-    "de.a1.vocab.bruecke",
-    "de.a1.vocab.ecke",
-    "de.a1.vocab.gebaeude"
+    "de.a1.vocab.cafe"
    ]
   },
   {
@@ -2183,6 +2245,12 @@
     "ar": "في المدينة: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.post",
+    "de.a1.vocab.polizei",
+    "de.a1.vocab.platz",
+    "de.a1.vocab.bruecke",
+    "de.a1.vocab.ecke",
+    "de.a1.vocab.gebaeude",
     "de.a1.vocab.eingang",
     "de.a1.vocab.ausgang",
     "de.a1.vocab.stockwerk",
@@ -2194,19 +2262,7 @@
     "de.a1.vocab.zentrum",
     "de.a1.vocab.vorort",
     "de.a1.vocab.stadtplan",
-    "de.a1.vocab.adresse",
-    "de.a1.vocab.hausnummer",
-    "de.a1.vocab.weg",
-    "de.a1.vocab.richtung",
-    "de.a1.vocab.haltestelle",
-    "de.a1.vocab.u_bahn",
-    "de.a1.vocab.strassenbahn",
-    "de.a1.vocab.abbiegen",
-    "de.a1.vocab.ueberqueren",
-    "de.a1.vocab.folgen",
-    "de.a1.vocab.mieten",
-    "de.a1.vocab.umziehen",
-    "de.a1.vocab.bauen"
+    "de.a1.vocab.adresse"
    ]
   },
   {
@@ -2219,12 +2275,36 @@
     "ar": "في المدينة: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.hausnummer",
+    "de.a1.vocab.weg",
+    "de.a1.vocab.richtung",
+    "de.a1.vocab.haltestelle",
+    "de.a1.vocab.u_bahn",
+    "de.a1.vocab.strassenbahn",
+    "de.a1.vocab.abbiegen",
+    "de.a1.vocab.ueberqueren",
+    "de.a1.vocab.folgen",
+    "de.a1.vocab.mieten",
+    "de.a1.vocab.umziehen",
+    "de.a1.vocab.bauen",
     "de.a1.vocab.zeigen",
     "de.a1.vocab.holen",
     "de.a1.vocab.in_der_naehe",
     "de.a1.vocab.oben",
     "de.a1.vocab.unten",
-    "de.a1.vocab.drinnen",
+    "de.a1.vocab.drinnen"
+   ]
+  },
+  {
+   "id": "de.a1.u08.l04",
+   "unitId": "de.a1.u08",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "In the city: words 4",
+    "ar": "في المدينة: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.draussen",
     "de.a1.vocab.zwischen",
     "de.a1.vocab.neben",
@@ -2246,9 +2326,9 @@
    ]
   },
   {
-   "id": "de.a1.u08.l04",
+   "id": "de.a1.u08.l05",
    "unitId": "de.a1.u08",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "The imperative and in, an, bei + dative",
@@ -2264,9 +2344,9 @@
    ]
   },
   {
-   "id": "de.a1.u08.l05",
+   "id": "de.a1.u08.l06",
    "unitId": "de.a1.u08",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: in the city",
@@ -2286,9 +2366,9 @@
    ]
   },
   {
-   "id": "de.a1.u08.l06",
+   "id": "de.a1.u08.l07",
    "unitId": "de.a1.u08",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: In the city",
@@ -2298,9 +2378,9 @@
    "textId": "de.a1.text.meine_stadt"
   },
   {
-   "id": "de.a1.u08.l07",
+   "id": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2404,12 +2484,7 @@
     "de.a1.vocab.gleis",
     "de.a1.vocab.fahrplan",
     "de.a1.vocab.verspaetung",
-    "de.a1.vocab.ankunft",
-    "de.a1.vocab.anschluss",
-    "de.a1.vocab.rueckfahrkarte",
-    "de.a1.vocab.sitzplatz",
-    "de.a1.vocab.gepaeck",
-    "de.a1.vocab.pass"
+    "de.a1.vocab.ankunft"
    ]
   },
   {
@@ -2422,6 +2497,11 @@
     "ar": "السفر والمواصلات: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.anschluss",
+    "de.a1.vocab.rueckfahrkarte",
+    "de.a1.vocab.sitzplatz",
+    "de.a1.vocab.gepaeck",
+    "de.a1.vocab.pass",
     "de.a1.vocab.ausweis",
     "de.a1.vocab.visum",
     "de.a1.vocab.grenze",
@@ -2431,17 +2511,7 @@
     "de.a1.vocab.pilot",
     "de.a1.vocab.fahrgast",
     "de.a1.vocab.fahrer",
-    "de.a1.vocab.reservierung",
-    "de.a1.vocab.buchen",
-    "de.a1.vocab.stornieren",
-    "de.a1.vocab.verpassen",
-    "de.a1.vocab.ankommen",
-    "de.a1.vocab.abfahren",
-    "de.a1.vocab.reisebuero",
-    "de.a1.vocab.reise",
-    "de.a1.vocab.tour",
-    "de.a1.vocab.sehenswuerdigkeit",
-    "de.a1.vocab.reisefuehrer"
+    "de.a1.vocab.reservierung"
    ]
   },
   {
@@ -2454,11 +2524,33 @@
     "ar": "السفر والمواصلات: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.buchen",
+    "de.a1.vocab.stornieren",
+    "de.a1.vocab.verpassen",
+    "de.a1.vocab.ankommen",
+    "de.a1.vocab.abfahren",
+    "de.a1.vocab.reisebuero",
+    "de.a1.vocab.reise",
+    "de.a1.vocab.tour",
+    "de.a1.vocab.sehenswuerdigkeit",
+    "de.a1.vocab.reisefuehrer",
     "de.a1.vocab.gruppe",
     "de.a1.vocab.im_ausland",
     "de.a1.vocab.dorf",
     "de.a1.vocab.hauptstadt",
-    "de.a1.vocab.insel",
+    "de.a1.vocab.insel"
+   ]
+  },
+  {
+   "id": "de.a1.u09.l04",
+   "unitId": "de.a1.u09",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and transport: words 4",
+    "ar": "السفر والمواصلات: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.kueste",
     "de.a1.vocab.norden",
     "de.a1.vocab.sueden",
@@ -2477,9 +2569,9 @@
    ]
   },
   {
-   "id": "de.a1.u09.l04",
+   "id": "de.a1.u09.l05",
    "unitId": "de.a1.u09",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "müssen, dürfen and mit + dative",
@@ -2495,9 +2587,9 @@
    ]
   },
   {
-   "id": "de.a1.u09.l05",
+   "id": "de.a1.u09.l06",
    "unitId": "de.a1.u09",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: travel and transport",
@@ -2517,9 +2609,9 @@
    ]
   },
   {
-   "id": "de.a1.u09.l06",
+   "id": "de.a1.u09.l07",
    "unitId": "de.a1.u09",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Travel and transport",
@@ -2529,9 +2621,9 @@
    "textId": "de.a1.text.hamburg"
   },
   {
-   "id": "de.a1.u09.l07",
+   "id": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2822,13 +2914,7 @@
     "de.a1.vocab.vertrag",
     "de.a1.vocab.arbeitszeit",
     "de.a1.vocab.ueberstunden",
-    "de.a1.vocab.teilzeit",
-    "de.a1.vocab.vollzeit",
-    "de.a1.vocab.ausbildung",
-    "de.a1.vocab.erfahrung",
-    "de.a1.vocab.bewerbung",
-    "de.a1.vocab.sich_bewerben",
-    "de.a1.vocab.vorstellungsgespraech"
+    "de.a1.vocab.teilzeit"
    ]
   },
   {
@@ -2841,6 +2927,12 @@
     "ar": "الشغل والمدرسة: كلمات 2"
    },
    "items": [
+    "de.a1.vocab.vollzeit",
+    "de.a1.vocab.ausbildung",
+    "de.a1.vocab.erfahrung",
+    "de.a1.vocab.bewerbung",
+    "de.a1.vocab.sich_bewerben",
+    "de.a1.vocab.vorstellungsgespraech",
     "de.a1.vocab.lebenslauf",
     "de.a1.vocab.arbeitgeber",
     "de.a1.vocab.arbeitnehmer",
@@ -2852,19 +2944,7 @@
     "de.a1.vocab.telefonat",
     "de.a1.vocab.kunde",
     "de.a1.vocab.bestellung",
-    "de.a1.vocab.personal",
-    "de.a1.vocab.abteilung",
-    "de.a1.vocab.verdienen",
-    "de.a1.vocab.einstellen",
-    "de.a1.vocab.entlassen",
-    "de.a1.vocab.kuendigen",
-    "de.a1.vocab.in_rente_gehen",
-    "de.a1.vocab.organisieren",
-    "de.a1.vocab.planen",
-    "de.a1.vocab.entscheiden",
-    "de.a1.vocab.diskutieren",
-    "de.a1.vocab.zustimmen",
-    "de.a1.vocab.uebersetzen"
+    "de.a1.vocab.personal"
    ]
   },
   {
@@ -2877,12 +2957,36 @@
     "ar": "الشغل والمدرسة: كلمات 3"
    },
    "items": [
+    "de.a1.vocab.abteilung",
+    "de.a1.vocab.verdienen",
+    "de.a1.vocab.einstellen",
+    "de.a1.vocab.entlassen",
+    "de.a1.vocab.kuendigen",
+    "de.a1.vocab.in_rente_gehen",
+    "de.a1.vocab.organisieren",
+    "de.a1.vocab.planen",
+    "de.a1.vocab.entscheiden",
+    "de.a1.vocab.diskutieren",
+    "de.a1.vocab.zustimmen",
+    "de.a1.vocab.uebersetzen",
     "de.a1.vocab.drucken",
     "de.a1.vocab.kopieren",
     "de.a1.vocab.studieren",
     "de.a1.vocab.unterrichten",
     "de.a1.vocab.pruefung",
-    "de.a1.vocab.note",
+    "de.a1.vocab.note"
+   ]
+  },
+  {
+   "id": "de.a1.u11.l04",
+   "unitId": "de.a1.u11",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Work and school: words 4",
+    "ar": "الشغل والمدرسة: كلمات 4"
+   },
+   "items": [
     "de.a1.vocab.hausaufgabe",
     "de.a1.vocab.kurs",
     "de.a1.vocab.fach",
@@ -2904,9 +3008,9 @@
    ]
   },
   {
-   "id": "de.a1.u11.l04",
+   "id": "de.a1.u11.l05",
    "unitId": "de.a1.u11",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Perfect tense with haben",
@@ -2922,9 +3026,9 @@
    ]
   },
   {
-   "id": "de.a1.u11.l05",
+   "id": "de.a1.u11.l06",
    "unitId": "de.a1.u11",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: work and school",
@@ -2944,9 +3048,9 @@
    ]
   },
   {
-   "id": "de.a1.u11.l06",
+   "id": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 11 review",
@@ -20074,7 +20178,7 @@
   },
   {
    "id": "de.a1.gram.u05.ex01",
-   "lessonId": "de.a1.u05.l03",
+   "lessonId": "de.a1.u05.l04",
    "unitId": "de.a1.u05",
    "type": "fill_blank",
    "prompt": "Ich habe ___ Geld.",
@@ -20085,7 +20189,7 @@
   },
   {
    "id": "de.a1.gram.u05.ex02",
-   "lessonId": "de.a1.u05.l03",
+   "lessonId": "de.a1.u05.l04",
    "unitId": "de.a1.u05",
    "type": "fill_blank",
    "prompt": "Das Hemd ist ___ teuer.",
@@ -20096,7 +20200,7 @@
   },
   {
    "id": "de.a1.gram.u05.ex03",
-   "lessonId": "de.a1.u05.l03",
+   "lessonId": "de.a1.u05.l04",
    "unitId": "de.a1.u05",
    "type": "fill_blank",
    "prompt": "Er kauft ___ Tasche.",
@@ -20107,7 +20211,7 @@
   },
   {
    "id": "de.a1.gram.u05.ex04",
-   "lessonId": "de.a1.u05.l03",
+   "lessonId": "de.a1.u05.l04",
    "unitId": "de.a1.u05",
    "type": "fill_blank",
    "prompt": "Wir haben ___ Supermarkt hier.",
@@ -20118,7 +20222,7 @@
   },
   {
    "id": "de.a1.u05.cloze.01",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Das Hemd kostet zwanzig ____.",
@@ -20129,7 +20233,7 @@
   },
   {
    "id": "de.a1.u05.cloze.02",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Ich habe kein ____.",
@@ -20140,7 +20244,7 @@
   },
   {
    "id": "de.a1.u05.cloze.03",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Kann ich mit Karte ____?",
@@ -20151,7 +20255,7 @@
   },
   {
    "id": "de.a1.u05.cloze.04",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Die Apotheke ist bis acht ____.",
@@ -20162,7 +20266,7 @@
   },
   {
    "id": "de.a1.u05.cloze.05",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Ist der ____ heute geschlossen?",
@@ -20173,7 +20277,7 @@
   },
   {
    "id": "de.a1.u05.cloze.06",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Ein ____ Tomaten, bitte.",
@@ -20184,7 +20288,7 @@
   },
   {
    "id": "de.a1.u05.cloze.07",
-   "lessonId": "de.a1.u05.l06",
+   "lessonId": "de.a1.u05.l07",
    "unitId": "de.a1.u05",
    "type": "cloze",
    "prompt": "Der Kaffee ist heute ____.",
@@ -20195,7 +20299,7 @@
   },
   {
    "id": "de.a1.gram.u06.ex01",
-   "lessonId": "de.a1.u06.l04",
+   "lessonId": "de.a1.u06.l05",
    "unitId": "de.a1.u06",
    "type": "fill_blank",
    "prompt": "Ich ___ um sieben Uhr auf.",
@@ -20206,7 +20310,7 @@
   },
   {
    "id": "de.a1.gram.u06.ex02",
-   "lessonId": "de.a1.u06.l04",
+   "lessonId": "de.a1.u06.l05",
    "unitId": "de.a1.u06",
    "type": "fill_blank",
    "prompt": "Er steht um sechs Uhr ___.",
@@ -20217,7 +20321,7 @@
   },
   {
    "id": "de.a1.gram.u06.ex03",
-   "lessonId": "de.a1.u06.l04",
+   "lessonId": "de.a1.u06.l05",
    "unitId": "de.a1.u06",
    "type": "fill_blank",
    "prompt": "Heute ___ ich bis fünf.",
@@ -20228,7 +20332,7 @@
   },
   {
    "id": "de.a1.gram.u06.ex04",
-   "lessonId": "de.a1.u06.l04",
+   "lessonId": "de.a1.u06.l05",
    "unitId": "de.a1.u06",
    "type": "fill_blank",
    "prompt": "Am Abend ___ er oft spät.",
@@ -20239,7 +20343,7 @@
   },
   {
    "id": "de.a1.u06.cloze.01",
-   "lessonId": "de.a1.u06.l07",
+   "lessonId": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
    "type": "cloze",
    "prompt": "Wie ____ ist es?",
@@ -20250,7 +20354,7 @@
   },
   {
    "id": "de.a1.u06.cloze.02",
-   "lessonId": "de.a1.u06.l07",
+   "lessonId": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
    "type": "cloze",
    "prompt": "Am ____ schlafe ich oft spät.",
@@ -20261,7 +20365,7 @@
   },
   {
    "id": "de.a1.u06.cloze.03",
-   "lessonId": "de.a1.u06.l07",
+   "lessonId": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
    "type": "cloze",
    "prompt": "____ Sie bitte einen Moment.",
@@ -20272,7 +20376,7 @@
   },
   {
    "id": "de.a1.u06.cloze.04",
-   "lessonId": "de.a1.u06.l07",
+   "lessonId": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
    "type": "cloze",
    "prompt": "Können Sie mir ____?",
@@ -20283,7 +20387,7 @@
   },
   {
    "id": "de.a1.u06.cloze.05",
-   "lessonId": "de.a1.u06.l07",
+   "lessonId": "de.a1.u06.l08",
    "unitId": "de.a1.u06",
    "type": "cloze",
    "prompt": "Ich rufe jeden ____ meine Mutter an.",
@@ -20294,7 +20398,7 @@
   },
   {
    "id": "de.a1.gram.u07.ex01",
-   "lessonId": "de.a1.u07.l04",
+   "lessonId": "de.a1.u07.l05",
    "unitId": "de.a1.u07",
    "type": "fill_blank",
    "prompt": "Ich lese ___ Bücher.",
@@ -20305,7 +20409,7 @@
   },
   {
    "id": "de.a1.gram.u07.ex02",
-   "lessonId": "de.a1.u07.l04",
+   "lessonId": "de.a1.u07.l05",
    "unitId": "de.a1.u07",
    "type": "fill_blank",
    "prompt": "___ du schwimmen?",
@@ -20316,7 +20420,7 @@
   },
   {
    "id": "de.a1.gram.u07.ex03",
-   "lessonId": "de.a1.u07.l04",
+   "lessonId": "de.a1.u07.l05",
    "unitId": "de.a1.u07",
    "type": "fill_blank",
    "prompt": "Wir ___ einen Film sehen.",
@@ -20327,7 +20431,7 @@
   },
   {
    "id": "de.a1.gram.u07.ex04",
-   "lessonId": "de.a1.u07.l04",
+   "lessonId": "de.a1.u07.l05",
    "unitId": "de.a1.u07",
    "type": "fill_blank",
    "prompt": "Er ___ gut kochen.",
@@ -20338,7 +20442,7 @@
   },
   {
    "id": "de.a1.u07.cloze.01",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Ich lese ____ Bücher.",
@@ -20349,7 +20453,7 @@
   },
   {
    "id": "de.a1.u07.cloze.02",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Kannst du ____?",
@@ -20360,7 +20464,7 @@
   },
   {
    "id": "de.a1.u07.cloze.03",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Am Wochenende spiele ich mit Freunden ____.",
@@ -20371,7 +20475,7 @@
   },
   {
    "id": "de.a1.u07.cloze.04",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Wir wollen einen ____ sehen.",
@@ -20382,7 +20486,7 @@
   },
   {
    "id": "de.a1.u07.cloze.05",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Ich spiele gern ____ mit meiner Mannschaft.",
@@ -20393,7 +20497,7 @@
   },
   {
    "id": "de.a1.u07.cloze.06",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Wir gewinnen heute das ____.",
@@ -20404,7 +20508,7 @@
   },
   {
    "id": "de.a1.u07.cloze.07",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Manchmal gehe ich ins ____.",
@@ -20415,7 +20519,7 @@
   },
   {
    "id": "de.a1.u07.cloze.08",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Möchtest du zum ____ kommen?",
@@ -20426,7 +20530,7 @@
   },
   {
    "id": "de.a1.u07.cloze.09",
-   "lessonId": "de.a1.u07.l07",
+   "lessonId": "de.a1.u07.l08",
    "unitId": "de.a1.u07",
    "type": "cloze",
    "prompt": "Ich lade meine Freunde zum ____ ein.",
@@ -20437,7 +20541,7 @@
   },
   {
    "id": "de.a1.gram.u08.ex01",
-   "lessonId": "de.a1.u08.l04",
+   "lessonId": "de.a1.u08.l05",
    "unitId": "de.a1.u08",
    "type": "fill_blank",
    "prompt": "___ Sie geradeaus! (gehen)",
@@ -20448,7 +20552,7 @@
   },
   {
    "id": "de.a1.gram.u08.ex02",
-   "lessonId": "de.a1.u08.l04",
+   "lessonId": "de.a1.u08.l05",
    "unitId": "de.a1.u08",
    "type": "fill_blank",
    "prompt": "Die Apotheke ist neben ___ Bank.",
@@ -20459,7 +20563,7 @@
   },
   {
    "id": "de.a1.gram.u08.ex03",
-   "lessonId": "de.a1.u08.l04",
+   "lessonId": "de.a1.u08.l05",
    "unitId": "de.a1.u08",
    "type": "fill_blank",
    "prompt": "Ich bin ___ Park.",
@@ -20470,7 +20574,7 @@
   },
   {
    "id": "de.a1.gram.u08.ex04",
-   "lessonId": "de.a1.u08.l04",
+   "lessonId": "de.a1.u08.l05",
    "unitId": "de.a1.u08",
    "type": "fill_blank",
    "prompt": "Wo ___ der Bahnhof?",
@@ -20481,7 +20585,7 @@
   },
   {
    "id": "de.a1.u08.cloze.01",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Entschuldigung, wo ist der ____?",
@@ -20492,7 +20596,7 @@
   },
   {
    "id": "de.a1.u08.cloze.02",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Gehen Sie geradeaus und dann ____.",
@@ -20503,7 +20607,7 @@
   },
   {
    "id": "de.a1.u08.cloze.03",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Die Apotheke ist ____ der Bank.",
@@ -20514,7 +20618,7 @@
   },
   {
    "id": "de.a1.u08.cloze.04",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Ist das ____ weit? Nein, es ist nah.",
@@ -20525,7 +20629,7 @@
   },
   {
    "id": "de.a1.u08.cloze.05",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Wo ist bitte das ____?",
@@ -20536,7 +20640,7 @@
   },
   {
    "id": "de.a1.u08.cloze.06",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Das Krankenhaus ist in der Nähe vom ____.",
@@ -20547,7 +20651,7 @@
   },
   {
    "id": "de.a1.u08.cloze.07",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Biegen Sie an der Ampel ____ ab.",
@@ -20558,7 +20662,7 @@
   },
   {
    "id": "de.a1.u08.cloze.08",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Die ____ ist im zweiten Stockwerk.",
@@ -20569,7 +20673,7 @@
   },
   {
    "id": "de.a1.u08.cloze.09",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Gibt es einen Aufzug im ____?",
@@ -20580,7 +20684,7 @@
   },
   {
    "id": "de.a1.u08.cloze.10",
-   "lessonId": "de.a1.u08.l07",
+   "lessonId": "de.a1.u08.l08",
    "unitId": "de.a1.u08",
    "type": "cloze",
    "prompt": "Das Café ist gegenüber der ____.",
@@ -20591,7 +20695,7 @@
   },
   {
    "id": "de.a1.gram.u09.ex01",
-   "lessonId": "de.a1.u09.l04",
+   "lessonId": "de.a1.u09.l05",
    "unitId": "de.a1.u09",
    "type": "fill_blank",
    "prompt": "Wir ___ eine Fahrkarte kaufen.",
@@ -20602,7 +20706,7 @@
   },
   {
    "id": "de.a1.gram.u09.ex02",
-   "lessonId": "de.a1.u09.l04",
+   "lessonId": "de.a1.u09.l05",
    "unitId": "de.a1.u09",
    "type": "fill_blank",
    "prompt": "Ich fahre mit ___ Zug.",
@@ -20613,7 +20717,7 @@
   },
   {
    "id": "de.a1.gram.u09.ex03",
-   "lessonId": "de.a1.u09.l04",
+   "lessonId": "de.a1.u09.l05",
    "unitId": "de.a1.u09",
    "type": "fill_blank",
    "prompt": "Hier ___ man nicht rauchen.",
@@ -20624,7 +20728,7 @@
   },
   {
    "id": "de.a1.gram.u09.ex04",
-   "lessonId": "de.a1.u09.l04",
+   "lessonId": "de.a1.u09.l05",
    "unitId": "de.a1.u09",
    "type": "fill_blank",
    "prompt": "Er ___ mit dem Auto. (fahren)",
@@ -20635,7 +20739,7 @@
   },
   {
    "id": "de.a1.u09.cloze.01",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Ich fahre mit dem ____ zur Arbeit.",
@@ -20646,7 +20750,7 @@
   },
   {
    "id": "de.a1.u09.cloze.02",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Wir ____ eine Fahrkarte kaufen.",
@@ -20657,7 +20761,7 @@
   },
   {
    "id": "de.a1.u09.cloze.03",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Im Urlaub ____ wir nach Schweden.",
@@ -20668,7 +20772,7 @@
   },
   {
    "id": "de.a1.u09.cloze.04",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Der Flug nach Berlin hat ____.",
@@ -20679,7 +20783,7 @@
   },
   {
    "id": "de.a1.u09.cloze.05",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Ich buche eine ____ nach Stockholm.",
@@ -20690,7 +20794,7 @@
   },
   {
    "id": "de.a1.u09.cloze.06",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Wo ist der Bahnsteig für den ____?",
@@ -20701,7 +20805,7 @@
   },
   {
    "id": "de.a1.u09.cloze.07",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Ich habe zwei ____ und eine Tasche.",
@@ -20712,7 +20816,7 @@
   },
   {
    "id": "de.a1.u09.cloze.08",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Ihren ____, bitte.",
@@ -20723,7 +20827,7 @@
   },
   {
    "id": "de.a1.u09.cloze.09",
-   "lessonId": "de.a1.u09.l07",
+   "lessonId": "de.a1.u09.l08",
    "unitId": "de.a1.u09",
    "type": "cloze",
    "prompt": "Das ____ ist kalt und es regnet.",
@@ -20888,7 +20992,7 @@
   },
   {
    "id": "de.a1.gram.u11.ex01",
-   "lessonId": "de.a1.u11.l04",
+   "lessonId": "de.a1.u11.l05",
    "unitId": "de.a1.u11",
    "type": "fill_blank",
    "prompt": "Ich ___ viel gearbeitet.",
@@ -20899,7 +21003,7 @@
   },
   {
    "id": "de.a1.gram.u11.ex02",
-   "lessonId": "de.a1.u11.l04",
+   "lessonId": "de.a1.u11.l05",
    "unitId": "de.a1.u11",
    "type": "fill_blank",
    "prompt": "Was hast du ___? (machen)",
@@ -20910,7 +21014,7 @@
   },
   {
    "id": "de.a1.gram.u11.ex03",
-   "lessonId": "de.a1.u11.l04",
+   "lessonId": "de.a1.u11.l05",
    "unitId": "de.a1.u11",
    "type": "fill_blank",
    "prompt": "Er hat eine E-Mail ___. (schreiben)",
@@ -20921,7 +21025,7 @@
   },
   {
    "id": "de.a1.gram.u11.ex04",
-   "lessonId": "de.a1.u11.l04",
+   "lessonId": "de.a1.u11.l05",
    "unitId": "de.a1.u11",
    "type": "fill_blank",
    "prompt": "___ lernst du Schwedisch? (why)",
@@ -20932,7 +21036,7 @@
   },
   {
    "id": "de.a1.u11.cloze.01",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Mein ____ hat eine E-Mail geschrieben.",
@@ -20943,7 +21047,7 @@
   },
   {
    "id": "de.a1.u11.cloze.02",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Ich arbeite in einer ____ mit vierzig Arbeitnehmern.",
@@ -20954,7 +21058,7 @@
   },
   {
    "id": "de.a1.u11.cloze.03",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Mein ____ ist gut und die Arbeitszeiten sind lang.",
@@ -20965,7 +21069,7 @@
   },
   {
    "id": "de.a1.u11.cloze.04",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Die ____ ist um zehn im Projektraum.",
@@ -20976,7 +21080,7 @@
   },
   {
    "id": "de.a1.u11.cloze.05",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Ich bewerbe mich heute um eine neue ____.",
@@ -20987,7 +21091,7 @@
   },
   {
    "id": "de.a1.u11.cloze.06",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Die ____ ist am Freitag, ich brauche den Bericht.",
@@ -20998,7 +21102,7 @@
   },
   {
    "id": "de.a1.u11.cloze.07",
-   "lessonId": "de.a1.u11.l06",
+   "lessonId": "de.a1.u11.l07",
    "unitId": "de.a1.u11",
    "type": "cloze",
    "prompt": "Sie schreibt dem Kunden eine ____.",

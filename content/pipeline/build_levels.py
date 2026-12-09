@@ -181,9 +181,9 @@ def build_units(lang: str, level: str, data, taken: set, start_order: int, skip:
         if u.get("text"):
             text_id, record = build_text(lang, level, key, u["text"], unit_vocab)
             out["texts"].append(record)
-        # Split the unit's words into lists of at most 24 so a vocabulary page
+        # Split the unit's words into lists of at most 20 so a vocabulary page
         # holds a full page and the book gets one printed page per list.
-        per_list = 24
+        per_list = 18
         n_lists = max(2, -(-len(word_ids) // per_list)) if word_ids else 0
         lists = [word_ids[i * len(word_ids) // n_lists:(i + 1) * len(word_ids) // n_lists]
                  for i in range(n_lists)] if n_lists else []
@@ -261,7 +261,7 @@ def merge_topup(pack: dict, lang: str, taken: set) -> None:
         if not new_ids:
             continue
         all_ids = [i for l in vocab_lessons for i in l["items"]] + new_ids
-        n = max(1, -(-len(all_ids) // 24))
+        n = max(1, -(-len(all_ids) // 18))
         theme = unit["theme"]
         rebuilt = []
         for i in range(n):

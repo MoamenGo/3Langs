@@ -160,6 +160,7 @@
     "sv.a1.u03.v01",
     "sv.a1.u03.v02",
     "sv.a1.u03.v03",
+    "sv.a1.u03.v04",
     "sv.a1.u03.l03",
     "sv.a1.u03.l04",
     "sv.a1.u03.l05",
@@ -210,6 +211,7 @@
     "sv.a1.u04.v01",
     "sv.a1.u04.v02",
     "sv.a1.u04.v03",
+    "sv.a1.u04.v04",
     "sv.a1.u04.l03",
     "sv.a1.u04.l04",
     "sv.a1.u04.l05",
@@ -266,7 +268,8 @@
     "sv.a1.u05.l03",
     "sv.a1.u05.l04",
     "sv.a1.u05.l05",
-    "sv.a1.u05.l06"
+    "sv.a1.u05.l06",
+    "sv.a1.u05.l07"
    ],
    "sharedUnitId": "u.a1.05",
    "exerciseIds": [
@@ -315,7 +318,8 @@
     "sv.a1.u06.l04",
     "sv.a1.u06.l05",
     "sv.a1.u06.l06",
-    "sv.a1.u06.l07"
+    "sv.a1.u06.l07",
+    "sv.a1.u06.l08"
    ],
    "sharedUnitId": "u.a1.06",
    "exerciseIds": [
@@ -362,7 +366,8 @@
     "sv.a1.u07.l04",
     "sv.a1.u07.l05",
     "sv.a1.u07.l06",
-    "sv.a1.u07.l07"
+    "sv.a1.u07.l07",
+    "sv.a1.u07.l08"
    ],
    "sharedUnitId": "u.a1.07",
    "exerciseIds": [
@@ -411,7 +416,8 @@
     "sv.a1.u08.l04",
     "sv.a1.u08.l05",
     "sv.a1.u08.l06",
-    "sv.a1.u08.l07"
+    "sv.a1.u08.l07",
+    "sv.a1.u08.l08"
    ],
    "sharedUnitId": "u.a1.08",
    "exerciseIds": [
@@ -460,7 +466,8 @@
     "sv.a1.u09.l04",
     "sv.a1.u09.l05",
     "sv.a1.u09.l06",
-    "sv.a1.u09.l07"
+    "sv.a1.u09.l07",
+    "sv.a1.u09.l08"
    ],
    "sharedUnitId": "u.a1.09",
    "exerciseIds": [
@@ -553,7 +560,8 @@
     "sv.a1.u11.l03",
     "sv.a1.u11.l04",
     "sv.a1.u11.l05",
-    "sv.a1.u11.l06"
+    "sv.a1.u11.l06",
+    "sv.a1.u11.l07"
    ],
    "sharedUnitId": "u.a1.11",
    "exerciseIds": [
@@ -1033,12 +1041,7 @@
     "sv.a1.vocab.stor",
     "sv.a1.vocab.liten",
     "sv.a1.vocab.fin",
-    "sv.a1.vocab.bord",
-    "sv.a1.vocab.stol",
-    "sv.a1.vocab.saeng",
-    "sv.a1.vocab.soffa",
-    "sv.a1.vocab.garderob",
-    "sv.a1.vocab.lampa"
+    "sv.a1.vocab.bord"
    ]
   },
   {
@@ -1051,6 +1054,11 @@
     "ar": "البيت والسكن: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.stol",
+    "sv.a1.vocab.saeng",
+    "sv.a1.vocab.soffa",
+    "sv.a1.vocab.garderob",
+    "sv.a1.vocab.lampa",
     "sv.a1.vocab.foenster",
     "sv.a1.vocab.doerr",
     "sv.a1.vocab.ny",
@@ -1059,16 +1067,7 @@
     "sv.a1.vocab.ljus",
     "sv.a1.vocab.kaellare",
     "sv.a1.vocab.hall",
-    "sv.a1.vocab.garage",
-    "sv.a1.vocab.hylla",
-    "sv.a1.vocab.matta",
-    "sv.a1.vocab.gardin",
-    "sv.a1.vocab.kudde",
-    "sv.a1.vocab.filt",
-    "sv.a1.vocab.handduk",
-    "sv.a1.vocab.tval",
-    "sv.a1.vocab.tandborste",
-    "sv.a1.vocab.kylskap"
+    "sv.a1.vocab.garage"
    ]
   },
   {
@@ -1081,11 +1080,32 @@
     "ar": "البيت والسكن: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.hylla",
+    "sv.a1.vocab.matta",
+    "sv.a1.vocab.gardin",
+    "sv.a1.vocab.kudde",
+    "sv.a1.vocab.filt",
+    "sv.a1.vocab.handduk",
+    "sv.a1.vocab.tval",
+    "sv.a1.vocab.tandborste",
+    "sv.a1.vocab.kylskap",
     "sv.a1.vocab.spis",
     "sv.a1.vocab.ugn",
     "sv.a1.vocab.tvaettmaskin",
     "sv.a1.vocab.dammsugare",
-    "sv.a1.vocab.disken",
+    "sv.a1.vocab.disken"
+   ]
+  },
+  {
+   "id": "sv.a1.u03.v04",
+   "unitId": "sv.a1.u03",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Home and living: words 4",
+    "ar": "البيت والسكن: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.sopor",
     "sv.a1.vocab.eluttag",
     "sv.a1.vocab.ljus_2",
@@ -1105,7 +1125,7 @@
   {
    "id": "sv.a1.u03.l03",
    "unitId": "sv.a1.u03",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "en ولا ett؟ وأداة التعريف في الآخر",
@@ -1127,7 +1147,7 @@
   {
    "id": "sv.a1.u03.l04",
    "unitId": "sv.a1.u03",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: في البيت",
@@ -1147,7 +1167,7 @@
   {
    "id": "sv.a1.u03.l05",
    "unitId": "sv.a1.u03",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: شقة سارة الجديدة",
@@ -1159,7 +1179,7 @@
   {
    "id": "sv.a1.u03.l06",
    "unitId": "sv.a1.u03",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 3",
@@ -1246,12 +1266,7 @@
     "sv.a1.vocab.ris",
     "sv.a1.vocab.potatis",
     "sv.a1.vocab.vatten",
-    "sv.a1.vocab.kaffe",
-    "sv.a1.vocab.te",
-    "sv.a1.vocab.mjoelk",
-    "sv.a1.vocab.juice",
-    "sv.a1.vocab.aeta",
-    "sv.a1.vocab.dricka"
+    "sv.a1.vocab.kaffe"
    ]
   },
   {
@@ -1264,6 +1279,11 @@
     "ar": "الأكل والشرب: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.te",
+    "sv.a1.vocab.mjoelk",
+    "sv.a1.vocab.juice",
+    "sv.a1.vocab.aeta",
+    "sv.a1.vocab.dricka",
     "sv.a1.vocab.vilja",
     "sv.a1.vocab.frukost",
     "sv.a1.vocab.lunch",
@@ -1273,17 +1293,7 @@
     "sv.a1.vocab.toerstig",
     "sv.a1.vocab.sked",
     "sv.a1.vocab.gaffel",
-    "sv.a1.vocab.kniv",
-    "sv.a1.vocab.tallrik",
-    "sv.a1.vocab.kopp",
-    "sv.a1.vocab.glas",
-    "sv.a1.vocab.servett",
-    "sv.a1.vocab.soppa",
-    "sv.a1.vocab.smoergas",
-    "sv.a1.vocab.skinka",
-    "sv.a1.vocab.honung",
-    "sv.a1.vocab.sylt",
-    "sv.a1.vocab.yoghurt"
+    "sv.a1.vocab.kniv"
    ]
   },
   {
@@ -1296,11 +1306,33 @@
     "ar": "الأكل والشرب: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.tallrik",
+    "sv.a1.vocab.kopp",
+    "sv.a1.vocab.glas",
+    "sv.a1.vocab.servett",
+    "sv.a1.vocab.soppa",
+    "sv.a1.vocab.smoergas",
+    "sv.a1.vocab.skinka",
+    "sv.a1.vocab.honung",
+    "sv.a1.vocab.sylt",
+    "sv.a1.vocab.yoghurt",
     "sv.a1.vocab.glass",
     "sv.a1.vocab.vin",
     "sv.a1.vocab.oel",
     "sv.a1.vocab.cola",
-    "sv.a1.vocab.mineralvatten",
+    "sv.a1.vocab.mineralvatten"
+   ]
+  },
+  {
+   "id": "sv.a1.u04.v04",
+   "unitId": "sv.a1.u04",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Food and drink: words 4",
+    "ar": "الأكل والشرب: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.peppar",
     "sv.a1.vocab.aettika",
     "sv.a1.vocab.sas",
@@ -1321,7 +1353,7 @@
   {
    "id": "sv.a1.u04.l03",
    "unitId": "sv.a1.u04",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "ar": "عايز قهوة، ومش باكل لحمة",
@@ -1343,7 +1375,7 @@
   {
    "id": "sv.a1.u04.l04",
    "unitId": "sv.a1.u04",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "ar": "استماع: طلب الأكل",
@@ -1363,7 +1395,7 @@
   {
    "id": "sv.a1.u04.l05",
    "unitId": "sv.a1.u04",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "ar": "قراءة: فيكا في الكافيه",
@@ -1375,7 +1407,7 @@
   {
    "id": "sv.a1.u04.l06",
    "unitId": "sv.a1.u04",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "ar": "مراجعة الوحدة 4",
@@ -1468,15 +1500,7 @@
     "sv.a1.vocab.marknad",
     "sv.a1.vocab.kiosk",
     "sv.a1.vocab.bokhandel",
-    "sv.a1.vocab.varuhus",
-    "sv.a1.vocab.smoer",
-    "sv.a1.vocab.kyckling",
-    "sv.a1.vocab.pasta",
-    "sv.a1.vocab.socker",
-    "sv.a1.vocab.salt",
-    "sv.a1.vocab.olja",
-    "sv.a1.vocab.loek",
-    "sv.a1.vocab.sallad"
+    "sv.a1.vocab.varuhus"
    ]
   },
   {
@@ -1489,6 +1513,14 @@
     "ar": "التسوق والأسعار: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.smoer",
+    "sv.a1.vocab.kyckling",
+    "sv.a1.vocab.pasta",
+    "sv.a1.vocab.socker",
+    "sv.a1.vocab.salt",
+    "sv.a1.vocab.olja",
+    "sv.a1.vocab.loek",
+    "sv.a1.vocab.sallad",
     "sv.a1.vocab.kaka",
     "sv.a1.vocab.kilo",
     "sv.a1.vocab.liter",
@@ -1496,7 +1528,19 @@
     "sv.a1.vocab.paket",
     "sv.a1.vocab.bit",
     "sv.a1.vocab.halv",
-    "sv.a1.vocab.kontanter",
+    "sv.a1.vocab.kontanter"
+   ]
+  },
+  {
+   "id": "sv.a1.u05.l03",
+   "unitId": "sv.a1.u05",
+   "order": 3,
+   "type": "vocab",
+   "title": {
+    "en": "Shopping and prices: words 3",
+    "ar": "التسوق والأسعار: كلمات 3"
+   },
+   "items": [
     "sv.a1.vocab.kort",
     "sv.a1.vocab.vaexel",
     "sv.a1.vocab.kvitto",
@@ -1516,9 +1560,9 @@
    ]
   },
   {
-   "id": "sv.a1.u05.l03",
+   "id": "sv.a1.u05.l04",
    "unitId": "sv.a1.u05",
-   "order": 3,
+   "order": 4,
    "type": "grammar",
    "title": {
     "en": "inga or inte? Prices and ett/en",
@@ -1534,9 +1578,9 @@
    ]
   },
   {
-   "id": "sv.a1.u05.l04",
+   "id": "sv.a1.u05.l05",
    "unitId": "sv.a1.u05",
-   "order": 4,
+   "order": 5,
    "type": "listening",
    "title": {
     "en": "Listen: shopping and prices",
@@ -1556,9 +1600,9 @@
    ]
   },
   {
-   "id": "sv.a1.u05.l05",
+   "id": "sv.a1.u05.l06",
    "unitId": "sv.a1.u05",
-   "order": 5,
+   "order": 6,
    "type": "reading",
    "title": {
     "en": "Read: Shopping and prices",
@@ -1568,9 +1612,9 @@
    "textId": "sv.a1.text.markt"
   },
   {
-   "id": "sv.a1.u05.l06",
+   "id": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 5 review",
@@ -1654,13 +1698,7 @@
     "sv.a1.vocab.vaenta",
     "sv.a1.vocab.hjaelpa",
     "sv.a1.vocab.ringa",
-    "sv.a1.vocab.skicka",
-    "sv.a1.vocab.svara",
-    "sv.a1.vocab.fraga",
-    "sv.a1.vocab.saega",
-    "sv.a1.vocab.hoera",
-    "sv.a1.vocab.se",
-    "sv.a1.vocab.ge"
+    "sv.a1.vocab.skicka"
    ]
   },
   {
@@ -1673,6 +1711,12 @@
     "ar": "الروتين اليومي والوقت: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.svara",
+    "sv.a1.vocab.fraga",
+    "sv.a1.vocab.saega",
+    "sv.a1.vocab.hoera",
+    "sv.a1.vocab.se",
+    "sv.a1.vocab.ge",
     "sv.a1.vocab.staeda",
     "sv.a1.vocab.tvaetta",
     "sv.a1.vocab.handla",
@@ -1684,19 +1728,7 @@
     "sv.a1.vocab.stanna",
     "sv.a1.vocab.ga",
     "sv.a1.vocab.springa",
-    "sv.a1.vocab.sitta",
-    "sv.a1.vocab.sta",
-    "sv.a1.vocab.ligga",
-    "sv.a1.vocab.baera",
-    "sv.a1.vocab.leta_efter",
-    "sv.a1.vocab.hitta",
-    "sv.a1.vocab.gloemma",
-    "sv.a1.vocab.foersta_2",
-    "sv.a1.vocab.upprepa",
-    "sv.a1.vocab.oeva",
-    "sv.a1.vocab.foerklara",
-    "sv.a1.vocab.minut",
-    "sv.a1.vocab.natt"
+    "sv.a1.vocab.sitta"
    ]
   },
   {
@@ -1709,12 +1741,36 @@
     "ar": "الروتين اليومي والوقت: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.sta",
+    "sv.a1.vocab.ligga",
+    "sv.a1.vocab.baera",
+    "sv.a1.vocab.leta_efter",
+    "sv.a1.vocab.hitta",
+    "sv.a1.vocab.gloemma",
+    "sv.a1.vocab.foersta_2",
+    "sv.a1.vocab.upprepa",
+    "sv.a1.vocab.oeva",
+    "sv.a1.vocab.foerklara",
+    "sv.a1.vocab.minut",
+    "sv.a1.vocab.natt",
     "sv.a1.vocab.eftermiddag",
     "sv.a1.vocab.paus",
     "sv.a1.vocab.tid",
     "sv.a1.vocab.vaeckarklocka",
     "sv.a1.vocab.kalender",
-    "sv.a1.vocab.plan",
+    "sv.a1.vocab.plan"
+   ]
+  },
+  {
+   "id": "sv.a1.u06.l04",
+   "unitId": "sv.a1.u06",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Daily routine and time: words 4",
+    "ar": "الروتين اليومي والوقت: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.mobil",
     "sv.a1.vocab.dator",
     "sv.a1.vocab.internet",
@@ -1736,9 +1792,9 @@
    ]
   },
   {
-   "id": "sv.a1.u06.l04",
+   "id": "sv.a1.u06.l05",
    "unitId": "sv.a1.u06",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Verb second and telling the time",
@@ -1754,9 +1810,9 @@
    ]
   },
   {
-   "id": "sv.a1.u06.l05",
+   "id": "sv.a1.u06.l06",
    "unitId": "sv.a1.u06",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: daily routine and time",
@@ -1776,9 +1832,9 @@
    ]
   },
   {
-   "id": "sv.a1.u06.l06",
+   "id": "sv.a1.u06.l07",
    "unitId": "sv.a1.u06",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Daily routine and time",
@@ -1788,9 +1844,9 @@
    "textId": "sv.a1.text.tagesablauf"
   },
   {
-   "id": "sv.a1.u06.l07",
+   "id": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 6 review",
@@ -1897,13 +1953,7 @@
     "sv.a1.vocab.sjunga",
     "sv.a1.vocab.dansa",
     "sv.a1.vocab.mala",
-    "sv.a1.vocab.rita",
-    "sv.a1.vocab.fotografera",
-    "sv.a1.vocab.cykla",
-    "sv.a1.vocab.jogga",
-    "sv.a1.vocab.sport",
-    "sv.a1.vocab.foerening",
-    "sv.a1.vocab.lag"
+    "sv.a1.vocab.rita"
    ]
   },
   {
@@ -1916,6 +1966,12 @@
     "ar": "وقت الفراغ والهوايات: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.fotografera",
+    "sv.a1.vocab.cykla",
+    "sv.a1.vocab.jogga",
+    "sv.a1.vocab.sport",
+    "sv.a1.vocab.foerening",
+    "sv.a1.vocab.lag",
     "sv.a1.vocab.spel",
     "sv.a1.vocab.vinna",
     "sv.a1.vocab.foerlora",
@@ -1927,18 +1983,7 @@
     "sv.a1.vocab.strand",
     "sv.a1.vocab.sjoe",
     "sv.a1.vocab.skog",
-    "sv.a1.vocab.berg",
-    "sv.a1.vocab.djur",
-    "sv.a1.vocab.hund",
-    "sv.a1.vocab.katt",
-    "sv.a1.vocab.fagel",
-    "sv.a1.vocab.cykel",
-    "sv.a1.vocab.boll",
-    "sv.a1.vocab.roman",
-    "sv.a1.vocab.tidning",
-    "sv.a1.vocab.tidskrift",
-    "sv.a1.vocab.lat",
-    "sv.a1.vocab.fritid"
+    "sv.a1.vocab.berg"
    ]
   },
   {
@@ -1951,12 +1996,35 @@
     "ar": "وقت الفراغ والهوايات: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.djur",
+    "sv.a1.vocab.hund",
+    "sv.a1.vocab.katt",
+    "sv.a1.vocab.fagel",
+    "sv.a1.vocab.cykel",
+    "sv.a1.vocab.boll",
+    "sv.a1.vocab.roman",
+    "sv.a1.vocab.tidning",
+    "sv.a1.vocab.tidskrift",
+    "sv.a1.vocab.lat",
+    "sv.a1.vocab.fritid",
     "sv.a1.vocab.fest",
     "sv.a1.vocab.inbjudan",
     "sv.a1.vocab.bjuda_in",
     "sv.a1.vocab.fira",
     "sv.a1.vocab.ge_bort",
-    "sv.a1.vocab.present",
+    "sv.a1.vocab.present"
+   ]
+  },
+  {
+   "id": "sv.a1.u07.l04",
+   "unitId": "sv.a1.u07",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Free time and hobbies: words 4",
+    "ar": "وقت الفراغ والهوايات: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.ta_med",
     "sv.a1.vocab.tillsammans",
     "sv.a1.vocab.ensam",
@@ -1978,9 +2046,9 @@
    ]
   },
   {
-   "id": "sv.a1.u07.l04",
+   "id": "sv.a1.u07.l05",
    "unitId": "sv.a1.u07",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "gärna and the modal verbs kan, vill",
@@ -1996,9 +2064,9 @@
    ]
   },
   {
-   "id": "sv.a1.u07.l05",
+   "id": "sv.a1.u07.l06",
    "unitId": "sv.a1.u07",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: free time and hobbies",
@@ -2018,9 +2086,9 @@
    ]
   },
   {
-   "id": "sv.a1.u07.l06",
+   "id": "sv.a1.u07.l07",
    "unitId": "sv.a1.u07",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Free time and hobbies",
@@ -2030,9 +2098,9 @@
    "textId": "sv.a1.text.wochenende"
   },
   {
-   "id": "sv.a1.u07.l07",
+   "id": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 7 review",
@@ -2137,13 +2205,7 @@
     "sv.a1.vocab.universitet",
     "sv.a1.vocab.bibliotek",
     "sv.a1.vocab.restaurang",
-    "sv.a1.vocab.cafe",
-    "sv.a1.vocab.posten",
-    "sv.a1.vocab.polisen",
-    "sv.a1.vocab.torg",
-    "sv.a1.vocab.bro",
-    "sv.a1.vocab.hoern",
-    "sv.a1.vocab.byggnad"
+    "sv.a1.vocab.cafe"
    ]
   },
   {
@@ -2156,6 +2218,12 @@
     "ar": "في المدينة: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.posten",
+    "sv.a1.vocab.polisen",
+    "sv.a1.vocab.torg",
+    "sv.a1.vocab.bro",
+    "sv.a1.vocab.hoern",
+    "sv.a1.vocab.byggnad",
     "sv.a1.vocab.ingang",
     "sv.a1.vocab.utgang",
     "sv.a1.vocab.vaning",
@@ -2167,19 +2235,7 @@
     "sv.a1.vocab.centrum",
     "sv.a1.vocab.foerort",
     "sv.a1.vocab.stadskarta",
-    "sv.a1.vocab.adress",
-    "sv.a1.vocab.husnummer",
-    "sv.a1.vocab.vaeg",
-    "sv.a1.vocab.riktning",
-    "sv.a1.vocab.hallplats",
-    "sv.a1.vocab.tunnelbana",
-    "sv.a1.vocab.sparvagn",
-    "sv.a1.vocab.svaenga",
-    "sv.a1.vocab.korsa",
-    "sv.a1.vocab.foelja",
-    "sv.a1.vocab.hyra_2",
-    "sv.a1.vocab.flytta",
-    "sv.a1.vocab.bygga"
+    "sv.a1.vocab.adress"
    ]
   },
   {
@@ -2192,12 +2248,36 @@
     "ar": "في المدينة: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.husnummer",
+    "sv.a1.vocab.vaeg",
+    "sv.a1.vocab.riktning",
+    "sv.a1.vocab.hallplats",
+    "sv.a1.vocab.tunnelbana",
+    "sv.a1.vocab.sparvagn",
+    "sv.a1.vocab.svaenga",
+    "sv.a1.vocab.korsa",
+    "sv.a1.vocab.foelja",
+    "sv.a1.vocab.hyra_2",
+    "sv.a1.vocab.flytta",
+    "sv.a1.vocab.bygga",
     "sv.a1.vocab.visa",
     "sv.a1.vocab.haemta",
     "sv.a1.vocab.i_naerheten",
     "sv.a1.vocab.uppe",
     "sv.a1.vocab.nere",
-    "sv.a1.vocab.inne",
+    "sv.a1.vocab.inne"
+   ]
+  },
+  {
+   "id": "sv.a1.u08.l04",
+   "unitId": "sv.a1.u08",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "In the city: words 4",
+    "ar": "في المدينة: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.ute",
     "sv.a1.vocab.mellan",
     "sv.a1.vocab.bredvid",
@@ -2219,9 +2299,9 @@
    ]
   },
   {
-   "id": "sv.a1.u08.l04",
+   "id": "sv.a1.u08.l05",
    "unitId": "sv.a1.u08",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Where things are: ligger, and the imperative",
@@ -2237,9 +2317,9 @@
    ]
   },
   {
-   "id": "sv.a1.u08.l05",
+   "id": "sv.a1.u08.l06",
    "unitId": "sv.a1.u08",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: in the city",
@@ -2259,9 +2339,9 @@
    ]
   },
   {
-   "id": "sv.a1.u08.l06",
+   "id": "sv.a1.u08.l07",
    "unitId": "sv.a1.u08",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: In the city",
@@ -2271,9 +2351,9 @@
    "textId": "sv.a1.text.meine_stadt"
   },
   {
-   "id": "sv.a1.u08.l07",
+   "id": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 8 review",
@@ -2377,12 +2457,7 @@
     "sv.a1.vocab.spar",
     "sv.a1.vocab.tidtabell",
     "sv.a1.vocab.foersening",
-    "sv.a1.vocab.ankomst",
-    "sv.a1.vocab.anslutning",
-    "sv.a1.vocab.returbiljett",
-    "sv.a1.vocab.sittplats",
-    "sv.a1.vocab.bagage",
-    "sv.a1.vocab.pass"
+    "sv.a1.vocab.ankomst"
    ]
   },
   {
@@ -2395,6 +2470,11 @@
     "ar": "السفر والمواصلات: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.anslutning",
+    "sv.a1.vocab.returbiljett",
+    "sv.a1.vocab.sittplats",
+    "sv.a1.vocab.bagage",
+    "sv.a1.vocab.pass",
     "sv.a1.vocab.id_kort",
     "sv.a1.vocab.visum",
     "sv.a1.vocab.graens",
@@ -2404,17 +2484,7 @@
     "sv.a1.vocab.pilot",
     "sv.a1.vocab.passagerare",
     "sv.a1.vocab.foerare",
-    "sv.a1.vocab.bokning",
-    "sv.a1.vocab.boka",
-    "sv.a1.vocab.avboka",
-    "sv.a1.vocab.missa",
-    "sv.a1.vocab.anlaenda",
-    "sv.a1.vocab.avga",
-    "sv.a1.vocab.resebyra",
-    "sv.a1.vocab.resa_2",
-    "sv.a1.vocab.tur",
-    "sv.a1.vocab.sevaerdhet",
-    "sv.a1.vocab.guide"
+    "sv.a1.vocab.bokning"
    ]
   },
   {
@@ -2427,11 +2497,33 @@
     "ar": "السفر والمواصلات: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.boka",
+    "sv.a1.vocab.avboka",
+    "sv.a1.vocab.missa",
+    "sv.a1.vocab.anlaenda",
+    "sv.a1.vocab.avga",
+    "sv.a1.vocab.resebyra",
+    "sv.a1.vocab.resa_2",
+    "sv.a1.vocab.tur",
+    "sv.a1.vocab.sevaerdhet",
+    "sv.a1.vocab.guide",
     "sv.a1.vocab.gruppe",
     "sv.a1.vocab.utomlands",
     "sv.a1.vocab.by",
     "sv.a1.vocab.huvudstad",
-    "sv.a1.vocab.oe",
+    "sv.a1.vocab.oe"
+   ]
+  },
+  {
+   "id": "sv.a1.u09.l04",
+   "unitId": "sv.a1.u09",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Travel and transport: words 4",
+    "ar": "السفر والمواصلات: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.kust",
     "sv.a1.vocab.norr",
     "sv.a1.vocab.soeder",
@@ -2450,9 +2542,9 @@
    ]
   },
   {
-   "id": "sv.a1.u09.l04",
+   "id": "sv.a1.u09.l05",
    "unitId": "sv.a1.u09",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "måste, åka and the future with ska",
@@ -2468,9 +2560,9 @@
    ]
   },
   {
-   "id": "sv.a1.u09.l05",
+   "id": "sv.a1.u09.l06",
    "unitId": "sv.a1.u09",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: travel and transport",
@@ -2490,9 +2582,9 @@
    ]
   },
   {
-   "id": "sv.a1.u09.l06",
+   "id": "sv.a1.u09.l07",
    "unitId": "sv.a1.u09",
-   "order": 6,
+   "order": 7,
    "type": "reading",
    "title": {
     "en": "Read: Travel and transport",
@@ -2502,9 +2594,9 @@
    "textId": "sv.a1.text.hamburg"
   },
   {
-   "id": "sv.a1.u09.l07",
+   "id": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
-   "order": 7,
+   "order": 8,
    "type": "review",
    "title": {
     "en": "Unit 9 review",
@@ -2795,13 +2887,7 @@
     "sv.a1.vocab.kontrakt",
     "sv.a1.vocab.arbetstid",
     "sv.a1.vocab.oevertid",
-    "sv.a1.vocab.deltid",
-    "sv.a1.vocab.heltid",
-    "sv.a1.vocab.utbildning",
-    "sv.a1.vocab.erfarenhet",
-    "sv.a1.vocab.ansoekan",
-    "sv.a1.vocab.soeka",
-    "sv.a1.vocab.intervju"
+    "sv.a1.vocab.deltid"
    ]
   },
   {
@@ -2814,6 +2900,12 @@
     "ar": "الشغل والمدرسة: كلمات 2"
    },
    "items": [
+    "sv.a1.vocab.heltid",
+    "sv.a1.vocab.utbildning",
+    "sv.a1.vocab.erfarenhet",
+    "sv.a1.vocab.ansoekan",
+    "sv.a1.vocab.soeka",
+    "sv.a1.vocab.intervju",
     "sv.a1.vocab.cv",
     "sv.a1.vocab.arbetsgivare",
     "sv.a1.vocab.anstaelld",
@@ -2825,19 +2917,7 @@
     "sv.a1.vocab.telefonsamtal",
     "sv.a1.vocab.kund",
     "sv.a1.vocab.bestaellning",
-    "sv.a1.vocab.personal",
-    "sv.a1.vocab.avdelning",
-    "sv.a1.vocab.tjaena",
-    "sv.a1.vocab.anstaella",
-    "sv.a1.vocab.avskeda",
-    "sv.a1.vocab.saega_upp_sig",
-    "sv.a1.vocab.ga_i_pension",
-    "sv.a1.vocab.organisera",
-    "sv.a1.vocab.planera",
-    "sv.a1.vocab.bestaemma",
-    "sv.a1.vocab.diskutera",
-    "sv.a1.vocab.halla_med",
-    "sv.a1.vocab.oeversaetta"
+    "sv.a1.vocab.personal"
    ]
   },
   {
@@ -2850,12 +2930,36 @@
     "ar": "الشغل والمدرسة: كلمات 3"
    },
    "items": [
+    "sv.a1.vocab.avdelning",
+    "sv.a1.vocab.tjaena",
+    "sv.a1.vocab.anstaella",
+    "sv.a1.vocab.avskeda",
+    "sv.a1.vocab.saega_upp_sig",
+    "sv.a1.vocab.ga_i_pension",
+    "sv.a1.vocab.organisera",
+    "sv.a1.vocab.planera",
+    "sv.a1.vocab.bestaemma",
+    "sv.a1.vocab.diskutera",
+    "sv.a1.vocab.halla_med",
+    "sv.a1.vocab.oeversaetta",
     "sv.a1.vocab.skriva_ut",
     "sv.a1.vocab.kopiera",
     "sv.a1.vocab.studera",
     "sv.a1.vocab.undervisa",
     "sv.a1.vocab.tenta",
-    "sv.a1.vocab.betyg",
+    "sv.a1.vocab.betyg"
+   ]
+  },
+  {
+   "id": "sv.a1.u11.l04",
+   "unitId": "sv.a1.u11",
+   "order": 4,
+   "type": "vocab",
+   "title": {
+    "en": "Work and school: words 4",
+    "ar": "الشغل والمدرسة: كلمات 4"
+   },
+   "items": [
     "sv.a1.vocab.laexa",
     "sv.a1.vocab.kurs",
     "sv.a1.vocab.aemne",
@@ -2877,9 +2981,9 @@
    ]
   },
   {
-   "id": "sv.a1.u11.l04",
+   "id": "sv.a1.u11.l05",
    "unitId": "sv.a1.u11",
-   "order": 4,
+   "order": 5,
    "type": "grammar",
    "title": {
     "en": "Past and perfect: arbetade, har skrivit",
@@ -2895,9 +2999,9 @@
    ]
   },
   {
-   "id": "sv.a1.u11.l05",
+   "id": "sv.a1.u11.l06",
    "unitId": "sv.a1.u11",
-   "order": 5,
+   "order": 6,
    "type": "listening",
    "title": {
     "en": "Listen: work and school",
@@ -2917,9 +3021,9 @@
    ]
   },
   {
-   "id": "sv.a1.u11.l06",
+   "id": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
-   "order": 6,
+   "order": 7,
    "type": "review",
    "title": {
     "en": "Unit 11 review",
@@ -19990,7 +20094,7 @@
   },
   {
    "id": "sv.a1.gram.u05.ex01",
-   "lessonId": "sv.a1.u05.l03",
+   "lessonId": "sv.a1.u05.l04",
    "unitId": "sv.a1.u05",
    "type": "fill_blank",
    "prompt": "Jag har ___ pengar.",
@@ -20001,7 +20105,7 @@
   },
   {
    "id": "sv.a1.gram.u05.ex02",
-   "lessonId": "sv.a1.u05.l03",
+   "lessonId": "sv.a1.u05.l04",
    "unitId": "sv.a1.u05",
    "type": "fill_blank",
    "prompt": "Skjortan är ___ dyr.",
@@ -20012,7 +20116,7 @@
   },
   {
    "id": "sv.a1.gram.u05.ex03",
-   "lessonId": "sv.a1.u05.l03",
+   "lessonId": "sv.a1.u05.l04",
    "unitId": "sv.a1.u05",
    "type": "fill_blank",
    "prompt": "Hur mycket ___ väskan?",
@@ -20023,7 +20127,7 @@
   },
   {
    "id": "sv.a1.gram.u05.ex04",
-   "lessonId": "sv.a1.u05.l03",
+   "lessonId": "sv.a1.u05.l04",
    "unitId": "sv.a1.u05",
    "type": "fill_blank",
    "prompt": "Det är ___ stormarknad här.",
@@ -20034,7 +20138,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.01",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Skjortan kostar tjugo ____.",
@@ -20045,7 +20149,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.02",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Jag har inga ____.",
@@ -20056,7 +20160,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.03",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Kan jag ____ med kort?",
@@ -20067,7 +20171,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.04",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Är marknaden ____ i dag?",
@@ -20078,7 +20182,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.05",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Ett ____ tomater, tack.",
@@ -20089,7 +20193,7 @@
   },
   {
    "id": "sv.a1.u05.cloze.06",
-   "lessonId": "sv.a1.u05.l06",
+   "lessonId": "sv.a1.u05.l07",
    "unitId": "sv.a1.u05",
    "type": "cloze",
    "prompt": "Kaffet är ____ i dag.",
@@ -20100,7 +20204,7 @@
   },
   {
    "id": "sv.a1.gram.u06.ex01",
-   "lessonId": "sv.a1.u06.l04",
+   "lessonId": "sv.a1.u06.l05",
    "unitId": "sv.a1.u06",
    "type": "fill_blank",
    "prompt": "I dag ___ jag till fem. (arbeta)",
@@ -20111,7 +20215,7 @@
   },
   {
    "id": "sv.a1.gram.u06.ex02",
-   "lessonId": "sv.a1.u06.l04",
+   "lessonId": "sv.a1.u06.l05",
    "unitId": "sv.a1.u06",
    "type": "fill_blank",
    "prompt": "Jag stiger ___ klockan sju.",
@@ -20122,7 +20226,7 @@
   },
   {
    "id": "sv.a1.gram.u06.ex03",
-   "lessonId": "sv.a1.u06.l04",
+   "lessonId": "sv.a1.u06.l05",
    "unitId": "sv.a1.u06",
    "type": "fill_blank",
    "prompt": "Vad ___ klockan?",
@@ -20133,7 +20237,7 @@
   },
   {
    "id": "sv.a1.gram.u06.ex04",
-   "lessonId": "sv.a1.u06.l04",
+   "lessonId": "sv.a1.u06.l05",
    "unitId": "sv.a1.u06",
    "type": "fill_blank",
    "prompt": "På kvällen ___ jag ofta sent. (sova)",
@@ -20144,7 +20248,7 @@
   },
   {
    "id": "sv.a1.u06.cloze.01",
-   "lessonId": "sv.a1.u06.l07",
+   "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
    "prompt": "På kvällen sover jag ____ sent.",
@@ -20155,7 +20259,7 @@
   },
   {
    "id": "sv.a1.u06.cloze.02",
-   "lessonId": "sv.a1.u06.l07",
+   "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
    "prompt": "____ ett ögonblick, tack.",
@@ -20166,7 +20270,7 @@
   },
   {
    "id": "sv.a1.u06.cloze.03",
-   "lessonId": "sv.a1.u06.l07",
+   "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
    "prompt": "Kan du ____ mig?",
@@ -20177,7 +20281,7 @@
   },
   {
    "id": "sv.a1.u06.cloze.04",
-   "lessonId": "sv.a1.u06.l07",
+   "lessonId": "sv.a1.u06.l08",
    "unitId": "sv.a1.u06",
    "type": "cloze",
    "prompt": "Jag ringer min mamma varje ____.",
@@ -20188,7 +20292,7 @@
   },
   {
    "id": "sv.a1.gram.u07.ex01",
-   "lessonId": "sv.a1.u07.l04",
+   "lessonId": "sv.a1.u07.l05",
    "unitId": "sv.a1.u07",
    "type": "fill_blank",
    "prompt": "Jag läser ___ böcker. (gladly)",
@@ -20199,7 +20303,7 @@
   },
   {
    "id": "sv.a1.gram.u07.ex02",
-   "lessonId": "sv.a1.u07.l04",
+   "lessonId": "sv.a1.u07.l05",
    "unitId": "sv.a1.u07",
    "type": "fill_blank",
    "prompt": "___ du simma? (can)",
@@ -20210,7 +20314,7 @@
   },
   {
    "id": "sv.a1.gram.u07.ex03",
-   "lessonId": "sv.a1.u07.l04",
+   "lessonId": "sv.a1.u07.l05",
    "unitId": "sv.a1.u07",
    "type": "fill_blank",
    "prompt": "Vi ___ se en film. (want)",
@@ -20221,7 +20325,7 @@
   },
   {
    "id": "sv.a1.gram.u07.ex04",
-   "lessonId": "sv.a1.u07.l04",
+   "lessonId": "sv.a1.u07.l05",
    "unitId": "sv.a1.u07",
    "type": "fill_blank",
    "prompt": "På helgen ___ jag fotboll. (spela)",
@@ -20232,7 +20336,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.01",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "Jag läser ____ böcker.",
@@ -20243,7 +20347,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.02",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "Kan du ____?",
@@ -20254,7 +20358,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.03",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "På helgen spelar jag ____ med vänner.",
@@ -20265,7 +20369,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.04",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "Vi vill se en ____.",
@@ -20276,7 +20380,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.05",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "Jag spelar gärna ____ med mitt lag.",
@@ -20287,7 +20391,7 @@
   },
   {
    "id": "sv.a1.u07.cloze.06",
-   "lessonId": "sv.a1.u07.l07",
+   "lessonId": "sv.a1.u07.l08",
    "unitId": "sv.a1.u07",
    "type": "cloze",
    "prompt": "____ går jag på bio.",
@@ -20298,7 +20402,7 @@
   },
   {
    "id": "sv.a1.gram.u08.ex01",
-   "lessonId": "sv.a1.u08.l04",
+   "lessonId": "sv.a1.u08.l05",
    "unitId": "sv.a1.u08",
    "type": "fill_blank",
    "prompt": "Var ___ stationen? (lie)",
@@ -20309,7 +20413,7 @@
   },
   {
    "id": "sv.a1.gram.u08.ex02",
-   "lessonId": "sv.a1.u08.l04",
+   "lessonId": "sv.a1.u08.l05",
    "unitId": "sv.a1.u08",
    "type": "fill_blank",
    "prompt": "___ rakt fram! (go)",
@@ -20320,7 +20424,7 @@
   },
   {
    "id": "sv.a1.gram.u08.ex03",
-   "lessonId": "sv.a1.u08.l04",
+   "lessonId": "sv.a1.u08.l05",
    "unitId": "sv.a1.u08",
    "type": "fill_blank",
    "prompt": "Apoteket ligger bredvid ___. (the bank)",
@@ -20331,7 +20435,7 @@
   },
   {
    "id": "sv.a1.gram.u08.ex04",
-   "lessonId": "sv.a1.u08.l04",
+   "lessonId": "sv.a1.u08.l05",
    "unitId": "sv.a1.u08",
    "type": "fill_blank",
    "prompt": "Museet ligger ___ till höger. (turn: svänga)",
@@ -20342,7 +20446,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.01",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Gå rakt fram och sedan ____.",
@@ -20353,7 +20457,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.02",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Apoteket ligger ____ banken.",
@@ -20364,7 +20468,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.03",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Ligger museet långt bort? Nej, det ligger ____.",
@@ -20375,7 +20479,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.04",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Sjukhuset ligger ____ stationen.",
@@ -20386,7 +20490,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.05",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Finns det en ____ i byggnaden?",
@@ -20397,7 +20501,7 @@
   },
   {
    "id": "sv.a1.u08.cloze.06",
-   "lessonId": "sv.a1.u08.l07",
+   "lessonId": "sv.a1.u08.l08",
    "unitId": "sv.a1.u08",
    "type": "cloze",
    "prompt": "Caféet ligger ____ kyrkan.",
@@ -20408,7 +20512,7 @@
   },
   {
    "id": "sv.a1.gram.u09.ex01",
-   "lessonId": "sv.a1.u09.l04",
+   "lessonId": "sv.a1.u09.l05",
    "unitId": "sv.a1.u09",
    "type": "fill_blank",
    "prompt": "Vi ___ köpa en biljett. (must)",
@@ -20419,7 +20523,7 @@
   },
   {
    "id": "sv.a1.gram.u09.ex02",
-   "lessonId": "sv.a1.u09.l04",
+   "lessonId": "sv.a1.u09.l05",
    "unitId": "sv.a1.u09",
    "type": "fill_blank",
    "prompt": "Jag ___ tåg till jobbet.",
@@ -20430,7 +20534,7 @@
   },
   {
    "id": "sv.a1.gram.u09.ex03",
-   "lessonId": "sv.a1.u09.l04",
+   "lessonId": "sv.a1.u09.l05",
    "unitId": "sv.a1.u09",
    "type": "fill_blank",
    "prompt": "När ___ bussen?",
@@ -20441,7 +20545,7 @@
   },
   {
    "id": "sv.a1.gram.u09.ex04",
-   "lessonId": "sv.a1.u09.l04",
+   "lessonId": "sv.a1.u09.l05",
    "unitId": "sv.a1.u09",
    "type": "fill_blank",
    "prompt": "I morgon ___ vi flyga. (plan)",
@@ -20452,7 +20556,7 @@
   },
   {
    "id": "sv.a1.u09.cloze.01",
-   "lessonId": "sv.a1.u09.l07",
+   "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
    "prompt": "Jag åker ____ till jobbet.",
@@ -20463,7 +20567,7 @@
   },
   {
    "id": "sv.a1.u09.cloze.02",
-   "lessonId": "sv.a1.u09.l07",
+   "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
    "prompt": "Vi ____ köpa en biljett.",
@@ -20474,7 +20578,7 @@
   },
   {
    "id": "sv.a1.u09.cloze.03",
-   "lessonId": "sv.a1.u09.l07",
+   "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
    "prompt": "Jag bokar en ____ till Stockholm.",
@@ -20485,7 +20589,7 @@
   },
   {
    "id": "sv.a1.u09.cloze.04",
-   "lessonId": "sv.a1.u09.l07",
+   "lessonId": "sv.a1.u09.l08",
    "unitId": "sv.a1.u09",
    "type": "cloze",
    "prompt": "Ditt ____, tack.",
@@ -20595,7 +20699,7 @@
   },
   {
    "id": "sv.a1.gram.u11.ex01",
-   "lessonId": "sv.a1.u11.l04",
+   "lessonId": "sv.a1.u11.l05",
    "unitId": "sv.a1.u11",
    "type": "fill_blank",
    "prompt": "I går ___ jag mycket. (arbeta, past)",
@@ -20606,7 +20710,7 @@
   },
   {
    "id": "sv.a1.gram.u11.ex02",
-   "lessonId": "sv.a1.u11.l04",
+   "lessonId": "sv.a1.u11.l05",
    "unitId": "sv.a1.u11",
    "type": "fill_blank",
    "prompt": "Min kollega har ___ ett mejl. (skriva)",
@@ -20617,7 +20721,7 @@
   },
   {
    "id": "sv.a1.gram.u11.ex03",
-   "lessonId": "sv.a1.u11.l04",
+   "lessonId": "sv.a1.u11.l05",
    "unitId": "sv.a1.u11",
    "type": "fill_blank",
    "prompt": "Vad har du ___ i skolan? (göra)",
@@ -20628,7 +20732,7 @@
   },
   {
    "id": "sv.a1.gram.u11.ex04",
-   "lessonId": "sv.a1.u11.l04",
+   "lessonId": "sv.a1.u11.l05",
    "unitId": "sv.a1.u11",
    "type": "fill_blank",
    "prompt": "___ lär du dig svenska? (why)",
@@ -20639,7 +20743,7 @@
   },
   {
    "id": "sv.a1.u11.cloze.01",
-   "lessonId": "sv.a1.u11.l06",
+   "lessonId": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
    "type": "cloze",
    "prompt": "Min ____ har skrivit ett mejl.",
@@ -20650,7 +20754,7 @@
   },
   {
    "id": "sv.a1.u11.cloze.02",
-   "lessonId": "sv.a1.u11.l06",
+   "lessonId": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
    "type": "cloze",
    "prompt": "Jag arbetar i ett ____ med fyrtio anställda.",
@@ -20661,7 +20765,7 @@
   },
   {
    "id": "sv.a1.u11.cloze.03",
-   "lessonId": "sv.a1.u11.l06",
+   "lessonId": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
    "type": "cloze",
    "prompt": "Min ____ är bra och arbetstiderna är långa.",
@@ -20672,7 +20776,7 @@
   },
   {
    "id": "sv.a1.u11.cloze.04",
-   "lessonId": "sv.a1.u11.l06",
+   "lessonId": "sv.a1.u11.l07",
    "unitId": "sv.a1.u11",
    "type": "cloze",
    "prompt": "Hon skriver ett ____ till kunden.",
