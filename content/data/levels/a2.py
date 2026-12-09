@@ -378,7 +378,6 @@ second_hand | adj | second-hand | مستعمل | gebraucht | tweedehands | begag
 sale | n | sale | تخفيضات | der Schlussverkauf, Schlussverkäufe | de uitverkoop, uitverkopen | en rea, reor
 discount | n | discount | خصم | der Rabatt, Rabatte | de korting, kortingen | en rabatt, rabatter
 refund | n | refund | استرجاع فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | en återbetalning, återbetalningar
-receipt | n | receipt | فاتورة | der Kassenzettel, Kassenzettel | de bon, bonnen | ett kvitto, kvitton
 shop_assistant | n | shop assistant | البياع | der Verkäufer, Verkäufer | de verkoper, verkopers | en expedit, expediter
 wardrobe | n | wardrobe | دولاب هدوم | der Kleiderschrank, Kleiderschränke | de kledingkast, kledingkasten | en garderob, garderober
 mirror | n | mirror | مراية | der Spiegel, Spiegel | de spiegel, spiegels | en spegel, speglar
@@ -568,7 +567,6 @@ full_time | adj | full-time | دوام كامل | in Vollzeit | fulltime | helti
 temporary | adj | temporary | مؤقت | befristet | tijdelijk | tillfällig
 permanent | adj | permanent | دائم | unbefristet | vast | fast
 probation | n | probation period | فترة تجربة | die Probezeit, Probezeiten | de proeftijd, proeftijden | en provanställning, provanställningar
-apply_job | v | to apply for a job | يقدم على شغل | sich bewerben | solliciteren | söka jobb
 hire | v | to hire | يوظّف | einstellen | aannemen | anställa
 fire | v | to fire, to dismiss | يفصل من الشغل | kündigen | ontslaan | säga upp
 resign | v | to resign | يستقيل | kündigen | ontslag nemen | säga upp sig
@@ -587,7 +585,6 @@ office | n | office | مكتب | das Büro, Büros | het kantoor, kantoren | ett
 factory | n | factory | مصنع | die Fabrik, Fabriken | de fabriek, fabrieken | en fabrik, fabriker
 warehouse | n | warehouse | مخزن بضائع | das Lager, Lager | het magazijn, magazijnen | ett lager, lager
 driver | n | driver | سواق | der Fahrer, Fahrer | de chauffeur, chauffeurs | en chaufför, chaufförer
-nurse | n | nurse | ممرضة | die Krankenschwester, Krankenschwestern | de verpleegkundige, verpleegkundigen | en sjuksköterska, sjuksköterskor
 engineer | n | engineer | مهندس | der Ingenieur, Ingenieure | de ingenieur, ingenieurs | en ingenjör, ingenjörer
 accountant | n | accountant | محاسب | der Buchhalter, Buchhalter | de accountant, accountants | en revisor, revisorer
 chef | n | chef | شيف | der Koch, Köche | de kok, koks | en kock, kockar
@@ -595,7 +592,6 @@ mechanic | n | mechanic | ميكانيكي | der Mechaniker, Mechaniker | de mon
 farmer | n | farmer | فلاح | der Bauer, Bauern | de boer, boeren | en bonde, bönder
 raise | n | pay rise | زيادة | die Gehaltserhöhung, Gehaltserhöhungen | de loonsverhoging, loonsverhogingen | en löneförhöjning, löneförhöjningar
 skills | n | skills | مهارات | die Fähigkeiten | de vaardigheden | färdigheter, färdigheter
-training | n | training | تدريب | die Schulung, Schulungen | de training, trainingen | en utbildning, utbildningar
 certificate | n | certificate | شهادة معتمدة | das Zertifikat, Zertifikate | het certificaat, certificaten | ett certifikat, certifikat
 internship | n | internship | تدريب عملي | das Praktikum, Praktika | de stage, stages | en praktik, praktiker
 volunteer | v | to volunteer | يتطوع | sich ehrenamtlich engagieren | vrijwilligerswerk doen | volontärarbeta
@@ -676,7 +672,6 @@ charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opl
 battery | n | battery | بطارية | der Akku, Akkus | de batterij, batterijen | ett batteri, batterier
 wifi | n | wifi | واي فاي | das WLAN | de wifi | wifi, wifi
 password | n | password | باسورد | das Passwort, Passwörter | het wachtwoord, wachtwoorden | ett lösenord, lösenord
-account | n | account | حساب | das Konto, Konten | het account, accounts | ett konto, konton
 app | n | app | تطبيق | die App, Apps | de app, apps | en app, appar
 download | v | to download | ينزّل | herunterladen | downloaden | ladda ner
 upload | v | to upload | يرفع | hochladen | uploaden | ladda upp
@@ -796,7 +791,6 @@ flu | n | flu | أنفلونزا | die Grippe | de griep | influensa, influensa
 sneeze | v | to sneeze | يعطس | niesen | niezen | nysa
 medicine | n | medicine | دوا | das Medikament, Medikamente | het medicijn, medicijnen | en medicin, mediciner
 pill | n | pill | حباية | die Tablette, Tabletten | de pil, pillen | en tablett, tabletter
-prescription | n | prescription | روشتة | das Rezept, Rezepte | het recept, recepten | ett recept, recept
 clinic | n | clinic | عيادة | die Praxis, Praxen | de praktijk, praktijken | en vårdcentral, vårdcentraler
 ambulance | n | ambulance | إسعاف | der Krankenwagen, Krankenwagen | de ambulance, ambulances | en ambulans, ambulanser
 operation | n | operation | عملية | die Operation, Operationen | de operatie, operaties | en operation, operationer
@@ -888,14 +882,86 @@ sun | n | sun | شمس | die Sonne | de zon | en sol
 rain | n | rain | مطر | der Regen | de regen | ett regn
 passport | n | passport | باسبور | der Reisepass, Reisepässe | het paspoort, paspoorten | ett pass, pass
 abroad | adv | abroad | برة البلد | im Ausland | in het buitenland | utomlands
-during | prep | during | خلال | während | tijdens | under
 sightseeing | n | sight, place of interest | معلم سياحي | die Sehenswürdigkeit, Sehenswürdigkeiten | de bezienswaardigheid, bezienswaardigheden | en sevärdhet, sevärdheter
+booking | n | booking | حجز | die Buchung, Buchungen | de boeking, boekingen | en bokning, bokningar
+confirmation | n | booking confirmation | تأكيد الحجز | die Buchungsbestätigung, Buchungsbestätigungen | de boekingsbevestiging, boekingsbevestigingen | en bokningsbekräftelse, bokningsbekräftelser
+reserve_v | v | to reserve | يحجز مسبقًا | reservieren | reserveren | reservera
+ticket_n | n | ticket | تذكرة | der Fahrschein, Fahrscheine | het kaartje, kaartjes | en biljett, biljetter
+outbound | n | outward journey | رحلة الذهاب | die Hinfahrt, Hinfahrten | de heenreis, heenreizen | en ditresa, ditresor
+station_hall | n | station hall | صالة المحطة | die Bahnhofshalle, Bahnhofshallen | de stationshal, stationshallen | en stationshall, stationshallar
+takeoff | n | take-off | إقلاع | der Abflug, Abflüge | het vertrek, vertrekken | en avgång, avgångar
+landing | n | landing | هبوط | die Landung, Landungen | de landing, landingen | en landning, landningar
+waiting_time | n | waiting time | وقت الانتظار | die Wartezeit, Wartezeiten | de wachttijd, wachttijden | en väntetid, väntetider
+rebooking | n | rebooking | تغيير الحجز | die Umbuchung, Umbuchungen | de omboeking, omboekingen | en ombokning, ombokningar
+ticket_counter | n | ticket counter | شباك التذاكر | der Fahrkartenschalter, Fahrkartenschalter | het loket, loketten | en biljettlucka, biljettluckor
+hand_luggage | n | hand luggage | شنطة اليد | das Handgepäck | de handbagage | handbagage, handbagage
+travel_bag | n | travel bag | شنطة سفر كبيرة | die Reisetasche, Reisetaschen | de reistas, reistassen | en resväska, resväskor
+backpack | n | backpack | شنطة ظهر | der Rucksack, Rucksäcke | de rugzak, rugzakken | en ryggsäck, ryggsäckar
+passport | n | passport | جواز سفر | der Reisepass, Reisepässe | het paspoort, paspoorten | ett pass, pass
+customs_check | n | customs check | تفتيش جمركي | die Zollkontrolle, Zollkontrollen | de douanecontrole, douanecontroles | en tullkontroll, tullkontroller
+souvenir | n | souvenir | تذكار | das Souvenir, Souvenirs | het souvenir, souvenirs | en souvenir, souvenirer
+travel_catalogue | n | travel catalogue | كتالوج رحلات | der Reisekatalog, Reisekataloge | de reisgids, reisgidsen | en resekatalog, resekataloger
+directions | n | directions | وصف الطريق | die Wegbeschreibung, Wegbeschreibungen | de routebeschrijving, routebeschrijvingen | en vägbeskrivning, vägbeskrivningar
+sightseeing | n | sightseeing | زيارة المعالم | die Besichtigung, Besichtigungen | het sightseeing | sightseeing, sightseeing
+round_trip_n | n | round trip | جولة بالباص | die Rundfahrt, Rundfahrten | de rondrit, rondritten | en rundtur, rundturer
+guide_person | n | (tour) guide | مرشد | der Reiseleiter, Reiseleiter | de gids, gidsen | en guide, guider
+tourist | n | tourist | سائح | der Tourist, Touristen | de toerist, toeristen | en turist, turister
+hostel | n | hostel | هوستل | die Jugendherberge, Jugendherbergen | de jeugdherberg, jeugdherbergen | ett vandrarhem, vandrarhem
+campsite | n | campsite | مكان تخييم | der Campingplatz, Campingplätze | de camping, campings | en campingplats, campingplatser
+tent | n | tent | خيمة | das Zelt, Zelte | de tent, tenten | ett tält, tält
+coastal_town | n | coastal town | بلدة على البحر | der Küstenort, Küstenorte | de kustplaats, kustplaatsen | en kuststad, kuststäder
+promenade | n | promenade | كورنيش | die Strandpromenade, Strandpromenaden | de boulevard, boulevards | en strandpromenad, strandpromenader
+mountain_railway | n | mountain railway | قطار جبلي | die Bergbahn, Bergbahnen | de bergspoorlijn, bergspoorlijnen | en bergbana, bergbanor
+mountain_lake | n | mountain lake | بحيرة جبلية | der Bergsee, Bergseen | het bergmeer, bergmeren | en bergssjö, bergssjöar
+holiday_island | n | holiday island | جزيرة سياحية | die Ferieninsel, Ferieninseln | het vakantie-eiland, vakantie-eilanden | en semesterö, semesteröar
+trip_abroad | n | trip abroad | رحلة للخارج | die Auslandsreise, Auslandsreisen | de buitenlandse reis, buitenlandse reizen | en utlandsresa, utlandsresor
+destination | n | destination | الوجهة | das Reiseziel, Reiseziele | de bestemming, bestemmingen | en destination, destinationer
+route | n | route | الطريق | die Strecke, Strecken | de route, routes | en rutt, rutter
+ferry | n | ferry | معدية | die Fähre, Fähren | de veerboot, veerboten | en färja, färjor
+cruise | n | cruise | رحلة بحرية | die Kreuzfahrt, Kreuzfahrten | de cruise, cruises | en kryssning, kryssningar
+row_of_seats | n | row of seats | صف كراسي | die Sitzreihe, Sitzreihen | de stoelrij, stoelrijen | en sätesrad, sätesrader
+check_in | v | to check in | يعمل شيك إن | einchecken | inchecken | checka in
+security_check | n | security check | إجراءات أمنية | die Sicherheitskontrolle, Sicherheitskontrollen | de veiligheidscontrole, veiligheidscontroles | en säkerhetskontroll, säkerhetskontroller
+gate | n | gate | بوابة | das Gate, Gates | de gate, gates | en gate, gater
+aisle_seat | n | aisle seat | كرسي على الممر | der Gangplatz, Gangplätze | de gangplaats, gangplaatsen | en gångplats, gångplatser
+window_seat | n | window seat | كرسي جنب الشباك | der Fensterplatz, Fensterplätze | de raamplaats, raamplaatsen | en fönsterplats, fönsterplatser
+travel_insurance | n | travel insurance | تأمين سفر | die Reiseversicherung, Reiseversicherungen | de reisverzekering, reisverzekeringen | en reseförsäkring, reseförsäkringar
+currency_exchange | n | currency exchange | صرافة | die Wechselstube, Wechselstuben | het wisselkantoor, wisselkantoren | en växlingskontor, växlingskontor
+cash_machine | n | cash machine | ماكينة فلوس | der Geldautomat, Geldautomaten | de geldautomaat, geldautomaten | en bankomat, bankomater
+postcard | n | postcard | كارت بوستال | die Postkarte, Postkarten | de ansichtkaart, ansichtkaarten | ett vykort, vykort
+excursion | n | day trip | رحلة يوم | der Ausflug, Ausflüge | het uitstapje, uitstapjes | en utflykt, utflykter
+crowded | adj | crowded | زحمة | überfüllt | druk | trångt
+sunburn | n | sunburn | ضربة شمس | der Sonnenbrand | de zonnebrand | solbränna, solbränna
+sunscreen | n | sunscreen | كريم شمس | die Sonnencreme, Sonnencremes | de zonnebrandcrème, zonnebrandcrèmes | solkräm, solkrämer
+swimsuit | n | swimsuit | مايوه | der Badeanzug, Badeanzüge | het badpak, badpakken | en baddräkt, baddräkter
+bathrobe | n | bathrobe | روب حمام | der Bademantel, Bademäntel | de badjas, badjassen | en badrock, badrockar
+itinerary | n | itinerary | برنامج الرحلة | das Reiseprogramm, Reiseprogramme | het reisprogramma, reisprogramma's | ett reseprogram, reseprogram
+tourist_office | n | tourist office | مكتب سياحة | die Touristeninformation, Touristeninformationen | de toeristeninfo | en turistbyrå, turistbyråer
+missing_luggage | n | missing luggage | شنطة ضايعة | das verlorene Gepäck | de vermiste bagage | försvunnet bagage
+miss_flight | v | to miss a flight | يفوتك الطيارة | den Flug verpassen | het vliegtuig missen | missa flyget
 """,
         "sentences": """
 We booked a hotel by the sea. | حجزنا فندق على البحر. | Wir haben ein Hotel am Meer gebucht. | We hebben een hotel aan zee geboekt. | Vi bokade ett hotell vid havet.
 During the holiday the weather was good. | خلال الإجازة الجو كان حلو. | Während des Urlaubs war das Wetter gut. | Tijdens de vakantie was het weer goed. | Under semestern var vädret fint.
 My sister's passport is in the bag. | باسبور أختي في الشنطة. | Der Reisepass meiner Schwester ist in der Tasche. | Het paspoort van mijn zus zit in de tas. | Min systers pass ligger i väskan.
 In the mountains it rained a lot. | في الجبال مطرت كتير. | In den Bergen hat es viel geregnet. | In de bergen heeft het veel geregend. | I bergen regnade det mycket.
+I made a booking online, but the confirmation has not arrived. | عملت حجز أونلاين، بس تأكيد الحجز مجاش. | Ich habe online eine Buchung gemacht, aber die Buchungsbestätigung ist nicht gekommen. | Ik heb online een boeking gedaan, maar de boekingsbevestiging is niet aangekomen. | Jag gjorde en bokning online men bokningsbekräftelsen har inte kommit.
+Can I reserve two seats in the same row? | ينفع أحجز كرسيين في نفس الصف؟ | Kann ich zwei Plätze in derselben Sitzreihe reservieren? | Kan ik twee plaatsen in dezelfde stoelrij reserveren? | Kan jag reservera två platser i samma sätesrad?
+The ticket counter is in the station hall, next to the ticket machine. | شباك التذاكر في صالة المحطة، جنب ماكينة التذاكر. | Der Fahrkartenschalter ist in der Bahnhofshalle, neben dem Fahrkartenautomaten. | Het loket is in de stationshal, naast de kaartautomaat. | Biljettluckan ligger i stationshallen, bredvid biljettautomaten.
+The take-off was on time, but the landing was late. | الإقلاع كان في الميعاد، بس الهبوط كان متأخر. | Der Abflug war pünktlich, aber die Landung war verspätet. | Het vertrek was op tijd, maar de landing was laat. | Avgången var i tid men landningen var sen.
+The waiting time was long, so I asked for a rebooking. | وقت الانتظار كان طويل، فطلبت تغيير الحجز. | Die Wartezeit war lang, deshalb habe ich eine Umbuchung verlangt. | De wachttijd was lang, dus ik vroeg om een omboeking. | Väntetiden var lång, så jag bad om en ombokning.
+My hand luggage is small, but my travel bag is heavy. | شنطة اليد صغيرة، بس شنطة السفر تقيلة. | Mein Handgepäck ist klein, aber meine Reisetasche ist schwer. | Mijn handbagage is klein, maar mijn reistas is zwaar. | Mitt handbagage är litet men min resväska är tung.
+At the customs check they asked for my passport and the travel insurance. | في التفتيش الجمركي طلبوا جواز سفري وتأمين السفر. | Bei der Zollkontrolle haben sie meinen Reisepass und die Reiseversicherung verlangt. | Bij de douanecontrole vroegen ze naar mijn paspoort en de reisverzekering. | Vid tullkontrollen frågade de efter mitt pass och reseförsäkringen.
+I bought a postcard, a souvenir and a travel catalogue in the shop. | اشتريت كارت بوستال وتذكار وكتالوج رحلات من المحل. | Ich habe eine Postkarte, ein Souvenir und einen Reisekatalog im Laden gekauft. | Ik kocht een ansichtkaart, een souvenir en een resekatalog in de winkel. | Jag köpte ett vykort, en souvenir och en resekatalog i butiken.
+We went on a round trip with a guide and did some sightseeing. | عملنا جولة بالباص مع مرشد وعملنا زيارة معالم. | Wir haben eine Rundfahrt mit einem Reiseleiter gemacht und etwas besichtigt. | We maakten een rondrit met een gids en deden aan sightseeing. | Vi gjorde en rundtur med en guide och lite sightseeing.
+The tourist office gave us directions and a city map is in the app. | مكتب السياحة أدانا وصف الطريق، والخريطة في التطبيق. | Die Touristeninformation hat uns eine Wegbeschreibung gegeben, und die Karte ist in der App. | De toeristeninfo gaf ons een routebeschrijving en de plattegrond staat in de app. | Turistbyrån gav oss en vägbeskrivning och kartan finns i appen.
+The hostel is near the promenade, not far from the coastal town. | الهوستل جنب الكورنيش، مش بعيد عن البلدة اللي على البحر. | Die Jugendherberge ist nahe der Strandpromenade, nicht weit vom Küstenort. | De jeugdherberg is bij de boulevard, niet ver van de kustplaats. | Vandrarhemmet ligger nära strandpromenaden, inte långt från kuststaden.
+We put up the tent at the campsite near the mountain lake. | نصبنا الخيمة في مكان التخييم جنب البحيرة الجبلية. | Wir haben das Zelt auf dem Campingplatz am Bergsee aufgestellt. | We zetten de tent op de camping bij het bergmeer. | Vi satte upp tältet på campingplatsen vid bergssjön.
+From the holiday island we took the ferry to the mainland. | من الجزيرة السياحية أخدنا المعدية للبر الرئيسي. | Von der Ferieninsel sind wir mit der Fähre zum Festland gefahren. | Vanaf het vakantie-eiland namen we de veerboot naar het vasteland. | Från semesterön tog vi färjan till fastlandet.
+A cruise, a mountain railway and a day trip are all in the itinerary. | رحلة بحرية وقطار جبلي ورحلة يوم كلهم في برنامج الرحلة. | Eine Kreuzfahrt, eine Bergbahn und ein Ausflug stehen alle im Reiseprogramm. | Een cruise, een bergspoorlijn en een uitstapje staan allemaal in het reisprogramma. | En kryssning, en bergbana och en utflykt står alla i reseprogrammet.
+The airport was crowded, and I nearly missed the flight. | المطار كان زحمة، وكدت أفوت الطيارة. | Der Flughafen war überfüllt, und ich hätte fast den Flug verpasst. | De luchthaven was druk en ik had bijna het vliegtuig gemist. | Flygplatsen var trång och jag missade nästan flyget.
+Take sunscreen, a swimsuit and a bathrobe to the beach, or you will get sunburn. | خد كريم شمس ومايوه وروب حمام للشاطئ، وإلا هتضرب شمس. | Nimm Sonnencreme, einen Badeanzug und einen Bademantel mit an den Strand, sonst bekommst du einen Sonnenbrand. | Neem zonnebrandcrème, een badpak en een badjas mee naar het strand, anders verbrand je. | Ta med solkräm, baddräkt och badrock till stranden, annars får du solbränna.
+My missing luggage is still at the airport, and the trip abroad starts tomorrow. | شنطتي الضايعة لسه في المطار، ورحلة الخارج بتبدأ بكرة. | Mein verlorenes Gepäck ist noch am Flughafen, und die Auslandsreise beginnt morgen. | Mijn vermiste bagage is nog op de luchthaven en de buitenlandse reis begint morgen. | Mitt försvunna bagage är fortfarande på flygplatsen och utlandsresan börjar i morgon.
 """,
         "grammar": {
             "de": G(("Genitive basics and während", "أساسيات الجينيتيف وwährend"),
@@ -920,7 +986,6 @@ In the mountains it rained a lot. | في الجبال مطرت كتير. | In de
         "write_en": "a dish from your country and how to make it",
         "write_ar": "أكلة من بلدك وإزاي تتعمل",
         "words": """
-recipe | n | recipe | وصفة | das Rezept, Rezepte | het recept, recepten | ett recept, recept
 vegetables | n | vegetables | خضار | das Gemüse | de groente, groenten | grönsaker
 rice | n | rice | رز | der Reis | de rijst | ris
 chicken | n | chicken | فراخ | das Hähnchen, Hähnchen | de kip, kippen | en kyckling, kycklingar
@@ -930,14 +995,101 @@ sweet | adj | sweet | مسكّر، حلو | süß | zoet | söt
 taste | v | to taste | طعمه | schmecken | smaken | smaka
 cut | v | to cut | يقطّع | schneiden | snijden | skära
 restaurant | n | restaurant | مطعم | das Restaurant, Restaurants | het restaurant, restaurants | en restaurang, restauranger
-bill | n | bill | الحساب | die Rechnung, Rechnungen | de rekening, rekeningen | en nota, notor
 something | pron | something | حاجة | etwas | iets | något
+daily_special | n | daily special | الطبق اليومي | das Tagesgericht, Tagesgerichte | het dagmenu, dagmenu's | dagens rätt, dagens rätter
+side_dish | n | side dish | طبق جانبي | die Beilage, Beilagen | het bijgerecht, bijgerechten | tillbehöret, tillbehören
+main_course | n | main course | الطبق الرئيسي | das Hauptgericht, Hauptgerichte | het hoofdgerecht, hoofdgerechten | huvudrätten, huvudrätterna
+starter_dish | n | starter | مقبلات | die Vorspeise, Vorspeisen | het voorgerecht, voorgerechten | förrätten, förrätterna
+dessert | n | dessert | حلو | die Nachspeise, Nachspeisen | het nagerecht, nagerechten | efterrätten, efterrätterna
+ingredient | n | ingredient | مكوّن | die Zutat, Zutaten | het ingrediënt, ingrediënten | ingrediensen, ingredienserna
+spice | n | spice | توابل | das Gewürz, Gewürze | het specerij, specerijen | kryddan, kryddorna
+flour | n | flour | دقيق | das Mehl | de bloem | mjölet
+dough | n | dough | عجين | der Teig, Teige | het deeg | degen
+oven | n | oven | فرن | der Backofen, Backöfen | de oven, ovens | ugnen, ugnarna
+cooking_pot | n | pot | حلة | der Kochtopf, Kochtöpfe | de kookpot, kookpotten | grytan, grytorna
+frying_pan | n | pan | طاسة | die Pfanne, Pfannen | de koekenpan, koekenpannen | stekpannan, stekpannorna
+fry | v | to fry | يقلي | braten | bakken | steka
+taste | n | taste | طعم | der Geschmack, Geschmäcke | de smaak | smaken
+salty | adj | salty | مالح | salzig | zout | salt
+sour | adj | sour | حامض | sauer | zuur | sur
+bitter | adj | bitter | مُر | bitter | bitter | besk
+hot_spicy | adj | hot and spicy | حرّاق | scharf | pittig | stark
+ripe | adj | ripe | مستوي | reif | rijp | mogen
+raw | adj | raw | نيء | roh | rauw | rå
+roast | n | roast | مشوي | der Braten, Braten | het braadstuk, braadstukken | steken, stekarna
+stew | n | stew | يخنة | der Eintopf, Eintöpfe | de eenpansmaaltijd, eenpansmaaltijden | långkoket, långkoken
+grill | v | to grill | يشوي على الفحم | grillen | grillen | grilla
+bakery | n | bakery | مخبز | die Bäckerei, Bäckereien | de bakkerij, bakkerijen | bageriet, bagerierna
+butcher_shop | n | butcher's shop | جزارة | die Metzgerei, Metzgereien | de slagerij, slagerijen | slakteriet, slakterierna
+market_stall | n | market stall | كشك سوق | der Marktstand, Marktstände | de marktkraam, marktkramen | marknadsståndet, marknadsstånden
+grocery_shop | n | grocery shop | بقال | der Lebensmittelladen, Lebensmittelläden | de levensmiddelenwinkel, levensmiddelenwinkels | livsmedelsbutiken, livsmedelsbutikerna
+kilo_price | n | price per kilo | سعر الكيلو | der Kilopreis, Kilopreise | de kiloprijs, kiloprijzen | kilopriset, kilopriserna
+portion | n | portion | حصة | die Portion, Portionen | de portie, porties | portionen, portionerna
+leftovers | n | leftovers | بواقي | die Reste | de restjes | resterna
+tip_money | n | tip | بقشيش | das Trinkgeld, Trinkgelder | de fooi, fooien | dricksen
+guest | n | guest | ضيف | der Gast, Gäste | de gast, gasten | gästen, gästerna
+host | n | host | مضيف | der Gastgeber, Gastgeber | de gastheer, gastheren | värden, värdarna
+invitation | n | invitation | عزومة | die Einladung, Einladungen | de uitnodiging, uitnodigingen | inbjudan, inbjudningarna
+feast_meal | n | celebration meal | وليمة | das Festessen, Festessen | het feestmaal, feestmalen | festmåltiden, festmåltiderna
+hospitality | n | hospitality | كرم الضيافة | die Gastfreundschaft | de gastvrijheid | gästfriheten
+custom | n | custom | عادة | der Brauch, Bräuche | het gebruik, gebruiken | seden, sederna
+fasting | n | fasting | صيام | das Fasten | het vasten | fastan
+festival | n | festival | عيد | das Fest, Feste | het feest, feesten | högtiden, högtiderna
+wrapping_paper | n | wrapping paper | ورق هدايا | das Geschenkpapier | het cadeaupapier | presentpapperet
+candle | n | candle | شمعة | die Kerze, Kerzen | de kaars, kaarsen | ljuset, ljusen
+pastry | n | pastry | معجنات | das Gebäck | het gebak | bakverket, bakverken
+jam | n | jam | مربى | die Marmelade, Marmeladen | de jam | sylten, sylterna
+honey | n | honey | عسل | der Honig | de honing | honungen
+olive_oil | n | olive oil | زيت زيتون | das Olivenöl | de olijfolie | olivoljan
+garlic | n | garlic | توم | der Knoblauch | de knoflook | vitlöken
+spring_onion | n | spring onion | بصل أخضر | die Frühlingszwiebel, Frühlingszwiebeln | de lente-ui, lente-uien | salladslöken, salladslökarna
+chickpeas | n | chickpeas | حمص | die Kichererbsen | de kikkererwten | kikärterna
+lentils | n | lentils | عدس | die Linsen | de linzen | linserna
+vegetable_dish | n | vegetable dish | طبق خضار | das Gemüsegericht, Gemüsegerichte | het groentegerecht, groentegerechten | grönsaksrätten, grönsaksrätterna
+stuffed | adj | stuffed | محشي | gefüllt | gevuld | fylld
+grilled_meat | n | grilled meat | لحمة مشوية | das Grillfleisch | het grillvlees | grillköttet
+flatbread | n | flatbread | عيش بلدي | das Fladenbrot, Fladenbrote | het platbrood, platbroden | tunnbrödet, tunnbröden
+yoghurt | n | yoghurt | زبادي | der Joghurt | de yoghurt | yoghurten
+sweet_dish | n | sweet dish | حلويات | die Süßspeise, Süßspeisen | het zoet gerecht, zoete gerechten | sötsaken, sötsakerna
+appetite | n | appetite | نفس للأكل | der Appetit | de eetlust | aptiten
+delicious | adj | delicious | لذيذ | lecker | lekker | god
+vegetarian | adj | vegetarian | نباتي | vegetarisch | vegetarisch | vegetarisk
+organic | adj | organic | أورجانيك | bio | biologisch | ekologisk
+home_made | adj | home-made | بيتي | selbstgemacht | zelfgemaakt | hemgjord
+cook_n | n | cook | طباخ | der Koch, Köche | de kok, koks | kocken, kockarna
+cutlery | n | cutlery | شوك وسكاكين | das Besteck | het bestek | besticket
+napkin | n | napkin | منديل | die Serviette, Servietten | de servet, servetten | servetten, servetterna
+taste_v | v | to taste | يتذوق | probieren | proeven | smaka
+stir | v | to stir | يقلب | umrühren | roeren | röra
+chop | v | to chop | يقطع | hacken | hakken | hacka
+peel | v | to peel | يقشر | schälen | schillen | skala
+weight | n | weight | وزن | das Gewicht, Gewichte | het gewicht, gewichten | vikten
+gram | n | gram | جرام | das Gramm, Gramm | de gram, grammen | grammet
+litre | n | litre | لتر | der Liter, Liter | de liter, liters | litern
+packet | n | packet | كيس | die Packung, Packungen | het pakje, pakjes | paketet, paketen
 """,
         "sentences": """
 The soup tastes very good. | الشوربة طعمها حلو أوي. | Die Suppe schmeckt sehr gut. | De soep smaakt heel lekker. | Soppan smakar mycket gott.
 I cut the fresh vegetables. | بقطّع الخضار الطازة. | Ich schneide das frische Gemüse. | Ik snijd de verse groenten. | Jag skär de färska grönsakerna.
 Would you like something sweet? | تحب حاجة حلوة؟ | Möchtest du etwas Süßes? | Wil je iets zoets? | Vill du ha något sött?
 The bill, please! | الحساب لو سمحت! | Die Rechnung, bitte! | De rekening, alstublieft! | Notan, tack!
+The daily special comes with a side dish and a dessert. | الطبق اليومي بييجي مع طبق جانبي وحلو. | Das Tagesgericht kommt mit einer Beilage und einer Nachspeise. | Het dagmenu komt met een bijgerecht en een nagerecht. | Dagens rätt kommer med ett tillbehör och en efterrätt.
+I followed the recipe, but one ingredient was missing. | مشيت على الوصفة، بس مكوّن واحد كان ناقص. | Ich habe das Rezept befolgt, aber eine Zutat hat gefehlt. | Ik volgde het recept, maar één ingrediënt ontbrak. | Jag följde receptet men en ingrediens saknades.
+The dough needs more flour before it goes into the oven. | العجين محتاج دقيق أكتر قبل ما يدخل الفرن. | Der Teig braucht mehr Mehl, bevor er in den Backofen kommt. | Het deeg heeft meer bloem nodig voordat het de oven in gaat. | Degen behöver mer mjöl innan den går in i ugnen.
+Fry the onions in the pan and stir them well. | اقلي البصل في الطاسة وقلبه كويس. | Brat die Zwiebeln in der Pfanne und rühr sie gut um. | Bak de uien in de koekenpan en roer ze goed. | Stek löken i stekpannan och rör om ordentligt.
+The soup is too salty and a little sour. | الشوربة مالحّة أكتر من اللازم وحامضة شوية. | Die Suppe ist zu salzig und ein bisschen sauer. | De soep is te zout en een beetje zuur. | Soppan är för salt och lite sur.
+This spice is bitter, but the roasted meat is delicious. | التوابل دي مُرّة، بس اللحمة المشوية لذيذة. | Dieses Gewürz ist bitter, aber der Braten ist lecker. | Dit specerij is bitter, maar het braadstuk is lekker. | Den här kryddan är besk men steken är god.
+At the market stall I asked for the price per kilo. | في كشك السوق سألت عن سعر الكيلو. | Am Marktstand habe ich nach dem Kilopreis gefragt. | Bij de marktkraam vroeg ik naar de kiloprijs. | Vid marknadsståndet frågade jag efter kilopriset.
+The portion was big, so I took the leftovers home. | الحصة كانت كبيرة، فأخدت البواقي معايا البيت. | Die Portion war groß, deshalb habe ich die Reste mitgenommen. | De portie was groot, dus ik nam de restjes mee naar huis. | Portionen var stor så jag tog med resterna hem.
+The guest gave the host a tip and thanked him for the hospitality. | الضيف أدى المضيف بقشيش وشكره على كرم الضيافة. | Der Gast gab dem Gastgeber ein Trinkgeld und dankte ihm für die Gastfreundschaft. | De gast gaf de gastheer een fooi en bedankte hem voor de gastvrijheid. | Gästen gav värden dricks och tackade för gästfriheten.
+The invitation arrived, and the celebration meal is on Friday. | العزومة وصلت، والوليمة يوم الجمعة. | Die Einladung ist gekommen, und das Festessen ist am Freitag. | De uitnodiging is er en het feestmaal is op vrijdag. | Inbjudan har kommit och festmåltiden är på fredag.
+At the festival the custom is to light a candle and eat sweet pastry. | في العيد العادة إننا نولّع شمعة ونأكل حلويات. | Beim Fest ist es Brauch, eine Kerze anzuzünden und Gebäck zu essen. | Op het feest is het gebruik een kaars aan te steken en gebak te eten. | På högtiden är seden att tända ett ljus och äta bakverk.
+For the stew I need chickpeas, lentils, garlic and olive oil. | لليخنة محتاج حمص وعدس وتوم وزيت زيتون. | Für den Eintopf brauche ich Kichererbsen, Linsen, Knoblauch und Olivenöl. | Voor de eenpansmaaltijd heb ik kikkererwten, linzen, knoflook en olijfolie nodig. | Till långkoket behöver jag kikärter, linser, vitlök och olivolja.
+The stuffed vegetables are home-made and the bread is fresh flatbread. | الخضار المحشي بيتي والعيش عيش بلدي طازة. | Das gefüllte Gemüse ist selbstgemacht, und das Brot ist frisches Fladenbrot. | De gevulde groenten zijn zelfgemaakt en het brood is vers platbrood. | Den fyllda grönsaken är hemgjord och brödet är färskt tunnbröd.
+My appetite is small today, so a yoghurt and a sweet dish are enough. | نفسي للأكل قليلة النهاردة، فزبادي وطبق حلو كفاية. | Mein Appetit ist heute klein, deshalb reichen ein Joghurt und eine Süßspeise. | Mijn eetlust is vandaag klein, dus een yoghurt en een zoet gerecht zijn genoeg. | Min aptit är liten i dag så en yoghurt och en sötsak räcker.
+The cook put the cutlery and a napkin next to the plate. | الطباخ حط الشوك والسكاكين والمنديل جنب الطبق. | Der Koch hat das Besteck und eine Serviette neben den Teller gelegt. | De kok legde het bestek en een servet naast het bord. | Kocken la besticket och en servett bredvid tallriken.
+Peel the potatoes, chop the onion and weigh two hundred grams. | قشر البطاطس وقطع البصل وزن ميتين جرام. | Schäl die Kartoffeln, hack die Zwiebel und wieg zweihundert Gramm ab. | Schil de aardappelen, hak de ui en weeg tweehonderd gram af. | Skala potatisen, hacka löken och väg tvåhundra gram.
+I bought a packet of lentils, a litre of milk and some organic vegetables. | اشتريت كيس عدس ولتر لبن وخضار أورجانيك. | Ich habe eine Packung Linsen, einen Liter Milch und etwas Bio-Gemüse gekauft. | Ik kocht een pakje linzen, een liter melk en wat biologische groenten. | Jag köpte ett paket linser, en liter mjölk och lite ekologiska grönsaker.
 """,
         "grammar": {
             "de": G(("Adjective endings in the dative; etwas, nichts", "نهايات الصفة في الداتيف؛ etwas وnichts"),
@@ -966,7 +1118,6 @@ form | n | form | استمارة | das Formular, Formulare | het formulier, form
 fill_in | v | to fill in | يملا | ausfüllen | invullen | fylla i
 sign | v | to sign | يمضي | unterschreiben | ondertekenen | skriva under
 office_authority | n | public office, authority | مصلحة حكومية | das Amt, Ämter | het gemeentehuis, gemeentehuizen | en myndighet, myndigheter
-residence_permit | n | residence permit | إقامة | die Aufenthaltserlaubnis | de verblijfsvergunning | ett uppehållstillstånd
 address | n | address | عنوان | die Adresse, Adressen | het adres, adressen | en adress, adresser
 documents | n | document | ورقة رسمية، مستند | das Dokument, Dokumente | het document, documenten | ett dokument, dokument
 wait | v | to wait | يستنى | warten | wachten | vänta
@@ -974,12 +1125,107 @@ question_ask | v | to ask | يسأل | fragen | vragen | fråga
 whether | conj | whether, if | إذا كان | ob | of | om
 open_adj | adj | open | مفتوح | geöffnet | open | öppen
 closed | adj | closed | مقفول | geschlossen | gesloten | stängd
+authority_office | n | public authority | مصلحة حكومية | die Behörde, Behörden | de overheidsdienst, overheidsdiensten | myndigheten, myndigheterna
+service_desk | n | service desk | شباك الخدمة | der Schalter, Schalter | het loket, loketten | disken, diskarna
+application_form | n | application form | استمارة طلب | das Antragsformular, Antragsformulare | het aanvraagformulier, aanvraagformulieren | ansökningsblanketten, ansökningsblanketterna
+signature | n | signature | توقيع | die Unterschrift, Unterschriften | de handtekening, handtekeningen | underskriften, underskrifterna
+photocopy | n | photocopy | صورة طبق الأصل | die Kopie, Kopien | de kopie, kopieën | kopian, kopiorna
+certificate | n | certificate | شهادة | die Bescheinigung, Bescheinigungen | de verklaring, verklaringen | intyget, intygen
+id_card | n | identity card | بطاقة هوية | der Personalausweis, Personalausweise | de identiteitskaart, identiteitskaarten | id-kortet, id-korten
+residence_permit | n | residence permit | إقامة | die Aufenthaltsgenehmigung, Aufenthaltsgenehmigungen | de verblijfsvergunning, verblijfsvergunningen | uppehållstillståndet, uppehållstillstånden
+waiting_number | n | waiting number | رقم الانتظار | die Wartenummer, Wartenummern | het wachtnummer, wachtnummers | könumer, könumren
+queue | n | queue | طابور | die Warteschlange, Warteschlangen | de wachtrij, wachtrijen | kön, köerna
+waiting_room | n | waiting room | قاعة انتظار | das Wartezimmer, Wartezimmer | de wachtkamer, wachtkamers | väntrummet, väntrummen
+fee | n | fee | رسوم | die Gebühr, Gebühren | de administratiekosten | avgiften, avgifterna
+extension | n | extension | تمديد | die Verlängerung, Verlängerungen | de verlenging, verlengingen | förlängningen, förlängningarna
+rejection | n | rejection | رفض | die Ablehnung, Ablehnungen | de afwijzing, afwijzingen | avslaget, avslagen
+decision_letter | n | official decision | قرار رسمي | der Bescheid, Bescheide | de beschikking, beschikkingen | beslutet, besluten
+objection | n | objection | اعتراض | der Widerspruch, Widersprüche | het bezwaar, bezwaren | överklagandet, överklagandena
+penalty_fine | n | fine | غرامة | das Bußgeld, Bußgelder | de boete, boetes | böterna, böterna
+police_station | n | police station | قسم شرطة | die Polizeiwache, Polizeiwachen | het politiebureau, politiebureaus | polisstationen, polisstationerna
+official_n | n | official | موظف حكومي | der Beamte, Beamten | de ambtenaar, ambtenaren | tjänstemannen, tjänstemännen
+report_crime | v | to report a crime | يبلّغ عن جريمة | anzeigen | aangeven | anmäla
+witness | n | witness | شاهد | der Zeuge, Zeugen | de getuige, getuigen | vittnet, vittnena
+theft | n | theft | سرقة | der Diebstahl, Diebstähle | de diefstal, diefstallen | stölden, stölderna
+lost_property | n | lost property office | مكتب المفقودات | das Fundbüro, Fundbüros | de balie gevonden voorwerpen | hittegodset
+insurance | n | insurance | تأمين | die Versicherung, Versicherungen | de verzekering, verzekeringen | försäkringen, försäkringarna
+tax_office | n | tax office | مصلحة الضرائب | das Finanzamt, Finanzämter | de belastingdienst | skatteverket
+tax_return | n | tax return | إقرار ضريبي | die Steuererklärung, Steuererklärungen | de belastingaangifte, belastingaangiften | deklarationen, deklarationerna
+town_hall | n | town hall | مبنى المحافظة | das Rathaus, Rathäuser | het stadhuis, stadhuizen | stadshuset, stadshusen
+civil_registry | n | civil registry | السجل المدني | das Standesamt, Standesämter | de burgerlijke stand | folkbokföringen
+border_control | n | border control | نقطة الحدود | die Grenzkontrolle, Grenzkontrollen | de grenscontrole, grenscontroles | gränskontrollen, gränskontrollerna
+customs_declaration | n | customs declaration | إقرار جمركي | die Zollerklärung, Zollerklärungen | de douaneaangifte, douaneaangiften | tulldeklarationen, tulldeklarationerna
+driving_licence | n | driving licence | رخصة سواقة | der Führerschein, Führerscheine | het rijbewijs, rijbewijzen | körkortet, körkorten
+vehicle_papers | n | vehicle registration | رخصة عربية | der Fahrzeugschein, Fahrzeugscheine | het kentekenbewijs, kentekenbewijzen | registreringsbeviset, registreringsbevisen
+parking_ticket | n | parking ticket | مخالفة انتظار | der Strafzettel, Strafzettel | de parkeerbon, parkeerbonnen | parkeringsboten, parkeringsboterna
+speeding | n | speeding | سرعة زيادة | die Geschwindigkeitsüberschreitung, Geschwindigkeitsüberschreitungen | de snelheidsovertreding, snelheidsovertredingen | fortkörningen, fortkörningarna
+accident | n | accident | حادثة | der Unfall, Unfälle | het ongeval, ongevallen | olyckan, olyckorna
+emergency_number | n | emergency number | رقم الطوارئ | der Notruf, Notrufe | het alarmnummer, alarmnummers | nödnumret, nödnumren
+ambulance | n | ambulance | إسعاف | der Krankenwagen, Krankenwagen | de ambulance, ambulances | ambulansen, ambulanserna
+fire_brigade | n | fire brigade | مطافي | die Feuerwehr | de brandweer | brandkåren
+permission | n | permission | تصريح | die Genehmigung, Genehmigungen | de toestemming, toestemmingen | tillståndet, tillstånden
+ban | n | ban | حظر | das Verbot, Verbote | het verbod, verboden | förbudet, förbuden
+regulation | n | regulation | لائحة | die Vorschrift, Vorschriften | het voorschrift, voorschriften | föreskriften, föreskrifterna
+small_print | n | small print | الشروط الصغيرة | das Kleingedruckte | de kleine lettertjes | det finstilta
+certified_translation | n | certified translation | ترجمة معتمدة | die beglaubigte Übersetzung | de beëdigde vertaling | den bestyrkta översättningen
+certify | v | to certify | يصادق على | beglaubigen | legaliseren | bestyrka
+submit | v | to submit | يقدّم | einreichen | indienen | lämna in
+fill_in | v | to fill in | يملا | ausfüllen | invullen | fylla i
+enclose | v | to enclose | يرفق | beilegen | bijvoegen | bifoga
+receipt_confirmation | n | acknowledgement of receipt | إيصال استلام | die Eingangsbestätigung, Eingangsbestätigungen | de ontvangstbevestiging, ontvangstbevestigingen | mottagningsbeviset, mottagningsbevisen
+reminder_letter | n | reminder letter | خطاب تنبيه | die Mahnung, Mahnungen | de aanmaning, aanmaningen | påminnelsen, påminnelserna
+overdue | adj | overdue | متأخر عن الميعاد | überfällig | achterstallig | försenad
+residence | n | place of residence | محل الإقامة | der Wohnsitz, Wohnsitze | de woonplaats, woonplaatsen | hemvisten, hemvisterna
+neighbour_dispute | n | neighbour dispute | خلاف مع الجيران | der Nachbarschaftsstreit, Nachbarschaftsstreite | het burenconflict, burenconflicten | grannbråket, grannbråken
+appointment_slot | n | appointment slot | ميعاد في المصلحة | der Termin beim Amt | de afspraak bij de instantie | tiden hos myndigheten
+form_field | n | form field | خانة في الاستمارة | das Formularfeld, Formularfelder | het formulierveld, formuliervelden | formulärfältet, formulärfälten
+record | n | record | سجل | die Akte, Akten | het dossier, dossiers | akten, akterna
+stamp | n | stamp | ختم | der Stempel, Stempel | de stempel, stempels | stämpeln, stämplarna
+resident | n | resident | مقيم | der Einwohner, Einwohner | de inwoner, inwoners | invånaren, invånarna
+subsidy | n | subsidy | دعم | die Beihilfe, Beihilfen | de toeslag, toeslagen | bidraget, bidragen
+unemployment | n | unemployment | بطالة | die Arbeitslosigkeit | de werkloosheid | arbetslösheten
+employment_office | n | employment office | مكتب العمل | das Arbeitsamt, Arbeitsämter | het arbeidsbureau, arbeidsbureaus | arbetsförmedlingen
+benefit | n | benefit | إعانة | die Sozialhilfe | de bijstand | socialbidraget
+pension | n | pension | معاش | die Rente, Renten | het pensioen, pensioenen | pensionen, pensionerna
+family_allowance | n | child benefit | إعانة أطفال | das Kindergeld | de kinderbijslag | barnbidraget
+application_status | n | application status | حالة الطلب | der Bearbeitungsstand | de status van de aanvraag | handläggningsstatus
+processing_time | n | processing time | مدة المعالجة | die Bearbeitungszeit, Bearbeitungszeiten | de verwerkingstijd, verwerkingstijden | handläggningstiden
+authority_letter | n | official letter | خطاب رسمي | das Behördenschreiben, Behördenschreiben | de overheidsbrief, overheidsbrieven | myndighetsbrevet, myndighetsbreven
+signed_copy | n | signed copy | نسخة موقعة | die unterzeichnete Kopie | de ondertekende kopie | den signerade kopian
+temporary | adj | temporary | مؤقت | vorläufig | voorlopig | tillfällig
+valid | adj | valid | ساري | gültig | geldig | giltig
+expired | adj | expired | منتهي | abgelaufen | verlopen | utgången
+urgent | adj | urgent | مستعجل | dringend | dringend | brådskande
+responsibility | n | responsibility | مسؤولية | die Zuständigkeit, Zuständigkeiten | de bevoegdheid, bevoegdheden | ansvarsområdet
+ombudsman | n | ombudsman | جهة تظلم | die Ombudsstelle, Ombudsstellen | de ombudsdienst | ombudsmannen
+registration_number | n | registration number | رقم قيد | die Aktenzeichen, Aktenzeichen | het dossiernummer, dossiernummers | diarienumret, diarienumren
+opening_hours_office | n | office hours | مواعيد العمل | die Öffnungszeiten der Behörde | de openingstijden van de instantie | myndighetens öppettider
+identity_check | n | identity check | تحقيق شخصية | die Identitätsprüfung, Identitätsprüfungen | de identiteitscontrole, identiteitscontroles | identitetskontrollen
+power_of_attorney | n | power of attorney | توكيل | die Vollmacht, Vollmachten | de volmacht, volmachten | fullmakten, fullmakterna
+inheritance | n | inheritance | ميراث | das Erbe | de erfenis, erfenissen | arvet
+notary | n | notary | موثق | der Notar, Notare | de notaris, notarissen | notarien, notarierna
 """,
         "sentences": """
 Please fill in the form. | من فضلك املا الاستمارة. | Bitte füllen Sie das Formular aus. | Vult u alstublieft het formulier in. | Var snäll och fyll i blanketten.
 Can you tell me whether the office is open? | ممكن تقولي إذا كانت المصلحة فاتحة؟ | Können Sie mir sagen, ob das Amt geöffnet ist? | Kunt u me zeggen of het gemeentehuis open is? | Kan ni säga mig om myndigheten är öppen?
 The form is signed here. | الاستمارة بتتمضي هنا. | Das Formular wird hier unterschrieben. | Het formulier wordt hier ondertekend. | Blanketten skrivs under här.
 I don't know where I have to wait. | مش عارف لازم أستنى فين. | Ich weiß nicht, wo ich warten muss. | Ik weet niet waar ik moet wachten. | Jag vet inte var jag måste vänta.
+I went to the public authority, took a waiting number and waited in the queue. | رحت المصلحة الحكومية وخدت رقم انتظار واستنيت في الطابور. | Ich bin zur Behörde gegangen, habe eine Wartenummer gezogen und in der Warteschlange gewartet. | Ik ging naar de overheidsdienst, nam een wachtnummer en wachtte in de wachtrij. | Jag gick till myndigheten, tog en könumer och väntade i kön.
+Fill in the application form and sign it at the service desk. | املا استمارة الطلب ووقعها عند شباك الخدمة. | Füll das Antragsformular aus und unterschreib es am Schalter. | Vul het aanvraagformulier in en onderteken het bij het loket. | Fyll i ansökningsblanketten och skriv under vid disken.
+You must enclose a photocopy of your identity card as proof. | لازم ترفق صورة من بطاقة الهوية كإثبات. | Du musst eine Kopie deines Personalausweises als Nachweis beilegen. | Je moet een kopie van je identiteitskaart als bewijs bijvoegen. | Du måste bifoga en kopia av ditt id-kort som bevis.
+My residence permit is valid until March, and the extension costs a fee. | إقامتي سارية لحد مارس، والتمديد بفلوس. | Meine Aufenthaltsgenehmigung ist bis März gültig, und die Verlängerung kostet eine Gebühr. | Mijn verblijfsvergunning is geldig tot maart en de verlenging kost administratiekosten. | Mitt uppehållstillstånd är giltigt till mars och förlängningen kostar en avgift.
+The deadline is Friday, and the processing time is six weeks. | آخر ميعاد الجمعة، ومدة المعالجة ست أسابيع. | Die Frist ist am Freitag, und die Bearbeitungszeit beträgt sechs Wochen. | De termijn is vrijdag en de verwerkingstijd is zes weken. | Tidsfristen är på fredag och handläggningstiden är sex veckor.
+The rejection came with a decision letter, so I filed an objection. | الرفض جه مع قرار رسمي، فقدمت اعتراض. | Die Ablehnung kam mit einem Bescheid, deshalb habe ich Widerspruch eingelegt. | De afwijzing kwam met een beschikking, dus ik diende bezwaar in. | Avslaget kom med ett beslut, så jag överklagade.
+At the police station I reported the theft and gave the officer my details. | في قسم الشرطة بلغت عن السرقة وديّت بياناتي للظابط. | Auf der Polizeiwache habe ich den Diebstahl angezeigt und dem Beamten meine Daten gegeben. | Op het politiebureau gaf ik de diefstal aan en gaf de ambtenaar mijn gegevens. | På polisstationen anmälde jag stölden och gav tjänstemannen mina uppgifter.
+The witness described the accident, and the ambulance came in five minutes. | الشاهد وصف الحادثة والإسعاف جه في خمس دقايق. | Der Zeuge hat den Unfall beschrieben, und der Krankenwagen kam in fünf Minuten. | De getuige beschreef het ongeval en de ambulance kwam binnen vijf minuten. | Vittnet beskrev olyckan och ambulansen kom inom fem minuter.
+I left my bag on the tram, so I asked at the lost property office. | سيبت شنطتي في الترام، فسألت في مكتب المفقودات. | Ich habe meine Tasche in der Straßenbahn liegen lassen, deshalb habe ich beim Fundbüro gefragt. | Ik liet mijn tas in de tram liggen, dus ik vroeg bij de balie gevonden voorwerpen. | Jag lämnade min väska på spårvagnen, så jag frågade på hittegodset.
+The tax office sent a reminder letter because the tax return is overdue. | مصلحة الضرائب بعتت خطاب تنبيه لأن الإقرار الضريبي متأخر. | Das Finanzamt hat eine Mahnung geschickt, weil die Steuererklärung überfällig ist. | De belastingdienst stuurde een aanmaning omdat de belastingaangifte achterstallig is. | Skatteverket skickade en påminnelse eftersom deklarationen är försenad.
+The town hall and the civil registry are in the same building. | مبنى المحافظة والسجل المدني في نفس العمارة. | Das Rathaus und das Standesamt sind im selben Gebäude. | Het stadhuis en de burgerlijke stand zijn in hetzelfde gebouw. | Stadshuset och folkbokföringen ligger i samma byggnad.
+At border control they asked for my visa and the customs declaration. | في نقطة الحدود طلبوا الفيزا والإقرار الجمركي. | Bei der Grenzkontrolle haben sie mein Visum und die Zollerklärung verlangt. | Bij de grenscontrole vroegen ze naar mijn visum en de douaneaangifte. | Vid gränskontrollen frågade de efter mitt visum och tulldeklarationen.
+I got a parking ticket, and my driving licence was in the vehicle papers. | خدت مخالفة انتظار، ورخصة السواقة كانت مع رخصة العربية. | Ich habe einen Strafzettel bekommen, und mein Führerschein lag bei den Fahrzeugscheinen. | Ik kreeg een parkeerbon en mijn rijbewijs lag bij de kentekenbewijzen. | Jag fick en parkeringsbot och mitt körkort låg bland registreringsbevisen.
+Speeding is a ban in some streets, and the regulation is strict. | السرعة الزيادة ممنوعة في شوارع معينة، واللائحة صارمة. | Geschwindigkeitsüberschreitung ist in manchen Straßen verboten, und die Vorschrift ist streng. | Snelheidsovertreding is in sommige straten verboden en het voorschrift is streng. | Fortkörning är förbjudet på vissa gator och föreskriften är sträng.
+The lawyer read the small print in the contract and asked for a certified translation. | المحامي قرا الشروط الصغيرة في العقد وطلب ترجمة معتمدة. | Der Anwalt hat das Kleingedruckte im Vertrag gelesen und eine beglaubigte Übersetzung verlangt. | De advocaat las de kleine lettertjes in het contract en vroeg een beëdigde vertaling. | Advokaten läste det finstilta i kontraktet och bad om en bestyrkt översättning.
+You must submit the documents before the deadline and keep the acknowledgement of receipt. | لازم تقدم المستندات قبل آخر ميعاد وتحتفظ بإيصال الاستلام. | Du musst die Unterlagen vor der Frist einreichen und die Eingangsbestätigung aufbewahren. | Je moet de documenten voor de termijn indienen en de ontvangstbevestiging bewaren. | Du måste lämna in handlingarna före tidsfristen och spara mottagningsbeviset.
 """,
         "grammar": {
             "de": G(("Indirect questions with ob, wo; passive (intro)", "الأسئلة غير المباشرة بـ ob وwo؛ المبني للمجهول"),
@@ -1010,18 +1256,207 @@ present | n | present, gift | هدية | das Geschenk, Geschenke | het cadeau, c
 congratulate | v | to congratulate | يهنّي | gratulieren | feliciteren | gratulera
 wedding | n | wedding | فرح | die Hochzeit, Hochzeiten | de bruiloft, bruiloften | ett bröllop, bröllop
 holiday_feast | n | festival, (religious) holiday | عيد | das Fest, Feste | het feest, feesten | en fest, fester
-tradition | n | tradition | عادة، تقليد | die Tradition, Traditionen | de traditie, tradities | en tradition, traditioner
 guest | n | guest | ضيف | der Gast, Gäste | de gast, gasten | en gäst, gäster
 cake | n | cake | تورتة، كيكة | der Kuchen, Kuchen | de taart, taarten | en tårta, tårtor
 date_day | n | date | تاريخ | das Datum, Daten | de datum, data | ett datum, datum
 first | adj | first | أول | erste | eerste | första
 when_once | conj | when (one time, past) | لما (مرة في الماضي) | als | toen | när
+wedding | n | wedding | فرح | die Hochzeit, Hochzeiten | de bruiloft, bruiloften | bröllopet, bröllopen
+bride | n | bride | عروسة | die Braut, Bräute | de bruid, bruiden | bruden, bruderna
+groom | n | groom | عريس | der Bräutigam, Bräutigame | de bruidegom, bruidegoms | brudgummen, brudgummarna
+engagement | n | engagement | خطوبة | die Verlobung, Verlobungen | de verloving, verlovingen | förlovningen, förlovningarna
+anniversary | n | anniversary | عيد جواز | der Jahrestag, Jahrestage | de huwelijksdag? de jubileumdag | årsdagen, årsdagarna
+guest_list | n | guest list | قائمة المعازيم | die Gästeliste, Gästelisten | de gastenlijst, gastenlijsten | gästlistan, gästlistorna
+invitation_card | n | invitation card | كارت عزومة | die Einladungskarte, Einladungskarten | de uitnodigingskaart, uitnodigingskaarten | inbjudningskortet, inbjudningskorten
+ceremony | n | ceremony | حفل | die Zeremonie, Zeremonien | de ceremonie, ceremonies | ceremonin, ceremonierna
+vows | n | wedding vows | عهود الجواز | das Eheversprechen, Eheversprechen | de huwelijksbelofte, huwelijksbeloften | äktenskapslöftet, äktenskapslöftena
+honeymoon | n | honeymoon | شهر عسل | die Flitterwochen | de huwelijksreis, huwelijksreizen | smekmånaden, smekmånaderna
+reception_party | n | reception | حفل استقبال | der Empfang, Empfänge | de receptie, recepties | mottagningen, mottagningarna
+banquet | n | banquet | مأدبة | das Bankett, Bankette | het banket, banketten | banketten, banketterna
+dance_v | v | to dance | يرقص | tanzen | dansen | dansa
+band_music | n | band | فرقة موسيقى | die Kapelle, Kapellen | de muziekband, muziekbands | bandet, banden
+decoration | n | decoration | زينة | die Dekoration, Dekorationen | de versiering, versieringen | dekorationen, dekorationerna
+balloon | n | balloon | بالونة | der Luftballon, Luftballons | de ballon, ballonnen | ballongen, ballongerna
+garland | n | garland | زينة ورق | die Girlande, Girlanden | de slinger, slingers | girlangen, girlangerna
+gift | n | gift | هدية | das Geschenk, Geschenke | het cadeau, cadeaus | presenten, presenterna
+thank_you_card | n | thank-you card | كارت شكر | die Dankeskarte, Dankeskarten | de bedankkaart, bedankkaarten | tackkortet, tackkorten
+toast_n | n | toast | نخب | der Trinkspruch, Trinksprüche | de heildronk, heildronken | skålen, skålarna
+champagne | n | champagne | شامبانيا | der Sekt, Sekte | de champagne | champagnen
+confetti | n | confetti | قصاصات ملونة | das Konfetti | het confetti | konfettin
+carnival | n | carnival | كرنفال | der Karneval | het carnaval | karnevalen
+costume | n | costume | زى تنكري | das Kostüm, Kostüme | het kostuum, kostuums | kostymen, kostymerna
+mask | n | mask | قناع | die Maske, Masken | het masker, maskers | masken, maskerna
+new_year | n | new year | رأس السنة | das Neujahr | het nieuwe jaar | nyåret
+new_years_eve | n | New Year's Eve | ليلة رأس السنة | der Silvesterabend, Silvesterabende | de oudejaarsavond, oudejaarsavonden | nyårsafton, nyårsaftnar
+countdown | n | countdown | عد تنازلي | der Countdown, Countdowns | het aftellen | nedräkningen, nedräkningarna
+midnight | n | midnight | نص الليل | die Mitternacht | de middernacht | midnatt
+resolution | n | resolution | قرار السنة الجديدة | der Vorsatz, Vorsätze | het voornemen, voornemens | nyårslöftet, nyårslöftena
+public_holiday | n | public holiday | عطلة رسمية | der Feiertag, Feiertage | de feestdag, feestdagen | helgdagen, helgdagarna
+religious | adj | religious | ديني | religiös | religieus | religiös
+mosque | n | mosque | جامع | die Moschee, Moscheen | de moskee, moskeeën | moskén, moskéerna
+church | n | church | كنيسة | die Kirche, Kirchen | de kerk, kerken | kyrkan, kyrkorna
+prayer | n | prayer | صلاة | das Gebet, Gebete | het gebed, gebeden | bönen, bönerna
+greeting_card | n | greeting card | كارت معايدة | die Grußkarte, Grußkarten | de wenskaart, wenskaarten | gratulationskortet, gratulationskorten
+congratulate | v | to congratulate | يبارك | gratulieren | feliciteren | gratulera
+celebrate | v | to celebrate | يحتفل | feiern | vieren | fira
+cheers | interj | cheers | في صحتك | prost | proost | skål
+honour | v | to honour | يكرم | ehren | eren | hedra
+memorial | n | memorial | نصب تذكاري | die Gedenkstätte, Gedenkstätten | het gedenkteken, gedenktekens | minnesmärket, minnesmärkena
+funeral | n | funeral | جنازة | die Beerdigung, Beerdigungen | de begrafenis, begrafenissen | begravningen, begravningarna
+condolence | n | condolence | تعزية | das Beileid | de deelneming, deelnemingen | kondoleansen, kondoleanserna
+mourning | n | mourning | حداد | die Trauer | de rouw | sorgen
+remembrance | n | remembrance | ذكرى | das Gedenken | de herdenking, herdenkingen | minnet, minnena
+national_day | n | national day | العيد القومي | der Nationalfeiertag, Nationalfeiertage | de nationale feestdag | nationaldagen, nationaldagarna
+independence | n | independence | استقلال | die Unabhängigkeit | de onafhankelijkheid | självständigheten
+flag | n | flag | علم | die Flagge, Flaggen | de vlag, vlaggen | flaggan, flaggorna
+anthem | n | national anthem | نشيد وطني | die Hymne, Hymnen | het volkslied, volksliederen | nationalsången, nationalsångerna
+ribbon | n | ribbon | شريط | das Band, Bänder | het lint, linten | bandet, banden
+opening_ceremony | n | opening ceremony | حفل افتتاح | die Eröffnungsfeier, Eröffnungsfeiern | de openingsplechtigheid | öppningsceremonin
+silver_wedding | n | silver wedding | يوبيل فضي | die Silberhochzeit, Silberhochzeiten | het zilveren huwelijk | silverbröllopet
+family_gathering | n | family gathering | لمّة عيلة | das Familientreffen, Familientreffen | de familiebĳeenkomst? de familiereünie | familjesammankomsten
+reunion | n | reunion | لقاء بعد غياب | das Wiedersehen, Wiedersehen | de reünie, reünies | återföreningen, återföreningarna
+photo_album | n | photo album | ألبوم صور | das Fotoalbum, Fotoalben | het fotoalbum, fotoalbums | fotoalbumet, fotoalbumen
+keepsake | n | keepsake | تذكار | das Andenken, Andenken | het aandenken, aandenkens | minnessaken, minnessakerna
+fireworks_show | n | fireworks show | عرض ألعاب نارية | das Feuerwerk am Fest | de vuurwerkshow, vuurwerkshows | fyrverkerishowen
+parade | n | parade | استعراض | der Festzug, Festzüge | de stoet, stoeten | paraden, paraderna
+street_festival | n | street festival | مهرجان في الشارع | das Straßenfest, Straßenfeste | het straatfeest, straatfeesten | gatufesten, gatufesterna
+ticket_invite | n | entrance ticket | تذكرة دخول | die Eintrittskarte, Eintrittskarten | het toegangsbewijs, toegangsbewijzen | inträdesbiljetten
+speech_short | n | short speech | كلمة قصيرة | die Ansprache, Ansprachen | het korte toespraakje | talet, talen
+applause | n | applause | تصفيق | der Applaus | het applaus | applåderna
+surprise | n | surprise | مفاجأة | die Überraschung, Überraschungen | de verrassing, verrassingen | överraskningen, överraskningarna
+candle_light | n | candlelight | نور شمعة | das Kerzenlicht | het kaarslicht | levande ljus
+festive | adj | festive | احتفالي | festlich | feestelijk | festlig
+joyful | adj | joyful | مبسوط | fröhlich | vrolijk | glädjefylld
+gathering | n | gathering | تجمع | die Zusammenkunft, Zusammenkünfte | de bijeenkomst, bijeenkomsten | sammankomsten, sammankomsterna
+host_v | v | to host | يستضيف | ausrichten | organiseren | stå värd för
+attend | v | to attend | يحضر | teilnehmen | bijwonen | delta
+celebrate_mass | n | festive service | قداس العيد | der Festgottesdienst, Festgottesdienste | de feestdienst, feestdiensten | högtidsgudstjänsten
+sweets_plate | n | plate of sweets | طبق حلويات | die Süßigkeitenschale, Süßigkeitenschalen | de schaal met snoep | fatet med godsaker
+tea_glass | n | glass of tea | كباية شاي | das Teeglas, Teegläser | het theeglas, theeglazen | teglaset, teglasen
+visit_relatives | v | to visit relatives | يزور الأهل | die Verwandten besuchen | de familie bezoeken | hälsa på släktingarna
+blessing | n | blessing | بركة | der Segen | de zegen | välsignelsen
+good_wish | n | good wish | أمنية حلوة | der Glückwunsch, Glückwünsche | de gelukwens, gelukwensen | lyckönskningen
+office_desk | n | desk | مكتب | der Schreibtisch, Schreibtische | het bureau, bureaus | skrivbordet, skrivborden
+meeting_room | n | meeting room | قاعة اجتماعات | der Besprechungsraum, Besprechungsräume | de vergaderruimte, vergaderruimtes | mötesrummet, mötesrummen
+shift_work | n | shift | وردية | die Schicht, Schichten | de dienst, diensten | skiftet, skiften
+overtime | n | overtime | ساعات إضافية | die Überstunden | het overwerk | övertiden
+salary | n | salary | مرتب | das Gehalt, Gehälter | het salaris, salarissen | lönen, lönerna
+employee | n | employee | موظف | der Arbeitnehmer, Arbeitnehmer | de werknemer, werknemers | den anställde, de anställda
+training_course | n | training course | كورس تدريبي | die Schulung, Schulungen | de training, trainingen | utbildningen, utbildningarna
+dismissal | n | dismissal | فصل من العمل | die Kündigung, Kündigungen | het ontslag, ontslagen | uppsägningen, uppsägningarna
+resign | v | to resign | يستقيل | kündigen | ontslag nemen | säga upp sig
+retire | v | to retire | يتقاعد | in Rente gehen | met pensioen gaan | gå i pension
+internship | n | internship | تدريب في شركة | das Praktikum, Praktika | de stage, stages | praktiken, praktikerna
+order_number | n | order number | رقم الطلب | die Bestellnummer, Bestellnummern | het bestelnummer, bestelnummers | ordernumret, ordernumren
+delivery_time | n | delivery time | ميعاد التوصيل | die Lieferzeit, Lieferzeiten | de levertijd, levertijden | leveranstiden
+return_item | v | to return an item | يرجّع حاجة | zurückgeben | terugbrengen | lämna tillbaka
+refund | n | refund | استرداد فلوس | die Rückerstattung, Rückerstattungen | de terugbetaling, terugbetalingen | återbetalningen
+guarantee | n | guarantee | ضمان | die Garantie, Garantien | de garantie, garanties | garantin, garantierna
+warranty_card | n | warranty card | كارت ضمان | der Garantieschein, Garantiescheine | het garantiebewijs, garantiebewijzen | garantibeviset
+complaint_letter | n | written complaint | شكوى مكتوبة | die Reklamation, Reklamationen | de reclamatie, reclamaties | reklamationen
+appointment_doctor | n | doctor's appointment | ميعاد عند الدكتور | der Arzttermin, Arzttermine | de doktersafspraak, doktersafspraken | läkartiden, läkartiderna
+symptom | n | symptom | عرض مرضي | das Symptom, Symptome | het symptoom, symptomen | symtomet, symtomen
+fever | n | fever | حرارة | das Fieber | de koorts | febern
+cough | n | cough | كحة | der Husten | de hoest | hostan
+headache | n | headache | صداع | die Kopfschmerzen | de hoofdpijn | huvudvärken
+painkiller | n | painkiller | مسكن | das Schmerzmittel, Schmerzmittel | het pijnstillend middel | smärtstillande
+pharmacy | n | pharmacy | صيدلية | die Apotheke, Apotheken | de apotheek, apotheken | apoteket, apoteken
+recovery | n | recovery | شفا | die Genesung | het herstel | tillfrisknandet
+injury | n | injury | إصابة | die Verletzung, Verletzungen | de verwonding, verwondingen | skadan, skadorna
+allergy | n | allergy | حساسية | die Allergie, Allergien | de allergie, allergieën | allergin, allergierna
+diet | n | diet | نظام أكل | die Ernährung | het dieet, diëten | kosten, kosterna
+fitness | n | fitness | لياقة | die Fitness | de conditie | konditionen
+mood | n | mood | مزاج | die Stimmung, Stimmungen | het humeur | humöret
+worry_v | v | to worry | يقلق | sich sorgen | zich zorgen maken | oroa sig
+advice | n | advice | نصيحة | der Rat | het advies, adviezen | rådet, råden
+chance | n | chance | فرصة | die Chance, Chancen | de kans, kansen | chansen, chanserna
+mistake | n | mistake | غلطة | der Fehler, Fehler | de fout, fouten | misstaget, misstagen
+success | n | success | نجاح | der Erfolg, Erfolge | het succes, successen | framgången, framgångarna
+failure | n | failure | فشل | der Misserfolg, Misserfolge | de mislukking, mislukkingen | misslyckandet
+goal | n | goal | هدف | das Ziel, Ziele | het doel, doelen | målet, målen
+practise | v | to practise | يتمرن | üben | oefenen | öva
+suggest | v | to suggest | يقترح | vorschlagen | voorstellen | föreslå
+promise_v | v | to promise | يوعد | versprechen | beloven | lova
+apologise | v | to apologise | يعتذر | sich entschuldigen | zich verontschuldigen | be om ursäkt
+thank_v | v | to thank | يشكر | danken | bedanken | tacka
+invite_v | v | to invite | يعزم | einladen | uitnodigen | bjuda in
+remind | v | to remind | يفكّر | erinnern | herinneren | påminna
+news_item | n | news item | خبر | die Nachricht, Nachrichten | het nieuwsbericht, nieuwsberichten | nyheten, nyheterna
+newspaper_article | n | newspaper article | مقال في الجورنال | der Zeitungsartikel, Zeitungsartikel | het krantenartikel, krantenartikelen | tidningsartikeln
+advertisement | n | advertisement | إعلان | die Werbung, Werbungen | de advertentie, advertenties | annonsen, annonserna
+subscription | n | subscription | اشتراك | das Abonnement, Abonnements | het abonnement, abonnementen | prenumerationen
+screen | n | screen | شاشة | der Bildschirm, Bildschirme | het scherm, schermen | skärmen, skärmarna
+charger | n | charger | شاحن | das Ladegerät, Ladegeräte | de oplader, opladers | laddaren, laddarna
+battery | n | battery | بطارية | der Akku, Akkus | de batterij, batterijen | batteriet, batterierna
+update_v | v | to update | يحدّث | aktualisieren | bijwerken | uppdatera
+upload_v | v | to upload | يرفع | hochladen | uploaden | ladda upp
+attachment_file | n | attachment | مرفق | der Anhang, Anhänge | de bijlage, bijlagen | bilagan, bilagorna
+folder | n | folder | فولدر | der Ordner, Ordner | de map, mappen | mappen, mapparna
+printer | n | printer | طابعة | der Drucker, Drucker | de printer, printers | skrivaren, skrivarna
+wifi_network | n | wifi network | شبكة واي فاي | das WLAN | het wifinetwerk | wifinätverket
+weather_forecast | n | weather forecast | توقعات الجو | die Wettervorhersage, Wettervorhersagen | de weersverwachting, weersverwachtingen | väderprognosen
+temperature | n | temperature | درجة الحرارة | die Temperatur, Temperaturen | de temperatuur, temperaturen | temperaturen, temperaturerna
+storm | n | storm | عاصفة | der Sturm, Stürme | de storm, stormen | stormen, stormarna
+flood | n | flood | سيل | die Überschwemmung, Überschwemmungen | de overstroming, overstromingen | översvämningen
+drought | n | drought | جفاف | die Dürre, Dürren | de droogte | torkan
+recycling | n | recycling | إعادة تدوير | das Recycling | de recycling | återvinningen
+electricity | n | electricity | كهرباء | der Strom | de elektriciteit | elen
+heating | n | heating | تدفئة | die Heizung, Heizungen | de verwarming, verwarmingen | värmen
+repair_v | v | to repair | يصلّح | reparieren | repareren | reparera
+plumber | n | plumber | سباك | der Klempner, Klempner | de loodgieter, loodgieters | rörmokaren, rörmokarna
+leak | n | leak | تسريب | das Leck, Lecks | de lekkage, lekkages | läckan, läckorna
+furniture | n | furniture | أثاث | die Möbel | het meubilair | möblerna
+shelf | n | shelf | رف | das Regal, Regale | de plank, planken | hyllan, hyllorna
+curtain | n | curtain | ستارة | der Vorhang, Vorhänge | het gordijn, gordijnen | gardinen, gardinerna
+carpet | n | carpet | سجادة | der Teppich, Teppiche | het tapijt, tapijten | mattan, mattorna
+rent | n | rent | إيجار | die Miete, Mieten | de huur | hyran, hyrorna
+landlord | n | landlord | صاحب البيت | der Vermieter, Vermieter | de verhuurder, verhuurders | hyresvärden, hyresvärdarna
+tenant | n | tenant | مستأجر | der Mieter, Mieter | de huurder, huurders | hyresgästen, hyresgästerna
+move_house | v | to move house | ينقل سكنه | umziehen | verhuizen | flytta
+neighbour | n | neighbour | جار | der Nachbar, Nachbarn | de buur, buren | grannen, grannarna
+district | n | district | حي | der Stadtteil, Stadtteile | de wijk, wijken | stadsdelen, stadsdelarna
+suburb | n | suburb | ضاحية | der Vorort, Vororte | de buitenwijk, buitenwijken | förorten, förorterna
+pavement | n | pavement | رصيف | der Bürgersteig, Bürgersteige | het trottoir, trottoirs | trottoaren, trottoarerna
+crossroads | n | crossroads | تقاطع | die Kreuzung, Kreuzungen | de kruising, kruisingen | korsningen, korsningarna
+traffic_light | n | traffic light | إشارة مرور | die Ampel, Ampeln | het verkeerslicht, verkeerslichten | trafikljuset, trafikljusen
+rush_hour | n | rush hour | وقت الزحمة | die Hauptverkehrszeit, Hauptverkehrszeiten | de spits, spitsen | rusningstiden
+detour | n | detour | تحويلة | die Umleitung, Umleitungen | de omleiding, omleidingen | omledningen, omledningarna
+fare | n | fare | تذكرة مواصلات | der Fahrpreis, Fahrpreise | de ritprijs, ritprijzen | biljettpriset, biljettpriserna
+platform_train | n | platform | رصيف القطر | der Bahnsteig, Bahnsteige | het perron, perrons | perrongen, perrongerna
+timetable | n | timetable | جدول مواعيد | der Fahrplan, Fahrpläne | de dienstregeling, dienstregelingen | tidtabellen, tidtabellerna
+compensation | n | compensation | تعويض | die Entschädigung, Entschädigungen | de compensatie, compensaties | ersättningen, ersättningarna
 """,
         "sentences": """
 My birthday is on the third of May. | عيد ميلادي يوم تلاتة مايو. | Mein Geburtstag ist am dritten Mai. | Mijn verjaardag is op drie mei. | Min födelsedag är den tredje maj.
 When I was twenty, we celebrated a big party. | لما كان عندي عشرين سنة، عملنا حفلة كبيرة. | Als ich zwanzig war, haben wir eine große Party gefeiert. | Toen ik twintig was, hebben we een groot feest gevierd. | När jag fyllde tjugo firade vi med en stor fest.
 Congratulations on your wedding! | مبروك على الفرح! | Ich gratuliere dir zur Hochzeit! | Gefeliciteerd met je bruiloft! | Grattis till bröllopet!
 The guests bring presents. | الضيوف بيجيبوا هدايا. | Die Gäste bringen Geschenke mit. | De gasten nemen cadeaus mee. | Gästerna har med sig presenter.
+My desk is in the meeting room, and the shift starts at eight. | مكتبي في قاعة الاجتماعات، والوردية بتبدأ الساعة تمانية. | Mein Schreibtisch ist im Besprechungsraum, und die Schicht beginnt um acht. | Mijn bureau staat in de vergaderruimte en de dienst begint om acht. | Mitt skrivbord står i mötesrummet och skiftet börjar klockan åtta.
+The salary is good, but the overtime is a lot. | المرتب كويس، بس الساعات الإضافية كتير. | Das Gehalt ist gut, aber die Überstunden sind viel. | Het salaris is goed, maar het overwerk is veel. | Lönen är bra men övertiden är mycket.
+The employer asked for my CV and invited me to a job interview. | صاحب العمل طلب السيرة الذاتية وعزمني لمقابلة عمل. | Der Arbeitgeber hat meinen Lebenslauf verlangt und mich zum Vorstellungsgespräch eingeladen. | De werkgever vroeg mijn cv en nodigde me uit voor een sollicitatiegesprek. | Arbetsgivaren bad om mitt cv och bjöd in mig till en anställningsintervju.
+After the training course I got a promotion and a new contract. | بعد الكورس التدريبي أخدت ترقية وعقد جديد. | Nach der Schulung habe ich eine Beförderung und einen neuen Vertrag bekommen. | Na de training kreeg ik promotie en een nieuw contract. | Efter utbildningen fick jag befordran och ett nytt kontrakt.
+I returned the item and asked for a refund, but the guarantee had expired. | رجّعت الحاجة وطلبت استرداد الفلوس، بس الضمان كان خلص. | Ich habe den Artikel zurückgegeben und eine Rückerstattung verlangt, aber die Garantie war abgelaufen. | Ik bracht het artikel terug en vroeg een terugbetaling, maar de garantie was verlopen. | Jag lämnade tillbaka varan och bad om återbetalning men garantin hade gått ut.
+I have a doctor's appointment because of fever, a cough and a headache. | عندي ميعاد عند الدكتور بسبب حرارة وكحة وصداع. | Ich habe einen Arzttermin wegen Fieber, Husten und Kopfschmerzen. | Ik heb een doktersafspraak vanwege koorts, hoest en hoofdpijn. | Jag har en läkartid på grund av feber, hosta och huvudvärk.
+The prescription is at the pharmacy, and the treatment takes a week. | الروشتة في الصيدلية، والعلاج بياخد أسبوع. | Das Arzneimittelrezept liegt in der Apotheke, und die Behandlung dauert eine Woche. | Het doktersrecept ligt bij de apotheek en de behandeling duurt een week. | Läkemedelsreceptet finns på apoteket och behandlingen tar en vecka.
+My allergy is a problem, so I changed my diet and started a fitness course. | الحساسية عندي مشكلة، فغيرت نظام أكلي وبدأت كورس لياقة. | Meine Allergie ist ein Problem, deshalb habe ich meine Ernährung geändert und einen Fitnesskurs angefangen. | Mijn allergie is een probleem, dus ik veranderde mijn dieet en begon een conditiecursus. | Min allergi är ett problem så jag ändrade min kost och började en konditionskurs.
+Stress puts me in a bad mood, so I try to relax every evening. | الضغط النفسي بيخلي مزاجي وحش، فبحاول أسترخي كل يوم بالليل. | Stress bringt mich in schlechte Stimmung, deshalb versuche ich, mich jeden Abend zu entspannen. | Stress bezorgt me een slecht humeur, dus ik probeer elke avond te ontspannen. | Stress ger mig dåligt humör så jag försöker koppla av varje kväll.
+My advice is to think before you make a decision, because a mistake costs time. | نصيحتي إنك تفكر قبل ما تاخد قرار، لأن الغلطة بتكلف وقت. | Mein Rat ist, vor einer Entscheidung zu überlegen, weil ein Fehler Zeit kostet. | Mijn advies is om na te denken voor je een beslissing neemt, want een fout kost tijd. | Mitt råd är att tänka innan du tar ett beslut, för ett misstag kostar tid.
+Experience is a skill, and success comes after failure. | الخبرة مهارة، والنجاح بييجي بعد الفشل. | Erfahrung ist eine Fertigkeit, und der Erfolg kommt nach dem Misserfolg. | Ervaring is een vaardigheid en succes komt na een mislukking. | Erfarenhet är en färdighet och framgång kommer efter misslyckande.
+I plan to improve my German, so I practise every day and ask the teacher to explain again. | بخطط أحسّن ألماني، فبتمرن كل يوم وبطلب من المدرس يشرح تاني. | Ich plane, mein Deutsch zu verbessern, deshalb übe ich jeden Tag und bitte den Lehrer, es noch einmal zu erklären. | Ik ben van plan mijn Duits te verbeteren, dus ik oefen elke dag en vraag de leraar het nog eens uit te leggen. | Jag planerar att förbättra min tyska så jag övar varje dag och ber läraren förklara igen.
+We disagree about the plan, but I agree with one suggestion. | إحنا مختلفين على الخطة، بس أنا موافق على اقتراح واحد. | Wir sind uns über den Plan nicht einig, aber einem Vorschlag stimme ich zu. | We zijn het oneens over het plan, maar ik ben het met één voorstel eens. | Vi är oeniga om planen men jag håller med om ett förslag.
+He promised to come, then apologised and thanked me for waiting. | وعد إنه يجي، وبعدين اعتذر وشكرني إني استنيت. | Er hat versprochen zu kommen, sich dann entschuldigt und mir fürs Warten gedankt. | Hij beloofde te komen, verontschuldigde zich daarna en bedankte me voor het wachten. | Han lovade att komma, bad sedan om ursäkt och tackade för att jag väntade.
+The news item about the storm is in the newspaper article and in an advertisement. | خبر العاصفة في مقال الجورنال وفي إعلان. | Die Nachricht über den Sturm steht im Zeitungsartikel und in einer Werbung. | Het nieuwsbericht over de storm staat in het krantenartikel en in een advertentie. | Nyheten om stormen finns i tidningsartikeln och i en annons.
+My subscription is active, but I forgot my password and the screen is broken. | اشتراكي شغال، بس نسيت كلمة السر والشاشة باظت. | Mein Abonnement ist aktiv, aber ich habe mein Passwort vergessen und der Bildschirm ist kaputt. | Mijn abonnement is actief, maar ik vergat mijn wachtwoord en het scherm is kapot. | Min prenumeration är aktiv men jag glömde lösenordet och skärmen är trasig.
+The charger and the battery are in the folder next to the printer. | الشاحن والبطارية في الفولدر جنب الطابعة. | Das Ladegerät und der Akku sind im Ordner neben dem Drucker. | De oplader en de batterij zitten in de map naast de printer. | Laddaren och batteriet ligger i mappen bredvid skrivaren.
+Please update the app, download the attachment and share the file on the wifi network. | حدّث التطبيق ونزّل المرفق وشارك الملف على شبكة الواي فاي. | Bitte aktualisiere die App, lade den Anhang herunter und teile die Datei im WLAN. | Werk de app bij, download de bijlage en deel het bestand op het wifinetwerk. | Uppdatera appen, ladda ner bilagan och dela filen på wifinätverket.
+The forecast warns of a storm and a flood, and the temperature will drop. | التوقعات بتحذر من عاصفة وسيل، والحرارة هتقل. | Die Vorhersage warnt vor einem Sturm und einer Überschwemmung, und die Temperatur sinkt. | De verwachting waarschuwt voor een storm en een overstroming en de temperatuur daalt. | Prognosen varnar för storm och översvämning och temperaturen sjunker.
+Recycling, saving energy and the electricity bill matter in a drought. | إعادة التدوير وتوفير الطاقة وفاتورة الكهرباء مهمين في الجفاف. | Recycling, Energie sparen und die Stromrechnung sind bei einer Dürre wichtig. | Recycling, energie besparen en de elektriciteitsrekening zijn belangrijk bij droogte. | Återvinning, att spara energi och elräkningen spelar roll vid torka.
+The plumber repaired the leak, and now the heating works again. | السباك صلّح التسريب، والتدفئة رجعت تشتغل. | Der Klempner hat das Leck repariert, und jetzt funktioniert die Heizung wieder. | De loodgieter repareerde de lekkage en nu werkt de verwarming weer. | Rörmokaren reparerade läckan och nu fungerar värmen igen.
+The landlord raised the rent, so the tenant wants to move house. | صاحب البيت غلّى الإيجار، فالمستأجر عايز ينقل سكنه. | Der Vermieter hat die Miete erhöht, deshalb will der Mieter umziehen. | De verhuurder verhoogde de huur, dus de huurder wil verhuizen. | Hyresvärden höjde hyran så hyresgästen vill flytta.
+The furniture, the shelf, the curtain and the carpet are new. | الأثاث والرف والستارة والسجادة جداد. | Die Möbel, das Regal, der Vorhang und der Teppich sind neu. | Het meubilair, de plank, het gordijn en het tapijt zijn nieuw. | Möblerna, hyllan, gardinen och mattan är nya.
+My neighbour lives in a quiet district in the suburb near the crossroads. | جاري ساكن في حي هادي في الضاحية جنب التقاطع. | Mein Nachbar wohnt in einem ruhigen Stadtteil im Vorort nahe der Kreuzung. | Mijn buur woont in een rustige wijk in de buitenwijk bij de kruising. | Min granne bor i en lugn stadsdel i förorten nära korsningen.
+At rush hour there was a detour, so I waited at the traffic light on the pavement. | وقت الزحمة كان في تحويلة، فاستنيت عند إشارة المرور على الرصيف. | Zur Hauptverkehrszeit gab es eine Umleitung, deshalb habe ich an der Ampel auf dem Bürgersteig gewartet. | In de spits was er een omleiding, dus ik wachtte bij het verkeerslicht op het trottoir. | Under rusningstiden var det en omledning så jag väntade vid trafikljuset på trottoaren.
+The train delay was long, so I checked the timetable and asked for compensation. | تأخير القطر كان طويل، فشفت جدول المواعيد وطلبت تعويض. | Die Verspätung war lang, deshalb habe ich den Fahrplan geprüft und eine Entschädigung verlangt. | De vertraging was lang, dus ik bekeek de dienstregeling en vroeg compensatie. | Förseningen var lång så jag kollade tidtabellen och bad om ersättning.
 """,
         "grammar": {
             "de": G(("Dates, ordinal numbers, als vs. wenn", "التواريخ والأعداد الترتيبية، als ولا wenn"),

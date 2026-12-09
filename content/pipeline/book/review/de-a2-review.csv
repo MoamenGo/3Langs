@@ -8,17 +8,14 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 1,birth,noun,die,Geburt,Geburten,الميلاد,birth,de geboorte,en födsel,die Geburt
 1,teenager,noun,der,Jugendliche,Jugendlichen,مراهق,teenager,de tiener,en tonåring,der Jugendliche
 1,adult,noun,der,Erwachsene,Erwachsenen,بالغ,adult,de volwassene,en vuxen,der Erwachsene
-1,pension,noun,die,Rente,Renten,المعاش,"pension, retirement",het pensioen,en pension,die Rente
 1,kindergarten,noun,der,Kindergarten,Kindergärten,الحضانة,kindergarten,de kleuterschool,en förskola,der Kindergarten
 1,diploma,noun,das,Zeugnis,Zeugnisse,شهادة,"diploma, certificate",het diploma,ett diplom,das Zeugnis
 1,scholarship,noun,das,Stipendium,Stipendien,منحة دراسية,scholarship,de beurs,ett stipendium,das Stipendium
 1,professor,noun,der,Professor,Professoren,أستاذ جامعي,professor,de professor,en professor,der Professor
 1,challenge,noun,die,Herausforderung,Herausforderungen,التحدي,challenge,de uitdaging,en utmaning,die Herausforderung
 1,shift,noun,die,Schicht,Schichten,وردية,work shift,de dienst,ett skift,die Schicht
-1,engagement,noun,die,Verlobung,Verlobungen,الخطوبة,engagement (to marry),de verloving,en förlovning,die Verlobung
 1,divorce,noun,die,Scheidung,Scheidungen,الطلاق,divorce,de scheiding,en skilsmässa,die Scheidung
 1,relative,noun,der,Verwandte,Verwandten,قريب,relative,het familielid,en släkting,der Verwandte
-1,funeral,noun,das,Begräbnis,Begräbnisse,الجنازة,funeral,de begrafenis,en begravning,das Begräbnis
 1,pregnant,adjective,,schwanger,,حامل,pregnant,zwanger,gravid,schwanger
 1,raise_children,verb,,erziehen,,يربي,to raise (children),opvoeden,uppfostra,erziehen
 1,memory,noun,die,Erinnerung,Erinnerungen,ذكرى,memory,de herinnering,ett minne,die Erinnerung
@@ -28,18 +25,14 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 1,hope,verb,,hoffen,,يأمل,to hope,hopen,hoppas,hoffen
 1,regret,verb,,bereuen,,يندم,to regret,betreuren,ångra,bereuen
 1,ancestor,noun,der,Vorfahre,Vorfahren,الجد,ancestor,de voorouder,en förfader,der Vorfahre
-1,signature,noun,die,Unterschrift,Unterschriften,التوقيع,signature,de handtekening,en underskrift,die Unterschrift
 1,savings,noun,die,Ersparnis,Ersparnisse,المدخرات,savings,het spaargeld,en besparing,die Ersparnis
 1,loan,noun,der,Kredit,Kredite,قرض,loan,de lening,ett lån,der Kredit
 1,income,noun,das,Einkommen,Einkommen,الدخل,income,het inkomen,en inkomst,das Einkommen
 1,diary,noun,das,Tagebuch,Tagebücher,يوميات,diary,het dagboek,en dagbok,das Tagebuch
-1,photo_album,noun,das,Fotoalbum,Fotoalben,ألبوم صور,photo album,het fotoalbum,ett fotoalbum,das Fotoalbum
-1,witness,noun,der,Zeuge,Zeugen,شاهد,witness,de getuige,ett vittne,der Zeuge
 1,milestone,noun,der,Meilenstein,Meilensteine,محطة مهمة,milestone,de mijlpaal,en milstolpe,der Meilenstein
 1,turning_point,noun,der,Wendepunkt,Wendepunkte,نقطة تحول,turning point,het keerpunt,en vändpunkt,der Wendepunkt
 1,origin,noun,die,Herkunft,,الأصل,origin,de afkomst,en härkomst,die Herkunft
 1,inherit,verb,,erben,,يورث,to inherit,erven,ärva,erben
-1,inheritance,noun,das,Erbe,,الميراث,inheritance,de erfenis,ett arv,das Erbe
 1,will_testament,noun,das,Testament,Testamente,الوصية,will (testament),het testament,ett testamente,das Testament
 1,widow,noun,die,Witwe,Witwen,أرملة,widow,de weduwe,en änka,die Witwe
 1,twins,noun,die,Zwillinge,,توأم,twins,de tweeling,en tvilling,die Zwillinge
@@ -64,7 +57,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 2,friendship,noun,die,Freundschaft,Freundschaften,صداقة,friendship,de vriendschap,en vänskap,die Freundschaft
 2,best_friend,noun,der,beste Freund,besten Freunde,أعز صاحب,best friend,de beste vriend,en bästa vän,der beste Freund
 2,acquaintance,noun,der,Bekannte,Bekannten,معرفة,acquaintance,de kennis,en bekant,der Bekannte
-2,host,noun,der,Gastgeber,Gastgeber,المضيف,host,de gastheer,en värd,der Gastgeber
 2,couple,noun,das,Paar,Paare,اتنين مع بعض,couple,het stel,ett par,das Paar
 2,partner,noun,der,Partner,Partner,شريك,partner,de partner,en partner,der Partner
 2,husband,noun,der,Ehemann,Ehemänner,جوز,husband,de echtgenoot,en make,der Ehemann
@@ -81,12 +73,9 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 2,contact,noun,der,Kontakt,Kontakte,تواصل,contact,het contact,en kontakt,der Kontakt
 2,date_n,noun,die,Verabredung,Verabredungen,موعد,date (romantic),het afspraakje,en dejt,die Verabredung
 2,quarrel,noun,der,Streit,Streite,خناقة,quarrel,de ruzie,ett gräl,der Streit
-2,advice,noun,der,Rat,Ratschläge,نصيحة,advice,het advies,ett råd,der Rat
-2,disagree,verb,,widersprechen,,يختلف,to disagree,het oneens zijn,inte hålla med,widersprechen
 2,support,verb,,unterstützen,,يدعم,to support,steunen,stötta,unterstützen
 2,borrow,verb,,leihen,,يستلف,to borrow,lenen,låna,leihen
 2,lend,verb,,verleihen,,يسلف,to lend,uitlenen,låna ut,verleihen
-2,surprise,noun,die,Überraschung,Überraschungen,مفاجأة,surprise,de verrassing,en överraskning,die Überraschung
 2,meet_up,verb,,sich treffen,,يتجمعوا,to meet up,afspreken,träffas,sich treffen
 3,clothes,noun,die,Kleidung,,هدوم,clothes,de kleding,kläder,die Kleidung
 3,shoe,noun,der,Schuh,Schuhe,جزمة,shoe,de schoen,en sko,der Schuh
@@ -131,7 +120,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 3,leather,noun,das,Leder,,جلد,leather,het leer,läder,das Leder
 3,second_hand,adjective,,gebraucht,,مستعمل,second-hand,tweedehands,begagnad,gebraucht
 3,sale,noun,der,Schlussverkauf,Schlussverkäufe,تخفيضات,sale,de uitverkoop,en rea,der Schlussverkauf
-3,refund,noun,die,Rückerstattung,Rückerstattungen,استرجاع فلوس,refund,de terugbetaling,en återbetalning,die Rückerstattung
 3,shop_assistant,noun,der,Verkäufer,Verkäufer,البياع,shop assistant,de verkoper,en expedit,der Verkäufer
 3,mirror,noun,der,Spiegel,Spiegel,مراية,mirror,de spiegel,en spegel,der Spiegel
 3,haircut,noun,der,Haarschnitt,Haarschnitte,قصة شعر,haircut,het kapsel,en frisyr,der Haarschnitt
@@ -144,7 +132,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 4,put_lay,verb,,legen,,يحط (نايم),to put (lying),leggen,lägga,legen
 4,hang,verb,,hängen,,يعلّق,to hang,hangen,hänga,hängen
 4,neighbourhood,noun,die,Gegend,Gegenden,حي، منطقة,neighbourhood,de buurt,ett område,die Gegend
-4,tenant,noun,der,Mieter,Mieter,المستأجر,tenant,de huurder,en hyresgäst,der Mieter
 4,lease,noun,der,Mietvertrag,Mietverträge,عقد الإيجار,"lease, tenancy agreement",het huurcontract,ett hyreskontrakt,der Mietvertrag
 4,deposit,noun,die,Kaution,Kautionen,تأمين,deposit,de borg,en deposition,die Kaution
 4,utilities,noun,die,Nebenkosten,,فواتير المرافق,utilities,de energiekosten,el,die Nebenkosten
@@ -163,10 +150,8 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 4,hedge,noun,die,Hecke,Hecken,سور شجر,hedge,de heg,en häck,die Hecke
 4,lawn,noun,der,Rasen,,نجيلة,lawn,het gazon,en gräsmatta,der Rasen
 4,repair,verb,,reparieren,,يصلّح,to repair,repareren,reparera,reparieren
-4,plumber,noun,der,Klempner,Klempner,سباك,plumber,de loodgieter,en rörmokare,der Klempner
 4,electrician,noun,der,Elektriker,Elektriker,كهربائي,electrician,de elektricien,en elektriker,der Elektriker
 4,handyman,noun,der,Handwerker,Handwerker,صنايعي,handyman,de klusjesman,en hantverkare,der Handwerker
-4,leak,noun,das,Leck,Lecks,تسريب,leak,de lekkage,ett läckage,das Leck
 4,mould,noun,der,Schimmel,,عفن,mould,de schimmel,mögel,der Schimmel
 4,damp,adjective,,feucht,,رطب,damp,vochtig,fuktig,feucht
 4,wallpaper,noun,die,Tapete,Tapeten,ورق حيطة,wallpaper,het behang,en tapet,die Tapete
@@ -174,7 +159,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 4,delivery,noun,die,Lieferung,Lieferungen,توصيل,delivery,de bezorging,en leverans,die Lieferung
 4,assemble,verb,,aufbauen,,يركّب,to assemble,in elkaar zetten,montera,aufbauen
 4,bin,noun,der,Mülleimer,Mülleimer,زبالة (سلة),bin,de vuilnisbak,en soptunna,der Mülleimer
-4,recycling,noun,das,Recycling,,إعادة تدوير,recycling,het recyclen,återvinning,das Recycling
 4,sign_v,verb,,unterschreiben,,يوقّع,to sign,ondertekenen,skriva under,unterschreiben
 4,quiet_area,noun,die,ruhige Gegend,,منطقة هادية,quiet area,de rustige buurt,ett lugnt område,die ruhige Gegend
 4,noisy_street,noun,die,laute Straße,,شارع فيه دوشة,noisy street,de lawaaiige straat,en bullrig gata,die laute Straße
@@ -184,32 +168,23 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 5,that_conj,conjunction,,dass,,إن,that,dat,att,dass
 5,wage,noun,der,Lohn,Löhne,أجر بالساعة,hourly wage,het uurloon,en timlön,der Lohn
 5,bonus,noun,der,Bonus,Boni,بونص,bonus,de bonus,en bonus,der Bonus
-5,temporary,adjective,,befristet,,مؤقت,temporary,tijdelijk,tillfällig,befristet
 5,permanent,adjective,,unbefristet,,دائم,permanent,vast,fast,unbefristet
 5,probation,noun,die,Probezeit,Probezeiten,فترة تجربة,probation period,de proeftijd,en provanställning,die Probezeit
-5,unemployment,noun,die,Arbeitslosigkeit,,بطالة,unemployment,de werkloosheid,arbetslöshet,die Arbeitslosigkeit
 5,union,noun,die,Gewerkschaft,Gewerkschaften,نقابة,trade union,de vakbond,ett fackförbund,die Gewerkschaft
 5,presentation,noun,der,Vortrag,Vorträge,عرض تقديمي,presentation,de presentatie,en presentation,der Vortrag
-5,printer,noun,der,Drucker,Drucker,طابعة,printer,de printer,en skrivare,der Drucker
 5,stationery,noun,die,Schreibwaren,,أدوات مكتبية,stationery,de kantoorartikelen,kontorsmaterial,die Schreibwaren
 5,factory,noun,die,Fabrik,Fabriken,مصنع,factory,de fabriek,en fabrik,die Fabrik
 5,warehouse,noun,das,Lager,Lager,مخزن بضائع,warehouse,het magazijn,ett lager,das Lager
-5,nurse,noun,die,Krankenschwester,Krankenschwestern,ممرضة,nurse,de verpleegkundige,en sjuksköterska,die Krankenschwester
 5,engineer,noun,der,Ingenieur,Ingenieure,مهندس,engineer,de ingenieur,en ingenjör,der Ingenieur
-5,lawyer,noun,der,Anwalt,Anwälte,محامي,lawyer,de advocaat,en advokat,der Anwalt
 5,accountant,noun,der,Buchhalter,Buchhalter,محاسب,accountant,de accountant,en revisor,der Buchhalter
 5,chef,noun,der,Koch,Köche,شيف,chef,de kok,en kock,der Koch
 5,mechanic,noun,der,Mechaniker,Mechaniker,ميكانيكي,mechanic,de monteur,en mekaniker,der Mechaniker
 5,farmer,noun,der,Bauer,Bauern,فلاح,farmer,de boer,en bonde,der Bauer
 5,raise,noun,die,Gehaltserhöhung,Gehaltserhöhungen,زيادة,pay rise,de loonsverhoging,en löneförhöjning,die Gehaltserhöhung
-5,promotion,noun,die,Beförderung,Beförderungen,ترقية,promotion,de promotie,en befordran,die Beförderung
-5,career,noun,die,Karriere,Karrieren,مسار مهني,career,de carrière,en karriär,die Karriere
 5,skills,noun,die,Fähigkeiten,,مهارات,skills,de vaardigheden,färdigheter,die Fähigkeiten
-5,certificate,noun,das,Zertifikat,Zertifikate,شهادة معتمدة,certificate,het certificaat,ett certifikat,das Zertifikat
-5,internship,noun,das,Praktikum,Praktika,تدريب عملي,internship,de stage,en praktik,das Praktikum
+5,certificate,noun,das,Zertifikat,Zertifikate,شهادة معتمدة,certificate,de verklaring,intyget,die Bescheinigung
 5,volunteer,verb,,sich ehrenamtlich engagieren,,يتطوع,to volunteer,vrijwilligerswerk doen,volontärarbeta,sich ehrenamtlich engagieren
 5,teamwork,noun,die,Teamarbeit,,عمل جماعي,teamwork,het teamwork,teamwork,die Teamarbeit
-5,responsibility,noun,die,Verantwortung,Verantwortungen,مسؤولية,responsibility,de verantwoordelijkheid,ett ansvar,die Verantwortung
 5,pressure,noun,der,Druck,,ضغط,pressure,de druk,press,der Druck
 5,remote_work,noun,die,Heimarbeit,,شغل من البيت,remote work,het thuiswerken,distansarbete,die Heimarbeit
 5,commute,verb,,pendeln,,يروح وييجي للشغل,to commute,pendelen,pendla,pendeln
@@ -219,10 +194,7 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 6,smartphone,noun,das,Smartphone,Smartphones,موبايل,smartphone,de smartphone,en smartphone,das Smartphone
 6,laptop,noun,der,Laptop,Laptops,لابتوب,laptop,de laptop,en laptop,der Laptop
 6,keyboard,noun,die,Tastatur,Tastaturen,كيبورد,keyboard,het toetsenbord,ett tangentbord,die Tastatur
-6,charger,noun,das,Ladegerät,Ladegeräte,شاحن,charger,de oplader,en laddare,das Ladegerät
-6,battery,noun,der,Akku,Akkus,بطارية,battery,de batterij,ett batteri,der Akku
 6,wifi,noun,das,WLAN,,واي فاي,wifi,de wifi,wifi,das WLAN
-6,account,noun,das,Konto,Konten,حساب,account,het account,ett konto,das Konto
 6,app,noun,die,App,Apps,تطبيق,app,de app,en app,die App
 6,upload,verb,,hochladen,,يرفع,to upload,uploaden,ladda upp,hochladen
 6,install,verb,,installieren,,يثبّت,to install,installeren,installera,installieren
@@ -230,7 +202,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 6,save,verb,,speichern,,يحفظ,to save (a file),opslaan,spara,speichern
 6,delete,verb,,löschen,,يمسح,to delete,verwijderen,radera,löschen
 6,file,noun,die,Datei,Dateien,ملف,file,het bestand,en fil,die Datei
-6,folder,noun,der,Ordner,Ordner,فولدر,folder,de map,en mapp,der Ordner
 6,cloud,noun,die,Cloud,,تخزين سحابي,cloud storage,de cloud,molnet,die Cloud
 6,backup,noun,die,Sicherung,Sicherungen,نسخة احتياطية,backup,de back-up,en säkerhetskopia,die Sicherung
 6,virus,noun,der,Virus,Viren,فيروس,virus,het virus,ett virus,der Virus
@@ -246,9 +217,6 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 6,series,noun,die,Serie,Serien,مسلسل,series,de serie,en serie,die Serie
 6,episode,noun,die,Folge,Folgen,حلقة,episode,de aflevering,ett avsnitt,die Folge
 6,documentary,noun,die,Dokumentation,Dokumentationen,فيلم وثائقي,documentary,de documentaire,en dokumentär,die Dokumentation
-6,headline,noun,die,Schlagzeile,Schlagzeilen,عنوان الخبر,headline,de kop,en rubrik,die Schlagzeile
-6,advertisement,noun,die,Werbung,Werbungen,إعلان,advertisement,de advertentie,en annons,die Werbung
-6,subscription,noun,das,Abo,Abos,اشتراك,subscription,het abonnement,en prenumeration,das Abo
 6,channel,noun,der,Kanal,Kanäle,قناة,channel,het kanaal,en kanal,der Kanal
 6,podcast,noun,der,Podcast,Podcasts,بودكاست,podcast,de podcast,en podd,der Podcast
 6,headphones,noun,die,Kopfhörer,,هيدفون,headphones,de koptelefoon,hörlurar,die Kopfhörer
@@ -266,9 +234,7 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 7,health,noun,die,Gesundheit,,صحة,health,de gezondheid,hälsa,die Gesundheit
 7,healthy,adjective,,gesund,,صحي,healthy,gezond,hälsosam,gesund
 7,illness,noun,die,Krankheit,Krankheiten,مرض,illness,de ziekte,en sjukdom,die Krankheit
-7,symptom,noun,das,Symptom,Symptome,عَرَض,symptom,het symptoom,ett symptom,das Symptom
 7,clinic,noun,die,Praxis,Praxen,عيادة,clinic,de praktijk,en vårdcentral,die Praxis
-7,ambulance,noun,der,Krankenwagen,Krankenwagen,إسعاف,ambulance,de ambulance,en ambulans,der Krankenwagen
 7,operation,noun,die,Operation,Operationen,عملية,operation,de operatie,en operation,die Operation
 7,blood_test,noun,die,Blutuntersuchung,Blutuntersuchungen,تحليل دم,blood test,het bloedonderzoek,ett blodprov,die Blutuntersuchung
 7,x_ray,noun,das,Röntgenbild,Röntgenbilder,أشعة,x-ray,de röntgenfoto,en röntgenbild,das Röntgenbild
@@ -283,24 +249,277 @@ unit,concept,pos,article,lemma,plural,ar,en,nl,sv,de
 7,yoga,noun,das,Yoga,,يوجا,yoga,de yoga,yoga,das Yoga
 7,lose_weight,verb,,abnehmen,,يخس,to lose weight,afvallen,gå ner i vikt,abnehmen
 7,fit_adj,adjective,,fit,,ليّق,fit,fit,i form,fit
-7,injury,noun,die,Verletzung,Verletzungen,إصابة,injury,de blessure,en skada,die Verletzung
 7,bandage,noun,der,Verband,Verbände,رباط,bandage,het verband,ett bandage,der Verband
 7,recover,verb,,sich erholen,,يتعافى,to recover,herstellen,återhämta sig,sich erholen
 7,prevention,noun,die,Vorbeugung,,وقاية,prevention,de preventie,förebyggande,die Vorbeugung
 7,mental_health,noun,die,psychische Gesundheit,,صحة نفسية,mental health,de geestelijke gezondheid,psykisk hälsa,die psychische Gesundheit
-7,relax,verb,,sich entspannen,,يسترخى,to relax,ontspannen,koppla av,sich entspannen
 7,quit_smoking,verb,,mit dem Rauchen aufhören,,يبطل سجاير,to quit smoking,stoppen met roken,sluta röka,mit dem Rauchen aufhören
 7,alcohol,noun,der,Alkohol,,كحول,alcohol,de alcohol,alkohol,der Alkohol
 7,sleep_well,verb,,gut schlafen,,ينام كويس,to sleep well,goed slapen,sova gott,gut schlafen
 7,check_up,noun,die,Vorsorgeuntersuchung,Vorsorgeuntersuchungen,كشف دوري,check-up,de controle,en hälsokontroll,die Vorsorgeuntersuchung
-8,during,preposition,,während,,خلال,during,tijdens,under,während
+8,confirmation,noun,die,Buchungsbestätigung,Buchungsbestätigungen,تأكيد الحجز,booking confirmation,de boekingsbevestiging,en bokningsbekräftelse,die Buchungsbestätigung
+8,reserve_v,verb,,reservieren,,يحجز مسبقًا,to reserve,reserveren,reservera,reservieren
+8,ticket_n,noun,der,Fahrschein,Fahrscheine,تذكرة,ticket,het kaartje,en biljett,der Fahrschein
+8,outbound,noun,die,Hinfahrt,Hinfahrten,رحلة الذهاب,outward journey,de heenreis,en ditresa,die Hinfahrt
+8,station_hall,noun,die,Bahnhofshalle,Bahnhofshallen,صالة المحطة,station hall,de stationshal,en stationshall,die Bahnhofshalle
+8,landing,noun,die,Landung,Landungen,هبوط,landing,de landing,en landning,die Landung
+8,waiting_time,noun,die,Wartezeit,Wartezeiten,وقت الانتظار,waiting time,de wachttijd,en väntetid,die Wartezeit
+8,rebooking,noun,die,Umbuchung,Umbuchungen,تغيير الحجز,rebooking,de omboeking,en ombokning,die Umbuchung
+8,ticket_counter,noun,der,Fahrkartenschalter,Fahrkartenschalter,شباك التذاكر,ticket counter,het loket,en biljettlucka,der Fahrkartenschalter
+8,hand_luggage,noun,das,Handgepäck,,شنطة اليد,hand luggage,de handbagage,handbagage,das Handgepäck
+8,backpack,noun,der,Rucksack,Rucksäcke,شنطة ظهر,backpack,de rugzak,en ryggsäck,der Rucksack
+8,customs_check,noun,die,Zollkontrolle,Zollkontrollen,تفتيش جمركي,customs check,de douanecontrole,en tullkontroll,die Zollkontrolle
+8,souvenir,noun,das,Souvenir,Souvenirs,تذكار,souvenir,het souvenir,en souvenir,das Souvenir
+8,travel_catalogue,noun,der,Reisekatalog,Reisekataloge,كتالوج رحلات,travel catalogue,de reisgids,en resekatalog,der Reisekatalog
+8,directions,noun,die,Wegbeschreibung,Wegbeschreibungen,وصف الطريق,directions,de routebeschrijving,en vägbeskrivning,die Wegbeschreibung
+8,round_trip_n,noun,die,Rundfahrt,Rundfahrten,جولة بالباص,round trip,de rondrit,en rundtur,die Rundfahrt
+8,tourist,noun,der,Tourist,Touristen,سائح,tourist,de toerist,en turist,der Tourist
+8,hostel,noun,die,Jugendherberge,Jugendherbergen,هوستل,hostel,de jeugdherberg,ett vandrarhem,die Jugendherberge
+8,campsite,noun,der,Campingplatz,Campingplätze,مكان تخييم,campsite,de camping,en campingplats,der Campingplatz
+8,tent,noun,das,Zelt,Zelte,خيمة,tent,de tent,ett tält,das Zelt
+8,coastal_town,noun,der,Küstenort,Küstenorte,بلدة على البحر,coastal town,de kustplaats,en kuststad,der Küstenort
+8,promenade,noun,die,Strandpromenade,Strandpromenaden,كورنيش,promenade,de boulevard,en strandpromenad,die Strandpromenade
+8,mountain_railway,noun,die,Bergbahn,Bergbahnen,قطار جبلي,mountain railway,de bergspoorlijn,en bergbana,die Bergbahn
+8,mountain_lake,noun,der,Bergsee,Bergseen,بحيرة جبلية,mountain lake,het bergmeer,en bergssjö,der Bergsee
+8,holiday_island,noun,die,Ferieninsel,Ferieninseln,جزيرة سياحية,holiday island,het vakantie-eiland,en semesterö,die Ferieninsel
+8,trip_abroad,noun,die,Auslandsreise,Auslandsreisen,رحلة للخارج,trip abroad,de buitenlandse reis,en utlandsresa,die Auslandsreise
+8,destination,noun,das,Reiseziel,Reiseziele,الوجهة,destination,de bestemming,en destination,das Reiseziel
+8,route,noun,die,Strecke,Strecken,الطريق,route,de route,en rutt,die Strecke
+8,ferry,noun,die,Fähre,Fähren,معدية,ferry,de veerboot,en färja,die Fähre
+8,cruise,noun,die,Kreuzfahrt,Kreuzfahrten,رحلة بحرية,cruise,de cruise,en kryssning,die Kreuzfahrt
+8,row_of_seats,noun,die,Sitzreihe,Sitzreihen,صف كراسي,row of seats,de stoelrij,en sätesrad,die Sitzreihe
+8,check_in,verb,,einchecken,,يعمل شيك إن,to check in,inchecken,checka in,einchecken
+8,security_check,noun,die,Sicherheitskontrolle,Sicherheitskontrollen,إجراءات أمنية,security check,de veiligheidscontrole,en säkerhetskontroll,die Sicherheitskontrolle
+8,gate,noun,das,Gate,Gates,بوابة,gate,de gate,en gate,das Gate
+8,aisle_seat,noun,der,Gangplatz,Gangplätze,كرسي على الممر,aisle seat,de gangplaats,en gångplats,der Gangplatz
+8,window_seat,noun,der,Fensterplatz,Fensterplätze,كرسي جنب الشباك,window seat,de raamplaats,en fönsterplats,der Fensterplatz
+8,travel_insurance,noun,die,Reiseversicherung,Reiseversicherungen,تأمين سفر,travel insurance,de reisverzekering,en reseförsäkring,die Reiseversicherung
+8,currency_exchange,noun,die,Wechselstube,Wechselstuben,صرافة,currency exchange,het wisselkantoor,en växlingskontor,die Wechselstube
+8,cash_machine,noun,der,Geldautomat,Geldautomaten,ماكينة فلوس,cash machine,de geldautomaat,en bankomat,der Geldautomat
+8,postcard,noun,die,Postkarte,Postkarten,كارت بوستال,postcard,de ansichtkaart,ett vykort,die Postkarte
+8,excursion,noun,der,Ausflug,Ausflüge,رحلة يوم,day trip,het uitstapje,en utflykt,der Ausflug
+8,crowded,adjective,,überfüllt,,زحمة,crowded,druk,trångt,überfüllt
+8,sunburn,noun,der,Sonnenbrand,,ضربة شمس,sunburn,de zonnebrand,solbränna,der Sonnenbrand
+8,sunscreen,noun,die,Sonnencreme,Sonnencremes,كريم شمس,sunscreen,de zonnebrandcrème,solkräm,die Sonnencreme
+8,swimsuit,noun,der,Badeanzug,Badeanzüge,مايوه,swimsuit,het badpak,en baddräkt,der Badeanzug
+8,bathrobe,noun,der,Bademantel,Bademäntel,روب حمام,bathrobe,de badjas,en badrock,der Bademantel
+8,itinerary,noun,das,Reiseprogramm,Reiseprogramme,برنامج الرحلة,itinerary,het reisprogramma,ett reseprogram,das Reiseprogramm
+8,tourist_office,noun,die,Touristeninformation,Touristeninformationen,مكتب سياحة,tourist office,de toeristeninfo,en turistbyrå,die Touristeninformation
+8,missing_luggage,noun,das,verlorene Gepäck,,شنطة ضايعة,missing luggage,de vermiste bagage,försvunnet bagage,das verlorene Gepäck
+8,miss_flight,verb,,den Flug verpassen,,يفوتك الطيارة,to miss a flight,het vliegtuig missen,missa flyget,den Flug verpassen
 9,cut,verb,,schneiden,,يقطّع,to cut,snijden,skära,schneiden
 9,something,pronoun,,etwas,,حاجة,something,iets,något,etwas
+9,daily_special,noun,das,Tagesgericht,Tagesgerichte,الطبق اليومي,daily special,het dagmenu,dagens rätt,das Tagesgericht
+9,side_dish,noun,die,Beilage,Beilagen,طبق جانبي,side dish,het bijgerecht,tillbehöret,die Beilage
+9,main_course,noun,das,Hauptgericht,Hauptgerichte,الطبق الرئيسي,main course,het hoofdgerecht,huvudrätten,das Hauptgericht
+9,starter_dish,noun,die,Vorspeise,Vorspeisen,مقبلات,starter,het voorgerecht,förrätten,die Vorspeise
+9,dessert,noun,die,Nachspeise,Nachspeisen,حلو,dessert,het nagerecht,efterrätten,die Nachspeise
+9,ingredient,noun,die,Zutat,Zutaten,مكوّن,ingredient,het ingrediënt,ingrediensen,die Zutat
+9,spice,noun,das,Gewürz,Gewürze,توابل,spice,het specerij,kryddan,das Gewürz
+9,flour,noun,das,Mehl,,دقيق,flour,de bloem,mjölet,das Mehl
+9,dough,noun,der,Teig,Teige,عجين,dough,het deeg,degen,der Teig
+9,cooking_pot,noun,der,Kochtopf,Kochtöpfe,حلة,pot,de kookpot,grytan,der Kochtopf
+9,frying_pan,noun,die,Pfanne,Pfannen,طاسة,pan,de koekenpan,stekpannan,die Pfanne
+9,sour,adjective,,sauer,,حامض,sour,zuur,sur,sauer
+9,bitter,adjective,,bitter,,مُر,bitter,bitter,besk,bitter
+9,ripe,adjective,,reif,,مستوي,ripe,rijp,mogen,reif
+9,raw,adjective,,roh,,نيء,raw,rauw,rå,roh
+9,roast,noun,der,Braten,Braten,مشوي,roast,het braadstuk,steken,der Braten
+9,stew,noun,der,Eintopf,Eintöpfe,يخنة,stew,de eenpansmaaltijd,långkoket,der Eintopf
+9,grill,verb,,grillen,,يشوي على الفحم,to grill,grillen,grilla,grillen
+9,market_stall,noun,der,Marktstand,Marktstände,كشك سوق,market stall,de marktkraam,marknadsståndet,der Marktstand
+9,grocery_shop,noun,der,Lebensmittelladen,Lebensmittelläden,بقال,grocery shop,de levensmiddelenwinkel,livsmedelsbutiken,der Lebensmittelladen
+9,kilo_price,noun,der,Kilopreis,Kilopreise,سعر الكيلو,price per kilo,de kiloprijs,kilopriset,der Kilopreis
+9,leftovers,noun,die,Reste,,بواقي,leftovers,de restjes,resterna,die Reste
+9,tip_money,noun,das,Trinkgeld,Trinkgelder,بقشيش,tip,de fooi,dricksen,das Trinkgeld
+9,feast_meal,noun,das,Festessen,Festessen,وليمة,celebration meal,het feestmaal,festmåltiden,das Festessen
+9,hospitality,noun,die,Gastfreundschaft,,كرم الضيافة,hospitality,de gastvrijheid,gästfriheten,die Gastfreundschaft
+9,custom,noun,der,Brauch,Bräuche,عادة,custom,het gebruik,seden,der Brauch
+9,fasting,noun,das,Fasten,,صيام,fasting,het vasten,fastan,das Fasten
+9,wrapping_paper,noun,das,Geschenkpapier,,ورق هدايا,wrapping paper,het cadeaupapier,presentpapperet,das Geschenkpapier
+9,candle,noun,die,Kerze,Kerzen,شمعة,candle,de kaars,ljuset,die Kerze
+9,pastry,noun,das,Gebäck,,معجنات,pastry,het gebak,bakverket,das Gebäck
+9,olive_oil,noun,das,Olivenöl,,زيت زيتون,olive oil,de olijfolie,olivoljan,das Olivenöl
+9,garlic,noun,der,Knoblauch,,توم,garlic,de knoflook,vitlöken,der Knoblauch
+9,spring_onion,noun,die,Frühlingszwiebel,Frühlingszwiebeln,بصل أخضر,spring onion,de lente-ui,salladslöken,die Frühlingszwiebel
+9,chickpeas,noun,die,Kichererbsen,,حمص,chickpeas,de kikkererwten,kikärterna,die Kichererbsen
+9,lentils,noun,die,Linsen,,عدس,lentils,de linzen,linserna,die Linsen
+9,vegetable_dish,noun,das,Gemüsegericht,Gemüsegerichte,طبق خضار,vegetable dish,het groentegerecht,grönsaksrätten,das Gemüsegericht
+9,stuffed,adjective,,gefüllt,,محشي,stuffed,gevuld,fylld,gefüllt
+9,grilled_meat,noun,das,Grillfleisch,,لحمة مشوية,grilled meat,het grillvlees,grillköttet,das Grillfleisch
+9,flatbread,noun,das,Fladenbrot,Fladenbrote,عيش بلدي,flatbread,het platbrood,tunnbrödet,das Fladenbrot
+9,sweet_dish,noun,die,Süßspeise,Süßspeisen,حلويات,sweet dish,het zoet gerecht,sötsaken,die Süßspeise
+9,appetite,noun,der,Appetit,,نفس للأكل,appetite,de eetlust,aptiten,der Appetit
+9,organic,adjective,,bio,,أورجانيك,organic,biologisch,ekologisk,bio
+9,home_made,adjective,,selbstgemacht,,بيتي,home-made,zelfgemaakt,hemgjord,selbstgemacht
+9,cutlery,noun,das,Besteck,,شوك وسكاكين,cutlery,het bestek,besticket,das Besteck
+9,stir,verb,,umrühren,,يقلب,to stir,roeren,röra,umrühren
+9,chop,verb,,hacken,,يقطع,to chop,hakken,hacka,hacken
+9,peel,verb,,schälen,,يقشر,to peel,schillen,skala,schälen
+9,gram,noun,das,Gramm,Gramm,جرام,gram,de gram,grammet,das Gramm
 10,form,noun,das,Formular,Formulare,استمارة,form,het formulier,en blankett,das Formular
-10,fill_in,verb,,ausfüllen,,يملا,to fill in,invullen,fylla i,ausfüllen
 10,office_authority,noun,das,Amt,Ämter,مصلحة حكومية,"public office, authority",het gemeentehuis,en myndighet,das Amt
-10,residence_permit,noun,die,Aufenthaltserlaubnis,,إقامة,residence permit,de verblijfsvergunning,ett uppehållstillstånd,die Aufenthaltserlaubnis
 10,documents,noun,das,Dokument,Dokumente,ورقة رسمية، مستند,document,het document,ett dokument,das Dokument
-11,congratulate,verb,,gratulieren,,يهنّي,to congratulate,feliciteren,gratulera,gratulieren
-11,tradition,noun,die,Tradition,Traditionen,عادة، تقليد,tradition,de traditie,en tradition,die Tradition
+10,authority_office,noun,die,Behörde,Behörden,مصلحة حكومية,public authority,de overheidsdienst,myndigheten,die Behörde
+10,application_form,noun,das,Antragsformular,Antragsformulare,استمارة طلب,application form,het aanvraagformulier,ansökningsblanketten,das Antragsformular
+10,certificate,noun,die,Bescheinigung,Bescheinigungen,شهادة,certificate,de verklaring,intyget,die Bescheinigung
+10,residence_permit,noun,die,Aufenthaltsgenehmigung,Aufenthaltsgenehmigungen,إقامة,residence permit,de verblijfsvergunning,uppehållstillståndet,die Aufenthaltsgenehmigung
+10,waiting_number,noun,die,Wartenummer,Wartenummern,رقم الانتظار,waiting number,het wachtnummer,könumer,die Wartenummer
+10,queue,noun,die,Warteschlange,Warteschlangen,طابور,queue,de wachtrij,kön,die Warteschlange
+10,waiting_room,noun,das,Wartezimmer,Wartezimmer,قاعة انتظار,waiting room,de wachtkamer,väntrummet,das Wartezimmer
+10,fee,noun,die,Gebühr,Gebühren,رسوم,fee,de administratiekosten,avgiften,die Gebühr
+10,extension,noun,die,Verlängerung,Verlängerungen,تمديد,extension,de verlenging,förlängningen,die Verlängerung
+10,rejection,noun,die,Ablehnung,Ablehnungen,رفض,rejection,de afwijzing,avslaget,die Ablehnung
+10,decision_letter,noun,der,Bescheid,Bescheide,قرار رسمي,official decision,de beschikking,beslutet,der Bescheid
+10,objection,noun,der,Widerspruch,Widersprüche,اعتراض,objection,het bezwaar,överklagandet,der Widerspruch
+10,penalty_fine,noun,das,Bußgeld,Bußgelder,غرامة,fine,de boete,böterna,das Bußgeld
+10,police_station,noun,die,Polizeiwache,Polizeiwachen,قسم شرطة,police station,het politiebureau,polisstationen,die Polizeiwache
+10,official_n,noun,der,Beamte,Beamten,موظف حكومي,official,de ambtenaar,tjänstemannen,der Beamte
+10,report_crime,verb,,anzeigen,,يبلّغ عن جريمة,to report a crime,aangeven,anmäla,anzeigen
+10,theft,noun,der,Diebstahl,Diebstähle,سرقة,theft,de diefstal,stölden,der Diebstahl
+10,lost_property,noun,das,Fundbüro,Fundbüros,مكتب المفقودات,lost property office,de balie gevonden voorwerpen,hittegodset,das Fundbüro
+10,tax_office,noun,das,Finanzamt,Finanzämter,مصلحة الضرائب,tax office,de belastingdienst,skatteverket,das Finanzamt
+10,tax_return,noun,die,Steuererklärung,Steuererklärungen,إقرار ضريبي,tax return,de belastingaangifte,deklarationen,die Steuererklärung
+10,civil_registry,noun,das,Standesamt,Standesämter,السجل المدني,civil registry,de burgerlijke stand,folkbokföringen,das Standesamt
+10,border_control,noun,die,Grenzkontrolle,Grenzkontrollen,نقطة الحدود,border control,de grenscontrole,gränskontrollen,die Grenzkontrolle
+10,customs_declaration,noun,die,Zollerklärung,Zollerklärungen,إقرار جمركي,customs declaration,de douaneaangifte,tulldeklarationen,die Zollerklärung
+10,driving_licence,noun,der,Führerschein,Führerscheine,رخصة سواقة,driving licence,het rijbewijs,körkortet,der Führerschein
+10,vehicle_papers,noun,der,Fahrzeugschein,Fahrzeugscheine,رخصة عربية,vehicle registration,het kentekenbewijs,registreringsbeviset,der Fahrzeugschein
+10,parking_ticket,noun,der,Strafzettel,Strafzettel,مخالفة انتظار,parking ticket,de parkeerbon,parkeringsboten,der Strafzettel
+10,speeding,noun,die,Geschwindigkeitsüberschreitung,Geschwindigkeitsüberschreitungen,سرعة زيادة,speeding,de snelheidsovertreding,fortkörningen,die Geschwindigkeitsüberschreitung
+10,emergency_number,noun,der,Notruf,Notrufe,رقم الطوارئ,emergency number,het alarmnummer,nödnumret,der Notruf
+10,fire_brigade,noun,die,Feuerwehr,,مطافي,fire brigade,de brandweer,brandkåren,die Feuerwehr
+10,permission,noun,die,Genehmigung,Genehmigungen,تصريح,permission,de toestemming,tillståndet,die Genehmigung
+10,ban,noun,das,Verbot,Verbote,حظر,ban,het verbod,förbudet,das Verbot
+10,regulation,noun,die,Vorschrift,Vorschriften,لائحة,regulation,het voorschrift,föreskriften,die Vorschrift
+10,small_print,noun,das,Kleingedruckte,,الشروط الصغيرة,small print,de kleine lettertjes,det finstilta,das Kleingedruckte
+10,certified_translation,noun,die,beglaubigte Übersetzung,,ترجمة معتمدة,certified translation,de beëdigde vertaling,den bestyrkta översättningen,die beglaubigte Übersetzung
+10,certify,verb,,beglaubigen,,يصادق على,to certify,legaliseren,bestyrka,beglaubigen
+10,submit,verb,,einreichen,,يقدّم,to submit,indienen,lämna in,einreichen
+10,enclose,verb,,beilegen,,يرفق,to enclose,bijvoegen,bifoga,beilegen
+10,receipt_confirmation,noun,die,Eingangsbestätigung,Eingangsbestätigungen,إيصال استلام,acknowledgement of receipt,de ontvangstbevestiging,mottagningsbeviset,die Eingangsbestätigung
+10,reminder_letter,noun,die,Mahnung,Mahnungen,خطاب تنبيه,reminder letter,de aanmaning,påminnelsen,die Mahnung
+10,overdue,adjective,,überfällig,,متأخر عن الميعاد,overdue,achterstallig,försenad,überfällig
+10,residence,noun,der,Wohnsitz,Wohnsitze,محل الإقامة,place of residence,de woonplaats,hemvisten,der Wohnsitz
+10,neighbour_dispute,noun,der,Nachbarschaftsstreit,Nachbarschaftsstreite,خلاف مع الجيران,neighbour dispute,het burenconflict,grannbråket,der Nachbarschaftsstreit
+10,appointment_slot,noun,der,Termin beim Amt,,ميعاد في المصلحة,appointment slot,de afspraak bij de instantie,tiden hos myndigheten,der Termin beim Amt
+10,form_field,noun,das,Formularfeld,Formularfelder,خانة في الاستمارة,form field,het formulierveld,formulärfältet,das Formularfeld
+10,record,noun,die,Akte,Akten,سجل,record,het dossier,akten,die Akte
+10,stamp,noun,der,Stempel,Stempel,ختم,stamp,de stempel,stämpeln,der Stempel
+10,resident,noun,der,Einwohner,Einwohner,مقيم,resident,de inwoner,invånaren,der Einwohner
+10,subsidy,noun,die,Beihilfe,Beihilfen,دعم,subsidy,de toeslag,bidraget,die Beihilfe
+10,employment_office,noun,das,Arbeitsamt,Arbeitsämter,مكتب العمل,employment office,het arbeidsbureau,arbetsförmedlingen,das Arbeitsamt
+10,benefit,noun,die,Sozialhilfe,,إعانة,benefit,de bijstand,socialbidraget,die Sozialhilfe
+10,family_allowance,noun,das,Kindergeld,,إعانة أطفال,child benefit,de kinderbijslag,barnbidraget,das Kindergeld
+10,application_status,noun,der,Bearbeitungsstand,,حالة الطلب,application status,de status van de aanvraag,handläggningsstatus,der Bearbeitungsstand
+10,processing_time,noun,die,Bearbeitungszeit,Bearbeitungszeiten,مدة المعالجة,processing time,de verwerkingstijd,handläggningstiden,die Bearbeitungszeit
+10,authority_letter,noun,das,Behördenschreiben,Behördenschreiben,خطاب رسمي,official letter,de overheidsbrief,myndighetsbrevet,das Behördenschreiben
+10,signed_copy,noun,die,unterzeichnete Kopie,,نسخة موقعة,signed copy,de ondertekende kopie,den signerade kopian,die unterzeichnete Kopie
+10,valid,adjective,,gültig,,ساري,valid,geldig,giltig,gültig
+10,expired,adjective,,abgelaufen,,منتهي,expired,verlopen,utgången,abgelaufen
+10,urgent,adjective,,dringend,,مستعجل,urgent,dringend,brådskande,dringend
+10,responsibility,noun,die,Zuständigkeit,Zuständigkeiten,مسؤولية,responsibility,de bevoegdheid,ansvarsområdet,die Zuständigkeit
+10,ombudsman,noun,die,Ombudsstelle,Ombudsstellen,جهة تظلم,ombudsman,de ombudsdienst,ombudsmannen,die Ombudsstelle
+10,registration_number,noun,die,Aktenzeichen,Aktenzeichen,رقم قيد,registration number,het dossiernummer,diarienumret,die Aktenzeichen
+10,opening_hours_office,noun,die,Öffnungszeiten der Behörde,,مواعيد العمل,office hours,de openingstijden van de instantie,myndighetens öppettider,die Öffnungszeiten der Behörde
+10,identity_check,noun,die,Identitätsprüfung,Identitätsprüfungen,تحقيق شخصية,identity check,de identiteitscontrole,identitetskontrollen,die Identitätsprüfung
+10,power_of_attorney,noun,die,Vollmacht,Vollmachten,توكيل,power of attorney,de volmacht,fullmakten,die Vollmacht
+10,notary,noun,der,Notar,Notare,موثق,notary,de notaris,notarien,der Notar
 11,date_day,noun,das,Datum,Daten,تاريخ,date,de datum,ett datum,das Datum
+11,bride,noun,die,Braut,Bräute,عروسة,bride,de bruid,bruden,die Braut
+11,groom,noun,der,Bräutigam,Bräutigame,عريس,groom,de bruidegom,brudgummen,der Bräutigam
+11,anniversary,noun,der,Jahrestag,Jahrestage,عيد جواز,anniversary,de huwelijksdag? de jubileumdag,årsdagen,der Jahrestag
+11,guest_list,noun,die,Gästeliste,Gästelisten,قائمة المعازيم,guest list,de gastenlijst,gästlistan,die Gästeliste
+11,invitation_card,noun,die,Einladungskarte,Einladungskarten,كارت عزومة,invitation card,de uitnodigingskaart,inbjudningskortet,die Einladungskarte
+11,ceremony,noun,die,Zeremonie,Zeremonien,حفل,ceremony,de ceremonie,ceremonin,die Zeremonie
+11,vows,noun,das,Eheversprechen,Eheversprechen,عهود الجواز,wedding vows,de huwelijksbelofte,äktenskapslöftet,das Eheversprechen
+11,honeymoon,noun,die,Flitterwochen,,شهر عسل,honeymoon,de huwelijksreis,smekmånaden,die Flitterwochen
+11,reception_party,noun,der,Empfang,Empfänge,حفل استقبال,reception,de receptie,mottagningen,der Empfang
+11,banquet,noun,das,Bankett,Bankette,مأدبة,banquet,het banket,banketten,das Bankett
+11,band_music,noun,die,Kapelle,Kapellen,فرقة موسيقى,band,de muziekband,bandet,die Kapelle
+11,decoration,noun,die,Dekoration,Dekorationen,زينة,decoration,de versiering,dekorationen,die Dekoration
+11,balloon,noun,der,Luftballon,Luftballons,بالونة,balloon,de ballon,ballongen,der Luftballon
+11,garland,noun,die,Girlande,Girlanden,زينة ورق,garland,de slinger,girlangen,die Girlande
+11,thank_you_card,noun,die,Dankeskarte,Dankeskarten,كارت شكر,thank-you card,de bedankkaart,tackkortet,die Dankeskarte
+11,toast_n,noun,der,Trinkspruch,Trinksprüche,نخب,toast,de heildronk,skålen,der Trinkspruch
+11,champagne,noun,der,Sekt,Sekte,شامبانيا,champagne,de champagne,champagnen,der Sekt
+11,confetti,noun,das,Konfetti,,قصاصات ملونة,confetti,het confetti,konfettin,das Konfetti
+11,carnival,noun,der,Karneval,,كرنفال,carnival,het carnaval,karnevalen,der Karneval
+11,costume,noun,das,Kostüm,Kostüme,زى تنكري,costume,het kostuum,kostymen,das Kostüm
+11,mask,noun,die,Maske,Masken,قناع,mask,het masker,masken,die Maske
+11,new_year,noun,das,Neujahr,,رأس السنة,new year,het nieuwe jaar,nyåret,das Neujahr
+11,new_years_eve,noun,der,Silvesterabend,Silvesterabende,ليلة رأس السنة,New Year's Eve,de oudejaarsavond,nyårsafton,der Silvesterabend
+11,countdown,noun,der,Countdown,Countdowns,عد تنازلي,countdown,het aftellen,nedräkningen,der Countdown
+11,midnight,noun,die,Mitternacht,,نص الليل,midnight,de middernacht,midnatt,die Mitternacht
+11,resolution,noun,der,Vorsatz,Vorsätze,قرار السنة الجديدة,resolution,het voornemen,nyårslöftet,der Vorsatz
+11,public_holiday,noun,der,Feiertag,Feiertage,عطلة رسمية,public holiday,de feestdag,helgdagen,der Feiertag
+11,religious,adjective,,religiös,,ديني,religious,religieus,religiös,religiös
+11,prayer,noun,das,Gebet,Gebete,صلاة,prayer,het gebed,bönen,das Gebet
+11,greeting_card,noun,die,Grußkarte,Grußkarten,كارت معايدة,greeting card,de wenskaart,gratulationskortet,die Grußkarte
+11,cheers,interj,,prost,,في صحتك,cheers,proost,skål,prost
+11,honour,verb,,ehren,,يكرم,to honour,eren,hedra,ehren
+11,memorial,noun,die,Gedenkstätte,Gedenkstätten,نصب تذكاري,memorial,het gedenkteken,minnesmärket,die Gedenkstätte
+11,condolence,noun,das,Beileid,,تعزية,condolence,de deelneming,kondoleansen,das Beileid
+11,mourning,noun,die,Trauer,,حداد,mourning,de rouw,sorgen,die Trauer
+11,remembrance,noun,das,Gedenken,,ذكرى,remembrance,de herdenking,minnet,das Gedenken
+11,national_day,noun,der,Nationalfeiertag,Nationalfeiertage,العيد القومي,national day,de nationale feestdag,nationaldagen,der Nationalfeiertag
+11,independence,noun,die,Unabhängigkeit,,استقلال,independence,de onafhankelijkheid,självständigheten,die Unabhängigkeit
+11,flag,noun,die,Flagge,Flaggen,علم,flag,de vlag,flaggan,die Flagge
+11,anthem,noun,die,Hymne,Hymnen,نشيد وطني,national anthem,het volkslied,nationalsången,die Hymne
+11,opening_ceremony,noun,die,Eröffnungsfeier,Eröffnungsfeiern,حفل افتتاح,opening ceremony,de openingsplechtigheid,öppningsceremonin,die Eröffnungsfeier
+11,silver_wedding,noun,die,Silberhochzeit,Silberhochzeiten,يوبيل فضي,silver wedding,het zilveren huwelijk,silverbröllopet,die Silberhochzeit
+11,family_gathering,noun,das,Familientreffen,Familientreffen,لمّة عيلة,family gathering,de familiebĳeenkomst? de familiereünie,familjesammankomsten,das Familientreffen
+11,reunion,noun,das,Wiedersehen,Wiedersehen,لقاء بعد غياب,reunion,de reünie,återföreningen,das Wiedersehen
+11,keepsake,noun,das,Andenken,Andenken,تذكار,keepsake,het aandenken,minnessaken,das Andenken
+11,fireworks_show,noun,das,Feuerwerk am Fest,,عرض ألعاب نارية,fireworks show,de vuurwerkshow,fyrverkerishowen,das Feuerwerk am Fest
+11,parade,noun,der,Festzug,Festzüge,استعراض,parade,de stoet,paraden,der Festzug
+11,street_festival,noun,das,Straßenfest,Straßenfeste,مهرجان في الشارع,street festival,het straatfeest,gatufesten,das Straßenfest
+11,ticket_invite,noun,die,Eintrittskarte,Eintrittskarten,تذكرة دخول,entrance ticket,het toegangsbewijs,inträdesbiljetten,die Eintrittskarte
+11,speech_short,noun,die,Ansprache,Ansprachen,كلمة قصيرة,short speech,het korte toespraakje,talet,die Ansprache
+11,applause,noun,der,Applaus,,تصفيق,applause,het applaus,applåderna,der Applaus
+11,candle_light,noun,das,Kerzenlicht,,نور شمعة,candlelight,het kaarslicht,levande ljus,das Kerzenlicht
+11,festive,adjective,,festlich,,احتفالي,festive,feestelijk,festlig,festlich
+11,joyful,adjective,,fröhlich,,مبسوط,joyful,vrolijk,glädjefylld,fröhlich
+11,gathering,noun,die,Zusammenkunft,Zusammenkünfte,تجمع,gathering,de bijeenkomst,sammankomsten,die Zusammenkunft
+11,attend,verb,,teilnehmen,,يحضر,to attend,bijwonen,delta,teilnehmen
+11,celebrate_mass,noun,der,Festgottesdienst,Festgottesdienste,قداس العيد,festive service,de feestdienst,högtidsgudstjänsten,der Festgottesdienst
+11,sweets_plate,noun,die,Süßigkeitenschale,Süßigkeitenschalen,طبق حلويات,plate of sweets,de schaal met snoep,fatet med godsaker,die Süßigkeitenschale
+11,tea_glass,noun,das,Teeglas,Teegläser,كباية شاي,glass of tea,het theeglas,teglaset,das Teeglas
+11,visit_relatives,verb,die,Verwandten besuchen,,يزور الأهل,to visit relatives,de familie bezoeken,hälsa på släktingarna,die Verwandten besuchen
+11,blessing,noun,der,Segen,,بركة,blessing,de zegen,välsignelsen,der Segen
+11,good_wish,noun,der,Glückwunsch,Glückwünsche,أمنية حلوة,good wish,de gelukwens,lyckönskningen,der Glückwunsch
+11,office_desk,noun,der,Schreibtisch,Schreibtische,مكتب,desk,het bureau,skrivbordet,der Schreibtisch
+11,meeting_room,noun,der,Besprechungsraum,Besprechungsräume,قاعة اجتماعات,meeting room,de vergaderruimte,mötesrummet,der Besprechungsraum
+11,training_course,noun,die,Schulung,Schulungen,كورس تدريبي,training course,de training,utbildningen,die Schulung
+11,dismissal,noun,die,Kündigung,Kündigungen,فصل من العمل,dismissal,het ontslag,uppsägningen,die Kündigung
+11,order_number,noun,die,Bestellnummer,Bestellnummern,رقم الطلب,order number,het bestelnummer,ordernumret,die Bestellnummer
+11,delivery_time,noun,die,Lieferzeit,Lieferzeiten,ميعاد التوصيل,delivery time,de levertijd,leveranstiden,die Lieferzeit
+11,return_item,verb,,zurückgeben,,يرجّع حاجة,to return an item,terugbrengen,lämna tillbaka,zurückgeben
+11,guarantee,noun,die,Garantie,Garantien,ضمان,guarantee,de garantie,garantin,die Garantie
+11,warranty_card,noun,der,Garantieschein,Garantiescheine,كارت ضمان,warranty card,het garantiebewijs,garantibeviset,der Garantieschein
+11,complaint_letter,noun,die,Reklamation,Reklamationen,شكوى مكتوبة,written complaint,de reclamatie,reklamationen,die Reklamation
+11,appointment_doctor,noun,der,Arzttermin,Arzttermine,ميعاد عند الدكتور,doctor's appointment,de doktersafspraak,läkartiden,der Arzttermin
+11,painkiller,noun,das,Schmerzmittel,Schmerzmittel,مسكن,painkiller,het pijnstillend middel,smärtstillande,das Schmerzmittel
+11,pharmacy,noun,die,Apotheke,Apotheken,صيدلية,pharmacy,de apotheek,apoteket,die Apotheke
+11,recovery,noun,die,Genesung,,شفا,recovery,het herstel,tillfrisknandet,die Genesung
+11,fitness,noun,die,Fitness,,لياقة,fitness,de conditie,konditionen,die Fitness
+11,mood,noun,die,Stimmung,Stimmungen,مزاج,mood,het humeur,humöret,die Stimmung
+11,worry_v,verb,,sich sorgen,,يقلق,to worry,zich zorgen maken,oroa sig,sich sorgen
+11,failure,noun,der,Misserfolg,Misserfolge,فشل,failure,de mislukking,misslyckandet,der Misserfolg
+11,goal,noun,das,Ziel,Ziele,هدف,goal,het doel,målet,das Ziel
+11,suggest,verb,,vorschlagen,,يقترح,to suggest,voorstellen,föreslå,vorschlagen
+11,remind,verb,,erinnern,,يفكّر,to remind,herinneren,påminna,erinnern
+11,newspaper_article,noun,der,Zeitungsartikel,Zeitungsartikel,مقال في الجورنال,newspaper article,het krantenartikel,tidningsartikeln,der Zeitungsartikel
+11,attachment_file,noun,der,Anhang,Anhänge,مرفق,attachment,de bijlage,bilagan,der Anhang
+11,weather_forecast,noun,die,Wettervorhersage,Wettervorhersagen,توقعات الجو,weather forecast,de weersverwachting,väderprognosen,die Wettervorhersage
+11,temperature,noun,die,Temperatur,Temperaturen,درجة الحرارة,temperature,de temperatuur,temperaturen,die Temperatur
+11,storm,noun,der,Sturm,Stürme,عاصفة,storm,de storm,stormen,der Sturm
+11,flood,noun,die,Überschwemmung,Überschwemmungen,سيل,flood,de overstroming,översvämningen,die Überschwemmung
+11,drought,noun,die,Dürre,Dürren,جفاف,drought,de droogte,torkan,die Dürre
+11,district,noun,der,Stadtteil,Stadtteile,حي,district,de wijk,stadsdelen,der Stadtteil
+11,pavement,noun,der,Bürgersteig,Bürgersteige,رصيف,pavement,het trottoir,trottoaren,der Bürgersteig
+11,crossroads,noun,die,Kreuzung,Kreuzungen,تقاطع,crossroads,de kruising,korsningen,die Kreuzung
+11,rush_hour,noun,die,Hauptverkehrszeit,Hauptverkehrszeiten,وقت الزحمة,rush hour,de spits,rusningstiden,die Hauptverkehrszeit
+11,detour,noun,die,Umleitung,Umleitungen,تحويلة,detour,de omleiding,omledningen,die Umleitung
+11,fare,noun,der,Fahrpreis,Fahrpreise,تذكرة مواصلات,fare,de ritprijs,biljettpriset,der Fahrpreis
+11,compensation,noun,die,Entschädigung,Entschädigungen,تعويض,compensation,de compensatie,ersättningen,die Entschädigung

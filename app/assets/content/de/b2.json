@@ -236,7 +236,8 @@
     "de.b2.gram.u05.ex02",
     "de.b2.gram.u05.ex03",
     "de.b2.gram.u05.ex04",
-    "de.b2.u05.cloze.01"
+    "de.b2.u05.cloze.01",
+    "de.b2.u05.cloze.02"
    ],
    "recycleFrom": [
     "de.b2.u02",
@@ -970,8 +971,8 @@
    "items": [
     "de.b2.vocab.wert",
     "de.b2.vocab.gleichberechtigung",
-    "de.b2.vocab.respekt",
-    "de.b2.vocab.vorurteil"
+    "de.b2.vocab.tradition",
+    "de.b2.vocab.respekt"
    ]
   },
   {
@@ -984,6 +985,7 @@
     "ar": "المجتمع والقيم: كلمات 2"
    },
    "items": [
+    "de.b2.vocab.vorurteil",
     "de.b2.vocab.tolerant",
     "de.b2.vocab.religion",
     "de.b2.vocab.gerechtigkeit",
@@ -1035,6 +1037,7 @@
    "items": [
     "de.b2.vocab.wert",
     "de.b2.vocab.gleichberechtigung",
+    "de.b2.vocab.tradition",
     "de.b2.vocab.respekt",
     "de.b2.vocab.vorurteil",
     "de.b2.vocab.tolerant",
@@ -1403,7 +1406,7 @@
    "items": [
     "de.b2.vocab.anwalt",
     "de.b2.vocab.beschwerde",
-    "de.b2.vocab.strafe"
+    "de.b2.vocab.schuldig"
    ]
   },
   {
@@ -1416,7 +1419,6 @@
     "ar": "القانون والحياة اليومية: كلمات 2"
    },
    "items": [
-    "de.b2.vocab.schuldig",
     "de.b2.vocab.pflicht",
     "de.b2.vocab.aufgrund",
     "de.b2.vocab.trotz"
@@ -1467,7 +1469,6 @@
    "items": [
     "de.b2.vocab.anwalt",
     "de.b2.vocab.beschwerde",
-    "de.b2.vocab.strafe",
     "de.b2.vocab.schuldig",
     "de.b2.vocab.pflicht",
     "de.b2.vocab.aufgrund",
@@ -1752,21 +1753,21 @@
     "de.b2.vocab.labor",
     "de.b2.vocab.zuverlaessig",
     "de.b2.vocab.aussage",
-    "de.b2.vocab.respekt",
-    "de.b2.vocab.religion",
-    "de.b2.vocab.nachhaltig",
-    "de.b2.vocab.emission",
-    "de.b2.vocab.ressource",
-    "de.b2.vocab.stress",
-    "de.b2.vocab.angst",
-    "de.b2.vocab.bewaeltigen",
-    "de.b2.vocab.burn_out",
-    "de.b2.vocab.krieg",
-    "de.b2.vocab.koenig",
-    "de.b2.vocab.fliehen",
-    "de.b2.vocab.figur",
-    "de.b2.vocab.fantasievoll",
-    "de.b2.vocab.anwalt",
+    "de.b2.vocab.tradition",
+    "de.b2.vocab.tolerant",
+    "de.b2.vocab.generation",
+    "de.b2.vocab.solarenergie",
+    "de.b2.vocab.verbrauch",
+    "de.b2.vocab.bis_dahin",
+    "de.b2.vocab.verhalten",
+    "de.b2.vocab.deprimiert",
+    "de.b2.vocab.therapie",
+    "de.b2.vocab.jahrhundert",
+    "de.b2.vocab.reich",
+    "de.b2.vocab.erobern",
+    "de.b2.vocab.autor",
+    "de.b2.vocab.beschreiben",
+    "de.b2.vocab.meisterwerk",
     "de.b2.vocab.schuldig",
     "de.b2.vocab.trotz",
     "de.b2.vocab.nutzer",
@@ -2407,6 +2408,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b2.vocab.gleichberechtigung.audio"
+  },
+  {
+   "id": "de.b2.vocab.tradition",
+   "lemma": "Tradition",
+   "article": "die",
+   "plural": "Traditionen",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقليد",
+    "en": "tradition"
+   },
+   "conceptId": "c.b2.tradition",
+   "sentenceIds": [
+    "de.b2.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "de.b2.vocab.tradition.audio"
   },
   {
    "id": "de.b2.vocab.respekt",
@@ -3233,24 +3254,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "de.b2.vocab.beschwerde.audio"
-  },
-  {
-   "id": "de.b2.vocab.strafe",
-   "lemma": "Strafe",
-   "article": "die",
-   "plural": "Strafen",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غرامة",
-    "en": "fine (penalty)"
-   },
-   "conceptId": "c.b2.fine",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "de.b2.vocab.strafe.audio"
   },
   {
    "id": "de.b2.vocab.schuldig",
@@ -5325,6 +5328,17 @@
   },
   {
    "id": "de.b2.u05.cloze.01",
+   "lessonId": "de.b2.u05.l05",
+   "unitId": "de.b2.u05",
+   "type": "cloze",
+   "prompt": "Schau mal, das ist doch eine alte ____!",
+   "answer": "Tradition",
+   "base": "Tradition",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "de.b2.u05.cloze.02",
    "lessonId": "de.b2.u05.l05",
    "unitId": "de.b2.u05",
    "type": "cloze",

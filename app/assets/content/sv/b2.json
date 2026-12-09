@@ -233,7 +233,8 @@
     "sv.b2.gram.u05.ex02",
     "sv.b2.gram.u05.ex03",
     "sv.b2.gram.u05.ex04",
-    "sv.b2.u05.cloze.01"
+    "sv.b2.u05.cloze.01",
+    "sv.b2.u05.cloze.02"
    ],
    "recycleFrom": [
     "sv.b2.u02",
@@ -966,8 +967,8 @@
    "items": [
     "sv.b2.vocab.vaerde",
     "sv.b2.vocab.jaemstaelldhet",
-    "sv.b2.vocab.respekt",
-    "sv.b2.vocab.foerdom"
+    "sv.b2.vocab.tradition",
+    "sv.b2.vocab.respekt"
    ]
   },
   {
@@ -980,6 +981,7 @@
     "ar": "المجتمع والقيم: كلمات 2"
    },
    "items": [
+    "sv.b2.vocab.foerdom",
     "sv.b2.vocab.tolerant",
     "sv.b2.vocab.religion",
     "sv.b2.vocab.raettvisa",
@@ -1031,6 +1033,7 @@
    "items": [
     "sv.b2.vocab.vaerde",
     "sv.b2.vocab.jaemstaelldhet",
+    "sv.b2.vocab.tradition",
     "sv.b2.vocab.respekt",
     "sv.b2.vocab.foerdom",
     "sv.b2.vocab.tolerant",
@@ -1399,7 +1402,7 @@
    "items": [
     "sv.b2.vocab.advokat",
     "sv.b2.vocab.klagomal",
-    "sv.b2.vocab.boetesbelopp"
+    "sv.b2.vocab.skyldig"
    ]
   },
   {
@@ -1412,7 +1415,6 @@
     "ar": "القانون والحياة اليومية: كلمات 2"
    },
    "items": [
-    "sv.b2.vocab.skyldig",
     "sv.b2.vocab.skyldighet",
     "sv.b2.vocab.till_foeljd_av",
     "sv.b2.vocab.trots"
@@ -1463,7 +1465,6 @@
    "items": [
     "sv.b2.vocab.advokat",
     "sv.b2.vocab.klagomal",
-    "sv.b2.vocab.boetesbelopp",
     "sv.b2.vocab.skyldig",
     "sv.b2.vocab.skyldighet",
     "sv.b2.vocab.till_foeljd_av",
@@ -1748,21 +1749,21 @@
     "sv.b2.vocab.laboratorium",
     "sv.b2.vocab.palitlig",
     "sv.b2.vocab.uttalande",
-    "sv.b2.vocab.respekt",
-    "sv.b2.vocab.religion",
-    "sv.b2.vocab.hallbar",
-    "sv.b2.vocab.utslaepp",
-    "sv.b2.vocab.resurs",
-    "sv.b2.vocab.stress",
-    "sv.b2.vocab.angest",
-    "sv.b2.vocab.hantera",
-    "sv.b2.vocab.utbraendhet",
-    "sv.b2.vocab.krig",
-    "sv.b2.vocab.kung",
-    "sv.b2.vocab.fly",
-    "sv.b2.vocab.karaktaer",
-    "sv.b2.vocab.fantasifull",
-    "sv.b2.vocab.advokat",
+    "sv.b2.vocab.tradition",
+    "sv.b2.vocab.tolerant",
+    "sv.b2.vocab.generation",
+    "sv.b2.vocab.solenergi",
+    "sv.b2.vocab.foerbrukning",
+    "sv.b2.vocab.till_dess",
+    "sv.b2.vocab.beteende",
+    "sv.b2.vocab.deprimerad",
+    "sv.b2.vocab.terapi",
+    "sv.b2.vocab.arhundrade",
+    "sv.b2.vocab.rike",
+    "sv.b2.vocab.eroevra",
+    "sv.b2.vocab.foerfattare",
+    "sv.b2.vocab.beskriva",
+    "sv.b2.vocab.maesterverk",
     "sv.b2.vocab.skyldig",
     "sv.b2.vocab.trots",
     "sv.b2.vocab.anvaendare",
@@ -2405,6 +2406,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.vocab.jaemstaelldhet.audio"
+  },
+  {
+   "id": "sv.b2.vocab.tradition",
+   "lemma": "tradition",
+   "article": "en",
+   "plural": "traditioner",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقليد",
+    "en": "tradition"
+   },
+   "conceptId": "c.b2.tradition",
+   "sentenceIds": [
+    "sv.b2.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.b2.vocab.tradition.audio"
   },
   {
    "id": "sv.b2.vocab.respekt",
@@ -3239,24 +3260,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.b2.vocab.klagomal.audio"
-  },
-  {
-   "id": "sv.b2.vocab.boetesbelopp",
-   "lemma": "bötesbelopp",
-   "article": "ett",
-   "plural": null,
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غرامة",
-    "en": "fine (penalty)"
-   },
-   "conceptId": "c.b2.fine",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "sv.b2.vocab.boetesbelopp.audio"
   },
   {
    "id": "sv.b2.vocab.skyldig",
@@ -5272,6 +5275,17 @@
   },
   {
    "id": "sv.b2.u05.cloze.01",
+   "lessonId": "sv.b2.u05.l05",
+   "unitId": "sv.b2.u05",
+   "type": "cloze",
+   "prompt": "Titta, det är ju en gammal ____!",
+   "answer": "tradition",
+   "base": "tradition",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.b2.u05.cloze.02",
    "lessonId": "sv.b2.u05.l05",
    "unitId": "sv.b2.u05",
    "type": "cloze",

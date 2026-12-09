@@ -322,7 +322,8 @@
     "sv.c1.gram.u07.ex03",
     "sv.c1.gram.u07.ex04",
     "sv.c1.u07.cloze.01",
-    "sv.c1.u07.cloze.02"
+    "sv.c1.u07.cloze.02",
+    "sv.c1.u07.cloze.03"
    ],
    "recycleFrom": [
     "sv.c1.u04",
@@ -1086,6 +1087,7 @@
    "items": [
     "sv.c1.vocab.mangfald",
     "sv.c1.vocab.rot",
+    "sv.c1.vocab.medan",
     "sv.c1.vocab.i_den_man"
    ]
   },
@@ -1137,6 +1139,7 @@
     "sv.c1.vocab.hemland",
     "sv.c1.vocab.mangfald",
     "sv.c1.vocab.rot",
+    "sv.c1.vocab.medan",
     "sv.c1.vocab.i_den_man"
    ]
   },
@@ -1525,15 +1528,15 @@
     "sv.c1.vocab.skildra",
     "sv.c1.vocab.identitet",
     "sv.c1.vocab.mangfald",
-    "sv.c1.vocab.idiomatiskt_uttryck",
-    "sv.c1.vocab.oeverdriva",
-    "sv.c1.vocab.poaeng",
-    "sv.c1.vocab.driva_med_nagon",
-    "sv.c1.vocab.risk",
-    "sv.c1.vocab.ersaetta",
-    "sv.c1.vocab.reglera",
-    "sv.c1.vocab.schweiz",
-    "sv.c1.vocab.brytning"
+    "sv.c1.vocab.i_den_man",
+    "sv.c1.vocab.sarkastisk",
+    "sv.c1.vocab.skratta_at",
+    "sv.c1.vocab.barnlek",
+    "sv.c1.vocab.algoritm",
+    "sv.c1.vocab.automatisera",
+    "sv.c1.vocab.partiskhet",
+    "sv.c1.vocab.oesterrike",
+    "sv.c1.vocab.finland"
    ]
   },
   {
@@ -2734,6 +2737,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "sv.c1.vocab.rot.audio"
+  },
+  {
+   "id": "sv.c1.vocab.medan",
+   "lemma": "medan",
+   "article": null,
+   "plural": null,
+   "pos": "conjunction",
+   "level": "C1",
+   "freqRank": null,
+   "translations": {
+    "ar": "في حين إن",
+    "en": "whereas"
+   },
+   "conceptId": "c.c1.whereas",
+   "sentenceIds": [
+    "sv.c1.sent.u07_01"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "sv.c1.vocab.medan.audio"
   },
   {
    "id": "sv.c1.vocab.i_den_man",
@@ -4920,6 +4943,17 @@
    "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "cloze",
+   "prompt": "Mina rötter finns i Egypten, ____ mina barn känner sig som nederländare.",
+   "answer": "medan",
+   "base": "medan",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "sv.c1.u07.cloze.02",
+   "lessonId": "sv.c1.u07.l05",
+   "unitId": "sv.c1.u07",
+   "type": "cloze",
    "prompt": "Hemlängtan är en del av min ____.",
    "answer": "identitet",
    "base": "identitet",
@@ -4927,7 +4961,7 @@
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": "sv.c1.u07.cloze.02",
+   "id": "sv.c1.u07.cloze.03",
    "lessonId": "sv.c1.u07.l05",
    "unitId": "sv.c1.u07",
    "type": "cloze",

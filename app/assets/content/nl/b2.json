@@ -235,7 +235,8 @@
     "nl.b2.gram.u05.ex02",
     "nl.b2.gram.u05.ex03",
     "nl.b2.gram.u05.ex04",
-    "nl.b2.u05.cloze.01"
+    "nl.b2.u05.cloze.01",
+    "nl.b2.u05.cloze.02"
    ],
    "recycleFrom": [
     "nl.b2.u02",
@@ -970,8 +971,8 @@
    "items": [
     "nl.b2.vocab.waarde",
     "nl.b2.vocab.gelijkheid",
-    "nl.b2.vocab.respect",
-    "nl.b2.vocab.vooroordeel"
+    "nl.b2.vocab.traditie",
+    "nl.b2.vocab.respect"
    ]
   },
   {
@@ -984,6 +985,7 @@
     "ar": "المجتمع والقيم: كلمات 2"
    },
    "items": [
+    "nl.b2.vocab.vooroordeel",
     "nl.b2.vocab.tolerant",
     "nl.b2.vocab.religie",
     "nl.b2.vocab.rechtvaardigheid",
@@ -1035,6 +1037,7 @@
    "items": [
     "nl.b2.vocab.waarde",
     "nl.b2.vocab.gelijkheid",
+    "nl.b2.vocab.traditie",
     "nl.b2.vocab.respect",
     "nl.b2.vocab.vooroordeel",
     "nl.b2.vocab.tolerant",
@@ -1403,7 +1406,7 @@
    "items": [
     "nl.b2.vocab.advocaat",
     "nl.b2.vocab.klacht",
-    "nl.b2.vocab.boete"
+    "nl.b2.vocab.schuldig"
    ]
   },
   {
@@ -1416,7 +1419,6 @@
     "ar": "القانون والحياة اليومية: كلمات 2"
    },
    "items": [
-    "nl.b2.vocab.schuldig",
     "nl.b2.vocab.plicht",
     "nl.b2.vocab.wegens",
     "nl.b2.vocab.ondanks"
@@ -1467,7 +1469,6 @@
    "items": [
     "nl.b2.vocab.advocaat",
     "nl.b2.vocab.klacht",
-    "nl.b2.vocab.boete",
     "nl.b2.vocab.schuldig",
     "nl.b2.vocab.plicht",
     "nl.b2.vocab.wegens",
@@ -1752,21 +1753,21 @@
     "nl.b2.vocab.laboratorium",
     "nl.b2.vocab.betrouwbaar",
     "nl.b2.vocab.uitspraak",
-    "nl.b2.vocab.respect",
-    "nl.b2.vocab.religie",
-    "nl.b2.vocab.duurzaam",
-    "nl.b2.vocab.uitstoot",
-    "nl.b2.vocab.grondstof",
-    "nl.b2.vocab.stress",
-    "nl.b2.vocab.angst",
-    "nl.b2.vocab.omgaan_met",
-    "nl.b2.vocab.burn_out",
-    "nl.b2.vocab.oorlog",
-    "nl.b2.vocab.koning",
-    "nl.b2.vocab.vluchten",
-    "nl.b2.vocab.personage",
-    "nl.b2.vocab.fantasierijk",
-    "nl.b2.vocab.advocaat",
+    "nl.b2.vocab.traditie",
+    "nl.b2.vocab.tolerant",
+    "nl.b2.vocab.generatie",
+    "nl.b2.vocab.zonne_energie",
+    "nl.b2.vocab.verbruik",
+    "nl.b2.vocab.tegen_die_tijd",
+    "nl.b2.vocab.gedrag",
+    "nl.b2.vocab.depressief",
+    "nl.b2.vocab.therapie",
+    "nl.b2.vocab.eeuw",
+    "nl.b2.vocab.rijk",
+    "nl.b2.vocab.veroveren",
+    "nl.b2.vocab.auteur",
+    "nl.b2.vocab.beschrijven",
+    "nl.b2.vocab.meesterwerk",
     "nl.b2.vocab.schuldig",
     "nl.b2.vocab.ondanks",
     "nl.b2.vocab.gebruiker",
@@ -2405,6 +2406,26 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.vocab.gelijkheid.audio"
+  },
+  {
+   "id": "nl.b2.vocab.traditie",
+   "lemma": "traditie",
+   "article": "de",
+   "plural": "tradities",
+   "pos": "noun",
+   "level": "B2",
+   "freqRank": null,
+   "translations": {
+    "ar": "تقليد",
+    "en": "tradition"
+   },
+   "conceptId": "c.b2.tradition",
+   "sentenceIds": [
+    "nl.b2.sent.u05_02"
+   ],
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0",
+   "audioId": "nl.b2.vocab.traditie.audio"
   },
   {
    "id": "nl.b2.vocab.respect",
@@ -3233,24 +3254,6 @@
    "source": "3lang-original",
    "license": "CC BY-SA 4.0",
    "audioId": "nl.b2.vocab.klacht.audio"
-  },
-  {
-   "id": "nl.b2.vocab.boete",
-   "lemma": "boete",
-   "article": "de",
-   "plural": "boetes",
-   "pos": "noun",
-   "level": "B2",
-   "freqRank": null,
-   "translations": {
-    "ar": "غرامة",
-    "en": "fine (penalty)"
-   },
-   "conceptId": "c.b2.fine",
-   "sentenceIds": [],
-   "source": "3lang-original",
-   "license": "CC BY-SA 4.0",
-   "audioId": "nl.b2.vocab.boete.audio"
   },
   {
    "id": "nl.b2.vocab.schuldig",
@@ -5286,6 +5289,17 @@
   },
   {
    "id": "nl.b2.u05.cloze.01",
+   "lessonId": "nl.b2.u05.l05",
+   "unitId": "nl.b2.u05",
+   "type": "cloze",
+   "prompt": "Kijk maar, dat is toch een oude ____!",
+   "answer": "traditie",
+   "base": "traditie",
+   "source": "3lang-original",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "nl.b2.u05.cloze.02",
    "lessonId": "nl.b2.u05.l05",
    "unitId": "nl.b2.u05",
    "type": "cloze",
