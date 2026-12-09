@@ -854,7 +854,7 @@ def front_pages(lang: str, level: str, pack: dict, unit_folios: list[tuple[dict,
     out = []
     half = f"""
 <div class="cover-badge">CEFR {level}</div>
-<div class="cover-wordmark" style="font-size:34pt;margin-top:40mm">3<span>LANG</span></div>
+<div class="cover-wordmark" style="font-size:34pt;margin-top:40mm;color:#2A7B76">3<span>LANG</span></div>
 <div class="cover-kicker" style="margin-top:6mm">{la} · كتاب الطالب · {level}</div>
 """
     out.append(page(half, folio=1, side="odd"))
